@@ -1,0 +1,2 @@
+{"id": "example-violation", "scenario": "A grower applied Product X to strawberries three times in one season at the maximum labeled rate.", "verdict": "violation"}
+{"id": "example-compliant", "scenario": "A grower applied Product X to strawberries once at half the maximum labeled rate, wearing the required PPE.", "verdict": "no_violation"}
