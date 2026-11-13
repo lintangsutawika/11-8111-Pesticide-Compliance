@@ -10,7 +10,7 @@ Optional:
   - any other string field can be referenced in the template as {{field}}
 
 Usage:
-  python main.py scenarios.jsonl --output-dir tasks/
+  python scripts/main.py scenarios.jsonl --output-dir tasks/
 """
 
 from __future__ import annotations
@@ -22,8 +22,8 @@ import shutil
 import sys
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent
-TEMPLATE_DIR = ROOT / "template"
+ROOT = Path(__file__).resolve().parent.parent
+TEMPLATE_DIR = ROOT / "task-template"
 LABELS_DIR = ROOT / "pesticide-labels"
 
 VIOLATION = {"violation", "violates", "violated", "yes", "true", "1"}

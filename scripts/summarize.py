@@ -1,9 +1,9 @@
 """Summarize a Harbor job directory for the pesticide-compliance tasks.
 
-Usage: python summarize.py jobs/<job_name> [--csv out.csv]
+Usage: python scripts/summarize.py jobs/<job_name> [--csv out.csv]
 
 Reads each trial's verifier/reward.txt and verifier/details.json (written by
-template/tests/verify.py) and reports accuracy, a confusion matrix, and how
+task-template/tests/verify.py) and reports accuracy, a confusion matrix, and how
 often the cited evidence quotes were found verbatim in the labels.
 """
 
