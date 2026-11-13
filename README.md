@@ -38,3 +38,19 @@ The agent writes `/app/output/answer.json`:
 Reward is 1 when the verdict is correct and the evidence is well-formed (it must be non-empty, and each cited file must exist).
 Whether each quote appears verbatim in its cited label is logged to `/logs/verifier/details.json`;
 set `REQUIRE_GROUNDED_QUOTES = True` in `template/tests/verify.py` to make it count toward the reward.
+
+## Running an agent
+
+Requires Docker and Harbor (`uv tool install harbor`; the script falls back to `uvx harbor`).
+Put API keys in `.env` (e.g. `ANTHROPIC_API_KEY=...`).
+
+```bash
+AGENT=oracle ./run_agent.sh examples/scenarios.jsonl          # sanity check: should score 1.0
+./run_agent.sh examples/scenarios.jsonl                       # openhands + anthropic/claude-opus-5-5
+AGENT=terminus-2 MODEL=openai/gpt-5 ./run_agent.sh            # reuse existing tasks/
+./run_agent.sh -- -l 5 -i 'example-*'                         # extra flags go to `harbor run`
+python summarize.py jobs/<job_name> --csv results.csv         # re-summarize a finished job
+```
+
+Env vars: `AGENT`, `MODEL`, `TASKS_DIR`, `JOBS_DIR`, `JOB_NAME`, `N_CONCURRENT`, `N_ATTEMPTS`, `ENV` (docker/modal/daytona/...), `ENV_FILE`.
+The summary reports reward, verdict accuracy, confusion matrix, evidence well-formedness and quote grounding.

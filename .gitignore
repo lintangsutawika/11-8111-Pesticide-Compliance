@@ -1,2 +1,4 @@
 tasks/
 __pycache__/
+jobs/
+.env
