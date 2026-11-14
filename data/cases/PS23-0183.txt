@@ -1,0 +1,415 @@
+                     This record was generated on October 29, 2026, 11:40 AM EDT. Information displayed may contain errors or omissions.
+                                     Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS23-0183
+    Agency         Office of Indiana State Chemist
+
+  Department       Pesticide
+
+   Originated      06/01/2023
+
+  Assigned To      Adam Brockman
+
+     Status        Closed
+
+
+Involved Parties
+              Complainant             Malcolm Ettel
+                                      Georgetown, IN 47122
+
+              Respondent              David A Schmelz
+                                      Georgetown, IN 47122
+
+              Respondent              Steven Schmelz
+                                      Georgetown, IN 47122
+
+              Respondent              Michael Schmelz
+                                      Georgetown, IN 47122
+
+                Agency                Purdue Receivables & Collections
+                                      West Lafayette, IN 47907
+
+
+
+Overviews
+  03/05/2024 Investigation Summary
+             David Schmelz holds the private applicator license however he is not involved in any part of purchasing, transporting or applying
+             the products. His son's Michael and Steve do all of the transportation and application of the pesticides that they purchase. Due to
+             rule changes specific only to 2023 Steve and Michael are able to transport and apply the most RUPs and GUPs that they use
+             without supervision or license. These rule changes result in compliance assistance. However, the label on Gramoxone which
+             contains Paraquat dichloride has a higher requirement on the label. The label states "TO BE USED BY CERTIFIED APPLICATORS
+             ONLY-NOT TO BE USED BY UNCERTIFIED PERSONS WORKING UNDER THE SUPERVISION OF A CERTIFIED APPLICATOR,
+             EXCEPT THAT UNCERTIFIED PERSONS MAY TRANSPORT CONTAINERS AS PROVIDED UNDER DIRECTIONS FOR USE." Due
+             to this label language, Michael is in violation for making the application of this product. It should be noted that Atrazine has an
+             extremely low toxicity to bees. Atrazine is the only active ingredient that was slightly elevated on one sample that is a swab taken
+             from the hive that was said to be unaffected by the owner. Nothing further at this time.
+                Submitted By:                     Adam Brockman
+                Role:                             Investigator
+
+  03/08/2024 Disposition Summary
+             Michael Schmelz was cited for one count of violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure
+             to follow label directions regarding use only by a certified person. A civil penalty in the amount of $500.00 was assessed for this
+             violation. However, the civil penalty was reduced to $400.00. Consideration was given to the fact Mr. Schmelz cooperated during
+             the investigation. Consideration was also given to the fact a restricted use pesticide was involved.
+                Submitted By:                     George Saxton
+                Role:                             Compliance Officer
+
+
+Chronology of Events
+  05/31/2023 Intake Referral Filed
+                 Complainant stated the farm field adjacent to his bee hives was sprayed and planted recently causing a bee kill at his hives.
+                Original Event:                   Intake Referral (Pesticide) #3060
+                Complainant:                      Malcolm Ettel
+                Respondent:                       Unknown
+                Submitted By:                     Joseph D. Becovitz
+                Assigned To:                      Adam Brockman
+
+  06/01/2023 Case Created
+           Original Event:                 Case PS23-0183
+           Submitted By:                   Joseph D. Becovitz
+           Assigned To:                    Adam Brockman
+
+06/07/2023 Residue Samples Collected
+           Original Event:         Residue Collection #269990 (23-4-1458 7)
+           Client:                 Malcolm Ettel
+           Submitted By:           Adam Brockman
+           Sample:                 23-4-1458 7 | Veg; Comp; Target
+           Sample:                 23-4-1459 4 | Soil; Comp; 2-4"; Target
+           Sample:                 23-4-1460 0 | Swab (Acetone); Trip Blank
+           Sample:                 23-4-1461 6 | Swab (Acetone); Ctrl; OFF-T
+           Sample:                 23-4-1462 8 | Swab (Acetone); Grab; OFF-T
+           Sample:                 23-4-1463 7 | Swab (Acetone); Grab; OFF-T
+           Sample:                 23-4-1464 4 | Swab (Acetone); Grab; OFF-T
+           Sample:                 23-4-1465 9 | Swab (Acetone); Grab; OFF-T
+           Sample:                 23-4-1466 3 | Swab (Acetone); Grab; OFF-T
+
+06/07/2023 Investigator Met with Complainant
+           Photographs
+               Photographs taken from Ettel's property.
+                     Attachments
+
+
+
+
+                             File 126636        File 126637          File 126638      File 126639   File 126640   File 126641
+
+
+
+
+                             File 126642        File 126643          File 126644      File 126645   File 126646   File 126647
+
+
+
+
+                             File 126648        File 126649          File 126650      File 126651   File 126652   File 126653
+
+
+
+
+                             File 126654        File 126655          File 126656      File 126657   File 126658   File 126659
+
+
+
+
+                             File 126660        File 126661          File 126662      File 126663   File 126664   File 126665
+
+
+
+
+                             File 126666        File 126667          File 126668      File 126669   File 126670   File 126671
+
+
+
+
+                             File 126672        File 126673          File 126674      File 126675
+
+           Original Event:                 Investigation Activity (Pesticide) #6384
+           Subject:                        Malcolm Ettel
+           Submitted By:                   Adam Brockman
+
+06/07/2023 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #1665
+           Client:                   Malcolm Ettel
+           Firm Representative:      Malcolm Ettel
+           Submitted By:             Adam Brockman
+           Attachments:
+                                            File 126676; Ettel.pdf
+                                               https://ocm.oisc.purdue.edu/p/f/i/6Qf/182l/18p9/wXa/P80HxP5E0bv6TKY7WoBtG3KwnDnBX
+                                                   3kCBqEOwHOYQUc-
+
+
+06/07/2023 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #722
+           Submitted By:             Adam Brockman
+           Target Analyte:           ATRAZINE 4L
+           Target Analyte:           VERDICT POWERED
+           Target Analyte:           CORNERSTONE PLUS 5
+           Target Analyte:           GRAMOXONE 3LB
+           Target Analyte:           REVULIN Q
+           PPLS Labels:              000100-01652-20220824.pdf
+                                       https://www3.epa.gov/pesticides/chem_search/ppls/000100-01652-20220824.pdf
+
+                                            001381-00158-20211110.pdf
+                                              https://www3.epa.gov/pesticides/chem_search/ppls/001381-00158-20211110.pdf
+
+                                            001381-00241-20201123.pdf
+                                              https://www3.epa.gov/pesticides/chem_search/ppls/001381-00241-20201123.pdf
+
+                                            000352-00900-20230418.pdf
+                                              https://www3.epa.gov/pesticides/chem_search/ppls/000352-00900-20230418.pdf
+
+                                            007969-00279-20180504.pdf
+                                              https://www3.epa.gov/pesticides/chem_search/ppls/007969-00279-20180504.pdf
+
+           Photos:
+
+
+
+
+                                                File 135654         File 135655         File 135656         File 135657
+
+12/19/2023 Received Residue Lab Report Current
+           Investigatory Summary
+               The only application that is in question in this case is from 5/21/2023 and I was informed by Steven Schmelz that it occurred
+               between 10-11 am.
+            First Page of Lab Report
+
+
+
+
+            Original Event:                    Residue Lab Report #285871 (269990-R2088)
+            Submitted By:                      SYSTEM
+            Lab Report:                        Lab Report 269990-R2088.pdf
+
+02/12/2024 New Respondent Identified
+           Original Event:         Investigation Change #448
+           Respondent:             David A Schmelz
+           Submitted By:           Adam Brockman
+
+03/05/2024 New Respondent Identified
+           Original Event:         Investigation Change #456
+           Respondent:             Steven Schmelz
+           Submitted By:           Adam Brockman
+
+03/05/2024 Investigation Activity
+            Records
+                 Diagram of the complainants property and where samples were taken.
+                       Attachments
+                           File 142205; Screenshot 2024-02-12 100614.png
+                              https://ocm.oisc.purdue.edu/p/f/i/6Qf/182l/1dyh/AZD/KZtrUhjRNcU8fy3mzUWDmqoCaF8x4MmdDDWDw9N_OH4-
+
+            Original Event:                    Investigation Activity (Pesticide) #7112
+            Submitted By:                      Adam Brockman
+
+03/05/2024 Wind Data Researched
+              All stations indicate that the wind was calm or blowing away from the complainants property.
+            Clark Regional Airport
+                 Sellersburg, Indiana (20 miles E of site)
+                 Time Direction Speed (mph)
+                 10:55 CALM        0
+
+            Huntingburg Regional Airport
+                 Huntingburg , Indiana (60 miles W of site)
+                 Time Direction Speed (mph)
+                 10:56 NE          3
+           French Lick Municipal Airport
+               French Lick, Indiana (40 miles NNW of site)
+               Time Direction Speed (mph)
+                10:55 NE        3.45
+
+           Attachments
+                File 142206; asos french lick.txt
+                   https://ocm.oisc.purdue.edu/p/f/i/6Qf/182l/1dyk/AZE/a4uHeVhiCKEh.ienxuZu.IK_uujkaRXLZrWWRU58qv0-
+
+                File 142207; asos huntingburg.txt
+                   https://ocm.oisc.purdue.edu/p/f/i/6Qf/182l/1dyk/AZF/AKWCEL4728li3mLqKSdI4N0CmqbLuNa6ZBS_lk3Bwms-
+
+                File 142208; asos jefferson.txt
+                   https://ocm.oisc.purdue.edu/p/f/i/6Qf/182l/1dyk/AZG/YKIHEwo7ad9qxdLFaIlGOKEdCaeLK3dJSRtidBYUfEY-
+
+           Original Event:                 Wind Data #211
+           Submitted By:                   Adam Brockman
+           Date of Weather:                05/21/2023
+
+03/07/2024 New Respondent Identified
+           Original Event:         Investigation Change #457
+           Respondent:             Michael Schmelz
+           Submitted By:           Adam Brockman
+
+03/07/2024 Investigation Activity
+           Records
+               Attached label for Gramoxone.
+                     Attachments
+                         File 142367; 000100-01652-20220824.pdf
+                            https://ocm.oisc.purdue.edu/p/f/i/6Qf/182l/1dAO/B2f/ReX8WRf3k2f8wRCEFsLcIJV9X2wz6O6Pblmh2wEzkH0-
+
+           Original Event:                 Investigation Activity (Pesticide) #7117
+           Submitted By:                   Adam Brockman
+
+03/08/2024 Judgement; Civil Penalty Assessed
+           Civil Penalty
+               Michael Schmelz was cited for one count of violation of section 65(2) of the Indiana Pesticide Use and Application Law for
+               failure to follow label directions regarding use only by a certified person. A civil penalty in the amount of $500.00 was
+               assessed for this violation. However, the civil penalty was reduced to $400.00. Consideration was given to the fact Mr.
+               Schmelz cooperated during the investigation. Consideration was also given to the fact a restricted use pesticide was
+               involved.
+           Original Event:                 Judgement #1667
+           Primary:                        Michael Schmelz
+           Submitted By:                   George Saxton
+           Legal Citation:                 IC 15-16-5-65(2)
+           Penalty Amount:                 400
+
+03/08/2024 Notice of Enforcement Mailed to Target
+           Original Event:         Outgoing Mail #3192
+           To:                     Michael Schmelz
+           Submitted By:           Jacob A. Hatfield
+           USPS:                   7020 3160 0001 0012 5943
+           Enclosed:               Notice of Enforcement
+           Attachments:            File 142725; PS23-0183EL CIT - CP Mitigated ~ Michael Schmelz.docx
+                                      https://ocm.oisc.purdue.edu/p/f/i/6Qf/182l/1dLJ/B81/wJ5Ft0wdltxNPkKKZ3CI4XQN1wiUZPsf
+                                          CPNdx4zGwAI-
+
+
+03/18/2024 Received Mail Confirmation for Target
+           Original Event:          Compliance Receipt #2470
+           Subject:                 Michael Schmelz
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7020 3160 0001 0012 5943
+           Received:                03/18/2024
+           Attachments:             File 143597; CM 7020 3160 0001 0012 5943 - Michael Schmelz - PS23-0183 - Received 3-18-
+                                         2024.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/182l/1e6x/Bm5/SGCFj25ESPHGy6NwudZ0jWuLknXgO
+                                           9mVlwh5tzpjA9c-
+06/01/2026 Penalty Payment Not Received for Applicator
+              As of June 1, 2026, Michael Schmelz has not paid the $400.00 mitigated civil penalty. The case will be forwarded to
+              collections.
+            Original Event:                  Compliance Receipt #3326
+            Subject:                         Michael Schmelz
+            Submitted By:                    Jacob A. Hatfield
+            Payment Expected:                $400.00
+            Payment Received:                $0
+
+06/01/2026 Sent to Collections
+              As of June 1, 2026, Michael Schmelz had not paid the $400.00 civil penalty. The case was closed and forwarded to
+              collections.
+            Original Event:                  Compliance Activity #2821
+            Primary:                         Michael Schmelz
+            Agency:                          Purdue Receivables & Collections
+            Submitted By:                    Jacob A. Hatfield
+
+06/01/2026 Notice of Case Closure Mailed to Applicator
+              Notification of collection proceedings
+            Original Event:                  Outgoing Mail #5368
+            To:                              Michael Schmelz
+            Submitted By:                    Jacob A. Hatfield
+            Enclosed:                        Notice of Case Closure
+            Attachments:                     File 196637; PS23-0183 - Michael Schmelz - Case Closed Letter - CP FWD.docx
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/182l/1vUj/P9z/cQF7toLYcQK.gyQLSQjtBlTYrLY2POQW
+                                                    7aR6hNDu1Ws-
+
+
+06/01/2026 Notice of Case Closure Mailed to Complainant
+           Original Event:          Outgoing Mail #5369
+           To:                      Malcolm Ettel
+           Submitted By:            Jacob A. Hatfield
+           Enclosed:                Notice of Case Closure
+           Attachments:             File 196638; PS23-0183 - Malcolm Ettel - Case Closed Letter 6-1-2026.docx
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/182l/1vUk/P9A/6h0N9j7YbtE1AnDOulHI_s6zkidmddtSV
+                                           IGiKJn1abs-
+
+
+06/01/2026 Notice of Case Closure Mailed to Subject
+           Original Event:          Outgoing Mail #5370
+           To:                      David A Schmelz
+           Submitted By:            Jacob A. Hatfield
+           Enclosed:                Notice of Case Closure
+           Attachments:             File 196640; PS23-0183 - David A. Schmelz - Case Closed Letter 6-1-2026.docx
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/182l/1vUl/P9C/Q_uXODsAQts0.h4yhwxFuOZdnKqIQQR
+                                           4QjvpcGulq9Y-
+
+
+06/01/2026 Notice of Case Closure Mailed to Applicator
+           Original Event:          Outgoing Mail #5371
+           To:                      Steven Schmelz
+           Submitted By:            Jacob A. Hatfield
+           Enclosed:                Notice of Case Closure
+           Attachments:             File 196641; PS23-0183 - Steven Schmelz - Case Closed Letter 6-1-2026.docx
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/182l/1vUx/P9D/_RLW9JpM3.zxs.du8hpMmxKDKa.Lb5
+                                           MzPxqHHsrskIs-
+
+
+07/20/2026 Notice of Collections Mailed to Subject
+              Case sent for Purdue Collections via email to the BioChem Business Office group. Copy of enforcement letter, case report,
+              certified mail documentation, and case closed letter included in the email.
+            Original Event:                  Outgoing Mail #5553
+            To:                              Purdue Receivables & Collections
+            Submitted By:                    Jacob A. Hatfield
+            Enclosed:                        Notice of Collections
+            Attachments:                     File 201200; Purdue Collections - PS23-0183 Michael Schmelz Email 7-20-2026.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/182l/1xip/Qla/9IZyVD1BhTRYoJb6oGoVhh4_petm9XSK
+                                                    svWYkUWea0Q-
+Chain of Custody
+  06/07/2023 Sample 23-4-1458 7
+             Original Event:                    Chain of Custody #7246 (23-4-1458 7)
+             06/07/2023 09:00:                  Sample Collected by Adam Brockman (Intact)
+             06/08/2023 12:37:                  Sample Delivered to Kylo (Intact)
+             06/09/2023 09:32:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/07/2023 Sample 23-4-1459 4
+             Original Event:                    Chain of Custody #7247 (23-4-1459 4)
+             06/07/2023 09:00:                  Sample Collected by Adam Brockman (Intact)
+             06/08/2023 12:37:                  Sample Delivered to Kylo (Intact)
+             06/09/2023 09:32:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/07/2023 Sample 23-4-1460 0
+             Original Event:                    Chain of Custody #7248 (23-4-1460 0)
+             06/07/2023 09:00:                  Sample Collected by Adam Brockman (Intact)
+             06/08/2023 12:37:                  Sample Delivered to Kylo (Intact)
+             06/09/2023 09:32:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/07/2023 Sample 23-4-1461 6
+             Original Event:                    Chain of Custody #7249 (23-4-1461 6)
+             06/07/2023 09:00:                  Sample Collected by Adam Brockman (Intact)
+             06/08/2023 12:37:                  Sample Delivered to Kylo (Intact)
+             06/09/2023 09:32:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/07/2023 Sample 23-4-1462 8
+             Original Event:                    Chain of Custody #7250 (23-4-1462 8)
+             06/07/2023 09:00:                  Sample Collected by Adam Brockman (Intact)
+             06/08/2023 12:37:                  Sample Delivered to Kylo (Intact)
+             06/09/2023 09:32:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/07/2023 Sample 23-4-1463 7
+             Original Event:                    Chain of Custody #7251 (23-4-1463 7)
+             06/07/2023 09:00:                  Sample Collected by Adam Brockman (Intact)
+             06/08/2023 12:37:                  Sample Delivered to Kylo (Intact)
+             06/09/2023 09:32:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/07/2023 Sample 23-4-1464 4
+             Original Event:                    Chain of Custody #7252 (23-4-1464 4)
+             06/07/2023 09:00:                  Sample Collected by Adam Brockman (Intact)
+             06/08/2023 12:37:                  Sample Delivered to Kylo (Intact)
+             06/09/2023 09:32:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/07/2023 Sample 23-4-1465 9
+             Original Event:                    Chain of Custody #7253 (23-4-1465 9)
+             06/07/2023 09:00:                  Sample Collected by Adam Brockman (Intact)
+             06/08/2023 12:37:                  Sample Delivered to Kylo (Intact)
+             06/09/2023 09:32:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/07/2023 Sample 23-4-1466 3
+             Original Event:                    Chain of Custody #7254 (23-4-1466 3)
+             06/07/2023 09:00:                  Sample Collected by Adam Brockman (Intact)
+             06/08/2023 12:37:                  Sample Delivered to Kylo (Intact)
+             06/09/2023 09:32:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+             06/12/2023 12:00:                  Remark Added by Adam Brockman
+
+
+Outstanding Holds (as of 10/29/2026)
+No holds found
+
+
+                   This record was generated on October 29, 2026, 11:40 AM EDT. Information displayed may contain errors or omissions.
+                                   Official records may only be obtained directly from the Office of Indiana State Chemist.
+

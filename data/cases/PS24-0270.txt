@@ -1,0 +1,549 @@
+                     This record was generated on October 29, 2026, 01:09 PM EDT. Information displayed may contain errors or omissions.
+                                     Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS24-0270
+    Agency         Office of Indiana State Chemist
+
+  Department       Pesticide
+
+   Originated      07/31/2024
+
+  Assigned To      Aaron P. Kreider
+
+     Status        Closed
+
+
+Involved Parties
+              Complainant             Thomas Michael Wietbrock
+                                      Lowell, IN 46356
+
+              Respondent              Deangelo Contracting Svcs LLC
+              Business                Perrysburg, OH 43551
+
+              Respondent              John C Bailey
+                                      Perrysburg, OH 43551
+
+
+
+Overviews
+  09/03/2025 Investigation Summary
+             The report from PPDL shows the sample of Mr. Wietbrock's soybeans had injury consistent with the product DCS used in their
+             application. The sample submitted to PPDL was collected 50' from the centerline of the road or 36' from the road edge. DCS
+             stated their application should be 30' from the road edge. Based on the evidence, DCS's application drifted beyond their target
+             area an onto Mr. Wietbrock's soybeans. DCS's application violated the Method 240SL label by allowing it to come in contact with
+             non-target crops.
+                Submitted By:                     Aaron P. Kreider
+                Role:                             Investigator
+                Drift:                            Confirmed
+
+  09/04/2025 Disposition Summary
+             John C. Bailey was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow label
+             directions regarding applying a general use pesticide in a manner that allows it to drift from the target site in a sufficient quantity to
+             cause an adverse effect to a nontarget site. A civil penalty in the amount of $500.00 was assessed pursuant to I.C. 15-16-5-66(c)
+             (8). However, the civil penalty was reduced to $400.00. Consideration was given to the fact Deangelo Contracting Svcs LLC
+             cooperated during the investigation and there were no restricted use pesticides involved. Consideration was also given to the fact
+             there was an adverse effect.
+                Submitted By:                     George Saxton
+                Role:                             Compliance Officer
+
+
+Chronology of Events
+  07/30/2024 Intake Referral Filed
+                 Complainant stated a herbicide application made to the right-of-way along SR 2 injured and killed his soybeans.
+                Original Event:                   Intake Referral (Pesticide) #3551
+                Complainant:                      Thomas Michael Wietbrock
+                Respondent:                       Deangelo Contracting Svcs LLC
+                Submitted By:                     Joseph D. Becovitz
+                Assigned To:                      Aaron P. Kreider
+
+  07/31/2024 Case Created
+             Original Event:                      Case PS24-0270
+             Submitted By:                        Joseph D. Becovitz
+             Assigned To:                         Aaron P. Kreider
+
+  08/02/2024 Investigator Called Complainant
+          Communication
+              On August 2, 2024, I contacted Tom Wietbrock regarding his complaint. He stated a right-of-way application took place along
+              Highway 2 and killed some of his soybeans. Mr. Wietbrock stated he has been in contact with INDOT regarding his complaint.
+              He stated he has an email from INDOT identifying what was applied and when the application took place. Mr. Wietbrock
+              stated the application took place on May 21, 2024.
+          Original Event:                  Investigation Activity (Pesticide) #7839
+          Subject:                         Thomas Michael Wietbrock
+          Submitted By:                    Aaron P. Kreider
+
+08/02/2024 Investigator Received Fax/Email from Complainant
+          Communication
+              After our initial conversation, Mr. Wietbrock forwarded me his email communication from INDOT. The email shows DeAngelo
+              Contracting Services (DCS) made the application on May 21, 2024, which consisted of Method 240SL and Escort XP.
+                    Attachments
+                        File 180931; Email Snip (7.30.24).png
+                           https://ocm.oisc.purdue.edu/p/f/i/6Qf/1hHw/1qyD/L4f/JqoNfi0TZ2YKRPMTeTuXgVJWi5wl9UAPlAtqL8UDos0-
+
+          Original Event:                  Investigation Activity (Pesticide) #9154
+          Subject:                         Thomas Michael Wietbrock
+          Submitted By:                    Aaron P. Kreider
+
+08/06/2024 Investigator Met with Complainant
+          Interaction
+              On August 6, 2024, I met with Mr. Wietbrock at his injured field. I had him identify the areas he believes were affected by the
+              right-of-way application. The beans closest to the affected area appeared to have cupped/curled leaves.
+          Photographs
+              During my on-site investigation, I collected the following photographs. Figure 1 shows the right-of-way area (left) and Mr.
+              Wietbrock's field (right). Figure 2 shows a brown area of vegetation that Mr. Wietbrock stated shows the edge of where his
+              beans were planted. Figure 2 also shows a gap in where Mr. Wietbrock identified the field edge and where the beans begin.
+              Figures 3 and 4 show injury to the bean plants closest to the affected area.
+                     Figure 1 (File 180911)
+Figure 2 (File 180914)
+
+
+
+
+Figure 3 (File 180920)
+                        Figure 4 (File 180921)
+
+
+
+
+                       Attachments
+                           File 180912; DSC_0002.JPG
+                           File 180913; DSC_0003.JPG
+                           File 180915; DSC_0005.JPG
+                           File 180916; DSC_0006.JPG
+                           File 180917; DSC_0007.JPG
+                           File 180918; DSC_0008.JPG
+                           File 180919; DSC_0009.JPG
+                           File 180922; DSC_0012.JPG
+                           File 180923; DSC_0013.JPG
+                           File 180924; DSC_0014.JPG
+                           File 180925; DSC_0015.JPG
+                           File 180926; DSC_0016.JPG
+             Original Event:                 Investigation Activity (Pesticide) #9152
+             Subject:                        Thomas Michael Wietbrock
+             Submitted By:                   Aaron P. Kreider
+
+08/06/2024 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #3319
+           Client:                   Thomas Michael Wietbrock
+           Firm Representative:      Tom Wietbrock
+           Submitted By:             Aaron P. Kreider
+           Attachments:              File 180927; NOI (T. Wietbrock).pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6Qf/1hHw/1qyz/L4b/YSpnOy0WWZjT5u8fIcTrmAqC4KL5xe
+                                            E7CtEgG3Or9zY-
+
+
+08/06/2024 Residue Samples Collected
+           Original Event:         Residue Collection #307011 (24-4-0319 9)
+           Client:                 Thomas Michael Wietbrock
+           Submitted By:           Aaron P. Kreider
+           Sample:                 24-4-0319 9 | Soil; Grab; 4-6"; OFF-T, 39ft
+           Sample:                 24-4-0320 1 | Soil; Grab; 4-6"; OFF-T, 50ft
+           Sample:                 24-4-0321 7 | Veg; Grab; Soybeans; OFF-T, 50ft
+           Sample:                 24-4-0322 9 | Soil; Ctrl; 4-6"; OFF-T, 93ft
+
+08/06/2024 External Lab Sample Collected
+              During my on-site investigation, I collected a sample of Mr. Wietbrock's injured soybeans to submit for analysis by the Plant
+              and Pest Diagnostic Lab (PPDL) at Purdue.
+             Original Event:                  External Lab Sample Collection #340416 (X25-C63E83)
+             Client:                          Thomas Michael Wietbrock
+             Submitted By:                    Aaron P. Kreider
+             Lab:                             Purdue Plant and Pest Diagnostic Laboratory
+             Sample:                          X25-C63E83 | This sample contained Enlist soybean plants.
+             Attachments:                     File 180928; PS24-0270 PPDL Submission Form.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1hHw/1qyA/L4c/NEMhYEpT3ttsnNV1O2r6OK54LbDx58
+                                                     K_xZe2soM2Klg-
+
+
+08/06/2024 Sample Collection Diagram
+             Activity
+                 This diagram shows the locations where samples were collected. Distances in sample descriptions were measured from
+                 centerline of road. The road was 14' from center to edge.
+                        Sample Collection Diagram (File 180930)
+
+
+
+
+             Original Event:                  Investigation Activity (Pesticide) #9153
+             Submitted By:                    Aaron P. Kreider
+
+08/06/2024 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #920
+           Submitted By:             Aaron P. Kreider
+           Target Analyte:           Method 240SL
+           Target Analyte:           Escort XP
+           PPLS Labels:              000432-01549-20210224.pdf
+                                       https://www3.epa.gov/pesticides/chem_search/ppls/000432-01549-20210224.pdf
+
+                                              000432-01565-20221028.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/000432-01565-20221028.pdf
+
+
+08/07/2024 Received External Lab Report
+              On August 7, 2024, I received a report from PPDL. The report stated, "The affected soybeans show leaf deformation
+              symptoms that are suggestive of exposure to a growth regulator, including leaf strapping, white leaf tips, leaf cupping, and
+              stunting. This could be consistent with exposure to Method 240 SL. The grassy weeds at the field edge are dead or dying and
+              it was indicated that an application was made to the soybean field including Liberty (glufosinate) was made to the field itself.
+              This is likely causing the symptoms in the grass. No pathogens were observed that could be contributing to the soybean
+              deformation symptoms."
+             Original Event:                  External Lab Report #340417 (X25-C63E83)
+             Submitted By:                    Aaron P. Kreider
+             Sample:                          X25-C63E83
+             Attachments:
+                                               File 180929; PS24-0270 PPDL Report.pdf
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1hHw/1qyB/L4d/HkGdc4TbNgEVGp7ZOKAf80MDLX.ee
+                                                      VmEYLTVO3NeC5U-
+
+
+08/07/2024 Investigator Called Subject
+           Communication
+               On August 7, 2024, I spoke with Matt Kraushar the Roadside Maintenance Specialist for INDOT. Mr. Kraushar stated DCS is
+               supposed to make applications out to 30'. He stated he didn't know what the exact right-of-way distance is at that location
+               and that I should contact the Lake County Surveyor's Office.
+           Original Event:                     Investigation Activity (Pesticide) #9158
+           Submitted By:                       Aaron P. Kreider
+
+08/07/2024 Investigator Called Subject
+           Communication
+               On August 7, 2024, I contacted the Lake County Surveyor's Office. I was informed they did not have the right-of-way
+               distances and I should check GIS or contact INDOT.
+           Original Event:                     Investigation Activity (Pesticide) #9159
+           Submitted By:                       Aaron P. Kreider
+
+08/09/2024 Investigator Called Target
+           Communication
+               On August 9, 2024, I contacted Terry McCance of DCS. Mr. McCance confirmed Method 240SL and Escort XP were in the
+               tank mix. He stated DCS sprays 30' from the edge of the pavement or edge of grass and stone. Mr. McCance stated the
+               applicator was no longer with DCS.
+           Original Event:                     Investigation Activity (Pesticide) #9156
+           Subject:                            Deangelo Contracting Svcs LLC
+           Submitted By:                       Aaron P. Kreider
+
+08/09/2024 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #3320
+           Client:                   Deangelo Contracting Svcs LLC
+           Firm Representative:      Terry McCance
+           Submitted By:             Aaron P. Kreider
+           Attachments:              File 180936; NOI (T. McCance - DCS).pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6Qf/1hHw/1qyL/L4k/wCfQYhGwbzpN.pbDB7VVxT6WboVQ
+                                            cUU9fXQVcnaVb9E-
+
+
+08/28/2024 Investigator Received Fax/Email from Target
+           Investigation Inquiry
+               On August 28, 2024, I received a Pesticide Investigation Inquiry (PII) from Mr. McCance. Mr. McCance listed Escort VM as the
+               product used in the tank mix. The EPA registration number provided on the PII and information provided from INDOT shows
+               the product was Escort XP. The information below reflects the correction. The weather data provided shows winds would
+               have been blowing towards Mr. Wietbrock's bean field.
+                     Attachments
+                         File 180932; PS24-0270 PII (DCS).pdf
+                            https://ocm.oisc.purdue.edu/p/f/i/6Qf/1hHw/1qyF/L4g/.zsgaeK4YPLawYoonhi40PWDOIr1SJILS3DbhNb1w6Q-
+
+                Inquiry Overview
+                     Certified Applicator   Joshua Stafford (F279396)
+                     Supervisor             Terry McCance (F241455)
+                     Registered Technician John Bailey (RT284969)
+                     Company                DeAngelo Contracting Services (276657)
+                     Application Type       Commercial
+                     Target Field           Right-of-Way
+
+                Tank Mix
+                     Product                                EPA      Rate
+                     Method 240SL                           432-1565 6.4 oz
+                     Escort XP                              432-1549 .32 oz
+                     Elite Platinum (Surfactant)                     6.4 oz/25 gal
+                     Elite Secure Ultra (Drift Retardant)            1 oz/25 gal
+                 Application Date
+                      Date        Start    End
+                      05/21/2024 6:00 AM 8:00 PM
+
+                 Air Conditions
+                      Time Temp Direction Speed
+                      Start 81°F NW          3mph
+                      End 85°F NE            13mph
+            Original Event:                 Investigation Activity (Pesticide) #9155
+            Subject:                        Deangelo Contracting Svcs LLC
+            Submitted By:                   Aaron P. Kreider
+            PPLS Labels:                    000432-01549-20210224.pdf
+                                               https://www3.epa.gov/pesticides/chem_search/ppls/000432-01549-20210224.pdf
+
+                                            000432-01565-20221028.pdf
+                                              https://www3.epa.gov/pesticides/chem_search/ppls/000432-01565-20221028.pdf
+
+
+01/06/2025 Received Residue Lab Report Current
+            Investigatory Summary
+                This report shows the samples collected were analyzed for the ingredients that Mr. Wietbrock had applied to his field. The
+                samples were not analyzed for the products used by DCS.
+            First Page of Lab Report
+
+
+
+
+            Original Event:                 Residue Lab Report #317391 (307011-R2973)
+            Submitted By:                   SYSTEM
+            Lab Report:                     Lab Report 307011-R2973.pdf
+
+08/27/2025 Wind Data Researched
+              This weather data shows conditions during DCS's application times reported on the PII. This data shows winds would have
+              been blowing away from Mr. Wietbrock's field during DCS's application.
+          Lansing Municipal Airport (KIGQ)
+              Lansing, Illinois (19.66 miles NNW of site)
+              Time         Temp (°F) Direction Speed (mph) Gust (mph)
+              5:55 AM 64           CALM      0               0
+              6:15 AM 67           CALM      0               0
+              6:35 AM 69           SE        3               0
+              6:55 AM 72           SSE       6               0
+              7:15 AM 74           S         7               0
+              7:55 AM 76           S         8               0
+              8:15 AM 78           SSW       9               0
+              8:35 AM 79           S         11              16
+              8:55 AM 79           S         10              0
+              9:15 AM 81           S         13              0
+              9:35 AM 81           SSW       14              22
+              9:55 AM 81           S         17              22
+              10:15 AM 82          S         16              0
+              10:35 AM 81          SSW       15              0
+              10:55 AM 83          SSW       20              23
+              11:15 AM 83          S         17              23
+              11:35 AM 84          SSW       17              25
+              11:55 AM 85          S         20              23
+              12:15 PM 85          S         15              26
+              12:35 PM 86          SSW       13              23
+              12:55 PM 85          S         18              24
+              1:15 PM 85           SSW       20              26
+              1:35 PM 86           SSW       18              26
+              1:55 PM 87           S         20              25
+              2:15 PM 87           S         16              28
+              2:35 PM 86           S         18              25
+              2:55 PM 86           SSW       18              24
+              3:15 PM 87           S         20              25
+              3:35 PM 87           S         21              30
+              3:55 PM 87           S         21              29
+              4:15 PM 86           S         20              29
+              4:35 PM 86           S         18              26
+              4:55 PM 85           S         21              28
+              5:15 PM 85           S         17              30
+              5:35 PM 85           S         15              25
+              5:55 PM 84           S         23              30
+              6:15 PM 83           S         17              25
+              6:35 PM 83           S         20              29
+              6:55 PM 82           S         20              28
+              7:15 PM 81           S         18              31
+              7:35 PM 81           S         21              29
+              7:55 PM 81           S         20              29
+              8:15 PM 81           S         20              30
+
+          Attachments
+               File 180969; NOAA Data 5.21.24 (KIGQ).pdf
+                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1hHw/1qzk/L4R/kg1MERleQX35awPagEFqrMxZ.Tu44H0AD213RxXUGiY-
+
+          Original Event:                 Wind Data #290
+          Submitted By:                   Aaron P. Kreider
+          Date of Weather:                05/21/2024
+
+08/27/2025 Investigator Reviewed Label
+          Label Use
+              The Method 240SL label states, "Do not apply or otherwise permit this product or sprays containing this product to come into
+              contact with any non-target crop or desirable vegetation."
+                       Attachments
+                           File 180987; Escort XP Label.pdf
+                              https://ocm.oisc.purdue.edu/p/f/i/6Qf/1hHw/1qzz/L59/xeMKGcENE5nDosBUtfS1zaBm3hRPfi24467PlB9eno8-
+
+                              File 180988; Method 240SL Label.pdf
+                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1hHw/1qzz/L5a/Qa.h79CSaAYpg_33irTWuiGutcT5Saxrxw_lvaLjDNg-
+
+            Original Event:                    Investigation Activity (Pesticide) #9160
+            Submitted By:                      Aaron P. Kreider
+            PPLS Labels:                       000432-01549-20210224.pdf
+                                                  https://www3.epa.gov/pesticides/chem_search/ppls/000432-01549-20210224.pdf
+
+                                               000432-01565-20221028.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/000432-01565-20221028.pdf
+
+
+09/04/2025 Proposed Judgement; Civil Penalty Assessed
+            Civil Penalty
+                 John C. Bailey was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow
+                 label directions regarding applying a general use pesticide in a manner that allows it to drift from the target site in a sufficient
+                 quantity to cause an adverse effect to a nontarget site. A civil penalty in the amount of $500.00 was assessed pursuant to I.C.
+                 15-16-5-66(c)(8). However, the civil penalty was reduced to $400.00. Consideration was given to the fact Deangelo
+                 Contracting Svcs LLC cooperated during the investigation and there were no restricted use pesticides involved.
+                 Consideration was also given to the fact there was an adverse effect.
+            Original Event:                    Judgement #2015
+            Primary:                           John C Bailey
+            Business:                          Deangelo Contracting Svcs LLC
+            Submitted By:                      George Saxton
+            Legal Citation:                    IC 15-16-5-65(2)
+            Penalty Amount:                    400
+
+11/25/2025 Notice of Proposed Enforcement Mailed to Target
+              A copy of the proposed determination letter was also sent via regular mail to John C. Bailey at: 2240 W. Hayes Avenue,
+              Fremont OH 43420.
+
+                 Deangelo Contracting Services / Attn: Terry McCance also received a copy of the letter via regular mail and email at the
+                 following addresses:
+                 12425 Williams Road, Perrysburg OH 43551 / tmccance@deangelocs.com (Terry McCance replied via email)
+            Original Event:                    Outgoing Mail #4819
+            To:                                John C Bailey
+            Submitted By:                      Joni D. Herman
+            USPS:                              7019 2280 0000 6272 6707
+            Enclosed:                          Notice of Proposed Enforcement
+            Attachments:                       File 186033; OISC Case # PS24-0270 Email Reply from Terry McCance 12.4.25.pdf
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1hHw/1snR/Mox/15zCrMNpppBjvstHI5EBcerc1pWCK7
+                                                      BGIbAotM43pHk-
+
+                                               File 186032; OISC Case # PS24-0270 Proposed Enf to John C. Bailey.pdf
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1hHw/1snR/Mow/Rp_nA15MX7IprzbsuJ.nP1Q9Leao0G
+                                                      9cTkeSNUF6DJ0-
+
+                                               File 186031; PS24-0270 Proposed CIT-CP Mitigated - John C. Bailey 11-25-2025.docx
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1hHw/1snR/Mov/SZ8mTmtq0C9gFuQRK4tV0qwQb8tF
+                                                      VJPrzwrL.HZI_bM-
+
+
+12/01/2025 Received Mail Confirmation for Target
+           Original Event:          Compliance Receipt #3083
+           Subject:                 John C Bailey
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7019 2280 0000 6272 6707
+           Received:                12/01/2025
+           Attachments:             File 186201; CM 7019 2280 0000 6272 6707 - John C. Bailey - PS24-0270 - Recieved 12-1-
+                                         2025.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1hHw/1sr9/Mrf/qTchWk8F2TYRGDE4tpu1qL3GD3dbG2
+                                           xPQaDtklVSMdE-
+
+
+12/10/2025 Judgement; Civil Penalty Assessed
+            Civil Penalty
+                 John C. Bailey was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow
+                 label directions regarding applying a general use pesticide in a manner that allows it to drift from the target site in a sufficient
+                 quantity to cause an adverse effect to a nontarget site. A civil penalty in the amount of $500.00 was assessed pursuant to I.C.
+                 15-16-5-66(c)(8). However, the civil penalty was reduced to $400.00. Consideration was given to the fact Deangelo
+                 Contracting Svcs LLC cooperated during the investigation and there were no restricted use pesticides involved.
+                 Consideration was also given to the fact there was an adverse effect.
+            Original Event:                    Judgement #2122
+            Primary:                           John C Bailey
+            Business:                          Deangelo Contracting Svcs LLC
+            Submitted By:                      James M. Trimble
+            Legal Citation:                    IC 15-16-5-65(2)
+            Penalty Amount:                    400
+
+01/21/2026 Notice of Enforcement Mailed to Target
+              A copy of the final enforcement was also emailed to Terry McCance with Deangelo Contracting Services, Inc.
+            Original Event:                    Outgoing Mail #4914
+            To:                                John C Bailey
+            Submitted By:                      Joni D. Herman
+            USPS:                              7022 3330 0001 1980 3301
+            Enclosed:                          Notice of Enforcement
+            Attachments:                       File 187253; PS24-0270 Email Copy to Terry McCance-DeAngelo Contracting.pdf
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1hHw/1sPJ/MId/dTQ50PBbOknFsNhEaquMLuLrXGnbQ
+                                                      ZW84YsruwJKSYU-
+
+                                               File 187252; PS24-0270 Final CIT-CP Mitigated - John C. Bailey 1-21-2026.docx
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1hHw/1sPJ/MIc/yB5XEBGU3VBnXA8sEjKjqwgE11Hvl6j
+                                                      H6FIEl.H2BNk-
+
+
+01/30/2026 Received Mail Confirmation for Target
+           Original Event:          Compliance Receipt #3200
+           Subject:                 John C Bailey
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7022 3330 0001 1980 3301
+           Received:                01/30/2026
+           Attachments:             File 189618; CM 7022 3330 0001 1980 3301 - John Bailey - PS24-0270 - Received 1-30-
+                                         2026.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1hHw/1tGC/Nkm/dFSMZdpm8ye4U64IuPTk7xT4fEPew
+                                           .sU44oBxrDBt7U-
+
+
+02/06/2026 Received Penalty Payment for Target
+           Original Event:         Compliance Receipt #3159
+           Subject:                John C Bailey
+           Submitted By:           Jacob A. Hatfield
+           Payment Expected:       $400.00
+           Payment Received:       $400.00
+           Attachments:            File 189437; PS24-0270 John C. Bailey - CP Recd 2-6-26.pdf
+                                      https://ocm.oisc.purdue.edu/p/f/i/6Qf/1hHw/1tD9/Nhr/XJPjdhnaBKzPIG7TPvP7luq5cuCVMw
+                                          R67gN3rSZNMG4-
+
+
+03/12/2026 Notice of Case Closure Mailed to Complainant
+              A case-closed notification was also sent via email to tboots2@att.net.
+            Original Event:                    Outgoing Mail #5000
+            To:                                Thomas Michael Wietbrock
+            Submitted By:                      Jacob A. Hatfield
+            Enclosed:                          Notice of Case Closure
+            Attachments:                       File 189762; PS24-0270 - Thomas M. Wietbrock - Case Closed Letter 3-12-2026.docx
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1hHw/1tJj/NmG/CbyZlhC8aWe3Bl1gHU.NY577QSaTzo
+                                                      ARFGB7VMWeaOk-
+
+
+03/12/2026 Notice of Case Closure Mailed to Business
+              A case-closed notification was also sent via email to tmccance@deangelocs.com.
+            Original Event:                    Outgoing Mail #5001
+            To:                                Deangelo Contracting Svcs LLC
+            Submitted By:                      Jacob A. Hatfield
+            Enclosed:                          Notice of Case Closure
+            Attachments:
+                                                 File 189763; PS24-0270 - Deangelo Contracting Svcs LLC - Case Closed Letter 3-12-2026.docx
+                                                    https://ocm.oisc.purdue.edu/p/f/i/6Qf/1hHw/1tJk/NmH/kYz2dN5br55bCHAFA.pR41RpSI9RA_
+                                                        PdBB9vZLWiSxM-
+
+
+  03/12/2026 Notice of Case Closure Mailed to Applicator
+             Original Event:          Outgoing Mail #5002
+             To:                      John C Bailey
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 189764; PS24-0270 - John C. Bailey - Case Closed Letter 3-12-2026.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6Qf/1hHw/1tJl/NmI/JtxrSI6rDn.JvX4.V37Q3EsidrLxWsAr_RS
+                                             SqA307rM-
+
+
+  03/12/2026 Compliance Activity
+               Per request of the investigator a copy of the case summary was sent via email to:
+
+                  Matt Kraushar
+                  INDOT Roadside Maintenance Specialist
+                  mkraushar@indot.in.gov
+              Original Event:                    Compliance Activity #2719
+              Submitted By:                      Jacob A. Hatfield
+              Attachments:                       File 189765; PS24-0270 - Notice of Case Closure Email to INDOT - 3-12-2026.pdf
+                                                    https://ocm.oisc.purdue.edu/p/f/i/6Qf/1hHw/1tJm/NmJ/cmmtUrLXifRiJLyB4qR1XNW3Ac2gW
+                                                        Kox0NAbJrCtZt4-
+
+
+
+Chain of Custody
+  08/06/2024 Sample 24-4-0319 9
+             Original Event:                     Chain of Custody #14014 (24-4-0319 9)
+             08/06/2024 09:30:                   Sample Collected by Aaron P. Kreider (Intact)
+             08/06/2024 15:21:                   Sample Delivered to Vicki L. Vauters (Intact)
+             08/06/2024 15:21:                   Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  08/06/2024 Sample 24-4-0320 1
+             Original Event:                     Chain of Custody #14015 (24-4-0320 1)
+             08/06/2024 09:30:                   Sample Collected by Aaron P. Kreider (Intact)
+             08/06/2024 15:21:                   Sample Delivered to Vicki L. Vauters (Intact)
+             08/06/2024 15:21:                   Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  08/06/2024 Sample 24-4-0321 7
+             Original Event:                     Chain of Custody #14016 (24-4-0321 7)
+             08/06/2024 09:30:                   Sample Collected by Aaron P. Kreider (Intact)
+             08/06/2024 15:21:                   Sample Delivered to Vicki L. Vauters (Intact)
+             08/06/2024 15:21:                   Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  08/06/2024 Sample 24-4-0322 9
+             Original Event:                     Chain of Custody #14017 (24-4-0322 9)
+             08/06/2024 09:30:                   Sample Collected by Aaron P. Kreider (Intact)
+             08/06/2024 15:21:                   Sample Delivered to Vicki L. Vauters (Intact)
+             08/06/2024 15:21:                   Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 10/29/2026)
+No holds found
+
+
+                    This record was generated on October 29, 2026, 01:09 PM EDT. Information displayed may contain errors or omissions.
+                                    Official records may only be obtained directly from the Office of Indiana State Chemist.
+

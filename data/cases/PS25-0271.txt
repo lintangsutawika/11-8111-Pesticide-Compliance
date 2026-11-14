@@ -1,0 +1,380 @@
+                     This record was generated on October 29, 2026, 11:39 AM EDT. Information displayed may contain errors or omissions.
+                                     Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS25-0271
+    Agency         Office of Indiana State Chemist
+
+  Department       Pesticide
+
+   Originated      08/14/2025
+
+  Assigned To      Adam Brockman
+
+     Status        Closed
+
+
+Involved Parties
+              Complainant             Tess White
+                                      Sunman, IN 47041
+
+              Respondent              Joseph Anthony Rennekamp
+                                      Sunman, IN 47041
+
+
+
+Overviews
+  06/02/2026 Investigation Summary
+             Based on the evidence collected in this case, OISC is unable to determine the cause of the injury to the affected vegetation on
+             Mrs. White's property. The PPDL report indicated that minor herbicide injury was possibly present, but most plants appeared to be
+             normal for that time of year. The OISC residue lab detected small amounts of 2,4-D, below environmental baselines. A review of
+             Mr. Rennekamp's application found that it was made while wind was not blowing toward the White's property at the time of
+             application.
+                Submitted By:                     Garret A. Creason
+                Role:                             Investigator
+
+  06/08/2026 Disposition Summary
+             No violation of the Indiana Pesticide Use and Application Law was documented at this time.
+                Submitted By:                     Aaron P. Kreider
+                Role:                             Compliance Officer
+
+
+Chronology of Events
+  08/14/2025 Intake Referral Filed
+                 On August 14, 2025 Tess White contacted OISC to state that she believes the produce and vegetation on her property has
+                 been injured by 2,4-d.
+                Original Event:                   Intake Referral (Pesticide) #3881
+                Complainant:                      Tess White
+                Respondent:                       Joseph Anthony Rennekamp
+                Submitted By:                     Garret A. Creason
+
+  08/14/2025 Case Created
+             Original Event:                      Case PS25-0271
+             Submitted By:                        Garret A. Creason
+             Assigned To:                         Adam Brockman
+
+  08/18/2025 Investigator Met with Complainant
+                Photographs
+                    Photos taken from the complainant's property.
+          Attachments
+
+
+
+
+                  File 180529        File 180530          File 180531      File 180532   File 180533   File 180534
+
+
+
+
+                  File 180535        File 180536          File 180537      File 180538   File 180539   File 180540
+
+
+
+
+                  File 180541        File 180542          File 180543      File 180544   File 180545   File 180546
+
+
+
+
+                  File 180547        File 180548          File 180549      File 180550   File 180551   File 180552
+
+
+
+
+                  File 180553        File 180554          File 180555      File 180556   File 180557   File 180558
+
+
+
+
+                  File 180559        File 180560          File 180561      File 180562   File 180563   File 180566
+
+
+
+
+                  File 180567        File 180568          File 180570      File 180571   File 180572   File 180573
+
+
+
+
+                  File 180574        File 180575          File 180576      File 180577
+
+Original Event:                 Investigation Activity (Pesticide) #9118
+Subject:                        Tess White
+Submitted By:                   Adam Brockman
+08/18/2025 Residue Samples Collected
+           Original Event:         Residue Collection #338736 (25-4-0113 9)
+           Client:                 Tess White
+           Submitted By:           Adam Brockman
+           Sample:                 25-4-0113 9 | Soil; Comp; 2-4"; Target
+           Sample:                 25-4-0114 1 | Veg; Comp; Target
+           Sample:                 25-4-0115 6 | Soil; Comp; 2-4"; OFF-T, Grad1, S
+           Sample:                 25-4-0116 0 | Veg; Comp; OFF-T, Grad1, S
+           Sample:                 25-4-0117 3 | Veg; Comp; OFF-T, Grad2, S
+           Sample:                 25-4-0118 7 | Veg; Comp; OFF-T, Grad3, S
+           Sample:                 25-4-0119 4 | Veg; Ctrl; OFF-T, S
+
+08/18/2025 External Lab Sample Collected
+           Original Event:          External Lab Sample Collection #338745 (X25-441CD1)
+           Client:                  Tess White
+           Submitted By:            Adam Brockman
+           Lab:                     Purdue Plant and Pest Diagnostic Laboratory
+           Sample:                  X25-441CD1 | Various species of plants selected.
+           Attachments:             File 181689; PPDL 271.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1q2I/1q7D/Lgt/T3h4pujKmgUwMng4YVVmOmOHAmhL
+                                           El3TXyWz5HmZr84-
+
+
+08/18/2025 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #3350
+           Client:                   Tess White
+           Firm Representative:      Tess White
+           Submitted By:             Adam Brockman
+           Attachments:              File 181682; 271 white.pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6Qf/1q2I/1qIG/Lgm/owk.HX7kNVuZsCwo6pJvcCRuO2Kyz9
+                                            w0.Bo4uCgm9oU-
+
+
+08/19/2025 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #1049
+           Submitted By:             Adam Brockman
+           Target Analyte:           Dual Magnum Herbicide
+           Target Analyte:           ROUNDUP POWERMAX 3 HERBICIDE
+           Target Analyte:           2,4-D
+           PPLS Labels:              000100-00816-20240522.pdf
+                                       https://www3.epa.gov/pesticides/chem_search/ppls/000100-00816-20240522.pdf
+
+                                           000524-00659-20241213.pdf
+                                             https://www3.epa.gov/pesticides/chem_search/ppls/000524-00659-20241213.pdf
+
+                                           062719-00695-20240125.pdf
+                                             https://www3.epa.gov/pesticides/chem_search/ppls/062719-00695-20240125.pdf
+
+           Attachments:                    File 184046; PII sent_filled_in East Side Application3.pdf
+                                              https://ocm.oisc.purdue.edu/p/f/i/6Qf/1q2I/1q7C/LSu/IMXrp9jm.SZDeeUmwwDy7PFRAjOxvg
+                                                  2roABOlkOejPA-
+
+                                           File 184047; PII sent_filled_in West Side Application3.pdf
+                                              https://ocm.oisc.purdue.edu/p/f/i/6Qf/1q2I/1q7C/LSv/SeouPTP9FvuA7JF_DFFTXenYckJvOLu
+                                                  5VV9qb6k1nek-
+
+
+08/22/2025 Received External Lab Report
+              PPDL Report stated:
+
+               __"Some possible synthetic auxin herbicide injury was noted on the willow and catalpa (?) in the sample. Fungal
+               leaf spots were present but the material was too dried out to identify them. The photos show very little
+               herbicide injury. Most of the plants appear normal for this time of year, with typical insect damage, leaf spots
+               and nutrient and drought stress"__
+           Original Event:                 External Lab Report #341045 (X25-441CD1)
+           Submitted By:                   Adam Brockman
+           Sample:                         X25-441CD1
+           Attachments:                    File 181688; FinalReport_Adam Brockman.pdf
+                                              https://ocm.oisc.purdue.edu/p/f/i/6Qf/1q2I/1qIJ/Lgs/hgL6ty_H9.Hg8HAZ4FP4qRX.u5COUWb
+                                                  Rpd0lmgOzX8o-
+10/03/2025 Investigator Received Fax/Email from Applicator
+          Investigation Inquiry
+              PII submitted by Mr. Rennekamp for the application that took place on July 10, 2025.
+                    Attachments
+                        File 195073; Sunman PII.pdf
+                           https://ocm.oisc.purdue.edu/p/f/i/6Qf/1q2I/1vpX/OKl/fOJQQDAZO91D2WedlwdcKP02STeJV0gKbydM4p0XL08-
+
+               Inquiry Overview
+                    Certified Applicator Joseph Anthony Rennekamp
+                    Application Type   Farmer
+                    Target Field       USDA Farm 6882 Track 14245 Field 8 East Side
+
+               Tank Mix
+                    Product                     EPA       Rate
+                    Metal EC                    100-816   1 qt
+                    Round Up PowerMax 3 524-659           1 qt
+                    Enlist One                  62719-695 1 qt
+
+               Application Date
+                    Date           Start End
+                    07/10/2025 6pm 8pm
+
+               Air Conditions
+                    Time Direction Speed
+                    Start W            9mph
+                    End W              6mph
+          Original Event:                      Investigation Activity (Pesticide) #9868
+          Subject:                             Joseph Anthony Rennekamp
+          Submitted By:                        Garret A. Creason
+          PPLS Labels:                         000100-00816-20240522.pdf
+                                                  https://www3.epa.gov/pesticides/chem_search/ppls/000100-00816-20240522.pdf
+
+                                               000524-00659-20241213.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/000524-00659-20241213.pdf
+
+                                               062719-00695-20240125.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/062719-00695-20240125.pdf
+
+
+02/04/2026 Received Residue Lab Report Current
+          Investigatory Summary
+              The OISC residue Lab analyzed the samples for 2,4-D and Metolachlor. Both analytes were detected on the target field. Very
+              low levels of 2,4-D were detected on the off-target samples. The amounts detected were at or below environmental baselines.
+              No quantifiable level of Metolachlor was detected in the off-target samples.
+           First Page of Lab Report
+
+
+
+
+           Original Event:                  Residue Lab Report #349736 (338736-R3623)
+           Submitted By:                    SYSTEM
+           Lab Report:                      Lab Report 338736-R3623.pdf
+
+05/26/2026 Investigation Activity
+           Photographs
+               Aerial map of complainant and target properties.
+                     Attachments
+
+
+
+
+                              File 196200
+
+           Original Event:                  Investigation Activity (Pesticide) #9903
+           Submitted By:                    Garret A. Creason
+
+05/26/2026 Investigation Activity
+           Dual Magnum
+               No label use violations found.
+                     Attachments
+                         File 196201; Dual Magnum.pdf
+                            https://ocm.oisc.purdue.edu/p/f/i/6Qf/1q2I/1vLS/P2x/Jls997NiosfevdXaa_t6MXnTm7fPHd_A21sCYHBHTVg-
+
+           Enlist One
+               no label use violations found.
+                     Attachments
+                         File 196202; Enlist one.pdf
+                            https://ocm.oisc.purdue.edu/p/f/i/6Qf/1q2I/1vLS/P2y/k1GuPjqt4JnsdwZ6EOCmNS7ej8NwsXjeh9WNJ69aFuw-
+            Original Event:                    Investigation Activity (Pesticide) #9904
+            Subject:                           Joseph Anthony Rennekamp
+            Submitted By:                      Garret A. Creason
+            PPLS Labels:                       000100-00816-20240522.pdf
+                                                  https://www3.epa.gov/pesticides/chem_search/ppls/000100-00816-20240522.pdf
+
+                                               062719-00695-20240125.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/062719-00695-20240125.pdf
+
+
+06/02/2026 Wind Data Researched
+              Weather data from the Batesville Airport on July 10, 2025 indicate that winds were out of the West and WestSouthWest at the
+              time of the applicaiton. This is consistent with the information submitted by Mr. Rennekamp.
+            Batesville Airport
+                 Batesville, Indiana (11.5 miles NNE of site)
+                 Time     Direction Speed (mph)
+                 5:45pm W            9
+                 6:45pm WSW          8
+                 7:45pm W            6
+
+            Attachments
+                 File 196697; Batesville Weather July 10, 2025.png
+                    https://ocm.oisc.purdue.edu/p/f/i/6Qf/1q2I/1vVo/Pax/wnOVM2taxbB_ARi4w6thmwvtL3rxddm1sAlFJuLFWSo-
+
+            Original Event:                    Wind Data #329
+            Submitted By:                      Garret A. Creason
+            Date of Weather:                   07/10/2025
+
+06/08/2026 Case Closed; No Violation
+              No violation of the Indiana Pesticide Use and Application Law was documented at this time.
+            Original Event:                    Compliance Activity #2826
+            Submitted By:                      Aaron P. Kreider
+
+06/08/2026 Notice of Case Closure Mailed to Complainant
+           Original Event:          Outgoing Mail #5419
+           To:                      Tess White
+           Submitted By:            Jacob A. Hatfield
+           Enclosed:                Notice of Case Closure
+           Attachments:             File 197320; PS25-0271 - Tess White - Case Closed Letter 6-8-2026.docx
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1q2I/1w3K/PkA/eA3ASFaH7aS4WezCkgnVmmSSR6Pe
+                                           ZpBUnoFM_OV6DW8-
+
+
+06/08/2026 Notice of Case Closure Mailed to Applicator
+              A case-closed notification was also sent via email to Mr. Rennekamp.
+            Original Event:                    Outgoing Mail #5420
+            To:                                Joseph Anthony Rennekamp
+            Submitted By:                      Jacob A. Hatfield
+            Enclosed:                          Notice of Case Closure
+            Attachments:                       File 197321; PS25-0271 - Joseph A. Rennekamp - Case Closed Letter 6-8-2026.docx
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1q2I/1w3L/PkB/DKKnxyIQ47WwVSOrA_XfbFNZ.UaW1.
+                                                      p6wX.MoMxgbrE-
+
+
+06/23/2026 Mail Service Returned for Complainant
+              On June 23, 2026, the case closure letter was returned to OISC. Upon review, it was discovered that Mrs. White's address
+              was entered incorrectly. The letter will be resent to the corrected address.
+            Original Event:                    Compliance Receipt #3360
+            Subject:                           Tess White
+            Submitted By:                      Jacob A. Hatfield
+            Returned:                          06/23/2026
+            Attachments:                       File 198943; PS25-0271 - Tess White - Case Closed Letter Returned 6-23-2026.pdf
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1q2I/1wFa/PKL/I9clWWuW5HNFT6IJ9G2l2AINsWwJsk
+                                                      UNAM0SI_3cts8-
+
+
+06/24/2026 Notice of Case Closure Mailed to Complainant; Second Attempt
+              The case closed letter was resent to Mrs. White's corrected address.
+             Original Event:                    Outgoing Mail #5490
+             To:                                Tess White
+             Submitted By:                      Jacob A. Hatfield
+             Enclosed:                          Notice of Case Closure
+             Attachments:                       File 198944; PS25-0271 - Tess White - Case Closed Letter 6-8-2026.docx
+                                                   https://ocm.oisc.purdue.edu/p/f/i/6Qf/1q2I/1wFb/PKM/FHf7tuaYm4vyxF_OGelKkPSLQaB3XTr
+                                                       1CfFVim758Dw-
+
+
+
+Chain of Custody
+  08/19/2025 Sample 25-4-0113 9
+             Original Event:                    Chain of Custody #19275 (25-4-0113 9)
+             08/18/2025 12:00:                  Sample Collected by Adam Brockman (Intact)
+             08/20/2025 15:46:                  Sample Delivered to Kylo (Intact)
+             08/22/2025 11:09:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  08/19/2025 Sample 25-4-0114 1
+             Original Event:                    Chain of Custody #19276 (25-4-0114 1)
+             08/18/2025 12:00:                  Sample Collected by Adam Brockman (Intact)
+             08/20/2025 15:46:                  Sample Delivered to Kylo (Intact)
+             08/22/2025 11:09:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  08/19/2025 Sample 25-4-0115 6
+             Original Event:                    Chain of Custody #19277 (25-4-0115 6)
+             08/18/2025 12:00:                  Sample Collected by Adam Brockman (Intact)
+             08/20/2025 15:46:                  Sample Delivered to Kylo (Intact)
+             08/22/2025 11:09:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  08/19/2025 Sample 25-4-0116 0
+             Original Event:                    Chain of Custody #19278 (25-4-0116 0)
+             08/18/2025 12:00:                  Sample Collected by Adam Brockman (Intact)
+             08/20/2025 15:46:                  Sample Delivered to Kylo (Intact)
+             08/22/2025 11:09:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  08/19/2025 Sample 25-4-0117 3
+             Original Event:                    Chain of Custody #19279 (25-4-0117 3)
+             08/18/2025 12:00:                  Sample Collected by Adam Brockman (Intact)
+             08/20/2025 15:46:                  Sample Delivered to Kylo (Intact)
+             08/22/2025 11:09:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  08/19/2025 Sample 25-4-0118 7
+             Original Event:                    Chain of Custody #19280 (25-4-0118 7)
+             08/18/2025 12:00:                  Sample Collected by Adam Brockman (Intact)
+             08/20/2025 15:46:                  Sample Delivered to Kylo (Intact)
+             08/22/2025 11:09:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  08/19/2025 Sample 25-4-0119 4
+             Original Event:                    Chain of Custody #19281 (25-4-0119 4)
+             08/18/2025 12:00:                  Sample Collected by Adam Brockman (Intact)
+             08/20/2025 15:46:                  Sample Delivered to Kylo (Intact)
+             08/22/2025 11:09:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 10/29/2026)
+No holds found
+
+
+                   This record was generated on October 29, 2026, 11:39 AM EDT. Information displayed may contain errors or omissions.
+                                   Official records may only be obtained directly from the Office of Indiana State Chemist.
+

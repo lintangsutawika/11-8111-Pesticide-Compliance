@@ -1,0 +1,336 @@
+                     This record was generated on October 29, 2026, 01:07 PM EDT. Information displayed may contain errors or omissions.
+                                     Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS25-0275
+    Agency         Office of Indiana State Chemist
+
+  Department       Pesticide
+
+   Originated      08/18/2025
+
+  Assigned To      Elizabeth C. Carter
+
+     Status        Closed
+
+
+Involved Parties
+              Complainant                Anonymous
+              Respondent                 Nutrien Ag Solutions Inc
+                                         Sheldon, IL 60966
+
+
+
+Overviews
+  09/04/2025 Investigation Summary
+             An anonymous complainant contacted the OISC to state that Nutrien in Sheldon, Illinois had been spraying dicamba on corn in
+             Indiana and not using a volatility reduction agent (VRA). On August 15, 2025, I conducted my onsite investigation. I collected
+             records regarding the complaint and routine restricted use pesticide (RUP) sales and application records.
+                Upon reviewing the records, it was determined that VRA's were not being used when applying dicamba. Additionally, it was
+                discovered that Nutrien had six unlicensed applicators working in Indiana making 100+ RUP applications. These unlicensed
+                Indiana applicators did have current Illinois pesticide licenses. Nutrien has been trying to correct the issue by applying for
+                reciprocal licenses.
+                Submitted By:                      Elizabeth C. Carter
+                Role:                              Investigator
+
+  09/10/2025 Disposition Summary
+             Nutrien Ag Solutions Inc was cited for five (5) counts (although there were more than 100 counts, enforcement is limited to only
+             five counts according to Senate Enrollment Act 216) of violation of section 65(10) of the Indiana Pesticide Use and Application
+             Law for unknowingly using or supervising the use of a pesticide product that is required to be used under this chapter by a person
+             who is certified, licensed, or permitted without having a person who is certified, licensed, or permitted under this chapter
+             conducting the use. A civil penalty in the amount of $2,500.00 (5 counts x $500.00 per count) as prescribed by I.C. 15-16-5-66(c)
+             (3) was assessed. However, the penalty was reduced to $1,500.00. Consideration was given to the fact Nutrien Ag Solutions Inc.
+             cooperated during the investigation and corrective action was taken.
+                Nutrien Ag Solutions Inc was cited for three (3) counts of violation of section 59(6) of the Indiana Pesticide Registration Law for
+                neglecting, or after notice, refused to comply with this chapter, the rules adopted under this chapter, or a lawful order of the state
+                chemist or board for failure to add a volatility reduction agent (VRA) to the tank mix. A civil penalty in the amount of $3,000.00 (3
+                counts x $1,000.00 per count) as prescribed by I.C. 15-16-4-69(e)(6) was assessed.
+                Submitted By:                      George Saxton
+                Role:                              Compliance Officer
+
+
+Chronology of Events
+  07/08/2025 Intake Referral Filed
+                 On July 8, 2025 an anonymous complainant contacted OISC to state that Nutrien Ag in Sheldon, IL has been spraying
+                 dicamba on corn in Indiana and affecting soybeans nearby. The complainant also stated that they believe Nutrien was not
+                 using a Volatility Reduction Agent. No field or incident locations were provided. OISC will conduct an inspection at the Nurtien
+                 facility.
+                Original Event:                    Intake Referral (Pesticide) #3885
+                Complainant:                       Anonymous
+                Respondent:                        Nutrien Ag Solutions Inc
+                Submitted By:                      Garret A. Creason
+                Assigned To:                       Elizabeth C. Carter
+
+  08/15/2025 Investigator Met with Business
+           Interaction
+               On August 15, 2025, I went to the Nutrien in Sheldon, Illinois. I spoke with the manager, Mr. Tim Talbert. I issued Mr. Talbert a
+               Notice of Inspection and explained the complaint to him. I asked Mr. Talbert for three Indiana dicamba application records. He
+               then produced the following records. The three records all had dicamba in the tank mix and no volatility reducing agents
+               (VRA).
+
+               We then spent some timing talking about Indiana regulations. I provided Mr. Talbert an informational sheet on Dicamba FAQS,
+               Restricted Use Pesticide (RUP) record keeping, and the Endangered Species Act (ESA).
+
+               I also collected Indiana RUP sales and application records.
+                     Attachments
+
+
+
+
+                              File 180852         File 180853          File 180854         File 180845         File 180846          File 180847
+
+           Original Event:                  Investigation Activity (Pesticide) #9127
+           Subject:                         Nutrien Ag Solutions Inc
+           Submitted By:                    Elizabeth C. Carter
+
+08/15/2025 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #3299
+           Client:                   Nutrien Ag Solutions Inc
+           Firm Representative:      Tim Talbert
+           Submitted By:             Elizabeth C. Carter
+           Photos:
+
+
+
+
+                                                File 180457
+
+08/15/2025 General Inspection Conducted
+           Credentials Inspection
+               While reviewing custom application paperwork for compliance with VRA, I discovered an application made by an unlicensed
+               applicator, Mr. Joel Devries.
+           RUP Application Records Inspection
+               License number missing on the records.
+           RUP Dealer Inspection
+               Applicator address and expiration date were missing from the spreadsheet, but all this information is available in other
+               locations/ spreadsheets.
+
+               This Nutrien location was located in Illinois, and they weren't accustomed to running the report for Indiana.
+           Attachments
+
+
+
+
+                    File 180459         File 180600           File 180460        File 180458         File 180601
+
+           Original Event:                  Pesticide Inspection (General) #3060
+           Client:                          Nutrien Ag Solutions Inc
+           Firm Representative:             Tim Talbert
+           Submitted By:                    Elizabeth C. Carter
+
+08/18/2025 Case Created
+           Original Event:                  Case PS25-0275
+           Submitted By:                    Garret A. Creason
+           Assigned To:                     Elizabeth C. Carter
+08/25/2025 Investigator Called Applicator
+           Communication
+               On August 25, 2025, I spoke with Mr. Joel DeVries on the phone. Mr. Devries stated he did have an Illinois pesticide applicator
+               license, and he was working with Mr. Tim Hoover, assistant branch manager at Nutrien, to apply for a reciprocal Indiana
+               license. We then spent some time talking about Indiana rules and regulations.
+           Original Event:                  Investigation Activity (Pesticide) #9157
+           Subject:                         Joel Devries
+           Submitted By:                    Elizabeth C. Carter
+
+09/03/2025 Investigation Activity
+           Records
+               Upon second review of the custom application paperwork, I discovered many restricted use pesticide applications made by
+               Nutrien in Indiana by unlicensed employees. The unlicensed applicators are as follows: Calvin Vanholven, Joseph Vanholven,
+               Frank Davenport, Nathan King, Andy Trumble, and Joel Devries (discovered earlier). (Details regarding the applications can be
+               found in the attached records.) These 6 unlicensed Indiana applicators did have a current Illinois license but not an Indiana
+               credential.
+
+               I called Mr. Talbert about the issue. He acknowledged they were unlicensed and told me that he had already started the
+               process of applying for a reciprocal pesticide applicator license in Indiana.
+                      Attachments
+
+
+
+
+                             File 181201         File 181202         File 181203         File 181204         File 181205          File 181206
+
+
+
+
+                             File 181207         File 181208         File 181209         File 181210         File 181211          File 181212
+
+
+
+
+                             File 181213         File 181214         File 181215         File 181216         File 181217          File 181218
+
+
+
+
+                             File 181219         File 181220         File 181221         File 181222         File 181223          File 181224
+
+
+
+
+                             File 181225         File 181226         File 181227         File 181228         File 181229          File 181230
+
+
+
+
+                             File 181231         File 181232         File 181233         File 181234         File 181235          File 181236
+
+
+
+
+                             File 181237         File 181238         File 181239         File 181240         File 181241          File 181242
+
+           Original Event:                 Investigation Activity (Pesticide) #9178
+           Subject:                        Nutrien Ag Solutions Inc
+           Submitted By:                   Elizabeth C. Carter
+
+09/03/2025 Investigation Activity
+           Activity
+               On September 3, 2025, the OISC Pesticide Licensing section received Mr. Joel Devrie's application for licensing.
+           Original Event:                 Investigation Activity (Pesticide) #9183
+           Submitted By:                   Elizabeth C. Carter
+09/10/2025 Proposed Judgement; Civil Penalty Assessed
+            Civil Penalty
+                 Nutrien Ag Solutions Inc was cited for five (5) counts (although there were more than 100 counts, enforcement is limited to
+                 only five counts according to Senate Enrollment Act 216) of violation of section 65(10) of the Indiana Pesticide Use and
+                 Application Law for unknowingly using or supervising the use of a pesticide product that is required to be used under this
+                 chapter by a person who is certified, licensed, or permitted without having a person who is certified, licensed, or permitted
+                 under this chapter conducting the use. A civil penalty in the amount of $2,500.00 (5 counts x $500.00 per count) as
+                 prescribed by I.C. 15-16-5-66(c)(3) was assessed. However, the penalty was reduced to $1,500.00. Consideration was given
+                 to the fact Nutrien Ag Solutions Inc. cooperated during the investigation and corrective action was taken.
+            Civil Penalty
+                 Nutrien Ag Solutions Inc was cited for three (3) counts of violation of section 59(6) of the Indiana Pesticide Registration Law
+                 for neglecting, or after notice, refused to comply with this chapter, the rules adopted under this chapter, or a lawful order of
+                 the state chemist or board for failure to add a volatility reduction agent (VRA) to the tank mix. A civil penalty in the amount of
+                 $3,000.00 (3 counts x $1,000.00 per count) as prescribed by I.C. 15-16-4-69(e)(6) was assessed.
+            Original Event:                    Judgement #2019
+            Primary:                           Nutrien Ag Solutions Inc
+            Submitted By:                      George Saxton
+            Legal Citations:                   IC 15-16-5-65(10); IC 15-16-4-59(6)
+            Penalty Amount:                    4500
+
+11/25/2025 Notice of Proposed Enforcement Mailed to Target
+              A copy of the proposed determination letter was also emailed to aglicenses@nutrien.com and to Tim Talbert, Mgr. at
+              timothy.talbert@nutrien.com
+            Original Event:                    Outgoing Mail #4811
+            To:                                Nutrien Ag Solutions Inc
+            Submitted By:                      Joni D. Herman
+            USPS:                              7019 2280 0000 6272 6783
+            Enclosed:                          Notice of Proposed Enforcement
+            Attachments:                       File 186012; OISC Case # PS25-0275 Proposed Enf to Nutrien Ag Solutions.pdf
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1q5o/1snr/Moc/AopShdt3zVr_s7HEatS.mRrKPJUY_Uof
+                                                      2DEl4XQGL0I-
+
+                                               File 186011; PS25-0275 Proposed CIT-CP Mitigated - Nutrien Ag Solutions 11-25-2025.docx
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1q5o/1snr/Mob/Va0WBThHwuQlEwAUFWOPEJY9WW9
+                                                      JgvFnk8PMWhgxt48-
+
+
+12/01/2025 Received Mail Confirmation for Target
+              The certified mail card has not been returned to OISC. According to USPS tracking, it was delivered on December 1, 2025;
+              therefore, it is assumed to have been received.
+            Original Event:                    Compliance Receipt #3118
+            Subject:                           Nutrien Ag Solutions Inc
+            Submitted By:                      Jacob A. Hatfield
+            USPS:                              7019 2280 0000 6272 6783
+            Received:                          12/01/2025
+            Attachments:                       File 186262; CM 7019 2280 0000 6272 6783 - Nutrien Ag Solutions, Inc. - PS25-0275 - Received
+                                                    12-1-2025.pdf
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1q5o/1ss5/Mse/k4FQp79.WDdDT._M8YSqmMmUpSV2
+                                                      Q5Gwczj5CxgNFnM-
+
+                                               File 186251; CM 7019 2280 0000 6272 6783 - Nutrien Ag Solutions, Inc. - PS25-0275 - UPS
+                                                    Tracking Delivered on 12-1-2025.pdf
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1q5o/1ss5/Ms3/Lm4TCcn0hOKeoofKsamowCzusrr2.hc
+                                                       mEDMMPiFDI8w-
+
+
+12/10/2025 Judgement; Civil Penalty Assessed
+            Civil Penalty
+                 Nutrien Ag Solutions Inc was cited for five (5) counts (although there were more than 100 counts, enforcement is limited to
+                 only five counts according to Senate Enrollment Act 216) of violation of section 65(10) of the Indiana Pesticide Use and
+                 Application Law for unknowingly using or supervising the use of a pesticide product that is required to be used under this
+                 chapter by a person who is certified, licensed, or permitted without having a person who is certified, licensed, or permitted
+                 under this chapter conducting the use. A civil penalty in the amount of $2,500.00 (5 counts x $500.00 per count) as
+                 prescribed by I.C. 15-16-5-66(c)(3) was assessed. However, the penalty was reduced to $1,500.00. Consideration was given
+                 to the fact Nutrien Ag Solutions Inc. cooperated during the investigation and corrective action was taken.
+               Civil Penalty
+                   Nutrien Ag Solutions Inc was cited for three (3) counts of violation of section 59(6) of the Indiana Pesticide Registration Law
+                   for neglecting, or after notice, refused to comply with this chapter, the rules adopted under this chapter, or a lawful order of
+                   the state chemist or board for failure to add a volatility reduction agent (VRA) to the tank mix. A civil penalty in the amount of
+                   $3,000.00 (3 counts x $1,000.00 per count) as prescribed by I.C. 15-16-4-69(e)(6) was assessed.
+               Original Event:                   Judgement #2119
+               Primary:                          Nutrien Ag Solutions Inc
+               Submitted By:                     James M. Trimble
+               Legal Citations:                  IC 15-16-5-65(10); IC 15-16-4-59(6)
+               Penalty Amount:                   4500
+
+  12/22/2025 Notice of Enforcement Mailed to Target
+                A copy of the final determination letter was also sent via email to the following: Tim Talbert, Mgr. - timothy.talbert@nutrien.com
+                / Nutrien Ag - aglicenses@nutrien.com / Heather Fulk - heather.fulk@nutrien.com
+               Original Event:                   Outgoing Mail #4891
+               To:                               Nutrien Ag Solutions Inc
+               Submitted By:                     Joni D. Herman
+               USPS:                             7019 2280 0000 6272 6653
+               Enclosed:                         Notice of Enforcement
+               Attachments:                      File 186992; PS25-0275 Email Delivery Receipts 12.23.25.pdf
+                                                    https://ocm.oisc.purdue.edu/p/f/i/6Qf/1q5o/1sK5/ME0/K3zkI6_ojG6hLUa3ZxgO5LxjhjssVqXse
+                                                        8sJFn0pxSo-
+
+                                                 File 186991; PS25-0275 Email Final Enf. - Nutrien Ag Solution - 12.23.25.pdf
+                                                    https://ocm.oisc.purdue.edu/p/f/i/6Qf/1q5o/1sK5/MDZ/_qb5FWdWuxeZusJl3wNBnJqJM6hzS
+                                                        84cVvdZIN_EnpQ-
+
+                                                 File 186993; PS25-0275 Emails with Heather Fulk 12.23.25.pdf
+                                                    https://ocm.oisc.purdue.edu/p/f/i/6Qf/1q5o/1sK5/ME1/Ju27jqESHGTuNp.6rQ_Mg7_wtQWT4u
+                                                        eF9fopzH.2vmw-
+
+                                                 File 186990; PS25-0275 Final CIT-CP Mitigated - Nutrien Ag Solutions 12-22-2025.docx
+                                                    https://ocm.oisc.purdue.edu/p/f/i/6Qf/1q5o/1sK5/MDY/biky7nq4Fc50n8WCrrPfMXWwHXoEb
+                                                        zxBqqM_v6jsTCs-
+
+
+  01/02/2026 Received Mail Confirmation for Target
+             Original Event:          Compliance Receipt #3218
+             Subject:                 Nutrien Ag Solutions Inc
+             Submitted By:            Jacob A. Hatfield
+             USPS:                    7019 2280 0000 6272 6653
+             Received:                01/02/2026
+             Attachments:             File 189644; CM 7019 2280 0000 6272 6653 - Nutrien Ag - PS25-0275 - Received 1-2-2026.pdf
+                                         https://ocm.oisc.purdue.edu/p/f/i/6Qf/1q5o/1tHg/NkM/ViIrHh4LOQWex_xvnmCeTf5fzYhA9_.2
+                                             NDFrb0zeGPg-
+
+
+  01/21/2026 Received Penalty Payment for Target
+             Original Event:         Compliance Receipt #3169
+             Subject:                Nutrien Ag Solutions Inc
+             Submitted By:           Jacob A. Hatfield
+             Payment Expected:       $4,500.00
+             Payment Received:       $4,500.00
+             Attachments:            File 189452; PS25-0275 Nutrien Ag Solutions Inc - CP Recd 1-21-26.pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6Qf/1q5o/1tDr/NhG/2ujbrB7fo3cFuOhUFAO4PpDe7GYRHn
+                                            xZ0ElULTasWi8-
+
+
+  03/17/2026 Notice of Case Closure Mailed to Target
+                A case-closed notification was also sent via email to timothy.talbert@nutrien.com, aglicenses@nutrien.com &
+                heather.fulk@nutrien.com.
+               Original Event:                   Outgoing Mail #5072
+               To:                               Nutrien Ag Solutions Inc
+               Submitted By:                     Jacob A. Hatfield
+               Enclosed:                         Notice of Case Closure
+               Attachments:                      File 190082; PS25-0275 - Nutrien Ag Solutions, Inc. - Case Closed Letter 3-13-2026.docx
+                                                    https://ocm.oisc.purdue.edu/p/f/i/6Qf/1q5o/1tOI/NrQ/GJDyKK4aUy3UlZHTytG8DIk.OQV5b0Z
+                                                        7VHPF7zO7fEk-
+
+
+
+Chain of Custody
+No electronic chain of custody (CoC) found. Refer to paper CoC in instances where samples were collected.
+
+
+Outstanding Holds (as of 10/29/2026)
+No holds found
+
+
+                  This record was generated on October 29, 2026, 01:07 PM EDT. Information displayed may contain errors or omissions.
+                                  Official records may only be obtained directly from the Office of Indiana State Chemist.
+

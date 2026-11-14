@@ -1,0 +1,640 @@
+                       This record was generated on October 29, 2026, 11:40 AM EDT. Information displayed may contain errors or omissions.
+                                       Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS25-0218
+    Agency         Office of Indiana State Chemist
+
+  Department       Pesticide
+
+   Originated      07/14/2025
+
+  Assigned To      Kevin W. Gibson
+
+    Status         Closed
+
+
+Involved Parties
+             Complainant                Wendi Johnston
+                                        Brookston, IN 47923
+
+             Respondent                 Chad Sterrett
+                                        Battle Ground, IN 47920
+
+                   -                    INCIDENTAL Stephen B Okos
+                                        Battle Ground, IN 47920
+
+                   -                    INCIDENTAL Keystone Cooperative Inc
+                                        Reynolds, IN 47980
+
+
+
+Overviews
+  03/17/2026 Investigation Summary
+             Complainant Wendi Johnston submitted a complaint statement to the Office of Indiana State Chemist (OISC) which stated
+             "Noticed some yellowing leaves and brown spots on my grapevines on 7/8".
+                I met with the complainant at her residence/property on 7/17/25. I took photographs of the impacted vegetation. I obtained
+                environmental samples at various locations on the complainant's property for submission to the Purdue Plant and Pest Diagnostic
+                Lab (PPPDL) and the OISC Residue Lab for analysis.
+                I received the following report from PPPDL, "The foliage of grape, mulberry, and a flowering plant show leaf deformation
+                suggestive of exposure to a growth regulator herbicide. The iris plant has leaf spots caused by Cladosporium iridis. Spores were
+                observed on the foliage: https://purduelandscapereport.org/article/iris-leaf-spot/. The apple tree has spots consistent with frog-eye
+                leaf spot (Botryosphaeria spp.) which also looks like a contact burn. There are not many other trees, other than mulberry, that show
+                some kind of leaf spot, so it is hard to say what could be causing it. Botryosphaeria does not typically sporulate readily from its
+                lesions, so the absence of spores does not help the ID of this issue. The spots on mulberry look strange and I am unsure if they are
+                due to injury or a fungus".
+                The Pesticide Investigative Inquiry (PII) submitted by the respondent indicated he applied Intensity One (EPA #34704-976; active
+                ingredient clethodim), Roundup Powermax 3 (EPA #524-659; active ingredient: glyphosate) and Liberty 280 SL Herbicide (EPA
+                #7969-448; active ingredient: glufosinate) on 6/25/25 and 6/26/25 to the field south of the complainant's property. He recorded
+                the wind blowing 6-7 mph from the west-southwest at the start time of the application and 5 mph from the south at the end of the
+                application toward the complainant's property.
+                I learned the owners/farmers made pesticide applications to farm fields surrounding the complainant's property on 6/11/25. There
+                was an application of Agsaver Glyphosate (EPA #83772-12: active ingredient glyphosate), Azoxy Prop (EPA #93809-9; active
+                ingredient: azoxystrobin) and Status (EPA #7969-242; active ingredient: dicamba, diflufenzopyr) to the field west and to the field
+                east of the complainant's property. An application of Armezon (EPA #7969-262; active ingredient: topramezone), Roundup
+                Powermax 3 (EPA #524-659; active ingredient: glyphosate) and Atrazine 4L (EPA #1381-158; active ingredient: atrazine) to the
+                field north of the complainant's property on 6/11/25. All applications were made four (4) weeks prior to the complainant reported
+                exposure symptoms on her vegetation.
+                Noaa weather stations 13 miles from the site and 37 miles from the site recorded the wind blowing from the southwest and
+                southeast toward the complainant property on 6/26/25 at the time of the application.
+                OISC residue lab reported the active ingredient for Liberty 280 SL (glufosinate) was present in a gradient pattern in the
+                environmental samples collected at the site.
+                Respondent Chad Sterrett was in violation of the drift rule when he allowed Liberty 280 SL to drift onto the complainant's
+                property.
+                Submitted By:                       Kevin W. Gibson
+                Role:                               Investigator
+                Drift:                              Confirmed
+  03/24/2026 Disposition Summary
+             Chad Sterrett was cited for violation of section 65(20) of the Indiana Pesticide Use and Application Law for applying a pesticide in
+             a manner that allowed it to drift from the target site in a sufficient quantity to cause an adverse effect to a nontarget site. A civil
+             penalty in the amount of $500.00 was assessed for this violation pursuant to I.C. 15-16-5-66(C)(8). Consideration was given to the
+             fact a general use pesticide was involved and there was an adverse effect. However, the civil penalty was reduced to $400.00 due
+             to the fact Chad Sterrett cooperated during the investigation.
+               Submitted By:                     James M. Trimble
+               Role:                             Compliance Officer
+
+
+Chronology of Events
+  07/14/2025 Intake Referral Filed
+                 On July 14, 2025 Wendi Johnston submitted a complaint statement to OISC which stated "Noticed some yellowing leaves
+                 and brown spots on my grapevines on 7/8. On 7/11, I realized that the volunteer corn in the soybean across the road was
+                 brown/dying and that my fruit trees had the same damage as my grapevines. My plants have more damage toward the road
+                 and less as you move further away. I walked to the edge of the road and saw the same damage along the edge of the
+                 soybean field. I do not know yet whether the damage will kill the vines or trees."
+               Original Event:                   Intake Referral (Pesticide) #3826
+               Complainant:                      Wendi Johnston
+               Respondent:                       Unknown
+               Submitted By:                     Garret A. Creason
+               Assigned To:                      Kevin W. Gibson
+               Attachments:                      File 176845; Johnston complaint.pdf
+                                                    https://ocm.oisc.purdue.edu/p/f/i/6Qf/1piY/1piX/K0l/RTXOwqKJeO52UJTfbe_f0FsjnDQ5nmvlx
+                                                        5EwiVX3H4c-
+
+
+  07/14/2025 Case Created
+             Original Event:                     Case PS25-0218
+             Submitted By:                       Garret A. Creason
+             Assigned To:                        Kevin W. Gibson
+
+  07/15/2025 Investigator Called Complainant
+               Interaction
+                    I made contact with complainant Wendi Johnston. She told me she noticed the grape vine leaves in her vineyard appeared to
+                    have been drifted on. The leaves were brown and crinkled. She then noticed the same symptoms on some of the trees on her
+                    property. We set a date of 7/17/25 for the investigation.
+               Original Event:                   Investigation Activity (Pesticide) #8859
+               Subject:                          Wendi Johnston
+               Submitted By:                     Kevin W. Gibson
+
+  07/17/2025 Investigator Met with Complainant
+               Interaction
+                    I met with complainant Wendi Johnston at her residence. We checked her property for the possible exposure of a pesticide. I
+                    checked the grapes (vineyard) and found some cupping and burnt edges. Most of the exposure symptoms were toward the
+                    front of the vineyard closest to the soybean field. As I moved away from the soybean field, the symptoms lessened. I also
+                    checked other vegetation on her property. I found the same symptoms on a mulberry tree and cherry tree. The pine trees of
+                    the southeast part ofm the property exhibited brown needles.
+                          Attachments
+
+
+
+
+                                   File 177272
+
+               Photographs
+                    I took photographs of the property and the impacted plants.
+        Attachments
+
+
+
+
+                 File 177312        File 177275         File 177277        File 177278         File 177279        File 177281
+
+
+
+
+                 File 177282        File 177283         File 177285        File 177286         File 177288        File 177289
+
+
+
+
+                 File 177290        File 177291         File 177292        File 177294         File 177295        File 177296
+
+
+
+
+                 File 177298        File 177299         File 177300        File 177302         File 177303        File 177304
+
+
+
+
+                 File 177305        File 177306         File 177308        File 177309         File 177310        File 177311
+
+
+
+
+                 File 177333        File 177334         File 177335        File 177336         File 177337        File 177338
+
+
+
+
+                 File 177339        File 177340         File 177341        File 177342
+
+Interaction
+   I took environmental samples of various vegetation for submission to the Purdue Plant and Pest Diagnostic Lab (PPPDL) for
+   analysis. I also obtained environmental samples for submission to the OISC residue lab for analysis.
+                        Attachments
+
+
+
+
+                                File 177445
+
+             Original Event:                  Investigation Activity (Pesticide) #8874
+             Subject:                         Wendi Johnston
+             Submitted By:                    Kevin W. Gibson
+
+07/17/2025 Notice of Inspection Issued
+              Notice of Inspection (NOI) was issued to complainant Wendi Johnston pursuant to an agriculture drift investigation.
+             Original Event:                  Notice of Inspection #3212
+             Client:                          Wendi Johnston
+             Firm Representative:             Wendi Johnston
+             Submitted By:                    Kevin W. Gibson
+             Photos:
+
+
+
+
+                                                  File 177343
+
+07/17/2025 External Lab Sample Collected
+              I met with the complainant Wendi Johnston pursuant to a complaint of agricultural drift onto her properety.
+             Original Event:                  External Lab Sample Collection #336101 (X25-633E82)
+             Client:                          Wendi Johnston
+             Submitted By:                    Kevin W. Gibson
+             Lab:                             Purdue Plant and Pest Diagnostic Laboratory
+             Sample:                          X25-633E82 | I obtained various vegetation samples from the complainant's property for
+                                                  submission to the Purdue Plant and Pest Daignostic Lab (PPPDL) for analysis.
+             Photos:
+
+
+
+
+                                                  File 177350         File 177344         File 177349         File 177345
+
+
+
+
+                                                  File 177348         File 177346         File 177347         File 177351
+
+07/17/2025 Received External Lab Report
+              The foliage of grape, mulberry, and a flowering plant show leaf deformation suggestive of exposure to a growth regulator
+              herbicide. The iris plant has leaf spots caused by Cladosporium iridis. Spores were observed on the foliage: https://
+              purduelandscapereport.org/article/iris-leaf-spot/. The apple tree has spots consistent with frog-eye leaf spot (Botryosphaeria
+              spp.) which also looks like a contact burn. There are not many other trees, other than mulberry, that show some kind of leaf
+              spot, so it is hard to say what could be causing it. Botryosphaeria does not typically sporulate readily from its lesions, so the
+              absence of spores does not help the ID of this issue. The spots on mulberry look strange and I am unsure if they are due to
+              injury or a fungus.
+             Original Event:                  External Lab Report #336102 (X25-633E82)
+             Submitted By:                    Kevin W. Gibson
+             Sample:                          X25-633E82
+             Attachments:                     File 177352; FinalReport_Kevin Gibson-22.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1piY/1pr0/K8w/G7X0sUV2TFJp37DFqGEWVUg6tngEto.
+                                                     KQcOr4QB.csU-
+07/17/2025 Residue Samples Collected
+           Original Event:         Residue Collection #336104 (25-4-0533 6)
+           Client:                 Wendi Johnston
+           Submitted By:           Kevin W. Gibson
+           Sample:                 25-4-0533 6 | Veg; Ctrl; Front Yard, Grad1, 350ft N
+           Sample:                 25-4-0534 3 | Veg; Comp; Front Yard, Grad2, 250ft N
+           Sample:                 25-4-0535 8 | Veg; Comp; Front Yard, Grad3, 200ft N
+           Sample:                 25-4-0536 2 | Veg; Comp; Front Yard, Grad4, 125ft N
+           Sample:                 25-4-0537 0 | Veg; Comp; Front Yard, Grad5, 50ft N
+           Sample:                 25-4-0538 9 | Veg; Comp; Target, 50ft S
+           Photos:
+
+
+
+
+                                                 File 177353      File 177354       File 177355        File 177356
+
+
+
+
+                                                 File 177357
+
+07/17/2025 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #1026
+           Submitted By:             Kevin W. Gibson
+           Target Analyte:           Liberty
+           Target Analyte:           Roundup Powermax 3
+           Target Analyte:           Clethodin
+           PPLS Labels:              034704-00976-20200504.pdf
+                                        https://www3.epa.gov/pesticides/chem_search/ppls/034704-00976-20200504.pdf
+
+                                            000524-00659-20241213.pdf
+                                              https://www3.epa.gov/pesticides/chem_search/ppls/000524-00659-20241213.pdf
+
+                                            007969-00448-20250603.pdf
+                                              https://www3.epa.gov/pesticides/chem_search/ppls/007969-00448-20250603.pdf
+
+           Attachments:                     File 180466; Investigative Inquiry.pdf
+                                               https://ocm.oisc.purdue.edu/p/f/i/6Qf/1piY/1pr9/KWK/Oa7p9_qbeFGjN5Sqkho.JJzC2QqVOx1
+                                                   eJ2PSyEIM5F8-
+
+
+07/21/2025 Investigator Received Fax/Email from Applicator
+           Investigation Inquiry
+               Applicator Chad Sterrett made made a pesticide application of Liberty 280 SL, Intensity One and Roundup Powermax
+               beginning on 6/25/25 and ending on 6/26/25. He recorded the wind from the WSW at 6 mph.
+                    Attachments
+                        File 181251; Investigative Inquiry.pdf
+                           https://ocm.oisc.purdue.edu/p/f/i/6Qf/1piY/1qDU/L9p/WRO.H.FlKMqWxJhCrpt2O4phY6kcE20Bi4ci37V9tQw-
+
+                Inquiry Overview
+                    Non-Certified Applicator Chad Sterrett
+                    Application Type       Farmer
+                    Target Field           soybeans
+
+                Tank Mix
+                    Product                  EPA         Rate
+                    Liberty 280 SL           7969-448 32 oz.
+                    Roundup Powermax 3 524-659           24 oz.
+                    Intensity One            34704-976 8 oz.
+                  Application Date
+                         Date         Start    End
+                         06/25/2025 10:30am 4:30pm
+                         06/26/2025 10:30am 4:30pm
+
+                  Air Conditions
+                         Time Direction Speed
+                         Start WSW          6mph
+                         End WSW            6mph
+
+             Attachments
+
+
+
+
+                      File 181252
+
+             Original Event:                       Investigation Activity (Pesticide) #9180
+             Subject:                              Chad Sterrett
+             Submitted By:                         Kevin W. Gibson
+             PPLS Labels:                          034704-00976-20200504.pdf
+                                                      https://www3.epa.gov/pesticides/chem_search/ppls/034704-00976-20200504.pdf
+
+                                                   000524-00659-20241213.pdf
+                                                     https://www3.epa.gov/pesticides/chem_search/ppls/000524-00659-20241213.pdf
+
+                                                   007969-00448-20250603.pdf
+                                                     https://www3.epa.gov/pesticides/chem_search/ppls/007969-00448-20250603.pdf
+
+
+09/17/2025 Investigator Called Applicator
+             Interaction
+                 I learned the person responsible for the pesticide application to the field south of the complainant's property was Chad
+                 Sterrett. I contacted Mr. Sterrett by telephone who agreed to complete a Pesticide Investigation Inquiry (PII) and return it to
+                 me. He did confirm he made a pesticide application of Liberty, Roundup Powermax and Intensity One to the field south of the
+                 complainant's property on 6/25 and 6/26/25.
+             Original Event:                       Investigation Activity (Pesticide) #9179
+             Subject:                              Chad Sterrett
+             Submitted By:                         Kevin W. Gibson
+
+12/03/2025 Wind Data Researched
+              Wind data from the three (3) airports indicated wind was blowing from different directions at the time of application.
+             Purdue Airport
+                 West Lafayette, Indiana (13 miles SW of site)
+                  Time         Direction Speed (mph)
+                  10:30am N             0
+
+             Kokomo Municipal Airport
+                 Kokomo, Indiana (37 miles ESE of site)
+                  Time         Direction Speed (mph)
+                  10:30am W             5
+
+             Logansport Municipal Airport
+                 Logansport, Indiana (25 miles NE of site)
+                 Time    Direction Speed (mph)
+                  10:30am N             0
+
+             Attachments
+                  File 186328; Kokomo Airport 062525.pdf
+                     https://ocm.oisc.purdue.edu/p/f/i/6Qf/1piY/1sjU/Mti/vuqiRic2x3crQfIdjgEs7yY6LoNXAjCnZ0QJiuDrHwc-
+
+                  File 186329; Logansport Municipal Airport.pdf
+                     https://ocm.oisc.purdue.edu/p/f/i/6Qf/1piY/1sjU/Mtj/ywd8fF2SpMN1iyz.Vt0fpXcbazp3kFd_dR8saRTCbrk-
+
+                  File 186330; Purdue Airport 062525.pdf
+                     https://ocm.oisc.purdue.edu/p/f/i/6Qf/1piY/1sjU/Mtk/sSO33HXrqd1Hfq4M2ajaniZBZXliBiQb8Qz_xhdnopU-
+
+             Original Event:                  Wind Data #311
+             Submitted By:                    Kevin W. Gibson
+             Date of Weather:                 06/25/2025
+
+12/03/2025 Wind Data Researched
+              Weather data from the three (3) weather stations indicated wind was blowing different directions at the time of the application.
+             Purdue Airport
+                 West Lafayette, Indiana (13 miles SW of site)
+                 Time Direction Speed (mph)
+                  4:30pm SW          7
+
+             Logansport Municipal Airport
+                 Logansport, Indiana (25 miles NE of site)
+                 Time Direction Speed (mph)
+                  4:30pm N           0
+
+             Kokomo Municipal Airport
+                 Kokomo, Indiana (37 miles ESE of site)
+                 Time Direction Speed (mph)
+                  4:30pm ESE         7
+
+             Attachments
+                  File 186657; Kokomo Airport 062625.pdf
+                     https://ocm.oisc.purdue.edu/p/f/i/6Qf/1piY/1srm/MyB/7_qYRxX47UFSaHaXnFbgjMfyOMbMqYzxNpzidG_Urwc-
+
+                  File 186659; Logansport Municipal Airport 062625.pdf
+                     https://ocm.oisc.purdue.edu/p/f/i/6Qf/1piY/1srm/MyD/CoW7JmXIydF17Ms_Kc5ZOBBckQ7KGLQvgNTzENzoCYg-
+
+                  File 186658; Purdue Airport 062625.pdf
+                     https://ocm.oisc.purdue.edu/p/f/i/6Qf/1piY/1srm/MyC/e5_r8W.4m8nkTOyf7crrl9ig.thY2MUNc2sDVDyxQls-
+
+             Original Event:                  Wind Data #312
+             Submitted By:                    Kevin W. Gibson
+             Date of Weather:                 06/26/2025
+
+01/28/2026 Received Residue Lab Report Current
+             Investigatory Summary
+                 Results of the lab report indicated active ingredients for Roundup and Liberty were in a drift pattern.
+             First Page of Lab Report
+
+
+
+
+             Original Event:                    Residue Lab Report #349310 (336104-R3622)
+             Submitted By:                      SYSTEM
+             Lab Report:                        Lab Report 336104-R3622.pdf
+
+02/06/2026 Investigator Called Farmer
+             Interaction
+                 There are farm fields surrounding the complainant's property. I learned the owners/farmers of one of those farm fields is Steve
+                 Okos. I spoke to him via telephone concerning any pesticide applications made to that field near the complainant's property.
+                 He sent me the application information for the two fields adjacent to the complainant's property. An application of Agsaver
+                 Glyphosate (EPA #83772-12: active ingredient glyphosate), Azoxy Prop (EPA #93809-9; active ingredient: azoxystrobin) and
+                 Status (EPA #7969-242; active ingredient: dicamba, diflufenzopyr) on 6/11/25 to the field west of the complainant. He also
+                 sent me the application record of Agsaver Glyphosate (EPA #83772-12: active ingredient glyphosate), Azoxy Prop (EPA
+                 #93809-9; active ingredient: azoxystrobin) and Status (EPA #7969-242; active ingredient: dicamba, diflufenzopyr) on 6/11/25
+                 to the field east of the complainant's field. Those applications were made four (4) weeks prior to the the complainant
+                 observing exposure symptoms on her plants. (see diagram)
+                       Attachments
+
+
+
+
+                                  File 189862
+
+                               File 189863; Spray Records (June 2025) Steve Okos(2).xlsx
+                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1piY/1tJi/Noj/q8orw.Zrt1Oqd_FKHP96_PTjeA239e116YdPPdKV7Sc-
+
+             Original Event:                    Investigation Activity (Pesticide) #9617
+             Subject:                           Stephen B Okos
+             Submitted By:                      Kevin W. Gibson
+
+02/06/2026 Notice of Inspection Issued
+              A Notice of Inspection (NOI) was issued to field owner Steve Okos pursuant to a follow up investigation interaction.
+             Original Event:                    Notice of Inspection #3629
+             Client:                            Stephen B Okos
+             Firm Representative:               Steve Okos
+             Submitted By:                      Kevin W. Gibson
+            Attachments:                      File 189864; NOI Steve Okos.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1piY/1tKa/Nok/A9xbN7hF9JGOTjKwmSPpFVhif.DIJj7N
+                                                     st1kkXsMVgA-
+
+
+02/11/2026 Investigator Met with Applicator
+            Interaction
+                 There are farm fields surrounding the complainant's property. I learned the owners/farmers of one of those farm fields is Mark
+                 Paschen at 11756 S. Springboro Rd. in Brookston. I spoke to his spouse Anna via telephone concerning any pesticide
+                 applications made to that field near the complainant's property. She told me Keystone Cooperative made all applications to
+                 their field located north of the complainant's property.
+                       Attachments
+
+
+
+
+                                File 189867
+
+            Interaction
+                 I learned Keystone Cooperative located in Reynolds made the pesticide applications to Mark and Anna Paschen's field. I
+                 obtained the application record for the field on or near 7/8/25. Applicator Frederick Tryon (Keystone Cooperative) made a
+                 pesticide application of Armezon (EPA #7969-262; active ingredient: topramezone), Roundup Powermax (EPA #524-659;
+                 active ingredient: glyphosate), Atrazine 4L (EPA #1381-158; active ingredient: atrazine) on 6/11/25. The application was made
+                 four (4) weeks prior to the the complainant observing exposure symptoms on her plants. (see diagram)
+                       Attachments
+                           File 189865; Paschen-Keystone app records.pdf
+                              https://ocm.oisc.purdue.edu/p/f/i/6Qf/1piY/1tKb/Nol/Agqdu_dQgtqqzCrpWL_ocH3YtWFD0Inn8fcLlI9qq0Q-
+
+            Original Event:                   Investigation Activity (Pesticide) #9621
+            Subject:                          Keystone Cooperative Inc
+            Submitted By:                     Kevin W. Gibson
+
+02/11/2026 Notice of Inspection Issued
+              A Notice of Inspection (NOI) was issued to manager Andy Misch pursuant to an investigation follow up interaction.
+            Original Event:                   Notice of Inspection #3630
+            Client:                           Keystone Cooperative Inc
+            Firm Representative:              Andy Misch
+            Submitted By:                     Kevin W. Gibson
+            Attachments:                      File 189868; NOI Keystone Coop.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1piY/1tKc/Noo/GfxR22OpTbHOTL2Gs4sgNzxWdb.4hN
+                                                     w2V6Jd8Ha36kQ-
+
+
+03/17/2026 Investigation Activity
+            Label Use
+                 Unable to find any label language to support a label use violation for any of the product labels used in this case.
+            Original Event:                   Investigation Activity (Pesticide) #9632
+            Submitted By:                     Kevin W. Gibson
+            PPLS Labels:                      034704-00976-20200504.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/034704-00976-20200504.pdf
+
+                                              000524-00659-20241213.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/000524-00659-20241213.pdf
+
+                                              007969-00448-20250603.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/007969-00448-20250603.pdf
+
+
+03/24/2026 Proposed Judgement; Civil Penalty Assessed
+            Civil Penalty
+                 Chad Sterrett was cited for violation of section 65(20) of the Indiana Pesticide Use and Application Law for applying a
+                 pesticide in a manner that allowed it to drift from the target site in a sufficient quantity to cause an adverse effect to a
+                 nontarget site. A civil penalty in the amount of $500.00 was assessed for this violation pursuant to I.C. 15-16-5-66(C)(8).
+                 Consideration was given to the fact a general use pesticide was involved and there was an adverse effect. However, the civil
+                 penalty was reduced to $400.00 due to the fact Chad Sterrett cooperated during the investigation.
+             Original Event:                 Judgement #2196
+             Primary:                        Chad Sterrett
+             Submitted By:                   James M. Trimble
+             Legal Citation:                 IC 15-16-5-65(20)
+             Penalty Amount:                 400
+
+04/02/2026 Notice of Proposed Enforcement Mailed to Target
+              Disclosure notice was sent via email only to Chad Sterrett.
+             Original Event:                 Outgoing Mail #5189
+             To:                             Chad Sterrett
+             Submitted By:                   Joni D. Herman
+             Enclosed:                       Notice of Proposed Enforcement
+             Attachments:                    File 190957; PS25-0218 Disclosure Notice to Chad Sterrett 4-2-26 - Mitigated CP.docx
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1piY/1u8D/NFX/WX37eox3uLbGt2_.5NY7WL2v1lu8rcD
+                                                    A3JIyLJcNx5U-
+
+                                             File 190958; PS25-0218 EMAIL Disclosure Notice to Chad Sterrett 4-2-26.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1piY/1u8D/NFY/4PkRUrQ749Ql09P8LBMzIbhyxbcd1p7
+                                                    Qz8FZs0dzJwg-
+
+
+04/18/2026 Judgement; Civil Penalty Assessed
+             Civil Penalty
+                 Chad Sterrett was cited for violation of section 65(20) of the Indiana Pesticide Use and Application Law for applying a
+                 pesticide in a manner that allowed it to drift from the target site in a sufficient quantity to cause an adverse effect to a
+                 nontarget site. A civil penalty in the amount of $500.00 was assessed for this violation pursuant to I.C. 15-16-5-66(C)(8).
+                 Consideration was given to the fact a general use pesticide was involved and there was an adverse effect. However, the civil
+                 penalty was reduced to $400.00 due to the fact Chad Sterrett cooperated during the investigation.
+             Original Event:                 Judgement #2214
+             Primary:                        Chad Sterrett
+             Submitted By:                   Paul Jay Kelley
+             Legal Citation:                 IC 15-16-5-65(20)
+             Penalty Amount:                 400
+
+05/04/2026 Notice of Enforcement Mailed to Target
+              Final Determination Notice was sent via certified mail and email to Chad Sterrett.
+             Original Event:                 Outgoing Mail #5269
+             To:                             Chad Sterrett
+             Submitted By:                   Joni D. Herman
+             USPS:                           7017 2620 0000 1393 8315
+             Enclosed:                       Notice of Enforcement
+             Attachments:                    File 193842; PS25-0218 EMAIL Final Enf. to Chad Sterrett 5-4-26.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1piY/1v6z/Oqu/1q0gnQotAbsQmb4hhZNuJMusd0HE47
+                                                    cv3RlfgnCc_iQ-
+
+                                             File 193841; PS25-0218 Final Enf. to Chad Sterrett 5-4-26 - Mitigated CP.docx
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1piY/1v6z/Oqt/yPdEnmVCjnbbACB9Za8cz5knUY37lf1P
+                                                    t1LDVzs2UqA-
+
+
+05/11/2026 Received Mail Confirmation for Target
+           Original Event:          Compliance Receipt #3299
+           Subject:                 Chad Sterrett
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7017 2620 0000 1393 8315
+           Received:                05/11/2026
+           Attachments:             File 195581; CM 7017 2620 0000 1393 8315 - Chad Sterrett - PS25-0218 - Received 5-11-
+                                         2026.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1piY/1vyr/OSx/rWMxzs2R8IzkFv_zwUfZcSuo1_4m6_iV
+                                           OJkC2Weec8c-
+
+
+05/14/2026 Compliance Activity
+             On May 14, 2026, I spoke with Chad Sterrett. Mr. Sterrett stated he had not access the case summary spelled out in the
+             action letters. I explained how and why OISC came to the conclusion in the summary. Mr. Sterrett seemed fine with the
+             explanation. I pointed out the June 3, 2026, deadline on his letters to paining a civil penalty.
+             Original Event:                 Compliance Activity #2790
+             Primary:                        Chad Sterrett
+             Submitted By:                   Paul Jay Kelley
+
+06/02/2026 Received Penalty Payment for Applicator
+               Original Event:                 Compliance Receipt #3327
+               Subject:                        Chad Sterrett
+               Submitted By:                   Jacob A. Hatfield
+               Payment Expected:               $400.00
+               Payment Received:               $400.00
+               Attachments:                    File 196702; PS25-0218 - Chad Sterrett - CP Received 6-2-2026.pdf
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1piY/1vVv/PaC/Qw61MGZJoglXnHzoZd9VyALkcxCaMz
+                                                      AAJHGFQGL1xsU-
+
+
+  06/03/2026 Notice of Case Closure Mailed to Complainant
+                A case-closed notification was also sent via email to Ms. Johnston.
+               Original Event:                 Outgoing Mail #5381
+               To:                             Wendi Johnston
+               Submitted By:                   Jacob A. Hatfield
+               Enclosed:                       Notice of Case Closure
+               Attachments:                    File 196947; PS25-0218 - Wendi Johnston - Case Closed Letter 6-3-2026.docx
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1piY/1vWj/Pez/_PT7N1nqIXbb0JJstGJZPE7Xwqf_gksid
+                                                      cACxxcS76Q-
+
+
+  06/03/2026 Notice of Case Closure Mailed to Applicator
+                A case-closed notification was also sent via email to Mr. Sterrett.
+               Original Event:                 Outgoing Mail #5382
+               To:                             Chad Sterrett
+               Submitted By:                   Jacob A. Hatfield
+               Enclosed:                       Notice of Case Closure
+               Attachments:                    File 196948; PS25-0218 - Chad Sterrett - Case Closed Letter 6-3-2026.docx
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1piY/1vWk/PeA/V35IYtJV7.9I_5FfEn8J4INX7k.y_rmFpC
+                                                      YMnmtq_.A-
+
+
+
+Chain of Custody
+  07/17/2025 Sample 25-4-0533 6
+             Original Event:                   Chain of Custody #18905 (25-4-0533 6)
+             07/17/2025 00:00:                 Sample Collected by Kevin W. Gibson (Intact)
+             07/18/2025 09:17:                 Sample Delivered to Kylo (Intact)
+             07/18/2025 09:53:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/17/2025 Sample 25-4-0534 3
+             Original Event:                   Chain of Custody #18906 (25-4-0534 3)
+             07/17/2025 00:00:                 Sample Collected by Kevin W. Gibson (Intact)
+             07/18/2025 09:17:                 Sample Delivered to Kylo (Intact)
+             07/18/2025 09:53:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/17/2025 Sample 25-4-0535 8
+             Original Event:                   Chain of Custody #18907 (25-4-0535 8)
+             07/17/2025 00:00:                 Sample Collected by Kevin W. Gibson (Intact)
+             07/18/2025 09:17:                 Sample Delivered to Kylo (Intact)
+             07/18/2025 09:53:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/17/2025 Sample 25-4-0536 2
+             Original Event:                   Chain of Custody #18908 (25-4-0536 2)
+             07/17/2025 00:00:                 Sample Collected by Kevin W. Gibson (Intact)
+             07/18/2025 09:17:                 Sample Delivered to Kylo (Intact)
+             07/18/2025 09:53:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/17/2025 Sample 25-4-0537 0
+             Original Event:                   Chain of Custody #18909 (25-4-0537 0)
+             07/17/2025 00:00:                 Sample Collected by Kevin W. Gibson (Intact)
+             07/18/2025 09:17:                 Sample Delivered to Kylo (Intact)
+             07/18/2025 09:53:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/17/2025 Sample 25-4-0538 9
+             Original Event:                   Chain of Custody #18910 (25-4-0538 9)
+             07/17/2025 00:00:                 Sample Collected by Kevin W. Gibson (Intact)
+             07/18/2025 09:17:                 Sample Delivered to Kylo (Intact)
+             07/18/2025 09:53:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 10/29/2026)
+No holds found
+
+
+                 This record was generated on October 29, 2026, 11:40 AM EDT. Information displayed may contain errors or omissions.
+                                 Official records may only be obtained directly from the Office of Indiana State Chemist.
+

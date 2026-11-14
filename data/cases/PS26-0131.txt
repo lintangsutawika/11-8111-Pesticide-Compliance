@@ -1,0 +1,162 @@
+                      This record was generated on October 29, 2026, 12:32 PM EDT. Information displayed may contain errors or omissions.
+                                      Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS26-0131
+    Agency          Office of Indiana State Chemist
+
+  Department        Pesticide
+
+   Originated       04/27/2026
+
+  Assigned To       Elizabeth C. Carter
+
+     Status         Closed
+
+
+Involved Parties
+               Complainant                Dustin Williams
+              Respondent                  Osgood, IN 47037
+
+
+
+Overviews
+  05/13/2026 Investigation Summary
+             On April 27, 2026, Dustin Williams contacted the OISC to report alleged herbicide injury on his property. Mr. Williams requested a
+             documentary only investigation. On April 29, 2026, I conducted my onsite investigation. I observed what appeared to be
+             environmental/ drainage issues on the property. I then took photos of the site. The PPDL report noted transplant shock, cold
+             injury, and environmental stressors.
+                 Submitted By:                     Elizabeth C. Carter
+                 Role:                             Investigator
+
+  05/13/2026 Disposition Summary
+             This was a documentary pesticide exposure investigation only. No evidence was collected to assess the potential source of the
+             exposure or whether pesticides were used consistent with state or federal pesticide laws and regulations.
+                 Submitted By:                     Aaron P. Kreider
+                 Role:                             Compliance Officer
+
+
+Chronology of Events
+  04/27/2026 Intake Referral Filed
+                 On April 27, 2026 Dustin Williams contacted OISC to state that he believes a neighboring agricultural herbicide application
+                 has injured vegetation on his property.
+                 Original Event:                   Intake Referral (Pesticide) #4052
+                 Complainant:                      Dustin Williams
+                 Respondent:                       Christopher K Linville
+                 Submitted By:                     Garret A. Creason
+                 Assigned To:                      Elizabeth C. Carter
+
+  04/27/2026 Case Created
+             Original Event:                       Case PS26-0131
+             Submitted By:                         Garret A. Creason
+             Assigned To:                          Elizabeth C. Carter
+
+  04/27/2026 Investigator Called Complainant
+                 Communication
+                     On April 27, 2026, I called Mr. Williams and scheduled the onsite investigation for Wednesday, April 29.
+                 Original Event:                   Investigation Activity (Pesticide) #9771
+                 Subject:                          Dustin Williams
+                 Submitted By:                     Elizabeth C. Carter
+
+  04/29/2026 Scope of Investigation Changed
+                 Documentary Case
+                     Complainant requested to change the investigation type from full to documentary.
+                 Original Event:                   Investigation Change #844
+                 Submitted By:                     Elizabeth C. Carter
+
+  04/29/2026 Investigator Met with Complainant
+             Interaction
+                 On April 29, 2026, I met with Mr. Dustin Williams. Mr. Williams was most concerned with three fruit trees and a lilac bush on
+                 his property. The three young fruit trees all had black buds. They also appeared to be rather water logged. One of the fruit
+                 trees had standing water at the base and was not standing upright. Symptoms appeared to be environmentally related. Mr.
+                 Williams then showed me a dying, necrotic lilac. The impacted lilac was right next to a healthy lilac. There were no farm fields
+                 immediately adjacent to the property. No pattern of drift was observed.
+
+                 Photographs of the property were taken.
+                       Attachments
+
+
+
+
+                               File 194409          File 194418         File 194419          File 194420         File 194421          File 194422
+
+
+
+
+                               File 194423          File 194424         File 194425          File 194410         File 194411          File 194412
+
+
+
+
+                               File 194413          File 194414         File 194415          File 194416         File 194417          File 195004
+
+             Original Event:                  Investigation Activity (Pesticide) #9847
+             Subject:                         Dustin Williams
+             Submitted By:                    Elizabeth C. Carter
+
+04/29/2026 External Lab Sample Collected
+           Original Event:          External Lab Sample Collection #358760 (X26-76E2A2)
+           Client:                  Dustin Williams
+           Submitted By:            Elizabeth C. Carter
+           Lab:                     Purdue Plant and Pest Diagnostic Laboratory
+           Sample:                  X26-76E2A2 | All photos, while taken onsite at the Williams property, were submitted to the
+                                         Purdue Pest & Diagnostic Lab (PPDL). No physical samples were collected because fruit
+                                         trees were completely defoliated (looked dead).
+           Attachments:             File 194406; carter PPDL Dustin Williams PS 26-0131.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1uQ7/1vks/OzA/hrKEO.GhIvuRRVvBpAc62TneA_atoYd
+                                            gnNSyRHs_q_8-
+
+
+05/06/2026 Received External Lab Report
+              The PPDL report stated the following in part, "The photos show multiple dead Prunus spp. trees. One is standing at an angle,
+              which means that the roots did not establish and it was not anchored well. Photos show standing water in some of the
+              planting holes, which suggests that there is a "bathtub" effect occurring where the heavy native soil is holding a significant
+              amount of water that is draining through the potting media surrounding the roots of the plant. This leads to slow drainage,
+              standing water, and drowned roots. This may be affecting each of the trees, but if it is only affecting one tree and not the
+              others, I still suspect that transplant shock/stress is likely playing a part as well.
+
+                 The lilacs all appear affected, though the images show some plants are healthier than others. Branch tip dieback is present on
+                 all plants. This could be caused by cold injury, with the worst-affected plants receiving more damage. Plants that are more
+                 damaged could also be dealing with root stress, given the drainage issues in this location. The more stressed a plant is, the
+                 more damage they are likely to receive due to environmental stressors and the more likely they are predisposed to diseases.
+                 Branch tip dieback could also be associated with a canker-type pathogen. Lilacs are highly susceptible to Botryosphaeria, a
+                 fungal canker-causing pathogen, which could be present and causing some of the tip-dieback. I do not suspect herbicide
+                 injury occurred in this situation. While I am not entirely sure the primary cause for the lilac branch dieback, I suspect
+                 multiple things are likely contributing to plant stress."
+             Original Event:                  External Lab Report #358763 (X26-76E2A2)
+             Submitted By:                    Elizabeth C. Carter
+             Sample:                          X26-76E2A2
+              Attachments:                       File 194426; PPDL final Dustin Williams.pdf
+                                                    https://ocm.oisc.purdue.edu/p/f/i/6Qf/1uQ7/1vkv/OzU/FCs_WHSXi9uoA.fc7k4j3NQnFR8meh
+                                                        Vny5XzS2csOi0-
+
+
+  05/13/2026 Case Closed; Documentary Only
+                This was a documentary pesticide exposure investigation only. No evidence was collected to assess the potential source of
+                the exposure or whether pesticides were used consistent with state or federal pesticide laws and regulations.
+              Original Event:                    Compliance Activity #2789
+              Primary:                           Dustin Williams
+              Submitted By:                      Aaron P. Kreider
+
+  05/14/2026 Notice of Case Closure Mailed to Complainant
+             Original Event:          Outgoing Mail #5304
+             To:                      Dustin Williams
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 195072; PS26-0131 - Dustin Williams - Case Closed Letter 5-14-2026.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6Qf/1uQ7/1vpW/OKk/OICPIA2tV6oB_KO8.ncI_mI5cQDEtAy
+                                             yWKZ.7bErNqU-
+
+
+
+Chain of Custody
+No electronic chain of custody (CoC) found. Refer to paper CoC in instances where samples were collected.
+
+
+Outstanding Holds (as of 10/29/2026)
+No holds found
+
+
+                    This record was generated on October 29, 2026, 12:32 PM EDT. Information displayed may contain errors or omissions.
+                                    Official records may only be obtained directly from the Office of Indiana State Chemist.
+

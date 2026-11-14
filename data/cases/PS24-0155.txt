@@ -1,0 +1,560 @@
+                     This record was generated on October 29, 2026, 12:32 PM EDT. Information displayed may contain errors or omissions.
+                                     Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS24-0155
+    Agency         Office of Indiana State Chemist
+
+  Department       Pesticide
+
+   Originated      05/31/2024
+
+  Assigned To      Paul Jay Kelley
+
+     Status        Closed
+
+
+Involved Parties
+              Complainant              Tammy Kartes
+                                       Westfield, IN 46074
+
+              Respondent               Aaron Matthew Sheller
+                                       Noblesville, IN 46060
+
+                Agency                 Purdue Receivables & Collections
+
+
+Overviews
+  01/21/2025 Investigation Summary
+             On May 30, 2024, Complainant stated a herbicide application made to a neighboring farm field injured ornamentals on her
+             property.
+                On June 10, 2024, a site investigation showed characteristic symptoms of pesticide exposure to vegetation on property.
+                On June 11, 2024, PPDL reported the following, "Symptoms consistent with exposure to synthetic auxin herbicides were present
+                on the physical sample and seen in many of the photos.
+                On June 26, 2024, applicator documented an application on June 6, 2024, between 11:00am and 12:15am applying (GUP)Storen
+                (EPA Reg. #100-1735, active ingredients Metolachlor, mesotrione, pyroasulfone, and bicyclopyrone), (RUP)Atrazine (EPA Reg.
+                #1381-158, active ingredient atrazine), (GUP)Primero (EPA Reg. #83100-8-83979, active ingredient nicosulfuron) and
+                (GUP)Stigmata (EPA Reg. #91234-60, active ingredient clopyralid).
+                On January 6, 2024, OISC's Residue Lab reported the detection of atrazine (Active ingredient found in Agrisolutions Atrazine 4L
+                applied on June 6, 2024). In addition, the active ingredients mesotrione, metolachlor, and pyroxasulfone were detected. These
+                active ingredients are found in Storen, also applied on June 6, 2024.
+                Wind data collected from ASOS/AWOS weather stations indicated the wind was blowing out of the west-southwest, south-
+                southwest and southwest at the time of the applications blowing toward the complainant's property.
+                Submitted By:                     Paul Jay Kelley
+                Role:                             Investigator
+                Drift:                            Confirmed
+
+  01/22/2025 Disposition Summary
+             Aaron M. Sheller was cited for violation of section 65(20) of the Indiana Pesticide Use and Application Law for applying a pesticide
+             in a manner that allowed it to drift from the target site in a sufficient quantity to cause an adverse effect to a nontarget site. A civil
+             penalty in the amount of $1,000.00 was assessed as prescribed by I.C. 15-16-5-66(d)(11). Consideration was given to the fact a
+             restricted use pesticide was involved and there was an adverse effect. Mr. Sheller stated he wanted to plead "no contest" to case
+             ps24-0155.
+                Submitted By:                     George Saxton
+                Role:                             Compliance Officer
+
+
+Chronology of Events
+  05/30/2024 Intake Referral Filed
+                 Complainant stated a herbicide application made to a neighboring farm field injured ornamentals on her property.
+                Original Event:                   Intake Referral (Pesticide) #3435
+                Complainant:                      Tammy Kartes
+                Respondent:                       Unknown
+                Submitted By:                     Joseph D. Becovitz
+                Assigned To:                      Paul Jay Kelley
+
+  05/31/2024 Case Created
+          Original Event:                 Case PS24-0155
+          Submitted By:                   Joseph D. Becovitz
+          Assigned To:                    Paul Jay Kelley
+
+06/10/2024 Investigator Met with Complainant
+          Photographs
+              On June 10, 2024, I met with Tammy Kartes. Mrs. Kartes stated she has symptoms on vegetation in her front yard catty
+              corner to a farm field. In addition, Mrs. Kartes advised that her grape arbor and catalpa tree have injury. Symptoms' include
+              cupped and strapped leaves. Some leaves are stunted or droopy.
+              I photographed the property and collected vegetation samples to be visually analyzed by Purdue's Plant and Pest Diagnostic
+              Lab (PPDL). In addition I collected samples to be analyzed by OISC's Residue Lab.
+                    Attachments
+
+
+
+
+                            File 149453         File 149454         File 149455         File 149456         File 149457         File 149458
+
+
+
+
+                            File 149459         File 149460         File 149461         File 149462         File 149463         File 149464
+
+
+
+
+                            File 149465         File 149466         File 149467         File 149468         File 149469         File 149470
+
+
+
+
+                            File 149471         File 149472         File 149473         File 149474         File 149475         File 149476
+
+
+
+
+                            File 149477         File 149478         File 149479         File 149480         File 149481         File 149482
+
+
+
+
+                            File 149483         File 149484         File 149485         File 149486         File 149487         File 149488
+
+
+
+
+                            File 149489         File 149490         File 149491         File 149492
+           Screenshots
+               Site Diagram of scene showing collected samples and wind blowing out of the south and west reported by applicator, Aaron
+               Sheller.
+                     Attachments
+                         File 162247; Site Diagram.pdf
+                            https://ocm.oisc.purdue.edu/p/f/i/6Qf/1g8w/1gum/GcT/OqSZnA4zAWVBJiD1scZm1.67eersMu0tLiE8P4wQsHs-
+
+           Original Event:                Investigation Activity (Pesticide) #7450
+           Subject:                       Tammy Kartes
+           Submitted By:                  Paul Jay Kelley
+
+06/10/2024 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #2240
+           Client:                   Tammy Kartes
+           Firm Representative:      Tammy Kartes
+           Submitted By:             Paul Jay Kelley
+           Attachments:              File 149493; ppdl current form23.pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6Qf/1g8w/1gun/CTb/TypkgB40Gz6RZ8GribBidj0I2ArO8NKs
+                                            5IZh37zfsrs-
+
+
+06/10/2024 External Lab Sample Collected
+           Original Event:          External Lab Sample Collection #301716 (X24-C528A7)
+           Client:                  Tammy Kartes
+           Submitted By:            Paul Jay Kelley
+           Lab:                     Purdue Plant and Pest Diagnostic Laboratory
+           Sample:                  X24-C528A7 | misc. vegetation
+           Attachments:             File 149494; ppdl current form23.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1g8w/1guo/CTc/HNvEp6JYJ1e8OOhGvgNb7sp5EdjXrN
+                                           DOhC14HeMc_h4-
+
+
+06/10/2024 Residue Samples Collected
+           Original Event:         Residue Collection #301717 (24-4-0208 8)
+           Client:                 Tammy Kartes
+           Submitted By:           Paul Jay Kelley
+           Sample:                 24-4-0208 8 | Veg; Comp; Target
+           Sample:                 24-4-0209 0 | Soil; Comp; 0-2"; Target
+           Sample:                 24-4-0210 0 | Veg; Comp; OFF-T, Front Yard
+           Sample:                 24-4-0211 6 | Veg; Comp; OFF-T, Back Yard
+           Sample:                 24-4-0212 8 | Veg; Comp; OFF-T
+
+06/10/2024 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #863
+           Submitted By:             Paul Jay Kelley
+           Target Analyte:           Roundup powermax3
+           Target Analyte:           Shredder 2,4D Lv4
+           Target Analyte:           Storen
+           Target Analyte:           atrazine
+           Target Analyte:           Primero
+           Target Analyte:           Stigmata
+           PPLS Labels:              000100-01735-20230602.pdf
+                                        https://www3.epa.gov/pesticides/chem_search/ppls/000100-01735-20230602.pdf
+
+                                          001381-00102-20150622.pdf
+                                            https://www3.epa.gov/pesticides/chem_search/ppls/001381-00102-20150622.pdf
+
+                                          001381-00158-20211110.pdf
+                                            https://www3.epa.gov/pesticides/chem_search/ppls/001381-00158-20211110.pdf
+
+                                          000524-00659-20200317.pdf
+                                            https://www3.epa.gov/pesticides/chem_search/ppls/000524-00659-20200317.pdf
+
+                                          083100-00008-20240429.pdf
+                                            https://www3.epa.gov/pesticides/chem_search/ppls/083100-00008-20240429.pdf
+
+                                          091234-00060-20180307.pdf
+                                            https://www3.epa.gov/pesticides/chem_search/ppls/091234-00060-20180307.pdf
+
+           Attachments:                   File 151285; AGRISOLUTIONS ATRAZINE 4L.pdf
+                                             https://ocm.oisc.purdue.edu/p/f/i/6Qf/1g8w/1guv/Dm5/292_4XGo6Sz3U2xtn2oTLuvdrCRz9x
+                                                 OqnP9wGHGnhAs-
+                                             File 151284; PRIMERO AGRICULTURAL HERBICIDE.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1g8w/1guv/Dm4/njxDFZs7_a5zkj6XZ44KeJYjl_0_7coM
+                                                    Cl9_oeg65TE-
+
+                                             File 151280; ROUNDUP POWERMAX 3 HERBICIDE.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1g8w/1guv/Dm0/LJpFtUkjrjZjC3fOxeYvah6mey9a4jb4m
+                                                    MpI_3ISRVA-
+
+                                             File 151281; SHREDDER 2,4-D LV4.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1g8w/1guv/Dm1/DjvCRcAPHUXdQnAGQO0WAl_AB7sd
+                                                    68Y76BJqqxof1JM-
+
+                                             File 151282; STIGMATA HERBICIDE.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1g8w/1guv/Dm2/43v9eZJePhsFfdIKpQJmGA_kMg_X_6
+                                                    ZJi2s7U7GPh3U-
+
+                                             File 151283; STOREN SYNGENTA.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1g8w/1guv/Dm3/v35xYz0_GyFZz2DZF.io7Nkaem6l1r06
+                                                    P1N.F3QoJew-
+
+
+06/11/2024 Received External Lab Report
+              On June 11, 2024, PPDL reported the following, "Symptoms consistent with exposure to synthetic auxin herbicides were
+              present on the physical sample and
+              seen in many of the photos. Some photos showed possible contact burn on weeds and serviceberry."
+            Original Event:                  External Lab Report #301781 (X24-C528A7)
+            Submitted By:                    Paul Jay Kelley
+            Sample:                          X24-C528A7
+            Attachments:                     File 149565; FinalReport_Jay Kelley.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1g8w/1gvr/CUl/P9kZpxOQqySrI1VFqOTowRZyt2jbxgyn
+                                                    NmPYEiQb.rM-
+
+
+06/26/2024 Investigator Received Fax/Email from Applicator
+            Records
+                On June 26, 2024, I received completed Pesticide Investigation Inquiry (PPI) forms from Aaron Sheller. Mr. Sheller farms and
+                maked pesticide applications to the farm field west of the complainants property. Mr. Sheller documented he made an
+                application on April 27, 2024, between 10:50am and 12:00pm applying (GUP)Roundup PowerMax3 (EPA Reg. #524-659,
+                active ingredient glyphosate) and (GUP)Shredder 2, 4D LV4 (EPA Reg. #1381-102, active ingredient 2, 4D). Mr. Sheller
+                documented the wind was out of the southwest at under 15 mph measured by a phone application.
+                In addition, Mr. Sheller documented an second application on June 6, 2024, between 11:00am and 12:15am applying
+                (GUP)Storen (EPA Reg. #100-1735, active ingredients Metolachlor, mesotrione, pyroasulfone, and bicyclopyrone),
+                (RUP)Atrazine (EPA Reg. #1381-158, active ingredient atrazine), (GUP)Primero (EPA Reg. #83100-8-83979, active ingredient
+                nicosulfuron) and (GUP)Stigmata (EPA Reg. #91234-60, active ingredient clopyralid).
+                      Attachments
+                          File 151278; 2024-06-25 13.26.28.pdf
+                             https://ocm.oisc.purdue.edu/p/f/i/6Qf/1g8w/1gXO/DlY/0WFctcj0IYb.WJkveV51loaKyzxiTDw0cJZOjubZ73M-
+
+                              File 151279; 2024-06-25 13.27.50.pdf
+                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1g8w/1gXO/DlZ/ke41qpQcMTEEcW9YMAcJY3403boWBRx8mgZJHvs2eSo-
+
+            Original Event:                  Investigation Activity (Pesticide) #7558
+            Subject:                         Aaron M Sheller
+            Submitted By:                    Paul Jay Kelley
+
+08/19/2024 Received Residue Lab Report Superseded (v1 of 2)
+            Lab Remarks
+                Case was marked "no analysis required" by mistake. Analysis scheduled. Will send updated report.
+            Original Event:                  Residue Lab Report #308122 (301717-R2671)
+            Submitted By:                    SYSTEM
+            Lab Report:                      Lab Report 301717-R2671.pdf
+
+01/08/2025 Received Residue Lab Report Current (v2 of 2)
+            Investigatory Summary
+                On January 6, 2024, OISC's Residue Lab reported the detection of atrazine (Active ingredient found in Agrisolutions Atrazine
+                4L applied on June 6, 2024). In addition, the active ingredients mesotrione, metolachlor, and pyroxasulfone were detected.
+                These active ingredients are found in Storen, also applied on June 6, 2024.
+            First Page of Lab Report
+
+
+
+
+            Original Event:                   Residue Lab Report #317462 (301717-R2975)
+            Submitted By:                     SYSTEM
+            Lab Report:                       Lab Report 301717-R2975.pdf
+
+01/21/2025 Wind Data Researched
+              Wind data collected from ASOS/AWOS weather stations indicated the wind was blowing out of the west-southwest, south-
+              southwest and southwest at the time of the applications blowing toward the complainant's property.
+            Indianapolis Executive Airport
+                Zionsville, Indiana (3.29 miles NW of site)
+                 Time     Direction Speed (mph)
+                 1115am WSW          4.6
+                 1135am W            6.9
+                 1215pm W            6.9
+
+            Indianapolis Metropolitan Airport
+                Fishers, Indiana (10.18 miles SE of site)
+                Time       Direction Speed (mph)
+                 1115am SSW          4.60
+                 1135am SSW          4.6
+                 1215pm SW           3.45
+
+            Anderson Muni Airport-Aid
+                Anderson, Indiana (31.27 miles NE of site)
+                 Time     Direction Speed (mph)
+                 1115am SW           4.6
+                 1135am SW           5.75
+                 1215pm SW           4.6
+
+            Attachments
+                 File 162595; asos 6-6-24.txt
+                    https://ocm.oisc.purdue.edu/p/f/i/6Qf/1g8w/1kNh/Giv/Xou5dqlIwgvgFCbfPcm6xSsY5Z1cSTY3rWWvvSD094M-
+
+            Original Event:                   Wind Data #248
+            Submitted By:                     Paul Jay Kelley
+            Date of Weather:                  06/06/2024
+
+01/22/2025 Proposed Judgement; Civil Penalty Assessed
+            Civil Penalty
+                Aaron M. Sheller was cited for violation of section 65(20) of the Indiana Pesticide Use and Application Law for applying a
+                pesticide in a manner that allowed it to drift from the target site in a sufficient quantity to cause an adverse effect to a
+                nontarget site. A civil penalty in the amount of $1,000.00 was assessed as prescribed by I.C. 15-16-5-66(d)(11). Consideration
+                was given to the fact a restricted use pesticide was involved and there was an adverse effect.
+             Original Event:                  Judgement #1826
+             Primary:                         Aaron M Sheller
+             Submitted By:                    George Saxton
+             Legal Citation:                  IC 15-16-5-65(20)
+             Penalty Amount:                  1000
+
+02/12/2025 Notice of Proposed Enforcement Mailed to Target
+           Original Event:          Outgoing Mail #3937
+           To:                      Aaron M Sheller
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7022 2410 0002 6982 7200
+           Enclosed:                Notice of Proposed Enforcement
+           Attachments:             File 164139; PS24-0155 Proposed CIT-CP - Aaron M. Sheller 2-12-25.docx
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1g8w/1lkD/GHp/sM2AcptmmNoJGOld3Ecvu53VRoAGr
+                                           YHIp7oupew8yJs-
+
+
+02/26/2025 Informal Review Occurred
+               Aaron Sheller sent in an email requesting a conference to discuss his case. OISC investigator Jay Kelley was notified for his
+               input as well.
+             Original Event:                  Compliance Activity #2387
+             Primary:                         Aaron M Sheller
+             Submitted By:                    George Saxton
+             Stage:                           Informal Review
+             Attachments:                     File 164989; PS24-0155.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1g8w/1lEe/GV7/lyM1FydYeWNgXY1r1GDFPDRuRtDNa
+                                                     mczn8tZ4ziFgS4-
+
+
+03/06/2025 Mail Confirmation Not Received for Target
+              According to USPS tracking, there was a delivery attempt made on February 25, 2025. Certified mail is assumed to have not
+              been received.
+             Original Event:                  Compliance Receipt #2783
+             Subject:                         Aaron M Sheller
+             Submitted By:                    Jacob A. Hatfield
+             USPS:                            7022 2410 0002 6982 7200
+             Attachments:                     File 166465; CM 7022 2410 0002 6982 7200 - Aaron M. Sheller - PS24-0155 - Returned 3-17-
+                                                   2025.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1g8w/1lSN/HiV/hHnuuyOKlhfjJgaQ.TjA1Y9yUdMsgCoT
+                                                     aCjFBddOYBg-
+
+                                              File 165541; CM 7022 2410 0002 6982 7200 - Aaron M. Sheller - PS24-0155 - USPS Tracking
+                                                   Delivery Attempt 2-25-2025.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1g8w/1lSN/H41/QZMgFDsKbYe9KHMFtqk9DK.x6EHdI
+                                                     WbPe3ysEplRF7k-
+
+
+03/06/2025 Mail Confirmation Assumed for Target
+              As of March 6, 2025, regular mail has not been returned to OISC. It is assumed to have been received.
+             Original Event:                  Compliance Receipt #2784
+             Subject:                         Aaron M Sheller
+             Submitted By:                    Jacob A. Hatfield
+
+03/06/2025 Judgement; Civil Penalty Assessed
+             Civil Penalty
+                 Aaron M. Sheller was cited for violation of section 65(20) of the Indiana Pesticide Use and Application Law for applying a
+                 pesticide in a manner that allowed it to drift from the target site in a sufficient quantity to cause an adverse effect to a
+                 nontarget site. A civil penalty in the amount of $1,000.00 was assessed as prescribed by I.C. 15-16-5-66(d)(11). Consideration
+                 was given to the fact a restricted use pesticide was involved and there was an adverse effect.
+             Original Event:                  Judgement #1893
+             Primary:                         Aaron M Sheller
+             Submitted By:                    George Saxton
+             Legal Citation:                  IC 15-16-5-65(20)
+             Penalty Amount:                  1000
+
+03/12/2025 Notice of Enforcement Mailed to Target
+           Original Event:         Outgoing Mail #4054
+           To:                     Aaron M Sheller
+           Submitted By:           Jacob A. Hatfield
+           USPS:                   7020 3160 0001 0012 6407
+           Enclosed:               Notice of Enforcement
+             Attachments:                    File 165885; PS24-0155 Final CIT-CP - Aaron M. Sheller 3-12-25.docx
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1g8w/1m2g/H9z/bObVjT38.Waw9ceTDoayRXl4cUMtH
+                                                    wjevhneCUiuhdc-
+
+
+03/19/2025 Received Mail Confirmation for Target
+           Original Event:          Compliance Receipt #2818
+           Subject:                 Aaron M Sheller
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7020 3160 0001 0012 6407
+           Received:                03/19/2025
+           Attachments:             File 167327; CM 7020 3160 0001 0012 6407 - Aaron M. Sheller - PS24-0155 - Received 3-19-
+                                         2025.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1g8w/1msW/HwP/XqXqRVCdlYknQvDL.v1gzX7X0o3GIr
+                                           djrgccPoPTZYs-
+
+                                             File 167328; CM 7020 3160 0001 0012 6407 - Aaron M. Sheller - PS24-0155 - USPS Tracking
+                                                  Proof of Delivery 3-19-2025.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1g8w/1msW/HwQ/0dIAWZt5efLeFHCdXXLXSYdAEco4
+                                                    bWLJ0EBNExlrZPs-
+
+
+09/08/2025 Investigator Called Applicator
+             Activity
+                 On September 8, 2025, I spoke with Aaron Sheller. Mr. Sheller stated he wanted to plead "no contest" to case ps24-0155.
+             Original Event:                 Investigation Activity (Pesticide) #9191
+             Subject:                        Aaron Matthew Sheller
+             Submitted By:                   Paul Jay Kelley
+
+04/29/2026 Warning of Collections Mailed to Target
+              Email to Aaron M. Sheller regarding his conversation with Jay Kelley on September 8, 2025. It was noted he was pleading "no
+              contest" and paying the civil penalty, however, as of today OISC has not received any payment for the civil penalty. To prevent
+              this case from being sent to collections, OISC needs to receive payment for the $1,000.00 civil penalty by May 14, 2026. A
+              copy of the March 12, 2025, enforcement letter was attached for reference.
+
+                 Civil penalty hold was updated to May 14, 2026. Case will be sent to collections if no payment received by then.
+             Original Event:                 Outgoing Mail #5258
+             To:                             Aaron Matthew Sheller
+             Submitted By:                   Joni D. Herman
+             Enclosed:                       Warning of Collections
+             Attachments:                    File 193302; PS24-0155 Email Jay to Geo RE Aaron Sheller CP - 9.8.2025.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1g8w/1uXc/OhM/gO_eBytYGL1gW3uW9fhZYg8_wwPrj
+                                                    Gbk48N2ClQJtbA-
+
+                                             File 193300; PS24-0155 EMAIL to Aaron M. Sheller - Collection WRN 4.29.2026.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1g8w/1uXc/OhK/0rZRxyqFO2prCzoKSzc62GCoMmLc1
+                                                    VYrjgitCAK97bI-
+
+                                             File 193301; PS24-0155 Final CIT-CP - Aaron M. Sheller 3-12-25.docx
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1g8w/1uXc/OhL/czDbwoHJfXzM_q3OWPAYyD1i4SSVz
+                                                    8o1teX5w9iO.I4-
+
+
+05/20/2026 Penalty Payment Not Received for Target
+              As of May 20, 2026, Aaron M Sheller has not paid the $1,000.00 civil penalty. The case will be forwarded to collections.
+             Original Event:                 Compliance Receipt #3305
+             Subject:                        Aaron M Sheller
+             Submitted By:                   Jacob A. Hatfield
+             Payment Expected:               $1,000.00
+             Payment Received:               $0
+
+05/20/2026 Sent to Collections
+              As of May 20, 2026, Aaron M Sheller had not paid the $1,000.00 civil penalty. The case was closed and forwarded to
+              collections.
+             Original Event:                 Compliance Activity #2800
+             Primary:                        Aaron Matthew Sheller
+             Agency:                         Purdue Receivables & Collections
+             Submitted By:                   Jacob A. Hatfield
+
+05/20/2026 Notice of Case Closure Mailed to Target
+              A notification of collection proceedings/case-closed was also sent via email to Mr. Sheller.
+             Original Event:                  Outgoing Mail #5330
+             To:                              Aaron Matthew Sheller
+             Submitted By:                    Jacob A. Hatfield
+             Enclosed:                        Notice of Case Closure
+             Attachments:                     File 195794; PS24-0155 - Aaron M Sheller - Case Closed Letter - CP FWD.docx
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1g8w/1vCg/OVY/GxGVkyMpEcSFrsVDiHf.7dRo6R86y9
+                                                     ZJT.LgPEnqd7Q-
+
+
+05/20/2026 Notice of Case Closure Mailed to Complainant
+              A case-closed notification was also sent via email to Mrs. Kartes.
+             Original Event:                  Outgoing Mail #5331
+             To:                              Tammy Kartes
+             Submitted By:                    Jacob A. Hatfield
+             Enclosed:                        Notice of Case Closure
+             Attachments:                     File 195795; PS24-0155 - Tammy Kartes - Case Closed Letter 5-20-2026.docx
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1g8w/1vCh/OVZ/TCSS54lb1qSj1P03s_kwfhsAv.lGwdw
+                                                     vTQnvVpfVEg4-
+
+
+06/08/2026 Meeting Occurred
+             On June 8, 2026, I contacted Mr. Sheller due to non-payment of his civil penalty. Mr. Sheller stated he believed he needed to
+             sign a letter to confirm his plea of "no contest" for PS24-0155. I informed Mr. Sheller no signature was needed and his plea
+             was accepted and noted in the case. Mr. Sheller requested OISC resend a letter with payment instructions.
+             Original Event:                  Compliance Activity #2830
+             Primary:                         Aaron Matthew Sheller
+             Submitted By:                    Aaron P. Kreider
+             Stage:                           Disposition
+
+06/08/2026 Response Mailed to Applicator
+              On June 8, 2026, Aaron Sheller requested an email on how to proceed with paying the civil penalty. I sent him an email stating
+              he needs to send check or money order made payable to the Office of Indiana State Chemist and that the collection
+              proceedings would be placed on hold for two (2) weeks to allow time for the payment to be received. If OISC does not receive
+              the payment by June 22, 2026, collection proceedings will continue.
+             Original Event:                  Outgoing Mail #5429
+             To:                              Aaron Matthew Sheller
+             Submitted By:                    Jacob A. Hatfield
+             Enclosed:                        Response
+             Attachments:                     File 197383; PS24-0155 - Aaron M. Sheller Email - Collections Proceeding on Hold Until 6-22-
+                                                   2026.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1g8w/1w4A/PlB/WT2hz3o6g9MUmhxtTWwxWmEn8siO
+                                                     HyLxQmhVPB0CiXs-
+
+
+06/18/2026 Received Penalty Payment for Applicator
+              Civil penalty payment received from client prior to documentation for the case being sent to collections. Collection
+              proceedings terminated.
+             Original Event:                  Compliance Receipt #3356
+             Subject:                         Aaron Matthew Sheller
+             Submitted By:                    Jacob A. Hatfield
+             Payment Expected:                $1,000.00
+             Payment Received:                $1,000.00
+             Attachments:                     File 198566; PS24-0155 - Aaron M. Sheller - CP Received 6-18-2026.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1g8w/1wyE/PEG/fZ5frzWukYdmloUR_ROnZIyhBnweM
+                                                     mdAEA03K1vmZxo-
+
+
+06/18/2026 Notice Mailed to Applicator
+              Mr. Sheller was sent a confirmation letter via regular mail confirming that OISC received the civil penalty payment and that the
+              collection process was being terminated.
+             Original Event:                  Outgoing Mail #5463
+             To:                              Aaron Matthew Sheller
+             Submitted By:                    Jacob A. Hatfield
+             Enclosed:                        Notice
+             Attachments:                     File 198567; PS24-0155 - Aaron M. Sheller - Collections Terminated Letter 6-18-2026.docx
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1g8w/1wyF/PEH/9Zm8.EYsupUR74TEjkR8AL7WYsiV7Y
+                                                     snY.oOlIYxIzw-
+  06/18/2026 Notice Mailed to Complainant
+                Mrs. Kartes was sent a confirmation email and a letter via regular mail confirming that OISC received the civil penalty payment
+                from Aaron M. Sheller and that the collection process was being terminated.
+               Original Event:                   Outgoing Mail #5464
+               To:                               Tammy Kartes
+               Submitted By:                     Jacob A. Hatfield
+               Enclosed:                         Notice
+               Attachments:                      File 198568; PS24-0155 - Tammy Kartes - Collections Terminated Letter 6-18-2026.docx
+                                                    https://ocm.oisc.purdue.edu/p/f/i/6Qf/1g8w/1wyG/PEI/cNlZYQjEhyNG6ISeWqdctHCb_ZO9jrv
+                                                        m6pRt4pdQC7M-
+
+
+
+Chain of Custody
+  06/10/2024 Sample 24-4-0208 8
+             Original Event:                     Chain of Custody #12981 (24-4-0208 8)
+             06/10/2024 11:00:                   Sample Collected by Paul Jay Kelley (Intact)
+             06/11/2024 09:30:                   Sample Delivered to kylo (Intact)
+             06/11/2024 12:37:                   Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/10/2024 Sample 24-4-0209 0
+             Original Event:                     Chain of Custody #12982 (24-4-0209 0)
+             06/10/2024 11:00:                   Sample Collected by Paul Jay Kelley (Intact)
+             06/11/2024 09:30:                   Sample Delivered to kylo (Intact)
+             06/11/2024 12:37:                   Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/10/2024 Sample 24-4-0210 0
+             Original Event:                     Chain of Custody #12983 (24-4-0210 0)
+             06/10/2024 11:00:                   Sample Collected by Paul Jay Kelley (Intact)
+             06/11/2024 09:30:                   Sample Delivered to kylo (Intact)
+             06/11/2024 12:37:                   Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/10/2024 Sample 24-4-0211 6
+             Original Event:                     Chain of Custody #12984 (24-4-0211 6)
+             06/10/2024 11:00:                   Sample Collected by Paul Jay Kelley (Intact)
+             06/11/2024 09:30:                   Sample Delivered to kylo (Intact)
+             06/11/2024 12:37:                   Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/10/2024 Sample 24-4-0212 8
+             Original Event:                     Chain of Custody #12985 (24-4-0212 8)
+             06/10/2024 11:00:                   Sample Collected by Paul Jay Kelley (Intact)
+             06/11/2024 09:30:                   Sample Delivered to kylo (Intact)
+             06/11/2024 12:37:                   Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 10/29/2026)
+No holds found
+
+
+                    This record was generated on October 29, 2026, 12:32 PM EDT. Information displayed may contain errors or omissions.
+                                    Official records may only be obtained directly from the Office of Indiana State Chemist.
+

@@ -1,0 +1,519 @@
+                      This record was generated on October 29, 2026, 12:32 PM EDT. Information displayed may contain errors or omissions.
+                                      Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS25-0237
+    Agency          Office of Indiana State Chemist
+
+  Department        Pesticide
+
+   Originated       07/23/2025
+
+  Assigned To       Paul Jay Kelley
+
+     Status         Closed
+
+
+Involved Parties
+              Complainant              Jordan Jones
+                                       New Palestine, IN 46163
+
+                Applicator             James C Greenwood
+                                       Hattiesburg, MS 39402
+
+                Business               Southmark Aviation Inc
+                                       Hattiesburg, MS 39402
+
+                 Agency                Purdue Receivables & Collections
+
+
+Overviews
+  08/18/2025 Investigation Summary
+             Complainant stated on July 23, 2025 he was driving to work with his windows down, when a helicopter aerial applicator flew over
+             his vehicle, drifting possible herbicide onto his vehicle and his body.
+                 On July 23, 2025, complainants shirt and swabs of complainants truck were collected.
+                 OISC's Residue Lab confirmed direct application levels of Trivapro and Tundra on samples of complainants shirt and truck.
+                 Label language for Trivapro an Tundra state in part, "Do not apply this product in a way that will contact workers or other persons,
+                 either directly or through drift."
+                 Submitted By:                     Paul Jay Kelley
+                 Role:                             Investigator
+                 Drift:                            Confirmed
+
+  08/19/2025 Disposition Summary
+             James C. Greenwood was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow
+             label directions regarding drift to persons. A civil penalty in the amount of $1,000.00 was assessed pursuant to I.C. 15-16-5-66(d)
+             (11) was assessed. Consideration was given to the fact a restricted use pesticide was involved. OISC's Residue Lab confirmed
+             direct application levels of Trivapro and Tundra on samples of complainant's shirt and truck.
+                 Submitted By:                     George Saxton
+                 Role:                             Compliance Officer
+
+
+Chronology of Events
+  07/23/2025 Intake Referral Filed
+                 On July 23, 2025 Jordan Jones contacted OISC to stated that on the morning of July 23, 2025 he was driving to work with his
+                 windows down, when a helocopter aerial applicator flew over his vehicle, drifting possible herbicide onto his vehicle and his
+                 body. Mr. Jones stated he could taste the chemical as it came into his vehicle. Mrs. Jones stated he was on E 300 N just east
+                 of I-65 in Johnson county.
+                 Original Event:                   Intake Referral (Pesticide) #3846
+                 Complainant:                      Jordan Jones
+                 Respondent:                       Unknown
+                 Submitted By:                     Garret A. Creason
+                 Assigned To:                      Paul Jay Kelley
+
+  07/23/2025 Investigator Met with Complainant
+           Photographs
+               On July 23, 2025, I met with Jordan Jones at his place of employment in Franklin, Indiana. Mr. Jones stated that while he was
+               driving to work this morning on east 300 north just east of Interstate 65 in Johnson county, he was sprayed by a blue
+               helicopter making an aerial application to a corn field on the south side of east 300 north. Mr. Jones stated he had his
+               windows cracked and the spray came through the window getting on his shirt and hitting him in the face.
+               I photographed Mr. Jones truck. The truck windshield appeared to have small droplets on it. I swabbed the passenger side
+               windows and the front windshield of Mr. Jones Truck. Mr. Jones provided me with his shirt he was wearing after purchasing
+               an new shirt.
+                      Attachments
+
+
+
+
+                             File 178102         File 178103          File 178104         File 178105         File 178106         File 178107
+
+
+
+
+                             File 178108         File 178109
+
+           Activity
+               On July 23, 2025, I went to east 300 north in Johnson county to the corn field identified by Mr. Jones. I photographed the
+               scene and collected a swab sample from the edge of the road next to the corn field. In addition, I collected a vegetation
+               sample from the corn field.
+           Communication
+               On July 23, 2025, I spoke with the resident who's house is surrounded on 3 sides by the corn field on east 300 north. The
+               individual confirmed an aerial application was done on the cornfield by a blue helicopter.
+           Original Event:                  Investigation Activity (Pesticide) #8928
+           Subject:                         Jordan Jones
+           Submitted By:                    Paul Jay Kelley
+
+07/23/2025 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #3232
+           Client:                   Jordan Jones
+           Firm Representative:      Jordan James
+           Submitted By:             Paul Jay Kelley
+           Attachments:              File 178110; noi.pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pyk/1pyI/KkK/P3OdolsvknHqWZcfoW6UGw9Wk91HU
+                                            84hLVRu_mdtO9U-
+
+
+07/23/2025 Residue Samples Collected
+           Original Event:         Residue Collection #336727 (25-4-0932 0)
+           Client:                 Jordan Jones
+           Submitted By:           Paul Jay Kelley
+           Sample:                 25-4-0932 0 | Veg; Comp; Target
+           Sample:                 25-4-0933 1 | Article; Comp; worn
+           Sample:                 25-4-0934 9 | Swab (Acetone); Trip Blank
+           Sample:                 25-4-0935 4 | Swab (Acetone); Comp; truck
+           Sample:                 25-4-0936 5 | Swab (Acetone); Comp; truck
+           Sample:                 25-4-0937 7 | Swab (Acetone); Comp; road sign
+
+07/23/2025 Case Created
+           Original Event:                  Case PS25-0237
+           Submitted By:                    Garret A. Creason
+           Assigned To:                     Paul Jay Kelley
+
+07/23/2025 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #1032
+           Submitted By:             Paul Jay Kelley
+           Target Analyte:           Trivapro
+           Target Analyte:           Tundra EC
+           PPLS Labels:
+                                            000100-01613-20241030.pdf
+                                              https://www3.epa.gov/pesticides/chem_search/ppls/000100-01613-20241030.pdf
+
+                                            001381-00196-20150630.pdf
+                                              https://www3.epa.gov/pesticides/chem_search/ppls/001381-00196-20150630.pdf
+
+           Attachments:                     File 178131; trivapro.pdf
+                                               https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pyk/1pBc/Kl5/sigqyyGHzfURRdOKRNSKZMqWOFwr
+                                                   Qy3AgZWg7oiMAeE-
+
+                                            File 178132; tundra.pdf
+                                               https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pyk/1pBc/Kl6/G67b43ADAI5NoLu2pQH3FIKdHa.805O
+                                                   Jqyqp_BESnGo-
+
+
+07/24/2025 Investigator Sent Fax/Email to Applicator
+           Records
+               On July 24, 2025, I received records from Southmark Aviation for the aerial application made by James Greenwood on July
+               24, 2025, in Johnson county, Indiana.
+                     Attachments
+                         File 178170; Bright & Kemper As Applied.pdf
+                            https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pyk/1pBZ/KlI/Wn6WbRILGMVMjzoODHGnSp_76Ca7g0OiK7MiKg4B.Ms-
+
+                             File 178171; Bright & Kemper Lagrange Farm.pdf
+                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pyk/1pBZ/KlJ/0tEOBhAYViNq3lbZ5BwYhgdU5GWWaATPUCQbkDjuqfg-
+
+           Original Event:                  Investigation Activity (Pesticide) #8934
+           Subject:                         James C Greenwood
+           Submitted By:                    Paul Jay Kelley
+
+08/08/2025 Received Residue Lab Report Current
+           Investigatory Summary
+               On August 8, 2025, OISC's Residue Lab reported detecting the Active ingredients of Trivapro and Tundra at application levels
+               on Mr. Jones shirt and truck at application levels indicating the aerial application sprayed him and his truck while he drove
+               down the county road in Johnson county, Indiana.
+           First Page of Lab Report
+
+
+
+
+           Original Event:                  Residue Lab Report #338569 (336727-R3107)
+           Submitted By:                    SYSTEM
+           Lab Report:                      Lab Report 336727-R3107.pdf
+
+08/18/2025 Investigation Activity
+            Activity
+                 Label language for Trivapro an Tundra state in part, "Do not apply this product in a way that will contact workers or other
+                 persons, either directly or through drift."
+            Original Event:                   Investigation Activity (Pesticide) #9099
+            Subject:                          Jordan Jones
+            Submitted By:                     Paul Jay Kelley
+
+08/19/2025 Proposed Judgement; Civil Penalty Assessed
+            Civil Penalty
+                 James C. Greenwood was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to
+                 follow label directions regarding drift to persons. A civil penalty in the amount of $1,000.00 was assessed pursuant to I.C. 15-
+                 16-5-66(d)(11) was assessed. Consideration was given to the fact a restricted use pesticide was involved.
+            Civil Penalty
+                 James C. Greenwood was cited for violation of section 65(5) of the Indiana Pesticide Use and Application Law for operating in
+                 a careless/negligent manner. A civil penalty in the amount of $1,000.00 was assessed for this violation pursuant to I.C. 15-16-
+                 5-66(d)(2). Consideration was given to the fact a restricted use pesticide was involved and there was direct application to a
+                 person. OISC's Residue Lab confirmed direct application levels of Travipro and Tundra on samples of complainant's shirt and
+                 truck.
+            Original Event:                   Judgement #2010
+            Primary:                          James C Greenwood
+            Submitted By:                     George Saxton
+            Legal Citations:                  IC 15-16-5-65(2); IC 15-16-5-65(5)
+            Penalty Amount:                   2000
+
+11/20/2025 Notice of Proposed Enforcement Mailed to Target
+           Original Event:          Outgoing Mail #4795
+           To:                      James C Greenwood
+           Submitted By:            Joni D. Herman
+           USPS:                    7022 3330 0001 1980 1147
+           Enclosed:                Notice of Proposed Enforcement
+           Attachments:             File 185842; PS25-0237 Proposed CIT-CP - James C. Greenwood 11-20-2025.docx
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pyk/1skm/Mls/uH9.SVv4kQPHKqyUKXuMDVUA.rizI.Ey
+                                           s79TrA5SN6s-
+
+
+12/07/2025 Mail Confirmation Not Received for Target
+              As of December 7, 2025, the certified mail card has not been returned to OISC. According to USPS tracking, it has been in
+              transit to the next facility since December 4, 2025. It is assumed to have been lost.
+            Original Event:                   Compliance Receipt #3138
+            Subject:                          James C Greenwood
+            Submitted By:                     Jacob A. Hatfield
+            USPS:                             7022 3330 0001 1980 1147
+            Attachments:                      File 186465; CM 7022 3330 0001 1980 1147 - James C. Greenwood PS25-0237 - USPS
+                                                   Tracking In Transit Since 12-4-2025.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pyk/1sxh/Mvv/hT8Lw9kZuiANLpcvaz.Ckr7QYYVVAs9
+                                                      PMzaImbMdHKA-
+
+
+12/07/2025 Mail Confirmation Assumed for Target
+              As of December 7, 2025, regular mail has not been returned to OISC. It is assumed to have been received.
+            Original Event:                   Compliance Receipt #3139
+            Subject:                          James C Greenwood
+            Submitted By:                     Jacob A. Hatfield
+
+12/08/2025 Judgement; Civil Penalty Assessed
+            Civil Penalty
+                 James C. Greenwood was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to
+                 follow label directions regarding drift to persons. A civil penalty in the amount of $1,000.00 was assessed pursuant to I.C. 15-
+                 16-5-66(d)(11) was assessed. Consideration was given to the fact a restricted use pesticide was involved.
+            Civil Penalty
+                 James C. Greenwood was cited for violation of section 65(5) of the Indiana Pesticide Use and Application Law for operating in
+                 a careless/negligent manner. A civil penalty in the amount of $1,000.00 was assessed for this violation pursuant to I.C. 15-16-
+                 5-66(d)(2). Consideration was given to the fact a restricted use pesticide was involved and there was direct application to a
+                 person. OISC's Residue Lab confirmed direct application levels of Travipro and Tundra on samples of complainant's shirt and
+                 truck.
+             Original Event:                  Judgement #2110
+             Primary:                         James C Greenwood
+             Submitted By:                    James M. Trimble
+             Legal Citations:                 IC 15-16-5-65(2); IC 15-16-5-65(5)
+             Penalty Amount:                  2000
+
+01/09/2026 Notice of Enforcement Mailed to Target
+           Original Event:         Outgoing Mail #4899
+           To:                     James C Greenwood
+           Submitted By:           Joni D. Herman
+           USPS:                   7020 3160 0000 9946 8847
+           Enclosed:               Notice of Enforcement
+           Attachments:            File 187030; PS25-0237 Final CIT-CP - James C. Greenwood 1-9-2026.docx
+                                      https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pyk/1sKE/MEC/B2ZvefukB9gFtW61lriL9BByxPIvUp8o
+                                          qiTEggX5p8Q-
+
+
+01/21/2026 Received Mail Confirmation for Target
+           Original Event:          Compliance Receipt #3149
+           Subject:                 James C Greenwood
+           Submitted By:            Joni D. Herman
+           USPS:                    7020 3160 0000 9946 8847
+           Received:                01/21/2026
+           Attachments:             File 189617; CM 7020 3160 0000 9946 8847 - James Greenwood - PS25-0237 - Received 1-21-
+                                         2026.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pyk/1tmk/Nkl/x9dF8pdNvFzshKAU3cJPruB4UepjVwP
+                                           0uSadZA_Izv8-
+
+                                              File 188793; CM 7020 3160 0000 9946 8847 James Greenwood PS25-0237 - Recd. 1-21-26.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pyk/1tmk/N73/VqWilEt.kmH77k.EMPhfKU9Xzk0UshIW
+                                                     r2cnodzDYb4-
+
+
+01/26/2026 Conference Occurred
+              On January 26, 2026, I spoke with the owner of Southmark Aviation, Kent Gunn, who had questions about the case and its
+              process. Mr. Gunn stated the business did not receive notice of enforcement until last week, but advised me that his mail
+              service is known to be unreliable. I informed Mr. Gunn about our findings and what enforcement actions were being proposed
+              to the applicator, James Greenwood. I explained to Mr. Gunn that Mr. Greenwood would have to contact me regarding further
+              discussion and/or review of the case since he was the responsible party. Mr. Gunn stated he would have Mr. Greenwood
+              contact me soon.
+             Original Event:                  Compliance Activity #2683
+             Primary:                         Southmark Aviation Inc
+             Submitted By:                    James M. Trimble
+             Stage:                           Disposition
+
+02/02/2026 Informal Review Occurred
+               On February 2, 2026, Mr. Greenwood and I had an informal review regarding his case, via telephone. Mr. Greenwood advised
+               me he did not agree with are assessment that he applied in a careless and negligent manner. Mr. Greenwood stated he did
+               not see a vehicle traveling along the road adjacent to the target field while he was applying and would have stopped if he saw
+               a person or a vehicle in his application zone.
+
+                 After I reviewed the case and finding Mr. Greenwood has no past violations with OISC, I don't believe Mr. Greenwood acted in
+                 a careless and negligent manner. I advised Mr. Greenwood that I would remove the careless and negligent violation with the
+                 $1,000.00 civil penalty associated with it, but would still be in violation of section 65(2) of the Indiana Pesticide Use and
+                 Application Law for failure to follow label directions regarding contact to people. Mr. Greenwood agreed with the amended
+                 judgement.
+             Original Event:                  Compliance Activity #2692
+             Primary:                         James C Greenwood
+             Submitted By:                    James M. Trimble
+             Stage:                           Informal Review
+
+02/02/2026 Amended Judgement; Civil Penalty Assessed
+             Civil Penalty
+                 James C. Greenwood was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to
+                 follow label directions regarding drift to persons. A civil penalty in the amount of $1,000.00 was assessed pursuant to I.C. 15-
+                 16-5-66(d)(11) was assessed. Consideration was given to the fact a restricted use pesticide was involved. OISC's Residue
+                 Lab confirmed direct application levels of Trivapro and Tundra on samples of complainant's shirt and truck.
+             Original Event:                 Judgement #2149
+             Primary:                        James C Greenwood
+             Business:                       Southmark Aviation Inc
+             Submitted By:                   James M. Trimble
+             Level:                          Informal Review
+             Legal Citation:                 IC 15-16-5-65(2)
+             Penalty Amount:                 1000
+
+02/25/2026 Notice of Amended Enforcement Mailed to Target
+              Final enforcement was sent certified mail. A copy was also emailed to Southmark Aviation, Inc. (southmark.nr@gmail.com)
+             Original Event:                 Outgoing Mail #4981
+             To:                             James C Greenwood
+             Submitted By:                   Joni D. Herman
+             USPS:                           7022 3330 0001 1980 3745
+             Enclosed:                       Notice of Amended Enforcement
+             Attachments:                    File 188977; PS25-0237 Email Final Enf. for J. Greenwood to Southmark Aviation Inc. 2-25-
+                                                  26.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pyk/1tqj/Na1/PBgWYFQymYf1t2q1qhXzZXQZHFl5Rsi
+                                                    R9Tj60JRdLA0-
+
+                                             File 188976; PS25-0237 Final CIT-CP - James C. Greenwood 2-25-26.docx
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pyk/1tqj/Na0/tQssIrb.XRjpT11xMq6o_G2d2_Byeuxsm
+                                                    QQMqZ.l_NU-
+
+
+03/19/2026 Event Occurred
+              On March 19, 2026, Kent Gunn (owner) of Southmark Aviation, left a voice message for Mitch Trimble. He had a few
+              questions regarding the allegations against James Greenwood that he wanted to discuss. Interim Compliance Officer, Jay
+              Kelley, returned Mr. Gunn's call on March 20, 2026. Per the attached email from Jay Kelley, no further action is needed and
+              the company will be paying the civil penalty.
+             Original Event:                 Compliance Activity #2740
+             Primary:                        Southmark Aviation Inc
+             Submitted By:                   Joni D. Herman
+             Stage:                          Disposition
+             Attachments:                    File 190501; PS25-0237 Email from J. Kelley RE Convo with Kent Gunn 3.20.26.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pyk/1tX9/NyB/6xVZFl1ZtvZ75ybt_kUq8aONNwwYBM
+                                                    6bFURAyXES7tY-
+
+                                             File 190500; PS25-0237 VM from Kent Gunn (6014085375) of Southmark Aviation RE James
+                                                  Greenwood 3.19.26.mp3
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pyk/1tX9/NyA/CYwdL9Thm0vLJeEGmbNGls9kc7TbG
+                                                    Xr.Yx9Ujup5q2s-
+
+
+03/19/2026 Received Mail Confirmation for Target
+           Original Event:          Compliance Receipt #3250
+           Subject:                 James C Greenwood
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7022 3330 0001 1980 3745
+           Received:                03/19/2026
+           Attachments:             File 190531; CM 7022 3330 0001 1980 3745 - James Greenwood - PS25-0237 - Recveived 3-
+                                         19-2026.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pyk/1tXB/Nz5/rIkzuUzhap1ESRgPMDu5s0quxfqOLl4S
+                                           HNirVTLlSEM-
+
+
+05/13/2026 Penalty Payment Not Received for Applicator
+              As of May 13, 2026, James C. Greenwood has not paid the $1,000.00 civil penalty. The case will be forwarded to collections.
+             Original Event:                 Compliance Receipt #3297
+             Subject:                        James C Greenwood
+             Submitted By:                   Jacob A. Hatfield
+             Payment Expected:               $1,000.00
+             Payment Received:               $0
+
+05/13/2026 Sent to Collections
+              As of May 13, 2026, James C Greenwood had not paid the $1,000.00 civil penalty. The case was closed and forwarded to
+              collections.
+             Original Event:                 Compliance Activity #2788
+             Primary:                        James C Greenwood
+             Agency:                         Purdue Receivables & Collections
+             Submitted By:                   Jacob A. Hatfield
+05/13/2026 Notice of Case Closure Mailed to Applicator
+              Notification of collection proceedings
+             Original Event:                 Outgoing Mail #5297
+             To:                             James C Greenwood
+             Submitted By:                   Jacob A. Hatfield
+             Enclosed:                       Notice of Case Closure
+             Attachments:                    File 194987; PS25-0237 - James C. Greenwood - Case Closed Letter - CP FWD.docx
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pyk/1vng/OIX/FWHl.XQE0_zflhLeU0iBfp1TjmzIUP_74k
+                                                    kbu5A0jAo-
+
+
+05/13/2026 Notice of Case Closure Mailed to Complainant
+              A case-closed notification was also sent via email to Mr. Jones.
+             Original Event:                 Outgoing Mail #5298
+             To:                             Jordan Jones
+             Submitted By:                   Jacob A. Hatfield
+             Enclosed:                       Notice of Case Closure
+             Attachments:                    File 194988; PS25-0237 - Jordan Jones - Case Closed Letter 5-13-2026.docx
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pyk/1vnj/OIY/yd96zSUcy5F5vUgJYJFgleLE97l3zCTlZX
+                                                    mLSc2g.uI-
+
+
+05/13/2026 Notice of Case Closure Mailed to Business
+              A case-closed notification was also sent via email to Kent Gunn, owner of Southmark Aviation, Inc.
+             Original Event:                 Outgoing Mail #5299
+             To:                             Southmark Aviation Inc
+             Submitted By:                   Jacob A. Hatfield
+             Enclosed:                       Notice of Case Closure
+             Attachments:                    File 194989; PS25-0237 - Southmark Aviation, Inc. - Case Closed Letter 5-13-2026.docx
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pyk/1vnk/OIZ/Kbo8J7ve.Gb84bxJ1rUoULdHvc3UU4L
+                                                    _zdxOkNJKS7k-
+
+
+05/18/2026 Compliance Activity
+             Nate Rolison, with Southmark Aviation, sent an email that they would like to take care of the fine and inquired on how to
+             proceed with paying their civil penalty. I replied that he needs to send check or money order made payable to the Office of
+             Indiana State Chemist and that the collection proceedings would be placed on hold for two (2) weeks to allow time for the
+             payment to be received. If OISC does not receive the payment by June 1, 2026, collection proceedings will continue.
+             Original Event:                 Compliance Activity #2798
+             Primary:                        Southmark Aviation Inc
+             Submitted By:                   Jacob A. Hatfield
+             Attachments:                    File 195585; PS24-0175 - Southmark Aviation, Inc. - Email from Nate Rolison 5-18-2026.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pyk/1vzb/OSB/1q.TqYkRU.A2bCcjsuJlpGSUcPol9Iag
+                                                    WvpAHHLmktA-
+
+                                             File 195586; PS24-0175 - Southmark Aviation, Inc. - Email Response to Nate Rolison 5-18-
+                                                  2026.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pyk/1vzb/OSC/PDs1MVutZGClArMV21p4DpURrfmx8B
+                                                    kneNkpf0FI67M-
+
+
+06/05/2026 Received Penalty Payment for Applicator
+              Civil penalty payment received from client prior to documentation for the case being sent to collections. Collection
+              proceedings terminated.
+             Original Event:                 Compliance Receipt #3337
+             Subject:                        James C Greenwood
+             Submitted By:                   Jacob A. Hatfield
+             Payment Expected:               $1,000.00
+             Payment Received:               $1,000.00
+             Attachments:                    File 197255; PS25-0237 - James C. Greenwood - CP Received 6-5-2026.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pyk/1w1E/Pjx/HPfD9VfdmjKUPWWfs9Bby8ogTlNwzj
+                                                    WZYX6em1i1c2g-
+
+
+06/05/2026 Notice Mailed to Applicator
+              Mr. Greenwood was sent a confirmation letter via regular mail confirming that OISC received the civil penalty payment and
+              that the collection process was being terminated.
+             Original Event:                 Outgoing Mail #5409
+             To:                             James C Greenwood
+             Submitted By:                   Jacob A. Hatfield
+             Enclosed:                       Notice
+               Attachments:                    File 197257; PS25-0237 - James C. Greenwood - Collections Terminated Letter 6-5-2026.docx
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pyk/1w1F/Pjz/cwHlumJRI07gVMWe82.bLJ4ihBhpPiB1
+                                                      bg7acuqlGLc-
+
+
+  06/05/2026 Notice Mailed to Business
+                Mr. Rolison was sent a confirmation email and a letter via regular mail confirming that OISC received the civil penalty payment
+                from James Greenwood and that the collection process was being terminated.
+               Original Event:                 Outgoing Mail #5410
+               To:                             Southmark Aviation Inc
+               Submitted By:                   Jacob A. Hatfield
+               Enclosed:                       Notice
+               Attachments:                    File 197258; PS25-0237 - Southmark Aviation, Inc. - Collections Terminated Letter 6-5-
+                                                    2026.docx
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pyk/1w1G/PjA/XrV9m118F47MDjNmJtiuCNyPRULYyI
+                                                      RrAMdf6QA8qFQ-
+
+
+  06/05/2026 Notice Mailed to Complainant
+                Mr. Jones was sent a confirmation email and a letter via regular mail confirming that OISC received the civil penalty payment
+                from James Greenwood and that the collection process was being terminated.
+               Original Event:                 Outgoing Mail #5411
+               To:                             Jordan Jones
+               Submitted By:                   Jacob A. Hatfield
+               Enclosed:                       Notice
+               Attachments:                    File 197259; PS25-0237 - Jordan Jones - Collections Terminated Letter 6-5-2026.docx
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pyk/1w1H/PjB/cYWG9slCFRBVkZ5ck1fnXon1HtUx8Va
+                                                      H7r4iz_YuyJk-
+
+
+
+Chain of Custody
+  07/23/2025 Sample 25-4-0932 0
+             Original Event:                   Chain of Custody #18991 (25-4-0932 0)
+             07/23/2025 13:30:                 Sample Collected by Paul Jay Kelley (Intact)
+             07/24/2025 10:01:                 Sample Delivered to Kylo (Intact)
+             07/25/2025 12:07:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/23/2025 Sample 25-4-0933 1
+             Original Event:                   Chain of Custody #18992 (25-4-0933 1)
+             07/23/2025 13:30:                 Sample Collected by Paul Jay Kelley (Intact)
+             07/24/2025 10:01:                 Sample Delivered to Kylo (Intact)
+             07/25/2025 12:07:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/23/2025 Sample 25-4-0934 9
+             Original Event:                   Chain of Custody #18993 (25-4-0934 9)
+             07/23/2025 13:30:                 Sample Collected by Paul Jay Kelley (Intact)
+             07/24/2025 10:01:                 Sample Delivered to Kylo (Intact)
+             07/25/2025 12:07:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/23/2025 Sample 25-4-0935 4
+             Original Event:                   Chain of Custody #18994 (25-4-0935 4)
+             07/23/2025 13:30:                 Sample Collected by Paul Jay Kelley (Intact)
+             07/24/2025 10:01:                 Sample Delivered to Kylo (Intact)
+             07/25/2025 12:07:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/23/2025 Sample 25-4-0936 5
+             Original Event:                   Chain of Custody #18995 (25-4-0936 5)
+             07/23/2025 13:30:                 Sample Collected by Paul Jay Kelley (Intact)
+             07/24/2025 10:01:                 Sample Delivered to Kylo (Intact)
+             07/25/2025 12:07:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/23/2025 Sample 25-4-0937 7
+             Original Event:                   Chain of Custody #18996 (25-4-0937 7)
+             07/23/2025 13:30:                 Sample Collected by Paul Jay Kelley (Intact)
+             07/24/2025 10:01:                 Sample Delivered to Kylo (Intact)
+             07/25/2025 12:07:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 10/29/2026)
+No holds found
+This record was generated on October 29, 2026, 12:32 PM EDT. Information displayed may contain errors or omissions.
+                Official records may only be obtained directly from the Office of Indiana State Chemist.
+

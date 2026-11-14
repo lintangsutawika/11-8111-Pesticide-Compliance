@@ -1,0 +1,197 @@
+                      This record was generated on October 27, 2026, 12:10 PM EDT. Information displayed may contain errors or omissions.
+                                      Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS26-0159
+    Agency          Office of Indiana State Chemist
+
+  Department        Pesticide
+
+   Originated       05/15/2026
+
+  Assigned To       Parker A. Stouffer
+
+     Status         Closed
+
+
+Involved Parties
+              Complainant                Chad Michael Basey
+                                         Alexandria, IN 46001
+
+                Applicator               Patrick Alan Shuter
+                                         Frankton, IN 46044
+
+
+
+Overviews
+  06/15/2026 Investigation Summary
+             Chad Basey alleged that a herbicide application to an adjacent agricultural field caused injury to trees and shrubs on his property,
+             including three amber redwoods. On May 21, 2026, an investigation was conducted as part of a pesticide drift complaint. The
+             property owner was not present during the inspection. Vegetation samples were collected from several ornamental plants
+             exhibiting symptoms of concern, including yellowing needles on a redwood and puckered and curled leaves on a tulip tree. The
+             applicator identified in the case was Patrick Shuter of Shuter Farms. Sample locations were documented and submitted to the
+             Purdue Plant and Pest Diagnostic Laboratory (PPDL) for evaluation. PPDL reported that a maple tree exhibited necrotic leaf
+             spotting and confirmed the presence of anthracnose, a disease known to cause leaf necrosis. The laboratory noted that some
+             spotting could potentially be associated with minor PPO-inhibitor herbicide injury, although this could not be determined
+             conclusively. Other plants examined showed chlorosis and leaf curling. No pathogens were detected on these plants. PPDL
+             indicated that some symptoms could be consistent with herbicide exposure, including glyphosate; however, the findings were not
+             definitive. The laboratory also noted that several of the affected plants appeared to have been recently transplanted and may have
+             been experiencing transplant stress. Additional factors such as soil conditions and potential nutrient deficiencies were identified
+             as possible contributors to the observed symptoms. The property owner was contacted by telephone, informed of the laboratory
+             findings, and provided with a copy of the PPDL report.
+                 Submitted By:                     Parker A. Stouffer
+                 Role:                             Investigator
+
+  09/21/2026 Disposition Summary
+             This was a documentary pesticide exposure investigation only. No evidence was collected to assess the potential source of the
+             exposure or whether pesticides were used consistent with state or federal pesticide laws and regulations.
+                 Submitted By:                     Aaron P. Kreider
+                 Role:                             Compliance Officer
+
+
+Chronology of Events
+  05/14/2026 Intake Referral Filed
+                 Chad Basey stated a herbicide application made to an adjacent farm field injured trees and shrubs on his property including
+                 three amber redwoods.
+                 Original Event:                   Intake Referral (Pesticide) #4080
+                 Complainant:                      Chad Michael Basey
+                 Respondent:                       Unknown
+                 Submitted By:                     Joseph D. Becovitz
+                 Assigned To:                      Parker A. Stouffer
+
+  05/15/2026 Case Created
+             Original Event:                       Case PS26-0159
+             Submitted By:                         Joseph D. Becovitz
+             Assigned To:                          Parker A. Stouffer
+
+  05/21/2026 External Lab Sample Collected
+            Original Event:                   External Lab Sample Collection #360435 (X26-31F971)
+            Client:                           Chad Michael Basey
+            Submitted By:                     Parker A. Stouffer
+            Lab:                              Purdue Plant and Pest Diagnostic Laboratory
+            Sample:                           X26-31F971 | Misc vegetation samples taken for PPDL
+            Attachments:                      File 196164; PPDL PS26-0159.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qd/1vvQ/1vLt/P1W/Gr7xIKo57j0_s0D7F4k5RWvCmQA4_
+                                                     WBS42SuPFjZbA0-
+
+            Photos:
+
+
+
+
+                                                  File 196154         File 196155          File 196156         File 196157
+
+
+
+
+                                                  File 196158         File 196159          File 196160         File 196161
+
+
+
+
+                                                  File 196162         File 196163
+
+05/21/2026 Investigator Met at Location
+            Interaction
+                 On May 21st, 2026, I conducted a site investigation at the complainant's property in Alexandria, Indiana as part of a drift
+                 complaint. The homeonwer was not home at the time. I took samples from redwood bush in the Southwest portion of the
+                 yard. It showed some yellowing needles. I took samples from a small tulip tree in the North portion of the yard. The tulip tree
+                 leaves showed puckered and curled leaves. The samples I took were forwarded to the Purdue Plant and Pest Diagnostic Lab
+                 (PPDL).
+                       Attachments
+                           File 196186; Map of samples.png
+                              https://ocm.oisc.purdue.edu/p/f/i/6Qd/1vvQ/1vLB/P2i/cVi7I61EfU.skcVuL6F96JZx4gcZU4sOQ5XrxvFx3YM-
+
+            Original Event:                   Investigation Activity (Pesticide) #9896
+            Submitted By:                     Parker A. Stouffer
+
+05/21/2026 Notice of Inspection Issued
+              NOI was left in mailbox after collection of samples
+            Original Event:                   Notice of Inspection #3805
+            Client:                           Chad Michael Basey
+            Firm Representative:              Chad Basey
+            Submitted By:                     Parker A. Stouffer
+            Attachments:                      File 196187; -0159_NOI.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qd/1vvQ/1vLC/P2j/UguxGxCtSuXmYwNeId.gkvBejMmSP4
+                                                     bEFQ8Kfp6R6NU-
+
+
+05/21/2026 Investigator Sent Fax/Email to Applicator
+            Communication
+                 Patrick Shuter of Shuter farms was identified and added as the applicator in this case. I attached a map of locations a
+                 samples taken for the Purdue Plant and Pest Diagnostic Lab.
+                       Attachments
+                           File 197892; Map of samples.png
+                              https://ocm.oisc.purdue.edu/p/f/i/6Qd/1vvQ/1wdn/PtO/Os8_fLnI2ciRbaIOeqls0UTQgrZfLiY_9bpAUwlNxdE-
+               Original Event:                  Investigation Activity (Pesticide) #10007
+               Subject:                         Patrick Alan Shuter
+               Submitted By:                    Parker A. Stouffer
+
+  05/25/2026 Received External Lab Report
+                PPDL reported the following:
+                The maple tree on site has necrotic spotting. We incubated some of the foliage and have confirmed that some of the foliage
+                has anthracnose, which is causing leaf necrosis. That being said, there could be some necrotic spotting that could be
+                associated with PPO injury as well, though it may be minor. It is not clear The yew plant has chlorotic and curled new foliage.
+                No pathogens were observed and it is not clear if this could be associated with herbicide injury. Glyphosate can induce
+                chlorosis in affected foliage and in somecases even cause some deformation. Yew, honeylocust and Juniper all show similar
+                symptoms, so it could be due to herbicide exposure (related to glyphosate), but little to no necrotic spotting was observed on
+                the foliage in the photos which could be associated with the PPO inhibitor herbicide (saflufenacil). The yew, honeylocust, and
+                juniper(?) all appear to have been planted within the last two years, which suggests that they are under transplant stress. This
+                could be contributing to general plant stress. Soil pH, which is typically high in Indiana, could be above 7 which can potentially
+                induce nutrient deficiency in plants. The most common nutrient deficiency is iron which can lead to general leaf chlorosis
+                leading to completely bleaching in new foliage if severe enough.
+               Original Event:                  External Lab Report #360506 (X26-31F971)
+               Submitted By:                    Parker A. Stouffer
+               Sample:                          X26-31F971
+               Attachments:                     File 196296; Final Report_PPDL_0159.pdf
+                                                   https://ocm.oisc.purdue.edu/p/f/i/6Qd/1vvQ/1vMC/P44/RP.7QXAT9B6upUtpoy.W7G0B2wnT6
+                                                       1Sruw6BZJ4K_y0-
+
+
+  05/27/2026 Investigator Called Complainant
+               Communication
+                   I made contact with Mr. Basey via phone call. I explained to him the results of the PPDL and forwarded him their results for
+                   the vegetation on his property.
+               Original Event:                  Investigation Activity (Pesticide) #9926
+               Subject:                         Chad Michael Basey
+               Submitted By:                    Parker A. Stouffer
+
+  09/21/2026 Case Closed; Documentary Only
+                This was a documentary pesticide exposure investigation only. No evidence was collected to assess the potential source of
+                the exposure or whether pesticides were used consistent with state or federal pesticide laws and regulations.
+               Original Event:                  Compliance Activity #2937
+               Submitted By:                    Aaron P. Kreider
+
+  09/22/2026 Notice of Case Closure Mailed to Complainant
+             Original Event:          Outgoing Mail #5694
+             To:                      Chad Michael Basey
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 205879; PS26-0159 - Chad M. Basey - Case Closed Documentary Only Letter - 9-22-
+                                           2026.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6Qb/1vvQ/1yLs/RyD/3ExaJdSN2fT.52jXzvXufdwteGoB3jRA
+                                             Mife5kjG75A-
+
+
+  09/22/2026 Notice of Case Closure Mailed to Applicator
+                A case-closed notification was also sent via email to Mr. Shuter.
+               Original Event:                  Outgoing Mail #5695
+               To:                              Patrick Alan Shuter
+               Submitted By:                    Jacob A. Hatfield
+               Enclosed:                        Notice of Case Closure
+               Attachments:                     File 205880; PS26-0159 - Patrick A. Shuter - Case Closed Documentary Only Letter - 9-22-
+                                                     2026.docx
+                                                   https://ocm.oisc.purdue.edu/p/f/i/6Qb/1vvQ/1yLt/RyE/dN0OtWKsjMYZiD46adFcE5u.HlLZIoiPI
+                                                       enkTpnRJ2c-
+
+
+
+Chain of Custody
+No electronic chain of custody (CoC) found. Refer to paper CoC in instances where samples were collected.
+
+
+Outstanding Holds (as of 10/27/2026)
+No holds found
+This record was generated on October 27, 2026, 12:10 PM EDT. Information displayed may contain errors or omissions.
+                Official records may only be obtained directly from the Office of Indiana State Chemist.
+

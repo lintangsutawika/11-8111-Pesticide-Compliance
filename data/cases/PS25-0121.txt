@@ -1,0 +1,496 @@
+                      This record was generated on October 29, 2026, 01:07 PM EDT. Information displayed may contain errors or omissions.
+                                      Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS25-0121
+    Agency          Office of Indiana State Chemist
+
+  Department        Pesticide
+
+   Originated       05/29/2025
+
+  Assigned To       Dylan L. Mack
+
+     Status         Closed
+
+
+Involved Parties
+              Complainant              Kimberly Miller
+                                       Huntington, IN 46750
+
+                 Farmer                Matthew J Bohrer
+                                       Huntington, IN 46750
+
+                Applicator             Tyson Thompson
+                                       Huntington, IN 46750
+
+
+
+Overviews
+  11/02/2025 Investigation Summary
+             On May 29, 2025, Kimberly Miller contacted the Office of the Indiana State Chemist (OISC) to report that her property had been
+             impacted by a neighboring agricultural pesticide application. On June 2, 2025, I, Investigator Mack, conducted an on-site
+             investigation, during which I collected photographs and samples for analysis by Purdue's Plant and Pest Diagnostic Lab (PPDL)
+             and the OISC Residue Lab. Review of the laboratory results indicated a drift pattern originating from the adjacent field to the north
+             of the complainant's property. Subsequent review of the pesticide label revealed violations.
+                 Submitted By:                     Dylan L. Mack
+                 Role:                             Investigator
+                 Drift:                            Confirmed
+
+  11/06/2025 Disposition Summary
+             Tyson Thompson was warned for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow
+             label directions regarding drift and drift management. Consideration was given to the fact it was after Mr. Thompson's application
+             that off-target symptoms appeared. Consideration was also given to the fact Mr. Thompson cooperated during the investigation
+             and this was his first violation of similar nature.
+                 Submitted By:                     George Saxton
+                 Role:                             Compliance Officer
+
+
+Chronology of Events
+  05/29/2025 Intake Referral Filed
+                 On May 29, 2025 Kimberly Miller contacted OISC to state that she believes her property has been injured by a neighboring
+                 agricultural pesticide application. Mrs. Miller stated she multiple trees and plants appear to be injured including tulip, pecan,
+                 and cherry trees as well as other vegetation.
+                 Original Event:                   Intake Referral (Pesticide) #3726
+                 Complainant:                      Kimberly Miller
+                 Respondent:                       Unknown
+                 Submitted By:                     Garret A. Creason
+                 Assigned To:                      Dylan L. Mack
+
+  05/29/2025 Investigator Called Complainant
+                 Photographs
+                     Spoke with Ms. Miller via telephone and set up a time for Monday 6/2/25 at 10 am to meet at her residence. She also stated
+                     she believed the damages to her property came from the field north of her residence that wraps around to the east. She
+                     stated she saw the application take place on May 12th and supplied me with photos of the sprayer in the field that she took.
+                     Attachments
+
+
+
+
+                             File 172896         File 172894         File 172895
+
+           Communication
+               After speaking with Ms. Miller, I made contact with Matthew Bohrer, who she believed was the applicator. Mr. Bohrer stated
+               he was not the one but his employee, Tyson Thompson, was applicating on May 12th in that area. Mr. Bohrer stated Mr.
+               Thompson was not licensed. Mr. Bohrer was supplied a PII form via email and was instructed to forward Mr. Thompson's
+               contact information along with it.
+           Original Event:                 Investigation Activity (Pesticide) #8497
+           Subject:                        Kimberly Miller
+           Submitted By:                   Dylan L. Mack
+
+05/29/2025 Case Created
+           Original Event:                 Case PS25-0121
+           Submitted By:                   Garret A. Creason
+           Assigned To:                    Dylan L. Mack
+
+06/02/2025 Investigator Met with Complainant
+           Photographs
+               On 06/02/25 I, Investigator Mack, conducted an inspection of the above property in reference to a drift complaint. Photos of
+               target fields, symptom showing vegetation, non-symptom showing vegetation were taken. I took samples of vegetation from
+               the property along with soil samples from the north, south, and west fields for the Purdue Residue Lab. Samples of symptom
+               showing trees were also collected for the Purdue Pesticide Diagnostic Lab to examine.
+                      Attachments
+
+
+
+
+                              File 172475        File 172476          File 172477      File 172478        File 172479   File 172480
+
+
+
+
+                              File 172481        File 172482          File 172483      File 172484        File 172485   File 172486
+
+
+
+
+                              File 172487        File 172488          File 172489      File 172490        File 172491   File 172492
+
+
+
+
+                              File 172493        File 172494          File 172470      File 172471        File 172472   File 172473
+
+
+
+
+                              File 172474
+
+            Original Event:                 Investigation Activity (Pesticide) #8508
+            Subject:                        Kimberly Miller
+            Submitted By:                   Dylan L. Mack
+
+06/02/2025 Notice of Inspection Issued
+              PS25-0121
+            Original Event:                 Notice of Inspection #3030
+            Client:                         Kimberly Miller
+            Firm Representative:            Kim Miller
+            Submitted By:                   Dylan L. Mack
+            Attachments:                    File 172495; NOI.pdf
+                                               https://ocm.oisc.purdue.edu/p/f/i/6Qf/1od1/1okY/ISb/IPUT56tK32oNXqBeE7y6HXNtCFdPLq
+                                                   QBpP5_LaBk8qE-
+
+
+06/02/2025 Residue Samples Collected
+           Original Event:         Residue Collection #331885 (25-4-0813 2)
+           Client:                 Kimberly Miller
+           Submitted By:           Dylan L. Mack
+           Sample:                 25-4-0813 2 | Veg; Comp; OFF-T, Grad3
+           Sample:                 25-4-0815 0 | Veg; Comp; OFF-T, Grad2, 100ft W
+           Sample:                 25-4-0817 8 | Veg; Comp; OFF-T, Grad1, 200ft W
+           Sample:                 25-4-0819 7 | Soil; Comp; 2-4"; Target
+           Sample:                 25-4-0821 5 | Soil; Comp; 2-4"; Target
+           Sample:                 25-4-0823 6 | Soil; Comp; 2-4"; Target
+
+06/02/2025 External Lab Sample Collected
+              During my inspection of the property samples were collected for the Purdue Pest Diagnostic Lab.
+           Original Event:                External Lab Sample Collection #331893 (X25-A9F14E)
+           Client:                        Kimberly Miller
+           Submitted By:                  Dylan L. Mack
+           Lab:                           Purdue Plant and Pest Diagnostic Laboratory
+           Sample:                        X25-A9F14E | Samples taken from a black locust tree, Bitter Nut Tree, and Tulip Poplar tree.
+           Attachments:                   File 172496; PPDL-3-OISC.pdf
+                                             https://ocm.oisc.purdue.edu/p/f/i/6Qf/1od1/1ol7/ISc/e_2XkV_lHoawH.sz.Mp5iPecz9v2QHidt8
+                                                 xvCEBW448-
+
+           Photos:
+
+
+
+
+                                              File 172497         File 172498        File 172499       File 172500
+
+
+
+
+                                              File 172501
+
+06/02/2025 Online Investigation Activity
+           Photographs
+               Attached is an image summary of my sample collection.
+                      Sample Collection Map (File 174622)
+
+
+
+
+           Original Event:                Investigation Activity (Pesticide) #8655
+           Submitted By:                  Dylan L. Mack
+
+06/02/2025 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #977
+           Submitted By:             Dylan L. Mack
+           Target Analyte:           RoundUp PMax 3
+           Target Analyte:           Tenkoz Lo-Vol 4
+           Target Analyte:           RoundUp PMax 3
+           Target Analyte:           Barrage EVO
+           PPLS Labels:              042750-00015-20240718.pdf
+                                       https://www3.epa.gov/pesticides/chem_search/ppls/042750-00015-20240718.pdf
+
+                                          000524-00549-20230406.pdf
+                                            https://www3.epa.gov/pesticides/chem_search/ppls/000524-00549-20230406.pdf
+
+                                          000524-00659-20241213.pdf
+                                            https://www3.epa.gov/pesticides/chem_search/ppls/000524-00659-20241213.pdf
+
+                                          005905-00645-20230316.pdf
+                                            https://www3.epa.gov/pesticides/chem_search/ppls/005905-00645-20230316.pdf
+06/03/2025 Received External Lab Report
+              On 06/03/2025 I received PPDL's final report summary stating:
+
+                "Physical samples of red maple, tulip poplar, weigelia and locust show leaf distortion, cupping and curling consistent with
+                exposure to a synthetic auxin herbicide, such as 2,4-D or dicamba. The red maple and walnut (?) had yellow leaves. It's
+                possible they have some damage from glyphosate but high soil pH can cause similar symptoms. A soil test can rule out high
+                soil pH problems. There was no evidence of significant disease or insect problems."
+
+                Report summary provided by Tom Creswell.
+            Original Event:                      External Lab Report #332123 (X25-A9F14E)
+            Submitted By:                        Dylan L. Mack
+            Sample:                              X25-A9F14E
+            Attachments:                         File 172742; FinalReport_Dylan Mack.pdf
+                                                    https://ocm.oisc.purdue.edu/p/f/i/6Qf/1od1/1ooP/IWa/inMtm1hH8hw7gTeWoK7EqSVSt4YxC
+                                                        NVG1Z5M.gnmhbg-
+
+
+06/03/2025 Investigator Called Farmer
+            Investigation Inquiry
+                PII, map information, and spray records were provided by Matthew Bohrer.
+                      Attachments
+                          File 172743; 6-3-2025 Investigation Questionnaire.pdf
+                             https://ocm.oisc.purdue.edu/p/f/i/6Qf/1od1/1op2/IWb/HMo_Sj4Nkxwa_CUJoFDmA2cQDWtsUaUvKzjdw6cHOCg-
+
+                              File 172744; 6-3-2025 Map and Info.pdf
+                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1od1/1op2/IWc/ts.iZ.nQyFdbWoUHonr2AU.UB2q5SnNpsaRXV.xOyUI-
+
+                              File 172745; 6-3-2025 Spray Record.pdf
+                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1od1/1op2/IWd/zhKR09A0VPfynGvVVA5b0mkABUas_d0FKiEso1oR58E-
+
+                 Inquiry Overview
+                      Certified Applicator      Matthew Bohrer
+                      Supervisor                Matthew Bohrer
+                      Non-Certified Applicator Tyson Thompson
+                      Application Type          Farmer
+                      Target Field #1           Target field 1
+                      Target Field #2           Target field 2
+
+                 Tank Mix
+                      Product                 EPA                Rate
+                      Round Up PMax 3 524-659                    22oz/acre
+                      Lo-Vol 4 (2-4-D         42750-15-55467 32oz/acre
+
+                 Application Date
+                      Field Date              Start End
+                      F1|F2 05/12/2025 2pm 3pm
+
+                 Air Conditions
+                      Time Direction Speed
+                      Start SSW              10mph
+            Original Event:                      Investigation Activity (Pesticide) #8535
+            Subject:                             Matthew J Bohrer
+            Submitted By:                        Dylan L. Mack
+            PPLS Labels:                         042750-00015-20240718.pdf
+                                                    https://www3.epa.gov/pesticides/chem_search/ppls/042750-00015-20240718.pdf
+
+                                                 000524-00659-20241213.pdf
+                                                   https://www3.epa.gov/pesticides/chem_search/ppls/000524-00659-20241213.pdf
+
+
+06/03/2025 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #3046
+           Client:                   Matthew J Bohrer
+           Firm Representative:      Matt Bohrer
+           Submitted By:             Dylan L. Mack
+           Attachments:
+                                             File 172798; Digital NOI.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1od1/1opq/IX4/5p.1SeMRi5cExOkjihFcYQX1eYO.qev42
+                                                    Y0x.dRJxoc-
+
+
+06/03/2025 New Respondent Identified
+            Respondent Identified
+                 Matthew Bohrer, on 06/03/2025 named Tyson Thompson as the applicator in the PII supplied to me.
+            Original Event:                  Investigation Change #759
+            Respondent:                      Tyson Thompson
+            Submitted By:                    Dylan L. Mack
+
+10/30/2025 Received Residue Lab Report Current
+            Investigatory Summary
+                 Glyphosate and 2,4-D were applied to multiple adjacent fields. The north and south target fields are farmed by the same
+                 applicator, and the west target field is farmed by a separate applicator. Both parties used herbicides containing glyphosate
+                 and 2,4-D during the same treatment window. Residue lab results detected glyphosate and 2,4-D in vegetation collected from
+                 the complainant's property. A clear concentration gradient was observed moving west from the north field across the
+                 complainant's property, with the highest residue levels nearest the treated field and decreasing levels farther away.
+
+                 The north and south field are samples 25-4-0819 7 and 25-4-0821 5. The west field Sample is 25-4-0823 6.
+            First Page of Lab Report
+
+
+
+
+            Original Event:                  Residue Lab Report #345355 (331885-R3360)
+            Submitted By:                    SYSTEM
+            Lab Report:                      Lab Report 331885-R3360.pdf
+
+10/31/2025 Wind Data Researched
+              Weather was collected from Huntington Airport recorded on Iowa Environmental Mesonet. Wind was out of the east blowing
+              west towards the off-target complainants' property during the application. The weather was collected from 5/12/25, the day
+              Tyson Thompson made his application.
+            HHG Huntington Airport
+                 Huntington, Indiana (6 miles NNW of site)
+                 Time Temp (°F) Direction Speed (mph)
+                 1355 60.30       ESE       5.75
+                 1455 63.00       ENE       5.75
+            Original Event:                  Wind Data #302
+            Submitted By:                    Dylan L. Mack
+            Date of Weather:                 05/12/2025
+
+10/31/2025 Online Investigation Activity
+           Round Up Power Max 3
+               Label Language:
+
+               Do not allow the herbicide solution to mist, drip, drift, or splash onto desirable vegetation, as small quantities of this product
+               can cause severe damage or destruction to the crop, plants, or other vegetation on which
+               application was not intended. Apply this product only when the potential for drift to adjacent sensitive areas (e.g., residential
+               areas, bodies of water, known habitat for threatened or endangered species, non-target crops) is minimal (e.g., when wind is
+               blowing away from a sensitive area).
+                      Attachments
+                          File 184374; RUP3 Drift Management.png
+                             https://ocm.oisc.purdue.edu/p/f/i/6Qf/1od1/1rQD/LXM/ZSI2HKxlOHT1_FOLZ8U0AVwrokVHnIRK9WVrkll6oWE-
+
+                             File 184375; RUP3 Sensitive Areas.png
+                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1od1/1rQD/LXN/PKTQdeTLx3QCYfW39N_Z16ZJzZawcZg3RcHXtCHlDdc-
+
+                             File 184372; RUPmax 3 Label.pdf
+                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1od1/1rQD/LXK/kbfR78FK4KNY02F3x9o6W62QfitJom85fxzOuJOCMzg-
+
+           Lo-Vol 4
+               Label Language:
+
+               Wind Speed:
+               Do not apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors on-target deposition
+               and are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for nontarget
+               species, nontarget crops) within 250 feet downwind. If applying a medium spray, leave one swath unsprayed at the downwind
+               edge of the treated field.
+                      Attachments
+                          File 184373; Lo-Vol 4 Drift Management.png
+                             https://ocm.oisc.purdue.edu/p/f/i/6Qf/1od1/1rQD/LXL/HxsXVHr8PP_hzozgzaaPa1j4HfUi4vwARz3.teTDQ2A-
+
+                             File 184371; Lo-Vol 4 Label.pdf
+                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1od1/1rQD/LXJ/s3uMpFh9mQVHakOcmyYHL0rMcW6H3uKutIdI3nOl7yk-
+
+           Original Event:                   Investigation Activity (Pesticide) #9356
+           Subject:                          Tyson Thompson
+           Submitted By:                     Dylan L. Mack
+           PPLS Labels:                      042750-00015-20240718.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/042750-00015-20240718.pdf
+
+                                             000524-00659-20241213.pdf
+                                               https://www3.epa.gov/pesticides/chem_search/ppls/000524-00659-20241213.pdf
+
+
+11/03/2025 Case Created
+           Original Event:                   Case PS26-0026
+           Submitted By:                     Garret A. Creason
+           Assigned To:                      Dylan L. Mack
+
+11/06/2025 Proposed Judgement; Warning
+           Warning
+               Tyson Thompson was warned for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to
+               follow label directions regarding drift and drift management. Consideration was given to the fact it was after Mr. Thompson's
+               application that off-target symptoms appeared. Consideration was also given to the fact Mr. Thompson cooperated during
+               the investigation and this was his first violation of similar nature.
+           Original Event:                   Judgement #2074
+           Primary:                          Tyson Thompson
+           Submitted By:                     George Saxton
+           Legal Citation:                   IC 15-16-5-65(2)
+
+01/28/2026 Notice of Proposed Enforcement Mailed to Target
+              Sent via email only.
+           Original Event:                   Outgoing Mail #4926
+           To:                               Tyson Thompson
+           Submitted By:                     Joni D. Herman
+           Enclosed:                         Notice of Proposed Enforcement
+           Attachments:                      File 187466; PS25-0121 Email Proposed Enf. to Tyson Thompson 1-28-26.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1od1/1sTy/MLE/g06UrSqfVhWV56RWJt0vdbNHtCTKxr
+                                                    0YUBJQxta67Bc-
+                                            File 187465; PS25-0121 Proposed WRN - Tyson Thompson 1-28-2026.docx
+                                               https://ocm.oisc.purdue.edu/p/f/i/6Qf/1od1/1sTy/MLD/1.dR06u7MJVyjFy7rGnxlKiBCSIPhfgcs
+                                                   Dr1rYTZKEw-
+
+
+02/12/2026 Judgement; Warning
+            Warning
+                Tyson Thompson was warned for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to
+                follow label directions regarding drift and drift management. Consideration was given to the fact it was after Mr. Thompson's
+                application that off-target symptoms appeared. Consideration was also given to the fact Mr. Thompson cooperated during
+                the investigation and this was his first violation of similar nature.
+            Original Event:                 Judgement #2158
+            Primary:                        Tyson Thompson
+            Submitted By:                   James M. Trimble
+            Legal Citation:                 IC 15-16-5-65(2)
+
+02/18/2026 Notice of Enforcement Mailed to Target
+              Enforcement sent certified mail. A copy was also emailed to bohrerfarms@yahoo.com
+            Original Event:                 Outgoing Mail #4948
+            To:                             Tyson Thompson
+            Submitted By:                   Joni D. Herman
+            USPS:                           7022 3330 0001 1980 3417
+            Enclosed:                       Notice of Enforcement
+            Attachments:                    File 188632; PS25-0121 Email Final Enf. for Tyson Thompson 2-18-26.pdf
+                                               https://ocm.oisc.purdue.edu/p/f/i/6Qf/1od1/1tk5/N4s/r5eCvKjxRDmREyAkzCBZxfMT5icGBY
+                                                   CGStKuzBxiFK0-
+
+                                            File 188631; PS25-0121 Final WRN - Tyson Thompson 2-18-2026.docx
+                                               https://ocm.oisc.purdue.edu/p/f/i/6Qf/1od1/1tk5/N4r/zyW2jUPAr.s0m4ykdBJPpF56ywNsGHc
+                                                   nKtzJKhl7kWY-
+
+
+02/27/2026 Received Mail Confirmation for Target
+           Original Event:          Compliance Receipt #3175
+           Subject:                 Tyson Thompson
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7022 3330 0001 1980 3417
+           Received:                02/27/2026
+           Attachments:             File 189463; PS25-0121 - CM 7022 3330 0001 1980 3417 - Tyson Thompson - Received 2-27-
+                                         2026.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1od1/1tDE/NhR/bK15.cHg_o7q5EMunnsi.W_GdaIPXW
+                                           Gvq8RfbqRlSu8-
+
+
+03/23/2026 Notice of Case Closure Mailed to Complainant
+           Original Event:          Outgoing Mail #5095
+           To:                      Kimberly Miller
+           Submitted By:            Jacob A. Hatfield
+           Enclosed:                Notice of Case Closure
+           Attachments:             File 190420; PS25-0121 - Kimberly Miller - Case Closed Letter 3-23-2026.docx
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1od1/1tVx/Nxi/J3cs5U3B.2tdyOlqEgubQ1KGyMkHcYou
+                                           6_ykeGjiRO4-
+
+
+03/23/2026 Notice of Case Closure Mailed to Farmer
+              A case-closed notification was also sent via email to BOHRERFARMS@YAHOO.COM.
+            Original Event:                 Outgoing Mail #5096
+            To:                             Matthew J Bohrer
+            Submitted By:                   Jacob A. Hatfield
+            Enclosed:                       Notice of Case Closure
+            Attachments:                    File 190421; PS25-0121 - Matthew J. Bohrer - Case Closed Letter 3-23-2026.docx
+                                               https://ocm.oisc.purdue.edu/p/f/i/6Qf/1od1/1tVy/Nxj/u.HAGo_oezkxrvVA1cyZDk6zzHRRuaGw
+                                                   21Ybqfy.CrE-
+
+
+03/23/2026 Notice of Case Closure Mailed to Applicator
+           Original Event:          Outgoing Mail #5097
+           To:                      Tyson Thompson
+           Submitted By:            Jacob A. Hatfield
+           Enclosed:                Notice of Case Closure
+           Attachments:
+                                                File 190422; PS25-0121 - Tyson Thompson - Case Closed Letter 3-23-2026.docx
+                                                   https://ocm.oisc.purdue.edu/p/f/i/6Qf/1od1/1tVz/Nxk/tT2dPC.23oCEKVKsha_Zw9QJyKBZV7t
+                                                       spb30RWGh6Ro-
+
+
+
+Chain of Custody
+  06/02/2025 Sample 25-4-0813 2
+             Original Event:                    Chain of Custody #18462 (25-4-0813 2)
+             06/02/2025 10:00:                  Sample Collected by Dylan L. Mack (Intact)
+             06/03/2025 13:20:                  Sample Delivered to Kylo (Intact)
+             06/09/2025 10:35:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/02/2025 Sample 25-4-0815 0
+             Original Event:                    Chain of Custody #18463 (25-4-0815 0)
+             06/02/2025 10:00:                  Sample Collected by Dylan L. Mack (Intact)
+             06/03/2025 13:20:                  Sample Delivered to Kylo (Intact)
+             06/09/2025 10:35:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/02/2025 Sample 25-4-0817 8
+             Original Event:                    Chain of Custody #18464 (25-4-0817 8)
+             06/02/2025 10:00:                  Sample Collected by Dylan L. Mack (Intact)
+             06/03/2025 13:20:                  Sample Delivered to Kylo (Intact)
+             06/09/2025 10:35:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/02/2025 Sample 25-4-0819 7
+             Original Event:                    Chain of Custody #18465 (25-4-0819 7)
+             06/02/2025 10:00:                  Sample Collected by Dylan L. Mack (Intact)
+             06/03/2025 13:20:                  Sample Delivered to Kylo (Intact)
+             06/09/2025 10:35:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/02/2025 Sample 25-4-0821 5
+             Original Event:                    Chain of Custody #18466 (25-4-0821 5)
+             06/02/2025 10:00:                  Sample Collected by Dylan L. Mack (Intact)
+             06/03/2025 13:20:                  Sample Delivered to Kylo (Intact)
+             06/09/2025 10:35:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/02/2025 Sample 25-4-0823 6
+             Original Event:                    Chain of Custody #18467 (25-4-0823 6)
+             06/02/2025 10:00:                  Sample Collected by Dylan L. Mack (Intact)
+             06/03/2025 13:20:                  Sample Delivered to Kylo (Intact)
+             06/09/2025 10:35:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 10/29/2026)
+No holds found
+
+
+                   This record was generated on October 29, 2026, 01:07 PM EDT. Information displayed may contain errors or omissions.
+                                   Official records may only be obtained directly from the Office of Indiana State Chemist.
+

@@ -1,0 +1,360 @@
+                      This record was generated on October 29, 2026, 12:32 PM EDT. Information displayed may contain errors or omissions.
+                                      Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS25-0110
+    Agency          Office of Indiana State Chemist
+
+  Department        Pesticide
+
+   Originated       05/22/2025
+
+  Assigned To       Adam Brockman
+
+     Status         Closed
+
+
+Involved Parties
+              Complainant              Sam Ault
+                                       Seymour, IN 47274
+
+              Respondent               Jason Andrew Engelau
+                                       Columbus, IN 47201
+
+                Applicator             Justin Ray Joy
+                                       Seymour, IN 47274
+
+
+
+Overviews
+  05/08/2026 Investigation Summary
+             The report from the OISC residue lab detected low amounts of 2,4-D, but did not detect the tank mix partner,Pyroxasulfone, from
+             Mr. Joy's application, to be on Mr. Ault's property. The weather data collected shows winds were not blowing towards Mr. Ault's
+             property while Mr. Joy applied to the target field. There were no other adjacent target fields near Mr. Ault's property. Based on the
+             evidence and research in this case, OISC is unable to determine the source of the 2,4-D detected on Mr. Ault's property.
+                 Submitted By:                     Garret A. Creason
+                 Role:                             Investigator
+
+  05/18/2026 Disposition Summary
+             No violation of the Indiana Pesticide Use and Application Law was documented at this time.
+                 Submitted By:                     Aaron P. Kreider
+                 Role:                             Compliance Officer
+
+
+Chronology of Events
+  05/22/2025 Intake Referral Filed
+                 On May 21, 2025 Sam Ault submitted a pesticide complaint statement via email to OISC. On May 22, 2025 I spoke with Mr.
+                 Ault and he explained that he believes there is extensive herbicide injury to the classified Forrest on his property.
+                 Original Event:                   Intake Referral (Pesticide) #3715
+                 Complainant:                      Sam Ault
+                 Respondent:                       Unknown
+                 Submitted By:                     Garret A. Creason
+                 Assigned To:                      Adam Brockman
+                 Attachments:                      File 171473; Ault complaint_statement 2025.pdf
+                                                      https://ocm.oisc.purdue.edu/p/f/i/6Qf/1o38/1o37/IBH/1QWcxwBkxFg19rsW01DUtQNlk9pGX4
+                                                          skU1LGzcr.BUU-
+
+                 Photos:
+
+
+
+
+                                                        File 171474          File 171475           File 171476          File 171477
+
+  05/22/2025 Investigator Called Complainant
+                 Communication
+                     I spoke with Mr. Ault in reference to his complaint and I am in process of locating applicators from surrounding fields.
+           Original Event:                 Investigation Activity (Pesticide) #8453
+           Subject:                        Sam Ault
+           Submitted By:                   Adam Brockman
+
+05/22/2025 Case Created
+           Original Event:                 Case PS25-0110
+           Submitted By:                   Garret A. Creason
+           Assigned To:                    Adam Brockman
+
+05/26/2025 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #971
+           Submitted By:             Adam Brockman
+           Target Analyte:           CORNERSTONE PLUS
+           Target Analyte:           SHREDDER 2,4-D LV6
+           Target Analyte:           Zidua SC Herbicide
+           PPLS Labels:              001381-00192-20201201.pdf
+                                       https://www3.epa.gov/pesticides/chem_search/ppls/001381-00192-20201201.pdf
+
+                                           001381-00250-20171213.pdf
+                                             https://www3.epa.gov/pesticides/chem_search/ppls/001381-00250-20171213.pdf
+
+                                           007969-00374-20250318.pdf
+                                             https://www3.epa.gov/pesticides/chem_search/ppls/007969-00374-20250318.pdf
+
+           Attachments:                    File 181676; Engelau Farms State Chemist Form.pdf
+                                              https://ocm.oisc.purdue.edu/p/f/i/6Qf/1o38/1o6e/Lgg/FBzPHPwJZNoGl2ohEtT60TJVu.vtS0aP
+                                                  e8OXT.s8yKg-
+
+
+05/27/2025 Residue Samples Collected
+           Original Event:         Residue Collection #330962 (25-4-0094 9)
+           Client:                 Sam Ault
+           Submitted By:           Adam Brockman
+           Sample:                 25-4-0094 9 | Soil; Comp; 2-4"; Target
+           Sample:                 25-4-0095 4 | Veg; Comp; Target
+           Sample:                 25-4-0096 5 | Soil; Comp; 2-4"; OFF-T, Grad1, 350yd NW
+           Sample:                 25-4-0097 7 | Veg; Comp; OFF-T, Grad1, NW
+           Sample:                 25-4-0098 3 | Veg; Comp; OFF-T, Grad2, NW
+           Sample:                 25-4-0127 6 | Veg; Comp; OFF-T, Grad3, NW
+           Sample:                 25-4-0128 2 | Veg; Ctrl; OFF-T
+
+05/27/2025 Investigator Met with Complainant
+           Photographs
+               Photos taken from the complainants property.
+                     Attachments
+
+
+
+
+                             File 172010        File 172011          File 172012      File 172013    File 172014          File 172015
+
+
+
+
+                             File 172016        File 172017          File 172018      File 172019    File 172020          File 172021
+
+
+
+
+                             File 172022        File 172023          File 172024      File 172025    File 172026          File 172027
+           Original Event:                        Investigation Activity (Pesticide) #8483
+           Subject:                               Sam Ault
+           Submitted By:                          Adam Brockman
+
+05/27/2025 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #3007
+           Client:                   Sam Ault
+           Firm Representative:      Sam Ault
+           Submitted By:             Adam Brockman
+           Attachments:              File 172028; 25-0110.pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6Qf/1o38/1oct/IKE/Bhmok4gIMlP1oWzW1mp0QE3KQ4u2Ni
+                                            ._u7Qorvm0zpE-
+
+
+05/27/2025 External Lab Sample Collected
+           Original Event:          External Lab Sample Collection #331358 (X25-3733A6)
+           Client:                  Sam Ault
+           Submitted By:            Adam Brockman
+           Lab:                     Purdue Plant and Pest Diagnostic Laboratory
+           Sample:                  X25-3733A6 | Samples collected from complainants property.
+           Attachments:             File 172029; ppdl 110.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1o38/1ocu/IKF/KJGf63UMPK3wMtY7k00j36BF.LYozfro0
+                                           Px1C.77eaI-
+
+
+05/29/2025 New Respondent Identified
+           Original Event:         Investigation Change #669
+           Respondent:             Jason Andrew Engelau
+           Submitted By:           Adam Brockman
+
+05/29/2025 Received External Lab Report
+           Original Event:          External Lab Report #331430 (X25-3733A6)
+           Submitted By:            Adam Brockman
+           Sample:                  X25-3733A6
+           Attachments:             File 172157; FinalReport_Adam Brockman.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1o38/1odE/IMJ/E6RbdJiFzBKPthogCsrOyGVrlxiMZHmx
+                                           uHmDXhBcfPY-
+
+
+06/09/2025 Investigator Met with Applicator
+           Investigation Inquiry
+               Jason Engelau submitted the PII for the application made by Justin Joy on April 24, 2025.
+                     Attachments
+                         File 194285; Engelau PII.pdf
+                            https://ocm.oisc.purdue.edu/p/f/i/6Qf/1o38/1vep/OxD/JHUfjBKVH2Y7YJHw0yhZTBq6VM_3OzvVwy0RmzLcLwI-
+
+                Inquiry Overview
+                     Certified Applicator Justin Joy
+                     Application Type   Farmer
+                     Target Field       Doug's Roberts Farm
+
+                Tank Mix
+                     Product                EPA        Rate
+                     Cornerstone Plus 1381-192 32.89oz
+                     2,4-D LV6              1381-250 1.54 pints
+                     Zidua SC               7969-374 2.63oz
+
+                Application Date
+                     Date           Start     End
+                     04/24/2025 2:16pm 2:44pm
+           Original Event:                        Investigation Activity (Pesticide) #9839
+           Subject:                               Justin Ray Joy
+           Submitted By:                          Garret A. Creason
+           PPLS Labels:                           001381-00192-20201201.pdf
+                                                     https://www3.epa.gov/pesticides/chem_search/ppls/001381-00192-20201201.pdf
+
+                                                  001381-00250-20171213.pdf
+                                                    https://www3.epa.gov/pesticides/chem_search/ppls/001381-00250-20171213.pdf
+                                              007969-00374-20250318.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/007969-00374-20250318.pdf
+
+
+10/30/2025 Received Residue Lab Report Current
+             Investigatory Summary
+                 The OISC Reside Lab analyzed the samples collected for 2,4-D and Pyroxasulfone(active ingredient in Zidua SC). Low
+                 amounts of 2,4-D were detected in the off-target samples. No Pyroxasulfone was detected in the off target samples.
+             First Page of Lab Report
+
+
+
+
+             Original Event:                  Residue Lab Report #345354 (330962-R3360)
+             Submitted By:                    SYSTEM
+             Lab Report:                      Lab Report 330962-R3360.pdf
+
+05/08/2026 Wind Data Researched
+              The PII recieved from Mr. Engelau indicated that the wind was out of the south during the time of the application. The
+              researched historical weather data indicated that the wind was out of the southwest during the time of the application.
+             Freeman Municipal Airport
+                 Seymour, Indiana (5 miles SE of site)
+                 Time Direction Speed (mph)
+                  2:15pm SSW            7
+                  2:35pm SSW            9
+
+             Attachments
+                  File 194262; Freeman municipal airport.png
+                     https://ocm.oisc.purdue.edu/p/f/i/6Qf/1o38/1vdE/Oxg/SQIagV1OmO5ODnp8N0YmmRyeZWZsM2dCEwnvjxis2ko-
+
+             Original Event:                  Wind Data #325
+             Submitted By:                    Garret A. Creason
+             Date of Weather:                 04/24/2025
+
+05/08/2026 Investigation Activity
+             Photographs
+                 Map of target field.
+                       Attachments
+
+
+
+
+                                 File 194270
+
+            Original Event:                    Investigation Activity (Pesticide) #9835
+            Submitted By:                      Garret A. Creason
+
+05/08/2026 Investigation Activity
+            Label Use
+                 A label review of Cornerstone Plus, 2,4-D LV6, and Zidua SC did not find any label violations from Mr. Joy's application.
+                       Attachments
+                           File 194276; 2,4-D LV6 1381-250.pdf
+                              https://ocm.oisc.purdue.edu/p/f/i/6Qf/1o38/1vee/Oxu/P5yLvH8MMgJqSAWB8hwO3f2YR4nIkRYn9LnAQWgDN4g-
+
+                              File 194277; Cornerstone Plus.pdf
+                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1o38/1vee/Oxv/jbpXHvutUjofkVP69Jyee8lw43uHMaQ5PMxiUioWciA-
+
+                              File 194275; Zidua label.pdf
+                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1o38/1vee/Oxt/2kjUnl4xs3WpvhVT9HlGi2LiVVZ2JyLRlr1xQs6Me0A-
+
+            Original Event:                    Investigation Activity (Pesticide) #9838
+            Submitted By:                      Garret A. Creason
+            PPLS Labels:                       001381-00192-20201201.pdf
+                                                  https://www3.epa.gov/pesticides/chem_search/ppls/001381-00192-20201201.pdf
+
+                                               001381-00250-20171213.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/001381-00250-20171213.pdf
+
+                                               007969-00374-20250318.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/007969-00374-20250318.pdf
+
+
+05/08/2026 New Respondent Identified
+           Original Event:         Investigation Change #838
+           Respondent:             Justin Ray Joy
+           Submitted By:           Garret A. Creason
+
+05/18/2026 Case Closed; No Violation
+              No violation of the Indiana Pesticide Use and Application Law was documented at this time.
+            Original Event:                    Compliance Activity #2797
+            Primary:                           Justin Ray Joy
+            Submitted By:                      Aaron P. Kreider
+
+05/19/2026 Notice of Case Closure Mailed to Complainant
+           Original Event:          Outgoing Mail #5320
+           To:                      Sam Ault
+           Submitted By:            Jacob A. Hatfield
+           Enclosed:                Notice of Case Closure
+           Attachments:             File 195609; PS26-0110 - Sam Ault - Case Closed Letter 5-19-2026.docx
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1o38/1vzX/OSZ/26YT5PdSk4d91QpT0KWwxLbVaS6E.
+                                           LE6gnY5.wh3D64-
+
+
+05/19/2026 Notice of Case Closure Mailed to Farmer
+           Original Event:          Outgoing Mail #5321
+           To:                      Jason Andrew Engelau
+           Submitted By:            Jacob A. Hatfield
+           Enclosed:                Notice of Case Closure
+           Attachments:             File 195610; PS26-0110 - Jason A. Engelau - Case Closed Letter 5-19-2026.docx
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1o38/1vzY/OT0/j7G2CjW7S42EJp_sxU9g9kNbxKnOllt
+                                           MTW_FKAycEQY-
+
+
+05/19/2026 Notice of Case Closure Mailed to Applicator
+              A case-closed notification was also sent via email to Mr. Joy.
+             Original Event:                    Outgoing Mail #5322
+             To:                                Justin Ray Joy
+             Submitted By:                      Jacob A. Hatfield
+             Enclosed:                          Notice of Case Closure
+             Attachments:                       File 195611; PS26-0110 - Justin Ray Joy - Case Closed Letter 5-19-2026.docx
+                                                   https://ocm.oisc.purdue.edu/p/f/i/6Qf/1o38/1vzZ/OT1/kEc0pKNXSJQHhlu5xpKDhvxX45M_ivy
+                                                       ytLZo8suxr3Q-
+
+
+
+Chain of Custody
+  05/26/2025 Sample 25-4-0094 9
+             Original Event:                    Chain of Custody #18350 (25-4-0094 9)
+             05/27/2025 10:00:                  Sample Collected by Adam Brockman (Intact)
+             05/27/2025 13:14:                  Sample Delivered to KYLO (Intact)
+             05/27/2025 14:25:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/26/2025 Sample 25-4-0095 4
+             Original Event:                    Chain of Custody #18351 (25-4-0095 4)
+             05/27/2025 10:00:                  Sample Collected by Adam Brockman (Intact)
+             05/27/2025 13:14:                  Sample Delivered to KYLO (Intact)
+             05/27/2025 14:25:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/26/2025 Sample 25-4-0096 5
+             Original Event:                    Chain of Custody #18352 (25-4-0096 5)
+             05/27/2025 10:00:                  Sample Collected by Adam Brockman (Intact)
+             05/27/2025 13:14:                  Sample Delivered to KYLO (Intact)
+             05/27/2025 14:25:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/26/2025 Sample 25-4-0097 7
+             Original Event:                    Chain of Custody #18353 (25-4-0097 7)
+             05/27/2025 10:00:                  Sample Collected by Adam Brockman (Intact)
+             05/27/2025 13:14:                  Sample Delivered to KYLO (Intact)
+             05/27/2025 14:25:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/26/2025 Sample 25-4-0098 3
+             Original Event:                    Chain of Custody #18354 (25-4-0098 3)
+             05/27/2025 10:00:                  Sample Collected by Adam Brockman (Intact)
+             05/27/2025 13:14:                  Sample Delivered to KYLO (Intact)
+             05/27/2025 14:25:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/26/2025 Sample 25-4-0127 6
+             Original Event:                    Chain of Custody #18355 (25-4-0127 6)
+             05/27/2025 10:00:                  Sample Collected by Adam Brockman (Intact)
+             05/27/2025 13:14:                  Sample Delivered to KYLO (Intact)
+             05/27/2025 14:25:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/26/2025 Sample 25-4-0128 2
+             Original Event:                    Chain of Custody #18356 (25-4-0128 2)
+             05/27/2025 10:00:                  Sample Collected by Adam Brockman (Intact)
+             05/27/2025 13:14:                  Sample Delivered to KYLO (Intact)
+             05/27/2025 14:25:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 10/29/2026)
+No holds found
+
+
+                   This record was generated on October 29, 2026, 12:32 PM EDT. Information displayed may contain errors or omissions.
+                                   Official records may only be obtained directly from the Office of Indiana State Chemist.
+

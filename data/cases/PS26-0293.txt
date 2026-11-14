@@ -1,0 +1,169 @@
+                     This record was generated on October 29, 2026, 08:35 AM EDT. Information displayed may contain errors or omissions.
+                                     Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS26-0293
+    Agency         Office of Indiana State Chemist
+
+  Department       Pesticide
+
+   Originated      08/06/2026
+
+  Assigned To      Dylan L. Mack
+
+     Status        Closed
+
+
+Involved Parties
+              Complainant             Dominique Jones
+                                      Hartford City, IN 47348
+
+              Respondent              Unknown
+
+
+Overviews
+  08/17/2026 Investigation Summary
+             Dominique Jones reported that a neighboring farmer applied herbicide to a ditch on her property without permission, resulting in
+             injury to vegetation she considered desirable, and she requested a documentary-only investigation. During the August 7, 2026,
+             on-site investigation, the ditch line appeared to have been heavily treated with herbicide, with discoloration, scorching, contact
+             burn, and minor growth regulator-type symptoms observed. Vegetation samples were collected and submitted to PPDL, which
+             found Monarch butterfly caterpillars and frass on the sampled milkweed and determined that other vegetation exhibited contact
+             burn and injury consistent with a growth regulator herbicide such as 2,4-D or dicamba. No evidence of significant disease was
+             identified.
+                Submitted By:                     Dylan L. Mack
+                Role:                             Investigator
+
+  08/17/2026 Disposition Summary
+             This was a documentary pesticide exposure investigation only. No evidence was collected to assess the potential source of the
+             exposure or whether pesticides were used consistent with state or federal pesticide laws and regulations.
+                Submitted By:                     Aaron P. Kreider
+                Role:                             Compliance Officer
+
+
+Chronology of Events
+  08/05/2026 Intake Referral Filed
+                 Dominque Jones stated her neighbor sprayed weeds in a ditch on her property without her permission. Ms. Jones requested
+                 a documentary only investigation.
+                Original Event:                   Intake Referral (Pesticide) #4217
+                Complainant:                      Dominique Jones
+                Respondent:                       Unknown
+                Submitted By:                     Joseph D. Becovitz
+                Assigned To:                      Dylan L. Mack
+
+  08/06/2026 Case Created
+             Original Event:                      Case PS26-0293
+             Submitted By:                        Joseph D. Becovitz
+             Assigned To:                         Dylan L. Mack
+
+  08/07/2026 Investigator Called Complainant
+                Communication
+                    Spoke with the complainant via telephone and set up an appointment with her later in the afternoon to inspect the property.
+                Original Event:                   Investigation Activity (Pesticide) #10336
+                Subject:                          Dominique Jones
+                Submitted By:                     Dylan L. Mack
+
+  08/07/2026 Investigator Met with Complainant
+Photographs
+   On Friday, August 7, 2026, I, Investigator Mack, conducted an on-site investigation and met with complainant Dominique
+   Jones. Ms. Jones stated that she believed a neighboring farmer had made a herbicide application to the ditch line in front of
+   her residence, resulting in injury to vegetation on her property that she considered desirable. During the investigation, I
+   observed that the ditch line appeared to have been heavily treated with herbicide. Observed symptoms included
+   discoloration, scorching, contact burn, and minor symptoms consistent with growth regulator exposure. Ms. Jones believed
+   the application may have been related to the ditch being overgrown and its function as part of the drainage system for the
+   neighboring agricultural fields. Photographs were taken to document the site conditions, and physical vegetation samples
+   were collected for submission to the Purdue Plant and Pest Diagnostic Laboratory (PPDL) for analysis.
+         P1041354.JPG (File 202837)
+
+
+
+
+         P1041359.JPG (File 202834)
+                     Attachments
+
+
+
+
+                              File 202838         File 202839          File 202840          File 202833         File 202835          File 202836
+
+           Original Event:                  Investigation Activity (Pesticide) #10337
+           Subject:                         Dominique Jones
+           Submitted By:                    Dylan L. Mack
+
+08/07/2026 External Lab Sample Collected
+           Original Event:          External Lab Sample Collection #368385 (X26-774175)
+           Client:                  Dominique Jones
+           Submitted By:            Dylan L. Mack
+           Lab:                     Purdue Plant and Pest Diagnostic Laboratory
+           Sample:                  X26-774175 | Symptom showing vegetation was sampled from within the application zone.
+           Attachments:             File 202841; PPDL Request.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1xLL/1xPH/QLD/dl4MXVihMNwEdRPFxVlUgNvyV3jbAr
+                                           NIL2prNNR_rig-
+
+
+08/07/2026 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #3970
+           Client:                   Dominique Jones
+           Firm Representative:      Dominique Jones
+           Submitted By:             Dylan L. Mack
+           Attachments:              File 202842; noi.pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6Qf/1xLL/1xPI/QLE/MM38LPyQF._WIX6w80BFn3bWxKgGI
+                                            OGHTi88zPJAW8o-
+
+
+08/10/2026 Online Investigation Activity
+           Photographs
+               Attached is an illustration depicting the layout of the properties involved in this case, including the suspected application area
+               and the locations where samples were collected during the investigation.
+                       Sample Map (File 202849)
+
+
+
+
+            Original Event:                 Investigation Activity (Pesticide) #10339
+            Submitted By:                   Dylan L. Mack
+
+08/10/2026 Received External Lab Report
+              "8.11.2026
+              The milkweed in the sample had Monarch Butterfly caterpillars and frass. The other plants in the sample had some contact
+              burn and some damage due to a growth regulator herbicide, such as 2,4-D or dicamba. There was no evidence of significant
+              disease.
+              Tom Creswell"
+            Original Event:                 External Lab Report #368832 (X26-774175)
+            Submitted By:                   Dylan L. Mack
+            Sample:                         X26-774175
+            Attachments:                    File 203230; FinalReport_Dylan Mack.pdf
+                                               https://ocm.oisc.purdue.edu/p/f/i/6Qf/1xLL/1xWU/QRU/asvsJt7Mun3ZMujhrMaok0_BXdEm5r
+                                                   K4lzDD0iM0CWo-
+
+
+08/17/2026 Case Closed; Documentary Only
+              This was a documentary pesticide exposure investigation only. No evidence was collected to assess the potential source of
+              the exposure or whether pesticides were used consistent with state or federal pesticide laws and regulations.
+            Original Event:                 Compliance Activity #2904
+            Submitted By:                   Aaron P. Kreider
+
+08/24/2026 Notice of Case Closure Mailed to Complainant
+              A case-closed notification was also sent via email to Ms. Jones.
+            Original Event:                 Outgoing Mail #5601
+            To:                             Dominique Jones
+            Submitted By:                   Jacob A. Hatfield
+            Enclosed:                       Notice of Case Closure
+            Attachments:
+                                                File 203742; PS26-0293 - Dominique Jones - Case Closed Documentary Only Letter - 8-24-
+                                                     2026.docx
+                                                   https://ocm.oisc.purdue.edu/p/f/i/6Qd/1xLL/1y7M/R0a/xENgnlmDb9t5FPS7XsAJfTgpvAb48Z
+                                                       0x.GvQxATxyfk-
+
+
+
+Chain of Custody
+No electronic chain of custody (CoC) found. Refer to paper CoC in instances where samples were collected.
+
+
+Outstanding Holds (as of 10/29/2026)
+No holds found
+
+
+                   This record was generated on October 29, 2026, 08:35 AM EDT. Information displayed may contain errors or omissions.
+                                   Official records may only be obtained directly from the Office of Indiana State Chemist.
+

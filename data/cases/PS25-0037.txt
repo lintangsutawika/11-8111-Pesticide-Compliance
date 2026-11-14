@@ -1,0 +1,457 @@
+                      This record was generated on October 29, 2026, 11:40 AM EDT. Information displayed may contain errors or omissions.
+                                      Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS25-0037
+    Agency          Office of Indiana State Chemist
+
+  Department        Pesticide
+
+   Originated       02/28/2025
+
+  Assigned To       Garret A. Creason
+
+     Status         Closed
+
+
+Involved Parties
+               Complainant              Spectrum Brands Inc
+                                        Middleton, WI 53562
+
+               Respondent               Amazon.com Services LLC
+               Issued To                Seattle, WA 98109
+
+                Registrant              Nopestever Globe Inc
+              Respondent                Wilmington, DE 19805
+
+                 Agency                 Purdue Receivables & Collections
+                                        West Lafayette, IN 47907
+
+
+
+Overviews
+  04/17/2025 Product Registration Summary
+             registrant has been unresponsive. Emails were sent to contact on the product packaging on 3/6/25 and 3/27/25 with no response.
+             Product was purchased through Amazon.com
+                 Submitted By:                     Victoria J. Matsumura
+                 Role:                             Product Registration Specialist
+
+  04/29/2025 Investigation Summary
+             Spectrum Brands contacted OISC to stated that Amazon has a prodcut for sale on the site that bears a resemblence to the
+             Spectrum Brand. The brand was "NJKPUYT". A virtual marketplace inspection was conducted to order and sample the product.
+                 On 2/18/25 a virtual marketplace inspection was conducted on Amazon.com. The product was able to be ordered and screeshots
+                 were collected of the ordering process.
+                 On 2/27/25 I was able to collect the product from the secure mail room where it was delivered to OISC. Photos were taken of the
+                 packaging and then the pesticide product labeling. The product that was sent was "Ksqurelnb Rodent Repellent", which differed
+                 from what was advertised on the website. The product was then sealed in a clear plastic bag and delivered to the OISC
+                 formulation lab.
+                 A label review was conducted and found that the label was not acceptable.
+                 Amazon was notified the the registrant "Nopestever Globe Inc" did not have any pesticide products registered to be sold by OISC.
+                 Amazon stated that a filter would be applied to limit sales to Indiana.
+                 Submitted By:                     Garret A. Creason
+                 Role:                             Investigator
+
+  04/29/2025 Disposition Summary
+             Amazon.com Inc. was warned for violation of section 57(1) of the Indiana Pesticide Registration Law for unknowingly distributing a
+             pesticide product that was not registered for sale in Indiana. Consideration was given to the fact Amazon.com Inc. cooperated
+             during the investigation and corrective action was taken.
+                 Nopestever Globe Inc was cited for violation of section 57(1) of the Indiana Pesticide Registration Law for unknowingly distributing
+                 a pesticide product that was not registered for sale in Indiana. A civil penalty in the amount of $500.00 was assessed as
+                 prescribed by I.C. 15-16-4-69(d)(1).
+                 Nopestever Globe Inc was cited for violation of section 57(8) of the Indiana Pesticide Registration Law for distributing a pesticide
+                 product that violates the Federal Insecticide, Fungicide, and Rodenticide Act (U.S.C. 136 et seq.) or regulations adopted under the
+                 Act. A civil penalty in the amount of $1,000.00 was assessed as prescribed by I.C. 15-16-4-69(e)(2).
+                 Submitted By:                     George Saxton
+                 Role:                             Compliance Officer
+Chronology of Events
+  02/06/2025 Intake Referral Filed
+                 Spectrum Brands contacted OISC to stated that Amazon has a prodcut for sale on the site that bears a resemblence to the
+                 Spectrum Brand. The brand was "NJKPUYT". A virtual marketplace inspection was conducted to order and sample the
+                 product.
+              Original Event:                  Intake Referral (Pesticide) #3638
+              Complainant:                     Spectrum Brands Inc
+              Respondent:                      Amazon.com Inc.
+              Submitted By:                    Garret A. Creason
+
+  02/27/2025 Formulation Samples Collected
+             Original Event:          Formulation Collection #321978 (25-3-0072 0)
+             Registrant:              Nopestever Globe Inc
+             Client:                  Amazon.com Inc.
+             Firm Representative:     Unknown
+             Submitted By:            Garret A. Creason
+             Sample:                  25-3-0072 0 | Ksqurelnb
+             Photos:
+
+
+
+
+                                                   File 165250         File 165251        File 165252         File 165253
+
+
+
+
+                                                   File 165254         File 165255        File 165256         File 165257
+
+  02/27/2025 Investigator Sent Fax/Email to Distributor
+              Communication
+                   On 2/6/25 Spectrum Brands contacted OISC to stated that Amazon has a prodcut for sale on the site that bears a
+                   resemblence to the Spectrum Brand. The brand was "NJKPUYT".
+              Communication
+                   On 2/18/25 a virtual marketplace inspection was conducted on Amazon.com. The product was able to be ordered and
+                   screeshots were collected of the ordering process.
+              Communication
+                   On 2/27/25 I was able to collect the product from the secure mail room where it was delivered to OISC. Photos were taken of
+                   the packaging and then the pesticide product labeling. The product that was sent was "Ksqurelnb Rodent Repellent", which
+                   differed from what was advertised on the website. The product was then sealed in a clear plastic bag and delivered to the
+                   OISC formulation lab.
+              Original Event:                  Investigation Activity (Pesticide) #8199
+              Subject:                         Amazon.com Inc.
+              Submitted By:                    Garret A. Creason
+
+  02/27/2025 Stop Sale Order Issued
+             Original Event:                   Action Order #411
+             Issued To:                        Amazon.com Inc.
+             Registrant:                       Nopestever Globe Inc
+             Firm Representative:              Amazon.Com
+             Submitted By:                     Garret A. Creason
+             Attachments:                      File 165534; Amazon Stop Sale 3-6-25.pdf
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1lLb/1lSD/H3U/Vp4K8nLpCj8djHffZOFsxXA1n4j5MJLl5
+                                                      3TnBQ35iJs-
+
+
+  02/28/2025 Case Created
+             Original Event:                   Case PS25-0037
+             Submitted By:                     Garret A. Creason
+
+  03/03/2025 Received Formulation Lab Report Current
+            Analysis of 25-3-0072 0
+                  Component                                Found
+                  No Analysis Performed
+                                                           0.000 %
+            Original Event:                   Formulation Lab Report #322193 (321978-01-R3009)
+            Submitted By:                     SYSTEM
+            Lab Report:                       Lab Report 321978-01-R3009.pdf
+
+03/06/2025 Label Review Conducted; Not Acceptable
+            Ksqurelnb
+                 NOT Acceptable; Product is not registered in Indiana and has not ever been registered in Indiana. Product does not meet
+                 Federal EPA requirements to qualify for 25(b) minimum risk exemption
+                       Attachments
+                           File 165524; PS25-0037 - Nopestever Globe Inc label review.pdf
+                              https://ocm.oisc.purdue.edu/p/f/i/6Qf/1lLb/1lSk/H3K/odTADdu_.pC0PT8kiDgqD5A31yGSEsBh2l_j5uUHRUA-
+
+            Original Event:                   Label Review (Pesticide) #281 (Nopestever Globe ...)
+            Registrant:                       Nopestever Globe Inc
+            Submitted By:                     Victoria J. Matsumura
+
+03/06/2025 Notice of Stop Sale Sent
+              SSURO send to 2 emails on label. label review provided at this time. 3/6/25
+            Original Event:                   Pesticide Products Activity #116
+            Primary:                          Nopestever Globe Inc
+            Submitted By:                     Victoria J. Matsumura
+            Attachments:                      File 165535; ssuro notfication 1.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1lLb/1lSE/H3V/ZH68hOdED.0vJHog1vX_FVRx4hw_roy
+                                                      b0P8cqT6KfZI-
+
+                                              File 165536; ssuro notfication 2.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1lLb/1lSE/H3W/wDGcXmITxXrcucOyBmfg.uCMD4Fo5T
+                                                     rAgItk3Isn8v8-
+
+
+04/17/2025 Stop Sale Modified for Indefinite Hold
+            Ksqurelnb
+                 Registrant unresponsive. Product purchased online through Amazon.com. No product to return.
+            Original Event:                   Stop Sale Release (PS) #115
+            Issued To:                        Amazon.com Inc.
+            Registrant:                       Nopestever Globe Inc
+            Submitted By:                     Victoria J. Matsumura
+
+04/28/2025 Investigator Sent Fax/Email to Distributor
+            Communication
+                 On April 28, 2025 I notified Amazon that "Nopestever Globe Inc" did not have any pesticide products registered with OISC.
+                 Amazon stated that a filter limiting sales to Indiana would be applied.
+            Original Event:                   Investigation Activity (Pesticide) #8328
+            Subject:                          Amazon.com Inc.
+            Submitted By:                     Garret A. Creason
+
+04/29/2025 Proposed Judgement; Civil Penalty Assessed
+            Warning
+                 Amazon.com Inc. was warned for violation of section 57(1) of the Indiana Pesticide Registration Law for unknowingly
+                 distributing a pesticide product that was not registered for sale in Indiana. Consideration was given to the fact Amazon.com
+                 Inc. cooperated during the investigation and corrective action was taken.
+            Civil Penalty
+                 Nopestever Globe Inc was cited for violation of section 57(1) of the Indiana Pesticide Registration Law for unknowingly
+                 distributing a pesticide product that was not registered for sale in Indiana. A civil penalty in the amount of $500.00 was
+                 assessed as prescribed by I.C. 15-16-4-69(d)(1).
+            Civil Penalty
+                 Nopestever Globe Inc was cited for violation of section 57(8) of the Indiana Pesticide Registration Law for distributing a
+                 pesticide product that violates the Federal Insecticide, Fungicide, and Rodenticide Act (U.S.C. 136 et seq.) or regulations
+                 adopted under the Act. A civil penalty in the amount of $1,000.00 was assessed as prescribed by I.C. 15-16-4-69(e)(2).
+            Original Event:                  Judgement #1942
+            Primary:                         Amazon.com Inc.
+            Secondary:                       Nopestever Globe Inc
+            Submitted By:                    George Saxton
+            Legal Citations:                 IC 15-16-4-57(1); IC 15-16-4-57(8)
+            Penalty Amount:                  1500
+
+09/10/2025 Notice of Proposed Enforcement Mailed to Target
+           Original Event:          Outgoing Mail #4566
+           To:                      Amazon.com Inc.
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7020 3160 0000 9946 8328
+           Enclosed:                Notice of Proposed Enforcement
+           Attachments:             File 181769; PS25-0037 Proposed WRN - Amazon.com Inc. - ProdReg 9-10-25.docx
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1lLb/1qKm/LhL/mZ7H7rDk7rdxNYJiT8SzIlIPLjVpk06hjy
+                                           xQ_pPppFU-
+
+
+09/10/2025 Notice of Proposed Enforcement Mailed to Target
+           Original Event:          Outgoing Mail #4567
+           To:                      Nopestever Globe Inc
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7020 3160 0000 9946 8335
+           Enclosed:                Notice of Proposed Enforcement
+           Attachments:             File 181770; PS25-0037 Proposed CIT-CP - Nopestever Globe Inc. - ProdReg 9-10-25.docx
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1lLb/1qKn/LhM/CGZqn80iP1fDGvQZSErwtOdRfCorBwt
+                                           iLz.SaDG1Xps-
+
+
+09/15/2025 Received Mail Confirmation for Target
+           Original Event:          Compliance Receipt #2983
+           Subject:                 Amazon.com Inc.
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7020 3160 0000 9946 8328
+           Received:                09/15/2025
+           Attachments:             File 182307; CM 7020 3160 0000 9946 8328 - Amazon.com Inc. - PS25-0037 - Proposed
+                                         Determination - Received 9-15-2025.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1lLb/1qS0/Lqr/ywP9B4lTa_DPQhZ5QB.TMmVVpjOCeGj
+                                           kCJIlI8t7_P4-
+
+
+09/25/2025 Mail Confirmation Not Received for Target
+              As of September 25, 2025, the certified mail card has not been returned to OISC. According to USPS tracking, there was "No
+              Authorized Recipient Available" on Sempteber 16, 2025. It is assumed to have not been received.
+            Original Event:                  Compliance Receipt #2992
+            Subject:                         Nopestever Globe Inc
+            Submitted By:                    Jacob A. Hatfield
+            USPS:                            7020 3160 0000 9946 8335
+            Attachments:                     File 182457; CM 7020 3160 0000 9946 8335 - Nopestever Globe, Inc. - PS25-0037 - Proposed
+                                                  Determination - Not Received 9-25-2025.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1lLb/1qYC/LsR/Pqj.fr8bgNfy3stQvKXPvPM_vzopXHpb
+                                                    BWYYhTg4liE-
+
+                                             File 184468; CM 7020 3160 0000 9946 8335 - Nopestever Globe, Inc. - PS25-0037 - Returned
+                                                  11-4-2025.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1lLb/1qYC/LZi/IHX9Ot9_woaUs.ure.Bb7.Q9rUSC1M9K
+                                                    6Gd13qXiNbA-
+
+
+09/25/2025 Mail Confirmation Assumed for Target
+              As of September 25, 2025, regular mail has not been returned to OISC. It is assumed to have been received.
+            Original Event:                  Compliance Receipt #2993
+            Subject:                         Nopestever Globe Inc
+            Submitted By:                    Jacob A. Hatfield
+
+10/01/2025 Judgement; Civil Penalty Assessed
+            Warning
+                 Amazon.com Inc. was warned for violation of section 57(1) of the Indiana Pesticide Registration Law for unknowingly
+                 distributing a pesticide product that was not registered for sale in Indiana. Consideration was given to the fact Amazon.com
+                 Inc. cooperated during the investigation and corrective action was taken.
+            Civil Penalty
+                Nopestever Globe Inc was cited for violation of section 57(1) of the Indiana Pesticide Registration Law for unknowingly
+                distributing a pesticide product that was not registered for sale in Indiana. A civil penalty in the amount of $500.00 was
+                assessed as prescribed by I.C. 15-16-4-69(d)(1).
+            Civil Penalty
+                Nopestever Globe Inc was cited for violation of section 57(8) of the Indiana Pesticide Registration Law for distributing a
+                pesticide product that violates the Federal Insecticide, Fungicide, and Rodenticide Act (U.S.C. 136 et seq.) or regulations
+                adopted under the Act. A civil penalty in the amount of $1,000.00 was assessed as prescribed by I.C. 15-16-4-69(e)(2).
+            Original Event:                  Judgement #2028
+            Primary:                         Amazon.com Inc.
+            Secondary:                       Nopestever Globe Inc
+            Submitted By:                    George Saxton
+            Legal Citations:                 IC 15-16-4-57(1); IC 15-16-4-57(8)
+            Penalty Amount:                  1500
+
+10/17/2025 Notice of Enforcement Mailed to Target
+           Original Event:         Outgoing Mail #4684
+           To:                     Amazon.com Inc.
+           Submitted By:           Joni D. Herman
+           USPS:                   7022 3330 0001 1980 0133
+           Enclosed:               Notice of Enforcement
+           Attachments:            File 184622; PS25-0037 Final WRN - Amazon.com Inc. - ProdReg 10-17-25.docx
+                                      https://ocm.oisc.purdue.edu/p/f/i/6Qf/1lLb/1rWz/M1M/njIkoXxx6QYoQwhDeP_W3bmBo_ZeV
+                                          2yK9ZhbVzuyGEQ-
+
+
+10/17/2025 Notice of Enforcement Mailed to Target
+           Original Event:         Outgoing Mail #4685
+           To:                     Nopestever Globe Inc
+           Submitted By:           Joni D. Herman
+           USPS:                   7022 3330 0001 1980 0126
+           Enclosed:               Notice of Enforcement
+           Attachments:            File 184623; PS25-0037 Final CIT-CP - Nopestever Globe Inc. - ProdReg 10-17-25.docx
+                                      https://ocm.oisc.purdue.edu/p/f/i/6Qf/1lLb/1rWB/M1N/VfinZQrmjxPJdW202her35In8csZZPST
+                                          j4SW4FKwp.I-
+
+
+10/24/2025 Received Mail Confirmation for Target
+           Original Event:          Compliance Receipt #3061
+           Subject:                 Amazon.com Inc.
+           Submitted By:            Joni D. Herman
+           USPS:                    7022 3330 0001 1980 0133
+           Received:                10/24/2025
+           Attachments:             File 184680; CM 7022 3330 0001 1980 0133 Amazon - PS25-0037 - Recd. 10-24-25.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1lLb/1rYa/M2I/le.4TiTkywCp4lnLd4VPMalUuZo6alqdK2
+                                           xuE98MEb4-
+
+
+11/13/2025 Mail Service Returned for Target
+              On November 13, 2025, certified mail was returned to OISC.
+            Original Event:                  Compliance Receipt #3066
+            Subject:                         Nopestever Globe Inc
+            Submitted By:                    Jacob A. Hatfield
+            USPS:                            7022 3330 0001 1980 0126
+            Returned:                        11/13/2025
+            Attachments:                     File 184810; CM 7022 3330 0001 1980 0126 - Nopestever Globe, Inc. - PS25-0037 - Returned
+                                                  11-13-2025.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1lLb/1s2T/M4O/9nl0StMXCV8oEe5ZaOOVHuB9P.s3_x
+                                                    CYvaEgFR98tgA-
+
+
+11/13/2025 Mail Confirmation Not Received for Target
+              On November 13, 2025, regular mail was returned to OISC.
+            Original Event:                  Compliance Receipt #3067
+            Subject:                         Nopestever Globe Inc
+            Submitted By:                    Jacob A. Hatfield
+            Attachments:                     File 184811; PS25-0037 - Nopestever Globe, Inc. - Regular Mail Returned 11-13-2025.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1lLb/1s2U/M4P/oR7Y1nAFUpNqRE4G6fjwlKra5fij1bUJ
+                                                    DBDzCLWxhw8-
+03/25/2026 Notice of Enforcement Mailed to Target; Second Attempt
+              Second attempt for final enforcement to Nopestever Globe sent via regular mail & emailed to an email Jake found on a
+              sample package (Bettynopest@hotmail.com).
+              A delivery receipt was requested and received for the email. Past due CP & Appeal Holds from previous mailing were updated
+              to April 24, 2026, as stated in this latest mailing (2nd attempt for final enforcement). Letter was also emailed to a Customer
+              Complaint Email Jake found: repelallpestsaftersales24h@outlook.com
+             Original Event:                  Outgoing Mail #5147
+             To:                              Nopestever Globe Inc
+             Submitted By:                    Joni D. Herman
+             Enclosed:                        Notice of Enforcement
+             Attachments:                     File 190573; PS25-0037 Email Delivery Receipt - Final Enf. Ltr. - Nopestever Globe - Betty Xu
+                                                   3.25.26 - 2nd Attempt.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1lLb/1tYi/NzL/4yuBEUwXHzsDDzGMgWoG6L.yKDnA4z
+                                                     cWHu9UNBcXwAs-
+
+                                              File 190989; PS25-0037 Email Delivery Receipt - Final Enf. Ltr. - Nopestever Globe - Betty Xu
+                                                   3.25.26 - 2nd Attempt.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1lLb/1tYi/NGt/U6u9bwv6WaEdAk5LhkqNo9J7iJAiDuE8
+                                                     m12P2yBPDbE-
+
+                                              File 190572; PS25-0037 EMAIL FINAL ENF. Nopestever Globe - Betty Xu 3.25.26 - 2nd
+                                                   Attempt.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1lLb/1tYi/NzK/0TQZ5LRn1WgtVZNYRvwH6U_Sj7JvsPG
+                                                     l8mYszGHShvQ-
+
+                                              File 190571; PS25-0037 RESEND PER EMAIL - Final CIT-CP - Nopestever Globe Inc. - ProdReg
+                                                   3-25-26.docx
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1lLb/1tYi/NzJ/JFEnhQ9_3mO1LmNyk1JWspAK5XmxNd
+                                                     2XQ15WsG4bbls-
+
+
+06/08/2026 Mail Confirmation Assumed for Target
+              As of June 8, 2026, regular mail has not been returned to OISC. It is assumed to have been received.
+             Original Event:                  Compliance Receipt #3338
+             Subject:                         Nopestever Globe Inc
+             Submitted By:                    Jacob A. Hatfield
+
+06/08/2026 Penalty Payment Not Received for Registrant
+              As of June 8, 2026, Nopestever Globe, Inc. has not paid the $1,500.00 civil penalty. The case will be forwarded to collections.
+             Original Event:                  Compliance Receipt #3339
+             Subject:                         Nopestever Globe Inc
+             Submitted By:                    Jacob A. Hatfield
+             Payment Expected:                $1,500.00
+             Payment Received:                $0
+
+06/08/2026 Sent to Collections
+              As of June 8, 2026, Nopestever Globe, Inc. had not paid the $1,500.00 civil penalty. The case was closed and forwarded to
+              collections.
+             Original Event:                  Compliance Activity #2824
+             Primary:                         Nopestever Globe Inc
+             Agency:                          Purdue Receivables & Collections
+             Submitted By:                    Jacob A. Hatfield
+
+06/08/2026 Notice of Case Closure Mailed to Registrant
+              A copy of the notification of collection proceedings was also sent via email to Betty, with Nopestever Globe, Inc. & the general
+              business email.
+             Original Event:                  Outgoing Mail #5412
+             To:                              Nopestever Globe Inc
+             Submitted By:                    Jacob A. Hatfield
+             Enclosed:                        Notice of Case Closure
+             Attachments:                     File 197312; PS25-0037 - Nopestever Globe, Inc. - Case Closed Letter - CP FWD.docx
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1lLb/1w3s/Pks/xUXkN7cto6v9JX.jiErNYmKlGBFBKc_C
+                                                     GOUqpdj7TJc-
+
+                                              File 199132; PS25-0037 - Nopestever Globe, Inc. Email - 6-8-2026.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1lLb/1w3s/PNO/ahIgzkihsjQO1tc11167jKUaqlvbYF9wb
+                                                     xdxDP8ocSI-
+
+
+06/08/2026 Notice of Case Closure Mailed to Distributor
+               Original Event:                   Outgoing Mail #5413
+               To:                               Amazon.com Services LLC
+               Submitted By:                     Jacob A. Hatfield
+               Enclosed:                         Notice of Case Closure
+               Attachments:                      File 197313; PS25-0037 - Amazon.com Inc. - Case Closed Letter 6-8-2026.docx
+                                                    https://ocm.oisc.purdue.edu/p/f/i/6Qf/1lLb/1w3t/Pkt/5Xxy2fsmwL3EJfL2_P5x9Nv3p1Gz8K14
+                                                        kxLNvtNpxPY-
+
+
+  06/08/2026 Notice of Case Closure Mailed to Complainant
+                A case-closed notification was also sent via email to Spectrum Brands, Inc.
+               Original Event:                   Outgoing Mail #5414
+               To:                               Spectrum Brands Inc
+               Submitted By:                     Jacob A. Hatfield
+               Enclosed:                         Notice of Case Closure
+               Attachments:                      File 197314; PS25-0037 - Spectrum Brands, Inc. - Case Closed Letter 6-8-2026.docx
+                                                    https://ocm.oisc.purdue.edu/p/f/i/6Qf/1lLb/1w3u/Pku/q1LNIZOorrYq2DoCaKMJgWKzNS4Rq1
+                                                        fKhXIpXQ43C7U-
+
+
+  06/25/2026 Mail Service Returned for Registrant
+                On June 25, 2026, the notification of collection proceedings letter was returned to OISC.
+               Original Event:                   Compliance Receipt #3362
+               Subject:                          Nopestever Globe Inc
+               Submitted By:                     Jacob A. Hatfield
+               Returned:                         06/25/2026
+               Attachments:                      File 199121; PS25-0037 - Nopestever Globe, Inc. - Case Closed Letter Returned 6-25-2026.pdf
+                                                    https://ocm.oisc.purdue.edu/p/f/i/6Qf/1lLb/1wJT/PND/lV74cBmh8Xp7Wx2WG8JPTOQWkA5E
+                                                        lD0IyD_kEnugYvg-
+
+
+  07/20/2026 Notice of Collections Mailed to Subject
+                Case sent for Purdue Collections via email to the BioChem Business Office group. Copy of enforcement letter, case report,
+                certified mail documentation, and case closed letter included in the email.
+               Original Event:                   Outgoing Mail #5548
+               To:                               Purdue Receivables & Collections
+               Submitted By:                     Jacob A. Hatfield
+               Enclosed:                         Notice of Collections
+               Attachments:                      File 201195; Purdue Collections - PS25-0037 Nopestever Globe, Inc. Email 7-20-2026.pdf
+                                                    https://ocm.oisc.purdue.edu/p/f/i/6Qf/1lLb/1xik/Ql5/x3g4LCS29EhJfkSa8q.v3ysJ11zYaoHMs
+                                                        UBhLWwBxK4-
+
+
+
+Chain of Custody
+  02/28/2025 Sample 25-3-0072 0
+             Original Event:                     Chain of Custody #16576 (25-3-0072 0)
+             02/27/2025 08:00:                   Sample Collected by Garret A. Creason (Intact)
+             02/27/2025 08:00:                   Sample Delivered to lily (Intact)
+             02/28/2025 16:09:                   Delivery Affirmed by Natalie C. Wilson (Intact)
+
+
+Outstanding Holds (as of 10/29/2026)
+No holds found
+
+
+                    This record was generated on October 29, 2026, 11:40 AM EDT. Information displayed may contain errors or omissions.
+                                    Official records may only be obtained directly from the Office of Indiana State Chemist.
+

@@ -1,0 +1,201 @@
+                     This record was generated on October 29, 2026, 08:40 AM EDT. Information displayed may contain errors or omissions.
+                                     Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS26-0233
+    Agency         Office of Indiana State Chemist
+
+  Department       Pesticide
+
+   Originated      07/01/2026
+
+  Assigned To      Andrew R. Roth
+
+     Status        Closed
+
+
+Involved Parties
+              Complainant             Breeann Reimer
+                                      Columbia City, IN 46725
+
+              Respondent              Unknown
+
+
+Overviews
+  07/13/2026 Investigation Summary
+             I responded to a complaint of possible herbicide drift from an ag application to garden plants at the property of Breeann Reimer.
+             Growth regulator symptoms were observed on tomato and pepper plants. After discussing the situation, a documentary-only
+             investigation was requested. I photographed the site and collected plant samples for assessment by the Plant & Pest Diagnostic
+             Lab (PPDL) at Purdue. The lab indicated the symptoms were suggestive of growth regulator exposure and also confirmed
+             bacterial streaming in the pepper plant samples.
+                Submitted By:                     Andrew R. Roth
+                Role:                             Investigator
+
+  07/27/2026 Disposition Summary
+             This was a documentary pesticide exposure investigation only. No evidence was collected to assess the potential source of the
+             exposure or whether pesticides were used consistent with state or federal pesticide laws and regulations.
+                Submitted By:                     Aaron P. Kreider
+                Role:                             Compliance Officer
+
+
+Chronology of Events
+  06/30/2026 Intake Referral Filed
+                 Breeann Reimer stated a herbicide application made to a neighboring farm field on June 5, 2026, caused significant injury to
+                 tomato and pepper plants on her property.
+                Original Event:                   Intake Referral (Pesticide) #4156
+                Complainant:                      Breeann Reimer
+                Respondent:                       Unknown
+                Submitted By:                     Joseph D. Becovitz
+                Assigned To:                      Andrew R. Roth
+
+  07/01/2026 Investigator Called Complainant
+                Communication
+                    On July 1, I spoke with Mrs. Reimer who reported garden plants in several planting areas on her property were affected after
+                    an application was made to an adjacent farm field on June 5. She explained that she and her husband grow produce to sell at
+                    farmers' markets and that tomato plants, which were some of the first planted, are lighter green and smaller than many of the
+                    other plantings. Mrs. Reimer stated she did not call the OISC right away because they were monitoring the plants and hoping
+                    they would improve over time.
+                Original Event:                   Investigation Activity (Pesticide) #10129
+                Subject:                          Breeann Reimer
+                Submitted By:                     Andrew R. Roth
+
+  07/01/2026 Case Created
+             Original Event:                      Case PS26-0233
+             Submitted By:                        Joseph D. Becovitz
+             Assigned To:                         Andrew R. Roth
+
+  07/06/2026 Investigator Met with Complainant
+           Interaction
+               On July 6, I met Mrs. Reimer at her property on the west side of County Road 600 East in southeastern Whitley County. There
+               were large plantings of various garden plants in the southern portion of the property. The field which Mrs. Reimer saw being
+               sprayed bordered the property to the south. Evergreen trees along the southern property line near the field partially protected
+               the garden areas. There was a field planted to corn across the road to the east. Mrs. Reimer indicated that field was sprayed
+               while winds were blowing from the west, away from her property. The southernmost planting of tomatoes consisted of
+               different varieties planted in three rows. Mrs. Reimer indicated those plants were stunted and appeared less green until the
+               recent rains. Blooms and fruit were observed on the plants. Some older leaves exhibited cupping and strapping but new
+               growth appeared healthy. Several varieties of pepper plants were planted in rows west of that tomato planting. Minor cupping
+               and strapping of leaves was observed on those plants. Melon and green bean plants appeared unimpacted as did two other
+               plantings of tomatoes to the north, farther from the field. The cupping and strapping of leaves is consistent with exposure to
+               growth regulator herbicides. No symptoms associated with other herbicide types was observed. We discussed herbicide
+               types and symptoms as well as different routes of exposure, including direct particle drift and volatility (vapor movement) from
+               growth regulator herbicides. It should be noted yellowing and necrosis was observed on the lower leaves on most of the
+               tomato plants in several beds. There was no pattern and we discussed that, because it was widespread, it may be weather-
+               related.
+
+               After looking at the plants and discussing the observed symptoms, Mrs. Reimer ultimately requested a documentary-only
+               investigation. I photographed the site and collected plant samples for assessment by the Plant & Pest Diagnostic Lab (PPDL)
+               at Purdue. I informed her I would follow-up with the neighboring grower.
+           Photographs
+               Photos from the site and an aerial photo of the property.
+                     Attachments
+
+
+
+
+                             File 199720          File 199702         File 199703         File 199704          File 199705         File 199706
+
+
+
+
+                             File 199707          File 199708         File 199709         File 199710          File 199711         File 199712
+
+
+
+
+                             File 199713          File 199714         File 199715         File 199716          File 199717         File 199718
+
+
+
+
+                             File 199719
+
+           Original Event:                  Investigation Activity (Pesticide) #10137
+           Subject:                         Breeann Reimer
+           Submitted By:                    Andrew R. Roth
+
+07/06/2026 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #3905
+           Client:                   Breeann Reimer
+           Firm Representative:      Breeann Reimer
+           Submitted By:             Andrew R. Roth
+           Photos:
+                                                  File 199721
+
+07/06/2026 Scope of Investigation Changed
+            Documentary Case
+                 During our discussion, Mrs. Reimer requested a documentary-only investigation for this case.
+            Original Event:                   Investigation Change #884
+            Submitted By:                     Andrew R. Roth
+
+07/06/2026 External Lab Sample Collected
+           Original Event:          External Lab Sample Collection #364927 (X26-D6E1AB)
+           Client:                  Breeann Reimer
+           Submitted By:            Andrew R. Roth
+           Lab:                     Purdue Plant and Pest Diagnostic Laboratory
+           Sample:                  X26-D6E1AB | Plant samples were collected for assessment by the PPDL.
+           Attachments:             File 199722; 26-0233PPDLForm.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1wP1/1wVV/PXk/ISq_ANGADp1R6e9ohYGcYtMWmEq
+                                           XjBmB_gmGG.WByHQ-
+
+
+07/07/2026 Received External Lab Report
+              Blue spruce near field - Likely has Rhizosphaera needle cast
+              https://purdueplantdoctor.com/factsheet/tree-69
+
+                 I would recommend checking for small black structures on the needle undersides to help confirm the presence of a needle
+                 cast fungus.
+
+                 The tomato and pepper plants both show some deformation suggestive of growth regulator exposure. Lower leaf necrosis
+                 could be due to one of two diseases: Septoria leaf spot and bacterial leaf spot.
+
+                 Pepper plants have small watersoaked leaf spots which were confirmed to have bacterial streaming, consistent with bacterial
+                 spot (caused by Xanthomonas). Tomato can get the same disease, but the spots on the sample provided were negative for
+                 bacterial streaming. Spots on the sample we received were not consistent with the lesions in the photos provided, so it is still
+                 not clear which pathogen is present in the tomatoes, but since bacterial spot is present on the peppers, it is possible it is on
+                 the tomatoes as well.
+
+                 Please see the following information regarding bacterial leaf spot on pepper and tomato:
+
+                 https://vegcropshotline.org/article/bacterial-spot-of-pepper/
+
+                 https://extension.umn.edu/disease-management/bacterial-spot-tomato-and-pepper
+
+                 John Bonkowski
+            Original Event:                   External Lab Report #365225 (X26-D6E1AB)
+            Submitted By:                     Andrew R. Roth
+            Sample:                           X26-D6E1AB
+            Attachments:                      File 200106; 26-0233PPDLFinalReport.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1wP1/1x0J/Q3w/6RiYl7wNojXeY2C1ngsLPlQxZI9v9XM
+                                                     _sSet9sGGrZY-
+
+
+07/27/2026 Case Closed; Documentary Only
+              This was a documentary pesticide exposure investigation only. No evidence was collected to assess the potential source of
+              the exposure or whether pesticides were used consistent with state or federal pesticide laws and regulations.
+            Original Event:                   Compliance Activity #2891
+            Submitted By:                     Aaron P. Kreider
+
+07/27/2026 Notice of Case Closure Mailed to Complainant
+           Original Event:          Outgoing Mail #5558
+           To:                      Breeann Reimer
+           Submitted By:            Jacob A. Hatfield
+           Enclosed:                Notice of Case Closure
+           Attachments:
+                                                File 201651; PS26-0233 - Breeann Reimer - Case Closed Documentary Only Letter - 7-16-
+                                                     2026.docx
+                                                   https://ocm.oisc.purdue.edu/p/f/i/6Qf/1wP1/1xo9/Qsr/hl7jyqagWgvh6a00EFbUjDNiHsc5JLiQ
+                                                       M9PMQ_2qfS0-
+
+
+
+Chain of Custody
+No electronic chain of custody (CoC) found. Refer to paper CoC in instances where samples were collected.
+
+
+Outstanding Holds (as of 10/29/2026)
+No holds found
+
+
+                   This record was generated on October 29, 2026, 08:40 AM EDT. Information displayed may contain errors or omissions.
+                                   Official records may only be obtained directly from the Office of Indiana State Chemist.
+

@@ -1,0 +1,568 @@
+                      This record was generated on October 29, 2026, 12:32 PM EDT. Information displayed may contain errors or omissions.
+                                      Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS25-0129
+    Agency          Office of Indiana State Chemist
+
+  Department        Pesticide
+
+   Originated       06/02/2025
+
+  Assigned To       Paul Jay Kelley
+
+     Status         Closed
+
+
+Involved Parties
+              Complainant               Michael L Allyn
+                                        Mount Vernon, IN 47620
+
+                Applicator              Brian French
+                                        Morganfield, KY 42437
+
+                 Agency                 Purdue Receivables & Collections
+
+
+Overviews
+  07/18/2025 Investigation Summary
+             On June 2, 2025 Mike Allyn contacted OISC to state that he believes his field of Enlist soybeans has been drifted onto by a
+             neighboring agricultural herbicide application.
+                 On June 12, 2025, I conducted a drift investigation of Mr. Allyn's Enlist soybean field located near Lamont road and Lower Mt.
+                 Vernon road in Mt. Vernon, Indiana.
+                 I observed symptoms characteristic of exposure to dicamba on two (2) of Mr. Allyn's Enlist soybean fields.
+                 Evidence was collected consisting of photographs, PPDL sample, and environmental investigative samples.
+                 On June 17, 2025, PPDL reported the following, "The soybean plants in the photos and samples show upward leaf cupping,
+                 stunting, and white leaf tips, which is consistent with exposure to a growth regulator herbicide, such as dicamba. Injury was also
+                 observed on plants at the target field edge, including leaf stunting, downward leaf curling, and leaf strapping, suggestive of
+                 exposure to a growth regulator. No pathogens were observed that might contribute to the observed symptoms".
+                 On June 17, 2025, Applicator reported he applied Roundup PowerMax3, Liberty, and valor to his dicamba soybeans on May 14,
+                 2025.
+                 On July 3, 2025, OISC's Residue Lab reported finding dicamba in samples at application rates on Mr. French's dicamba
+                 soybeans.
+                 Dicamba was also detected on Mr. Allyn's adjacent Enlist soybean field.
+                 On July 14, 2025, I had a second conversation with Mr. French regarding finding Dicamba on his dicamba field. Mr. French
+                 admitted to having dicamba in his tank mix prior and sprayed it out on the field adjacent to Mr. Allyn's Enlist soybeans.
+                 Mr. French does not hold any credential in the State of Indiana.
+                 Dicamba is a state listed RUP.
+                 Winds were reported blowing out of the south parallel to Mr. Allyn's field at the start of Mr. French's application.
+                 Submitted By:                     Paul Jay Kelley
+                 Role:                             Investigator
+                 Drift:                            Confirmed
+
+  07/23/2025 Disposition Summary
+             Brian French was cited for violation of section 65(10) of the Indiana Pesticide Use and Application Law for unknowingly applying a
+             restricted use pesticide without having a certification, license or permit. A civil penalty in the amount of $500.00 was assessed for
+             this violation pursuant to I.C. 15-16-5-66(c)(3).
+                 Brian French was cited for violation of section 65(20) of the Indiana Pesticide Use and Application Law for applying a restricted
+                 use pesticide in sufficient quantity causing an adverse effect. A civil penalty in the amount of $1,000.00 was assessed for this
+                 violation pursuant to I.C. 15-16-5-66(d)(11).
+                 Submitted By:                     George Saxton
+                 Role:                             Compliance Officer
+
+
+Chronology of Events
+06/02/2025 Intake Referral Filed
+               On June 2, 2025 Mike Allyn contacted OISC to state that he believes his field of Enlist soybeans has been drifted onto by a
+               neighboring agricultural herbicide application.
+             Original Event:                   Intake Referral (Pesticide) #3735
+             Complainant:                      Michael L Allyn
+             Respondent:                       Unknown
+             Submitted By:                     Garret A. Creason
+             Assigned To:                      Paul Jay Kelley
+
+06/02/2025 Investigator Called Complainant
+             Communication
+                 On June 2, 2025, I spoke with Michael Allyn. Mr. Allyn stated he may have as many a 3 fields impacted by drift from separate
+                 applicators. Mr. Allyn thinks at least two fields were drifted on by dicamba.
+             Original Event:                   Investigation Activity (Pesticide) #8504
+             Subject:                          Michael L Allyn
+             Submitted By:                     Paul Jay Kelley
+
+06/02/2025 Case Created
+           Original Event:                     Case PS25-0129
+           Submitted By:                       Garret A. Creason
+           Assigned To:                        Paul Jay Kelley
+
+06/06/2025 Investigator Received Fax/Email from Complainant
+             Records
+                 On June 6, 2025, Mr. Allyn sent me the attached emails with pictures identifying the impacted fields.
+                       Attachments
+                           File 173896; Ag analytics scouting report 1.pdf
+                              https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oiG/1oCF/JeM/D_gwHueLMaOeBuWiFoDc9qFaqI3HL7NVpD7wagzsFm0-
+
+                               File 173897; F-1 East 2025-05-28 1.pdf
+                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oiG/1oCF/JeN/dQVy9FzV283_OvamNiGJCF_uOOeK_Cod_mxgouZ4Hy0-
+
+                               File 173898; Fwd_ DICAMBA drift on F1, F2, F3 looking to north1.pdf
+                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oiG/1oCF/JeO/g3zKI8XnLIHNW0CRLf24JDYIhu3KJBRh1h5f6aUWlNc-
+
+                               File 173899; Fwd_ F2, F3 DICAMBA drift1.pdf
+                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oiG/1oCF/JeP/qgU29MTsfgQxAusvm0al5ENIT35WWCYO3K4K0xEKdxo-
+
+                               File 173900; Fwd_ F3 drift from East side looking North1.pdf
+                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oiG/1oCF/JeQ/8DOdgrMiHWjUhQoiAaz9GvRp2KMAcOsu08aayrytgP0-
+
+                               File 173901; Fwd_ Overspray on East side of F1 field at boundary, looking south1.pdf
+                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oiG/1oCF/JeR/Tlp8C5gnscLnx9B2DcYfyH6iY1sUdutnV9H9FTtYuS4-
+
+                               File 173902; Overview of three soybean fields1.pdf
+                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oiG/1oCF/JeS/ECLFx_zmC8oEYH8qZqsrKJ2i4LNA4uW3LxEIQqYgk28-
+
+             Original Event:                   Investigation Activity (Pesticide) #8594
+             Subject:                          Michael L Allyn
+             Submitted By:                     Paul Jay Kelley
+
+06/12/2025 Investigator Met with Complainant
+             Photographs
+                 On June 12, 2025, I went to Lamont road and Lower Mt Vernon road in Mount Vernon, Indiana. At this intersection to the
+                 south west is a soybean field alleged to have had a pre-plant burn-down application using dicamba. To the east and
+                 northeast of this DT soybean fields are Michael Allyn's two (2) Enlist soybean fields. I observed on Mr. Allyn's fields soybean
+                 plants with old growth symptoms of stunting. In addition, I observed symptoms of leaf cupping. Symptoms heavier closes to
+                 the DT soybean field. Symptoms are characteristic of dicamba exposure.
+                 I collected samples for Purdue's Pest and Plant Diagnostic Lab (PPDL) to visually analyze. And, I collected investigative
+                 samples for OISC's Residue to analyze.
+                     Attachments
+
+
+
+
+                             File 173863        File 173864          File 173865      File 173866   File 173867   File 173868
+
+
+
+
+                             File 173869        File 173870          File 173871      File 173872   File 173873   File 173874
+
+
+
+
+                             File 173875        File 173876          File 173877      File 173878   File 173879   File 173880
+
+
+
+
+                             File 173881        File 173882          File 173883      File 173884   File 173885   File 173886
+
+
+
+
+                             File 173887        File 173888          File 173889      File 173890
+
+           Screenshots
+               Site Diagram showing samples collected.
+                     Attachments
+                         File 177630; Site Diagram.pdf
+                            https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oiG/1oCE/Kd0/rjrk8WkTlX5H3LEqNuS7WdUmwEUOXHlvJ97LuZLnd.Q-
+
+           Original Event:                 Investigation Activity (Pesticide) #8593
+           Subject:                        Michael L Allyn
+           Submitted By:                   Paul Jay Kelley
+
+06/12/2025 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #3084
+           Client:                   Michael L Allyn
+           Firm Representative:      Michael Allyn
+           Submitted By:             Paul Jay Kelley
+           Attachments:              File 173903; noi.pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oiG/1oCG/JeT/nN3vkumCkHVxve6UsKemKdTfuRLgg
+                                            74DmhG9GNtPDAM-
+
+
+06/12/2025 External Lab Sample Collected
+           Original Event:          External Lab Sample Collection #332984 (X25-6C217C)
+           Client:                  Michael L Allyn
+           Submitted By:            Paul Jay Kelley
+           Lab:                     Purdue Plant and Pest Diagnostic Laboratory
+           Sample:                  X25-6C217C | Enlist Soybean
+           Attachments:
+                                              File 173904; PPDL Allyn ps25-0129.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oiG/1oCI/JeU/GiYCVaiOwRavezgp8ETxK7oNeOiIMdz
+                                                     4EohoUPSTsbw-
+
+
+06/12/2025 Residue Samples Collected
+           Original Event:         Residue Collection #333019 (25-4-0503 2)
+           Client:                 Michael L Allyn
+           Submitted By:           Paul Jay Kelley
+           Sample:                 25-4-0503 2 | Soil; Grab; 0-2"; Target
+           Sample:                 25-4-0504 5 | Veg; Comp; Target
+           Sample:                 25-4-0897 3 | Veg; Comp; OFF-T, Grad1, 15yd
+           Sample:                 25-4-0898 7 | Veg; Comp; OFF-T, Grad2, 65yd
+           Sample:                 25-4-0899 4 | Veg; Comp; OFF-T, Grad3, 115yd
+           Sample:                 25-4-0900 3 | Veg; Comp; OFF-T, Grad1, 100yd
+           Sample:                 25-4-0901 9 | Veg; Comp; OFF-T, Grad2, 150yd
+           Sample:                 25-4-0902 6 | Veg; Comp; OFF-T, Grad3, 200yd
+
+06/12/2025 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #991
+           Submitted By:             Paul Jay Kelley
+           Target Analyte:           Roundup powermax
+           Target Analyte:           liberty ultra
+           Target Analyte:           valor
+           Target Analyte:           unknown dicamba
+           PPLS Labels:              000524-00659-20241213.pdf
+                                        https://www3.epa.gov/pesticides/chem_search/ppls/000524-00659-20241213.pdf
+
+                                              059639-00099-20250421.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/059639-00099-20250421.pdf
+
+                                              007969-00500-20241206.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/007969-00500-20241206.pdf
+
+             Attachments:                     File 174204; liberty.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oiG/1oDq/JjK/CSoOmMO5FcrmCanddmuTtQb6xwJ7I
+                                                     MRG1LjuxmTVlg8-
+
+                                              File 174205; roundup.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oiG/1oDq/JjL/IDNOoWBBj.7vKN8uIOaXJuMzbTqNxl0L
+                                                     gyV4o_XC.O8-
+
+                                              File 174206; valor.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oiG/1oDq/JjM/LY1DDkiyE46xNukmpzhfxXpiWPAjG5e
+                                                     OZivA4p4p228-
+
+
+06/17/2025 Received External Lab Report
+              On June 17, 2025, PPDL reported the following,
+              "The soybean plants in the photos and samples show upward leaf cupping, stunting, and white leaf tips, which is consistent
+              with exposure to a growth regulator herbicide, such as dicamba.
+              Injury was also observed on plants at the target field edge, including leaf stunting, downward leaf curling, andleaf strapping,
+              suggestive of exposure to a growth regulator.
+              No pathogens were observed that might contribute to the observed symptoms"
+             Original Event:                  External Lab Report #333313 (X25-6C217C)
+             Submitted By:                    Paul Jay Kelley
+             Sample:                          X25-6C217C
+             Attachments:                     File 174202; FinalReport_Jay Kelley.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oiG/1oI1/JjI/4Ps3wjCd7q4hnF1HcBETYnTOFcsP7Hnjj
+                                                     MXchVDF9M8-
+
+
+06/17/2025 Investigator Called Applicator
+             Communication
+                 On June 13, 2025, I Spoke with Brian French. Mr. French has dicamba soybeans west of Mr. Allyn's Enlist soybeans. Mr.
+                 French stated that although he has dicamba soybeans he has not made any applications with dicamba to his field this year. I
+                 emailed Mr. French a copy of the Pesticide Investigation Inquiry (PII) form to complete.
+             Records
+                 On June 17, 2025, I received Mr. French's PII. Mr. French listed he made a pesticide field application on May 14, 2025,
+                 between 10:00am and 8:15pm. Mr. French documented he applied Roundup PowerMax3 (EPA Reg. #524-659, active
+                 ingredient glyphosate), Liberty Ultra (EPA Reg. #7969-500, active ingredient glufosinate) , and Valor (EPA Reg. #59639-99,
+                 active ingredient flumioazin). Mr. French listed the wind out of the south and south east at 5mph-8mph. The wind would have
+                 been blowing parallel and/or away from the Allyn field.
+                    Attachments
+                        File 174207; p11 email.pdf
+                           https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oiG/1oIa/JjN/c1SThCzv6NdKZQfauXYRLW.ISCAlJzGYXPzlClXNsZM-
+
+          Photographs
+              On June 17, 2025, Mr. French provided me with photographs he took of the scene.
+                    Attachments
+                        File 174209; 2025 Spray IN Investigations .pdf
+                           https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oiG/1oIa/JjP/MP5rKvbsSzuERynJcvAxVP7LVqKSVYsFUA3bMJoJ7qg-
+
+                            File 174210; Mail 1.pdf
+                               https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oiG/1oIa/JjQ/2.06vUgpew3uTAmz72S6CnOpyKNFljXhG1DtYCwjgWI-
+
+                            File 174211; Mail 4.pdf
+                               https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oiG/1oIa/JjR/N0dzQcDu_.y8LRWEuMJu3blIRyaZGmQmPk8RIDRy01k-
+
+                            File 174212; Mail2.pdf
+                               https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oiG/1oIa/JjS/DuBpK_7eZFR0Txp_PpQOYcjn7gQH_ekH19M9FHi1qzM-
+
+                            File 174213; mail3.pdf
+                               https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oiG/1oIa/JjT/7O9rWu9dEHjBQOjd0fhWmq2UNKYGyDgTOd4OJghyUv0-
+
+          Original Event:                   Investigation Activity (Pesticide) #8624
+          Subject:                          Brian French
+          Submitted By:                     Paul Jay Kelley
+
+07/03/2025 Received Residue Lab Report Current
+          Investigatory Summary
+              On July 3, 2025, OISC's Residue Lab reported finding application amounts of dicamba in the soil and vegetation samples
+              from the target field. Furthermore, 14.3 PPB of dicamba were detected 15 yards into Mr. Allyn's Enlist soybean field.
+          First Page of Lab Report
+
+
+
+
+          Original Event:                   Residue Lab Report #334456 (333019-R3078)
+          Submitted By:                     SYSTEM
+          Lab Report:                       Lab Report 333019-R3078.pdf
+
+07/07/2025 Investigator Called Applicator
+          Communication
+              On July 7, 2025, I contacted Brian French due to OISC's Residue Lab detecting application levels of dicamba in samples
+              taken from Mr. French's dicamba soybean field. Mr. French documented in his PII that he had not applied dicamba on his
+              dicamba soybean field. Mr. French stated, when asked about this discrepancy, that he may have provided last years (2024)
+              application information by mistake. Mr. French stated he would look at his records and get back with me.
+              I followed up with an email with a new attached PII for him to complete.
+           Activity
+               Follow-up email with PII attached.
+                      Attachments
+                          File 176573; Follow regarding dicamba1.pdf
+                             https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oiG/1pfZ/JVX/PSzpSS5ktHJ_0MwX.hT_1WS4YXGD0tyPtcvd3e6OpV4-
+
+           Original Event:                  Investigation Activity (Pesticide) #8809
+           Subject:                         Brian French
+           Submitted By:                    Paul Jay Kelley
+
+07/14/2025 Investigator Called Applicator
+           Records
+               On July 14, 2025, I spoke with Brian French. Mr. French stated he mistakenly omitted that his sprayer had leftover tank mix
+               that contained the herbicide Clash (EPA Reg. #228-615, active ingredient dicamba). Mr. French stated he sprayed out the rest
+               of the tank mix on the Lamont road field prior to switching the Clash Herbicide to Liberty Herbicide. Mr. French admitted to
+               mistakenly applying dicamba on his dicamba soybeans in Indiana.
+                      Attachments
+                          File 176921; Dicamba Label.pdf
+                             https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oiG/1pkB/K1z/t2pjo.ZPXL.pAbhPXyF9j81DFw.Dc94LXy9Ukfh0xME-
+
+                             File 176924; French email.pdf
+                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oiG/1pkB/K1C/yP7MezFeOSsPLVPD0F9e6M2Ag1ZMZ.GJpaOh2q3k_ZU-
+
+                             File 176922; Grounded Label.pdf
+                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oiG/1pkB/K1A/Me.0lnK6XtcQTrvdAuwMQ_NSS9Sfy6wUnUr6COLlLcY-
+
+                             File 176923; IN Spray Form.pdf
+                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oiG/1pkB/K1B/XwZthzwwPWyPgujEI_FAtolm7gEOVVUmBAQiu0zmLcQ-
+
+           Original Event:                  Investigation Activity (Pesticide) #8848
+           Subject:                         Brian French
+           Submitted By:                    Paul Jay Kelley
+
+07/18/2025 Investigation Activity
+           Activity
+               Label language for Clash Herbicides states in part, "Sensitive Areas: The pesticide should only be applied when the potential
+               for drift to adjacent sensitive areas (e.g., residential areas, bodies of water, known habitat for threatened or endangered
+               species, non-target crops) is minimal (e.g., when wind is blowing away from the sensitive areas)." The PII indicated the wind
+               was out of the south at 8mph blowing parallel not away from the Allyn Enlist soybeans.
+           Original Event:                  Investigation Activity (Pesticide) #8899
+           Subject:                         Brian French
+           Submitted By:                    Paul Jay Kelley
+
+07/18/2025 Investigation Activity
+           Activity
+               OISC's Applicator data base indicates Brian French does not hold any applicator license in Indiana.
+
+               Certain formulations of Dicamba are classified as Restricted use pesticides (RUP) in Indiana. According to IC 15-16-4-37, any
+               pesticide product containing dicamba concentrations greater than or equal to 6.5% and are labeled for agricultural uses.
+           Original Event:                  Investigation Activity (Pesticide) #8900
+           Subject:                         Brian French
+           Submitted By:                    Paul Jay Kelley
+
+07/23/2025 Proposed Judgement; Civil Penalty Assessed
+           Civil Penalty
+               Brian French was cited for violation of section 65(10) of the Indiana Pesticide Use and Application Law for unknowingly
+               applying a restricted use pesticide without having a certification, license or permit. A civil penalty in the amount of $500.00
+               was assessed for this violation pursuant to I.C. 15-16-5-66(c)(3).
+           Civil Penalty
+               Brian French was cited for violation of section 65(20) of the Indiana Pesticide Use and Application Law for applying a
+               restricted use pesticide in sufficient quantity causing an adverse effect. A civil penalty in the amount of $1,000.00 was
+               assessed for this violation pursuant to I.C. 15-16-5-66(d)(11).
+           Original Event:                  Judgement #1986
+           Primary:                         Brian French
+           Submitted By:                    George Saxton
+           Legal Citations:                 IC 15-16-5-65(10); IC 15-16-5-65(20)
+           Penalty Amount:                  1500
+
+11/20/2025 Notice of Proposed Enforcement Mailed to Target
+             Original Event:                  Outgoing Mail #4800
+             To:                              Brian French
+             Submitted By:                    Joni D. Herman
+             USPS:                            7022 3330 0001 1980 1055
+             Enclosed:                        Notice of Proposed Enforcement
+             Attachments:                     File 185849; PS25-0129 Proposed CIT-CP - Brian French 11-20-2025.docx
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oiG/1skA/Mlz/AFq6qe03wdRKrjNUqH_0hAJzd8_XCFS
+                                                     N1KaaynCMytQ-
+
+
+12/05/2025 Received Mail Confirmation for Target
+              The certified mail card has not been returned to OISC. According to USPS tracking, it was delivered on December 5, 2025;
+              therefore, it is assumed to have been received.
+             Original Event:                  Compliance Receipt #3123
+             Subject:                         Brian French
+             Submitted By:                    Jacob A. Hatfield
+             USPS:                            7022 3330 0001 1980 1055
+             Received:                        12/05/2025
+             Attachments:                     File 186355; Brian French.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oiG/1ssa/MtJ/wzKbKaZOBiv2VX9gVhxsaRMH8l314lfr
+                                                     UppXcIsBGtk-
+
+                                              File 186254; CM 7022 3330 0001 1980 1055 - Brian French - PS25-0129 - USPS Tracking
+                                                   Delivered on 12-5-2025.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oiG/1ssa/Ms6/tTQ_w_RLaAKbQtQfV03aR5Y.ZX_VWIeI
+                                                     X93mlx9LIDA-
+
+
+12/08/2025 Judgement; Civil Penalty Assessed
+             Civil Penalty
+                 Brian French was cited for violation of section 65(10) of the Indiana Pesticide Use and Application Law for unknowingly
+                 applying a restricted use pesticide without having a certification, license or permit. A civil penalty in the amount of $500.00
+                 was assessed for this violation pursuant to I.C. 15-16-5-66(c)(3).
+             Civil Penalty
+                 Brian French was cited for violation of section 65(20) of the Indiana Pesticide Use and Application Law for applying a
+                 restricted use pesticide in sufficient quantity causing an adverse effect. A civil penalty in the amount of $1,000.00 was
+                 assessed for this violation pursuant to I.C. 15-16-5-66(d)(11).
+             Original Event:                  Judgement #2098
+             Primary:                         Brian French
+             Submitted By:                    James M. Trimble
+             Legal Citations:                 IC 15-16-5-65(10); IC 15-16-5-65(20)
+             Penalty Amount:                  1500
+
+01/09/2026 Notice of Enforcement Mailed to Target
+           Original Event:         Outgoing Mail #4908
+           To:                     Brian French
+           Submitted By:           Joni D. Herman
+           USPS:                   7020 3160 0000 9946 8953
+           Enclosed:               Notice of Enforcement
+           Attachments:            File 187039; PS25-0129 Final CIT-CP - Brian French 1-9-2026.docx
+                                      https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oiG/1sKV/MEL/dkls2hQ1gS1sJEAmWNRvbmZKiOlpL
+                                          AOyheF9Lv8oEzw-
+
+
+01/17/2026 Received Mail Confirmation for Target
+              The certified mail card has not been returned to OISC. According to USPS tracking, it was delivered on January 17, 2026;
+              therefore, it is assumed to have been received.
+             Original Event:                  Compliance Receipt #3196
+             Subject:                         Brian French
+             Submitted By:                    Jacob A. Hatfield
+             USPS:                            7020 3160 0000 9946 8953
+             Received:                        01/17/2026
+             Attachments:                     File 189608; PS25-0129 - CM 7020 3160 0000 9946 8953 Brian French Recd 1-17-26 per
+                                                   USPS.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oiG/1tGx/Nkc/mWLxodqD0kj1eeVURQt50vr8wucbDjr
+                                                     WNDxmNSvDa3I-
+
+
+05/20/2026 Penalty Payment Not Received for Applicator
+              As of May 20, 2026, Brian French has not paid the $1,500.00 civil penalty. The case will be forwarded to collections.
+             Original Event:                  Compliance Receipt #3306
+             Subject:                         Brian French
+             Submitted By:                    Jacob A. Hatfield
+             Payment Expected:                $1,500.00
+             Payment Received:                $0
+
+05/20/2026 Sent to Collections
+              As of May 20, 2026, Brian French had not paid the $1,500.00 civil penalty. The case was closed and forwarded to collections.
+             Original Event:                  Compliance Activity #2801
+             Primary:                         Brian French
+             Agency:                          Purdue Receivables & Collections
+             Submitted By:                    Jacob A. Hatfield
+
+05/20/2026 Notice of Case Closure Mailed to Applicator
+              Notification of collection proceedings
+             Original Event:                  Outgoing Mail #5332
+             To:                              Brian French
+             Submitted By:                    Jacob A. Hatfield
+             Enclosed:                        Notice of Case Closure
+             Attachments:                     File 195796; PS25-0129 - Brian French - Case Closed Letter - CP FWD.docx
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oiG/1vCl/OW0/Ly9dSEI16IuIuVpklTGLPfgbNh9iOaFIg1
+                                                     9CQVP3acM-
+
+
+05/20/2026 Notice of Case Closure Mailed to Complainant
+              A case-closed notification was also sent via email to Mr. Allyn.
+             Original Event:                  Outgoing Mail #5333
+             To:                              Michael L Allyn
+             Submitted By:                    Jacob A. Hatfield
+             Enclosed:                        Notice of Case Closure
+             Attachments:                     File 195797; PS25-0129 - Michael L Allyn - Case Closed Letter 5-20-2026.docx
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oiG/1vCm/OW1/GPR_Sm95DIEk0G0ISSRfO6XuGYp_y
+                                                     j587k_zCgCpKOY-
+
+
+06/02/2026 Received Penalty Payment for Applicator
+              Civil penalty payment received from client prior to documentation for the case being sent to collections. Collection
+              proceedings terminated.
+             Original Event:                  Compliance Receipt #3331
+             Subject:                         Brian French
+             Submitted By:                    Jacob A. Hatfield
+             Payment Expected:                $1,500.00
+             Payment Received:                $1,500.00
+             Attachments:                     File 196963; PS25-0129 - Brian French - CP Received 6-2-2026.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oiG/1vXc/PeP/nAVzQ1..6N3c9pKoDzk0zQIrwiDfZIIdJX
+                                                     u6ijOM_xk-
+
+
+06/03/2026 Notice Mailed to Applicator
+              Brian French was sent a confirmation letter via regular mail confirming that OISC received the civil penalty payment and that
+              the collection process was terminated.
+             Original Event:                  Outgoing Mail #5385
+             To:                              Brian French
+             Submitted By:                    Jacob A. Hatfield
+             Enclosed:                        Notice
+             Attachments:                     File 196965; PS25-0129 - Brian French - CP Received - Collections Terminated Letter 6-3-
+                                                   2026.docx
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oiG/1vXm/PeR/aAJjJ052CU_19Gfyb0b6JR0KEJKFHh
+                                                     TIWPDJZMj_Z0U-
+
+
+06/03/2026 Notice Mailed to Complainant
+              Mr. Allyn was sent a confirmation email and a letter via regular mail confirming that OISC received the civil penalty payment
+              from Brian French and that the collection process was terminated.
+             Original Event:                  Outgoing Mail #5386
+             To:                              Michael L Allyn
+             Submitted By:                    Jacob A. Hatfield
+             Enclosed:                        Notice
+             Attachments:
+                                                File 196966; PS25-0129 - Michael L. Allyn - Collections Terminated Letter 6-3-2026.docx
+                                                   https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oiG/1vXn/PeS/Zwe3pqHXi1P7TQRkVxqQyxqE24WOD
+                                                       w6g1GWgj0r_wQw-
+
+
+
+Chain of Custody
+  06/12/2025 Sample 25-4-0503 2
+             Original Event:                    Chain of Custody #18581 (25-4-0503 2)
+             06/12/2025 10:00:                  Sample Collected by Paul Jay Kelley (Intact)
+             06/13/2025 10:24:                  Sample Delivered to Kylo (Intact)
+             06/13/2025 11:40:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/12/2025 Sample 25-4-0504 5
+             Original Event:                    Chain of Custody #18582 (25-4-0504 5)
+             06/12/2025 10:00:                  Sample Collected by Paul Jay Kelley (Intact)
+             06/13/2025 10:24:                  Sample Delivered to Kylo (Intact)
+             06/13/2025 11:40:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/12/2025 Sample 25-4-0897 3
+             Original Event:                    Chain of Custody #18583 (25-4-0897 3)
+             06/12/2025 10:00:                  Sample Collected by Paul Jay Kelley (Intact)
+             06/13/2025 10:24:                  Sample Delivered to Kylo (Intact)
+             06/13/2025 11:40:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/12/2025 Sample 25-4-0898 7
+             Original Event:                    Chain of Custody #18584 (25-4-0898 7)
+             06/12/2025 10:00:                  Sample Collected by Paul Jay Kelley (Intact)
+             06/13/2025 10:24:                  Sample Delivered to Kylo (Intact)
+             06/13/2025 11:40:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/12/2025 Sample 25-4-0899 4
+             Original Event:                    Chain of Custody #18585 (25-4-0899 4)
+             06/12/2025 10:00:                  Sample Collected by Paul Jay Kelley (Intact)
+             06/13/2025 10:24:                  Sample Delivered to Kylo (Intact)
+             06/13/2025 11:40:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/12/2025 Sample 25-4-0900 3
+             Original Event:                    Chain of Custody #18586 (25-4-0900 3)
+             06/12/2025 10:00:                  Sample Collected by Paul Jay Kelley (Intact)
+             06/13/2025 10:24:                  Sample Delivered to Kylo (Intact)
+             06/13/2025 11:40:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/12/2025 Sample 25-4-0901 9
+             Original Event:                    Chain of Custody #18587 (25-4-0901 9)
+             06/12/2025 10:00:                  Sample Collected by Paul Jay Kelley (Intact)
+             06/13/2025 10:24:                  Sample Delivered to Kylo (Intact)
+             06/13/2025 11:40:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/12/2025 Sample 25-4-0902 6
+             Original Event:                    Chain of Custody #18588 (25-4-0902 6)
+             06/12/2025 10:00:                  Sample Collected by Paul Jay Kelley (Intact)
+             06/13/2025 10:24:                  Sample Delivered to Kylo (Intact)
+             06/13/2025 11:40:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 10/29/2026)
+No holds found
+
+
+                   This record was generated on October 29, 2026, 12:32 PM EDT. Information displayed may contain errors or omissions.
+                                   Official records may only be obtained directly from the Office of Indiana State Chemist.
+

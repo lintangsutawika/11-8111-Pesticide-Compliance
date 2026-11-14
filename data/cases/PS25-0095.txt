@@ -1,0 +1,568 @@
+                      This record was generated on October 29, 2026, 12:32 PM EDT. Information displayed may contain errors or omissions.
+                                      Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS25-0095
+    Agency          Office of Indiana State Chemist
+
+  Department        Pesticide
+
+   Originated       05/14/2025
+
+  Assigned To       Garret A. Creason
+
+     Status         Closed
+
+
+Involved Parties
+              Complainant               Jerry Sweeten
+                                        Denver, IN 46926
+
+                Applicator              Chris M Endsley
+                                        Peru, IN 46970
+
+                 Agency                 Purdue Receivables & Collections
+
+
+Overviews
+  12/09/2025 Investigation Summary
+             On May 14, 2025 Jerry Sweeten contacted OISC to state that he believes his property was drifted onto by a neighboring
+             agricultural application. Mr. Sweeten stated he has several trees including tulips, maples, and dogwoods with cupping and curling
+             leaves.
+                 On May 22, 2025 an On-Site investigation was conducted where photographs, PPDL samples, and residue samples were
+                 collected from the affected vegetation.
+                 It was later identified that a burndown application was made to the adjacent field to the east on May 9, 2025. The OISC Residue
+                 Lab detected analytes from the east field tank mix in levels that indicate a drift event occurred.
+                 It was found in this case that the application to the target field to the east of the complainant property was made in a manner that
+                 allowed for pesticide drift, causing an adverse affect to the vegetation.
+                 Submitted By:                     Garret A. Creason
+                 Role:                             Investigator
+
+  12/17/2025 Disposition Summary
+             Chris M. Endsley was cited for violation of section 65(20) of the Indiana Pesticide Use and Application Law for applying a pesticide
+             in a manner that allowed it to drift from the target site in a sufficient quantity to cause an adverse effect to a nontarget site. A civil
+             penalty in the amount of $500.00 was assessed for this violation pursuant to I.C. 15-16-5-66(C)(8). Consideration was given to the
+             fact a general use pesticide was involved and there was an adverse effect. However, the civil penalty was reduced to $400.00.
+             Consideration was also given to the fact Chris M. Endsley cooperated during the investigation.
+                 Submitted By:                     James M. Trimble
+                 Role:                             Compliance Officer
+
+
+Chronology of Events
+  05/14/2025 Intake Referral Filed
+                 On May 14, 2025 Jerry Sweeten contacted OISC to state that he believes his property was drifted onto by a neighboring
+                 agricultural application. Mr. Sweeten stated he has several trees including tulips, maples, and dogwoods with cupping and
+                 curling leaves.
+                 Original Event:                   Intake Referral (Pesticide) #3699
+                 Complainant:                      Jerry Sweeten
+                 Respondent:                       Unknown
+                 Submitted By:                     Garret A. Creason
+                 Assigned To:                      Melissa D. Rosch
+
+  05/14/2025 Case Created
+             Original Event:                       Case PS25-0095
+             Submitted By:                         Garret A. Creason
+
+  05/19/2025 Investigator Called Complainant
+           Communication
+               On May 19, 2025, I (Investigator Melissa Rosch) spoke with the complainant Jerry Sweeten regarding a possible agricultural
+               pesticide drift to his property. Mr. Sweeten stated he believed his property was drifted on by an adjacent agricultural pesticide
+               application. Mr. Sweeten stated he noticed cupping and curling of the ornamental flowers and tree vegetation on his property.
+               Mr. Sweeten stated he did not know the exact date of possible application but did speak with the farmer "JB Ladd" and
+               believes Mr. Ladd subcontracted the application. I made an appointment with Mr. Sweeten to take residue samples from his
+               property.
+           Original Event:                  Investigation Activity (Pesticide) #8427
+           Subject:                         Jerry Sweeten
+           Submitted By:                    Melissa D. Rosch
+
+05/21/2025 Investigator Called Unknown Subject
+           Communication
+               I left a voice mail for the farmer "JB Ladd" at 765-776-0512.
+           Original Event:                  Investigation Activity (Pesticide) #8469
+           Submitted By:                    Melissa D. Rosch
+
+05/22/2025 Residue Samples Collected
+           Original Event:         Residue Collection #330865 (25-4-0561 4)
+           Client:                 Jerry Sweeten
+           Submitted By:           Melissa D. Rosch
+           Sample:                 25-4-0561 4 | Veg; Ctrl; behind house; OFF-T
+           Sample:                 25-4-0562 2 | Veg; Grab; tree by back garage; OFF-T, Grad1
+           Sample:                 25-4-0563 3 | Veg; Grab; tree adjacent to garden; OFF-T, Grad2
+           Sample:                 25-4-0564 6 | Veg; Grab; plants by road; OFF-T, Grad3
+           Sample:                 25-4-0565 1 | Veg; Grab; Target
+
+05/22/2025 External Lab Sample Collected
+           Original Event:          External Lab Sample Collection #347518 (X25-F651FD)
+           Client:                  Jerry Sweeten
+           Submitted By:            Garret A. Creason
+           Lab:                     Purdue Plant and Pest Diagnostic Laboratory
+           Sample:                  X25-F651FD | Vegetation samples collected for PPDL Analysis.
+           Attachments:             File 186125; 25-00472 MPM.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nS2/1sp8/Mq1/fb8UG282Ka5y7lyDsHiugLoHLhnrZmH
+                                           0TaxnvI3hG70-
+
+           Photos:
+
+
+
+
+                                                File 186109          File 186110         File 186111          File 186112
+
+
+
+
+                                                File 186113          File 186114         File 186115          File 186116
+
+
+
+
+                                                File 186117          File 186118         File 186119          File 186120
+
+
+
+
+                                                File 186121          File 186122         File 186123          File 186124
+                                               File 186099         File 186100        File 186101        File 186102
+
+
+
+
+                                               File 186103         File 186104        File 186105        File 186106
+
+
+
+
+                                               File 186107         File 186108
+
+05/22/2025 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #969
+           Submitted By:             Melissa D. Rosch
+           Target Analyte:           Enlist
+           Target Analyte:           Mad Dog
+           Target Analyte:           Dual
+           PPLS Labels:              000100-00816-20240522.pdf
+                                       https://www3.epa.gov/pesticides/chem_search/ppls/000100-00816-20240522.pdf
+
+                                           034704-00929-20230614.pdf
+                                             https://www3.epa.gov/pesticides/chem_search/ppls/034704-00929-20230614.pdf
+
+                                           062719-00695-20240125.pdf
+                                             https://www3.epa.gov/pesticides/chem_search/ppls/062719-00695-20240125.pdf
+
+
+05/23/2025 Received External Lab Report
+              PPDL Report stated:
+
+               "Symptoms consistent with injury from a synthetic auxin herbicide were observed on plants in the sample,including white oak
+               (severe injury), elderberry, golden rain tree (?), tulip tree and ash.
+
+               Hackberry had similar distorted leaves, plus some leaf miner insect damage plus necrosis on new growth. Notsure whether
+               necrotic tips are due to contact burn or other injury.
+
+               Maple - distorted leaves, some anthracnose leaf disease along with scorch/burn on some leaves (possiblecontact burn).
+
+               One unknown plant in the sample had virus symptoms, consisting of yellow mottle and mosaic. See attachedphoto. This
+               yellowing is not related to herbicide injury."
+           Original Event:                 External Lab Report #347519 (X25-F651FD)
+           Submitted By:                   Garret A. Creason
+           Sample:                         X25-F651FD
+           Attachments:                    File 186126; 25-00472 final report.pdf
+                                              https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nS2/1sp9/Mq2/x6Jzh3.5PhT4sfbOvEMvK8r4dA1h8ke
+                                                  psP.lTsb82XE-
+
+
+05/27/2025 Investigator Called Complainant
+           Communication
+               I contacted the complainant to review the PPPDL report and checked to see if he heard from the grower with herbicide
+               information.
+           Original Event:                 Investigation Activity (Pesticide) #8470
+           Subject:                        Jerry Sweeten
+           Submitted By:                   Melissa D. Rosch
+
+05/28/2025 Investigator Sent Text Message to Unknown Subject
+          Communication
+              I texted the number provided by the complainant for the farmer Mr. Ladd asking for spray records/information.
+          Original Event:                  Investigation Activity (Pesticide) #8475
+          Submitted By:                    Melissa D. Rosch
+
+05/28/2025 Investigator Sent Fax/Email to Unknown Subject
+          Communication
+              I emailed the three email addresses listed on the Ladd Farms Inc. Website attempting to locate the applicator and/or spray
+              records.
+                     Attachments
+                         File 174619; Ladd Website.pdf
+          Original Event:                  Investigation Activity (Pesticide) #8476
+          Submitted By:                    Melissa D. Rosch
+
+05/28/2025 Investigator Called Unknown Subject
+          Activity
+              I called 765-776-0514 listed on the Ladd Farms Website and the number was no longer in service.
+          Original Event:                  Investigation Activity (Pesticide) #8648
+          Submitted By:                    Melissa D. Rosch
+
+05/28/2025 Investigator Called Unknown Subject
+          Activity
+              I called 765-776-1393 listed on the Ladd Farms Website and spoke to Corissa. I advised I was trying to contact JB Ladd
+              regarding a drift complaint. She stated she would relay the message.
+          Original Event:                  Investigation Activity (Pesticide) #8649
+          Submitted By:                    Melissa D. Rosch
+
+06/19/2025 Investigator Sent Fax/Email to Unknown Subject
+          Activity
+              I requested certified letter to be sent to Joseph B Ladd 6391 East 100 South, Peru, IN to contact OISC.
+          Original Event:                  Investigation Activity (Pesticide) #8646
+          Submitted By:                    Melissa D. Rosch
+
+06/19/2025 Investigator Called Unknown Subject
+          Activity
+              I called the number for JB Ladd 765-776-0512- voice mail was full.
+          Original Event:                  Investigation Activity (Pesticide) #8650
+          Submitted By:                    Melissa D. Rosch
+
+06/19/2025 Investigator Sent Text Message to Unknown Subject
+          Activity
+              I texted the number for JB Ladd 765-776-0512 to call me back.
+          Original Event:                  Investigation Activity (Pesticide) #8651
+          Submitted By:                    Melissa D. Rosch
+
+06/19/2025 Unknown Subject Called Investigator
+          Activity
+              I received a call from JB Ladd and he stated to all Chris at 765-776-0515 for spray records.
+          Original Event:                  Investigation Activity (Pesticide) #8653
+          Submitted By:                    Melissa D. Rosch
+
+06/19/2025 Investigator Called Unknown Subject
+          Activity
+              I left voice mail for Chris 765-776-0515.
+          Original Event:                  Investigation Activity (Pesticide) #8654
+          Submitted By:                    Melissa D. Rosch
+
+06/19/2025 Subject Called Investigator
+          Activity
+              I spoke to Chris Endsley. He stated he believes the complainant is harassing him and complains every time they come out to
+              spray the field. I advised Mr. Endsley that I would send him a Pesticide Investigation Inquiry (PII) form and Notice of
+              Inspection (NOI.)
+          Original Event:                  Investigation Activity (Pesticide) #8663
+          Subject:                         Chris M Endsley
+          Submitted By:                    Melissa D. Rosch
+06/20/2025 Investigator Sent Fax/Email to Subject
+           Activity
+               I emailed the PII and NOI to Mr. Endsley.
+           Original Event:                  Investigation Activity (Pesticide) #8664
+           Subject:                         Chris M Endsley
+           Submitted By:                    Melissa D. Rosch
+
+06/20/2025 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #3110
+           Client:                   Chris M Endsley
+           Firm Representative:      Chris Endsley
+           Submitted By:             Melissa D. Rosch
+
+06/20/2025 Subject Called Investigator
+           Activity
+               I received a call from Judy Day who is the property owner to the north of the complainant. I asked Ms. Day for the farmer
+               information to check for any adjacent applications and she stated it was Greg Groninger at 574-265-4906.
+           Original Event:                  Investigation Activity (Pesticide) #8673
+           Subject:                         Judy Day
+           Submitted By:                    Melissa D. Rosch
+
+06/23/2025 Investigator Called Unknown Subject
+           Activity
+               I left a voice mail at 574-265-4906 for Greg Groninger.
+           Original Event:                  Investigation Activity (Pesticide) #8675
+           Submitted By:                    Melissa D. Rosch
+
+06/23/2025 Unknown Subject Called Investigator
+           Activity
+               I received a call from Greg Groninger stating that he does farm the field north of the complainant. He stated he will call me
+               back later with the information.
+           Original Event:                  Investigation Activity (Pesticide) #8676
+           Submitted By:                    Melissa D. Rosch
+
+06/23/2025 Unknown Subject Called Investigator
+           Activity
+               I received a call from Greg Groninger and he stated the last time they had sprayed the field to the north of the complainant
+               was May 26th. This is after the initial complaint was filed and after I had taken samples.
+           Original Event:                  Investigation Activity (Pesticide) #8680
+           Submitted By:                    Melissa D. Rosch
+
+10/10/2025 Received Residue Lab Report Current
+          First Page of Lab Report
+
+
+
+
+          Original Event:                      Residue Lab Report #343643 (330865-R3238)
+          Submitted By:                        SYSTEM
+          Lab Report:                          Lab Report 330865-R3238.pdf
+
+11/25/2025 Investigator Received Fax/Email from Applicator
+          Investigation Inquiry
+              On November 25, 2025 I spoke with Mr. Endsley and asked if he could provide a completed Pesticide Investigation Inquiry to
+              me. He stated he already had it filled out and would email to me. I recived the completed PII which indicated that Mr. Endsley
+              made a pesticide application on may 9, 2025 consisting of Enlist(active ingredient 2-4,d), Mad Dog 5.4(active ingredient-
+              Glyphosate), and Dual(active ingredient s-metolachlor). Mr. Endlsey indicated on the PII that the wind was blowing from the
+              North East during the time of the application.
+                    Attachments
+                        File 186045; Endlsey-Ladd Farms PII.pdf
+                           https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nS2/1soG/MoJ/q7CDDkxlY0YQMcoAxZokJZaVaEMGVOLOU_S6MnIm4ZY-
+
+               Inquiry Overview
+                    Certified Applicator Chris Endsley
+                    Target Field       Roawin
+
+               Tank Mix
+                    Product         EPA          Rate
+                    Enlist          62719-695 1qt Acre
+                    Mad Dog 5.4 34704-929 18oz acre
+                    Dual            100-816      1qt acre
+
+               Application Date
+                    Date           Start End
+                    05/09/2025 12:30 1:40
+
+               Air Conditions
+                    Time Direction Speed
+                    Start NE          6mph
+                    End NE            9mph
+            Original Event:                  Investigation Activity (Pesticide) #9448
+            Subject:                         Chris M Endsley
+            Submitted By:                    Garret A. Creason
+            PPLS Labels:                     000100-00816-20240522.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/000100-00816-20240522.pdf
+
+                                             034704-00929-20230614.pdf
+                                               https://www3.epa.gov/pesticides/chem_search/ppls/034704-00929-20230614.pdf
+
+                                             062719-00695-20240125.pdf
+                                               https://www3.epa.gov/pesticides/chem_search/ppls/062719-00695-20240125.pdf
+
+
+11/25/2025 New Respondent Identified
+           Original Event:         Investigation Change #771
+           Respondent:             Chris M Endsley
+           Submitted By:           Garret A. Creason
+
+12/09/2025 Investigation Activity
+            Label Use
+                A review of the labels for the products Mr. Endsley's used during the application found that there were no label violations
+                during this application.
+            Original Event:                  Investigation Activity (Pesticide) #9456
+            Subject:                         Chris M Endsley
+            Submitted By:                    Garret A. Creason
+            PPLS Labels:                     000100-00816-20240522.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/000100-00816-20240522.pdf
+
+                                             034704-00929-20230614.pdf
+                                               https://www3.epa.gov/pesticides/chem_search/ppls/034704-00929-20230614.pdf
+
+                                             062719-00695-20240125.pdf
+                                               https://www3.epa.gov/pesticides/chem_search/ppls/062719-00695-20240125.pdf
+
+
+12/09/2025 Investigation Activity
+            Activity
+                Target Field Map and property lines.
+                       Attachments
+                           File 186147; map.png
+                              https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nS2/1sqq/Mqn/h4gh7hFwrqvASQvRo8Hp0acUaPKfCSa.5y3AYiwGmpU-
+
+            Original Event:                  Investigation Activity (Pesticide) #9457
+            Submitted By:                    Garret A. Creason
+
+12/17/2025 Proposed Judgement; Civil Penalty Assessed
+            Civil Penalty
+                Chris M. Endsley was cited for violation of section 65(20) of the Indiana Pesticide Use and Application Law for applying a
+                pesticide in a manner that allowed it to drift from the target site in a sufficient quantity to cause an adverse effect to a
+                nontarget site. A civil penalty in the amount of $500.00 was assessed for this violation pursuant to I.C. 15-16-5-66(C)(8).
+                Consideration was given to the fact a general use pesticide was involved and there was an adverse effect. However, the civil
+                penalty was reduced to $400.00. Consideration was also given to the fact Chris M. Endsley cooperated during the
+                investigation.
+            Original Event:                  Judgement #2139
+            Primary:                         Chris M Endsley
+            Submitted By:                    James M. Trimble
+            Legal Citation:                  IC 15-16-5-65(20)
+            Penalty Amount:                  400
+
+03/19/2026 Notice of Proposed Enforcement Mailed to Target
+              Disclosure Notice sent via email only to Chris Endsley.
+            Original Event:                  Outgoing Mail #5094
+            To:                              Chris M Endsley
+            Submitted By:                    Joni D. Herman
+            Enclosed:                        Notice of Proposed Enforcement
+            Attachments:                     File 190301; PS25-0095 Disclosure Notice to Chris M. Endsley 3-19-26 - Mitigated CP.docx
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nS2/1tUa/Nvn/cFPJcA_uH7_fvwYGwRuDgI6yKGSgb8
+                                                    CZwUDf1xr.rQM-
+                                               File 190302; PS25-0095 Email Disclosure Notice to C. Endsley 3.19.2026.pdf
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nS2/1tUa/Nvo/.yHdZSBOMes17.Ucz_wy05_7XGFE4NI
+                                                      0TzFPNtbP_zA-
+
+
+03/31/2026 Compliance Activity
+             On March 31, 2026, I spoke with Chris Endsley. Mr. Endsley stated he was disputing the proposed enforcement of violating
+             section 65(20)of the Indiana Pesticide Use and Application Law for applying a pesticide in a manner that allowed it to drift
+             from the target site in a sufficient quantity to cause an adverse effect to a nontarget site. I pointed out in the case report, the
+             PPDL findings, OISC Residue Lab findings, and wind direction to support OISC's position. Mr. Endsley stated he still had not
+             violated any laws. Mr. Endsley stated he would speak with his boss and get back with me whether he would file a formal
+             appeal.
+             Original Event:                   Compliance Activity #2750
+             Primary:                          Chris M Endsley
+             Submitted By:                     Paul Jay Kelley
+
+04/03/2026 Judgement; Civil Penalty Assessed
+             Civil Penalty
+                  Chris M. Endsley was cited for violation of section 65(20) of the Indiana Pesticide Use and Application Law for applying a
+                  pesticide in a manner that allowed it to drift from the target site in a sufficient quantity to cause an adverse effect to a
+                  nontarget site. A civil penalty in the amount of $500.00 was assessed for this violation pursuant to I.C. 15-16-5-66(C)(8).
+                  Consideration was given to the fact a general use pesticide was involved and there was an adverse effect. However, the civil
+                  penalty was reduced to $400.00. Consideration was also given to the fact Chris M. Endsley cooperated during the
+                  investigation.
+             Original Event:                   Judgement #2204
+             Primary:                          Chris M Endsley
+             Submitted By:                     Paul Jay Kelley
+             Legal Citation:                   IC 15-16-5-65(20)
+             Penalty Amount:                   400
+
+04/08/2026 Notice of Enforcement Mailed to Target
+              Final Determination Notice sent to Chris M. Endsley via certified mail and email.
+             Original Event:                   Outgoing Mail #5213
+             To:                               Chris M Endsley
+             Submitted By:                     Joni D. Herman
+             USPS:                             7017 2620 0000 1393 8223
+             Enclosed:                         Notice of Enforcement
+             Attachments:                      File 191269; PS25-0095 EMAIL Final Enf. to Chris M. Endsley 4-8-26.pdf
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nS2/1ueY/NKZ/X7h.BVpdbIJQvnkthMl42MToiDBqz2V
+                                                      nB2NmIsIncZk-
+
+                                               File 191268; PS25-0095 Final Enf. to Chris M. Endsley 4-8-26 - Mitigated CP.docx
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nS2/1ueY/NKY/CtxFEHGlLEhtezzt0UC4zligMeIc4v4DV
+                                                      jgDkbVFHtI-
+
+
+04/13/2026 Received Mail Confirmation for Applicator
+           Original Event:          Compliance Receipt #3278
+           Subject:                 Chris M Endsley
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7017 2620 0000 1393 8223
+           Received:                04/13/2026
+           Attachments:             File 192142; CM 7017 2620 0000 1393 8223 - Chris M. Endsley - PS25-0095 - Received 4-13-
+                                         2026.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nS2/1uFY/NZ4/LJYEyhScunCIc.pRe253CbJs8Pz5_mX
+                                           A5fM5_6YnpME-
+
+
+05/19/2026 Penalty Payment Not Received for Applicator
+              As of May 19, 2026, Chris M Endsley has not paid the $400.00 civil penalty. The case will be forwarded to collections.
+             Original Event:                   Compliance Receipt #3302
+             Subject:                          Chris M Endsley
+             Submitted By:                     Jacob A. Hatfield
+             Payment Expected:                 $400.00
+             Payment Received:                 $0
+
+05/19/2026 Sent to Collections
+              As of May 19, 2026, Chris Endsley had not paid the $400.00 civil penalty. The case was closed and forwarded to collections.
+               Original Event:                 Compliance Activity #2799
+               Primary:                        Chris M Endsley
+               Agency:                         Purdue Receivables & Collections
+               Submitted By:                   Jacob A. Hatfield
+
+  05/19/2026 Notice of Case Closure Mailed to Applicator
+                Notification of collection proceedings
+               Original Event:                 Outgoing Mail #5328
+               To:                             Chris M Endsley
+               Submitted By:                   Jacob A. Hatfield
+               Enclosed:                       Notice of Case Closure
+               Attachments:                    File 195639; PS25-0095 - Chris M. Endsley - Case Closed Letter - CP Fwd.docx
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nS2/1vAK/OTt/nIjtCQmeS3E.EU8fsyFdlkmkXGGVrcnm
+                                                      iCS8lF2qUWM-
+
+
+  05/19/2026 Notice of Case Closure Mailed to Complainant
+                A case-closed notification was also sent via email to Mr. Sweeten.
+               Original Event:                 Outgoing Mail #5329
+               To:                             Jerry Sweeten
+               Submitted By:                   Jacob A. Hatfield
+               Enclosed:                       Notice of Case Closure
+               Attachments:                    File 195640; PS25-0095 - Jerry Sweeten - Case Closed Letter 5-19-2026.docx
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nS2/1vAL/OTu/YNdiFfUrh_Anag3udsPtU8Qwrch1weql
+                                                      a2doqLmfyyM-
+
+
+  05/22/2026 Received Penalty Payment for Applicator
+                Civil penalty payment received from client prior to documentation for the case being sent to collections. Collection
+                proceedings terminated.
+               Original Event:                 Compliance Receipt #3317
+               Subject:                        Chris M Endsley
+               Submitted By:                   Jacob A. Hatfield
+               Payment Expected:               $400.00
+               Payment Received:               $400.00
+               Attachments:                    File 196318; PS25-0095 - Chris M. Endsley - CP Received 5-22-2026.pdf
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nS2/1vN7/P4q/6o1aVwjqV5UsczSVAdEb.0LOm3iUrrV
+                                                      ZWU1qUcRmHXg-
+
+
+  05/27/2026 Notice Mailed to Applicator
+                Mr. Endsley was sent a confirmation email and a letter via regular mail confirming that OISC received the civil penalty payment
+                and that the collection process was being terminated.
+               Original Event:                 Outgoing Mail #5349
+               To:                             Chris M Endsley
+               Submitted By:                   Jacob A. Hatfield
+               Enclosed:                       Notice
+               Attachments:                    File 196319; PS25-0095 - Chris M. Endsley - CP Received - Collections Terminated Letter 5-27-
+                                                    2026.docx
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nS2/1vN8/P4r/e2gCAeOfawxNrtt4fntXLT5HOcKC4gX6
+                                                      kWWIDSlCjmk-
+
+
+  05/27/2026 Notice Mailed to Complainant
+                Mr. Sweeten was sent a confirmation email and a letter via regular mail confirming that OISC received the civil penalty
+                payment from Chris Endsley and that the collection process was being terminated.
+               Original Event:                 Outgoing Mail #5350
+               To:                             Jerry Sweeten
+               Submitted By:                   Jacob A. Hatfield
+               Enclosed:                       Notice
+               Attachments:                    File 196320; PS25-0095 - Jerry Sweeten - Collections Terminated Letter 5-27-2026.docx
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nS2/1vNa/P4s/b2LMmYxSzXR01S7m.D_cydOoIEQIVF
+                                                      X7n_BHKi0.W10-
+
+
+
+Chain of Custody
+  05/22/2025 Sample 25-4-0561 4
+             Original Event:                   Chain of Custody #18325 (25-4-0561 4)
+             05/22/2025 11:00:                 Sample Collected by Melissa D. Rosch (Intact)
+             05/22/2025 14:50:                 Sample Delivered to kylo (Intact)
+             05/23/2025 09:26:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/22/2025 Sample 25-4-0562 2
+             Original Event:                   Chain of Custody #18326 (25-4-0562 2)
+             05/22/2025 11:00:                 Sample Collected by Melissa D. Rosch (Intact)
+             05/22/2025 14:50:                 Sample Delivered to kylo (Intact)
+             05/23/2025 09:26:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/22/2025 Sample 25-4-0563 3
+             Original Event:                   Chain of Custody #18327 (25-4-0563 3)
+             05/22/2025 11:00:                 Sample Collected by Melissa D. Rosch (Intact)
+             05/22/2025 14:50:                 Sample Delivered to kylo (Intact)
+             05/23/2025 09:26:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/22/2025 Sample 25-4-0564 6
+             Original Event:                   Chain of Custody #18328 (25-4-0564 6)
+             05/22/2025 11:00:                 Sample Collected by Melissa D. Rosch (Intact)
+             05/22/2025 14:50:                 Sample Delivered to kylo (Intact)
+             05/23/2025 09:26:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/22/2025 Sample 25-4-0565 1
+             Original Event:                   Chain of Custody #18329 (25-4-0565 1)
+             05/22/2025 11:00:                 Sample Collected by Melissa D. Rosch (Intact)
+             05/22/2025 14:50:                 Sample Delivered to kylo (Intact)
+             05/23/2025 09:26:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 10/29/2026)
+No holds found
+
+
+                  This record was generated on October 29, 2026, 12:32 PM EDT. Information displayed may contain errors or omissions.
+                                  Official records may only be obtained directly from the Office of Indiana State Chemist.
+

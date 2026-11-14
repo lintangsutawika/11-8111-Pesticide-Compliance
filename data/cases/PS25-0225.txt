@@ -1,0 +1,551 @@
+                      This record was generated on October 29, 2026, 11:40 AM EDT. Information displayed may contain errors or omissions.
+                                      Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS25-0225
+    Agency          Office of Indiana State Chemist
+
+  Department        Pesticide
+
+   Originated       07/16/2025
+
+  Assigned To       Elizabeth C. Carter
+
+     Status         Closed
+
+
+Involved Parties
+              Complainant                 Victoria Ford
+                                          Covington, IN 47932
+
+                Business                  Swing Wing Inc
+                                          Veedersburg, IN 47987
+
+                Applicator                Zachary Putnal
+                                          Veedersburg, IN 47987
+
+                 Agency                   Purdue Receivables & Collections
+
+
+Overviews
+  08/06/2025 Investigation Summary
+             On July 16, 2025, Ms. Victoria Ford contacted the OISC to report she was sprayed by an aerial applicator while in her backyard
+             pool. On July 17, I met with Ms. Ford to conduct my onsite investigation. I collected her written statement, took photos, and
+             collected a variety of samples (articles, vegetation and swabs). Zachary Putnal of Swing Wing was identified as applicator. The
+             residue results indicated that a direct application occurred to the Ford swimming pool/ property. Label violations were identified.
+                 Submitted By:                      Elizabeth C. Carter
+                 Role:                              Investigator
+                 Drift:                             Confirmed
+
+  08/06/2025 Disposition Summary
+             Zachary Putnal was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow label
+             directions regarding human contact with the pesticide application. A civil penalty in the amount of $1,000.00 was assessed for this
+             violation pursuant to I.C. 15-16-5-66(d)(10). Consideration was given to the fact a restricted use pesticide was involved and there
+             was an adverse effect because of the human exposure.
+                 Submitted By:                      George Saxton
+                 Role:                              Compliance Officer
+
+
+Chronology of Events
+  07/16/2025 Intake Referral Filed
+                 On July 16, 2025 Victoria Ford contacted OISC to state that on July 14, 2025 she was in her swimming pool when an aerial
+                 applicator flew over. Mrs. Ford stated that as the plane flew over she could feel liquid drops on her and could see the drops
+                 landing in the pool as well. Mrs. Ford stated the plane was yellow in color.
+                 Original Event:                    Intake Referral (Pesticide) #3833
+                 Complainant:                       Victoria Ford
+                 Respondent:                        Unknown
+                 Submitted By:                      Garret A. Creason
+                 Assigned To:                       Elizabeth C. Carter
+
+  07/16/2025 Case Created
+             Original Event:                        Case PS25-0225
+             Submitted By:                          Garret A. Creason
+             Assigned To:                           Elizabeth C. Carter
+
+  07/17/2025 Investigator Met with Complainant
+           Interaction
+               On July 17, 2025, I met with Ms. Victoria Ford to conduct my onsite investigation. The corn field, in question was south and
+               west of the Ford residence. The swimming pool was in the backyard and was approximately 100 feet north and 100 feet east
+               of the corn field.
+
+               Ms. Ford then presented me her written statement regarding the incident. It stated in part, "Monday, July 14, 2025 at
+               approximately 6 PM I was floating in my pool when a crop duster plane flew directly over it... On second pass, as I was getting
+               out of my float, I felt liquid on my skin and looked at the pool water and there was water hitting it as it does when it sprinkles
+               rain.... I could taste a chemical taste in my mouth and smell it in the air... I started experiencing difficulty breathing so
+               immediately used my rescue inhaler..."
+
+               I then photographed the site. I also swabbed multiple locations on the property and collected vegetation. (Vegetation was
+               collected because it had rained recently.) Ms. Ford also provided me with her bathing suit and towel. She reported that her
+               bathing suit got a little wet when trying to get out of the pool quickly, but she didn't think it got fully submerged. Ms. Ford said
+               they had been in her laundry hamper. I collected the towel and swimsuit as evidence. All samples were submitted to the OISC
+               Residue Lab.
+                     Attachments
+
+
+
+
+                              File 177633          File 177634          File 177635          File 177636          File 177637          File 177638
+
+           Original Event:                   Investigation Activity (Pesticide) #8887
+           Subject:                          Victoria Ford
+           Submitted By:                     Elizabeth C. Carter
+
+07/17/2025 Investigator Met with Complainant
+           Statement
+               This is Ms. Ford's written statement regarding the incident on July 14.
+                     Attachments
+
+
+
+
+                              File 177642
+
+           Original Event:                   Investigation Activity (Pesticide) #8901
+           Subject:                          Victoria Ford
+           Submitted By:                     Elizabeth C. Carter
+
+07/17/2025 Residue Samples Collected
+           Original Event:         Residue Collection #336158 (25-4-0371 4)
+           Client:                 Victoria Ford
+           Submitted By:           Elizabeth C. Carter
+           Sample:                 25-4-0371 4 | Clothing; Comp; OFF-T
+           Sample:                 25-4-0372 2 | Article; Comp; OFF-T
+           Sample:                 25-4-0373 3 | Veg; Comp; OFF-T
+           Sample:                 25-4-0374 6 | Veg; Grab; Target
+           Sample:                 25-4-0375 1 | Swab (Acetone); Trip Blank
+           Sample:                 25-4-0376 7 | Swab (Acetone); Ctrl; OFF-T
+           Sample:                 25-4-0377 9 | Swab (Acetone); Comp; OFF-T, Back Yard
+           Sample:                 25-4-0378 0 | Swab (Acetone); Grab; OFF-T, Back Yard
+           Sample:                 25-4-0379 8 | Swab (Acetone); Grab; Target
+
+07/18/2025 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #1027
+           Submitted By:             Elizabeth C. Carter
+           Target Analyte:           veltyma
+           Target Analyte:           grizzly II
+
+07/22/2025 Investigator Sent Fax/Email to Business
+           Communication
+               On July 22, 2025, I emailed Dawn Songer of Swing Wing Inc a Notice of Inspection (NOI) and a Pesticide Investigation Inquiry
+               (PII).
+           Original Event:                    Investigation Activity (Pesticide) #8920
+           Subject:                           Swing Wing Inc
+           Submitted By:                      Elizabeth C. Carter
+
+07/22/2025 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #3225
+           Client:                   Swing Wing Inc
+           Firm Representative:      Dawn Songer
+           Submitted By:             Elizabeth C. Carter
+           Attachments:              File 178024; NOI SWI.pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pp9/1pxu/Kjm/Cauj3zniODHbZgGVhfJvfUMK.lwlYpyy
+                                            GfAwN0iDBV4-
+
+
+07/31/2025 Investigator Received Fax/Email from Applicator
+           Investigation Inquiry
+               According to the Pesticide Investigation Inquiry (PII), Mr. Zachary Putnal applied Grizzly Too (EPA Reg: 1381-257 , AI: lambda-
+               Cyhalothrin) and Veltyma (EPA Reg: 7969-409, AI:Pyraclostrobin and Mefentrifluconazole) on July 14, 2025 between 4:58 PM
+               and 6:40 PM. Also submitted with the PII was an as applied map and application report. Mr. Putnal recorded no buffers and
+               the that the wind was blowing 3mph out of the northeast.
+                     Attachments
+                         File 179001; Application report.pdf
+                            https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pp9/1pQw/Kz7/wC_5.5wgzCe_MreDggTkGrnQQG_6DKWU6b3UWzuATyw-
+
+                             File 179002; batch50 as applied.pdf
+                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pp9/1pQw/Kz8/I8of56dK7j__wBNF3O73JJhVRD7rBF_l_447kx6qC70-
+
+                             File 179003; PII returned.pdf
+                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pp9/1pQw/Kz9/9tC2ieN2IYL1ijnsyd1vkexUZIMhj4Ior7JmHd1lx8Q-
+
+                Inquiry Overview
+                     Certified Applicator Zachary Putnal
+                     Application Type    Commercial
+
+                Tank Mix
+                     Product       EPA
+                     Grizzly too 1381-257
+                     Veltyma       7969-409
+           Original Event:                    Investigation Activity (Pesticide) #9020
+           Subject:                           Zachary Putnal
+           Submitted By:                      Elizabeth C. Carter
+           PPLS Labels:                       001381-00257-20150623.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/001381-00257-20150623.pdf
+
+                                              007969-00409-20201112.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/007969-00409-20201112.pdf
+
+
+08/01/2025 Received Residue Lab Report Current
+           Investigatory Summary
+               The OISC Residue Lab analyzed nine samples in all: two articles, two vegetation samples, and five swabs. All of the samples
+               were analyzed for the the three active ingredients (Cyhalothrin, Mefentrifluconazole, and Pyraclostrobin) applied to the
+               neighboring corn field. The two articles were Ms. Ford's bathing suit and towel; the Lab reported high levels of the three
+               active ingredients on the articles. The two vegetation samples analyzed were weeds near the pool and corn leaves from the
+               target application field. The weeds from around the pool had high levels of the active ingredients; the levels were higher than
+               those from the target corn field. Five swabs were also analyzed and found to have varying levels of residue. Swab 25-4-0377
+               9 was from the glass side table right near the pool; it showed high residue levels.
+
+               All of the samples analyzed indicate that a direct application occurred over the Ford swimming pool/ property.
+           First Page of Lab Report
+
+
+           Original Event:                    Residue Lab Report #337454 (336158-R3103)
+           Submitted By:                      SYSTEM
+           Lab Report:                        Lab Report 336158-R3103.pdf
+
+08/06/2025 Investigator Sent Fax/Email to Business
+             Communication
+                 While reviewing the PII form, I noticed the EPA Registration Number for Grizzly Too was listed as 1381-257. However, upon
+                 reviewing the application report submitted at the same time as the PII, the EPA Registration Number was different and listed
+                 as 100-1295-1381.
+
+                 On August 6, I emailed Ms. Songer of Swing Wing for verification. She confirmed 100-1295-1381 was the correct EPA
+                 Registration Number for the Grizzly Too.
+             Original Event:                   Investigation Activity (Pesticide) #9028
+             Subject:                          Swing Wing Inc
+             Submitted By:                     Elizabeth C. Carter
+
+08/06/2025 Investigation Activity
+             Screenshots
+                 This is the sampling scheme I followed.
+                       Attachments
+                                  File 179065; sampling scheme Ford
+                                                      File 179065
+
+             Original Event:                   Investigation Activity (Pesticide) #9026
+             Submitted By:                     Elizabeth C. Carter
+
+08/06/2025 Investigation Activity
+             Label Use
+                 Page 5 of the Grizzly Too label states, "Do not apply this product in a way that will contact workers or other persons, either
+                 directly or through drift."
+
+                 Page 4 of the Veltyma label states, "DO NOT apply this product in a way that will contact workers or other persons, either
+                 directly or through drift."
+                       Attachments
+                           File 179066; Grizzly Too 100-1295-1381 1 g Label.pdf
+                              https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pp9/1pRt/KAa/lc5PNuEGj3LRgdtvvhqrdZgL4BjyvMn7tUa9N.dSZ5E-
+
+                               File 179067; Veltyma_NVA 2019-05-554-0255.pdf
+                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pp9/1pRt/KAb/R60tptHQwaIZTNl_AGmJkUYjRgKi33az4WJ3ncwz4sQ-
+
+             Original Event:                   Investigation Activity (Pesticide) #9027
+             Submitted By:                     Elizabeth C. Carter
+             PPLS Labels:                      000100-01295-20250703.pdf
+                                                  https://www3.epa.gov/pesticides/chem_search/ppls/000100-01295-20250703.pdf
+
+                                               007969-00409-20201112.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/007969-00409-20201112.pdf
+
+
+08/06/2025 Proposed Judgement; Civil Penalty Assessed
+             Civil Penalty
+                 Zachary Putnal was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow
+                 label directions regarding human contact with the pesticide application. A civil penalty in the amount of $1,000.00 was
+                 assessed for this violation pursuant to I.C. 15-16-5-66(d)(10). Consideration was given to the fact a restricted use pesticide
+                 was involved and there was an adverse effect because of the human exposure.
+             Civil Penalty
+                 Zachary Putnal was cited for violation of section 65(5) of the Indiana Pesticide Use and Application Law for failure to follow
+                 label directions regarding human contact with the pesticide application. A civil penalty in the amount of $1,000.00 was
+                 assessed for this violation pursuant to I.C. 15-16-5-66(d)(2). Consideration was given to the fact a restricted use pesticide
+                 was involved and there was an adverse effect because of the human exposure.
+             Original Event:                   Judgement #1999
+             Primary:                          Zachary Putnal
+             Business:                         Swing Wing Inc
+             Submitted By:                     George Saxton
+             Legal Citations:                  IC 15-16-5-65(2); IC 15-16-5-65(5)
+             Penalty Amount:                   2000
+
+11/20/2025 Notice of Proposed Enforcement Mailed to Target
+              A copy of the proposed determination letter was also sent via regular mail and email to Swing Wing, Inc. as follows: 54 W.
+              Bonebrake Road, Veedersburg IN 47987 and david@swiaviation.com
+             Original Event:                   Outgoing Mail #4789
+             To:                               Zachary Putnal
+             Submitted By:                     Joni D. Herman
+             USPS:                             7022 3330 0001 1980 1123
+             Enclosed:                         Notice of Proposed Enforcement
+             Attachments:                      File 185834; OISC Case # PS25-0225 Proposed Enf to Zachary Putnal - Swing Wing.pdf
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pp9/1skg/Mlk/jJNbDUnSEZNcCLhly3Sw3PThzfa0USP.
+                                                      MoinNwY9yeo-
+
+                                               File 185833; PS25-0225 Proposed CIT-CP - Zachary Putnal 11-20-2025.docx
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pp9/1skg/Mlj/yel0wnzpSEKhWwD7TT0uarURvywTaiM
+                                                      6BTyKGtEM4GE-
+
+
+12/02/2025 Received Mail Confirmation for Target
+              The certified mail card has not been returned to OISC. According to USPS tracking, it was delivered on December 2, 2025;
+              therefore, it is assumed to have been received.
+             Original Event:                   Compliance Receipt #3124
+             Subject:                          Zachary Putnal
+             Submitted By:                     Jacob A. Hatfield
+             USPS:                             7022 3330 0001 1980 1123
+             Received:                         12/02/2025
+             Attachments:                      File 186258; CM 7022 3330 0001 1980 1123 - Zachary Putnal - PS25-0225 - Recieved 12-2-
+                                                    2025.pdf
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pp9/1ssb/Msa/KTL2opUF5qfNJJnfm73TC4S6IwF2lfb3
+                                                      N3yrudBrouI-
+
+                                               File 186255; CM 7022 3330 0001 1980 1123 - Zachary Putnal - PS25-0225 - USPS Tracking
+                                                    Delivered 12-2-2025.pdf
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pp9/1ssb/Ms7/0vX1zACrCAVcQmD6apHL16DaFVVtY
+                                                      J3L6Ke_UfG31LU-
+
+
+12/04/2025 Informal Review Occurred
+               I spoke to Zachary Putnal who requested more time to review this investigation. He was given an extension to January 1,
+               2026.
+             Original Event:                   Compliance Activity #2651
+             Primary:                          Zachary Putnal
+             Submitted By:                     George Saxton
+             Stage:                            Informal Review
+
+12/31/2025 Informal Review Requested
+               On December 31, 2025, Mr. Putnal contacted me, via email, to advise he was unable to contact George Saxton prior to his
+               January 1st deadline. Mr. Putnal's email also included an email he had sent to Mr. Saxton on December 29, 2025, which
+               asked questions about our investigation and explained his actions during the date of his application (see attached email).
+               Since the deadline had occurred while OISC was closed and was unable to contact Mr. Saxton during that time, I determined
+               not to hold him to the January 1st deadline and I would contact him after our office was back open.
+             Original Event:                   Compliance Activity #2680
+             Primary:                          Zachary Putnal
+             Submitted By:                     James M. Trimble
+             Stage:                            Disposition
+             Attachments:                      File 187041; Putnal email.pdf
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pp9/1sL2/MEN/lG3761RkBQVTHjgH3N0k9I24.zRKDze
+                                                      95hohzMwysiY-
+
+
+01/12/2026 Informal Review Occurred
+               On January 12, 2026, Mr. Putnal and I had an informal review regarding his case, via telephone. After reviewing the case, his
+               letter, his history with OISC, and listening to his questions and concerns, I advised Mr. Putnal I would remove the careless and
+               negligent violation with the $1,000.00 civil penalty associated with it. Consideration was given that Mr. Putnal did not have
+               previous violations with OISC and he did not see the complainant on the neighboring property during his application. I
+               informed Mr. Putnal that he would still be cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law
+               for failure to follow label directions regarding drift, which carried a civil penalty in the amount of $1,000.00. Mr. Putnal agreed
+               with the amended judgement.
+             Original Event:                   Compliance Activity #2681
+             Primary:                          Zachary Putnal
+             Submitted By:                     James M. Trimble
+             Stage:                            Disposition
+
+01/14/2026 Judgement; Civil Penalty Assessed
+             Civil Penalty
+                 Zachary Putnal was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow
+                 label directions regarding human contact with the pesticide application. A civil penalty in the amount of $1,000.00 was
+                 assessed for this violation pursuant to I.C. 15-16-5-66(d)(10). Consideration was given to the fact a restricted use pesticide
+                 was involved and there was an adverse effect because of the human exposure.
+             Original Event:                  Judgement #2144
+             Primary:                         Zachary Putnal
+             Business:                        Swing Wing Inc
+             Submitted By:                    James M. Trimble
+             Legal Citation:                  IC 15-16-5-65(2)
+             Penalty Amount:                  1000
+
+02/25/2026 Notice of Enforcement Mailed to Target
+              Final enforcement sent certified mail. A copy was also emailed to Swing Wing, Inc. (david@swiaviation).
+             Original Event:                  Outgoing Mail #4980
+             To:                              Zachary Putnal
+             Submitted By:                    Joni D. Herman
+             USPS:                            7022 3330 0001 1980 3721
+             Enclosed:                        Notice of Enforcement
+             Attachments:                     File 188966; PS25-0225 Email Final Enf. for Z. Putnal to Swing Wing Inc..pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pp9/1tqh/N9Q/XCOZdwaxRV8BmXdGFxLFQK8KEHM
+                                                     nOnASxbVifqhx1vI-
+
+                                              File 188965; PS25-0225 Final CIT-CP - Zachary Putnal 2-25-26.docx
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pp9/1tqh/N9P/P6WtUB1mrau_PDZY1kX0hhMkFGH88
+                                                     j80OXL9PGvWjOY-
+
+
+03/09/2026 Received Mail Confirmation for Target
+           Original Event:          Compliance Receipt #3234
+           Subject:                 Zachary Putnal
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7022 3330 0001 1980 3721
+           Received:                03/09/2026
+           Attachments:             File 190053; CM 7022 3330 0001 1980 3721 - Zachary Putnal - PS25-0225 - Received 3-9-
+                                         2026.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pp9/1tO7/Nrn/0u1VoYymdexnfe8xd0J_hARbvBOJBI7
+                                           kDnfPqh1z1SY-
+
+
+05/27/2026 Penalty Payment Not Received for Applicator
+              As of May 27, 2026, Zachary Putnal has not paid the $1,000.00 civil penalty. The case will be forwarded to collections.
+             Original Event:                  Compliance Receipt #3318
+             Subject:                         Zachary Putnal
+             Submitted By:                    Jacob A. Hatfield
+             Payment Expected:                $1,000.00
+             Payment Received:                $0
+
+05/27/2026 Sent to Collections
+              As of May 27, 2026, Zachary Putnal had not paid the $1,000.00 civil penalty. The case was closed and forwarded to
+              collections.
+             Original Event:                  Compliance Activity #2808
+             Primary:                         Zachary Putnal
+             Agency:                          Purdue Receivables & Collections
+             Submitted By:                    Jacob A. Hatfield
+
+05/27/2026 Notice of Case Closure Mailed to Applicator
+              A copy of the notification of collection proceedings was also sent via email to Mr. Putnal.
+             Original Event:                  Outgoing Mail #5351
+             To:                              Zachary Putnal
+             Submitted By:                    Jacob A. Hatfield
+             Enclosed:                        Notice of Case Closure
+             Attachments:                     File 196321; PS25-0225 - Zachary Putnal - Case Closed Letter - CP FWD.docx
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pp9/1vNe/P4t/oHoBFom_kfK41FINRMT6HL1KwPp5R
+                                                     NRhLyMpGdr_Htw-
+
+
+05/27/2026 Notice of Case Closure Mailed to Business
+              A case-closed notification was also sent via email to Swing Wing, Inc.
+             Original Event:                  Outgoing Mail #5352
+             To:                              Swing Wing Inc
+             Submitted By:                    Jacob A. Hatfield
+             Enclosed:                        Notice of Case Closure
+             Attachments:                     File 196322; PS25-0225 - Swing Wing, Inc. - Case Closed Letter 5-27-2026.docx
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pp9/1vNf/P4u/qcoHlmCIMMhHAgUJ28n2t.q3tgjQW.g
+                                                     7giy4lD7p9RI-
+
+
+05/27/2026 Notice of Case Closure Mailed to Complainant
+              A case-closed notification was also sent via email to Mrs. Ford.
+             Original Event:                  Outgoing Mail #5353
+             To:                              Victoria Ford
+             Submitted By:                    Jacob A. Hatfield
+             Enclosed:                        Notice of Case Closure
+             Attachments:                     File 196323; PS25-0225 - Victoria Ford - Case Closed Letter 5-27-2026.docx
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pp9/1vNg/P4v/Gk10k2cR6SuDssUPDQylH8MCCkPBz
+                                                      csLLmcvkeK6vls-
+
+
+05/27/2026 Compliance Activity
+             David Songer, with Swing Wing, Inc., sent an email inquiring on how to proceed with paying their civil penalty. I replied that he
+             needs to send check or money order made payable to the Office of Indiana State Chemist and that the collection proceedings
+             would be placed on hold for two (2) weeks to allow time for the payment to be received. If OISC does not receive the payment
+             by June 10, 2026, collection proceedings will continue.
+             Original Event:                  Compliance Activity #2814
+             Primary:                         Swing Wing Inc
+             Submitted By:                    Jacob A. Hatfield
+             Attachments:                     File 196380; PS25-0225 - Email from David Songer 5-27-2026.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pp9/1vOw/P5q/pcDxqkkRie5Z9pJ8dgOO1psRiRrSFU
+                                                     N.zr4XW_ex6_o-
+
+                                              File 196381; PS25-0225 - Email reply to David Songer 5-27-2026.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pp9/1vOw/P5r/qGoICdjzBo.I.7x9ViWlEeDA9OlbUyjFN
+                                                     v0Goe9MZuI-
+
+
+06/02/2026 Received Penalty Payment for Applicator
+              Civil penalty payment received from client prior to documentation for the case being sent to collections. Collection
+              proceedings terminated.
+             Original Event:                  Compliance Receipt #3332
+             Subject:                         Zachary Putnal
+             Submitted By:                    Jacob A. Hatfield
+             Payment Expected:                $1,000.00
+             Payment Received:                $1,000.00
+             Attachments:                     File 196967; PS25-0225 - Zachary Putnal - CP Received 6-2-2026.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pp9/1vXs/PeT/WdLWjvLUQdgrlDcOVejCb7QN6Xtjkxb
+                                                     Zlu3mD10_cQA-
+
+
+06/03/2026 Notice Mailed to Applicator
+              Zachary Putnal was sent a confirmation email and a letter via regular mail confirming that OISC received the civil penalty
+              payment and that the collection process was terminated.
+             Original Event:                  Outgoing Mail #5387
+             To:                              Zachary Putnal
+             Submitted By:                    Jacob A. Hatfield
+             Enclosed:                        Notice
+             Attachments:                     File 196968; PS25-0225 - Zachary Putnal - Collections Terminated Letter 6-3-2026.docx
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pp9/1vXu/PeU/NjGjdUIwZ4wyL942tueT5ZPA4H6QcCi
+                                                     Pq5RdwPHJDAc-
+
+
+06/03/2026 Notice Mailed to Complainant
+              Mrs. Ford was sent a confirmation email and a letter via regular mail confirming that OISC received the civil penalty payment
+              for Zachary Putnal and that the collection process was terminated.
+             Original Event:                  Outgoing Mail #5388
+             To:                              Victoria Ford
+             Submitted By:                    Jacob A. Hatfield
+             Enclosed:                        Notice
+             Attachments:
+                                               File 196970; PS25-0225 - Victoria Ford - Collections Terminated Letter 6-3-2026.docx
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pp9/1vXv/PeW/gkTT.HK9iUKTSh8DU1xTahwdoEkX.R
+                                                      mHELSikNixwpA-
+
+
+  06/03/2026 Notice Mailed to Business
+                Mr. Songer was sent a confirmation email and a letter via regular mail confirming that OISC received the civil penalty payment
+                for Zachary Putnal and that the collection process was terminated.
+               Original Event:                 Outgoing Mail #5389
+               To:                             Swing Wing Inc
+               Submitted By:                   Jacob A. Hatfield
+               Enclosed:                       Notice
+               Attachments:                    File 196969; PS25-0225 - Swing Wing, Inc. - Collections Terminated Letter 6-3-2026.docx
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pp9/1vXw/PeV/p3ESIEOgTathef0gCBFox4TmTlJlIWvU
+                                                      oVyMhodnZz4-
+
+
+
+Chain of Custody
+  07/18/2025 Sample 25-4-0371 4
+             Original Event:                   Chain of Custody #18917 (25-4-0371 4)
+             07/17/2025 10:30:                 Sample Collected by Elizabeth C. Carter (Intact)
+             07/18/2025 15:30:                 Sample Delivered to Kylo (Intact)
+             07/18/2025 15:36:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/18/2025 Sample 25-4-0372 2
+             Original Event:                   Chain of Custody #18918 (25-4-0372 2)
+             07/17/2025 10:30:                 Sample Collected by Elizabeth C. Carter (Intact)
+             07/18/2025 15:30:                 Sample Delivered to Kylo (Intact)
+             07/18/2025 15:36:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/18/2025 Sample 25-4-0373 3
+             Original Event:                   Chain of Custody #18919 (25-4-0373 3)
+             07/17/2025 10:30:                 Sample Collected by Elizabeth C. Carter (Intact)
+             07/18/2025 15:30:                 Sample Delivered to Kylo (Intact)
+             07/18/2025 15:36:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/18/2025 Sample 25-4-0374 6
+             Original Event:                   Chain of Custody #18920 (25-4-0374 6)
+             07/17/2025 10:30:                 Sample Collected by Elizabeth C. Carter (Intact)
+             07/18/2025 15:30:                 Sample Delivered to Kylo (Intact)
+             07/18/2025 15:36:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/18/2025 Sample 25-4-0375 1
+             Original Event:                   Chain of Custody #18921 (25-4-0375 1)
+             07/17/2025 10:30:                 Sample Collected by Elizabeth C. Carter (Intact)
+             07/18/2025 15:30:                 Sample Delivered to Kylo (Intact)
+             07/18/2025 15:36:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/18/2025 Sample 25-4-0376 7
+             Original Event:                   Chain of Custody #18922 (25-4-0376 7)
+             07/17/2025 10:30:                 Sample Collected by Elizabeth C. Carter (Intact)
+             07/18/2025 15:30:                 Sample Delivered to Kylo (Intact)
+             07/18/2025 15:36:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/18/2025 Sample 25-4-0377 9
+             Original Event:                   Chain of Custody #18923 (25-4-0377 9)
+             07/17/2025 10:30:                 Sample Collected by Elizabeth C. Carter (Intact)
+             07/18/2025 15:30:                 Sample Delivered to Kylo (Intact)
+             07/18/2025 15:36:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/18/2025 Sample 25-4-0378 0
+             Original Event:                   Chain of Custody #18924 (25-4-0378 0)
+             07/17/2025 10:30:                 Sample Collected by Elizabeth C. Carter (Intact)
+             07/18/2025 15:30:                 Sample Delivered to Kylo (Intact)
+             07/18/2025 15:36:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+  07/18/2025 Sample 25-4-0379 8
+             Original Event:                   Chain of Custody #18925 (25-4-0379 8)
+             07/17/2025 10:30:                 Sample Collected by Elizabeth C. Carter (Intact)
+             07/18/2025 15:30:                 Sample Delivered to Kylo (Intact)
+             07/18/2025 15:36:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 10/29/2026)
+No holds found
+
+
+                  This record was generated on October 29, 2026, 11:40 AM EDT. Information displayed may contain errors or omissions.
+                                  Official records may only be obtained directly from the Office of Indiana State Chemist.
+

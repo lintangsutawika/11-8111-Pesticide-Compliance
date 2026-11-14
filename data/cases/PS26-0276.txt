@@ -1,0 +1,181 @@
+                     This record was generated on October 29, 2026, 08:35 AM EDT. Information displayed may contain errors or omissions.
+                                     Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS26-0276
+    Agency         Office of Indiana State Chemist
+
+  Department       Pesticide
+
+   Originated      07/28/2026
+
+  Assigned To      Andrew R. Roth
+
+     Status        Closed
+
+
+Involved Parties
+              Complainant             Randy M Bulington
+                                      Monon, IN 47959
+
+              Respondent              Unknown
+
+
+Overviews
+  08/11/2026 Investigation Summary
+             I responded to a complaint of possible herbicide drift from a corn field to Enlist soybeans in a field farmed by Randy Bulington.
+             Widespread cupping of leaves was observed on soybeans plants. After discussing the situation at the site, Mr. Bulington
+             requested a documentary-only investigation. I photographed the site and collected soybean plants for assessment by the Plant &
+             Pest Diagnostic Lab (PPDL) at Purdue. The PPDL report indicated the symptoms were suggestive of exposure to a growth
+             regulator herbicide such as dicamba.
+                Submitted By:                     Andrew R. Roth
+                Role:                             Investigator
+
+  08/17/2026 Disposition Summary
+             This was a documentary pesticide exposure investigation only. No evidence was collected to assess the potential source of the
+             exposure or whether pesticides were used consistent with state or federal pesticide laws and regulations.
+                Submitted By:                     Aaron P. Kreider
+                Role:                             Compliance Officer
+
+
+Chronology of Events
+  07/27/2026 Intake Referral Filed
+                 Randy Bulington stated dicamba applied to a neighboring corn field injured his Enlist soybeans.
+                Original Event:                   Intake Referral (Pesticide) #4199
+                Complainant:                      Randy M Bulington
+                Respondent:                       Unknown
+                Submitted By:                     Joseph D. Becovitz
+                Assigned To:                      Andrew R. Roth
+
+  07/28/2026 Investigator Called Complainant
+                Communication
+                    On July 28, I called and left a message for Randy Bulington. The next day, I spoke with Mr. Bulington who reported he noticed
+                    cupped leaves on soybean plants in one of his fields approximately three weeks ago. He indicated the only field he does not
+                    farm around the soybeans is a corn field to the east, which he suspects was sprayed with a tank mix containing dicamba. Mr.
+                    Bulington stated the corn field is not being farmed by the grower who has farmed it in the past but he does not know who is
+                    farming it this year.
+                Original Event:                   Investigation Activity (Pesticide) #10271
+                Subject:                          Randy M Bulington
+                Submitted By:                     Andrew R. Roth
+
+  07/28/2026 Case Created
+             Original Event:                      Case PS26-0276
+             Submitted By:                        Joseph D. Becovitz
+             Assigned To:                         Andrew R. Roth
+
+  07/29/2026 Investigation Activity
+           Activity
+               I contacted a local ag dealer and learned the corn field may be farmed by Ryan Layer. I spoke with Mr. Layer who confirmed
+               he is farming the field east of the Bulington soybeans and that it was sprayed with glyphosate and dicamba in June.
+           Original Event:                   Investigation Activity (Pesticide) #10277
+           Submitted By:                     Andrew R. Roth
+
+07/29/2026 Investigator Met with Complainant
+           Interaction
+               On July 29, I met Mr. Bulington at his farm on the north side of County Road 700 North in White County. I informed him that I
+               had identified the neighboring grower and I had spoken with him. We went back his lane to a north-south field of Enlist
+               soybeans. The lane, a waterway/ditch and grass strip separated his field from the corn field to the east, leaving approximately
+               75 feet between the crops. Soybean plants exhibited cupped and puckered leaves with white leaf tips across the field.
+               Symptoms were widespread and there was no pattern; plants did have healthy new top-growth. Mr. Bulington had corn in the
+               field bordering the soybeans to the west and noted he owns ground across State Road 16 to the north. Symptoms on
+               soybeans in the northern portion of the field, near State Road 16, were less widespread. Mr. Bulington indicated he wondered
+               how the soybeans would respond to his next foliar application. After looking at the soybeans and discussing the symptoms,
+               Mr. Bulington indicated he did not think collecting and analyzing residue samples would be necessary and requested the
+               investigation be documentary-only. I photographed the site and collected soybean plant samples for assessment by the Plant
+               & Pest Diagnostic Lab (PPDL) at Purdue.
+           Photographs
+               Photos of the site and an aerial photo of the fields.
+                      Attachments
+
+
+
+
+                              File 201949          File 201933         File 201934        File 201935         File 201936         File 201937
+
+
+
+
+                              File 201938          File 201939         File 201940        File 201941         File 201942         File 201943
+
+
+
+
+                              File 201944          File 201945         File 201946        File 201947         File 201948
+
+           Original Event:                   Investigation Activity (Pesticide) #10278
+           Subject:                          Randy M Bulington
+           Submitted By:                     Andrew R. Roth
+
+07/29/2026 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #3952
+           Client:                   Randy M Bulington
+           Firm Representative:      Randy Bulington
+           Submitted By:             Andrew R. Roth
+           Photos:
+
+
+
+
+                                                 File 201975
+
+07/29/2026 Scope of Investigation Changed
+           Documentary Case
+               At the site, Mr. Bulington requested the investigation be documentary-only.
+              Original Event:                    Investigation Change #913
+              Submitted By:                      Andrew R. Roth
+
+  07/29/2026 External Lab Sample Collected
+             Original Event:          External Lab Sample Collection #368350 (X26-7D4784)
+             Client:                  Randy M Bulington
+             Submitted By:            Andrew R. Roth
+             Lab:                     Purdue Plant and Pest Diagnostic Laboratory
+             Sample:                  X26-7D4784 | Soybean plant samples were collected for assessment by the PPDL.
+             Attachments:             File 202781; 26-0276PPDLForm.pdf
+                                         https://ocm.oisc.purdue.edu/p/f/i/6Qf/1xvR/1xP8/QKF/v71RoYNlBUbvemW3JjLp1rgJxetpWy
+                                             OWj_eE93vius8-
+
+
+  08/07/2026 Received External Lab Report
+                Leaf deformation, including leaf stunting, strapping, and cupping, was observed on both soybeans and mulberry. Symptoms
+                are suggestive of exposure to a growth regulator herbicide, such as dicamba. No diseases were observed that might
+                contribute to symptoms of concern.
+
+                   John Bonkowski
+              Original Event:                    External Lab Report #368351 (X26-7D4784)
+              Submitted By:                      Andrew R. Roth
+              Sample:                            X26-7D4784
+              Attachments:                       File 202782; 26-0276PPDLFinalReport.pdf
+                                                    https://ocm.oisc.purdue.edu/p/f/i/6Qf/1xvR/1xP9/QKG/f2wbcSWQY5oOIuUpdHNVObS4y8yN
+                                                        1TXoTRBMdSgX6gE-
+
+
+  08/17/2026 Case Closed; Documentary Only
+                This was a documentary pesticide exposure investigation only. No evidence was collected to assess the potential source of
+                the exposure or whether pesticides were used consistent with state or federal pesticide laws and regulations.
+              Original Event:                    Compliance Activity #2905
+              Submitted By:                      Aaron P. Kreider
+
+  08/24/2026 Notice of Case Closure Mailed to Complainant
+                A case-closed notification was also sent via email to Mr. Bulington.
+              Original Event:                    Outgoing Mail #5598
+              To:                                Randy M Bulington
+              Submitted By:                      Jacob A. Hatfield
+              Enclosed:                          Notice of Case Closure
+              Attachments:                       File 203739; PS26-0276 - Randy M. Bulington - Case Closed Documentary Only Letter - 8-5-
+                                                      2026.docx
+                                                    https://ocm.oisc.purdue.edu/p/f/i/6Qd/1xvR/1y7I/R07/LRs_kHd1.HEsOodERXpFi4bwjNk22nx
+                                                        Ms3sg2_OAjlM-
+
+
+
+Chain of Custody
+No electronic chain of custody (CoC) found. Refer to paper CoC in instances where samples were collected.
+
+
+Outstanding Holds (as of 10/29/2026)
+No holds found
+
+
+                    This record was generated on October 29, 2026, 08:35 AM EDT. Information displayed may contain errors or omissions.
+                                    Official records may only be obtained directly from the Office of Indiana State Chemist.
+

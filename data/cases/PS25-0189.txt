@@ -1,0 +1,373 @@
+                      This record was generated on October 29, 2026, 08:35 AM EDT. Information displayed may contain errors or omissions.
+                                      Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS25-0189
+    Agency          Office of Indiana State Chemist
+
+  Department        Pesticide
+
+   Originated       07/01/2025
+
+  Assigned To       Garret A. Creason
+
+     Status         Closed
+
+
+Involved Parties
+              Complainant               Josh Hileman
+                                        Winamac, IN 46996
+
+                Applicator              Trevor A Bathke
+                                        Medaryville, IN 47957
+
+
+
+Overviews
+  12/09/2025 Investigation Summary
+             On June 30, 2025 Complainant stated an application of Roundup and Callisto to an adjacent corn field injured his hayfield.
+                 On July 10, 2025 an On-Site investigation was conducted. During the investigation photographs, PPDL Samples, and residue
+                 samples were collected for analysis.
+                 The applicator to the west target field was identified and records were collected for their application. The OISC residue lab
+                 detected low levels of Glyphosate and AMPA.
+                 A label review found that the applicator had a label violation for Mesotrione 4SC during the application made on June 12, 2025.
+                 Submitted By:                     Garret A. Creason
+                 Role:                             Investigator
+
+  12/17/2025 Disposition Summary
+             Trevor A. Bathke was warned pursuant to IC 15-16-5-66(b) for violation of section 65(2) of the Indiana Pesticide Use and
+             Application Law for failure to follow label directions prohibiting the use while the wind was blowing towards a sensitive area.
+             Consideration was given to the fact this was his first violation of similar nature, there was no scientific evidence of an adverse
+             effect, and no restricted use pesticides were involved.
+                 Submitted By:                     James M. Trimble
+                 Role:                             Compliance Officer
+
+
+Chronology of Events
+  06/30/2025 Intake Referral Filed
+                 Complainant stated an application of Roundup and Callisto to an adjacent corn field injured his hayfield.
+                 Original Event:                   Intake Referral (Pesticide) #3799
+                 Complainant:                      Josh Hileman
+                 Respondent:                       Unknown
+                 Submitted By:                     Joseph D. Becovitz
+                 Assigned To:                      Melissa D. Rosch
+
+  07/01/2025 Case Created
+             Original Event:                       Case PS25-0189
+             Submitted By:                         Joseph D. Becovitz
+             Assigned To:                          Garret A. Creason
+
+  07/07/2025 Investigator Called Complainant
+                 Communication
+                     I spoke to the complainant and scheduled date for sampling.
+                 Original Event:                   Investigation Activity (Pesticide) #8774
+                 Subject:                          Josh Hileman
+                 Submitted By:                     Melissa D. Rosch
+
+  07/10/2025 Investigator Met with Unknown Subject
+           Activity
+               I met with the complainant at 539 N 1300 W, Medaryville, IN. Mr. Hileman stated he believed his hay/clover crop could have
+               been drifted on by an adjacent agricultural pesticide application in June.
+           Original Event:                  Investigation Activity (Pesticide) #8811
+           Submitted By:                    Melissa D. Rosch
+
+07/10/2025 Investigator Called Target
+           Activity
+               I spoke to Trevor Bathke and sent him a pesticide investigation inquiry for the adjacent field to the south/west.
+           Original Event:                  Investigation Activity (Pesticide) #8817
+           Subject:                         Trevor A Bathke
+           Submitted By:                    Melissa D. Rosch
+
+07/10/2025 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #3185
+           Client:                   Trevor A Bathke
+           Firm Representative:      Trevor Bathke
+           Submitted By:             Melissa D. Rosch
+
+07/14/2025 Residue Samples Collected
+           Original Event:         Residue Collection #335621 (25-4-0577 2)
+           Client:                 Josh Hileman
+           Submitted By:           Melissa D. Rosch
+           Sample:                 25-4-0577 2 | Veg; Ctrl; near house; OFF-T
+           Sample:                 25-4-0578 6 | Veg; Grab; OFF-T, Grad1
+           Sample:                 25-4-0579 3 | Veg; Grab; OFF-T, Grad2
+           Sample:                 25-4-0580 3 | Veg; Grab; OFF-T, Grad3
+           Sample:                 25-4-0581 9 | Veg; Grab; Target
+
+07/14/2025 External Lab Sample Collected
+           Original Event:          External Lab Sample Collection #346581 (X25-798DFC)
+           Client:                  Josh Hileman
+           Submitted By:            Garret A. Creason
+           Lab:                     Purdue Plant and Pest Diagnostic Laboratory
+           Sample:                  X25-798DFC | Vegetation sample collected for PPDL analysis.
+           Attachments:             File 185323; 25-01024 Mpm.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oXi/1sa1/Md5/8.L61YCIWm_TEpETWsEaYYFBjn8i5Ha
+                                           uVet1kvz478M-
+
+           Photos:
+
+
+
+
+                                                File 185310          File 185311         File 185312          File 185313
+
+
+
+
+                                                File 185314          File 185315         File 185316          File 185317
+
+
+
+
+                                                File 185318          File 185319         File 185320          File 185321
+                                                 File 185322
+
+07/14/2025 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #1018
+           Submitted By:             Melissa D. Rosch
+           Target Analyte:           mesotrione
+           Target Analyte:           buccaneer 5
+           PPLS Labels:              042750-00315-20180226.pdf
+                                       https://www3.epa.gov/pesticides/chem_search/ppls/042750-00315-20180226.pdf
+
+                                             055467-00015-20180920.pdf
+                                               https://www3.epa.gov/pesticides/chem_search/ppls/055467-00015-20180920.pdf
+
+
+07/15/2025 Received External Lab Report
+              PPDL report stated "There appears to be some injury to the corn, but it is not clear what caused the damage to me at this
+              time. It
+              has led to holes and slightly deformed leaves where the original injury occurred.
+              The alfalfa shows downward leaf curling, suggestive of exposure to a growth regulator herbicide (Crossbow -
+              2,4-D, triclopyr), and light bleaching symptoms on some leaves, which is suggestive of exposure to an HPPD
+              herbicide (Callisto - mesotrione). Similar growth regulator and possibly bleaching symptoms were observed
+              on the tree.
+              There is a large amount of stem diebck on the tree. Triclopyr can cause significant damage to woody plants,
+              including complete tree death, however, I would expect it to be related to a direct application if that were the
+              case and not drift. Fungal cankers were observed on some stems, but it does not explain all of the stem
+              dieback. This could be due to an injury lower on the trunk or due to environmental stress and another canker
+              farther down on the limb."
+            Original Event:                  External Lab Report #346582 (X25-798DFC)
+            Submitted By:                    Garret A. Creason
+            Sample:                          X25-798DFC
+            Attachments:                     File 185324; 25-01024 final report.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oXi/1sa2/Md6/Djg9fz9iAY6LmXidsoyIDX35Cli..7X4h9Z
+                                                    KcOhxpgo-
+
+
+10/09/2025 Received Residue Lab Report Current
+           First Page of Lab Report
+          Original Event:                      Residue Lab Report #343642 (335621-R3231)
+          Submitted By:                        SYSTEM
+          Lab Report:                          Lab Report 335621-R3231.pdf
+
+11/17/2025 Investigator Received Fax/Email from Applicator
+          Investigation Inquiry
+              PII provided by Trevor Bathke.
+                    Attachments
+                        File 185308; 2025-07-17_160403 PII.pdf
+                           https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oXi/1sa0/McQ/JKHL_OR0OrndWBcVlmttQxIfqYPncXFtUxZzAsrb83k-
+
+               Inquiry Overview
+                    Certified Applicator Trevor bathke
+                    Target Field       East of Antrim ditch, to County Road 1300 W
+
+               Tank Mix
+                    Product            EPA          Rate
+                    Mesotrione 4SC 42750-315 3 oz/ac
+                    Buccaneer 5        55467-15 24 oz/ac
+
+               Application Date
+                    Date           Start End
+                    06/12/2025 9:45 12:20
+
+               Air Conditions
+                    Time Direction Speed
+                    Start E           6mph
+                    End ESE           10mph
+
+          Original Event:                      Investigation Activity (Pesticide) #9416
+          Subject:                             Trevor A Bathke
+          Submitted By:                        Garret A. Creason
+          PPLS Labels:                         042750-00315-20180226.pdf
+                                                  https://www3.epa.gov/pesticides/chem_search/ppls/042750-00315-20180226.pdf
+
+                                               055467-00015-20180920.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/055467-00015-20180920.pdf
+
+
+11/17/2025 New Respondent Identified
+           Original Event:         Investigation Change #774
+           Respondent:             Trevor A Bathke
+           Submitted By:           Garret A. Creason
+12/09/2025 Investigation Activity
+            Label Use
+                 On December 9, 2025 I reviewed the label for the pesticide product Mr. Bathke applied on June 12, 2025 to the target field
+                 while the wind was blowing from the eastsoutheast toward the sensitive areas. After reviewing the label for Mesotrione 4SC
+                 (EPA Reg# 42750-315, active ingredient of Mesotrione) I found the following violation:
+
+                 "The pesticide must only be applied when the potential for drift to adjacent sensitive areas, (e.g., residential areas, bodies of
+                 water, known habitat for threatened or endangered species, nontarget crops) is minimal (e.g. when wind is blowing away from
+                 the sensitive areas)."
+
+                 Based on the Pesticide Investigation Inquiry provided by Mr. Bathke, it indicated that during the application the wind was
+                 blowing from the eastsoutheast. Mr. Bathke also listed a sensitive area of "Hay/Clover to NE". During a portion of this
+                 pesticide application, the wind would have been blowing toward the sensitive area listed.
+                       Attachments
+                           File 186172; Mesotrione 4L (4SC).pdf
+                              https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oXi/1sqG/MqM/8b7pZarVLOM3GNLxbRzvDtiohZLY3fu3IWVVmjc8SYI-
+
+            Original Event:                   Investigation Activity (Pesticide) #9459
+            Subject:                          Trevor A Bathke
+            Submitted By:                     Garret A. Creason
+            PPLS Labels:                      042750-00315-20180226.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/042750-00315-20180226.pdf
+
+                                              055467-00015-20180920.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/055467-00015-20180920.pdf
+
+
+12/09/2025 Investigation Activity
+            Activity
+                 Map of Target Field and complainant property.
+                       Attachments
+                           File 186173; Map.png
+                              https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oXi/1sqI/MqN/u.oGPdLf8pwfx_ILFq1BhjIHpnI08qhIuhVoQ0YmyL8-
+
+            Original Event:                   Investigation Activity (Pesticide) #9460
+            Submitted By:                     Garret A. Creason
+
+12/17/2025 Proposed Judgement; Warning
+            Warning
+                 Trevor A. Bathke was warned pursuant to IC 15-16-5-66(b) for violation of section 65(2) of the Indiana Pesticide Use and
+                 Application Law for failure to follow label directions prohibiting the use while the wind was blowing towards a sensitive area.
+                 Consideration was given to the fact this was his first violation of similar nature, there was no scientific evidence of an adverse
+                 effect, and no restricted use pesticides were involved.
+            Original Event:                   Judgement #2140
+            Primary:                          Trevor A Bathke
+            Submitted By:                     James M. Trimble
+            Legal Citation:                   IC 15-16-5-65(2)
+
+06/10/2026 Notice of Proposed Enforcement Mailed to Target
+              Disclosure Notice sent to Trevor A. Bathke via email only.
+            Original Event:                   Outgoing Mail #5438
+            To:                               Trevor A Bathke
+            Submitted By:                     Joni D. Herman
+            Enclosed:                         Notice of Proposed Enforcement
+            Attachments:                      File 197536; PS25-0189 Disclosure Notice to Trevor A. Bathke 6-10-26 - Warning.docx
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oXi/1w6N/Po4/w5Bcn82etjtmVNj_O1oEWKZGOyLfPn
+                                                     d8JLTMZmSqQ2M-
+
+                                              File 197537; PS25-0189 EMAIL Disclosure Notice to Trevor A. Bathke 6-10-26.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oXi/1w6N/Po5/.xIuTpUO4xnDAekMfaR5BB7l2KdsUyct
+                                                     1KQEdSaJsO8-
+
+
+06/26/2026 Judgement; Warning
+            Warning
+                 Trevor A. Bathke was warned pursuant to IC 15-16-5-66(b) for violation of section 65(2) of the Indiana Pesticide Use and
+                 Application Law for failure to follow label directions prohibiting the use while the wind was blowing towards a sensitive area.
+                 Consideration was given to the fact this was his first violation of similar nature, there was no scientific evidence of an adverse
+                 effect, and no restricted use pesticides were involved.
+               Original Event:                 Judgement #2238
+               Primary:                        Trevor A Bathke
+               Submitted By:                   Aaron P. Kreider
+               Legal Citation:                 IC 15-16-5-65(2)
+
+  07/01/2026 Notice of Enforcement Mailed to Target
+                Final Determination sent via certified mail and email.
+               Original Event:                 Outgoing Mail #5515
+               To:                             Trevor A Bathke
+               Submitted By:                   Jacob A. Hatfield
+               USPS:                           7015 1660 0000 4200 1038
+               Enclosed:                       Notice of Enforcement
+               Attachments:                    File 199591; PS25-0189 EMAIL Final Enf to Trevor A. Bathke 7-1-26 - Warning.pdf
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oXi/1wQr/PVd/W7ap6gu9NAlb6gU9jAIij19PhqruzdLn3
+                                                      q0TVy6Es3g-
+
+                                               File 199590; PS25-0189 Final Enf to Trevor A. Bathke 7-1-26 - Warning.docx
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oXi/1wQr/PVc/OSgzQDcEqfOGlozbFx_ab0c.EPQe.Bq
+                                                      K_n5MdJUItsI-
+
+
+  08/05/2026 Received Mail Confirmation for Target
+                The certified mail card has not been returned to OISC. According to USPS tracking, it was delivered on August 5, 2026;
+                therefore, it is assumed to have been received.
+               Original Event:                 Compliance Receipt #3396
+               Subject:                        Trevor A Bathke
+               Submitted By:                   Jacob A. Hatfield
+               USPS:                           7015 1660 0000 4200 1038
+               Received:                       08/05/2026
+               Attachments:                    File 202962; CM 7015 1660 0000 4200 1038 - Trevor A. Bathke - PS25-0189 - Received 8-5-
+                                                    2026.pdf
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qd/1oXi/1xPM/QNA/7WQaZuJ1GIFAFpx3L0KqIrd0dt_rtyV
+                                                      ZkZTeWqFB5vo-
+
+                                               File 202848; CM 7015 1660 0000 4200 1038 - Trevor A. Bathke - PS25-0189 - USPS Tracking
+                                                    Received 8-5-2026.pdf
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qd/1oXi/1xPM/QLK/i5nb0qeSW_hLHjY3Z7KlpbwEWkhBa
+                                                      6Fnsc81u6AS0_o-
+
+
+  08/10/2026 Notice of Case Closure Mailed to Complainant
+                A case-closed notification was also sent via email to Mr. Hileman.
+               Original Event:                 Outgoing Mail #5596
+               To:                             Josh Hileman
+               Submitted By:                   Jacob A. Hatfield
+               Enclosed:                       Notice of Case Closure
+               Attachments:                    File 202850; PS25-0189 - Josh Hileman - Case Closed Letter 8-10-2026.docx
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qd/1oXi/1xPP/QLM/LsYyzRbu005YfqphXVr3l3aq0yU8IgIi
+                                                      MsIc2o7PX6Y-
+
+
+  08/10/2026 Notice of Case Closure Mailed to Applicator
+                A case-closed notification was also sent via email to Mr. Bathke.
+               Original Event:                 Outgoing Mail #5597
+               To:                             Trevor A Bathke
+               Submitted By:                   Jacob A. Hatfield
+               Enclosed:                       Notice of Case Closure
+               Attachments:                    File 202851; PS25-0189 - Trevor A. Bathke - Case Closed Letter 8-10-2026.docx
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qd/1oXi/1xPQ/QLN/UiAFQf6V_P5KVmNbIO2umtQNI9LzY
+                                                      0Jy8KmEKJXwNp4-
+
+
+
+Chain of Custody
+  07/14/2025 Sample 25-4-0577 2
+             Original Event:                   Chain of Custody #18846 (25-4-0577 2)
+             07/14/2025 00:00:                 Sample Collected by Melissa D. Rosch (Intact)
+             07/14/2025 11:23:                 Sample Delivered to kylo (Intact)
+             07/16/2025 09:42:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/14/2025 Sample 25-4-0578 6
+             Original Event:                   Chain of Custody #18847 (25-4-0578 6)
+             07/14/2025 00:00:                 Sample Collected by Melissa D. Rosch (Intact)
+             07/14/2025 11:23:                 Sample Delivered to kylo (Intact)
+             07/16/2025 09:42:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/14/2025 Sample 25-4-0579 3
+             Original Event:                   Chain of Custody #18848 (25-4-0579 3)
+             07/14/2025 00:00:                 Sample Collected by Melissa D. Rosch (Intact)
+             07/14/2025 11:23:                 Sample Delivered to kylo (Intact)
+             07/16/2025 09:42:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/14/2025 Sample 25-4-0580 3
+             Original Event:                   Chain of Custody #18849 (25-4-0580 3)
+             07/14/2025 00:00:                 Sample Collected by Melissa D. Rosch (Intact)
+             07/14/2025 11:23:                 Sample Delivered to kylo (Intact)
+             07/16/2025 09:42:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/14/2025 Sample 25-4-0581 9
+             Original Event:                   Chain of Custody #18850 (25-4-0581 9)
+             07/14/2025 00:00:                 Sample Collected by Melissa D. Rosch (Intact)
+             07/14/2025 11:23:                 Sample Delivered to kylo (Intact)
+             07/16/2025 09:42:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 10/29/2026)
+No holds found
+
+
+                  This record was generated on October 29, 2026, 08:35 AM EDT. Information displayed may contain errors or omissions.
+                                  Official records may only be obtained directly from the Office of Indiana State Chemist.
+

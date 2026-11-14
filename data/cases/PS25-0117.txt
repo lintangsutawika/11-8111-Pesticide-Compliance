@@ -1,0 +1,328 @@
+                     This record was generated on October 29, 2026, 11:39 AM EDT. Information displayed may contain errors or omissions.
+                                     Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS25-0117
+    Agency         Office of Indiana State Chemist
+
+  Department       Pesticide
+
+   Originated      05/28/2025
+
+  Assigned To      Adam Brockman
+
+     Status        Closed
+
+
+Involved Parties
+              Complainant             Scott Sims
+                                      Greencastle, IN 46135
+
+              Respondent              Caleb Carpenter
+                                      Greencastle, IN 46135
+
+
+
+Overviews
+  05/12/2026 Investigation Summary
+             The evidence collected in this case indicate that at the time of application the winds were not blowing toward the complainant
+             property. Also, the OISC residue lab did not detect the unique tank mix partners from the target field application on the off-target
+             samples. Based on the evidence collected in this investigation OISC was unable to determine the source of the herbicide
+             exposure.
+                Submitted By:                     Garret A. Creason
+                Role:                             Investigator
+
+  06/08/2026 Disposition Summary
+             No violation of the Indiana Pesticide Use and Application Law was documented at this time.
+                Submitted By:                     Aaron P. Kreider
+                Role:                             Compliance Officer
+
+
+Chronology of Events
+  05/28/2025 Intake Referral Filed
+                 On May 28, 2025 Scott Sims contacted OISC to state that he believes he has herbicide drift from a neighboring agricultural
+                 herbicide application.
+                Original Event:                   Intake Referral (Pesticide) #3722
+                Complainant:                      Scott Sims
+                Respondent:                       Caleb Carpenter
+                Submitted By:                     Garret A. Creason
+                Assigned To:                      Adam Brockman
+                Attachments:                      File 171916; Scott Simms complaint_statement (1).pdf
+                                                     https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oby/1obx/IIQ/GYPNJu9mEfyVDJCZ9o5p5iOylaOFGU4
+                                                         ajQszCW2u2xc-
+
+
+  05/28/2025 Case Created
+             Original Event:                      Case PS25-0117
+             Submitted By:                        Garret A. Creason
+             Assigned To:                         Adam Brockman
+
+  05/29/2025 Investigator Called Complainant
+                Communication
+                    I spoke with Mr. Sims in reference to his complaint.
+                Original Event:                   Investigation Activity (Pesticide) #8489
+                Subject:                          Scott Sims
+                Submitted By:                     Adam Brockman
+
+  05/29/2025 Investigation Activity
+           Activity
+               I looked up the GIS map to determine who owns the surrounding fields of Sim's property.
+           Original Event:                 Investigation Activity (Pesticide) #8490
+           Subject:                        Scott Sims
+           Submitted By:                   Adam Brockman
+
+06/05/2025 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #984
+           Submitted By:             Adam Brockman
+           Target Analyte:           CORNBELT SALVAN
+           Target Analyte:           Flumioxazin
+           Target Analyte:           BUCCANEER PLUS
+           PPLS Labels:              011773-00016-20090128.pdf
+                                        https://www3.epa.gov/pesticides/chem_search/ppls/011773-00016-20090128.pdf
+
+                                           055467-00009-20200526.pdf
+                                             https://www3.epa.gov/pesticides/chem_search/ppls/055467-00009-20200526.pdf
+
+                                           085678-00048-20171101.pdf
+                                             https://www3.epa.gov/pesticides/chem_search/ppls/085678-00048-20171101.pdf
+
+           Attachments:                    File 181888; OIS Investigation.pdf
+                                              https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oby/1orG/LjG/7H8xvLLNvp2sAAEiADOMU3f9EgIfidWt
+                                                  Wn.zCj7sEl4-
+
+
+06/06/2025 Residue Samples Collected
+           Original Event:         Residue Collection #332292 (25-4-0099 6)
+           Client:                 Scott Sims
+           Submitted By:           Adam Brockman
+           Sample:                 25-4-0099 6 | Soil; Comp; 2-4"; Target
+           Sample:                 25-4-0100 0 | Veg; Comp; Target
+           Sample:                 25-4-0101 6 | Soil; Comp; 2-4"; OFF-T, Grad1, S
+           Sample:                 25-4-0102 8 | Veg; Comp; OFF-T, Grad1
+           Sample:                 25-4-0103 7 | Veg; Comp; OFF-T, Grad2
+           Sample:                 25-4-0104 4 | Veg; Comp; OFF-T, Grad3
+           Sample:                 25-4-0105 9 | Veg; Ctrl; OFF-T
+
+06/06/2025 Investigator Met with Complainant
+           Photographs
+               Photos taken from complainants property.
+                      Attachments
+
+
+
+
+                             File 173546        File 173547          File 173548       File 173549       File 173550      File 173551
+
+
+
+
+                             File 173552        File 173553          File 173554       File 173555       File 173556      File 173557
+
+
+
+
+                             File 173558        File 173559          File 173560       File 173561       File 173562
+
+           Original Event:                 Investigation Activity (Pesticide) #8580
+           Subject:                        Scott Sims
+           Submitted By:                   Adam Brockman
+06/06/2025 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #3087
+           Client:                   Scott Sims
+           Firm Representative:      Scott Sims
+           Submitted By:             Adam Brockman
+           Attachments:              File 173938; 117.pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oby/1oDt/Jfs/iaF0AUOAX__evl1aSG4VuQ2zo6QcuX23
+                                            zUCIIy8Iejk-
+
+
+06/06/2025 External Lab Sample Collected
+           Original Event:          External Lab Sample Collection #341055 (X25-599E1E)
+           Client:                  Scott Sims
+           Submitted By:            Adam Brockman
+           Lab:                     Purdue Plant and Pest Diagnostic Laboratory
+           Sample:                  X25-599E1E | Various species of plants selected.
+           Attachments:             File 181708; 117 ppdl.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oby/1qIT/LgM/_EiaXW699FsR6Vpqn5efW5gUP4Vyi3h
+                                           9UJ.LdjZlulk-
+
+                                               File 181709; 117 ppdl.pdf
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oby/1qIT/LgN/6NDRvKUEwhCcyE.Bgx0ACNorX9A39e
+                                                      BqNX27wS6OMRo-
+
+
+06/06/2025 Received External Lab Report
+              PPDL Report states:
+
+               "_The primary tree species affected appears to be oaks, with downward leaf curling and some leaf rolling as the
+               main symptoms, which might suggest exposure to a growth regulator herbicide. Some similar leaf
+               deformation may have occurred on a smaller sassafras tree and honey locust. Images show that there is some
+               clear damage to the grass leading toward the complainant's property from the target field. That being said,
+               plants directly within the path of the herbicide drift beyond the grass/sedges do not appear to be affected. If
+               herbicide damage occurred, it could be due to low amounts of volatilization of a growth regulator herbicide,
+               affecting susceptible species, if one was applied to the target field._"
+           Original Event:                     External Lab Report #341056 (X25-599E1E)
+           Submitted By:                       Adam Brockman
+           Sample:                             X25-599E1E
+           Attachments:                        File 181710; FinalReport_Adam Brockman.pdf
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oby/1qIU/LgO/FK.QXeCiF_zef0qwR2mhuj7mEGloR4kf
+                                                      r7ZdDBaMBp4-
+
+
+09/11/2025 Investigator Received Fax/Email from Applicator
+           Investigation Inquiry
+               PII submitted by Mr. Carpenter with application information from application that took place May 18, 2025.
+                     Attachments
+                         File 194590; Carpenter PII.pdf
+                            https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oby/1vlG/OCy/Sdv5Q5nVelHG6ShcNVp7.pXVov6ZFV97UGfdLEMpfjo-
+
+                Inquiry Overview
+                     Non-Certified Applicator Caleb Carpenter
+                     Target Field            Littrell
+
+                Tank Mix
+                     Product        EPA       Rate
+                     Salvan         11773-16 11.5 oz
+                     Flurimuron 85678-48 3oz
+                     Buccaneer 55467-9 1qt
+
+                Application Date
+                     Date           Start     End
+                     05/18/2025 12:14pm 12:43pm
+
+                Air Conditions
+                     Time Direction Speed
+                     Start W              5.4mph
+           Original Event:                 Investigation Activity (Pesticide) #9849
+           Subject:                        Caleb Carpenter
+           Submitted By:                   Garret A. Creason
+           PPLS Labels:                    011773-00016-20090128.pdf
+                                              https://www3.epa.gov/pesticides/chem_search/ppls/011773-00016-20090128.pdf
+
+                                           055467-00009-20200526.pdf
+                                             https://www3.epa.gov/pesticides/chem_search/ppls/055467-00009-20200526.pdf
+
+                                           085678-00048-20171101.pdf
+                                             https://www3.epa.gov/pesticides/chem_search/ppls/085678-00048-20171101.pdf
+
+
+10/30/2025 Received Residue Lab Report Current
+           Investigatory Summary
+               The OISC residue lab analyzed the samples for 2,4-D and Flumioxazin, which were both active ingredients in the application
+               made to the target field. Low levels of
+               2,4-D were detected in the off target samples, however Flumioxazin was not detected in the off target samples. Flumioxazin
+               was detected in the target vegetation samples, but was below quantification limits.
+           First Page of Lab Report
+
+
+
+
+           Original Event:                 Residue Lab Report #345357 (332292-R3360)
+           Submitted By:                   SYSTEM
+           Lab Report:                     Lab Report 332292-R3360.pdf
+
+05/12/2026 Online Investigation Activity
+           Photographs
+               Map of the target field and complainant property.
+                     Attachments
+
+
+
+
+                             File 194643
+               Original Event:                  Investigation Activity (Pesticide) #9850
+               Submitted By:                    Garret A. Creason
+
+  05/12/2026 Wind Data Researched
+                Weather data from just after the application took place indicates wind was out of the west.
+               Terre Haute Regional Airport
+                   Terre Haute, Indiana (25 miles SW of site)
+                    Time Direction Speed (mph)
+                    12:54 W         6
+
+               Attachments
+                    File 194686; Terre Haute weather.png
+                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oby/1vm2/OE6/mkJjyaZj7BICSDHdgyBgyIktjZzcU7Wa4Ek2XSe1LNY-
+
+               Original Event:                  Wind Data #326
+               Submitted By:                    Garret A. Creason
+               Date of Weather:                 05/18/2025
+
+  06/08/2026 Case Closed; No Violation
+                No violation of the Indiana Pesticide Use and Application Law was documented at this time.
+               Original Event:                  Compliance Activity #2825
+               Submitted By:                    Aaron P. Kreider
+
+  06/08/2026 Notice of Case Closure Mailed to Complainant
+                A case-closed notification was also sent via email to Mr. Sims.
+               Original Event:                  Outgoing Mail #5417
+               To:                              Scott Sims
+               Submitted By:                    Jacob A. Hatfield
+               Enclosed:                        Notice of Case Closure
+               Attachments:                     File 197318; PS25-0117 - Scott Sims - Case Closed Letter 6-8-2026.docx
+                                                   https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oby/1w3I/Pky/c9gQn_bUtKd6caEZzfkWnmr5jCNik_bq
+                                                       8KBovpK4BGw-
+
+
+  06/08/2026 Notice of Case Closure Mailed to Applicator
+                A case-closed notification was also sent via email to Mr. Carpenter.
+               Original Event:                  Outgoing Mail #5418
+               To:                              Caleb Carpenter
+               Submitted By:                    Jacob A. Hatfield
+               Enclosed:                        Notice of Case Closure
+               Attachments:                     File 197319; PS25-0117 - Caleb Carpenter - Case Closed Letter 6-8-2026.docx
+                                                   https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oby/1w3J/Pkz/3xMuIXSCJveEoIycuI4KpIREnfT_uj8hL_
+                                                       KpWMEfeDc-
+
+
+
+Chain of Custody
+  06/05/2025 Sample 25-4-0099 6
+             Original Event:                    Chain of Custody #18509 (25-4-0099 6)
+             06/06/2025 10:00:                  Sample Collected by Adam Brockman (Intact)
+             06/06/2025 11:10:                  Sample Delivered to Kylo (Intact)
+             06/09/2025 13:08:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/05/2025 Sample 25-4-0100 0
+             Original Event:                    Chain of Custody #18510 (25-4-0100 0)
+             06/06/2025 10:00:                  Sample Collected by Adam Brockman (Intact)
+             06/06/2025 11:10:                  Sample Delivered to Kylo (Intact)
+             06/09/2025 13:08:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/05/2025 Sample 25-4-0101 6
+             Original Event:                    Chain of Custody #18511 (25-4-0101 6)
+             06/06/2025 10:00:                  Sample Collected by Adam Brockman (Intact)
+             06/06/2025 11:10:                  Sample Delivered to Kylo (Intact)
+             06/09/2025 13:08:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+  06/05/2025 Sample 25-4-0102 8
+             Original Event:                   Chain of Custody #18512 (25-4-0102 8)
+             06/06/2025 10:00:                 Sample Collected by Adam Brockman (Intact)
+             06/06/2025 11:10:                 Sample Delivered to Kylo (Intact)
+             06/09/2025 13:08:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/05/2025 Sample 25-4-0103 7
+             Original Event:                   Chain of Custody #18513 (25-4-0103 7)
+             06/06/2025 10:00:                 Sample Collected by Adam Brockman (Intact)
+             06/06/2025 11:10:                 Sample Delivered to Kylo (Intact)
+             06/09/2025 13:08:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/05/2025 Sample 25-4-0104 4
+             Original Event:                   Chain of Custody #18514 (25-4-0104 4)
+             06/06/2025 10:00:                 Sample Collected by Adam Brockman (Intact)
+             06/06/2025 11:10:                 Sample Delivered to Kylo (Intact)
+             06/09/2025 13:08:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/05/2025 Sample 25-4-0105 9
+             Original Event:                   Chain of Custody #18515 (25-4-0105 9)
+             06/06/2025 10:00:                 Sample Collected by Adam Brockman (Intact)
+             06/06/2025 11:10:                 Sample Delivered to Kylo (Intact)
+             06/09/2025 13:08:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 10/29/2026)
+No holds found
+
+
+                  This record was generated on October 29, 2026, 11:39 AM EDT. Information displayed may contain errors or omissions.
+                                  Official records may only be obtained directly from the Office of Indiana State Chemist.
+

@@ -1,0 +1,560 @@
+                     This record was generated on October 29, 2026, 12:33 PM EDT. Information displayed may contain errors or omissions.
+                                     Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS25-0097
+    Agency         Office of Indiana State Chemist
+
+  Department       Pesticide
+
+   Originated      05/15/2025
+
+  Assigned To      Kevin W. Gibson
+
+     Status        Closed
+
+
+Involved Parties
+              Complainant              Dan Kester
+                                       West Lafayette, IN 47906
+
+              Respondent               Jason Patrick Brown
+                                       West Lafayette, IN 47906
+
+
+
+Overviews
+  12/02/2025 Investigation Summary
+             Complainant Dan Kester contacted OISC to report he believed a pesticide application made to a neighboring farm field drifted
+             onto his property and injured his trees.
+                I met with complainant Dan Kester. I checked the vegetation on his property and found symptoms consistent with herbicide
+                exposure to some of the trees. I took photographs of the impacted vegetation. I obtained environmental samples for submission
+                to the Purdue Plant and Pest Diagnostic Lab (PPPDL) for analysis and also to the OISC residue lab for analysis.
+                I learned private applicator Jason Brown made a pesticide application of Zidua, Roundup PowerMax3 and 2,4-D LV6 on 4/27/25
+                to a neighboring farm field.
+                I received information from PPPDL, "Multiple tree species show leaf stunting, chlorosis, and deformation (twisting, curling, and
+                cupping) which is suggestive of exposure to a growth regulator herbicide. I did not see symptoms of any other possible herbicide
+                active ingredient at this time. More severe symptoms were observed in the front yard of the property, but some downward leaf
+                curling was present on the tulip poplar."
+                Wind data from three (3) different weather stations indicated the wind was blowing toward the complainant's property at 8-11
+                miles per hour at the time of the pesticide application.
+                OISC residue lab analysis results revealed active ingredients from Roundup PowerMax3 (EPA #524-659, active ingredient:
+                glyphosate) and Shredder 2, 4-D LV6 (EPA #1381-250; active ingredient: 2,4-D) were found in the environmental samples.
+                The label for Roundup PowerMax3 reads in part, "Do not allow the herbicide solution to mist, drip, drift, or splash onto desirable
+                vegetation, as small quantities of this product can cause severe damage or destruction to the crop, plants, or other vegetation on
+                which application was not intended".
+                The label for Shredder 2, 4-D LV6 reads in part, "Only apply this product if the wind direction favors on-target deposition and
+                there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for non-target species,
+                non-target crops) within 250 feet downwind."
+                Pesticide applicator Jason Brown was in violation of the label for Roundup PowerMax3 when he allowed the solution to mist,
+                drip, drift or splash onto the complainant's vegetation. He was also in violation of the Shredder 2, 4-D LV6 label when he applied
+                it when the wind direction favored off target deposition to sensitive areas (residential) within 250 feet (complainant's residence was
+                within 200 feet).
+                Submitted By:                     Kevin W. Gibson
+                Role:                             Investigator
+                Drift:                            Confirmed
+
+  12/10/2025 Disposition Summary
+             Jason Patrick Brown was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow
+             label directions regarding drift management. A civil penalty in the amount of $500.00 was assessed for this violation pursuant to
+             I.C. 15-16-5-66(C)(6). Consideration was given to the fact a general use pesticide was involved with adverse effect. However, the
+             civil penalty was reduced to $400.00. Consideration was given to the fact Jason Patrick Brown cooperated during the
+             investigation.
+                Submitted By:                     James M. Trimble
+                Role:                             Compliance Officer
+Chronology of Events
+  05/15/2025 Intake Referral Filed
+                 On May 15, 2025 Dan Kester contacted OISC to state that he believes his property was drifted onto by a neighboring
+                 agricultural herbicide application. Mr. Kester stated he has red oak and tulip trees that appear to have injury.
+              Original Event:                   Intake Referral (Pesticide) #3701
+              Complainant:                      Dan Kester
+              Respondent:                       Unknown
+              Submitted By:                     Garret A. Creason
+              Assigned To:                      Kevin W. Gibson
+
+  05/15/2025 Case Created
+             Original Event:                    Case PS25-0097
+             Submitted By:                      Garret A. Creason
+             Assigned To:                       Kevin W. Gibson
+
+  05/16/2025 Investigator Called Complainant
+              Interaction
+                   I spoke to complainant about his complaint. We set a date of 5/19/25 for the site investigation.
+              Original Event:                   Investigation Activity (Pesticide) #8425
+              Subject:                          Dan Kester
+              Submitted By:                     Kevin W. Gibson
+
+  05/19/2025 Residue Samples Collected
+             Original Event:         Residue Collection #330509 (25-4-0514 8)
+             Client:                 Dan Kester
+             Submitted By:           Kevin W. Gibson
+             Sample:                 25-4-0514 8 | Veg; Ctrl; Back Yard, Grad1
+             Sample:                 25-4-0515 3 | Veg; Comp; Back Yard, Grad2
+             Sample:                 25-4-0516 9 | Veg; Grab; Back Yard, Grad3
+             Sample:                 25-4-0517 6 | Veg; Comp; Front Yard, Grad4
+             Sample:                 25-4-0518 2 | Veg; Grab; Front Yard, Grad5
+             Sample:                 25-4-0519 5 | Veg; Grab; Front Yard, Grad6
+             Sample:                 25-4-0520 2 | Soil; Grab; 0-2"; Target
+             Photos:
+
+
+
+
+                                                    File 171177         File 171178          File 171174         File 171175
+
+
+
+
+                                                    File 171176         File 171164          File 171165         File 171166
+
+
+
+
+                                                    File 171167         File 171168          File 171169         File 171163
+
+
+
+
+                                                    File 171170         File 171171          File 171172         File 171173
+
+  05/19/2025 Investigator Met with Complainant
+            Interaction
+                 I met with complainant Dan Kester at his residence. He explained on or about 5/7/25 he believed a pesticide application was
+                 made across Lindberg Rd. from his residence. Not too many days after the leaves on his sugar maple, oak tree and poplar
+                 tree began to show cupping and curling. Some also exhibited browning on the leaves. He believed the symptoms were due to
+                 the pesticide application.
+            Photographs
+                 I photographed several of the trees throughout the front and back yard of the complainant's property.
+                       Attachments
+
+
+
+
+                               File 171183         File 171184         File 171185         File 171186         File 171187        File 171188
+
+
+
+
+                               File 171189         File 171204         File 171190         File 171191         File 171192        File 171193
+
+
+
+
+                               File 171194         File 171195         File 171196         File 171205         File 171197        File 171198
+
+
+
+
+                               File 171199         File 171200         File 171201         File 171202         File 171203        File 171206
+
+            Interaction
+                 I checked the complainant's property for other signs of pesticide exposure. In the back yard I observed some leaf cupping on
+                 the pear trees. I obtained vegetation samples for submission to the Purdue Plant and Pest Diagnostic Lab (PPPDL) for
+                 analysis. I also obtained vegetation samples for submission to OISC Residue Lab for analysis.
+                       Attachments
+
+
+
+
+                               File 180184
+
+            Original Event:                  Investigation Activity (Pesticide) #8428
+            Subject:                         Dan Kester
+            Submitted By:                    Kevin W. Gibson
+
+05/19/2025 Notice of Inspection Issued
+              Complainant Dan Kester was issued a Notice of Inspection (NOI) pursuant to an Ag drift investigation.
+            Original Event:                  Notice of Inspection #2979
+            Client:                          Dan Kester
+            Firm Representative:             Dan Kester
+            Submitted By:                    Kevin W. Gibson
+            Photos:
+                                                File 171207
+
+05/19/2025 External Lab Sample Collected
+              I obtained vegetation samples for submission to the Purdue Plant and Pest Diagnostic Lab (PPPDL) for analysis.
+            Original Event:                 External Lab Sample Collection #332146 (X25-91FD72)
+            Client:                         Dan Kester
+            Submitted By:                   Kevin W. Gibson
+            Lab:                            Purdue Plant and Pest Diagnostic Laboratory
+            Sample:                         X25-91FD72 | Multiple plant species (Mixed species) submitted.
+            Photos:
+
+
+
+
+                                                File 172774        File 172775        File 172776            File 172777
+
+
+
+
+                                                File 172778        File 172779        File 172759            File 172760
+
+
+
+
+                                                File 172761        File 172762        File 172763            File 172780
+
+
+
+
+                                                File 172764        File 172765        File 172766            File 172767
+                                                    File 172768         File 172781          File 172769         File 172770
+
+
+
+
+                                                    File 172771         File 172772          File 172773         File 172782
+
+
+
+
+                                                    File 172783
+
+05/19/2025 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #966
+           Submitted By:             Kevin W. Gibson
+           Target Analyte:           2, 4-D LV6
+           Target Analyte:           Roundup Power Max3
+           Target Analyte:           Zidua
+           PPLS Labels:              001381-00250-20171213.pdf
+                                        https://www3.epa.gov/pesticides/chem_search/ppls/001381-00250-20171213.pdf
+
+                                               000524-00659-20241213.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/000524-00659-20241213.pdf
+
+                                               007969-00338-20200507.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/007969-00338-20200507.pdf
+
+             Attachments:                      File 180467; 2025 State Chemist on Purdue South.pdf
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nU2/1nYV/KWL/6rMTXC373uvgGOXM0_1wtecSp7sG
+                                                      LTA8LIsBiIYtA9w-
+
+                                               File 181802; PII.pdf
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nU2/1nYV/Lii/IMbV7To5GWO09dYssYioiXbygY.YLXQx
+                                                      SNPKlkCGgOA-
+
+
+05/20/2025 Received External Lab Report
+              Multiple tree species show leaf stunting, chlorosis, and deformation (twisting, curling, and cupping) which is suggestive of
+              exposure to a growth regulator herbicide. I did not see symptoms of any other possible herbicide active ingredient at this
+              time. More severe symptoms were observed in the front yard of the property, but some downward leaf curling was present on
+              the tulip poplar. It is not clear if this is a normal response to environmental factors this season or if it could be associated with
+              herbicide injury, but it did not appear that other plants near this tree were greatly affected based on the photos.
+             Original Event:                   External Lab Report #332147 (X25-91FD72)
+             Submitted By:                     Kevin W. Gibson
+             Sample:                           X25-91FD72
+             Attachments:                      File 172786; FinalReport_Kevin Gibson-13.pdf
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nU2/1opd/IWS/VAKodXHsYPwZ.fV7hM_GA2LseNwl0T
+                                                      f6EUoZIJgTcH4-
+
+
+06/06/2025 Investigator Received Fax/Email from Applicator
+             Investigation Inquiry
+                  Applicator Jason Brown made his application of Zidua, Roundup Power Max 3 and 2, 4D LV6 on 4/27/25 beginning at 3:00pm
+                  and ending at 5:00pm. He recording the wind blowing in a northwesterly direction at 8 mph toward the complainant's
+                  property during the time of application.
+                       Attachments
+                           File 181805; PII.pdf
+                              https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nU2/1qKY/Lil/Y.qvk7mctWTgwCeuP8SP2e76paKi51zemvVK4ozBQuQ-
+
+                  Inquiry Overview
+                       Certified Applicator Jason P. Brown
+                       Company            GDB Farms LLC
+                       Application Type   Farmer
+                       Target Field       soybeans
+
+                  Tank Mix
+                       Product                   EPA         Rate
+                       Zidua                     7969-338 2.4 oz. per acre
+                       Roundup Power Max 3 524-659 22 oz. per acre
+                       2, 4D LV 6                1381-250 16 oz. per acre
+                       Class Act Ng                          19.2 oz. per acre
+                       Interlock                             2 oz. per acre
+
+                  Application Date
+                       Date           Start   End
+                       04/27/2025 3:00pm 5:00pm
+
+                  Air Conditions
+                       Time Direction Speed
+                       Start SE           8mph
+                       End SE             8mph
+
+             Attachments
+
+
+
+
+                      File 181808
+
+             Original Event:                     Investigation Activity (Pesticide) #9206
+             Subject:                            Jason Patrick Brown
+             Submitted By:                       Kevin W. Gibson
+             PPLS Labels:                        001381-00250-20171213.pdf
+                                                    https://www3.epa.gov/pesticides/chem_search/ppls/001381-00250-20171213.pdf
+
+                                                 000524-00659-20241213.pdf
+                                                   https://www3.epa.gov/pesticides/chem_search/ppls/000524-00659-20241213.pdf
+
+                                                 007969-00338-20200507.pdf
+                                                   https://www3.epa.gov/pesticides/chem_search/ppls/007969-00338-20200507.pdf
+
+
+09/11/2025 Notice of Inspection Issued
+              A Notice of Inspection (NOI) was issued to respondent/applicator Jason Brown pursuant to a drift investigation.
+             Original Event:                     Notice of Inspection #3524
+             Client:                             Jason Patrick Brown
+             Firm Representative:                Jason Brown
+             Submitted By:                       Kevin W. Gibson
+             Photos:
+
+
+
+
+                                                     File 186225
+
+09/30/2025 Received Residue Lab Report Current
+             Investigatory Summary
+                 Analysis results are indicative of drift.
+             First Page of Lab Report
+
+
+
+
+             Original Event:                   Residue Lab Report #342575 (330509-R3144)
+             Submitted By:                     SYSTEM
+             Lab Report:                       Lab Report 330509-R3144.pdf
+
+11/07/2025 Wind Data Researched
+              All three weather stations (Purdue University Airport, Indianapolis International Airport, Grissom Air Force Base) recorded the
+              wind blowing from the southeast in a northwesterly direction at 4-10 miles per hour toward the complainant's property at time
+              of application.
+             Purdue West Lafayette Airport
+                 West Lafayette, Indiana (2 miles SSE of site)
+                 Time Direction Speed (mph)
+                  3:00pm SSE         8
+                  5:00pm SSE         11
+
+             Indianapolis International Airport
+                 Indianapolis, Indiana (60 miles SSE of site)
+                  Time Direction Speed (mph)
+                  3:00pm SE          9
+                  5:00pm SE          9
+
+             Grissom Air Force Base
+                 Peru, Indiana (43 miles ENE of site)
+                 Time Direction Speed (mph)
+                  3:00pm SE          10
+                  5:00pm SE          10
+
+             Attachments
+                  File 184643; weather data Indianapolis International 4-27-25.pdf
+                     https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nU2/1rXw/M27/gLiv3CYeFxCy7q6_8ORRE44Cp_vHIcGZm685nySj_Jw-
+
+                  File 184644; weather data Purdue U. Airport 4-27-25.pdf
+                     https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nU2/1rXw/M28/uTCCr1adm7bxhDL_wB6OOa.a2HS9r9y8S_oMKRBKunA-
+
+             Original Event:                   Wind Data #306
+             Submitted By:                     Kevin W. Gibson
+             Date of Weather:                  04/27/2025
+
+12/10/2025 Investigation Activity
+          Label Use
+              The label for Roundup PowerMax3 reads in part, "Do not allow the herbicide solution to mist, drip, drift, or splash onto
+              desirable vegetation, as small quantities of this product can cause severe damage or destruction to the crop, plants, or other
+              vegetation on which application was not intended". And The label for Shredder 2, 4-D LV6 reads in part, "Only apply this
+              product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to,
+              residential areas, bodies of water, known habitat for non-target species, non-target crops) within 250 feet downwind."
+              Therefore Pesticide applicator Jason Brown was in violation of the label for Roundup PowerMax3 when he allowed the
+              solution to mist, drip, drift or splash onto the complainant's vegetation. He was also in violation of the Shredder 2, 4-D LV6
+              label when he applied it when the wind direction favored off target deposition to sensitive areas (residential) within 250 feet
+              (complainant's residence was within 200 feet).
+                    Attachments
+                        File 186232; Roundup Powermax label.pdf
+                           https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nU2/1srN/MrK/hgIfR9AoCsITmUiJlrEeMYf.MHfbB0GasnhssEG6_Ow-
+
+                            File 186233; Shredder LV6.pdf
+                               https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nU2/1srN/MrL/NG8uHZ3vR3JedCFhFWtwbz8mrDIps4490cGlQeMurAU-
+
+                            File 186234; Zidua Pro.pdf
+                               https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nU2/1srN/MrM/9QY7TcRGN_bdCvhUFs8rIrgo37QAIQ_E3NiBg7v_GAY-
+
+          Original Event:                  Investigation Activity (Pesticide) #9463
+          Subject:                         Dan Kester
+          Submitted By:                    Kevin W. Gibson
+          PPLS Labels:                     001381-00250-20171213.pdf
+                                              https://www3.epa.gov/pesticides/chem_search/ppls/001381-00250-20171213.pdf
+
+                                           000524-00659-20241213.pdf
+                                             https://www3.epa.gov/pesticides/chem_search/ppls/000524-00659-20241213.pdf
+
+                                           007969-00338-20200507.pdf
+                                             https://www3.epa.gov/pesticides/chem_search/ppls/007969-00338-20200507.pdf
+
+
+12/10/2025 New Respondent Identified
+          Respondent Identified
+              Mr. Brown was added as the respondent in this case.
+          Original Event:                  Investigation Change #775
+          Respondent:                      Jason Patrick Brown
+          Submitted By:                    James M. Trimble
+
+12/10/2025 Proposed Judgement; Civil Penalty Assessed
+          Civil Penalty
+              Jason Patrick Brown was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to
+              follow label directions regarding drift management. A civil penalty in the amount of $500.00 was assessed for this violation
+              pursuant to I.C. 15-16-5-66(C)(6). Consideration was given to the fact a general use pesticide was involved with adverse
+              effect. However, the civil penalty was reduced to $400.00. Consideration was given to the fact Jason Patrick Brown
+              cooperated during the investigation.
+          Original Event:                  Judgement #2130
+          Primary:                         Jason Patrick Brown
+          Submitted By:                    James M. Trimble
+          Legal Citation:                  IC 15-16-5-65(2)
+          Penalty Amount:                  400
+
+03/09/2026 Notice of Proposed Enforcement Mailed to Target
+              Disclosure Notice sent via email only.
+          Original Event:                  Outgoing Mail #4983
+          To:                              Jason Patrick Brown
+          Submitted By:                    Joni D. Herman
+          Enclosed:                        Notice of Proposed Enforcement
+          Attachments:                     File 189479; PS25-0097 Disclosure Notice to Jason P. Brown 3-9-26.docx
+                                              https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nU2/1tEH/Ni7/B91S3i3WuKlkjT_o7b3_srlPjcmuGeuWE
+                                                  tP3XnAPSG8-
+
+                                           File 189480; PS25-0097 Email Disclosure Notice to Jason P Brown 3-9-26.pdf
+                                              https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nU2/1tEH/Ni8/a3dMUcGDn51PaVHTsmzEQ_ZIMvr6ne
+                                                  f7uMevlS_R3o0-
+
+
+03/24/2026 Judgement; Civil Penalty Assessed
+             Civil Penalty
+                 Jason Patrick Brown was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to
+                 follow label directions regarding drift management. A civil penalty in the amount of $500.00 was assessed for this violation
+                 pursuant to I.C. 15-16-5-66(C)(6). Consideration was given to the fact a general use pesticide was involved with adverse
+                 effect. However, the civil penalty was reduced to $400.00. Consideration was given to the fact Jason Patrick Brown
+                 cooperated during the investigation.
+             Original Event:                  Judgement #2197
+             Primary:                         Jason Patrick Brown
+             Submitted By:                    James M. Trimble
+             Legal Citation:                  IC 15-16-5-65(2)
+             Penalty Amount:                  400
+
+04/08/2026 Notice of Enforcement Mailed to Target
+              Final Determination Notice sent to Jason P. Brown via certified mail and email.
+             Original Event:                  Outgoing Mail #5211
+             To:                              Jason Patrick Brown
+             Submitted By:                    Joni D. Herman
+             USPS:                            7017 2620 0000 1393 8407
+             Enclosed:                        Notice of Enforcement
+             Attachments:                     File 191265; PS25-0097 EMAIL Final Enf. to Jason P. Brown 4-8-26.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nU2/1ueU/NKV/4PjdgrpWG1u0c75luVVX1o.f9mgxE5K
+                                                     U0cFNQtS5O.4-
+
+                                              File 191264; PS25-0097 Final Enf. to Jason P. Brown 4-8-26 Mitigated CP.docx
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nU2/1ueU/NKU/qc5IME6XfIEFdHbPuNG609BMG9F0q
+                                                     3bxhSXxoHlkjVg-
+
+
+04/14/2026 Received Mail Confirmation for Applicator
+           Original Event:          Compliance Receipt #3280
+           Subject:                 Jason Patrick Brown
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7017 2620 0000 1393 8407
+           Received:                04/14/2026
+           Attachments:             File 192145; CM 7017 2620 0000 1393 8407 - Jason P. Brown - PS25-0097 - Received 4-14-
+                                         2026.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nU2/1uG1/NZ7/LQTM0TS.mzdkFezPci3Y8GbDzGp.8
+                                           wXfdQJATbMfqZo-
+
+                                              File 192146; CM 7017 2620 0000 1393 8407 - Jason P. Brown - PS25-0097 - USPS Tracking
+                                                   Received 4-14-2026.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nU2/1uG1/NZ8/ULNH3WsDvkSglQC9NxmJ2onVF7eIF
+                                                     29kSl.DrsNodCc-
+
+
+04/22/2026 Received Penalty Payment for Applicator
+           Original Event:         Compliance Receipt #3285
+           Subject:                Jason Patrick Brown
+           Submitted By:           Jacob A. Hatfield
+           Payment Expected:       $400.00
+           Payment Received:       $400.00
+           Attachments:            File 192158; PS25-0097 - Jason P. Brown - CP Received 4-22-2026.pdf
+                                      https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nU2/1uGk/NZk/Syj_PO4kYM0ejyxv656evq1Q3.xO35D
+                                          4yjksyelYBxM-
+
+
+05/11/2026 Notice of Case Closure Mailed to Complainant
+           Original Event:          Outgoing Mail #5274
+           To:                      Dan Kester
+           Submitted By:            Jacob A. Hatfield
+           Enclosed:                Notice of Case Closure
+           Attachments:             File 194360; PS25-0097 - Dan Kester - Case Closed Letter 5-11-2026.docx
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nU2/1vjF/OyQ/j_LcnkUHMh1jTVAbituFrccRvRUd8smT
+                                           c42vOxq7A1I-
+
+
+05/11/2026 Notice of Case Closure Mailed to Applicator
+              A case-closed notification was also sent via email to Mr. Brown.
+             Original Event:                  Outgoing Mail #5275
+             To:                              Jason Patrick Brown
+             Submitted By:                    Jacob A. Hatfield
+             Enclosed:                        Notice of Case Closure
+             Attachments:                       File 194361; PS25-0097 - Jason P. Brown - Case Closed Letter 5-11-2026.docx
+                                                   https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nU2/1vjG/OyR/eXb00a.T2kjjfzn3Jyl8Z3d7xcLVDTOQP
+                                                       HX9a_Bv6cA-
+
+
+
+Chain of Custody
+  05/19/2025 Sample 25-4-0514 8
+             Original Event:                    Chain of Custody #18257 (25-4-0514 8)
+             05/19/2025 15:00:                  Sample Collected by Kevin W. Gibson (Intact)
+             05/20/2025 08:06:                  Sample Delivered to Kylo (Intact)
+             05/21/2025 11:21:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/19/2025 Sample 25-4-0515 3
+             Original Event:                    Chain of Custody #18258 (25-4-0515 3)
+             05/19/2025 15:00:                  Sample Collected by Kevin W. Gibson (Intact)
+             05/20/2025 08:06:                  Sample Delivered to Kylo (Intact)
+             05/21/2025 11:21:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/19/2025 Sample 25-4-0516 9
+             Original Event:                    Chain of Custody #18259 (25-4-0516 9)
+             05/19/2025 15:00:                  Sample Collected by Kevin W. Gibson (Intact)
+             05/20/2025 08:06:                  Sample Delivered to Kylo (Intact)
+             05/21/2025 11:21:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/19/2025 Sample 25-4-0517 6
+             Original Event:                    Chain of Custody #18260 (25-4-0517 6)
+             05/19/2025 15:00:                  Sample Collected by Kevin W. Gibson (Intact)
+             05/20/2025 08:06:                  Sample Delivered to Kylo (Intact)
+             05/21/2025 11:21:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/19/2025 Sample 25-4-0518 2
+             Original Event:                    Chain of Custody #18261 (25-4-0518 2)
+             05/19/2025 15:00:                  Sample Collected by Kevin W. Gibson (Intact)
+             05/20/2025 08:06:                  Sample Delivered to Kylo (Intact)
+             05/21/2025 11:21:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/19/2025 Sample 25-4-0519 5
+             Original Event:                    Chain of Custody #18262 (25-4-0519 5)
+             05/19/2025 15:00:                  Sample Collected by Kevin W. Gibson (Intact)
+             05/20/2025 08:06:                  Sample Delivered to Kylo (Intact)
+             05/21/2025 11:21:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/19/2025 Sample 25-4-0520 2
+             Original Event:                    Chain of Custody #18263 (25-4-0520 2)
+             05/19/2025 15:00:                  Sample Collected by Kevin W. Gibson (Intact)
+             05/20/2025 08:06:                  Sample Delivered to Kylo (Intact)
+             05/21/2025 11:21:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 10/29/2026)
+No holds found
+
+
+                   This record was generated on October 29, 2026, 12:33 PM EDT. Information displayed may contain errors or omissions.
+                                   Official records may only be obtained directly from the Office of Indiana State Chemist.
+

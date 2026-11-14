@@ -1,0 +1,311 @@
+                     This record was generated on October 29, 2026, 11:39 AM EDT. Information displayed may contain errors or omissions.
+                                     Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS26-0040
+    Agency         Office of Indiana State Chemist
+
+  Department       Pesticide
+
+   Originated      12/01/2025
+
+  Assigned To      Andrew R. Roth
+
+    Status         Closed
+
+
+Involved Parties
+             Complainant              Melanie Marshall
+                                      Alexandria, IN 46001
+
+             Respondent               Unknown
+
+
+Overviews
+  06/08/2026 Investigation Summary
+             OISC Investigator Jay Kelley and I responded to a complaint of a possible pesticide exposure to animals at the home of Melanie
+             Marshall where five dogs had recently died. She provided cotton swabs on which she had collected a purple/pink substance she
+             found on her porch. She also had hair with the same colored substance from the paw of a dog and vomit found outside near one
+             of the dogs. I collected swabs from the porch and two of the dead dogs which had been placed in a freezer. The dogs and a few
+             cotton swabs taken by Ms. Marshall were submitted to the Animal Disease Diagnostic Lab (ADDL) at Purdue. All other samples
+             were submitted to the OISC Residue Lab for analysis. The ADDL report indicated the diagnosis for both dogs was infection by
+             parvo virus and hookworms. The OISC Residue Lab detected no insecticides or rodenticides in the samples submitted.
+                Submitted By:                     Andrew R. Roth
+                Role:                             Investigator
+
+  06/11/2026 Disposition Summary
+             No violation of the Indiana Pesticide Use and Application Law was documented at this time.
+                Submitted By:                     Aaron P. Kreider
+                Role:                             Compliance Officer
+
+
+Chronology of Events
+  12/01/2025 Intake Referral Filed
+                 Melanie Marshall stated 5 of her dogs died after exposure to a pinkish purple substance scattered on her porch.
+                Original Event:                   Intake Referral (Pesticide) #3960
+                Complainant:                      Melanie Marshall
+                Respondent:                       Unknown
+                Submitted By:                     Joseph D. Becovitz
+                Assigned To:                      Andrew R. Roth
+
+  12/01/2025 Case Created
+             Original Event:                      Case PS26-0040
+             Submitted By:                        Joseph D. Becovitz
+             Assigned To:                         Andrew R. Roth
+
+  12/02/2025 Investigator Called Complainant
+                Communication
+                    On December 2, I spoke with Melanie Marshall who reported five of her dogs died over the course of two weeks. The first dog
+                    was found dead on November 5. She indicated many of her dogs and other animals became lethargic and experienced
+                    tremors, vomiting and diarrhea. Two dogs reportedly died on November 9, one died on November 11 and the last died on
+                    November 17. Ms. Marshall stated she found a purple/pink substance on her porch and on the paw of one of the living dogs.
+                    She reported she suspects the dogs may have been poisoned out of retaliation. She explained that, prior to the dogs
+                    developing symptoms, she called several lawyers regarding a possible federal RICO case in which she is involved. The dead
+                    dogs were placed in a freezer to preserve evidence.
+                Original Event:                   Investigation Activity (Pesticide) #9438
+                Subject:                          Melanie Marshall
+                Submitted By:                     Andrew R. Roth
+12/03/2025 Investigator Received Fax/Email from Complainant
+          Activity
+              On December 3, I received emails from Ms. Marshall which included a timeline of events with descriptions of the symptoms
+              and dates of deaths of her animals. She also provided access to a compilation of photos and notes of symptom descriptions
+              she had documented since symptoms were observed on November 5.
+                     Attachments
+                         File 186034; Timeline.pdf
+                            https://ocm.oisc.purdue.edu/p/f/i/6Qf/1seq/1snS/Moy/2izyZfGnlrIBPBqSWJmBoIhKpWVkvMtErlgB6.lYfyQ-
+
+          Original Event:                 Investigation Activity (Pesticide) #9447
+          Subject:                        Melanie Marshall
+          Submitted By:                   Andrew R. Roth
+
+12/04/2025 Investigator Met with Complainant
+          Interaction
+              On December 4, Investigator Jay Kelley and I met with Ms. Marshall at her home. We discussed the events and she explained
+              that the affected and dead dogs were found in two different penned areas. She had collected the purple/pink substance on
+              several cotton swabs and had cut some of the colored hair from the paw of one dog. Ms. Marshall reportedly collected vomit
+              she found in the yard near one of the dogs. The evidence collected was in plastic bags and labeled with a marker when we
+              arrived. Investigator Kelley took photos of the evidence and the property. I collected a swab sample of the purple/pink
+              substance where it was visible on the front porch. Swabs and the evidence provided by Ms. Marshall were submitted to the
+              OISC Residue Lab for analysis. Two frozen dogs, a male (Smokey) and a female (Ruth), were bagged for submission to the
+              Animal Disease Diagnostic Lab (ADDL) at Purdue.
+          Photographs
+              Photos of the samples collected by Ms. Marshall and photos from the site.
+                     Attachments
+
+
+
+
+                            File 186851        File 186852          File 186853       File 186854            File 186855   File 186856
+
+
+
+
+                            File 186857        File 186858          File 186859       File 186860            File 186861   File 186862
+
+
+
+
+                            File 186863        File 186864          File 186865       File 186866            File 186867   File 186868
+
+
+
+
+                            File 186869        File 186870          File 186871       File 186872            File 186873   File 186874
+
+
+
+
+                            File 186875        File 186876          File 186877       File 186878            File 186879   File 186880
+
+
+
+
+                            File 186881
+
+          Activity
+              I completed a Chain of Custody-Property Form for the evidence I collected from Ms. Marshall.
+                     Attachments
+
+
+
+
+                            File 197322
+
+          Original Event:                 Investigation Activity (Pesticide) #9444
+          Subject:                        Melanie Marshall
+          Submitted By:                   Andrew R. Roth
+
+12/04/2025 Residue Samples Collected
+            Original Event:                  Residue Collection #347200 (26-4-0334 0)
+            Client:                          Melanie Marshall
+            Submitted By:                    Andrew R. Roth
+            Sample:                          26-4-0334 0 | Swab (Acetone); Trip Blank
+            Sample:                          26-4-0335 5 | Swab (Acetone); Ctrl; Front porch
+            Sample:                          26-4-0336 4 | Swab (Acetone); Grab; Target
+            Sample:                          26-4-0337 2 | Dog hair; Grab; From paw
+            Sample:                          26-4-0338 6 | Complainants Qtip; Grab; Target
+            Sample:                          26-4-0339 3 | Complainants Qtips; Grab; Target
+            Sample:                          26-4-0340 8 | Complainants Qtip; Grab; Target
+            Sample:                          26-4-0341 2 | Dog vomit; Grab; yard
+
+12/04/2025 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #3513
+           Client:                   Melanie Marshall
+           Firm Representative:      Melanie Marshall
+           Submitted By:             Andrew R. Roth
+           Attachments:              File 185968; NOI.pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6Qf/1seq/1smg/Mnu/YCvasQfxKwn9kQS0qr5VpxL4qwT8y
+                                            wH8MZAS1IH5API-
+
+
+12/04/2025 External Lab Sample Collected
+              I contacted the ADDL regarding the case. In addition to the dogs, ADDL personnel indicated they would be interested in
+              having swabs collected by Ms. Marshall if there were enough two split between the two labs.
+            Original Event:                  External Lab Sample Collection #361575 (X26-D8F716)
+            Client:                          Melanie Marshall
+            Submitted By:                    Andrew R. Roth
+            Lab:                             Indiana Animal Disease Diagnostic Laboratory
+            Sample:                          X26-D8F716 | I submitted two dogs and three of the cotton swabs with the unknown purple/pink
+                                                  substance collected by Ms. Marshall.
+            Attachments:                     File 197332; ADDLSubmissionForm-FemaleCanineRuth.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1seq/1w3R/PkM/AShp6fNxktcZ3mcJ5mBz207RKPs0Rj
+                                                    JX.qMnsRaTE.g-
+
+                                             File 197331; ADDLSubmissionForm-MaleCanineSmokey.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1seq/1w3R/PkL/3MeITi.Rp5nrmCseOI1.KpEvPTidLepuv
+                                                    tVsP5V.K5A-
+
+                                             File 197333; MarshallNotesForADDL.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1seq/1w3R/PkN/Vx9wARRvL_6AzLD6A_a0i5qaLWuX84
+                                                    2FroOJHvPGN9k-
+
+
+12/04/2025 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #1077
+           Submitted By:             Andrew R. Roth
+           Target Analyte:           Unknown
+
+12/09/2025 Investigation Activity
+            Activity
+                 The OISC Residue Lab analyzed the samples for pesticides (general screen). Preliminary results in December indicated no
+                 insecticides or rodenticides were detected. The lab was prepared to analyze the stomach contents from the dogs if available
+                 when the ADDL testing was complete. Over the next several months, there was communication between Ms. Marshall, ADDL
+                 personnel and myself as Ms. Marshall researched other labs for additional analyses. Ultimately, labs at UC-Davis and Iowa
+                 State were utilized. As a result, there were no stomach contents for the OISC Residue Lab to analyze.
+            Original Event:                  Investigation Activity (Pesticide) #9971
+            Submitted By:                    Andrew R. Roth
+
+03/30/2026 Received Residue Lab Report Current
+            Investigatory Summary
+                 The OISC Residue Lab conducted a pesticide screen on the samples submitted using GC-MS and LC-MS, which would
+                 indicate the presence of any insecticides or rodenticides. None were detected.
+            First Page of Lab Report
+
+
+
+
+            Original Event:                  Residue Lab Report #353916 (347200-R3658)
+            Submitted By:                    SYSTEM
+            Lab Report:                      Lab Report 347200-R3658.pdf
+
+04/10/2026 Received External Lab Report
+              The ADDL final reports indicate the following:
+
+                 Diagnosis
+
+                 Canine Parvovirus
+                 Ancylostoma caninum
+
+                 Comments
+
+                 Extensive testing of the tissues of both cases (A26-10030 and 10031) and Q-tip powders shows there is no evidence of
+                 toxicosis or toxic substances in either case.
+                 The diagnosis in this case is infection by parvovirus and hookworms. Please see gross and histopathology report for more
+                 information.
+            Original Event:                  External Lab Report #361609 (X26-D8F716)
+            Submitted By:                    Andrew R. Roth
+            Sample:                          X26-D8F716
+            Attachments:                     File 197366; A26-10030FinalReportmale.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1seq/1w4p/Plk/pTCasaqSNiOOAFafrTr9LmFP1HH6Mp
+                                                    QVXIR72RetSE8-
+
+                                             File 197370; A26-10031FinalReportfemale.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1seq/1w4p/Plo/pDBhDewrxQj5AIgS9.9D6wdsHHLAPD
+                                                    0y.Iox96zaPIc-
+                                              File 197371; A26-13677Tox.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1seq/1w4p/Plp/5EfwEa0YTsWzEAW2_hzS5kDWZgwq_
+                                                     4pl9T5VRJ_vSKk-
+
+
+  06/11/2026 Case Closed; No Violation
+                No violation of the Indiana Pesticide Use and Application Law was documented at this time.
+              Original Event:                 Compliance Activity #2842
+              Submitted By:                   Aaron P. Kreider
+
+  06/12/2026 Notice of Case Closure Mailed to Complainant
+                A case-closed notification was also sent via email to Ms. Marshall.
+              Original Event:                 Outgoing Mail #5443
+              To:                             Melanie Marshall
+              Submitted By:                   Jacob A. Hatfield
+              Enclosed:                       Notice of Case Closure
+              Attachments:                    File 197775; PS26-0040 - Melanie Marshall - Case Closed Letter 6-12-2026.docx
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1seq/1wbh/PrV/TapQtx3XTw67_2vYPVDVMoCnUDGyx
+                                                     Gup2lu1mifPlGs-
+
+
+
+Chain of Custody
+  12/04/2025 Sample 26-4-0334 0
+             Original Event:                  Chain of Custody #20246 (26-4-0334 0)
+             12/04/2025 11:00:                Sample Collected by Andrew R. Roth (Intact)
+             12/04/2025 15:40:                Sample Delivered to Kylo (Intact)
+             12/05/2025 09:53:                Delivery Affirmed by Ping Wan (Intact)
+
+  12/04/2025 Sample 26-4-0335 5
+             Original Event:                  Chain of Custody #20247 (26-4-0335 5)
+             12/04/2025 11:00:                Sample Collected by Andrew R. Roth (Intact)
+             12/04/2025 15:40:                Sample Delivered to Kylo (Intact)
+             12/05/2025 09:54:                Delivery Affirmed by Ping Wan (Intact)
+
+  12/04/2025 Sample 26-4-0336 4
+             Original Event:                  Chain of Custody #20248 (26-4-0336 4)
+             12/04/2025 11:00:                Sample Collected by Andrew R. Roth (Intact)
+             12/04/2025 15:40:                Sample Delivered to Kylo (Intact)
+             12/05/2025 09:58:                Delivery Affirmed by Ping Wan (Intact)
+
+  12/04/2025 Sample 26-4-0337 2
+             Original Event:                  Chain of Custody #20249 (26-4-0337 2)
+             12/04/2025 11:00:                Sample Collected by Andrew R. Roth (Intact)
+             12/04/2025 15:40:                Sample Delivered to Kylo (Intact)
+             12/05/2025 09:59:                Delivery Affirmed by Ping Wan (Intact)
+
+  12/04/2025 Sample 26-4-0338 6
+             Original Event:                  Chain of Custody #20250 (26-4-0338 6)
+             12/04/2025 11:00:                Sample Collected by Andrew R. Roth (Intact)
+             12/04/2025 15:40:                Sample Delivered to Kylo (Intact)
+             12/05/2025 09:59:                Delivery Affirmed by Ping Wan (Intact)
+
+  12/04/2025 Sample 26-4-0339 3
+             Original Event:                  Chain of Custody #20251 (26-4-0339 3)
+             12/04/2025 11:00:                Sample Collected by Andrew R. Roth (Intact)
+             12/04/2025 15:40:                Sample Delivered to Kylo (Intact)
+             12/05/2025 09:59:                Delivery Affirmed by Ping Wan (Intact)
+
+  12/04/2025 Sample 26-4-0340 8
+             Original Event:                  Chain of Custody #20252 (26-4-0340 8)
+             12/04/2025 11:00:                Sample Collected by Andrew R. Roth (Intact)
+             12/04/2025 15:40:                Sample Delivered to Kylo (Intact)
+             12/05/2025 10:00:                Delivery Affirmed by Ping Wan (Intact)
+
+  12/04/2025 Sample 26-4-0341 2
+             Original Event:                  Chain of Custody #20253 (26-4-0341 2)
+             12/04/2025 11:00:                Sample Collected by Andrew R. Roth (Intact)
+             12/04/2025 15:40:                Sample Delivered to Kylo (Intact)
+             12/05/2025 10:00:                Delivery Affirmed by Ping Wan (Intact)
+Outstanding Holds (as of 10/29/2026)
+No holds found
+
+
+                  This record was generated on October 29, 2026, 11:39 AM EDT. Information displayed may contain errors or omissions.
+                                  Official records may only be obtained directly from the Office of Indiana State Chemist.
+

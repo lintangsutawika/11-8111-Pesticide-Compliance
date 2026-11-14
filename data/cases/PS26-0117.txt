@@ -1,0 +1,161 @@
+                     This record was generated on October 29, 2026, 12:34 PM EDT. Information displayed may contain errors or omissions.
+                                     Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS26-0117
+    Agency         Office of Indiana State Chemist
+
+  Department       Pesticide
+
+   Originated      04/22/2026
+
+  Assigned To      Dylan L. Mack
+
+    Status         Closed
+
+
+Involved Parties
+              Complainant             Michael Smith
+             Respondent               Cloverdale, IN 46120
+
+              Respondent              Unknown
+
+
+Overviews
+  04/27/2026 Investigation Summary
+             On April 22, 2026, Michael Smith contacted OISC to report suspected herbicide injury to trees on his property and requested a
+             documentary case related to case PS26-0102. On 04/24/2026, I, Investigator Mack, conducted an on-site investigation, where
+             multiple tree species were observed exhibiting symptoms consistent with growth regulator exposure, along with leaf spotting and
+             burn; photographs were taken and samples were collected for submission to the Purdue Plant and Pest Diagnostic Laboratory
+             (PPDL). A PPDL report dated 04/27/2026 noted that foliage across multiple species displayed leaf stunting, chlorosis, and
+             deformation consistent with exposure to a growth regulator herbicide, while apple, willow, and possibly pear exhibited necrotic
+             leaf lesions indicative of a contact-type herbicide; no specific chemicals were identified, and no pathogens were observed that
+             would account for the symptoms.
+                Submitted By:                     Dylan L. Mack
+                Role:                             Investigator
+
+  04/27/2026 Disposition Summary
+             This was a documentary pesticide exposure investigation only. No evidence was collected to assess the potential source of the
+             exposure or whether pesticides were used consistent with state or federal pesticide laws and regulations.
+                Submitted By:                     Aaron P. Kreider
+                Role:                             Compliance Officer
+
+
+Chronology of Events
+  04/22/2026 Intake Referral Filed
+                 On April 22, 2026 Michael Smith contacted OISC to state that he believes a neighboring herbicide application has caused
+                 injury to trees on his property. Mr. Smith requested a documentary case. This is related to case PS26-0102.
+                Original Event:                   Intake Referral (Pesticide) #4038
+                Complainant:                      Michael Smith
+                Respondent:                       Unknown
+                Submitted By:                     Garret A. Creason
+                Assigned To:                      Dylan L. Mack
+
+  04/22/2026 Case Created
+             Original Event:                      Case PS26-0117
+             Submitted By:                        Garret A. Creason
+             Assigned To:                         Dylan L. Mack
+
+  04/23/2026 Investigator Called Complainant
+                Communication
+                    Spoke with Mr. Smith via telephone and scheduled an onsite visit for 10am on Friday 4/24/26.
+                Original Event:                   Investigation Activity (Pesticide) #9743
+                Subject:                          Michael Smith
+                Submitted By:                     Dylan L. Mack
+
+  04/24/2026 Investigator Met with Complainant
+           Photographs
+               On 04/24/2026, I, Investigator Mack, conducted an on-site investigation of Mr. Smith's property. During the inspection,
+               multiple tree species were observed exhibiting symptoms consistent with growth regulator exposure, along with leaf spotting
+               and burn. Photographs were taken, and samples were collected for submission to the Purdue Plant and Pest Diagnostic
+               Laboratory (PPDL) for analysis. Mr. Smith's case is being documented and is related to case PS26-0102.
+                     Attachments
+
+
+
+
+                             File 192710         File 192711         File 192712        File 192713         File 192714        File 192715
+
+
+
+
+                             File 192716         File 192717         File 192718        File 192719         File 192720        File 192721
+
+
+
+
+                             File 192722         File 192700         File 192701        File 192702         File 192703        File 192704
+
+
+
+
+                             File 192705         File 192706         File 192707        File 192708         File 192709
+
+           Original Event:                 Investigation Activity (Pesticide) #9752
+           Subject:                        Michael Smith
+           Submitted By:                   Dylan L. Mack
+
+04/24/2026 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #3726
+           Client:                   Michael Smith
+           Firm Representative:      Michael Smith
+           Submitted By:             Dylan L. Mack
+           Attachments:              File 192723; noi.pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6Qf/1uGf/1uN4/O8r/gX700dB5nxb6OmYvkzNijsA8OmQJxm
+                                            _rw0jSxaiodE4-
+
+
+04/24/2026 External Lab Sample Collected
+           Original Event:          External Lab Sample Collection #356691 (X26-5FE7C7)
+           Client:                  Michael Smith
+           Submitted By:            Dylan L. Mack
+           Lab:                     Purdue Plant and Pest Diagnostic Laboratory
+           Sample:                  X26-5FE7C7 | Samples were taken from multiple tree species.
+           Attachments:             File 192724; PPDL-3-OISC.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1uGf/1uN5/O8s/1l35zbYM7u3yX99Wwb2iW80pOfDESP
+                                           YWglSP9V4KKyI-
+  04/27/2026 Received External Lab Report
+                "4-27-26
+                The foliage across multiple species show leaf stunting, chlorosis, and deformation suggestive of exposure to a growth
+                regulator herbicide. Apple, Willow, and possibly pear show significant necrotic leaf lesions consistentwith a contact-type
+                herbicide. No chemicals were listed, so we cannot correlate the symptoms with what was applied; however, no pathogens
+                were observed that might have contributed to the symptoms.
+                John Bonkowski"
+               Original Event:                   External Lab Report #356865 (X26-5FE7C7)
+               Submitted By:                     Dylan L. Mack
+               Sample:                           X26-5FE7C7
+               Attachments:                      File 192797; FinalReport_Dylan Mack.pdf
+                                                    https://ocm.oisc.purdue.edu/p/f/i/6Qf/1uGf/1uPT/O9D/gvb.B93BgVGFQ_Qt7X_8hXvdn0HaRQ
+                                                        _Fo9tG8rRg2pM-
+
+
+  04/29/2026 Case Closed; Documentary Only
+                This was a documentary pesticide exposure investigation only. No evidence was collected to assess the potential source of
+                the exposure or whether pesticides were used consistent with state or federal pesticide laws and regulations.
+               Original Event:                   Compliance Activity #2770
+               Primary:                          Michael Smith
+               Submitted By:                     Aaron P. Kreider
+
+  04/29/2026 Notice of Case Closure Mailed to Complainant
+                A case-closed notification was also sent via email to mesmith95@gmail.com.
+               Original Event:                   Outgoing Mail #5253
+               To:                               Michael Smith
+               Submitted By:                     Jacob A. Hatfield
+               Enclosed:                         Notice of Case Closure
+               Attachments:                      File 193202; PS26-0117 - Michael Smith - Case Closed Letter 4-29-2026.docx
+                                                    https://ocm.oisc.purdue.edu/p/f/i/6Qf/1uGf/1uWI/Oga/0AiiS6PLpvMrZ6XLYUSsKLOov4IVdB0
+                                                        MDXhXWFl8udk-
+
+
+
+Chain of Custody
+No electronic chain of custody (CoC) found. Refer to paper CoC in instances where samples were collected.
+
+
+Outstanding Holds (as of 10/29/2026)
+No holds found
+
+
+                    This record was generated on October 29, 2026, 12:34 PM EDT. Information displayed may contain errors or omissions.
+                                    Official records may only be obtained directly from the Office of Indiana State Chemist.
+

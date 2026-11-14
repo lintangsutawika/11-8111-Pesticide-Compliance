@@ -1,0 +1,162 @@
+                     This record was generated on October 29, 2026, 11:09 AM EDT. Information displayed may contain errors or omissions.
+                                     Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS26-0197
+    Agency         Office of Indiana State Chemist
+
+  Department       Pesticide
+
+   Originated      06/10/2026
+
+  Assigned To      Elizabeth C. Carter
+
+     Status        Closed
+
+
+Involved Parties
+              Complainant                Creed T Gunn
+                                         Greenfield, IN 46140
+
+              Respondent                 Unknown
+
+
+Overviews
+  06/19/2026 Investigation Summary
+             On June 10, 2026, Mr. Creed Gunn contacted the Office of the Indiana State Chemist to report a neighboring herbicide application
+             injured his soybean field. Mr. Gunn requested a documentary only investigation. On June 12, I met with Mr. Gunn to conduct my
+             onsite investigation. I observed leaf yellowing and chlorosis in the soybean field. I inspected the area, took photos, and collected a
+             soybean plant for the Purdue Pest and Diagnostic Lab (PPDL). The PPDL report noted symptoms, "suggestive of a bleacher
+             herbicide, such as an HPPD inhibitor" and some root stress possibly due to the wet spring.
+                Submitted By:                      Elizabeth C. Carter
+                Role:                              Investigator
+
+  06/19/2026 Disposition Summary
+             This was a documentary pesticide exposure investigation only. No evidence was collected to assess the potential source of the
+             exposure or whether pesticides were used consistent with state or federal pesticide laws and regulations.
+                Submitted By:                      Aaron P. Kreider
+                Role:                              Compliance Officer
+
+
+Chronology of Events
+  06/10/2026 Intake Referral Filed
+                 Creed Gunn stated a herbicide application made to an adjacent farm field injured his soybeans causing whitening and
+                 yellowing of the plants.
+                Original Event:                    Intake Referral (Pesticide) #4119
+                Complainant:                       Creed T Gunn
+                Respondent:                        Unknown
+                Submitted By:                      Joseph D. Becovitz
+                Assigned To:                       Elizabeth C. Carter
+
+  06/10/2026 Case Created
+             Original Event:                       Case PS26-0197
+             Submitted By:                         Joseph D. Becovitz
+             Assigned To:                          Elizabeth C. Carter
+
+  06/11/2026 Investigator Called Complainant
+                Communication
+                    On June 11, 2026, I called Mr. Creed Gunn and scheduled the onsite investigation for June 12.
+                Original Event:                    Investigation Activity (Pesticide) #9992
+                Subject:                           Creed T Gunn
+                Submitted By:                      Elizabeth C. Carter
+
+  06/12/2026 Investigator Met with Complainant
+Interaction
+   On June 12, 2026, I met with Mr. Gunn regarding his documentary complaint. The soybean field in question was located at
+   the northwest corner of County Road 400 South and County Road 300 East near Greenfield, Indiana. Mr. Gunn had four
+   similarly sized and planted soybean fields immediately adjacent to each other, separated only by a wind break/ fence row.
+   (See aerial image below.) Mr. Gunn reported that approximately 8-10 acres of his eastern most soybean field (that bordered
+   300 E) had yellowing and bleaching. He said his Enlist Soybeans were planted on April 21st and sprayed approximately 2 to 3
+   weeks before planting with Roundup, 2,4-D and Anthem Maxx. Mr. Gunn stated he first noticed symptoms approximately one
+   week before (June 5).
+
+   Upon inspecting the soybean field, I observed leaf yellowing. Symptoms were most prominent on the eastern edge of the field
+   and diminished moving west. The ditch near the road also had weeds and clover with similar yellowing and bleaching. Across
+   the road on the eastern side, I observed a corn field with white tipping on the leaves and similarly dying weeds. Upon
+   inspecting the adjacent western soybean field, I observed no symptoms/ healthy beans.
+
+   I then took photos and collected a soybean plant for the Purdue Pest and Diagnostic Lab (PPDL).
+5 zoomed beans.JPG (File 197851)
+3 yellow beans.JPG (File 197849)
+                      2 ditch between fields.JPG (File 197848)
+
+
+
+
+                     Attachments
+
+
+
+
+                             File 197846        File 197847          File 197850       File 197852   File 197853   File 197854
+
+           Original Event:                 Investigation Activity (Pesticide) #10004
+           Subject:                        Creed T Gunn
+           Submitted By:                   Elizabeth C. Carter
+
+06/12/2026 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #3866
+           Client:                   Creed T Gunn
+           Firm Representative:      Creed Gunn
+           Submitted By:             Elizabeth C. Carter
+           Photos:
+
+
+
+
+                                               File 198452
+
+06/12/2026 External Lab Sample Collected
+           Original Event:          External Lab Sample Collection #362132 (X26-E619D1)
+           Client:                  Creed T Gunn
+           Submitted By:            Elizabeth C. Carter
+           Lab:                     Purdue Plant and Pest Diagnostic Laboratory
+           Sample:                  X26-E619D1 | I submitted photos and a soybean plant to the Purdue Pest and Diagnostic Lab.
+           Attachments:             File 197863; Carter OISC PPDL Gunn soybean 0197.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1w6D/1wcQ/Ptl/qfyD1tLR5PTJyS9CpnU8ylIPoUCB6Hj1
+                                           5BlovF0lDO8-
+  06/18/2026 Received External Lab Report
+                The PPDL report stated, "The sample and photos show marginal leaf chlorosis, which is spreading to the interveinal space.
+                Since the sample was dropped off, the new growth of the plants has died and become necrotic, and the foliage has developed
+                a more bleached appearance around the leaf margins. Symptoms are suggestive of a bleacher herbicide, such as an HPPD
+                inhibitor (Like tembotrione). Weed species at the soybean field edge (directly across the road from the corn field) also show
+                leaf bleaching. The plants also have discolored roots, which could be due to excessive soil moisture, given the wet spring.
+                Pythium and Fusarium could be causing root stress and may cause more damage if herbicide exposure occurred."
+              Original Event:                    External Lab Report #363536 (X26-E619D1)
+              Submitted By:                      Elizabeth C. Carter
+              Sample:                            X26-E619D1
+              Attachments:                       File 198646; Final PPDL Gunn.pdf
+                                                    https://ocm.oisc.purdue.edu/p/f/i/6Qf/1w6D/1wzu/PFY/3cWbX8hQstQLBDHo8_Np6kZHN5hA
+                                                        LQTgTyUWJjIp9eA-
+
+
+  06/19/2026 Case Closed; Documentary Only
+                This was a documentary pesticide exposure investigation only. No evidence was collected to assess the potential source of
+                the exposure or whether pesticides were used consistent with state or federal pesticide laws and regulations.
+              Original Event:                    Compliance Activity #2859
+              Submitted By:                      Aaron P. Kreider
+
+  06/19/2026 Notice of Case Closure Mailed to Complainant
+                A case-closed notification was also sent via email to Mr. Gunn.
+              Original Event:                    Outgoing Mail #5472
+              To:                                Creed T Gunn
+              Submitted By:                      Jacob A. Hatfield
+              Enclosed:                          Notice of Case Closure
+              Attachments:                       File 198757; PS26-0197 - Creed T. Gunn - Case Closed Documentary Only Letter - 6-19-
+                                                      2026.docx
+                                                    https://ocm.oisc.purdue.edu/p/f/i/6Qf/1w6D/1wB6/PHL/pDi0G1p2QEAM9jqLN6AoDHgt1hN_h
+                                                        HzFmSbI.mIZZs0-
+
+
+
+Chain of Custody
+No electronic chain of custody (CoC) found. Refer to paper CoC in instances where samples were collected.
+
+
+Outstanding Holds (as of 10/29/2026)
+No holds found
+
+
+                    This record was generated on October 29, 2026, 11:09 AM EDT. Information displayed may contain errors or omissions.
+                                    Official records may only be obtained directly from the Office of Indiana State Chemist.
+

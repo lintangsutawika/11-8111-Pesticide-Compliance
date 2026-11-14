@@ -1,0 +1,152 @@
+                     This record was generated on October 29, 2026, 12:32 PM EDT. Information displayed may contain errors or omissions.
+                                     Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS26-0135
+    Agency         Office of Indiana State Chemist
+
+  Department       Pesticide
+
+   Originated      04/29/2026
+
+  Assigned To      Elizabeth C. Carter
+
+     Status        Closed
+
+
+Involved Parties
+              Complainant                Kevin Lee Wilhoite
+                                         Lebanon, IN 46052
+
+              Respondent                 Unknown
+
+
+Overviews
+  05/13/2026 Investigation Summary
+             On April 28, 2026, Kevin Wilhoite contacted the Office of the Indiana State Chemist (OISC) to report alleged herbicide injury on his
+             trees. Mr. Wilhoite requested a documentary only investigation. On April 30, 2026, I conducted my onsite investigation. I observed
+             some cupping and curling of leaves and some vegetation with necrotic spotting. I then took photos and collected samples. The
+             PPDL report noted symptoms consistent with herbicide exposure and no significant disease or pathogens present.
+                Submitted By:                     Elizabeth C. Carter
+                Role:                             Investigator
+
+  05/14/2026 Disposition Summary
+             This was a documentary pesticide exposure investigation only. No evidence was collected to assess the potential source of the
+             exposure or whether pesticides were used consistent with state or federal pesticide laws and regulations.
+                Submitted By:                     Aaron P. Kreider
+                Role:                             Compliance Officer
+
+
+Chronology of Events
+  04/28/2026 Intake Referral Filed
+                 On April 28, 2026 Kevin Wilhoite contacted OISC to file a complaint, stating that he believes trees on his property have been
+                 injured by a neighboring herbicide application. Mr. Wilhoite requested a documentary investigation.
+                Original Event:                   Intake Referral (Pesticide) #4056
+                Complainant:                      Kevin Lee Wilhoite
+                Respondent:                       Unknown
+                Submitted By:                     Garret A. Creason
+                Assigned To:                      Elizabeth C. Carter
+
+  04/29/2026 Investigator Called Complainant
+                Communication
+                    On April 29, 2026, I called Mr. Wilhoite and scheduled the onsite investigation for April 30 at 8 AM.
+                Original Event:                   Investigation Activity (Pesticide) #9781
+                Subject:                          Kevin Lee Wilhoite
+                Submitted By:                     Elizabeth C. Carter
+
+  04/29/2026 Case Created
+             Original Event:                      Case PS26-0135
+             Submitted By:                        Garret A. Creason
+             Assigned To:                         Elizabeth C. Carter
+
+  04/30/2026 Investigator Met with Complainant
+           Interaction
+               On April 30, 2026, I met with Mr. Wilhoite to conduct my onsite documentary investigation. The Wilhoite property was
+               surrounded by agricultural fields. There was a wide variety of vegetation on the Wihoite property. I observed some cupping
+               and curling of leaves and some vegetation with necrotic spotting. Symptoms were varied, but pretty consistent throughout
+               most of the property. The tulip popular showed the most symptoms/ response.
+
+               I then took photos of the property and collected a vegetation sample for the Purdue Pest and Diagnostic Lab (PPDL).
+                     Attachments
+
+
+
+
+                             File 194888         File 194861         File 194862         File 194863         File 194864        File 194865
+
+
+
+
+                             File 194866         File 194867         File 194868         File 194869         File 194870        File 194871
+
+
+
+
+                             File 194872         File 194873         File 194874         File 194875         File 194876        File 194877
+
+
+
+
+                             File 194878         File 194879         File 194880         File 194881         File 194882        File 194883
+
+
+
+
+                             File 194884         File 194885         File 194886         File 194887
+
+           Original Event:                 Investigation Activity (Pesticide) #9856
+           Subject:                        Kevin Lee Wilhoite
+           Submitted By:                   Elizabeth C. Carter
+
+04/30/2026 External Lab Sample Collected
+           Original Event:          External Lab Sample Collection #358890 (X26-CB7B5A)
+           Client:                  Kevin Lee Wilhoite
+           Submitted By:            Elizabeth C. Carter
+           Lab:                     Purdue Plant and Pest Diagnostic Laboratory
+           Sample:                  X26-CB7B5A | I collected a variety of vegetation for submission to the Purdue Plant and Pest
+                                         Diagnostic Lab (PPDL).
+           Attachments:             File 194823; carter ppdl wilhoite PS 26-0135.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1uVV/1vmy/OGj/c3eO2B0qNOTwRyjHOaccHA2Ku49w9
+                                           4QGsFBoCMqpOGU-
+  05/01/2026 Received External Lab Report
+                The PPDL report stated the following, "Plants show downward leaf curling, stunting, and petiole epinasty which are suggestive
+                of growth regulator herbicide. Necrotic leaf spotting was observed on foliage on multiple tree species which is suggestive of a
+                contact herbicide, such as paraquat or a PPO inhibitor. There were no significant leaf spot diseases observed nor any other
+                pathogens that might contribute to the symptoms of concern."
+               Original Event:                   External Lab Report #358891 (X26-CB7B5A)
+               Submitted By:                     Elizabeth C. Carter
+               Sample:                           X26-CB7B5A
+               Attachments:                      File 194824; PPDL final wilhoite.pdf
+                                                    https://ocm.oisc.purdue.edu/p/f/i/6Qf/1uVV/1vmz/OGk/vozgJXQfzHUbJdlaJLkqzymTbP5Jkd
+                                                        CIkl0bXhUltLg-
+
+
+  05/14/2026 Case Closed; Documentary Only
+                This was a documentary pesticide exposure investigation only. No evidence was collected to assess the potential source of
+                the exposure or whether pesticides were used consistent with state or federal pesticide laws and regulations.
+               Original Event:                   Compliance Activity #2791
+               Primary:                          Kevin Lee Wilhoite
+               Submitted By:                     Aaron P. Kreider
+
+  05/15/2026 Notice of Case Closure Mailed to Complainant
+             Original Event:          Outgoing Mail #5316
+             To:                      Kevin Lee Wilhoite
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 195575; PS26-0135 - Kevin Lee Whoite - Case Closed Letter 5-15-2026.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6Qf/1uVV/1vy5/OSr/QVcaYEZvKw.DItJmt_NJ6ZMyzsENtM
+                                             OATrgIN0kKV5Q-
+
+
+
+Chain of Custody
+No electronic chain of custody (CoC) found. Refer to paper CoC in instances where samples were collected.
+
+
+Outstanding Holds (as of 10/29/2026)
+No holds found
+
+
+                    This record was generated on October 29, 2026, 12:32 PM EDT. Information displayed may contain errors or omissions.
+                                    Official records may only be obtained directly from the Office of Indiana State Chemist.
+

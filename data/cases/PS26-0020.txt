@@ -1,0 +1,186 @@
+                        This record was generated on October 29, 2026, 01:09 PM EDT. Information displayed may contain errors or omissions.
+                                        Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS26-0020
+    Agency         Office of Indiana State Chemist
+
+  Department       Pesticide
+
+   Originated      10/30/2025
+
+  Assigned To      William R. Reid
+
+     Status        Closed
+
+
+Involved Parties
+              Complainant                Paula Sullivan
+                                         Logansport, IN 46947
+
+              Respondent                 Unknown
+                   -                     Logansport Police Department
+                                         Logansport, IN 46947
+
+
+
+Overviews
+  01/05/2026 Investigation Summary
+             I talked with two detectives from the Logansport Police, and they stated that Paula Sullivan was arrested last night for possession
+             of Meth and was currently in jail (on 11/25/25). I also contacted the property management team, and she stated that the
+             complainant (Paula Sullivan) has been nothing but problems during the investigation. I stopped the investigation after updating my
+             supervisor.
+                Submitted By:                        William R. Reid
+                Role:                                Investigator
+
+  01/08/2026 Disposition Summary
+             No violations of the Indiana Pesticide Use & Application Laws were documented at this time. OISC stopped the investigation after
+             we believed the complaint was not pesticide related. Furthermore, the Logansport Police Department was involved with their own
+             investigation involving the complainant that was deemed a potential safety concern to our investigator and our laboratory
+             equipment due to hazardous material within the complainant's residence.
+                Submitted By:                        James M. Trimble
+                Role:                                Compliance Officer
+
+
+Chronology of Events
+  10/30/2025 Intake Referral Filed
+                 On October 30, 2025 Paula Sullivan contacted OISC to state that on October 15, 2025 an unauthorized pesticide application
+                 was made to the interior of her residence that she rents, while she was away. Mrs. Sullivan stated that she came home to a
+                 powder like substance spread throughout her home and that if she touches it, it causes a sensation in her skin and a racing
+                 heartbeat. She stated that there has been an ongoing flea problem around her property and within Logansport, IN Mrs.
+                 Sullivan stated she did make local law enforcement and the fire department aware of the issue. She requested OISC to assist
+                 in determining what was applied.
+                Original Event:                      Intake Referral (Pesticide) #3940
+                Complainant:                         Paula Sullivan
+                Respondent:                          Unknown
+                Submitted By:                        Garret A. Creason
+                Assigned To:                         William R. Reid
+
+  10/30/2025 Case Created
+             Original Event:                         Case PS26-0020
+             Submitted By:                           Garret A. Creason
+             Assigned To:                            William R. Reid
+
+  11/03/2025 Investigator Called Complainant
+                Scheduling
+                       I called and set up a time to meet with the complainant. Also, she discussed the case verbally with me over the phone.
+            Original Event:                   Investigation Activity (Pesticide) #9366
+            Subject:                          Paula Sullivan
+            Submitted By:                     William R. Reid
+
+11/06/2025 Residue Samples Collected
+           Original Event:         Residue Collection #345678 (26-4-0225 4)
+           Client:                 Paula Sullivan
+           Submitted By:           William R. Reid
+           Sample:                 26-4-0225 4 | Swab (Acetone); Ctrl; Wall; OFF-T
+           Sample:                 26-4-0227 7 | Swab (Acetone); Trip Blank
+           Sample:                 26-4-0229 6 | Swab (Acetone); Grab; Wall; Target, bedroom closet
+           Sample:                 26-4-0231 0 | Swab (Acetone); Grab; Wall; Target
+           Sample:                 26-4-0232 3 | Swab (Acetone); Grab; Cabinet; Target
+
+11/06/2025 Investigator Met with Complainant
+            Photographs
+                 Please find the pictures from the investigation at Logansport. The pictures are of a bag with the product in question, swabs
+                 taken during the investigation, and the area Paula (the complainant) is most concerned about.
+                       Attachments
+
+
+
+
+                               File 185106         File 185107          File 185108
+
+            Original Event:                   Investigation Activity (Pesticide) #9410
+            Subject:                          Paula Sullivan
+            Submitted By:                     William R. Reid
+
+11/06/2025 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #3505
+           Client:                   Paula Sullivan
+           Firm Representative:      Paula Sullivan
+           Submitted By:             William R. Reid
+           Attachments:              File 185563; NOI for Paula Sullivan.pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6Qf/1rN1/1sdA/MgX/YYyMDJi9DL5ujbYB6O0Ww5f41wsLY9
+                                            xxeN7lDHPbdmg-
+
+
+11/25/2025 Investigator Met with Subject
+            Communication
+                 I talked with two detectives from the Logansport Police, and they stated that Paula Sullivan was arrested last night for
+                 possession of Meth and was currently in Jail. The two detectives helped me run the plates of the white van's license plate
+                 number that Paula gave me as evidence, and in her written statement and email. The plates did not trace back to a licensed
+                 pest control applicator. I then called the property manager (Brenda), and she stated that her company had never treated for
+                 fleas, and the unit above her was vacant.
+            Original Event:                   Investigation Activity (Pesticide) #9432
+            Subject:                          Logansport Police Department
+            Submitted By:                     William R. Reid
+
+01/08/2026 Case Closed; No Violation
+              No violations of the Indiana Pesticide Use & Application Laws were documented at this time. OISC stopped the investigation
+              after we believed the complaint was not pesticide related. Furthermore, the Logansport Police Department was involved with
+              their own investigation involving the complainant that was deemed a potential safety concern to our investigator and our
+              laboratory equipment due to hazardous material within the complainant's residence.
+            Original Event:                   Compliance Activity #2679
+            Submitted By:                     James M. Trimble
+
+01/14/2026 Notice of Case Closure Mailed to Complainant
+           Original Event:          Outgoing Mail #4910
+           To:                      Paula Sullivan
+           Submitted By:            Joni D. Herman
+           Enclosed:                Notice of Case Closure
+           Attachments:             File 187043; PS26-0020 Paula Sullivan - Case Closed 1.14.26.docx
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1rN1/1sL9/MEP/rzXiH4ZN4tOqMhT_7zhl_Eqc_0ihdwID
+                                           EaT2B8EFgrw-
+  05/05/2026 Received Residue Lab Report Current
+             Investigatory Summary
+                 This sample was not tested due to the complainant being arrested.
+             First Page of Lab Report
+
+
+
+
+             Original Event:                    Residue Lab Report #359172 (345678-R3679)
+             Submitted By:                      SYSTEM
+             Lab Report:                        Lab Report 345678-R3679.pdf
+
+  07/28/2026 Lab Advised of Target Analytes
+             Original Event:           Residue Collections Follow Up #1169
+             Submitted By:             William R. Reid
+
+
+Chain of Custody
+  11/06/2025 Sample 26-4-0225 4
+             Original Event:                    Chain of Custody #20082 (26-4-0225 4)
+             11/06/2025 10:30:                  Sample Collected by William R. Reid (Intact)
+             11/06/2025 13:00:                  Sample Delivered to Vicki L. Vauters (Intact)
+             11/06/2025 13:00:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  11/06/2025 Sample 26-4-0227 7
+             Original Event:                    Chain of Custody #20083 (26-4-0227 7)
+             11/06/2025 10:30:                  Sample Collected by William R. Reid (Intact)
+             11/06/2025 13:00:                  Sample Delivered to Vicki L. Vauters (Intact)
+             11/06/2025 13:00:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  11/06/2025 Sample 26-4-0229 6
+             Original Event:                    Chain of Custody #20084 (26-4-0229 6)
+             11/06/2025 10:30:                  Sample Collected by William R. Reid (Intact)
+             11/06/2025 13:00:                  Sample Delivered to Vicki L. Vauters (Intact)
+             11/06/2025 13:00:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  11/06/2025 Sample 26-4-0231 0
+             Original Event:                    Chain of Custody #20085 (26-4-0231 0)
+             11/06/2025 14:00:                  Chain of Custody Forwent by William R. Reid
+
+  11/06/2025 Sample 26-4-0232 3
+             Original Event:                    Chain of Custody #20086 (26-4-0232 3)
+             11/06/2025 10:30:                  Sample Collected by William R. Reid (Intact)
+             11/06/2025 13:00:                  Sample Delivered to Vicki L. Vauters (Intact)
+             11/06/2025 13:00:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 10/29/2026)
+No holds found
+
+
+                   This record was generated on October 29, 2026, 01:09 PM EDT. Information displayed may contain errors or omissions.
+                                   Official records may only be obtained directly from the Office of Indiana State Chemist.
+

@@ -1,0 +1,501 @@
+                      This record was generated on October 29, 2026, 11:40 AM EDT. Information displayed may contain errors or omissions.
+                                      Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS25-0075
+    Agency          Office of Indiana State Chemist
+
+  Department        Pesticide
+
+   Originated       05/01/2025
+
+  Assigned To       Adam Brockman
+
+     Status         Closed
+
+
+Involved Parties
+              Complainant              Harold Gamble
+                                       Salem, IN 47167
+
+                Applicator             Marc L Samsil
+                                       Seymour, IN 47274
+
+                Supervisor             David L Brim
+                                       Seymour, IN 47274
+
+
+
+Overviews
+  03/27/2026 Investigation Summary
+             This case was reported on May 1, 2025. I went to the complainant's property on May 8, 2025 I received the PII for target field 2.
+             On July 23. 2025 I received the PII for target field 1. On May 7, 2025 I met with the complainant at his property located at 2517 N
+             Quaker Rd Salem, IN. I spoke with the complainant and took samples from his property and two target fields. My initial
+             observations were that there was very little or no pesticide injury at the time of my investigation. This was also confirmed from the
+             PPDL report stating, "I do not suspect that there is significant pesticide injury in this particular situation, though small amounts of
+             damage appear to be present. "Further review from the lab report did indicate that one of the products (Fierce MTZ EPA reg no.
+             59639-236) that was applied on target field two did drift onto the complainants property which does result in a label violation by
+             the applicator. The label for this product states, "The pesticide should only be applied when the potential for drift to adjacent
+             sensitive areas (eg, residential areas, bodies of water, known habitat for threatened or endangered species, non-target crops) is
+             minimal (eg, when wind is blowing away from the sensitive areas)." David Brim was the applicator in this case and he was
+             supervised by Marc Samsil.
+                 Submitted By:                     Adam Brockman
+                 Role:                             Investigator
+                 Drift:                            Confirmed
+
+  03/27/2026 Disposition Summary
+             Marc Samsil was cited for violation of section 65(20) of the Indiana Pesticide Use and Application Law for applying a pesticide in a
+             manner that allowed it to drift from the target site in a sufficient quantity to cause an adverse effect to a nontarget site. A civil
+             penalty in the amount of $500.00 was assessed for this violation pursuant to I.C. 15-16-5-66(C)(8). Consideration was given to the
+             fact a general use pesticide was involved and there was an adverse effect. However, the civil penalty was reduced to $400.00.
+             Consideration was also given to the fact Marc Samsil cooperated during the investigation.
+                 Submitted By:                     Paul Jay Kelley
+                 Role:                             Compliance Officer
+
+
+Chronology of Events
+  05/01/2025 Intake Referral Filed
+                 On May 1, 2025 Harold Gamble contacted OISC to state that he believes his property was drifted onto by neighboring
+                 agricultural pesticide application. Mr. Gamble stated that several of his trees and other broad leaf plants show damage to the
+                 leaves.
+                 Original Event:                   Intake Referral (Pesticide) #3679
+                 Complainant:                      Harold Gamble
+                 Respondent:                       Unknown
+                 Submitted By:                     Garret A. Creason
+                 Assigned To:                      Adam Brockman
+
+  05/01/2025 Case Created
+           Original Event:                   Case PS25-0075
+           Submitted By:                     Garret A. Creason
+           Assigned To:                      Adam Brockman
+
+05/02/2025 Investigator Called Complainant
+           Communication
+               I called Mr. Gamble and left him a voicemail in reference to this case.
+           Original Event:                   Investigation Activity (Pesticide) #8343
+           Subject:                          Harold Gamble
+           Submitted By:                     Adam Brockman
+
+05/05/2025 Investigator Sent Fax/Email to Applicator
+           Interaction
+               I sent David Brim a PII for this case.
+           Original Event:                   Investigation Activity (Pesticide) #9567
+           Subject:                          David L Brim
+           Submitted By:                     Adam Brockman
+
+05/05/2025 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #3594
+           Client:                   David L Brim
+           Firm Representative:      David Brim
+           Submitted By:             Adam Brockman
+           Attachments:              File 190628; NOI brim.pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nvK/1tnf/NAE/4D0cx64Z4HngXQvKeuiNwcNoNOmBQ
+                                            5FshDO8H5Dczwk-
+
+
+05/07/2025 Residue Samples Collected
+           Original Event:         Residue Collection #329162 (25-4-0085 1)
+           Client:                 Harold Gamble
+           Submitted By:           Adam Brockman
+           Sample:                 25-4-0085 1 | Soil; Grab; 2-4"; Target
+           Sample:                 25-4-0086 7 | Veg; Comp; Target
+           Sample:                 25-4-0087 9 | Soil; Grab; 2-4"; OFF-T, Grad1, 15yd N
+           Sample:                 25-4-0088 0 | Veg; Comp; OFF-T, Grad1, 15yd N
+           Sample:                 25-4-0089 8 | Veg; Comp; OFF-T, Grad2, 75yd N
+           Sample:                 25-4-0090 8 | Veg; Comp; OFF-T, Grad3, 150yd N
+           Sample:                 25-4-0091 2 | Veg; Ctrl; OFF-T
+           Sample:                 25-4-0092 0 | Soil; Grab; 2-4"; Target
+           Sample:                 25-4-0093 1 | Veg; Comp; Target
+           Attachments:            File 169959; ps25-0075 samples.pdf
+                                      https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nvK/1nD4/Idh/AMdYTcshalPTiFjsFJYEbJbrsVkY4eLb7.
+                                          XRknesE7s-
+
+
+05/07/2025 Investigator Met with Complainant
+           Photographs
+               Photos taken from complainants property.
+                        Attachments
+
+
+
+
+                                File 169960         File 169961          File 169962        File 169963          File 169964         File 169965
+
+
+
+
+                                File 169966         File 169967          File 169968        File 169969          File 169970         File 169971
+
+
+
+
+                                File 169972         File 169973          File 169974        File 169975          File 169976         File 169977
+
+
+
+
+                                File 169978
+
+             Original Event:                   Investigation Activity (Pesticide) #8355
+             Subject:                          Harold Gamble
+             Submitted By:                     Adam Brockman
+
+05/07/2025 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #2928
+           Client:                   Harold Gamble
+           Firm Representative:      Harold Gamble
+           Submitted By:             Adam Brockman
+           Attachments:              File 169979; ps25-0075 noi.pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nvK/1nDp/IdB/BNGhzwrjEKwYpgY17qm8jvqNHh1gIF
+                                            Yt6tghFpMjM5Q-
+
+
+05/07/2025 External Lab Sample Collected
+           Original Event:          External Lab Sample Collection #329184 (X25-E177ED)
+           Client:                  Harold Gamble
+           Submitted By:            Adam Brockman
+           Lab:                     Purdue Plant and Pest Diagnostic Laboratory
+           Sample:                  X25-E177ED | Various species of plants and trees collected.
+           Attachments:             File 169980; PS25-0075 PPDL.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nvK/1nDq/IdC/W741axTso.emR3oTR4m5QWLrxuTl5g
+                                           XJjghk93WDAVo-
+
+
+05/09/2025 Received External Lab Report
+              The two target fields in question had similar tank mixes, so in order to differentiate the two fields that samples were tested for
+              the one different product from target field two. This product was found on the complainant's property confirming drift.
+             Original Event:                   External Lab Report #329610 (X25-E177ED)
+             Submitted By:                     Adam Brockman
+             Sample:                           X25-E177ED
+             Attachments:                      File 190634; FinalReport_PPDL PS25-0075.pdf
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nvK/1nKi/NAK/HGzRQcMPVnbJb2TZpGwGcsIN4xsL
+                                                      O3ifbPLaKpN9yWE-
+
+
+07/23/2025 Investigator Sent Fax/Email to Applicator
+            Communication
+                 I sent David Brim a PII and NOI.
+            Original Event:                   Investigation Activity (Pesticide) #9568
+            Subject:                          David L Brim
+            Submitted By:                     Adam Brockman
+
+07/23/2025 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #3595
+           Client:                   Darren Eugene Trueblood
+           Firm Representative:      Darren Trueblood
+           Submitted By:             Adam Brockman
+           Attachments:              File 190630; noi trublood.pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nvK/1tnh/NAG/tqgqpfVkFJhqGfz1ORtB3yXxPR2IHe4ri
+                                            yUTw2LQtUY-
+
+
+07/24/2025 Compliance Activity
+             Mr. Gamble called indicating he was unhappy about how long it takes to get a report to him. He asked for another investigator
+             to investigate his complaint. He was advised OISC was working on the investigation and we are waiting on lab reports.
+            Original Event:                   Compliance Activity #2528
+            Primary:                          Harold Gamble
+            Submitted By:                     George Saxton
+
+08/12/2025 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #1046
+           Submitted By:             Adam Brockman
+           Target Analyte:           ROUNDUP POWERMAX 3 HERBICIDE
+           Target Analyte:           2,4-D, 2-ethylhexyl ester
+           Target Analyte:           FIERCE MTZ HERBICIDE
+           Target Analyte:           ROUNDUP POWERMAX 3 HERBICIDE
+           Target Analyte:           XSATE GLYPHOSATE 53.8%
+           Target Analyte:           Sharda 2,4-D Ester 660 EC
+           Target Analyte:           Zaltus SC, Zaltus SC CA
+           PPLS Labels:              001381-00250-20171213.pdf
+                                       https://www3.epa.gov/pesticides/chem_search/ppls/001381-00250-20171213.pdf
+
+                                              000524-00659-20241213.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/000524-00659-20241213.pdf
+
+                                              059639-00236-20250521.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/059639-00236-20250521.pdf
+
+                                              083529-00152-20220314.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/083529-00152-20220314.pdf
+
+                                              088343-00005-20240524.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/088343-00005-20240524.pdf
+
+                                              091234-00203-20240730.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/091234-00203-20240730.pdf
+
+            Attachments:                      File 179924; brim pii.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nvK/1q0d/KO0/gZIyjKaZwTHa9uuiKlmhVqP9oS0p4Wn
+                                                     C2h3wj2oqwas-
+
+                                              File 179923; Newby 4.28.25 application_000338 pii.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nvK/1q0d/KNZ/60IJQ..9LAoSDwlMKlnvQEACWBdV2B
+                                                     Q9TTCKgOUs2SU-
+
+            Photos:
+
+
+
+
+                                                    File 179925
+
+08/20/2025 Received Residue Lab Report Current
+            First Page of Lab Report
+
+
+
+
+            Original Event:                    Residue Lab Report #338952 (329162-R3111)
+            Submitted By:                      SYSTEM
+            Lab Report:                        Lab Report 329162-R3111.pdf
+
+09/10/2025 New Respondent Identified
+           Original Event:         Investigation Change #730
+           Respondent:             Darren Eugene Trueblood
+           Submitted By:           Adam Brockman
+
+09/10/2025 New Respondent Identified
+           Original Event:         Investigation Change #731
+           Respondent:             Marc L Samsil
+           Submitted By:           Adam Brockman
+
+03/26/2026 Wind Data Researched
+              This wind data from the stations and the applicator are from the south. The wind was blowing toward the complainants
+              property.
+            Bedford Airport
+                 Bedford, Indiana (30 miles WNW of site)
+                 Time Direction Speed (mph)
+                 20:55 S           10.35
+
+            Clark Regional Airport
+                 Sellersburg , Indiana (30 miles SE of site)
+                 Time Direction Speed (mph)
+                 20:55 SSW         11.50
+
+            French Lick
+                 French Lick, Indiana (38 miles E of site)
+                 Time Direction Speed (mph)
+                 20:55 S           8.05
+
+            Attachments
+                 File 190611; wind data .png
+                    https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nvK/1tYV/NAn/LyUR3pj6WtET8Km2VoD2btoK_dRGNtgMJZyB81_cN_Y-
+             Original Event:                   Wind Data #321
+             Submitted By:                     Adam Brockman
+             Date of Weather:                  03/28/2025
+
+03/26/2026 Online Investigation Activity
+             Records
+                 Diagram of samples collected.
+                       Attachments
+
+
+
+
+                                File 190619
+
+             Original Event:                   Investigation Activity (Pesticide) #9649
+             Submitted By:                     Adam Brockman
+
+03/26/2026 Online Investigation Activity
+             Fierce MTZ
+                 Due to the wind conditions at the time of this application, they were blowing toward the complainant property violating the
+                 label shown in the samples. "The pesticide should only be applied when the potential for drift to adjacent sensitive areas (eg,
+                 residential areas, bodies of water, known habitat for threatened or endangered species, non-target crops) is minimal (eg,
+                 when wind is blowing away from the sensitive areas)."
+             Original Event:                   Investigation Activity (Pesticide) #9650
+             Submitted By:                     Adam Brockman
+             PPLS Labels:                      059639-00236-20250521.pdf
+                                                  https://www3.epa.gov/pesticides/chem_search/ppls/059639-00236-20250521.pdf
+
+
+03/27/2026 Proposed Judgement; Civil Penalty Assessed
+             Civil Penalty
+                 Marc Samsil was cited for violation of section 65(20) of the Indiana Pesticide Use and Application Law for applying a pesticide
+                 in a manner that allowed it to drift from the target site in a sufficient quantity to cause an adverse effect to a nontarget site. A
+                 civil penalty in the amount of $500.00 was assessed for this violation pursuant to I.C. 15-16-5-66(C)(8). Consideration was
+                 given to the fact a general use pesticide was involved and there was an adverse effect. However, the civil penalty was
+                 reduced to $400.00. Consideration was also given to the fact Marc Samsil cooperated during the investigation.
+             Original Event:                   Judgement #2202
+             Primary:                          Marc L Samsil
+             Submitted By:                     Paul Jay Kelley
+             Legal Citation:                   IC 15-16-5-65(20)
+             Penalty Amount:                   400
+
+04/02/2026 Compliance Activity
+             On April 2, 2026, I spoke with Harold Gamble. Mr. Gamble was upset because he had not received closure to his compliant. I
+             informed Mr. Gamble to be patient with the compliance process. I told Mr. Gamble that a final judgement would be mailed out
+             at a minimum of 45 days. Mr. Gamble was still not happy but understood.
+             Original Event:                   Compliance Activity #2752
+             Primary:                          Harold Gamble
+             Submitted By:                     Paul Jay Kelley
+
+04/02/2026 Notice of Proposed Enforcement Mailed to Target
+              Disclosure notice was sent via regular mail to Marc L. Samsil at Premier Ag address. A copy was also sent via regular mail to
+              203 Monon Drive, Paoli IN 47454. David Brim at Premier Ag also received a copy of the letter via email at:
+              dbrim@premierag.com
+             Original Event:                   Outgoing Mail #5188
+             To:                               Marc L Samsil
+             Submitted By:                     Joni D. Herman
+             Enclosed:                         Notice of Proposed Enforcement
+             Attachments:                      File 190955; PS25-0075 Disclosure Notice to Marc L Samsil 4-2-26 - Mitigated CP.docx
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nvK/1u8w/NFV/H1BUNAUIqoe_yWXDjU3U8MoUESIS
+                                                      RdNtpz_uJoaDNIQ-
+
+                                               File 190956; PS25-0075 Email Copy Samsil Ltr. to PremierAg-David Brim 4-2-26.pdf
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nvK/1u8w/NFW/Ub22q.sBR6wmZXpli3EILliuad1d5J1
+                                                      widW5hJSB7qg-
+04/18/2026 Judgement; Civil Penalty Assessed
+             Civil Penalty
+                 Marc Samsil was cited for violation of section 65(20) of the Indiana Pesticide Use and Application Law for applying a pesticide
+                 in a manner that allowed it to drift from the target site in a sufficient quantity to cause an adverse effect to a nontarget site. A
+                 civil penalty in the amount of $500.00 was assessed for this violation pursuant to I.C. 15-16-5-66(C)(8). Consideration was
+                 given to the fact a general use pesticide was involved and there was an adverse effect. However, the civil penalty was
+                 reduced to $400.00. Consideration was also given to the fact Marc Samsil cooperated during the investigation.
+             Original Event:                   Judgement #2215
+             Primary:                          Marc L Samsil
+             Submitted By:                     Paul Jay Kelley
+             Legal Citation:                   IC 15-16-5-65(20)
+             Penalty Amount:                   400
+
+05/04/2026 Notice of Enforcement Mailed to Target
+              Final Determination Notice sent via certified mail to Marc. L Samsil at Premier Ag address in Seymour, Indiana. A copy was
+              also sent regular mail to the Paoli, Indiana address. David L. Brim / dbrim@premierag.com received a copy of the letter via
+              email.
+             Original Event:                   Outgoing Mail #5267
+             To:                               Marc L Samsil
+             Submitted By:                     Joni D. Herman
+             USPS:                             7017 2620 0000 1393 8339
+             Enclosed:                         Notice of Enforcement
+             Attachments:                      File 193838; PS25-0075 EMAIL Final Enf. to Marc L Samsil 5-4-26.pdf
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nvK/1v6x/Oqq/pnYojUWVby2Xm_8Y_HKFqcYzp5HM8
+                                                      hN9uFY2MJ9hoek-
+
+                                               File 193837; PS25-0075 Final Enf. to Marc L Samsil 5-4-26 - Mitigated CP.docx
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nvK/1v6x/Oqp/CcQ5G26keOBHXfR2jY9EIU.LDkh5wN
+                                                      C5H7C8vHhktN4-
+
+
+05/08/2026 Received Mail Confirmation for Target
+           Original Event:          Compliance Receipt #3295
+           Subject:                 Marc L Samsil
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7017 2620 0000 1393 8339
+           Received:                05/08/2026
+           Attachments:             File 194921; CM 7017 2620 0000 1393 8339 - Marc L. Samsil - PS25-0075 - Received 5-8-
+                                         2026.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nvK/1vmG/OHT/a2BsgE7D3eO4vOUSRd8sS_mn1VTN
+                                           ETYiY4wstczYWYU-
+
+                                               File 194922; CM 7017 2620 0000 1393 8339 - Marc L. Samsil - PS25-0075 - USPS Tracking
+                                                    Received 5-8-2026.pdf
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nvK/1vmG/OHU/kYLA3ORr4OKMlPjqGhPWobCU4ucl
+                                                      OgZOeWzyZQoHJMU-
+
+
+05/22/2026 Received Penalty Payment for Applicator
+           Original Event:         Compliance Receipt #3314
+           Subject:                Marc L Samsil
+           Submitted By:           Jacob A. Hatfield
+           Payment Expected:       $400.00
+           Payment Received:       $400.00
+           Attachments:            File 196004; PS25-0075 - Marc L. Samsil - CP Received 5-22-2026.pdf
+                                      https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nvK/1vIW/OZm/yh7kGK45OwhGZjVmY_Buaac7wTM1
+                                          xNwsV9sNzzUcnOw-
+
+
+06/03/2026 Notice of Case Closure Mailed to Complainant
+           Original Event:          Outgoing Mail #5378
+           To:                      Harold Gamble
+           Submitted By:            Jacob A. Hatfield
+           Enclosed:                Notice of Case Closure
+           Attachments:             File 196944; PS25-0075 - Harold Gamble - Case Closed Letter 6-3-2026.docx
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nvK/1vWg/Pew/D4KnkpnT5gE.pBaJtiK095rvyPmaxmV
+                                           YLVYRYn7aBl4-
+
+
+06/03/2026 Notice of Case Closure Mailed to Applicator
+              Original Event:                  Outgoing Mail #5379
+              To:                              Marc L Samsil
+              Submitted By:                    Jacob A. Hatfield
+              Enclosed:                        Notice of Case Closure
+              Attachments:                     File 196945; PS25-0075 - Marc L. Samsil - Case Closed Letter 6-3-2026.docx
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nvK/1vWh/Pex/7aqlii0nPI8SmPhM406jwnq1Y6g3GFE
+                                                      1k_zW55.vFH8-
+
+
+  06/03/2026 Notice of Case Closure Mailed to Supervisor
+                A case-closed notification was also sent via email to Mr. Brim.
+              Original Event:                  Outgoing Mail #5380
+              To:                              David L Brim
+              Submitted By:                    Jacob A. Hatfield
+              Enclosed:                        Notice of Case Closure
+              Attachments:                     File 196946; PS25-0075 - David L. Brim - Case Closed Letter 6-3-2026.docx
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nvK/1vWi/Pey/0n3Rz7p5vZirH7w4N_XV2Aid_FNS35g
+                                                      CONfiFWrvgF0-
+
+
+
+Chain of Custody
+  05/07/2025 Sample 25-4-0085 1
+             Original Event:                   Chain of Custody #17988 (25-4-0085 1)
+             05/07/2025 11:00:                 Sample Collected by Adam Brockman (Intact)
+             05/08/2025 10:00:                 Sample Delivered to Kylo (Intact)
+             05/14/2025 08:47:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/07/2025 Sample 25-4-0086 7
+             Original Event:                   Chain of Custody #17989 (25-4-0086 7)
+             05/07/2025 11:00:                 Sample Collected by Adam Brockman (Intact)
+             05/08/2025 10:00:                 Sample Delivered to Kylo (Intact)
+             05/14/2025 08:47:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/07/2025 Sample 25-4-0087 9
+             Original Event:                   Chain of Custody #17990 (25-4-0087 9)
+             05/07/2025 11:00:                 Sample Collected by Adam Brockman (Intact)
+             05/08/2025 10:00:                 Sample Delivered to Kylo (Intact)
+             05/14/2025 08:47:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/07/2025 Sample 25-4-0088 0
+             Original Event:                   Chain of Custody #17991 (25-4-0088 0)
+             05/07/2025 11:00:                 Sample Collected by Adam Brockman (Intact)
+             05/08/2025 10:00:                 Sample Delivered to Kylo (Intact)
+             05/14/2025 08:47:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/07/2025 Sample 25-4-0089 8
+             Original Event:                   Chain of Custody #17992 (25-4-0089 8)
+             05/07/2025 11:00:                 Sample Collected by Adam Brockman (Intact)
+             05/08/2025 10:00:                 Sample Delivered to Kylo (Intact)
+             05/14/2025 08:47:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/07/2025 Sample 25-4-0090 8
+             Original Event:                   Chain of Custody #17993 (25-4-0090 8)
+             05/07/2025 11:00:                 Sample Collected by Adam Brockman (Intact)
+             05/08/2025 10:00:                 Sample Delivered to Kylo (Intact)
+             05/14/2025 08:47:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/07/2025 Sample 25-4-0091 2
+             Original Event:                   Chain of Custody #17994 (25-4-0091 2)
+             05/07/2025 11:00:                 Sample Collected by Adam Brockman (Intact)
+             05/08/2025 10:00:                 Sample Delivered to Kylo (Intact)
+             05/14/2025 08:47:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/07/2025 Sample 25-4-0092 0
+             Original Event:                   Chain of Custody #17995 (25-4-0092 0)
+             05/07/2025 11:00:                 Sample Collected by Adam Brockman (Intact)
+             05/08/2025 10:00:                 Sample Delivered to Kylo (Intact)
+             05/14/2025 08:47:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/07/2025 Sample 25-4-0093 1
+             Original Event:                   Chain of Custody #17996 (25-4-0093 1)
+             05/07/2025 11:00:                 Sample Collected by Adam Brockman (Intact)
+             05/08/2025 10:00:                 Sample Delivered to Kylo (Intact)
+             05/14/2025 08:47:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 10/29/2026)
+No holds found
+
+
+                  This record was generated on October 29, 2026, 11:40 AM EDT. Information displayed may contain errors or omissions.
+                                  Official records may only be obtained directly from the Office of Indiana State Chemist.
+

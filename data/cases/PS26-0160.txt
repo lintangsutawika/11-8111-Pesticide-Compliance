@@ -1,0 +1,188 @@
+                      This record was generated on October 27, 2026, 12:10 PM EDT. Information displayed may contain errors or omissions.
+                                      Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS26-0160
+    Agency          Office of Indiana State Chemist
+
+  Department        Pesticide
+
+   Originated       05/15/2026
+
+  Assigned To       Parker A. Stouffer
+
+     Status         Closed
+
+
+Involved Parties
+              Complainant                Amy Heard
+                                         Alexandria, IN 46001
+
+                Applicator               Patrick Alan Shuter
+                                         Frankton, IN 46044
+
+
+
+Overviews
+  06/15/2026 Investigation Summary
+             Amy Heard alleged that a herbicide application to an adjacent agricultural field caused injury to trees and shrubs on her property.
+             On May 21, 2026, an investigation was conducted in response to the complaint. The homeowner was not present at the time of
+             the inspection, and a notice of inspection was left at the residence. During the site visit, a burning bush exhibiting leaf spotting
+             and a maple tree displaying dark leaf spots were observed. Samples were collected and submitted to the Purdue Plant and Pest
+             Diagnostic Laboratory (PPDL) for analysis. Meteorological data from the Midwest Regional Climate Center for May 4, 2026,
+             indicated sustained wind speeds ranging from 10 to 18 mph, with gusts between 16 and 33 mph. Wind direction during the
+             relevant period was generally from the south to southwest. Based on the available information, it was not possible to determine
+             whether the wind would have carried any pesticide application toward or away from the Complainant's property. PPDL reported
+             that the burning bush exhibited injury symptoms that appeared consistent with contact exposure to a PPO-inhibitor herbicide,
+             such as saflufenacil. The maple tree showed necrotic leaf spotting, and laboratory incubation confirmed the presence of
+             anthracnose, a disease known to cause leaf necrosis. The laboratory noted that some leaf spotting could potentially be associated
+             with minor PPO-inhibitor herbicide injury; however, a definitive determination could not be made. The laboratory findings were
+             provided to Ms. Heard, and the results were communicated through both telephone and email correspondence.
+                 Submitted By:                     Parker A. Stouffer
+                 Role:                             Investigator
+
+  09/28/2026 Disposition Summary
+             This was a documentary pesticide exposure investigation only. No evidence was collected to assess the potential source of the
+             exposure or whether pesticides were used consistent with state or federal pesticide laws and regulations.
+                 Submitted By:                     Aaron P. Kreider
+                 Role:                             Compliance Officer
+
+
+Chronology of Events
+  05/14/2026 Intake Referral Filed
+                 Amy Heard stated a herbicide application made to an adjacent farm field injured trees and shrubs on her property.
+                 Original Event:                   Intake Referral (Pesticide) #4081
+                 Complainant:                      Amy Heard
+                 Respondent:                       Unknown
+                 Submitted By:                     Joseph D. Becovitz
+                 Assigned To:                      Parker A. Stouffer
+
+  05/15/2026 Case Created
+             Original Event:                       Case PS26-0160
+             Submitted By:                         Joseph D. Becovitz
+             Assigned To:                          Parker A. Stouffer
+
+  05/21/2026 External Lab Sample Collected
+          Original Event:                  External Lab Sample Collection #360436 (X26-12C57F)
+          Client:                          Amy Heard
+          Submitted By:                    Parker A. Stouffer
+          Lab:                             Purdue Plant and Pest Diagnostic Laboratory
+          Sample:                          X26-12C57F | Misc vegetation taken for PPDL
+          Attachments:                     File 196173; PPDL PS26-0160.pdf
+                                              https://ocm.oisc.purdue.edu/p/f/i/6Qd/1vxZ/1vLu/P25/v6Y8YoUcjneYCpZHK8dAMfyJzDFyKfT
+                                                  DuOZ5DCxxV6U-
+
+          Photos:
+
+
+
+
+                                               File 196169         File 196170          File 196171         File 196172
+
+
+
+
+                                               File 196165         File 196166          File 196167         File 196168
+
+05/21/2026 Investigator Met at Location
+          Interaction
+              On May 21st, 2026, I conducted an investigation at the complainant's property in Alexandria, Indiana. The homeowner was
+              not home. A Notice of Investigation (NOI) was left in their mailbox. I located a burning bush on the South side of the residence
+              that showed some spotting. I located a maple tree that showed some dark spots on the leaves. Samples were collected and
+              will be forwarded to the Purdue Plant and Pest Diagnostic Lab (PPDL).
+          Photographs
+              Map of samples taken.
+                      Map of samples.png (File 205108)
+
+
+
+
+           Original Event:                  Investigation Activity (Pesticide) #9897
+           Submitted By:                    Parker A. Stouffer
+
+05/21/2026 Notice of Inspection Issued
+              NOI was left in the mailbox
+           Original Event:                  Notice of Inspection #3806
+           Client:                          Amy Heard
+           Firm Representative:             Amy Heard
+           Submitted By:                    Parker A. Stouffer
+           Attachments:                     File 196189; -0160_NOI.pdf
+                                               https://ocm.oisc.purdue.edu/p/f/i/6Qd/1vxZ/1vLE/P2l/HfI3iuTR13oYRbITC4Qh6StpWVrqoHkj
+                                                   mw2VRn99Nz0-
+
+
+05/21/2026 Investigator Sent Fax/Email to Applicator
+           Communication
+               Patrick Shuter of Shuter farms was identified as the applicator of the South target field. His information was added. I added a
+               map of samples taken for the Purdue Plant and Pest Diagnostic Lab.
+                         Attachments
+                             File 197893; Map of samples.png
+                                https://ocm.oisc.purdue.edu/p/f/i/6Qd/1vxZ/1wdp/PtP/ge.fGRY6SIP7TEuINYqYvVbHOz5N.dfBXkxBB4aqWHU-
+
+               Original Event:                 Investigation Activity (Pesticide) #10008
+               Subject:                        Patrick Alan Shuter
+               Submitted By:                   Parker A. Stouffer
+
+  05/25/2026 Received External Lab Report
+                PPDL reported the following: "Based on the Midwest Regional Climate Center (MRCC) meteorological data for 5-4-26, from
+                9am to 7pmthe lowest wind windspeed was 10mph and max of 18mph, with gusts of between 16mph and 33mph.
+                Winddirection was 200 to 220 degrees, which is between South-SW and SW. It is not clear to me if the wind direction would
+                be heading to or away from the complainant's property basedon this information. That being said, contact injury that appears
+                consistent with a PPO inhibitor herbicide (likesaflufenacil) appears to have occurred to the burning bush(?) shrubs in the
+                landscape. The maple tree on sitehas necrotic spotting. We incubated some of the foliage and have confirmed that some of
+                the foliage hasanthracnose, which is causing leaf necrosis. That being said, there could be some necrotic spotting that
+                couldbe associated with PPO injury as well, though it may be minor. It is not clear."
+               Original Event:                 External Lab Report #360517 (X26-12C57F)
+               Submitted By:                   Parker A. Stouffer
+               Sample:                         X26-12C57F
+               Attachments:                    File 196303; Report PPDL_0160.pdf
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qd/1vxZ/1vMN/P4b/mE416Fp6QoM8N3LLo.YifQyRtwlnt1L
+                                                      t6G61NHjN8L0-
+
+
+  05/26/2026 Investigator Sent Fax/Email to Complainant
+               Communication
+                   I forwarded the PPDL results to Ms. Heard and communicated with her via phone call and email.
+               Original Event:                 Investigation Activity (Pesticide) #9911
+               Subject:                        Amy Heard
+               Submitted By:                   Parker A. Stouffer
+
+  09/28/2026 Case Closed; Documentary Only
+                This was a documentary pesticide exposure investigation only. No evidence was collected to assess the potential source of
+                the exposure or whether pesticides were used consistent with state or federal pesticide laws and regulations.
+               Original Event:                 Compliance Activity #2939
+               Submitted By:                   Aaron P. Kreider
+
+  09/28/2026 Notice of Case Closure Mailed to Applicator
+                A case-closed notification was also sent via email to Mr. Shuter.
+               Original Event:                 Outgoing Mail #5709
+               To:                             Patrick Alan Shuter
+               Submitted By:                   Jacob A. Hatfield
+               Enclosed:                       Notice of Case Closure
+               Attachments:                    File 206260; PS26-0160 - Patrick A. Shuter - Case Closed Documentary Only Letter - 9-28-
+                                                    2026.docx
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qb/1vxZ/1yTR/REM/AEt0zM4UYmAoLLHLdZBIYkaQIKfzP
+                                                      1MNBDIaAwhy_IM-
+
+
+  09/28/2026 Notice of Case Closure Mailed to Complainant
+                A case-closed notification was also sent via email to Ms. Heard.
+               Original Event:                 Outgoing Mail #5710
+               To:                             Amy Heard
+               Submitted By:                   Jacob A. Hatfield
+               Enclosed:                       Notice of Case Closure
+               Attachments:                    File 206261; PS26-0160 - Amy Heard - Case Closed Documentary Only Letter - 9-28-2026.docx
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qb/1vxZ/1yU1/REN/ZVdbrJHXm4lwMU.MmdungaZrGQW
+                                                      htPhZ0LcbsSQcQv8-
+
+
+
+Chain of Custody
+No electronic chain of custody (CoC) found. Refer to paper CoC in instances where samples were collected.
+
+
+Outstanding Holds (as of 10/27/2026)
+No holds found
+This record was generated on October 27, 2026, 12:10 PM EDT. Information displayed may contain errors or omissions.
+                Official records may only be obtained directly from the Office of Indiana State Chemist.
+

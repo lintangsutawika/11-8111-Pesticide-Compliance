@@ -1,0 +1,427 @@
+                      This record was generated on October 29, 2026, 12:35 PM EDT. Information displayed may contain errors or omissions.
+                                      Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS25-0280
+    Agency          Office of Indiana State Chemist
+
+  Department        Pesticide
+
+   Originated       08/20/2025
+
+  Assigned To       Dylan L. Mack
+
+     Status         Closed
+
+
+Involved Parties
+              Complainant              Jeff Swanson
+                                       Warsaw, IN 46580
+
+                Business               SugAir LLC
+                                       Wakarusa, IN 46573
+
+                Applicator             Justin Scott Wenger
+                                       Wakarusa, IN 46573
+
+
+
+Overviews
+  10/15/2025 Investigation Summary
+             On August 20, 2025, Jeff Swanson contacted the Office of the Indiana State Chemist (OISC) to report that an aerial application
+             was being made to a corn field located behind his residence. Mr. Swanson believed that his property and vehicle had been
+             impacted by pesticide drift. An on-site investigation was conducted within hours of receiving the complaint, and samples were
+             collected from the complainant's property for analysis by the OISC Residue Laboratory. Review of weather data from the date and
+             time of the application indicated that wind direction was blowing toward the complainant's property during the aerial application.
+             Laboratory results confirmed the presence of the active ingredients used in the application at elevated levels across multiple areas
+             of the complainant's property, consistent with off-target drift. These findings represent a label violation for allowing the product to
+             drift onto a residential area.
+                 Submitted By:                     Dylan L. Mack
+                 Role:                             Investigator
+                 Drift:                            Confirmed
+
+  11/07/2025 Disposition Summary
+             Justin Scott Wenger was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow
+             label directions regarding "Avoid Spray Drift". A civil penalty in the amount of $500.00 as prescribed by I.C. 15-16-5-66(c)(6) was
+             assessed for this violation. Consideration was given to the fact there was an adverse effect for drifting onto complainant's vehicle.
+             However, the civil penalty was reduced to $400.00. Consideration was given to the fact Mr. Wenger cooperated during the
+             investigation.
+                 Submitted By:                     George Saxton
+                 Role:                             Compliance Officer
+
+
+Chronology of Events
+  08/20/2025 Intake Referral Filed
+                 On August 20, 2025 Jeff Swanson contacted OISC to state that on that morning he was in front of his house when he heard
+                 an aerial applicator in the field north of his house. Mr. Swanson stated that the wind was blowing from the target field towards
+                 his house. He stated that when he went to the other side of his house he noticed his truck was covered in a white substance
+                 he had never seen before.
+                 Original Event:                   Intake Referral (Pesticide) #3890
+                 Complainant:                      Jeff Swanson
+                 Respondent:                       Unknown
+                 Submitted By:                     Garret A. Creason
+                 Assigned To:                      Dylan L. Mack
+
+  08/20/2025 Investigator Called Complainant
+                 Communication
+                     Made contact with complainant and scheduled a time to meet at approximately 1300 hours on 8/20/25.
+           Original Event:                    Investigation Activity (Pesticide) #9129
+           Subject:                           Jeff Swanson
+           Submitted By:                      Dylan L. Mack
+
+08/20/2025 Residue Samples Collected
+           Original Event:         Residue Collection #338887 (25-4-0980 9)
+           Client:                 Jeff Swanson
+           Submitted By:           Dylan L. Mack
+           Sample:                 25-4-0980 9 | Veg; Comp; Target
+           Sample:                 25-4-0856 7 | Veg; Comp; OFF-T
+           Sample:                 25-4-0858 0 | Veg; Ctrl; OFF-T
+           Sample:                 25-4-0860 7 | Swab (Acetone); Trip Blank
+           Sample:                 25-4-0862 4 | Swab (Acetone); Ctrl; OFF-T
+           Sample:                 25-4-0864 8 | Swab (Acetone); Comp; Target
+           Sample:                 25-4-0866 9 | Swab (Acetone); Comp; OFF-T
+
+08/20/2025 Investigator Met with Complainant
+           Photographs
+               On 08/20/2025 I, Investigator Mack, inspected a property located at 384 E. High Circle Dr. Warsaw IN 46580 in reference to
+               an aerial application complaint. Upon arrival I spoke with complainant, Jeff Swanson, who stated he was in his front yard at
+               approximately 0900 hours when he observed a yellow plane traveling north towards his property very low. He stated he then
+               went to the back of his property where he discovered his truck covered in white residue. Mr. Swanson believed the plane was
+               applicating on the neighboring corn field just north of his property. Mr. Swanson took a video of the plane with his cell phone
+               that will be attached to this case. While inspecting Mr. Swanson's truck I observed what appeared to be dried white droplets
+               on his windows. Vegetation and a swab sample were collected from the suspected target field along with a swab of Mr.
+               Swanson's truck a vegetation near where it parked. A trip and controlled swab were collected along with a control vegetation
+               sample. The samples were collected for Purdue's residue Lab analysis.
+                     Attachments
+
+
+
+
+                                File 180696        File 180697          File 180698       File 180699         File 180700         File 180701
+
+
+
+
+                                File 180702        File 180703
+
+                             File 182386; Map.png
+                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1q93/1qb7/LrI/hgRcvpRcV4cT4ii8ACNKQhvctWdrwiqSUBxJPZLMPCA-
+
+           Original Event:                    Investigation Activity (Pesticide) #9132
+           Subject:                           Jeff Swanson
+           Submitted By:                      Dylan L. Mack
+
+08/20/2025 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #3310
+           Client:                   Jeff Swanson
+           Firm Representative:      Jeff Swanson
+           Submitted By:             Dylan L. Mack
+           Attachments:              File 180705; Complaintant NOI.pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6Qf/1q93/1qb8/L0B/jfECDPYW61REKHrxqMDcWs5rkx8Up
+                                            0GxlNmytPdBkME-
+
+
+08/20/2025 Case Created
+           Original Event:                    Case PS25-0280
+           Submitted By:                      Garret A. Creason
+           Assigned To:                       Dylan L. Mack
+
+08/20/2025 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #1050
+           Submitted By:             Dylan L. Mack
+           Target Analyte:           Miravis Neo
+          PPLS Labels:                            000100-01605-20230427.pdf
+                                                    https://www3.epa.gov/pesticides/chem_search/ppls/000100-01605-20230427.pdf
+
+
+08/26/2025 Investigator Received Fax/Email from Business
+          Investigation Inquiry
+              PPI information supplied by Justin Wenger, aerial applicator for Sug Air LLC.
+                    Attachments
+                        File 180886; 2.pdf
+                           https://ocm.oisc.purdue.edu/p/f/i/6Qf/1q93/1qxZ/L3w/ysks0lGz6mBfgkuk.chGJRoJz80PLe_Sn6uTBzvVs9M-
+
+                            File 180887; Bulletins Live 2 August.pdf
+                               https://ocm.oisc.purdue.edu/p/f/i/6Qf/1q93/1qxZ/L3x/TaV7.ngVQGXi5ra8MERnUMX1BYg6eoPl6AT_O0dQ79g-
+
+                            File 180884; OISC form.pdf
+                               https://ocm.oisc.purdue.edu/p/f/i/6Qf/1q93/1qxZ/L3u/YhOdC91g.EtrpbfowmHgZHgbEVLxFRVYcm.8TW7AunA-
+
+                            File 180885; UseReports_68add360a54ef.pdf
+                               https://ocm.oisc.purdue.edu/p/f/i/6Qf/1q93/1qxZ/L3v/nfuiNQqdH963JK6cpxNAA8606uPoVqaPeHYSwBEC92w-
+
+               Inquiry Overview
+                    Certified Applicator Justin Wenger
+                    Application Type     Commercial
+                    Target Field         Aerial
+
+               Tank Mix
+                    Product        EPA            Rate
+                    Miravis Neo 100-1605 13.7 fl. oz./ acre
+
+               Application Date
+                    Date           Start End
+                    08/20/2025 0910 0920
+
+               Air Conditions
+                    Time Direction Speed
+                    Start E            4mph
+                    End NE             7mph
+
+          Original Event:                         Investigation Activity (Pesticide) #9148
+          Subject:                                SugAir LLC
+          Submitted By:                           Dylan L. Mack
+          PPLS Labels:                            000100-01605-20230427.pdf
+                                                     https://www3.epa.gov/pesticides/chem_search/ppls/000100-01605-20230427.pdf
+
+
+08/26/2025 New Respondent Identified
+          Respondent Identified
+              Justin Wenger was the applicator working for Sug Air LLC at the time of the application.
+          Original Event:                         Investigation Change #750
+          Respondent:                             Justin Scott Wenger
+          Submitted By:                           Dylan L. Mack
+
+09/29/2025 Received Residue Lab Report Current
+          Investigatory Summary
+              Analytes applied aerially by Sug Air LLC were detected in significant concentrations on the complainant's property, displaying
+              a clear drift gradient from south to north. A trip blank swab, collected from the driveway of the residence, also tested positive
+              for the same analytes, indicating that the chemicals remained airborne at the time of sampling. Residues were identified on
+              multiple surfaces, including:
+
+              Vegetation on the front trees of the property
+
+              The truck parked behind the house and surrounding grass
+
+              A swab from a front window of the residence
+
+              These findings demonstrate off-target movement of the applied chemicals and deposition across multiple areas of the
+              property.
+            First Page of Lab Report
+
+
+
+
+            Original Event:                  Residue Lab Report #342554 (338887-R3137)
+            Submitted By:                    SYSTEM
+            Lab Report:                      Lab Report 338887-R3137.pdf
+
+10/15/2025 Wind Data Researched
+              Weather information was collected from Warsaw Municipal Airport for the morning of 08/20/2025 during Justin Wenger's
+              aerial application. Mr. Wenger in a pilot with Sug Air LLC.
+            Warsaw Municipal Airport
+                Warsaw, Indiana (7.1 miles N of site)
+                 Time Temp (°F) Direction Speed (mph)
+                 0855 67.60       N         0.00
+                 0915 67.60       NNW       3.45
+                 0935 67.50       N         0.00
+            Original Event:                  Wind Data #298
+            Submitted By:                    Dylan L. Mack
+            Date of Weather:                 08/20/2025
+
+10/15/2025 Online Investigation Activity
+            Miravis Neo
+                During the time of application, the wind was blowing from the north toward the complainant's property to the south. Upon
+                reviewing the laboratory results, elevated levels of the active ingredients from Miravis Neo were detected in samples collected
+                from the complainant's property. These findings are indicative of a drift event, resulting in off-target movement of the
+                pesticide onto a residential area.
+
+                Label Language:
+
+                (6.3) Spray Drift Management: DO NOT apply when conditions favor drift beyond the target area.
+
+                6.3.10 NON-TARGET AREAS
+                DO NOT apply this pesticide when the product may drift to non-target areas (i.e.
+                residential areas, bodies of water, known habitat for threatened or endangered
+                species, non-target crops).
+                       Attachments
+                           File 183583; label.pdf
+                              https://ocm.oisc.purdue.edu/p/f/i/6Qf/1q93/1rs5/LL1/YTcUPYKtPV0zQawhD.rBh0g6dEAgH5a5ICFfiZtY7dg-
+
+                              File 183594; Section 6.3.10.png
+                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1q93/1rs5/LLc/wOrr0eImceANte7inlBgTLJev_dvB.484L2Lzw6B83M-
+
+            Original Event:                   Investigation Activity (Pesticide) #9307
+            Subject:                          SugAir LLC
+            Submitted By:                     Dylan L. Mack
+            PPLS Labels:                      000100-01605-20230427.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/000100-01605-20230427.pdf
+
+
+11/07/2025 Proposed Judgement; Civil Penalty Assessed
+            Civil Penalty
+                 Justin Scott Wenger was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to
+                 follow label directions regarding "Avoid Spray Drift". A civil penalty in the amount of $500.00 as prescribed by I.C. 15-16-5-
+                 66(c)(6) was assessed for this violation. Consideration was given to the fact there was an adverse effect for drifting onto
+                 complainant's vehicle. However, the civil penalty was reduced to $400.00. Consideration was given to the fact Mr. Wenger
+                 cooperated during the investigation.
+            Original Event:                   Judgement #2078
+            Primary:                          Justin Scott Wenger
+            Business:                         SugAir LLC
+            Submitted By:                     George Saxton
+            Legal Citation:                   IC 15-16-5-65(2)
+            Penalty Amount:                   400
+
+02/04/2026 Notice of Proposed Enforcement Mailed to Target
+              Sent via email only. A copy of the proposed enforcement was also emailed to SugAir LLC / Jana.
+            Original Event:                   Outgoing Mail #4936
+            To:                               Justin Scott Wenger
+            Submitted By:                     Joni D. Herman
+            Enclosed:                         Notice of Proposed Enforcement
+            Attachments:                      File 187749; PS25-0280 Email Proposed Enf to Justin S Wenger 2-4-26.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1q93/1sYh/MQd/8ueKzihZyi7Vih2ASIJqKXz7J4Jj84TPp
+                                                     uDm46d0yJ0-
+
+                                              File 187750; PS25-0280 Email Proposed Enf to SugAir LLC 2-4-26.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1q93/1sYh/MQe/GpBFI5aT.q4SSI.RHjZp9RlaJr48Il4j2K
+                                                     LVyZ.fq.8-
+
+                                              File 187748; PS25-0280 Proposed CIT-CP Mitigated - Justin S. Wenger 2-4-26.docx
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1q93/1sYh/MQc/8NdwcStpfxzP2JwqagceeLMDrp9BSjt
+                                                     dXLK0mFe8vNc-
+
+
+02/19/2026 Judgement; Civil Penalty Assessed
+            Civil Penalty
+                 Justin Scott Wenger was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to
+                 follow label directions regarding "Avoid Spray Drift". A civil penalty in the amount of $500.00 as prescribed by I.C. 15-16-5-
+                 66(c)(6) was assessed for this violation. Consideration was given to the fact there was an adverse effect for drifting onto
+                 complainant's vehicle. However, the civil penalty was reduced to $400.00. Consideration was given to the fact Mr. Wenger
+                 cooperated during the investigation.
+            Original Event:                   Judgement #2174
+            Primary:                          Justin Scott Wenger
+            Business:                         SugAir LLC
+            Submitted By:                     James M. Trimble
+            Legal Citation:                   IC 15-16-5-65(2)
+            Penalty Amount:                   400
+
+02/25/2026 Notice of Enforcement Mailed to Target
+              Final enforcement sent via certified mail and email. A copy was also emailed to SugAir LLC (jana.sugair@gmail.com).
+            Original Event:                   Outgoing Mail #4982
+            To:                               Justin Scott Wenger
+            Submitted By:                     Joni D. Herman
+            USPS:                             7022 3330 0001 1980 3738
+            Enclosed:                         Notice of Enforcement
+            Attachments:
+                                            File 188982; PS25-0280 Email final Enf. for J. Wenger to SugAir LLC 2-25-26.pdf
+                                               https://ocm.oisc.purdue.edu/p/f/i/6Qf/1q93/1tqm/Na6/kmR19MLIYa.W5cmmH9.6QKNJ0xbEa
+                                                   MaLcTNLfJuTc8I-
+
+                                            File 188981; PS25-0280 Email Final Enf. to Justin S. Wenger 2-25-26.pdf
+                                               https://ocm.oisc.purdue.edu/p/f/i/6Qf/1q93/1tqm/Na5/zCCJrbZ4PRdareHoE9583SMqZ7c7gx
+                                                   pxOoNny1_ts9Y-
+
+                                            File 188980; PS25-0280 Final CIT-CP Mitigated - Justin S. Wenger 2-25-26.docx
+                                               https://ocm.oisc.purdue.edu/p/f/i/6Qf/1q93/1tqm/Na4/z3D6ufhBAe1ARl88kiNuBKFOByRM1h.
+                                                   QI4vX.CH29RQ-
+
+
+03/19/2026 Received Mail Confirmation for Target
+           Original Event:          Compliance Receipt #3257
+           Subject:                 Justin Scott Wenger
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7022 3330 0001 1980 3738
+           Received:                03/19/2026
+           Attachments:             File 190714; CM 7022 3330 0001 1980 3738 - Justin Wenger - PS25-0280 - Received 3-19-
+                                         2026.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1q93/1u05/NC2/mhZRj40K12z98ioZAm8bWVRIUupVeI
+                                           PPdEWF1m_FPO0-
+
+                                            File 190715; CM 7022 3330 0001 1980 3738 - Justin Wenger - PS25-0280 - USPS Tracking
+                                                 Received 3-19-2026.pdf
+                                               https://ocm.oisc.purdue.edu/p/f/i/6Qf/1q93/1u05/NC3/PFm4lWgv9VGXZr6XUobpF2zSs3dwu
+                                                   P9kdQ8xELI50Ks-
+
+
+03/26/2026 Received Penalty Payment for Applicator
+           Original Event:         Compliance Receipt #3256
+           Subject:                Justin Scott Wenger
+           Submitted By:           Jacob A. Hatfield
+           Payment Expected:       $400.00
+           Payment Received:       $400.00
+           Attachments:            File 190626; PS25-0280 - Justin S. Wenger - CP Reveived 3-26-2026.pdf
+                                      https://ocm.oisc.purdue.edu/p/f/i/6Qf/1q93/1tZ4/NAC/TtiXjI.n4og3HYNjnl1zf4kCoCyqPKqntm
+                                          vvs6bcbOA-
+
+
+03/30/2026 Notice of Case Closure Mailed to Complainant
+           Original Event:          Outgoing Mail #5158
+           To:                      Jeff Swanson
+           Submitted By:            Jacob A. Hatfield
+           Enclosed:                Notice of Case Closure
+           Attachments:             File 190754; PS25-0280 - Jeff Swanson - Case Closed Letter 3-30-2026.docx
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1q93/1u1f/NCG/y8XB8aITFWC1y8SEXJmTHivO8wm2xl
+                                           4hrofUHnUOi8Y-
+
+
+03/30/2026 Notice of Case Closure Mailed to Business
+              A case-closed notification was also sent via email to jana.sugair@gmail.com.
+            Original Event:                 Outgoing Mail #5159
+            To:                             SugAir LLC
+            Submitted By:                   Jacob A. Hatfield
+            Enclosed:                       Notice of Case Closure
+            Attachments:                    File 190755; PS25-0280 - SugAir LLC - Case Closed Letter 3-30-2026.docx
+                                               https://ocm.oisc.purdue.edu/p/f/i/6Qf/1q93/1u1g/NCH/U_5PN3pGJukEYnLx7BeSztrgyYEynm
+                                                   SWBvET5wNvz7I-
+
+
+03/30/2026 Notice of Case Closure Mailed to Applicator
+              A case-closed notification was also sent via email to j88wenger@gmail.com.
+            Original Event:                 Outgoing Mail #5160
+            To:                             Justin Scott Wenger
+            Submitted By:                   Jacob A. Hatfield
+            Enclosed:                       Notice of Case Closure
+            Attachments:                    File 190756; PS25-0280 - Justin S. Wenger - Case Closed Letter 3-30-2026.docx
+                                               https://ocm.oisc.purdue.edu/p/f/i/6Qf/1q93/1u1h/NCI/iUQ_L6HchOVGwl9.zAYuFbnXeKIyA8Q
+                                                   _SXEw_o4qzxo-
+Chain of Custody
+  08/20/2025 Sample 25-4-0856 7
+             Original Event:                    Chain of Custody #19299 (25-4-0856 7)
+             08/20/2025 10:00:                  Sample Collected by Dylan L. Mack (Intact)
+             08/20/2025 15:49:                  Sample Delivered to Kylo (Intact)
+             08/22/2025 12:49:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  08/20/2025 Sample 25-4-0858 0
+             Original Event:                    Chain of Custody #19300 (25-4-0858 0)
+             08/20/2025 10:00:                  Sample Collected by Dylan L. Mack (Intact)
+             08/20/2025 15:49:                  Sample Delivered to Kylo (Intact)
+             08/22/2025 12:49:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  08/20/2025 Sample 25-4-0860 7
+             Original Event:                    Chain of Custody #19301 (25-4-0860 7)
+             08/20/2025 10:00:                  Sample Collected by Dylan L. Mack (Intact)
+             08/20/2025 15:49:                  Sample Delivered to Kylo (Intact)
+             08/22/2025 12:49:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  08/20/2025 Sample 25-4-0862 4
+             Original Event:                    Chain of Custody #19302 (25-4-0862 4)
+             08/20/2025 10:00:                  Sample Collected by Dylan L. Mack (Intact)
+             08/20/2025 15:49:                  Sample Delivered to Kylo (Intact)
+             08/22/2025 12:49:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  08/20/2025 Sample 25-4-0864 8
+             Original Event:                    Chain of Custody #19303 (25-4-0864 8)
+             08/20/2025 10:00:                  Sample Collected by Dylan L. Mack (Intact)
+             08/20/2025 15:49:                  Sample Delivered to Kylo (Intact)
+             08/22/2025 12:49:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  08/20/2025 Sample 25-4-0866 9
+             Original Event:                    Chain of Custody #19304 (25-4-0866 9)
+             08/20/2025 10:00:                  Sample Collected by Dylan L. Mack (Intact)
+             08/20/2025 15:49:                  Sample Delivered to Kylo (Intact)
+             08/22/2025 12:49:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  08/20/2025 Sample 25-4-0980 9
+             Original Event:                    Chain of Custody #19305 (25-4-0980 9)
+             08/20/2025 10:00:                  Sample Collected by Dylan L. Mack (Intact)
+             08/20/2025 15:49:                  Sample Delivered to Kylo (Intact)
+             08/22/2025 12:49:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 10/29/2026)
+No holds found
+
+
+                   This record was generated on October 29, 2026, 12:35 PM EDT. Information displayed may contain errors or omissions.
+                                   Official records may only be obtained directly from the Office of Indiana State Chemist.
+

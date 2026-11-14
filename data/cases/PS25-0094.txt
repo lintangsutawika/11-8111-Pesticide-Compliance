@@ -1,0 +1,453 @@
+                      This record was generated on October 29, 2026, 01:09 PM EDT. Information displayed may contain errors or omissions.
+                                      Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS25-0094
+    Agency          Office of Indiana State Chemist
+
+  Department        Pesticide
+
+   Originated       05/12/2025
+
+  Assigned To       Elizabeth C. Carter
+
+     Status         Closed
+
+
+Involved Parties
+              Complainant                 Steven Hodges
+                                          Crawfordsville, IN 47933
+
+                Applicator                Corey Weston Terry
+                                          Crawfordsville, IN 47933
+
+
+
+Overviews
+  07/23/2025 Investigation Summary
+             On May 12, 2025, Steven Hodges contacted the OISC to report suspected drift from a neighboring agricultural pesticide
+             application. On May 15, I met with Mr. Hodges to conduct my on-site investigation. I took photos and collected a variety samples
+             for the PPDL and the OISC Residue Lab. The applicator was identified as Mr. Corey Terry. My observations along with PPDL
+             identified herbicide drift symptomology on the Hodges property. Further, the OISC Residue Lab found the active ingredients
+             applied by the farmer in the samples on the Hodges property. A label violation was identified.
+                 Submitted By:                      Elizabeth C. Carter
+                 Role:                              Investigator
+                 Drift:                             Confirmed
+
+  07/24/2025 Disposition Summary
+             Corey Weston Terry was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow
+             label directions allowing sprays to drift on to adjacent desirable plants. A civil penalty in the amount of $500.00 was assessed for
+             this violation pursuant to I.C. 15-16-5-66(c)(6). However, the civil penalty was reduced to $400.00. Consideration was given to the
+             fact Mr. Terry cooperated during the investigation.
+                 Submitted By:                      George Saxton
+                 Role:                              Compliance Officer
+
+
+Chronology of Events
+  05/12/2025 Intake Referral Filed
+                 On May 12, 2025 Steven Hodges contacted OISC to state that he believes that his property was drifted onto by a neighboring
+                 agricultural pesticide application. Mr. Hodges stated that much of the vegetation on his property is damaged.
+                 Original Event:                    Intake Referral (Pesticide) #3698
+                 Complainant:                       Steven Hodges
+                 Respondent:                        Timothy C Terry
+                 Submitted By:                      Garret A. Creason
+                 Assigned To:                       Elizabeth C. Carter
+
+  05/12/2025 Case Created
+             Original Event:                        Case PS25-0094
+             Submitted By:                          Garret A. Creason
+             Assigned To:                           Elizabeth C. Carter
+
+  05/13/2025 Investigator Called Complainant
+                 Communication
+                     On May 13, 2025, I contacted Mr. Steven Hodges and scheduled the onsite investigation for Thursday, May 15, 2025 at 8:45.
+                 Original Event:                    Investigation Activity (Pesticide) #8374
+                 Subject:                           Steven Hodges
+                 Submitted By:                      Elizabeth C. Carter
+
+  05/15/2025 Investigator Met with Complainant
+Interaction
+   On May 15, 2025, I met with Mr. Steven Hodges at his property to conduct my on-site investigation. I asked Mr. Hodges if he
+   saw any applications being made. He stated he saw the farmer (Terry) making an application May 7, in the morning, to the
+   field west/ behind his house. Mr. Hodges stated that he started noticing symptoms of exposure the next morning. He reported
+   white spotting and brown spotting through the property. I asked Mr. Hodges if he applied any pesticides (including herbicides)
+   to his property, and he reported no.
+
+   Upon inspecting the Hodge property, I made the following observations:
+
+   - I saw necrotic spotting on the leaves of multiple species of trees including maple, apple and walnut. Many of the deciduous
+   trees also had dramatic cupping and curling.
+   - I saw white spotting on some of the garden plants (peas) and in a few different spots through out the yard.
+   - There was some brown spotting on the strawberry plants in the front yard.
+   - There was an evergreen near the farm field that had brown tipping only on the side facing the field; the other side appeared
+   healthy.
+   - The farm field had many dying weeds. Some of the weeds were bleached white, others had necrotic spotting, and some
+   were twisting and curling
+    over. The symptoms in the yard seemed to mirror those in the field.
+   - There was a pattern of drift from the farm field through the Hodge property.
+
+   I then photographed the property and collected a variety of samples for the OISC Residue Lab and the Purdue Pest and
+   Diagnostic Lab (PPDL). All samples were submitted to the respective labs later that same day.
+         13 yellowing and brown spotting.JPG (File 170842)
+4 white spotting near maple - apple tree .JPG (File 170833)
+
+
+
+
+6 zoomed apple.JPG (File 170835)
+                     8 brown curled leaves.JPG (File 170837)
+
+
+
+
+                    Attachments
+
+
+
+
+                            File 170830        File 170839          File 170840      File 170841   File 170843   File 170844
+
+
+
+
+                            File 170845        File 170846          File 170847      File 170848   File 170849   File 170831
+
+
+
+
+                            File 170850        File 170851          File 170852      File 170853   File 170854   File 170855
+
+
+
+
+                            File 170832        File 170834          File 170836      File 170838
+
+          Original Event:                 Investigation Activity (Pesticide) #8401
+          Subject:                        Steven Hodges
+          Submitted By:                   Elizabeth C. Carter
+
+05/15/2025 Residue Samples Collected
+             Original Event:                 Residue Collection #330206 (25-4-0321 3)
+             Client:                         Steven Hodges
+             Submitted By:                   Elizabeth C. Carter
+             Sample:                         25-4-0321 3 | Soil; Comp; 2-4"; Target
+             Sample:                         25-4-0322 1 | Veg; Comp; Target
+             Sample:                         25-4-0323 2 | Veg; Comp; OFF-T, Grad1, 20ft E
+             Sample:                         25-4-0324 5 | Veg; Comp; OFF-T, Grad2, 55ft E
+             Sample:                         25-4-0325 0 | Veg; Ctrl; OFF-T, 145ft E
+
+05/15/2025 External Lab Sample Collected
+           Original Event:          External Lab Sample Collection #331444 (X25-95518B)
+           Client:                  Steven Hodges
+           Submitted By:            Elizabeth C. Carter
+           Lab:                     Purdue Plant and Pest Diagnostic Laboratory
+           Sample:                  X25-95518B | I collected a variety of vegetation for submission to the Purdue Pest and
+                                         Diagnostic Lab.
+           Attachments:             File 172180; PPDL submission hodges.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nPd/1odS/IN6/nSGJ6bRNoC8w5GFtg4iIVnjNftMtWBm
+                                           d8rPQDu6z7Gs-
+
+
+05/15/2025 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #965
+           Submitted By:             Elizabeth C. Carter
+           Target Analyte:           Dimetric
+           Target Analyte:           Valor XLT
+           Target Analyte:           2,4-D
+           Target Analyte:           Roundup
+
+05/16/2025 Received External Lab Report
+              The PPDL report stated the following in part, "The apple had spotting consistent with a contact burn herbicide. The walnut
+              and maple had cupping and leaf distortion consistent with a synthetic auxin herbicide. Yellowing on the walnut may be related
+              to glyphosate. No disease was found."
+
+                 The following observations were made in regard to the photos submitted, "Contact burn noted on silver maple, apple,
+                 mulberry, walnut, weeds and others. Extensive leaf curl on walnut near the farm field."
+             Original Event:                 External Lab Report #331445 (X25-95518B)
+             Submitted By:                   Elizabeth C. Carter
+             Sample:                         X25-95518B
+             Attachments:                    File 172181; FinalReport PPDL hodges.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nPd/1odT/IN7/hBxpU3qyoLGXO2lwM0o_3vGLeJt0i56
+                                                    W7IIp1rUn1u4-
+
+
+05/20/2025 Investigator Sent Fax/Email to Applicator
+             Communication
+                 On May 20, 2025, I emailed Corey Terry the Pesticide Investigation Inquiry and a Notice of Inspection regarding the
+                 application west of the Hodge residence.
+             Original Event:                 Investigation Activity (Pesticide) #8435
+             Subject:                        Corey Weston Terry
+             Submitted By:                   Elizabeth C. Carter
+
+05/20/2025 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #2987
+           Client:                   Corey Weston Terry
+           Firm Representative:      Corey Terry
+           Submitted By:             Elizabeth C. Carter
+           Attachments:              File 171314; NOI Terry.pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nPd/1o0s/Iz8/YaeWBMGYb_KtZghJNxrqzTkOBPN2kD
+                                            OPywd35C5YuSA-
+
+
+05/21/2025 Investigator Received Fax/Email from Applicator
+             Investigation Inquiry
+                 According to the Pesticide Investigation Inquiry submitted by Terry, he applied 2,4-D LV6 (EPA Reg: 1381-250, AI: 2,4-D)
+                 Dimetric Ext (EPA reg: 1381-259, AI: Metribuzin), Power Max 3 (EPA Reg: 524-659, AI: glyphosate), and Valor XLT (EPA
+                 Reg:59639-117, AI: Chlorimuron and Flumioxazin) on May 7, 2025 between 9:19 and 10:22 AM. Mr. Terry also submitted two
+                 weather records: an auto generated record (John Deere Ops) from the tractor listed the wind as 5 mph out of the southwest
+                 and one from weather underground (from West Lafayette) which listed the wind was out of the west/southwest at 0-3 miles
+                 per hour. Finally, Mr. Terry also submitted information regarding DriftWatch.
+                       Attachments
+
+
+
+
+                                 File 172713              File 172727
+
+                              File 172714; Terry PII returned.pdf
+                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nPd/1oop/IVI/X1r1MU88jWljMGNpFPMTypw.nON5kIR5QdSPJ6_NXdo-
+
+                              File 172715; terry provided- Denhart Overview Application.pdf
+                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nPd/1oop/IVJ/gr7hypwBe42x9scQjuk9POlzfw_06VN3wVCxI4cvO08-
+
+                  Inquiry Overview
+                       Certified Applicator Corey Terry
+                       Application Type    Farmer
+
+                  Tank Mix
+                       Product          EPA
+                       2,4-D LV 6       1381-250
+                       Dimetric Ext 1381-259
+                       Powermax 3 524-659
+                       Valor XLT        59639-117
+
+                  Application Date
+                       Date         Start End
+                       05/07/2025 9:19 10:22
+            Original Event:                        Investigation Activity (Pesticide) #8529
+            Subject:                               Corey Weston Terry
+            Submitted By:                          Elizabeth C. Carter
+            PPLS Labels:                           001381-00250-20171213.pdf
+                                                      https://www3.epa.gov/pesticides/chem_search/ppls/001381-00250-20171213.pdf
+
+                                                   001381-00259-20170613.pdf
+                                                     https://www3.epa.gov/pesticides/chem_search/ppls/001381-00259-20170613.pdf
+
+                                                   000524-00659-20241213.pdf
+                                                     https://www3.epa.gov/pesticides/chem_search/ppls/000524-00659-20241213.pdf
+
+                                                   059639-00117-20190307.pdf
+                                                     https://www3.epa.gov/pesticides/chem_search/ppls/059639-00117-20190307.pdf
+
+
+06/06/2025 Wind Data Researched
+              The ASOS weather reporting station at the Crawfordsville Airport listed the wind was blowing approximately 3 to 5 miles per
+              hour out of the west/ southwest during the reported application time on May 7. This means the wind would have been lightly
+              blowing toward the complaiant's property.
+            CFJ
+                 Crawfordsville, Indiana (13 miles SSW of site)
+                 Time Direction Speed (mph)
+                  9:55 WSW          5
+
+            Attachments
+
+
+
+
+                     File 173041
+
+            Original Event:                        Wind Data #274
+            Submitted By:                          Elizabeth C. Carter
+            Date of Weather:                       05/07/2025
+07/03/2025 Received Residue Lab Report Current
+           Investigatory Summary
+               The OISC Residue Lab analyzed 5 samples for the active ingredient in Dimetric Ext (Metribuzin) and the active ingredient in
+               Valor XLT (Chlorimuron and Flumioxazin). Two of the samples were from the target application site. The other three were from
+               the complainant's property. Two were gradient samples and the last one was a comparative control. The three active
+               ingredients were all found on the complainant's property. However, the levels on the complainant's property, when compared
+               to the target vegetation, were close to 1% threshold.
+           First Page of Lab Report
+
+
+
+
+           Original Event:                   Residue Lab Report #334449 (330206-R3078)
+           Submitted By:                     SYSTEM
+           Lab Report:                       Lab Report 330206-R3078.pdf
+
+07/23/2025 Investigation Activity
+           Screenshots
+               This is the sampling scheme I followed.
+                     Attachments
+
+
+
+
+                              File 178111
+
+           Original Event:                   Investigation Activity (Pesticide) #8929
+           Submitted By:                     Elizabeth C. Carter
+
+07/23/2025 Investigation Activity
+           Dimetric Liquid
+               Page 3 of the Dimitric Liquid label states, "Do not allow sprays to drift on to adjacent desirable plants."
+                     Attachments
+                         File 178114; Dimetric Liquid Label.pdf
+                            https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nPd/1pAQ/KkO/LpRzFY9zY0ErpsYgq0v19UjTpLMke2ptuKKNo_ckEdI-
+
+           Original Event:                   Investigation Activity (Pesticide) #8930
+           Submitted By:                     Elizabeth C. Carter
+           PPLS Labels:                      001381-00259-20170613.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/001381-00259-20170613.pdf
+07/24/2025 Proposed Judgement; Civil Penalty Assessed
+            Civil Penalty
+                 Corey Weston Terry was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to
+                 follow label directions allowing sprays to drift on to adjacent desirable plants. A civil penalty in the amount of $500.00 was
+                 assessed for this violation pursuant to I.C. 15-16-5-66(c)(6). However, the civil penalty was reduced to $400.00. Consideration
+                 was given to the fact Mr. Terry cooperated during the investigation.
+            Original Event:                   Judgement #1988
+            Primary:                          Corey Weston Terry
+            Submitted By:                     George Saxton
+            Legal Citation:                   IC 15-16-5-65(20)
+            Penalty Amount:                   400
+
+11/20/2025 Notice of Proposed Enforcement Mailed to Target
+              A copy of the proposed determination letter was also sent via email to: tfcountryboy@yahoo.com
+            Original Event:                   Outgoing Mail #4805
+            To:                               Corey Weston Terry
+            Submitted By:                     Joni D. Herman
+            USPS:                             7022 3330 0001 1980 4414
+            Enclosed:                         Notice of Proposed Enforcement
+            Attachments:                      File 185857; OISC Case # PS25-0094 Proposed Enf to Corey Weston Terry.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nPd/1skF/MlH/Bth_1ZOVBp6ScQszR168SgEqov0R95
+                                                     MsBwbvYLMzSVg-
+
+                                              File 185856; PS25-0094 Proposed CIT-CP Mitigated - Corey Weston Terry 11-20-2025.docx
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nPd/1skF/MlG/7_Xg5K1r.YoUaE2IVS58ejTe6kcBPTm_I
+                                                     5U7bJ1iiS0-
+
+
+11/28/2025 Received Mail Confirmation for Target
+           Original Event:          Compliance Receipt #3105
+           Subject:                 Corey Weston Terry
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7022 3330 0001 1980 4414
+           Received:                11/28/2025
+           Attachments:             File 186228; CM 7022 3330 0001 1980 4414 - Corey W. Terry - PS25-0094 - Received 11-28-
+                                         2025.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nPd/1srE/MrG/jReggIIkcYynd38zcUe0oMZPAwyHCibn
+                                           .7WtyfDaet4-
+
+
+12/08/2025 Judgement; Civil Penalty Assessed
+            Civil Penalty
+                 Corey Weston Terry was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to
+                 follow label directions allowing sprays to drift on to adjacent desirable plants. A civil penalty in the amount of $500.00 was
+                 assessed for this violation pursuant to I.C. 15-16-5-66(c)(6). However, the civil penalty was reduced to $400.00. Consideration
+                 was given to the fact Mr. Terry cooperated during the investigation.
+            Original Event:                   Judgement #2099
+            Primary:                          Corey Weston Terry
+            Submitted By:                     James M. Trimble
+            Legal Citation:                   IC 15-16-5-65(20)
+            Penalty Amount:                   400
+
+01/09/2026 Notice of Enforcement Mailed to Target
+              A copy of the final determination letter was also sent via email to tfcountryboy@yahoo.com
+            Original Event:                   Outgoing Mail #4895
+            To:                               Corey Weston Terry
+            Submitted By:                     Joni D. Herman
+            USPS:                             7020 3160 0000 9946 8878
+            Enclosed:                         Notice of Enforcement
+            Attachments:                      File 187000; PS25-0094 Email Final Enf. - Corey W. Terry 1.12.26.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nPd/1sKk/ME8/YmDLEO2hsyswWFVBIwf1i.E6_5a9Cjh
+                                                     5xBDJNwC6KW4-
+
+                                              File 186999; PS25-0094 Final CIT-CP Mitigated - Corey Weston Terry 1-9-2026.docx
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nPd/1sKk/ME7/SHTb3_Xnbko8YKzoNPC7zUFSpMcA
+                                                     8uRkP9Z16hYyTZM-
+
+
+01/16/2026 Received Mail Confirmation for Target
+              Original Event:                Compliance Receipt #3191
+              Subject:                       Corey Weston Terry
+              Submitted By:                  Jacob A. Hatfield
+              USPS:                          7020 3160 0000 9946 8878
+              Received:                      01/16/2026
+              Attachments:                   File 189603; CM 7020 3160 0000 9946 8878 - Corey Terry - PS25-0094 - Received 1-16-
+                                                  2026.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nPd/1tGs/Nk7/DMxsTbeSMQFoJ6q7DeAFZZXrwK1K3
+                                                    xyVAApsMCszJ.A-
+
+
+  01/26/2026 Received Penalty Payment for Target
+             Original Event:         Compliance Receipt #3163
+             Subject:                Corey Weston Terry
+             Submitted By:           Jacob A. Hatfield
+             Payment Expected:       $400.00
+             Payment Received:       $400.00
+             Attachments:            File 189442; PS25-0094 Corey W. Terry - CP Recd 1-26-26.pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nPd/1tDg/Nhw/Ovy7C52CQHGhuSyYfUghS.qoLtpuZo
+                                            dZ9PkZTpjPkbg-
+
+
+  03/12/2026 Notice of Case Closure Mailed to Complainant
+             Original Event:          Outgoing Mail #5017
+             To:                      Steven Hodges
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 189858; PS25-0094 - Steven Hodges - Case Closed Letter 3-12-2026.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nPd/1tK5/Noe/uR.2vY1wLoHzqjTdcgvr0cyAuOLnfbaF
+                                             4LoVSOgB3iQ-
+
+
+  03/12/2026 Notice of Case Closure Mailed to Applicator
+                A case-closed notification was also sent via email to tfcountryboy@yahoo.com.
+              Original Event:                Outgoing Mail #5018
+              To:                            Corey Weston Terry
+              Submitted By:                  Jacob A. Hatfield
+              Enclosed:                      Notice of Case Closure
+              Attachments:                   File 189859; PS25-0094 - Corey W. Terry - Case Closed Letter 3-12-2026.docx
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nPd/1tK6/Nof/vjaKx7LyIR4twwweJHGiAWMAIHVJLek
+                                                    XEV5C4Irnfcs-
+
+
+
+Chain of Custody
+  05/15/2025 Sample 25-4-0321 3
+             Original Event:                 Chain of Custody #18202 (25-4-0321 3)
+             05/15/2025 10:00:               Sample Collected by Elizabeth C. Carter (Intact)
+             05/15/2025 15:07:               Sample Delivered to Kylo (Intact)
+             05/16/2025 08:58:               Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/15/2025 Sample 25-4-0322 1
+             Original Event:                 Chain of Custody #18203 (25-4-0322 1)
+             05/15/2025 10:00:               Sample Collected by Elizabeth C. Carter (Intact)
+             05/15/2025 15:07:               Sample Delivered to Kylo (Intact)
+             05/16/2025 08:58:               Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/15/2025 Sample 25-4-0323 2
+             Original Event:                 Chain of Custody #18204 (25-4-0323 2)
+             05/15/2025 10:00:               Sample Collected by Elizabeth C. Carter (Intact)
+             05/15/2025 15:07:               Sample Delivered to Kylo (Intact)
+             05/16/2025 08:58:               Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/15/2025 Sample 25-4-0324 5
+             Original Event:                 Chain of Custody #18205 (25-4-0324 5)
+             05/15/2025 10:00:               Sample Collected by Elizabeth C. Carter (Intact)
+             05/15/2025 15:07:               Sample Delivered to Kylo (Intact)
+             05/16/2025 08:58:               Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/15/2025 Sample 25-4-0325 0
+             Original Event:                   Chain of Custody #18206 (25-4-0325 0)
+             05/15/2025 10:00:                 Sample Collected by Elizabeth C. Carter (Intact)
+             05/15/2025 15:07:                 Sample Delivered to Kylo (Intact)
+             05/16/2025 08:58:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 10/29/2026)
+No holds found
+
+
+                  This record was generated on October 29, 2026, 01:09 PM EDT. Information displayed may contain errors or omissions.
+                                  Official records may only be obtained directly from the Office of Indiana State Chemist.
+

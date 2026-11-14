@@ -1,0 +1,157 @@
+                    This record was generated on October 27, 2026, 12:10 PM EDT. Information displayed may contain errors or omissions.
+                                    Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS26-0158
+    Agency        Office of Indiana State Chemist
+
+  Department      Pesticide
+
+   Originated     05/15/2026
+
+  Assigned To     Parker A. Stouffer
+
+    Status        Closed
+
+
+Involved Parties
+             Complainant               Tyler Marsh
+                                       Alexandria, IN 46001
+
+
+
+Overviews
+  06/12/2026 Investigation Summary
+             Mr. Marsh requested the Office of Indiana State Chemist investigate possible injuries to his vegetation. On-site I located a
+             burning bush in yard South of the residence that showed apparent injury from a possible PPO Inhibitor Herbicide according to
+             the Purdue Plant and Pest Diagnostic Lab. I took samples from a maple tree North of the property that was further away and
+             had more barrier from the target field. That maple tree had some necrotic spotting that could be associated with a PPO injury
+             as well.
+                Submitted By:                     Parker A. Stouffer
+                Role:                             Investigator
+
+  09/21/2026 Disposition Summary
+             This was a documentary pesticide exposure investigation only. No evidence was collected to assess the potential source of the
+             exposure or whether pesticides were used consistent with state or federal pesticide laws and regulations.
+                Submitted By:                     Aaron P. Kreider
+                Role:                             Compliance Officer
+
+
+Chronology of Events
+  05/14/2026 Intake Referral Filed
+                 Tyler Marsh stated a herbicide application made to an adjacent farm field injured vegetation on his property.
+                Original Event:                   Intake Referral (Pesticide) #4079
+                Complainant:                      Tyler Marsh
+                Respondent:                       Unknown
+                Submitted By:                     Joseph D. Becovitz
+                Assigned To:                      Parker A. Stouffer
+
+  05/15/2026 Case Created
+             Original Event:                      Case PS26-0158
+             Submitted By:                        Joseph D. Becovitz
+             Assigned To:                         Parker A. Stouffer
+
+  05/21/2026 External Lab Sample Collected
+             Original Event:          External Lab Sample Collection #360434 (X26-513D2F)
+             Client:                  Tyler Marsh
+             Submitted By:            Parker A. Stouffer
+             Lab:                     Purdue Plant and Pest Diagnostic Laboratory
+             Sample:                  X26-513D2F | Misc samples of vegetation taken for PPDL
+             Attachments:             File 196152; PPDL PS26-0158.pdf
+                                         https://ocm.oisc.purdue.edu/p/f/i/6Qd/1vvO/1vLs/P1K/HR288k2fB738qHWlHeuKieTGDbeb
+                                             qE.AMSj2fXeMWNw-
+
+                Photos:
+                                             File 196148          File 196149         File 196150          File 196151
+
+
+
+
+                                             File 196143          File 196144         File 196145          File 196146
+
+
+
+
+                                             File 196147
+
+05/21/2026 Investigator Met with Complainant
+          Interaction
+             On May 21st, 2026, I met with Mr. Marsh at his residence to discuss a potential drift investigation. I noticed he had several
+             trees and a burning bush that showed signs of stress. The south side of the burning bush showed more signs of stress
+             than the north facing side of the bush. Samples were taken for the Purdue Plant and Pest Diagnostic Lab (PPDL) lab.
+                     -0158_Map.jpg (File 197811)
+
+
+
+
+          Original Event:            Investigation Activity (Pesticide) #9894
+          Subject:                   Tyler Marsh
+          Submitted By:              Parker A. Stouffer
+
+05/21/2026 Notice of Inspection Issued
+              NOI was served in person
+          Original Event:            Notice of Inspection #3804
+          Client:                    Tyler Marsh
+          Firm Representative:       Tyler Marsh
+          Submitted By:              Parker A. Stouffer
+          Attachments:
+                                                 File 196184; -0158_NOI.pdf
+                                                    https://ocm.oisc.purdue.edu/p/f/i/6Qd/1vvO/1vLz/P2g/kv8B.LRZFu70ZKmOB7__5NmoI0zbj
+                                                        TUo4SbfbodaLTE-
+
+
+  05/25/2026 Received External Lab Report
+                Based on the Midwest Regional Climate Center (MRCC) meteorological data for 5-4-26, from 9am to 7pm the lowest wind
+                windspeed was 10 mph and max of 18 mph, with gusts of between 16 mph and 33 mph. Wind direction was 200 to 220
+                degrees, which is between South-SW and SW. It is not clear to me if the wind direction would be heading to or away from
+                the complainant's property basedon this information. That being said, contact injury that appears consistent with a PPO
+                inhibitor herbicide (like saflufenacil) appears to have occurred to the burning bush(?) shrubs in the landscape. Plants also
+                have deadstem tips where the majority lack foliage and some have completely dead leaves still attached. I do not suspect
+                that the herbicide injury is the sole cause for the stem dieback. The maple tree on site has necrotic spotting. We incubated
+                some of the foliage and have confirmed that some of the foliage has anthracnose, which is causing leaf necrosis. That
+                being said, there could be some necrotic spotting that could be associated with PPO injury as well, though it may be minor.
+                It is not clear.
+               Original Event:                   External Lab Report #360504 (X26-513D2F)
+               Submitted By:                     Parker A. Stouffer
+               Sample:                           X26-513D2F
+               Attachments:                      File 205725; FinalReport_PPDL_0158.pdf
+                                                    https://ocm.oisc.purdue.edu/p/f/i/6Qd/1vvO/1vMA/Rw9/Uiwxbc9q4c6r6OY2GLo8VhREmH
+                                                        LAzGTe58c9jW3qtjQ-
+
+
+  05/26/2026 Investigator Sent Fax/Email to Complainant
+               Communication
+                   I provided Mr. Marsh with the determinations made by the PPDL based on the samples I took from his property.
+               Original Event:                   Investigation Activity (Pesticide) #9909
+               Subject:                          Tyler Marsh
+               Submitted By:                     Parker A. Stouffer
+
+  09/21/2026 Case Closed; Documentary Only
+                This was a documentary pesticide exposure investigation only. No evidence was collected to assess the potential source
+                of the exposure or whether pesticides were used consistent with state or federal pesticide laws and regulations.
+               Original Event:                   Compliance Activity #2936
+               Submitted By:                     Aaron P. Kreider
+
+  09/22/2026 Notice of Case Closure Mailed to Complainant
+             Original Event:         Outgoing Mail #5693
+             To:                     Tyler Marsh
+             Submitted By:           Jacob A. Hatfield
+             Enclosed:               Notice of Case Closure
+             Attachments:            File 205878; PS26-0158 - Tyler Marsh - Case Closed Documentary Only Letter - 9-22-
+                                          2026.docx
+                                        https://ocm.oisc.purdue.edu/p/f/i/6Qb/1vvO/1yLk/RyC/5USxVibBgl_5E1z1FwlUIJN5_kebU
+                                            MZ4Z2kyvn29h84-
+
+
+
+Chain of Custody
+No electronic chain of custody (CoC) found. Refer to paper CoC in instances where samples were collected.
+
+
+Outstanding Holds (as of 10/27/2026)
+No holds found
+
+
+                   This record was generated on October 27, 2026, 12:10 PM EDT. Information displayed may contain errors or omissions.
+                                   Official records may only be obtained directly from the Office of Indiana State Chemist.
+

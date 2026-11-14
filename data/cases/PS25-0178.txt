@@ -1,0 +1,439 @@
+                      This record was generated on October 29, 2026, 01:09 PM EDT. Information displayed may contain errors or omissions.
+                                      Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS25-0178
+    Agency          Office of Indiana State Chemist
+
+  Department        Pesticide
+
+   Originated       06/25/2025
+
+  Assigned To       Andrew R. Roth
+
+     Status         Closed
+
+
+Involved Parties
+              Complainant              David Rogers
+                                       Rochester, IN 46975
+
+                Business               Crop Fertility Specialists
+                                       Bourbon, IN 46504
+
+                Applicator             Michael A Johnson
+                                       Bourbon, IN 46504
+
+
+
+Overviews
+  09/24/2025 Investigation Summary
+             I responded to a complaint of off-target herbicide movement from an ag application to the property of David Rogers. The spray
+             solution reportedly contacted him as he stood near the fence.
+                 I collected swab and plant samples from the Rogers property as well as the shirt Mr. Rogers stated he was wearing during the
+                 application.
+                 It was determined Michael Johnson, of Crop Fertility Specialists, made the application. I obtained application information.
+                 The OISC Residue Lab detected the herbicide reportedly applied to the field in samples from the Rogers property and in the shirt
+                 worn by Mr. Rogers. As a result, a label violation was documented.
+                 Submitted By:                     Andrew R. Roth
+                 Role:                             Investigator
+
+  09/25/2025 Disposition Summary
+             Michael Johnson was warned for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow
+             label directions regarding drift to people. Consideration was given to the fact this was his first violation of similar nature; no
+             restricted use pesticides were involved and Crop Fertility Specialists cooperated during the investigation.
+                 Submitted By:                     George Saxton
+                 Role:                             Compliance Officer
+
+
+Chronology of Events
+  06/24/2025 Intake Referral Filed
+                 Complainant stated a herbicide application made to an adjacent farm field on June 24, 2025, at approximately 3:30 pm
+                 drifted onto him.
+                 Original Event:                   Intake Referral (Pesticide) #3785
+                 Complainant:                      David Rogers
+                 Respondent:                       Unknown
+                 Submitted By:                     Joseph D. Becovitz
+                 Assigned To:                      Andrew R. Roth
+
+  06/25/2025 Investigator Called Complainant
+                 Communication
+                     On June 25, I spoke with David Rogers who reported he was working outside when an application was made to a farm field
+                     west of his property. He indicated he hear a sprayer in the field on the other side of a windbreak which consists of mature
+                     spruce and other trees. When he again heard the sprayer, he reportedly stepped through the trees and observed the sprayer
+                     backing up into the corner of the field. Mr. Rogers stated the boom was near and parallel to the property line fence and, while
+                     he stood in the tall grass near the fence, the applicator began spraying. He reported the wind was from the west, blowing
+                     toward him, and he was contacted by the spray solution. Mr. Rogers reported he developed a sore throat after the exposure.
+                     He indicated the adjacent field is owned and farmed by his neighbor Mike Walters.
+           Original Event:                 Investigation Activity (Pesticide) #8691
+           Subject:                        David Rogers
+           Submitted By:                   Andrew R. Roth
+
+06/25/2025 New Respondent Identified
+           Respondent Identified
+               I called several commercial ag businesses in the area to determine who was responsible for the application. I spoke with Evan
+               Haupert, Manager at Crop Fertility Specialists (Bourbon), who confirmed one of his applicators made the application to the
+               Walters field adjacent to the Rogers property.
+           Original Event:                 Investigation Change #687
+           Respondent:                     Crop Fertility Specialists
+           Submitted By:                   Andrew R. Roth
+
+06/25/2025 New Respondent Identified
+           Respondent Identified
+               Mr. Haupert reported that Mike Johnson made the application adjacent to the Rogers property.
+           Original Event:                 Investigation Change #733
+           Respondent:                     Michael A Johnson
+           Submitted By:                   Andrew R. Roth
+
+06/25/2025 Case Created
+           Original Event:                 Case PS25-0178
+           Submitted By:                   Joseph D. Becovitz
+           Assigned To:                    Andrew R. Roth
+
+06/26/2025 Investigator Met with Complainant
+           Interaction
+               On June 26, I met with Mr. Rogers at his property on the south side of CR500 North in Fulton County. Three acres in the
+               southwest corner of the property was a garden area in which exotic plants, including 25 varieties of bamboo, were being
+               grown. The garden area had mature evergreens and other trees on all four sides. Mr. Rogers showed me where he was
+               working in the western portion of the garden area when he heard the sprayer and where he was standing, near the fence,
+               when the applicator started spraying in the corner of the field. He indicated he went through the trees because he was
+               curious as to why the sprayer would be back in that area after hearing it go by once. Weeds and grasses in the field exhibited
+               herbicide exposure symptoms. Tall grass along the field, near the fence, was slightly chlorotic. I photographed the corner of
+               the field and the area where Mr. Rogers indicated he was standing near the fence. I collected a swab sample from the target
+               field and one from a tree where he said he was standing when he was exposed. While there were no visible symptoms on
+               trees in the wind break or on bamboo near it, Mr. Rogers indicated he was curious if the spray solution contacted those
+               plants. I collected target weeds from the field and vegetation samples from a walnut tree in the wind break and leaves from
+               the nearby bamboo. I then collected the shirt Mr. Rogers was reportedly wearing when the application was made. All samples
+               were submitted to the OISC Residue Lab for analysis.
+           Photographs
+               Photos from the site and an aerial photo.
+                     Attachments
+
+
+
+
+                             File 182379         File 175343         File 175344         File 175345         File 175346         File 175347
+
+
+
+
+                             File 175348
+
+           Original Event:                 Investigation Activity (Pesticide) #8707
+           Subject:                        David Rogers
+           Submitted By:                   Andrew R. Roth
+
+06/26/2025 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #3128
+           Client:                   David Rogers
+           Firm Representative:      David Rogers
+           Submitted By:             Andrew R. Roth
+           Photos:
+
+
+
+
+                                                File 175337
+
+06/26/2025 Residue Samples Collected
+           Original Event:         Residue Collection #334091 (25-4-0198 4)
+           Client:                 David Rogers
+           Submitted By:           Andrew R. Roth
+           Sample:                 25-4-0198 4 | Swab (Water); Trip Blank
+           Sample:                 25-4-0199 7 | Swab (Water); Ctrl; OFF-T
+           Sample:                 25-4-0200 7 | Swab (Water); Grab; OFF-T
+           Sample:                 25-4-0201 1 | Swab (Water); Grab; Target
+           Sample:                 25-4-0202 4 | Veg; Ctrl; OFF-T
+           Sample:                 25-4-0203 0 | Veg; Comp; OFF-T
+           Sample:                 25-4-0204 8 | Veg; Comp; OFF-T
+           Sample:                 25-4-0205 3 | Veg; Comp; Target
+           Sample:                 25-4-0206 9 | Clothing; Grab; OFF-T
+
+06/27/2025 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #1001
+           Submitted By:             Andrew R. Roth
+           Target Analyte:           Liberty
+           Target Analyte:           Volunteer
+           PPLS Labels:              042750-00072-20240428.pdf
+                                        https://www3.epa.gov/pesticides/chem_search/ppls/042750-00072-20240428.pdf
+
+                                            007969-00448-20250603.pdf
+                                              https://www3.epa.gov/pesticides/chem_search/ppls/007969-00448-20250603.pdf
+
+
+06/28/2025 Investigator Received Fax/Email from Business
+           Records
+               On June 28, I received application information from Evan Haupert which indicated Michael Johnson, a Registered Technician,
+               sprayed the field from 230pm-330pm on June 24 with a tank mix containing the following:
+
+               -Liberty EPA Reg#7969-448, active ingredient glufosinate*
+               -Volunteer EPA Reg#42750-72-55467, active ingredient clethodim
+
+               Winds were reported as blowing from the north at 3mph at the beginning of the application.
+               I checked recorded wind data at the closest official weather station, the Fulton County Airport, which is approximately 6 miles
+               from the site, and winds were recorded at 8mph from the west-southwest, blowing toward the Rogers property, at 255pm on
+               June 24.
+
+               *The original information had an incorrect EPA Reg# for Liberty Herbicide. Mr. Haupert later provided the correct number. He
+               also reported Mr. Johnson was no longer employed by CFS.
+                      Attachments
+                          File 181763; 25-0178AppInfo.pdf
+                             https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oRO/1qKs/LhF/7UTDQAfxEi8v7OBZ0qrFaUwSfWfXJhJewDaPNELtVmc-
+
+                             File 181764; 25-0178Map.pdf
+                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oRO/1qKs/LhG/bFDtC7fOb4wwfhl1fPofiQXotZUU2SwV8dFyKQF7FU4-
+
+           Original Event:                  Investigation Activity (Pesticide) #9204
+           Subject:                         Crop Fertility Specialists
+           Submitted By:                    Andrew R. Roth
+
+06/30/2025 Investigator Received Fax/Email from Complainant
+           Activity
+               On June 30, Mr. Rogers emailed the OISC with a photo from the site and the following text:
+
+               "Die back is beginning to show on my side of the fence now in the shade where it's been slower to show the yellowing."
+                     Attachments
+
+
+
+
+                              File 182378
+
+           Original Event:                  Investigation Activity (Pesticide) #9227
+           Subject:                         David Rogers
+           Submitted By:                    Andrew R. Roth
+
+07/09/2025 Received Residue Lab Report Current
+           Investigatory Summary
+               The OISC Residue Lab analyzed the samples for glufosinate, the active ingredient in Liberty, and its breakdown product MPP.
+
+               -Low levels of both analytes were detected in the swab from the tree near where Mr. Rogers was reportedly standing.
+               -High levels of both analytes were detected in the swab from the target field as well as in the shirt collected from Mr. Rogers.
+
+               -Low levels of both analytes were detected in the walnut and bamboo foliage collected from the Rogers property.
+               -High levels of both analytes were detected in the vegetation from the target field.
+               -A low level of glufosinate was detected in the control sample collected from a protected tree away from the field near an
+               outbuilding at the front of the property. This detection is suggestive of atmospheric deposition, or environmental load, which
+               occurs when commonly used herbicides persist in the environment at low levels.
+           First Page of Lab Report
+
+
+
+
+           Original Event:                  Residue Lab Report #335398 (334091-R3089)
+           Submitted By:                    SYSTEM
+           Lab Report:                      Lab Report 334091-R3089.pdf
+
+09/24/2025 Online Investigation Activity
+            Activity
+                 The evidence at the site, the information collected and the lab results support that the herbicide from the application made by
+                 Mr. Johnson moved off-target to the Rogers property and onto Mr. Rogers. The Liberty label reads, in part, "DO NOT apply
+                 this product in a way that will contact workers or other persons, either directly or through drift."
+            Original Event:                    Investigation Activity (Pesticide) #9229
+            Submitted By:                      Andrew R. Roth
+
+09/25/2025 Proposed Judgement; Warning
+            Warning
+                 Michael Johnson was warned for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to
+                 follow label directions regarding drift to people. Consideration was given to the fact this was his first violation of similar
+                 nature; no restricted use pesticides were involved and Crop Fertility Specialists cooperated during the investigation.
+            Original Event:                    Judgement #2023
+            Primary:                           Michael A Johnson
+            Business:                          Crop Fertility Specialists
+            Submitted By:                      George Saxton
+            Legal Citation:                    IC 15-16-5-65(2)
+
+11/25/2025 Notice of Proposed Enforcement Mailed to Target
+              A copy of the proposed determination letter was also sent via regular mail to Michael A. Johnson / 16086 Apple Road,
+              Bourbon IN 46504; A copy was also sent via regular and email to Crop Fertility Specialists / Evan Haupert, Manager / CFS -
+              13310 Beech Road, Bourbon IN 46504 / ethaupert@ekova.com
+            Original Event:                    Outgoing Mail #4812
+            To:                                Michael A Johnson
+            Submitted By:                      Joni D. Herman
+            USPS:                              7019 2280 0000 6272 6769
+            Enclosed:                          Notice of Proposed Enforcement
+            Attachments:                       File 186017; OISC Case # PS25-0178 Proposed Enf to Michael A. Johnson.pdf
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oRO/1sny/Moh/pZ25k7_TEL13y4i8aEYIjiqHScukjIYHa
+                                                      QFfs6J4zI8-
+
+                                               File 186016; PS25-0178 Proposed WRN - Michael A. Johnson 11-25-2025.docx
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oRO/1sny/Mog/Fe2cMie7fYBMotQJKViSmAuAoAyD1c
+                                                      glIXFMK.983lA-
+
+
+12/10/2025 Mail Confirmation Not Received for Target
+              As of December 10, 2025, the certified mail card has not been returned to OISC. According to USPS tracking, it has been in
+              transit to the next facility since December 4, 2025. It is assumed to have been lost.
+            Original Event:                    Compliance Receipt #3115
+            Subject:                           Michael A Johnson
+            Submitted By:                      Jacob A. Hatfield
+            USPS:                              7019 2280 0000 6272 6769
+            Attachments:                       File 186245; CM 7019 2280 0000 6272 6769 - Michael A. Johnson - PS25-0178 - USPS Tracking
+                                                    In Transit Since 12-4-2025.pdf
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oRO/1ss0/MrX/rPCNy1KkfbVkCS2qmhJ8x9G8V_xZ_h
+                                                       diZOSVPjs8EUI-
+
+                                               File 189598; CM 7019 2280 0000 6272 6769 - Michael A. Johnson - Returned 1-16-2026.pdf
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oRO/1ss0/Nk2/vEdft4FMaJaq9C7RzMQ7PrqDXCefcw
+                                                      MME5vU3GvS9EU-
+
+
+12/10/2025 Mail Confirmation Assumed for Target
+              As of December 10, 2025, regular mail has not been returned to OISC. It is assumed to have been received.
+            Original Event:                    Compliance Receipt #3116
+            Subject:                           Michael A Johnson
+            Submitted By:                      Jacob A. Hatfield
+
+12/10/2025 Judgement; Warning
+            Warning
+                 Michael Johnson was warned for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to
+                 follow label directions regarding drift to people. Consideration was given to the fact this was his first violation of similar
+                 nature; no restricted use pesticides were involved and Crop Fertility Specialists cooperated during the investigation.
+            Original Event:                    Judgement #2120
+            Primary:                           Michael A Johnson
+            Business:                          Crop Fertility Specialists
+            Submitted By:                      James M. Trimble
+            Legal Citation:                    IC 15-16-5-65(2)
+02/11/2026 Notice of Enforcement Mailed to Target
+              Final Enforcement sent via certified mail to Michael Johnson @ CFS. A copy was also sent via regular mail to Mr. Johnson's
+              alternate address and via email to Crop Fertility Specialists / Evan Haupert, Manager.
+            Original Event:                  Outgoing Mail #4947
+            To:                              Michael A Johnson
+            Submitted By:                    Joni D. Herman
+            USPS:                            7022 3330 0001 1980 3356
+            Enclosed:                        Notice of Enforcement
+            Attachments:                     File 187978; PS25-0178 Email Copy Final Enf. for Michael Johnson to CFS 2-11-26.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oRO/1t4m/MTU/YQbU6ks77Rpg2k2cgyyVkNhH3kKt9j
+                                                    .PjkudIZMtoPs-
+
+                                             File 187977; PS25-0178 Final WRN - Michael A. Johnson 2-11-26.docx
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oRO/1t4m/MTT/uBKIf6l8GaH6hjZs_BvzQPnODpjnbu_
+                                                    JuopyzHB3T54-
+
+
+02/25/2026 Received Mail Confirmation for Target
+           Original Event:          Compliance Receipt #3206
+           Subject:                 Michael A Johnson
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7022 3330 0001 1980 3356
+           Received:                02/25/2026
+           Attachments:             File 189625; CM 7022 3330 0001 1980 3356 - Michael Johnson PS25-0178 - Received 2-25-
+                                         2026.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oRO/1tGM/Nkt/WCPrFlKMxWITrQVslBmo.uopqeniEO
+                                           NZtCBe43GNzBA-
+
+
+03/17/2026 Notice of Case Closure Mailed to Complainant
+              A case-closed notification was also sent via email to greenthumbs777@gmail.com.
+            Original Event:                  Outgoing Mail #5055
+            To:                              David Rogers
+            Submitted By:                    Jacob A. Hatfield
+            Enclosed:                        Notice of Case Closure
+            Attachments:                     File 190056; PS25-0178 - David Rogers - Case Closed Letter 3-13-2026.docx
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oRO/1tOa/Nrq/rciGcJ9gvyvdsq1WoBMKUdVG1GPa2u
+                                                    Cd9sATvURYlFA-
+
+
+03/17/2026 Notice of Case Closure Mailed to Business
+              A case-closed notification was also sent via email to ethaupert@ekova.com.
+            Original Event:                  Outgoing Mail #5056
+            To:                              Crop Fertility Specialists
+            Submitted By:                    Jacob A. Hatfield
+            Enclosed:                        Notice of Case Closure
+            Attachments:                     File 190057; PS25-0178 - Crop Fertility Specialists - Case Closed Letter 3-13-2026.docx
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oRO/1tOb/Nrr/sK2S0gGCcNFhW7vHPF_l5QkWp50nIu
+                                                    yHhSpGj7IRJrM-
+
+
+03/17/2026 Notice of Case Closure Mailed to Applicator
+           Original Event:          Outgoing Mail #5057
+           To:                      Michael A Johnson
+           Submitted By:            Jacob A. Hatfield
+           Enclosed:                Notice of Case Closure
+           Attachments:             File 190058; PS25-0178 - Michael A. Johnson - Case Closed Letter 3-13-2026.docx
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oRO/1tOc/Nrs/9JrpMrpuCAh764NRFOTKG0bR4e0Rk
+                                           bO.H42lNLfxuvg-
+
+
+05/11/2026 Notice of Case Closure Mailed to Complainant
+              On May 7, 2026, we received an email from Mr. Rodger's requesting a hard copy of the case summary. A hard copy of the
+              case summary was sent via regular mail to his address.
+            Original Event:                  Outgoing Mail #5276
+            To:                              David Rogers
+            Submitted By:                    Jacob A. Hatfield
+            Enclosed:                        Notice of Case Closure
+            Enclosed:                        Case Summary
+            Attachments:
+                                       File 194363; PS25-0178 - David Rogers - Case Closed Letter with Case Summary - 5-11-
+                                            2026.docx
+                                          https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oRO/1vjI/OyT/FrE0ylkMrH1_MaiDIW1R0dJ89eA1Y.GA
+                                              Ljt3c2Qv6Bs-
+
+                                       File 194364; PS25-0178 - David Rogers - Case Closed Letter with Case Summary Request Email
+                                            - 5-11-2026.pdf
+                                          https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oRO/1vjI/OyU/14dAr71aDbGF5UlOuKRKHnFcS675YA
+                                               wUI.L1uKV0qWM-
+
+
+
+Chain of Custody
+  06/27/2025 Sample 25-4-0198 4
+             Original Event:           Chain of Custody #18719 (25-4-0198 4)
+             06/26/2025 11:00:         Sample Collected by Andrew R. Roth (Intact)
+             06/27/2025 12:16:         Sample Delivered to Kylo (Intact)
+             07/01/2025 09:31:         Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/27/2025 Sample 25-4-0199 7
+             Original Event:           Chain of Custody #18720 (25-4-0199 7)
+             06/26/2025 11:00:         Sample Collected by Andrew R. Roth (Intact)
+             06/27/2025 12:16:         Sample Delivered to Kylo (Intact)
+             07/01/2025 09:31:         Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/27/2025 Sample 25-4-0200 7
+             Original Event:           Chain of Custody #18721 (25-4-0200 7)
+             06/26/2025 11:00:         Sample Collected by Andrew R. Roth (Intact)
+             06/27/2025 12:16:         Sample Delivered to Kylo (Intact)
+             07/01/2025 09:31:         Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/27/2025 Sample 25-4-0201 1
+             Original Event:           Chain of Custody #18722 (25-4-0201 1)
+             06/26/2025 11:00:         Sample Collected by Andrew R. Roth (Intact)
+             06/27/2025 12:16:         Sample Delivered to Kylo (Intact)
+             07/01/2025 09:31:         Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/27/2025 Sample 25-4-0202 4
+             Original Event:           Chain of Custody #18723 (25-4-0202 4)
+             06/26/2025 11:00:         Sample Collected by Andrew R. Roth (Intact)
+             06/27/2025 12:16:         Sample Delivered to Kylo (Intact)
+             07/01/2025 09:31:         Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/27/2025 Sample 25-4-0203 0
+             Original Event:           Chain of Custody #18724 (25-4-0203 0)
+             06/26/2025 11:00:         Sample Collected by Andrew R. Roth (Intact)
+             06/27/2025 12:16:         Sample Delivered to Kylo (Intact)
+             07/01/2025 09:31:         Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/27/2025 Sample 25-4-0204 8
+             Original Event:           Chain of Custody #18725 (25-4-0204 8)
+             06/26/2025 11:00:         Sample Collected by Andrew R. Roth (Intact)
+             06/27/2025 12:16:         Sample Delivered to Kylo (Intact)
+             07/01/2025 09:31:         Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/27/2025 Sample 25-4-0205 3
+             Original Event:           Chain of Custody #18726 (25-4-0205 3)
+             06/26/2025 11:00:         Sample Collected by Andrew R. Roth (Intact)
+             06/27/2025 12:16:         Sample Delivered to Kylo (Intact)
+             07/01/2025 09:31:         Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/27/2025 Sample 25-4-0206 9
+             Original Event:           Chain of Custody #18727 (25-4-0206 9)
+             06/26/2025 11:00:         Sample Collected by Andrew R. Roth (Intact)
+             06/27/2025 12:16:         Sample Delivered to Kylo (Intact)
+             07/01/2025 09:31:         Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 10/29/2026)
+No holds found
+This record was generated on October 29, 2026, 01:09 PM EDT. Information displayed may contain errors or omissions.
+                Official records may only be obtained directly from the Office of Indiana State Chemist.
+

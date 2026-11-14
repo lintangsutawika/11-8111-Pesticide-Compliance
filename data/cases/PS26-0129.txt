@@ -1,0 +1,150 @@
+                    This record was generated on October 29, 2026, 12:32 PM EDT. Information displayed may contain errors or omissions.
+                                    Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS26-0129
+    Agency        Office of Indiana State Chemist
+
+  Department      Pesticide
+
+   Originated     04/27/2026
+
+  Assigned To     Garret A. Creason
+
+    Status        Closed
+
+
+Involved Parties
+              Complainant             Ryan Baxter
+             Respondent               Sellersburg, IN 47172
+
+              Respondent              Unknown
+
+
+Overviews
+  05/07/2026 Investigation Summary
+             On April 27, 2026 Ryan Baxter contacted OISC to file a complaint about potential pesticide drift from the neighboring
+             agricultural field. Mr. Baxter requested a documentary investigation. On April 28, 2026 I conducted a site visit of Mr. Baxter's
+             property where multiple tree species were observed to have vegetative injury. PPDL Samples were collected. The PPDL report
+             issued on May 5, 2026 stated that some of the injury could be related to winter conditions, however other injury on the
+             vegetation would be consistent with growth regulator herbicide injury.
+                Submitted By:                     Garret A. Creason
+                Role:                             Investigator
+
+  05/08/2026 Disposition Summary
+             This was a documentary pesticide exposure investigation only. No evidence was collected to assess the potential source of the
+             exposure or whether pesticides were used consistent with state or federal pesticide laws and regulations.
+                Submitted By:                     Aaron P. Kreider
+                Role:                             Compliance Officer
+
+
+Chronology of Events
+  04/27/2026 Intake Referral Filed
+                 On April 27, 2026 Ryan Baxter contacted OISC stating that he believes trees on his property have been injured by a
+                 neighboring agricultural herbicide application.
+                Original Event:                   Intake Referral (Pesticide) #4050
+                Complainant:                      Ryan Baxter
+                Respondent:                       Unknown
+                Submitted By:                     Garret A. Creason
+
+  04/27/2026 Investigator Met with Complainant
+                Communication
+                    I spoke with Mr. Baxter on the phone and set up site visit for 9:00am on April 28, 2026.
+                Original Event:                   Investigation Activity (Pesticide) #9761
+                Subject:                          Ryan Baxter
+                Submitted By:                     Garret A. Creason
+
+  04/27/2026 Case Created
+             Original Event:                      Case PS26-0129
+             Submitted By:                        Garret A. Creason
+
+  04/28/2026 External Lab Sample Collected
+             Original Event:          External Lab Sample Collection #358094 (X26-CABFA5)
+             Client:                  Ryan Baxter
+             Submitted By:            Garret A. Creason
+             Lab:                     Purdue Plant and Pest Diagnostic Laboratory
+             Sample:                  X26-CABFA5 | Magnolia samples collected from Mr. Baxter property for PPDL analysis.
+            Attachments:                     File 194095; Baxter PPDL.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1uQ0/1v9I/Ouz/Ljz8yRpjtKKRUbl.ARlyuta99hFuOeV9
+                                                    pqc3PHjk60Q-
+
+            Photos:
+
+
+
+
+                                                  File 194096         File 194097          File 194098         File 194099
+
+
+
+
+                                                  File 194100         File 194101          File 194102         File 194103
+
+
+
+
+                                                  File 194104         File 194105          File 194106         File 194107
+
+
+
+
+                                                  File 194108         File 194109          File 194110
+
+04/28/2026 Investigator Met with Complainant
+            Communication
+                 On April 28, 2026 I conducted a site visit of Mr. Baxter's property. While on site I observed multiple tree varieties that
+                 appeared to have leaf injury. On the west side of the property, bordering an agricultural field, were oak trees that had curled
+                 leaves. On the north side of the property were tulip trees with curled and cupped leaves. Magnolia trees up near the back
+                 porch of the residence also had cupped and curled leaves. Samples of magnolia were collected for PPDL analysis and
+                 photos were collected.
+            Original Event:                  Investigation Activity (Pesticide) #9826
+            Subject:                         Ryan Baxter
+            Submitted By:                    Garret A. Creason
+
+05/05/2026 Received External Lab Report
+              PPDL report states
+
+                 "The Southern magnolia sample had marginal scorching and secondary leaf spots on the older leaves. Most ofthese
+                 symptoms may be attributed to winter injury. I am not familiar with burndown herbicide injurysymptoms on Southern
+                 magnolia but I would look for necrotic spots on the new buds and leaves that were indevelopment at the time of the
+                 application.
+                 The photos show extensive leaf curl and distortion on pin oak and cucumber magnolia that would beconsistent with
+                 exposure to a synthetic auxin herbicide such as 2,4-D, Dicamba or others."
+            Original Event:                  External Lab Report #358095 (X26-CABFA5)
+            Submitted By:                    Garret A. Creason
+            Sample:                          X26-CABFA5
+            Attachments:                     File 194111; FinalReport_Baxter.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1uQ0/1v9J/OuP/08A0eazezOvA_.8v6J9Fl2qmmPaOX
+                                                    o4oKNFK34Ir4RM-
+
+
+05/08/2026 Case Closed; Documentary Only
+              This was a documentary pesticide exposure investigation only. No evidence was collected to assess the potential source
+              of the exposure or whether pesticides were used consistent with state or federal pesticide laws and regulations.
+               Original Event:                   Compliance Activity #2785
+               Primary:                          Ryan Baxter
+               Submitted By:                     Aaron P. Kreider
+
+  05/11/2026 Notice of Case Closure Mailed to Complainant
+                A case-closed notification was also sent via email to Mr. Baxter.
+               Original Event:                   Outgoing Mail #5285
+               To:                               Ryan Baxter
+               Submitted By:                     Jacob A. Hatfield
+               Enclosed:                         Notice of Case Closure
+               Attachments:                      File 194377; PS26-0129 - Ryan Baxter - Case Closed Letter 5-11-2026.docx
+                                                    https://ocm.oisc.purdue.edu/p/f/i/6Qf/1uQ0/1vk2/Oz7/UmjmEXq60HBeO6NUaV5.zg15Squs
+                                                        XlMYUgUUqikWvh8-
+
+
+
+Chain of Custody
+No electronic chain of custody (CoC) found. Refer to paper CoC in instances where samples were collected.
+
+
+Outstanding Holds (as of 10/29/2026)
+No holds found
+
+
+                   This record was generated on October 29, 2026, 12:32 PM EDT. Information displayed may contain errors or omissions.
+                                   Official records may only be obtained directly from the Office of Indiana State Chemist.
+

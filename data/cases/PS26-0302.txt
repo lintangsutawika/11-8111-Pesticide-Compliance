@@ -1,0 +1,207 @@
+                     This record was generated on October 29, 2026, 08:35 AM EDT. Information displayed may contain errors or omissions.
+                                     Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS26-0302
+    Agency         Office of Indiana State Chemist
+
+  Department       Pesticide
+
+   Originated      08/17/2026
+
+  Assigned To      Andrew R. Roth
+
+     Status        Closed
+
+
+Involved Parties
+              Complainant             Jim Norem
+                                      Winamac, IN 46996
+
+              Respondent              Unknown
+
+
+Overviews
+  08/21/2026 Investigation Summary
+             I responded to a complaint of possible pesticide drift from an aerial application to the property of Jim Norem who reported he
+             noticed tree leaves were curled and brown after seeing a plane fly over his property. A large oak had curled leaves but apple and
+             lilacs had necrotic, brown leaves. After learning the neighboring fields have been sprayed by drones and discussing my
+             observations with Mr. Norem, he decided to change the investigation to documentary-only. I photographed the site and collected
+             plant samples for assessment by the Plant & Pest Diagnostic Lab at Purdue. The report indicated leaf curl was observed on the
+             oak and identified insect damage and dieback. It indicated the issues on the apple and lilac were associated with disease and
+             environmental stress.
+                Submitted By:                     Andrew R. Roth
+                Role:                             Investigator
+
+  08/21/2026 Disposition Summary
+             This was a documentary pesticide exposure investigation only. No evidence was collected to assess the potential source of the
+             exposure or whether pesticides were used consistent with state or federal pesticide laws and regulations.
+                Submitted By:                     Aaron P. Kreider
+                Role:                             Compliance Officer
+
+
+Chronology of Events
+  08/14/2026 Intake Referral Filed
+                 Jim Norem stated an aerial application made to an adjacent potato field injured his lilacs, apple tree and oak tree.
+                Original Event:                   Intake Referral (Pesticide) #4226
+                Complainant:                      Jim Norem
+                Respondent:                       Unknown
+                Submitted By:                     Joseph D. Becovitz
+                Assigned To:                      Andrew R. Roth
+
+  08/17/2026 Investigator Called Complainant
+                Communication
+                    On August 17, I spoke with Mr. Norem who reported he saw a yellow plane fly from west-to-east over the woods across the
+                    road and over his property approximately three weeks ago. He indicated he believed the plane was spraying the potato field
+                    north of his property. Mr. Norem stated that he later noticed the leaves on his huge white oak were stunted and he could see
+                    through the canopy. He reported that he also noticed the leaves on lilacs and two apple trees had turned brown.
+                Original Event:                   Investigation Activity (Pesticide) #10356
+                Subject:                          Jim Norem
+                Submitted By:                     Andrew R. Roth
+
+  08/17/2026 Investigation Activity
+           Activity
+               On August 17, I contacted Bluebird Ag and learned that the company does not have any contracts for spraying potatoes. It
+               was thought that the potato fields in the area near the Norem property are farmed by Black Gold Farms. I then called Black
+               Gold Farms and spoke with Shawn Zellers who reported the fields on both sides of County Road 300 West were last sprayed
+               with a plane in June but the plane was white. He indicated the fields have been sprayed since then by Nick Grott, owner of
+               Patriot Aerial Solutions, using a drone because power company personnel have being working on the power lines in the
+               fields. I then spoke with Mr. Grott who confirmed he has been spraying the potato fields with fungicides using a drone.
+           Original Event:                  Investigation Activity (Pesticide) #10362
+           Submitted By:                    Andrew R. Roth
+
+08/17/2026 Case Created
+           Original Event:                  Case PS26-0302
+           Submitted By:                    Joseph D. Becovitz
+           Assigned To:                     Andrew R. Roth
+
+08/18/2026 Investigator Met with Complainant
+           Interaction
+               On August 18, I met Mr. Norem at his home on the east side of County Road 300 West in northern Pulaski County. He
+               indicated he took a photo of the yellow plane as it flew overhead because it was flying so low over the adjacent woods. After
+               he noticed the leaves on his trees looked abnormal, he wondered if it was the result of drift from an aerial application. Mr.
+               Norem was able to determine that the photo was taken on June 17 but he stated another plane was seen in late July. The
+               one-acre property is well protected by a woods on the west side of the road. The only adjacent field was the potato field to
+               the north. The leaves on the tall oak next to the house were curled and stunted. Brown lesions were also present on some
+               leaves. A shorter oak in the front yard had similar lesions and some random brown leaf clusters but there was very little leaf
+               curl. A tulip poplar in the front yard had no leaf curl. Lilac shoots and two apple trees n the south fence line near a neighboring
+               pasture had brown leaves. The apple trees had very few leaves. Other trees and plants in the fence line appeared healthy. We
+               discussed the routes of exposure and symptoms associated with herbicide exposure. I explained that most aerial applications
+               in the summer contain fungicides and insecticides. Mr. Norem indicated he was most concerned with the tall oak and he does
+               not want it to die. I explained that the symptoms I saw are consistent with exposure to growth regulator herbicides which can
+               volatilize and move as a vapor. The nearest row crop field was a corn field west of the woods across the road. After
+               discussing the situation, Mr. Norem decided to change the investigation to documentary-only. I photographed the site and
+               collected plant samples from oak, apple and lilac for assessment by the Plant & Pest Diagnostic Lab (PPDL) at Purdue.
+           Photographs
+               Photos from the site and an aerial photo of the property and fields.
+                      Attachments
+
+
+
+
+                              File 203607         File 203444          File 203497          File 203498          File 203499         File 203500
+
+
+
+
+                              File 203501         File 203502          File 203503          File 203504          File 203505         File 203506
+
+
+
+
+                              File 203507         File 203508          File 203509          File 203510          File 203511         File 203512
+
+           Original Event:                  Investigation Activity (Pesticide) #10360
+           Subject:                         Jim Norem
+           Submitted By:                    Andrew R. Roth
+
+08/18/2026 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #3982
+           Client:                   Jim Norem
+           Firm Representative:      Jim Norem
+           Submitted By:             Andrew R. Roth
+            Photos:
+
+
+
+
+                                                   File 203445
+
+08/18/2026 External Lab Sample Collected
+           Original Event:          External Lab Sample Collection #369303 (X26-E69C6E)
+           Client:                  Jim Norem
+           Submitted By:            Andrew R. Roth
+           Lab:                     Purdue Plant and Pest Diagnostic Laboratory
+           Sample:                  X26-E69C6E | Plant samples were collected for the PPDL.
+           Attachments:             File 203513; 26-0302PPDLForm.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1xWR/1y4v/QWt/bM2QhsukwDx2_56yvpAOA3sJa3rO
+                                           WsmrfPlSJI_MVP8-
+
+
+08/18/2026 Scope of Investigation Changed
+            Documentary Case
+                 The scope of the investigation was changed to documentary-only.
+            Original Event:                   Investigation Change #934
+            Submitted By:                     Andrew R. Roth
+
+08/21/2026 Received External Lab Report
+              The sample shows the following problems:
+
+                 Oak
+                 Solitary oak leaf miner
+                 Stem dieback
+                 Lacebug damage
+                 Skeletonization (insect damage)
+
+                 Leaf curling was observed, but likely developed earlier in the season.
+
+                 Apple
+                 Frog eye leaf spot on the foliage, but there are multiple major trunks that have died and been cut back. The tree has been in
+                 decline for a number of years and there may be a wood decay fungus present.
+
+                 Lilac
+                 The foliage has Septoria leaf spot which is causing leaf spotting and defoliation. Some leaves have marginal and interveinal
+                 leaf necrosis which could be associated with environmental stress.
+
+                 I did not see any significant symptoms of recent herbicide injury.
+
+                 John Bonkowski
+            Original Event:                   External Lab Report #369425 (X26-E69C6E)
+            Submitted By:                     Andrew R. Roth
+            Sample:                           X26-E69C6E
+            Attachments:                      File 203605; 26-0302PPDLFinalReport.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1xWR/1y6t/QXX/xS4Goemvq1CxenkRqvF0AnWM7ZMb
+                                                     QwXZu1zDELtGrNQ-
+
+
+08/21/2026 Case Closed; Documentary Only
+              This was a documentary pesticide exposure investigation only. No evidence was collected to assess the potential source of
+              the exposure or whether pesticides were used consistent with state or federal pesticide laws and regulations.
+            Original Event:                   Compliance Activity #2907
+            Submitted By:                     Aaron P. Kreider
+
+08/24/2026 Notice of Case Closure Mailed to Complainant
+              Per request of the investigator a hard copy of the case summary was also sent to Mr. Norem.
+            Original Event:                   Outgoing Mail #5599
+            To:                               Jim Norem
+            Submitted By:                     Jacob A. Hatfield
+            Enclosed:                         Notice of Case Closure
+            Enclosed:                         Case Summary
+            Attachments:
+                                                File 203740; PS26-0302 - Jim Norem - Case Closed Documentary Only Letter - 8-24-2026.docx
+                                                   https://ocm.oisc.purdue.edu/p/f/i/6Qd/1xWR/1y7K/R08/yf4Y_rOlbZd6FLn2LcaPz_AzG_9XcNf
+                                                       MGhVnAc_XFP8-
+
+
+
+Chain of Custody
+No electronic chain of custody (CoC) found. Refer to paper CoC in instances where samples were collected.
+
+
+Outstanding Holds (as of 10/29/2026)
+No holds found
+
+
+                   This record was generated on October 29, 2026, 08:35 AM EDT. Information displayed may contain errors or omissions.
+                                   Official records may only be obtained directly from the Office of Indiana State Chemist.
+

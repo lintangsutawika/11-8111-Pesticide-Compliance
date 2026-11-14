@@ -1,0 +1,190 @@
+                     This record was generated on October 29, 2026, 10:58 AM EDT. Information displayed may contain errors or omissions.
+                                     Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS26-0217
+    Agency         Office of Indiana State Chemist
+
+  Department       Pesticide
+
+   Originated      06/23/2026
+
+  Assigned To      Dylan L. Mack
+
+     Status        Closed
+
+
+Involved Parties
+              Complainant             Rodney R Reynolds
+                                      Bluffton, IN 46714
+
+              Respondent              Unknown
+
+
+Overviews
+  07/01/2026 Investigation Summary
+             On 06/22/2026, Rodney Reynolds filed a complaint with OISC alleging his soybean fields had sustained dicamba injury. During my
+             on-site investigation on 06/25/2026, one field exhibited minimal growth regulator symptoms, while the other two displayed
+             moderate to severe symptoms. No observable drift pattern or evidence identified a specific target field, and because a full
+             investigation would have required sampling multiple adjacent fields, Mr. Reynolds elected to proceed with a documentary
+             investigation only. PPDL concluded the symptoms were consistent with exposure to a growth regulator herbicide but could not
+             determine the specific herbicide responsible based on symptoms alone.
+                Submitted By:                     Dylan L. Mack
+                Role:                             Investigator
+
+  07/27/2026 Disposition Summary
+             This was a documentary pesticide exposure investigation only. No evidence was collected to assess the potential source of the
+             exposure or whether pesticides were used consistent with state or federal pesticide laws and regulations.
+                Submitted By:                     Aaron P. Kreider
+                Role:                             Compliance Officer
+
+
+Chronology of Events
+  06/22/2026 Intake Referral Filed
+                 Rodney Reynolds stated an application of dicamba injured three of his Enlist soybean fields.
+                Original Event:                   Intake Referral (Pesticide) #4141
+                Complainant:                      Rodney R Reynolds
+                Respondent:                       Unknown
+                Submitted By:                     Joseph D. Becovitz
+                Assigned To:                      Dylan L. Mack
+
+  06/23/2026 Case Created
+             Original Event:                      Case PS26-0217
+             Submitted By:                        Joseph D. Becovitz
+             Assigned To:                         Dylan L. Mack
+
+  06/24/2026 Investigator Called Complainant
+                Communication
+                    Spoke with complainant via telephone and set up a time of 3:30 pm on Thursday 6/25/26 to conduct onsite investigation.
+                Original Event:                   Investigation Activity (Pesticide) #10064
+                Subject:                          Rodney R Reynolds
+                Submitted By:                     Dylan L. Mack
+
+  06/25/2026 Investigator Met with Complainant
+          Photographs
+              On 06/25/2026, I, Investigator Mack, conducted an on-site investigation. I met with complainant Rodney Reynolds, who
+              identified three soybean fields he believed had sustained dicamba injury. The first field, located on 650 W just south of 700 S
+              in Adams County, exhibited minimal growth regulator symptoms, including leaf cupping and strapping, with symptoms being
+              more pronounced on new growth. The other two fields, located on 700 S just east of 650 W and separated by a wooded area,
+              exhibited moderate to severe growth regulator symptoms throughout the fields, with the newest growth showing the greatest
+              degree of injury. No observable patterns or other evidence were noted that would indicate any neighboring field as the likely
+              source of the injury. Following discussion of the investigation process, Mr. Reynolds elected to proceed with a documentary
+              investigation only. Photographs were taken, and samples were collected from each of the three fields for submission to the
+              Purdue Plant and Pest Diagnostic Laboratory (PPDL) for analysis.
+                     IMG_2088.jpeg (File 199170)
+
+
+
+
+                     IMG_2090.jpeg (File 199172)
+
+
+
+
+                     IMG_2091.jpeg (File 199173)
+
+
+
+
+                    Attachments
+
+
+
+
+                             File 199164           File 199165          File 199166          File 199167           File 199168          File 199169
+
+
+
+
+                             File 199171
+
+          Original Event:                   Investigation Activity (Pesticide) #10076
+          Subject:                          Rodney R Reynolds
+          Submitted By:                     Dylan L. Mack
+
+06/25/2026 Scope of Investigation Changed
+          Documentary Case
+              Following discussion of the investigation process, Mr. Reynolds elected to proceed with a documentary investigation only.
+              During the on-site investigation, no observable drift pattern or other evidence was identified that would indicate a specific
+              neighboring field as the likely source of the alleged injury. Due to the absence of an identifiable target field, a full investigation
+              would have required identifying and sampling multiple adjacent agricultural fields surrounding the affected areas. After
+              discussing these circumstances, Mr. Reynolds decided to proceed with a documentary case rather than pursue a full
+              investigation.
+          Original Event:                   Investigation Change #868
+          Submitted By:                     Dylan L. Mack
+06/25/2026 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #3898
+           Client:                   Rodney R Reynolds
+           Firm Representative:      Rodney Reynolds
+           Submitted By:             Dylan L. Mack
+           Attachments:              File 199534; Digital NOI 2.docx
+                                        https://ocm.oisc.purdue.edu/p/f/i/6Qf/1wD1/1wPM/PUi/zdB36og0zuXjametol3nxMXdAIFEeCs
+                                            lacNa2GlzQu4-
+
+
+06/25/2026 External Lab Sample Collected
+           Original Event:          External Lab Sample Collection #364547 (X26-6318F4)
+           Client:                  Rodney R Reynolds
+           Submitted By:            Dylan L. Mack
+           Lab:                     Purdue Plant and Pest Diagnostic Laboratory
+           Sample:                  X26-6318F4 | Soybean plant samples were collected from the 3 fields Mr. Reynolds was
+                                         concerned about.
+           Attachments:             File 199535; PPDL-3-OISC v4 (5.28.26).pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1wD1/1wPN/PUj/xB7yxif3Ks.Q.QUC7f327fPnWHDxkp4
+                                           uwZT1GkWAHvc-
+
+
+06/27/2026 Online Investigation Activity
+             Photographs
+                 Attached is an illustration of the samples collected during this investigation.
+                        Sample Map (File 199174)
+
+
+
+
+             Original Event:                   Investigation Activity (Pesticide) #10082
+             Submitted By:                     Dylan L. Mack
+
+06/29/2026 Received External Lab Report
+              "6-29-26
+              The photos show significant leaf deformation, including cupping, curling, strapping, and stunting, suggestive of exposure to a
+              growth regulator herbicide. Symptoms appear more similar to those of 2,4-D or clopyralid
+              than to dicamba. Since these plants are Enlist-type beans, it would make more sense that the damage is caused by a growth
+              regulator other than 2,4-D. That being said, I cannot confirm the exact type of growth regulator herbicide that could be
+              contributing to damage based on symptoms alone.
+              John Bonkowski"
+             Original Event:                   External Lab Report #364548 (X26-6318F4)
+             Submitted By:                     Dylan L. Mack
+             Sample:                           X26-6318F4
+             Attachments:                      File 199536; CondensedReport_Mack - PS26-0217 (three fields).pdf
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1wD1/1wPO/PUk/PgTOO7wfZyFMDOwn7.opi1gmRQgr
+                                                      QqfO5pdD1_YkhB4-
+  07/27/2026 Case Closed; Documentary Only
+                This was a documentary pesticide exposure investigation only. No evidence was collected to assess the potential source of
+                the exposure or whether pesticides were used consistent with state or federal pesticide laws and regulations.
+              Original Event:                    Compliance Activity #2890
+              Submitted By:                      Aaron P. Kreider
+
+  07/27/2026 Notice of Case Closure Mailed to Complainant
+             Original Event:          Outgoing Mail #5557
+             To:                      Rodney R Reynolds
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 201650; PS26-0217 - Rodney R. Reynolds - Case Closed Documentary Only Letter - 7-16-
+                                           2026.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6Qf/1wD1/1xo7/Qsq/eISJe10.p2k0mxf.cy64eho9LNGrQe9
+                                             M9aXbSlu5JDk-
+
+
+
+Chain of Custody
+No electronic chain of custody (CoC) found. Refer to paper CoC in instances where samples were collected.
+
+
+Outstanding Holds (as of 10/29/2026)
+No holds found
+
+
+                    This record was generated on October 29, 2026, 10:58 AM EDT. Information displayed may contain errors or omissions.
+                                    Official records may only be obtained directly from the Office of Indiana State Chemist.
+

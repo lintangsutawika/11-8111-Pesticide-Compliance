@@ -1,0 +1,464 @@
+                     This record was generated on October 29, 2026, 12:32 PM EDT. Information displayed may contain errors or omissions.
+                                     Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS24-0164
+    Agency         Office of Indiana State Chemist
+
+  Department       Pesticide
+
+   Originated      05/31/2024
+
+  Assigned To      Andrew R. Roth
+
+     Status        Closed
+
+
+Involved Parties
+              Complainant             Dave Rogers
+                                      Portland, IN 47371
+
+              Respondent              Kevin R Homan
+                                      Maria Stein, OH 45860
+
+                Agency                Purdue Receivables & Collections
+                                      West Lafayette, IN 47907
+
+
+
+Overviews
+  01/10/2025 Investigation Summary
+             I responded to a complaint of possible herbicide drift from an ag application to the property of Dave Rogers.
+                Garden plants and trees exhibited herbicide exposure symptoms. Plant samples were collected for assessment by the PPDL at
+                Purdue. Soil and plant samples were collected for analysis by the OISC Residue Lab.
+                I contacted Kevin Homan who confirmed he sprayed the adjacent field while winds were blowing toward the Rogers property.
+                The PPDL reported indicated the plant symptoms were consistent with herbicide exposure. The OISC Residue Lab detected
+                herbicide active ingredients from the tank mix in samples from the Rogers property.
+                Herbicide drift was confirmed and label violations were cited.
+                Submitted By:                     Andrew R. Roth
+                Role:                             Investigator
+                Drift:                            Confirmed
+
+  01/13/2025 Disposition Summary
+             No violation of section 65(10) of the Indiana Pesticide Use and Application Law for unknowingly applying a restricted use pesticide
+             in Indiana with an Ohio license instead of an Indiana Private Applicator permit was pursued. Compliance assistance was rendered.
+                Kevin R. Homan was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow label
+                directions regarding drift. A civil penalty in the amount of $1,000.00 was assessed for this violation pursuant to I.C. 15-16-5-66(d)
+                (10). Consideration was given to the fact a restricted use pesticide was involved and there was an adverse effect.
+                Submitted By:                     George Saxton
+                Role:                             Compliance Officer
+
+
+Chronology of Events
+  05/31/2024 Intake Referral Filed
+                 Complainant stated a herbicide application made to an adjacent farm field injured ornamentals and the garden on his
+                 property.
+                Original Event:                   Intake Referral (Pesticide) #3444
+                Complainant:                      Dave Rogers
+                Respondent:                       Unknown
+                Submitted By:                     Joseph D. Becovitz
+                Assigned To:                      Andrew R. Roth
+
+  05/31/2024 Investigator Called Complainant
+           Communication
+               On May 31, I spoke with Dave Rogers who reported he saw a pull-behind sprayer make an application to the field south of his
+               property in windy conditions. He indicated plants in his garden and an apple tree at the back of the property were adversely
+               affected. Mr. Rogers stated he has had drift issues in the past and, after talking with a neighbor who had OISC investigate a
+               complaint in the past, he decided to file a complaint. The fields on both side of the road at the site are believed to be farmed
+               by Kevin Homan.
+           Original Event:                  Investigation Activity (Pesticide) #7398
+           Subject:                         Dave Rogers
+           Submitted By:                    Andrew R. Roth
+
+05/31/2024 Case Created
+           Original Event:                  Case PS24-0164
+           Submitted By:                    Joseph D. Becovitz
+           Assigned To:                     Andrew R. Roth
+
+06/03/2024 Investigator Met with Complainant
+           Interaction
+               On June 3, I met Mr. Rogers at his residence on CR100 South in Jay County. He indicated he did not remember what day he
+               saw the sprayer in the field but symptoms developed on his garden plants a few days after the application was made. We
+               looked at plants in the garden, which was 25-30 feet from the field, at the back of the property. Tomato, squash and potato
+               plants had distorted, necrotic and scorched leaves. Onions also exhibited chlorotic tissue. Grass along the field had been
+               mowed but was visibly chlorotic in a pattern spanning into the Rogers property. Leaves on an apple tree near the garden
+               exhibited necrotic spotting.
+
+               I photographed the site and collected plant samples from the apple tree and another deciduous tree near the driveway for
+               assessment by the Plant & Pest Diagnostic Lab (PPDL) at Purdue. Mr. Rogers stated he had been watering the garden in
+               hopes the plants would recover. I explained that, because the plants were small, I would need to collect most of them to have
+               enough plant material to perform residue analysis. Mr. Rogers indicated he would prefer to keep nursing the plants so I
+               collected a soil sample from the garden. I collected foliage samples from the apple tree and from a tree in the front yard as a
+               comparative control. Soil and vegetation samples were also collected from the target field. The samples were submitted to
+               the OISC Residue Lab for analysis.
+           Photographs
+               Photos from the site and an aerial photo of the area.
+                     Attachments
+
+
+
+
+                             File 161484          File 148493          File 148494        File 148495          File 148496         File 148497
+
+
+
+
+                             File 148498          File 148500          File 148501        File 148503          File 148504         File 148506
+
+
+
+
+                             File 148508          File 148509          File 148510        File 148511          File 148512
+
+           Original Event:                  Investigation Activity (Pesticide) #7399
+           Subject:                         Dave Rogers
+           Submitted By:                    Andrew R. Roth
+
+06/03/2024 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #2218
+           Client:                   Dave Rogers
+           Firm Representative:      Dave Rogers
+           Submitted By:             Andrew R. Roth
+           Photos:
+                                                 File 148513
+
+06/03/2024 External Lab Sample Collected
+           Original Event:          External Lab Sample Collection #300816 (X24-2886C8)
+           Client:                  Dave Rogers
+           Submitted By:            Andrew R. Roth
+           Lab:                     Purdue Plant and Pest Diagnostic Laboratory
+           Sample:                  X24-2886C8 | Mr. Rogers wanted to keep and nurse the garden plants so plant samples were
+                                        collected from two trees including the apple. Photos from the site, including the garden
+                                        plants, were submitted to the PPDL with the physical samples from the trees.
+           Photos:
+
+
+
+
+                                                 File 148514
+
+06/03/2024 Residue Samples Collected
+           Original Event:         Residue Collection #300819 (24-4-0493 4)
+           Client:                 Dave Rogers
+           Submitted By:           Andrew R. Roth
+           Sample:                 24-4-0493 4 | Veg; Ctrl; OFF-T, Front Yard
+           Sample:                 24-4-0494 7 | Veg; Comp; OFF-T, Back Yard
+           Sample:                 24-4-0495 2 | Veg; Comp; Target
+           Sample:                 24-4-0496 8 | Soil; Comp; 0-2"; OFF-T, Garden
+           Sample:                 24-4-0497 5 | Soil; Comp; 0-2"; Target
+
+06/03/2024 New Respondent Identified
+            Respondent Identified
+                Mr. Rogers reported the fields adjacent to his property, including the one near the garden, are farmed by Kevin Homan. I
+                contacted Mr. Homan who confirmed he farmed the two fields at the site. Mr. Homan, who holds an Ohio Private Applicator
+                license, reportedly applied Resicore, Atrazine and Buccaneer. I informed Mr. Homan that he is required to have a Private
+                Applicator permit, issued by the OISC, to apply a restricted-use pesticide (RUP), such as atrazine, in Indiana. He indicated he
+                was unaware he needed an Indiana permit. I explained the process of obtaining a permit through reciprocity. Mr. Homan
+                subsequently submitted an application to the OISC for an Indiana Private Applicator permit.
+            Original Event:                  Investigation Change #506
+            Respondent:                      Kevin R Homan
+            Submitted By:                    Andrew R. Roth
+
+06/04/2024 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #846
+           Submitted By:             Andrew R. Roth
+           Target Analyte:           Resicore
+           Target Analyte:           Atrazine
+           Target Analyte:           Buccaneer 5
+           PPLS Labels:              055467-00015-20180920.pdf
+                                       https://www3.epa.gov/pesticides/chem_search/ppls/055467-00015-20180920.pdf
+
+                                             062719-00693-20170524.pdf
+                                               https://www3.epa.gov/pesticides/chem_search/ppls/062719-00693-20170524.pdf
+
+                                             066222-00036-20211110.pdf
+                                               https://www3.epa.gov/pesticides/chem_search/ppls/066222-00036-20211110.pdf
+06/05/2024 Received External Lab Report
+              The photos show significant leaf distortion of tomatoes which is suspected to be related to a growth regulator exposure
+              (potentially clopyralid). Multiple plant species, including cucurbit, asparagus (fern), and onions show marginal or interveinal
+              leaf chlorosis and/or necrosis. These symptoms could be associated with atrazine and, potentially, mesotrione.
+
+                  Turfgrass near the field edge shows necrosis in a drift pattern leading toward the landscape.
+
+                  Necrotic spotting on apple might be injury-related, but it is still unclear.
+
+                  The hawthorn(?) shows a large number of holes in the foliage which is caused by some sort of chewing insect. No insects
+                  were observed on the sample at the time of triage.
+
+                  John Bonkowski
+             Original Event:                    External Lab Report #301124 (X24-2886C8)
+             Submitted By:                      Andrew R. Roth
+             Sample:                            X24-2886C8
+             Attachments:                       File 148888; 24-0164FinalReport.pdf
+                                                   https://ocm.oisc.purdue.edu/p/f/i/6Qf/1g9y/1gkQ/CJq/zIp2nUeVnX43QKzyHFkVKUAEW.A0le
+                                                       0OKY7s8oVLe4c-
+
+
+06/11/2024 Investigator Received Fax/Email from Applicator
+             Records
+                  On June 11, I received an email from Mr. Homan with photos of a Pesticide Investigation Inquiry he completed for the
+                  application. He also included photos of paperwork requesting reciprocity from the OISC for his Ohio applicator license. He
+                  later mailed the forms to the OISC. The original inquiry form was scanned and added to the case.
+
+                  According to Mr. Homan, he sprayed the field adjacent to the Rogers property on May 24 starting at 10am with a tank mix
+                  containing the following:
+
+                  -Resicore EPA Reg#62719-693, active ingredients acetochlor, clopyralid and mesitrione
+                  -Atrazine 4L EPA Reg#66222-36, active ingredient atrazine
+                  -Buccaneer 5 EPA Reg#55467-15, active ingredient glyphosate
+
+                  Winds were reported as blowing from the southeast, toward the Rogers property, at 6-8 mph at the start of the application.
+                        Attachments
+                            File 151197; 24-0164PIHoman.pdf
+                               https://ocm.oisc.purdue.edu/p/f/i/6Qf/1g9y/1gWy/DkF/ckgC8SYr0EoZ4vPdNZVVzIPA2rSeOn7qH8eynSLW8zw-
+
+             Original Event:                    Investigation Activity (Pesticide) #7551
+             Subject:                           Kevin R Homan
+             Submitted By:                      Andrew R. Roth
+
+01/08/2025 Received Residue Lab Report Current
+             Investigatory Summary
+                  The OISC Residue Lab analyzed the samples for the herbicide active ingredients in Resicore and Atrazine 4L.
+
+                  All four active ingredients were detected in the vegetation and soil collected from the target field.
+                  Three active ingredients were detected at quantifiable levels in the soil from the garden and in the two foliage samples from
+                  trees in the front and back yards.
+                  Levels were higher in the foliage sample from the tree in the back yard than in the sample from the front yard, thus
+                  establishing a gradient.
+           First Page of Lab Report
+
+
+
+
+           Original Event:                  Residue Lab Report #317465 (300819-R2975)
+           Submitted By:                    SYSTEM
+           Lab Report:                      Lab Report 300819-R2975.pdf
+
+01/10/2025 Online Investigation Activity
+           Label Use
+               Herbicide active ingredients from the tank mix were detected in samples collected from the Rogers property. The evidence at
+               the site, the application information and wind conditions provided by Mr. Homan and the lab reports support an incident of
+               off-target herbicide movement from the application site to the Rogers property.
+
+               The Resicore label reads, in part, "Avoid spray drift onto adjacent crop or non-crop areas." While the samples were not
+               analyzed for glyphosate, the Buccaneer 5 label reads, in part, "The pesticide must only be applied when the potential for drift
+               to adjacent sensitive areas (e.g. residential areas, bodies of water, known habitat for threatened or endangered species, non-
+               target crops) is minimal (e.g. when wind is blowing away from the sensitive areas)."
+
+               Compliance assistance was rendered for the reciprocal Indiana Private Applicator permit.
+           Original Event:                  Investigation Activity (Pesticide) #8088
+           Submitted By:                    Andrew R. Roth
+           PPLS Labels:                     055467-00015-20180920.pdf
+                                               https://www3.epa.gov/pesticides/chem_search/ppls/055467-00015-20180920.pdf
+
+                                            062719-00693-20170524.pdf
+                                              https://www3.epa.gov/pesticides/chem_search/ppls/062719-00693-20170524.pdf
+01/13/2025 Proposed Judgement; Civil Penalty Assessed
+            No Violation
+                 No violation of section 65(10) of the Indiana Pesticide Use and Application Law for unknowingly applying a restricted use
+                 pesticide in Indiana with an Ohio license instead of an Indiana Private Applicator permit was pursued. Compliance assistance
+                 was rendered.
+            Civil Penalty
+                 Kevin R. Homan was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow
+                 label directions regarding drift. A civil penalty in the amount of $1,000.00 was assessed for this violation pursuant to I.C. 15-
+                 16-5-66(d)(10). Consideration was given to the fact a restricted use pesticide was involved and there was an adverse effect.
+            Original Event:                    Judgement #1818
+            Primary:                           Kevin R Homan
+            Submitted By:                      George Saxton
+            Legal Citation:                    IC 15-16-5-65(2)
+            Penalty Amount:                    1000
+
+02/12/2025 Notice of Proposed Enforcement Mailed to Target
+           Original Event:          Outgoing Mail #3936
+           To:                      Kevin R Homan
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7022 2410 0002 6982 7217
+           Enclosed:                Notice of Proposed Enforcement
+           Attachments:             File 164130; PS24-0164 Proposed CIT-CP - Kevin R. Homan 2-12-25.docx
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1g9y/1lkz/GHg/18ug_N_BkjEuOwj7i9GiKCJROgNK_lA0
+                                           HLEXxlzOezU-
+
+
+03/06/2025 Mail Confirmation Not Received for Target
+              According to USPS tracking, there was a delivery attempt on March 4, 2025. Certified mail is assumed to have not been
+              received.
+            Original Event:                    Compliance Receipt #2781
+            Subject:                           Kevin R Homan
+            Submitted By:                      Jacob A. Hatfield
+            USPS:                              7022 2410 0002 6982 7217
+            Attachments:                       File 165538; CM 7022 2410 0002 6982 7217 - Kevin R. Homan - PS24-0164 - USPS Tracking
+                                                    Delivery Attempt 3-4-2025.pdf
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1g9y/1lSJ/H3Y/_57YEVztxD5hZs7sYFx2E2aaHPLj1PdQ
+                                                      VX.4J9ke7kI-
+
+
+03/06/2025 Mail Confirmation Assumed for Target
+              As of March 6, 2025, regular mail has not been returned to OISC. It is assumed to have been received.
+            Original Event:                    Compliance Receipt #2782
+            Subject:                           Kevin R Homan
+            Submitted By:                      Jacob A. Hatfield
+
+03/06/2025 Judgement; Civil Penalty Assessed
+            No Violation
+                 No violation of section 65(10) of the Indiana Pesticide Use and Application Law for unknowingly applying a restricted use
+                 pesticide in Indiana with an Ohio license instead of an Indiana Private Applicator permit was pursued. Compliance assistance
+                 was rendered.
+            Civil Penalty
+                 Kevin R. Homan was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow
+                 label directions regarding drift. A civil penalty in the amount of $1,000.00 was assessed for this violation pursuant to I.C. 15-
+                 16-5-66(d)(10). Consideration was given to the fact a restricted use pesticide was involved and there was an adverse effect.
+            Original Event:                    Judgement #1891
+            Primary:                           Kevin R Homan
+            Submitted By:                      George Saxton
+            Legal Citation:                    IC 15-16-5-65(2)
+            Penalty Amount:                    1000
+
+03/12/2025 Notice of Enforcement Mailed to Target
+           Original Event:         Outgoing Mail #4055
+           To:                     Kevin R Homan
+           Submitted By:           Jacob A. Hatfield
+           USPS:                   7020 3160 0001 0012 6414
+           Enclosed:               Notice of Enforcement
+           Attachments:
+                                             File 165886; PS24-0164 Final CIT-CP - Kevin R. Homan 3-12-25.docx
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1g9y/1m2h/H9A/15c2XYtmUwWUNJIM8szuKMm3oAB
+                                                    zchNDSWrOS3u_cnA-
+
+
+03/20/2025 Received Mail Confirmation for Target
+           Original Event:          Compliance Receipt #2820
+           Subject:                 Kevin R Homan
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7020 3160 0001 0012 6414
+           Received:                03/20/2025
+           Attachments:             File 167330; CM 7020 3160 0001 0012 6414 - Kevin R. Homan - PS24-0164 - Received 3-20-
+                                         2025.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1g9y/1msY/HwS/0B7kK24w3QVBa70rSMFwP7ZcNKC_
+                                           NkHZwJDZwdWbPNo-
+
+
+05/20/2026 Penalty Payment Not Received for Applicator
+              As of May 20, 2026, Kevin R Homan has not paid the $1,000.00 civil penalty. The case will be forwarded to collections.
+            Original Event:                  Compliance Receipt #3309
+            Subject:                         Kevin R Homan
+            Submitted By:                    Jacob A. Hatfield
+            Payment Expected:                $1,000.00
+            Payment Received:                $0
+
+05/20/2026 Sent to Collections
+              As of May 20, 2026, Kevin R Homan had not paid the $1,000.00 civil penalty. The case was closed and forwarded to
+              collections.
+            Original Event:                  Compliance Activity #2804
+            Primary:                         Kevin R Homan
+            Agency:                          Purdue Receivables & Collections
+            Submitted By:                    Jacob A. Hatfield
+
+05/20/2026 Notice of Case Closure Mailed to Applicator
+              Notification of collection proceedings
+            Original Event:                  Outgoing Mail #5339
+            To:                              Kevin R Homan
+            Submitted By:                    Jacob A. Hatfield
+            Enclosed:                        Notice of Case Closure
+            Attachments:                     File 195823; PS24-0164 - Kevin R. Homan - Case Closed Letter - CP FWD.docx
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1g9y/1vDr/OWr/Zo_3gg1ObYOIKNLXXqzd2XlziOiy4dpd
+                                                    K2UD0D7YjDw-
+
+
+05/20/2026 Notice of Case Closure Mailed to Complainant
+           Original Event:          Outgoing Mail #5340
+           To:                      Dave Rogers
+           Submitted By:            Jacob A. Hatfield
+           Enclosed:                Notice of Case Closure
+           Attachments:             File 195824; PS24-0164 - Dave Rogers - Case Closed Letter 5-20-2026.docx
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1g9y/1vDs/OWs/EEGYWvYFkWNT8khFWCndU3CNGs
+                                           T6eAl9MU.yCSCnFYY-
+
+
+06/08/2026 Compliance Activity
+             We discovered an email address for Kevin R. Homan that needed to be documented for future use. The email was added to
+             his PLANTS account.
+            Original Event:                  Compliance Activity #2831
+            Primary:                         Kevin R Homan
+            Submitted By:                    Joni D. Herman
+
+06/08/2026 Compliance Activity
+             On June 8, 2026, I attempted to contact Mr. Homan due to non-payment of his civil penalty. I left a message.
+            Original Event:                  Compliance Activity #2832
+            Primary:                         Kevin R Homan
+            Submitted By:                    Aaron P. Kreider
+
+06/09/2026 Compliance Activity
+             On June 9, 2026, I received a message from Mr. Homan. He was requesting information on how to make the payment.
+              Original Event:                 Compliance Activity #2833
+              Primary:                        Kevin R Homan
+              Submitted By:                   Aaron P. Kreider
+
+  06/09/2026 Response Mailed to Applicator
+                On June 9, 2026, Kevin Homan requested an email on how to proceed with paying the civil penalty. I sent him an email stating
+                he needs to send check or money order made payable to the Office of Indiana State Chemist and that the collection
+                proceedings would be placed on hold for two (2) weeks to allow time for the payment to be received. If OISC does not receive
+                the payment by June 23, 2026, collection proceedings will continue.
+              Original Event:                 Outgoing Mail #5431
+              To:                             Kevin R Homan
+              Submitted By:                   Jacob A. Hatfield
+              Enclosed:                       Response
+              Attachments:                    File 197409; PS24-0164 - Kevin R. Homan - Collections Proceeding on Hold Until 6-23-2026.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1g9y/1w58/Pm1/uGI7Xgv7CmaoAo0CCHYtRlC9kfgukJ
+                                                     6OFwNn7RpYSRs-
+
+                                              File 197410; PS24-0164 - Kevin R. Homan Email Delivery Receipt- Collections Proceeding on
+                                                   Hold Until 6-23-2026.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1g9y/1w58/Pm2/wbM6UleuhAcnFCQPyaeAn3XQfUV7Q
+                                                     yoOIgXk7k8oD_w-
+
+
+  07/20/2026 Collections Referral Mailed to Collections Agency
+                Case sent for Purdue Collections via email to the BioChem Business Office group. Copy of enforcement letter, case report,
+                certified mail documentation, and case closed letter included in the email.
+              Original Event:                 Outgoing Mail #5546
+              To:                             Purdue Receivables & Collections
+              Submitted By:                   Jacob A. Hatfield
+              Enclosed:                       Collections Referral
+              Attachments:                    File 201193; Purdue Collections - PS24-0164 Kevin R. Homan Email 7-20-2026.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1g9y/1xii/Ql3/u2ppKRpC2WCq9Dp.cTaUAnG2RaiOB.O
+                                                     Kf1LQ9YIOtCU-
+
+
+
+Chain of Custody
+  06/04/2024 Sample 24-4-0493 4
+             Original Event:                  Chain of Custody #12793 (24-4-0493 4)
+             06/03/2024 12:00:                Sample Collected by Andrew R. Roth (Intact)
+             06/04/2024 12:23:                Sample Delivered to Vicki L. Vauters (Intact)
+             06/04/2024 12:23:                Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/04/2024 Sample 24-4-0494 7
+             Original Event:                  Chain of Custody #12794 (24-4-0494 7)
+             06/03/2024 12:00:                Sample Collected by Andrew R. Roth (Intact)
+             06/04/2024 12:23:                Sample Delivered to Vicki L. Vauters (Intact)
+             06/04/2024 12:23:                Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/04/2024 Sample 24-4-0495 2
+             Original Event:                  Chain of Custody #12795 (24-4-0495 2)
+             06/03/2024 12:00:                Sample Collected by Andrew R. Roth (Intact)
+             06/04/2024 12:23:                Sample Delivered to Vicki L. Vauters (Intact)
+             06/04/2024 12:23:                Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/04/2024 Sample 24-4-0496 8
+             Original Event:                  Chain of Custody #12796 (24-4-0496 8)
+             06/03/2024 12:00:                Sample Collected by Andrew R. Roth (Intact)
+             06/04/2024 12:23:                Sample Delivered to Vicki L. Vauters (Intact)
+             06/04/2024 12:23:                Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/04/2024 Sample 24-4-0497 5
+             Original Event:                  Chain of Custody #12797 (24-4-0497 5)
+             06/03/2024 12:00:                Sample Collected by Andrew R. Roth (Intact)
+             06/04/2024 12:23:                Sample Delivered to Vicki L. Vauters (Intact)
+             06/04/2024 12:23:                Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 10/29/2026)
+No holds found
+This record was generated on October 29, 2026, 12:32 PM EDT. Information displayed may contain errors or omissions.
+                Official records may only be obtained directly from the Office of Indiana State Chemist.
+

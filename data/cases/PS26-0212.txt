@@ -1,0 +1,394 @@
+                     This record was generated on October 27, 2026, 12:10 PM EDT. Information displayed may contain errors or omissions.
+                                     Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS26-0212
+    Agency         Office of Indiana State Chemist
+
+  Department       Pesticide
+
+   Originated      06/22/2026
+
+  Assigned To      Garret A. Creason
+
+     Status        Closed
+
+
+Involved Parties
+              Complainant              Lais Ann McCartney
+                                       Greenfield, IN 46140
+
+              Respondent               Hancock County Facilities Management
+                                       Greenfield, IN 46140
+
+              Respondent               Mario Cavaletto
+                                       Greenfield, IN 46140
+
+
+
+Overviews
+  07/22/2026 Investigation Summary
+             Mrs. McCartney stated that she inhaled a herbicide after it had been applied to the grounds of the Hancock County Purdue
+             Extension office on June 18, 2026. It was found that on that date, Hancock County Employee Mario Cavaletto, had made an
+             application of Hi-Yeild Killz All, EPA Reg# 7401-506. During the course of this investigation, residue samples from the application
+             area were collected including a swab of the birdbath that was in close proximity to where Mrs. McCartney stated she was
+             standing, as well as the shirt Mrs. McCartney stated she was wearing when the incident took place. Mrs. McCartney and Hancock
+             County were both able to provide video documentation that indicated the application had ceased 4 minutes and 59 seconds prior
+             to Mrs. McCartney walking out of the building. The OISC residue lab did not detect any of the active ingredient (Glyphosate) on
+             the article of clothing provided by Mrs. McCartney, nor the birdbath near where the incident took place. Based on the evidence
+             collected in this investigation it does not appear that a direct pesticide drift event took place.
+                Submitted By:                     Garret A. Creason
+                Role:                             Investigator
+
+  09/01/2026 Disposition Summary
+             No violation of the Indiana Pesticide Use and Application Law was documented at this time.
+                Submitted By:                     Aaron P. Kreider
+                Role:                             Compliance Officer
+
+
+Chronology of Events
+  06/22/2026 Intake Referral Filed
+                 Lais McCartney stated she inhaled herbicide mist as she exited the building where she worked on June 18, 2026. Ms.
+                 McCartney stated a county employee had just completed applying herbicide outside her building in windy conditions at the
+                 time of the exposure.
+                Original Event:                   Intake Referral (Pesticide) #4136
+                Complainant:                      Lais Ann McCartney
+                Respondent:                       Unknown
+                Submitted By:                     Joseph D. Becovitz
+                Assigned To:                      Garret A. Creason
+                Attachments:                      File 198807; HY KILLZALL 2.5 Gal 0223-REG1_LABEL.pdf
+                                                     https://ocm.oisc.purdue.edu/p/f/i/6Qd/1wCm/1wCl/PIz/EFU0IEhsfuCpyoOfe1RA39lDXkoxX9F
+                                                         sECHqIvR0uEc-
+
+                                                  File 198805; Lais building info.png
+                                                     https://ocm.oisc.purdue.edu/p/f/i/6Qd/1wCm/1wCl/PIx/hpHXblcxRfxqAbYhwhETeOcQHu3GL
+                                                         GQmaLr2wl9aWn4-
+
+                Photos:
+                                                File 198806
+
+06/22/2026 Investigator Called Complainant
+           Communication
+               On June 22, 2026 I called Lais McCartney and set up a time for a site visit with her for June 23, 2026 at 1:00pm.
+           Original Event:                  Investigation Activity (Pesticide) #10048
+           Subject:                         Lais Ann McCartney
+           Submitted By:                    Garret A. Creason
+
+06/22/2026 Case Created
+           Original Event:                  Case PS26-0212
+           Submitted By:                    Joseph D. Becovitz
+           Assigned To:                     Garret A. Creason
+
+06/23/2026 Residue Samples Collected
+           Original Event:         Residue Collection #363863 (26-4-1126 5)
+           Client:                 Lais Ann McCartney
+           Submitted By:           Garret A. Creason
+           Sample:                 26-4-1126 5 | Swab (Water); Trip Blank
+           Sample:                 26-4-1127 7 | Swab (Water); Ctrl; Wall; Building
+           Sample:                 26-4-1128 3 | Swab (Water); Grab; OFF-T
+           Sample:                 26-4-1129 6 | Swab (Water); Grab; Target
+           Sample:                 26-4-1130 6 | Veg; Grab; Target
+           Sample:                 26-4-1131 0 | Article; Grab; Shirt from complainant
+
+06/23/2026 Investigator Met with Complainant
+           Interaction
+               On June 23, 2026 I met with Mrs. McCartney at the Hancock County Purdue Extension Office. Mrs. McCartney walked me
+               through what took place during the incident on June 18, 2026. Mrs. McCartney stated that she walked out of the main doors
+               on the west side of the building approximately one minute after the applicator was done applying. Mrs. McCartney stated that
+               she walked directly across the parking lot from the main doors, to where she was parked in the southeastern most parking
+               spot. She stated that while she was next to her vehicle is when she believes she was exposed to the product that was
+               applied.
+
+               While on site, photographs were collected of where Mrs. McCartney stated the incident took place as well as the grounds
+               around the building. It appeared that vegetation along the drives to the parking lot is where the product was applied, as
+               indicated by the yellowing vegetation. Swab samples were collected. Approximately 10 feet from where the complainant was
+               standing was a plastic bird bath. A swab sample was collected from the bird bath. Mrs. McCartney was also able to provide
+               an unwashed shirt that she stated she was wearing during the incident.
+           Original Event:                  Investigation Activity (Pesticide) #10058
+           Subject:                         Lais Ann McCartney
+           Submitted By:                    Garret A. Creason
+
+06/23/2026 New Respondent Identified
+           Original Event:         Investigation Change #869
+           Respondent:             Hancock County Facilities Management
+           Submitted By:           Garret A. Creason
+
+06/23/2026 New Respondent Identified
+           Original Event:         Investigation Change #870
+           Respondent:             Mario Cavaletto
+           Submitted By:           Garret A. Creason
+
+06/23/2026 Investigator Met with Complainant
+           Photographs
+               Photographs taken of the grounds a the Hancock County Purdue Extension Office.
+20260623_170925028_iOS.jpg (File 199475)
+20260623_170952999_iOS.jpg (File 199480)
+                      Attachments
+
+
+
+
+                              File 199476         File 199478          File 199479         File 199481         File 199482        File 199483
+
+
+
+
+                              File 199484         File 199485          File 199486
+
+            Original Event:                  Investigation Activity (Pesticide) #10106
+            Subject:                         Lais Ann McCartney
+            Submitted By:                    Garret A. Creason
+
+06/23/2026 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #1142
+           Submitted By:             Garret A. Creason
+           Target Analyte:           Killzall 4
+           PPLS Labels:              007401-00506-20160916.pdf
+                                        https://www3.epa.gov/pesticides/chem_search/ppls/007401-00506-20160916.pdf
+
+
+06/24/2026 Notice of Inspection Issued
+              NOI sent along with PII via email
+            Original Event:                  Notice of Inspection #3900
+            Client:                          Hancock County Facilities Management
+            Firm Representative:             Cory Taylor
+            Submitted By:                    Garret A. Creason
+
+06/25/2026 Investigator Met with Applicator
+            Interview
+                On June 25, 2026 I met with Facilities Manager Cory Taylor, Applicator Mario Cavaletto, and Hancock County Commissioner
+                Gary McDaniel at the Facilities Management building in Greenfield, IN. Upon arrival Mr. Taylor showed me the application
+                equipment and pesticide product that was used for the application made on June 18, 2026. Mr. Cavaletto then stated that on
+                the day of the application he spoke with Extension Director Mandy Grey and Master Gardener Heather Melton to determine
+                which areas would be treated around the building. Mr. Cavaletto stated that Mrs. Melton walked him around the property
+                showing him the areas. Mr. Melton stated that he then began the application and would stop whenever a person was nearby
+                or would walk out of the building.
+
+                Mr. Taylor then took us to his office where he had video recordings from the building on the day of the application.
+                Commissioner McDaniel stated that Hancock County has video cameras on nearly all of their buildings. I was able to watch
+                the recording with Mr. Taylor, Mr. Cavaletto, and Commissioner McDaniel where they were able to walk through the entire
+                application. On the recording it shows Mr. Cavaletto driving away from the Extension Office at 12:07:32. Mr. Cavaletto stated
+                that prior to driving away he was checking his phone and putting equipment away, and had not been applying product for a
+                few minutes. At 12:09:32, you can see Mrs. McCartney walk out of the building from the front door, walk to a black car in the
+                front parking row, then walk over to the area where she stated she was exposed to the pesticide.
+
+                Mr. Taylor stated that he would provide all video to OISC and would have it available the following week.
+            Statement
+                Statement provided by Mr. Cavaletto.
+                      Attachments
+                          File 199538; statement_260701_121032.pdf
+                             https://ocm.oisc.purdue.edu/p/f/i/6Qd/1wCm/1wPT/PUm/85_QeK0lcG7TBBw1WMIqatPBxORIsNgSYOD2akn.qD4-
+
+            Photographs
+                Photographs of the application equipment and the products used during the application.
+                      Attachments
+
+
+
+
+                                File 199539          File 199540         File 199541
+
+           Screenshots
+               Screenshots provided by Mr. Taylor of communication between him and the Extension Director regarding the incident.
+                      Attachments
+                          File 199543; IMG_0650.PNG
+                             https://ocm.oisc.purdue.edu/p/f/i/6Qd/1wCm/1wPT/PUr/Ao05MxOS0XyMypFrKa1jG718WH47IzSDv_kvu0p9zTY-
+
+                             File 199544; IMG_0651.PNG
+                                https://ocm.oisc.purdue.edu/p/f/i/6Qd/1wCm/1wPT/PUs/9yeneQ8EcOLdzKbt6RDuOTXcxv95RY3EfP2x7ghjPps-
+
+                             File 199545; IMG_0652.PNG
+                                https://ocm.oisc.purdue.edu/p/f/i/6Qd/1wCm/1wPT/PUt/X7gHcMg6nyN_mT_9u4w7MwHYfo8vL.85b1kISN6CDw8-
+
+           Original Event:                     Investigation Activity (Pesticide) #10118
+           Subject:                            Mario Cavaletto
+           Submitted By:                       Garret A. Creason
+
+06/25/2026 Investigator Met with Applicator
+           Investigation Inquiry
+               PII provided by Mr. Cavaletto.
+                      Attachments
+                          File 199568; pii_260701_124318.pdf
+                             https://ocm.oisc.purdue.edu/p/f/i/6Qd/1wCm/1wQ1/PUQ/pW0M.3VOpIexkkMHMD3YAOwLmry7PE4BLn7gDZs9x8c-
+
+                Inquiry Overview
+                      Non-Certified Applicator Mario Cavaletto
+                      Company                 Hancock County
+                      Target Field            Hancock County Purdue Extension Office
+
+                Tank Mix
+                      Product EPA             Rate
+                      Killzall 4+ 7401-506 38oz to 25 gallons
+
+                Application Date
+                      Date           Start    End
+                      06/18/2026 11:15am 12:07pm
+           Original Event:                     Investigation Activity (Pesticide) #10121
+           Subject:                            Mario Cavaletto
+           Submitted By:                       Garret A. Creason
+           PPLS Labels:                        007401-00506-20160916.pdf
+                                                  https://www3.epa.gov/pesticides/chem_search/ppls/007401-00506-20160916.pdf
+
+
+06/29/2026 Investigator Met with Applicator
+           Interaction
+               On June 29, 2026 Mr. Taylor provided a USB drive with the camera recordings from the Extension Office on June 18. Due to
+               the large file size, it cannot be uploaded into this case. OISC will maintain record of the video recording.
+           Original Event:                     Investigation Activity (Pesticide) #10119
+           Subject:                            Hancock County Facilities Management
+           Submitted By:                       Garret A. Creason
+
+07/01/2026 Investigation Activity
+           Activity
+               Sample diagram indicating where residue samples were collected during the site visit.
+                      Sample Map.jpg (File 199509)
+
+
+
+
+           Original Event:                 Investigation Activity (Pesticide) #10108
+           Submitted By:                   Garret A. Creason
+
+07/01/2026 Investigation Activity
+           Activity
+               On June 22, 2026 Mr. McCartney provided me with a Box file containing video recordings from her husbands vehicle from the
+               day of the incident, June 18. On July 1, 2026 I reviewed the video recordings. In file titled GRMN3426, it shows Mr. Cavaletto
+               spraying around the Mailbox. In the video Mr. Cavaletto appears to stop spraying at 12:04:56. He then began putting away his
+               equipment. In video titled GRMN3428, it shows Mr. Cavaletto driving away at 12:06:56.
+
+               In video GRMN3431, it shows Mr. McCartney enter the frame at 12:09:41, then walk into the area she stated the exposure
+               took place at 12:09:55.
+
+               The videos provided by Mrs. McCartney indicate approximately a 4 minute and 59 second time span from the time Mr.
+               Cavaletto stopped spraying to when Mrs. McCartney walked into the area where she stated the exposure took place.
+           Original Event:                 Investigation Activity (Pesticide) #10123
+           Subject:                        Lais Ann McCartney
+           Submitted By:                   Garret A. Creason
+
+07/20/2026 Received Residue Lab Report Current
+           Investigatory Summary
+               On July 21, 2026 the OISC Residue Lab submitted the residue analysis. The samples were analyzed for Glyphosate and
+               AMPA(the breakdown product of Glyphosate). Glyphosate was detected in the target samples. The article of clothing
+               collected form Mrs. McCartney did not contain any glyphosate. The swab sample of the birdbath(26-4-1128), which was
+               approximately 10 feet from where Mrs. McCartney stated she was standing when the reported exposure took place, also did
+               not have any glyphosate present.
+            First Page of Lab Report
+
+
+
+
+            Original Event:                  Residue Lab Report #366406 (363863-R4050)
+            Submitted By:                    SYSTEM
+            Lab Report:                      Lab Report 363863-R4050.pdf
+
+07/22/2026 Investigation Activity
+            Hi Yeild Killz All 4+
+                On July 22, 2026 I conducted a label review of the Hi-Yeild Killz All 4+ product, EPA Reg# 7401-506. No label use violations
+                were found for Mr. Cavaletto's June 18, 2026 application.
+                      Attachments
+                          File 201309; Hi Yeild Killz all.pdf
+                             https://ocm.oisc.purdue.edu/p/f/i/6Qd/1wCm/1xkt/QmV/L_r4.HzLc_kUaexnMfhfHACz1KYaccxpsdh7IVSG0h0-
+
+            Original Event:                  Investigation Activity (Pesticide) #10236
+            Subject:                         Mario Cavaletto
+            Submitted By:                    Garret A. Creason
+            PPLS Labels:                     007401-00506-20160916.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/007401-00506-20160916.pdf
+
+
+07/22/2026 Investigator Received Fax/Email from Complainant
+            Communication
+                Original Email complaint received from Mrs. McCartney on June 19, 2026.
+                      Attachments
+                          File 201312; McCartney Complaint Email.pdf
+                             https://ocm.oisc.purdue.edu/p/f/i/6Qd/1wCm/1xkw/QmY/424Huk9aGk1s_El2dLG_uoOTJh2M5md2UG.Z1tpxkII-
+
+            Original Event:                  Investigation Activity (Pesticide) #10237
+            Subject:                         Lais Ann McCartney
+            Submitted By:                    Garret A. Creason
+
+09/01/2026 Case Closed; No Violation
+              No violation of the Indiana Pesticide Use and Application Law was documented at this time.
+              Original Event:                  Compliance Activity #2919
+              Submitted By:                    Aaron P. Kreider
+
+  09/02/2026 Notice of Case Closure Mailed to Complainant
+                A case-closed notification was also sent via email to Mrs. McCartney.
+              Original Event:                  Outgoing Mail #5645
+              To:                              Lais Ann McCartney
+              Submitted By:                    Jacob A. Hatfield
+              Enclosed:                        Notice of Case Closure
+              Attachments:                     File 204586; PS26-0212 - Lais Ann McCartney - Case Closed Letter 9-2-2026.docx
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qb/1wCm/1yjn/RdM/cb_yUohZ8LtqgOdMFQHeUL1o.Am1
+                                                      Q_MMgr2qa9mGoqA-
+
+
+  09/02/2026 Notice of Case Closure Mailed to Business
+                A case-closed notification was also sent via email to Hancock County Facilities Management.
+              Original Event:                  Outgoing Mail #5646
+              To:                              Hancock County Facilities Management
+              Submitted By:                    Jacob A. Hatfield
+              Enclosed:                        Notice of Case Closure
+              Attachments:                     File 204587; PS26-0212 - Hancock County Facilities Management - Case Closed Letter 9-2-
+                                                    2026.docx
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qb/1wCm/1yjo/RdN/qVGvgdB6Gt3cybFJMEsEXqeyfTB9e
+                                                      dqF5l.5sLFK0Ow-
+
+
+  09/02/2026 Notice of Case Closure Mailed to Applicator
+                A case-closed notification was also sent via email to Mr. Cavaletto.
+              Original Event:                  Outgoing Mail #5647
+              To:                              Mario Cavaletto
+              Submitted By:                    Jacob A. Hatfield
+              Enclosed:                        Notice of Case Closure
+              Attachments:                     File 204588; PS26-0212 - Mario Cavaletto - Case Closed Letter 9-2-2026.docx
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qb/1wCm/1yjp/RdO/HZ1PPjg8CbiKo5CdzuHeUtRb_PZ_A
+                                                      1Pg3JN7ziSkeHU-
+
+
+
+Chain of Custody
+  06/23/2026 Sample 26-4-1126 5
+             Original Event:                   Chain of Custody #23333 (26-4-1126 5)
+             06/23/2026 13:20:                 Sample Collected by Garret A. Creason (Intact)
+             06/24/2026 09:00:                 Sample Delivered to kylo (Intact)
+             06/26/2026 14:17:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/23/2026 Sample 26-4-1127 7
+             Original Event:                   Chain of Custody #23334 (26-4-1127 7)
+             06/23/2026 13:20:                 Sample Collected by Garret A. Creason (Intact)
+             06/24/2026 09:00:                 Sample Delivered to kylo (Intact)
+             06/26/2026 14:17:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/23/2026 Sample 26-4-1128 3
+             Original Event:                   Chain of Custody #23335 (26-4-1128 3)
+             06/23/2026 13:20:                 Sample Collected by Garret A. Creason (Intact)
+             06/24/2026 09:00:                 Sample Delivered to kylo (Intact)
+             06/26/2026 14:17:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/23/2026 Sample 26-4-1129 6
+             Original Event:                   Chain of Custody #23336 (26-4-1129 6)
+             06/23/2026 13:20:                 Sample Collected by Garret A. Creason (Intact)
+             06/24/2026 09:00:                 Sample Delivered to kylo (Intact)
+             06/26/2026 14:17:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/23/2026 Sample 26-4-1130 6
+             Original Event:                   Chain of Custody #23337 (26-4-1130 6)
+             06/23/2026 13:20:                 Sample Collected by Garret A. Creason (Intact)
+             06/24/2026 09:00:                 Sample Delivered to kylo (Intact)
+             06/26/2026 14:17:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/23/2026 Sample 26-4-1131 0
+             Original Event:                   Chain of Custody #23338 (26-4-1131 0)
+             06/23/2026 13:20:                 Sample Collected by Garret A. Creason (Intact)
+             06/24/2026 09:00:                 Sample Delivered to kylo (Intact)
+             06/26/2026 14:17:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 10/27/2026)
+No holds found
+
+
+                  This record was generated on October 27, 2026, 12:10 PM EDT. Information displayed may contain errors or omissions.
+                                  Official records may only be obtained directly from the Office of Indiana State Chemist.
+

@@ -1,0 +1,185 @@
+                     This record was generated on October 29, 2026, 11:09 AM EDT. Information displayed may contain errors or omissions.
+                                     Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS26-0190
+    Agency         Office of Indiana State Chemist
+
+  Department       Pesticide
+
+   Originated      06/03/2026
+
+  Assigned To      Elizabeth C. Carter
+
+     Status        Closed
+
+
+Involved Parties
+              Complainant                Linda Nichols
+                                         Coatesville, IN 46121
+
+              Respondent                 Unknown
+
+
+Overviews
+  06/17/2026 Investigation Summary
+             On June 3, 2026, Mrs. Linda Nichols contacted the Office of the Indiana State Chemist to report herbicide symptoms on her
+             property. Mrs. Nichols requested a documentary only investigation. On June 9, I met with Mrs. Nichols to conduct my onsite
+             investigation. I inspected the property, took photos, and collected samples for the Purdue Pest and Diagnostic Lab (PPDL). The
+             PPDL report noted disease, insect feeding, growth regulator symptoms, and possible other herbicide symptoms.
+                Submitted By:                      Elizabeth C. Carter
+                Role:                              Investigator
+
+  06/19/2026 Disposition Summary
+             This was a documentary pesticide exposure investigation only. No evidence was collected to assess the potential source of the
+             exposure or whether pesticides were used consistent with state or federal pesticide laws and regulations.
+                Submitted By:                      Aaron P. Kreider
+                Role:                              Compliance Officer
+
+
+Chronology of Events
+  06/03/2026 Intake Referral Filed
+                 Linda Nichols stated herbicide drift from a farm field has injued her oak, tulip and fruit trees.
+                Original Event:                    Intake Referral (Pesticide) #4112
+                Complainant:                       Linda Nichols
+                Respondent:                        Unknown
+                Submitted By:                      Joseph D. Becovitz
+                Assigned To:                       Elizabeth C. Carter
+
+  06/03/2026 Case Created
+             Original Event:                       Case PS26-0190
+             Submitted By:                         Joseph D. Becovitz
+             Assigned To:                          Elizabeth C. Carter
+
+  06/03/2026 Investigator Called Complainant
+                Communication
+                    On June 3, 2026, I called Mrs. Nichols and scheduled the onsite investigation for Tuesday at 8:30 AM.
+                Original Event:                    Investigation Activity (Pesticide) #9957
+                Subject:                           Linda Nichols
+                Submitted By:                      Elizabeth C. Carter
+
+  06/09/2026 Investigator Met with Complainant
+Interaction
+   On June 9, 2026, I met with Mrs. Nichols regrading her documentary drift complaint.
+
+   The Nichols property had a wide variety of vegetation. I mostly observed leaf cupping and curling, and symptoms were most
+   prominent on indicator species such as oaks, tulip popular, and red bud. I also saw necrotic spotting on oak leaves.
+   Additionally, there was a single apple tree with fruit drop and necrotic leaves. I believe this to be disease related. There was a
+   corn field immediately west of the Nichols' property. While I could not detect a clear pattern of drift, symptoms were mostly
+   concentrated on the west side of the property.
+
+   I then photographed the site and collected a variety of vegetation for submission to the Purdue Pest and Diagnostic Lab
+   (PPDL).
+         IMG_2019.JPG (File 198262)
+IMG_2025.JPG (File 198268)
+IMG_2038.JPG (File 198281)
+                     Attachments
+
+
+
+
+                             File 198258        File 198259          File 198260       File 198261   File 198263   File 198264
+
+
+
+
+                             File 198265        File 198266          File 198267       File 198269   File 198270   File 198271
+
+
+
+
+                             File 198272        File 198273          File 198274       File 198275   File 198276   File 198277
+
+
+
+
+                             File 198278        File 198279          File 198280       File 198282   File 198283   File 198284
+
+
+
+
+                             File 198285        File 198286          File 198287       File 198288   File 198289   File 198290
+
+
+
+
+                             File 198291        File 198292          File 198293       File 198294   File 198295   File 198296
+
+
+
+
+                             File 198297        File 198298
+
+           Original Event:                 Investigation Activity (Pesticide) #10001
+           Subject:                        Linda Nichols
+           Submitted By:                   Elizabeth C. Carter
+
+06/09/2026 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #3865
+           Client:                   Linda Nichols
+           Firm Representative:      Linda Nichols
+           Submitted By:             Elizabeth C. Carter
+           Photos:
+                                                      File 198451
+
+  06/09/2026 External Lab Sample Collected
+             Original Event:          External Lab Sample Collection #362123 (X26-2E6627)
+             Client:                  Linda Nichols
+             Submitted By:            Elizabeth C. Carter
+             Lab:                     Purdue Plant and Pest Diagnostic Laboratory
+             Sample:                  X26-2E6627 | I collected a variety of vegetation and photos for submission to the Purdue Pest
+                                           and Diagnostic Lab (PPDL).
+             Attachments:             File 197842; PPDL form carter OISC Nichols 26-0190.pdf
+                                         https://ocm.oisc.purdue.edu/p/f/i/6Qf/1vX6/1wcH/Pt0/4dluaKRoVQb0CWSjiD9PGr9REQj4jxH
+                                             U52TiDGn02aE-
+
+
+  06/12/2026 Received External Lab Report
+                The PPDL report stated the following
+                "Apple: Leaves had fungal leaf spot caused by Diplodia, the black rot pathogen. The fruit had insect damage, probably due to
+                plum curculio.
+
+                   Tulip tree: Leaf curling consistent with growth regulator herbicide exposure. Some petioles had black necrotic spots which
+                   may be caused by a contact burn. Yellowing on some leaves, unsure if linked to glyphosate exposure.
+
+                   White oak: No powdery mildew but some possible minor damage from anthracnose disease. Curled new growth may be due
+                   to growth regulator exposure.
+
+                   Red oak: Severe curling of new growth, holes in leaves, necrotic tips. Suspect mainly due to herbicide exposure."
+              Original Event:                    External Lab Report #362124 (X26-2E6627)
+              Submitted By:                      Elizabeth C. Carter
+              Sample:                            X26-2E6627
+              Attachments:                       File 197843; PPDL form carter OISC Nichols 26-0190.pdf
+                                                    https://ocm.oisc.purdue.edu/p/f/i/6Qf/1vX6/1wcI/Pt1/fHkt_yiqcsCWiPzYeo1XPfc5hd3QKr.Tur
+                                                        mn2GL2zpc-
+
+
+  06/19/2026 Case Closed; Documentary Only
+                This was a documentary pesticide exposure investigation only. No evidence was collected to assess the potential source of
+                the exposure or whether pesticides were used consistent with state or federal pesticide laws and regulations.
+              Original Event:                    Compliance Activity #2858
+              Submitted By:                      Aaron P. Kreider
+
+  06/19/2026 Notice of Case Closure Mailed to Complainant
+             Original Event:          Outgoing Mail #5471
+             To:                      Linda Nichols
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 198756; PS26-0190 - Linda Nichols - Case Closed Documentary Only Letter - 6-19-
+                                           2026.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6Qf/1vX6/1wB5/PHK/UOOlsnO5dBjoQ3Ini3PRhajZk86Fxm
+                                             W0OeTSVSZIuck-
+
+
+
+Chain of Custody
+No electronic chain of custody (CoC) found. Refer to paper CoC in instances where samples were collected.
+
+
+Outstanding Holds (as of 10/29/2026)
+No holds found
+
+
+                    This record was generated on October 29, 2026, 11:09 AM EDT. Information displayed may contain errors or omissions.
+                                    Official records may only be obtained directly from the Office of Indiana State Chemist.
+

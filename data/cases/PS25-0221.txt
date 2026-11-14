@@ -1,0 +1,505 @@
+                      This record was generated on October 29, 2026, 11:09 AM EDT. Information displayed may contain errors or omissions.
+                                      Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS25-0221
+    Agency          Office of Indiana State Chemist
+
+  Department        Pesticide
+
+   Originated       07/14/2025
+
+  Assigned To       Paul Jay Kelley
+
+     Status         Closed
+
+
+Involved Parties
+              Complainant              Lisa Stuart
+                                       Cross Plains, IN 47017
+
+                Applicator             Robert Andrew Gray
+                                       Dillsboro, IN 47018
+
+                Business               Helena Agri-Enterprises LLC
+                                       Dillsboro, IN 47018
+
+
+
+Overviews
+  02/11/2026 Investigation Summary
+             On July 14, 2025, complainant contacted OISC to state that she believes her property has been drifted onto by a neighboring
+             agricultural herbicide application.
+                 Complainant's property at rear, adjacent to farm field appears to have symptoms from boom overhanging onto complainant's
+                 property.
+                 Applicator listed (GUP)Enlist One (EPA Reg. #62719-695, active ingredient 2,4-D), (GUP)Roundup PowerMax 3 (EPA Reg. #524-
+                 659, active ingredient glyphosate), (GUP)Liberty Ultra (EPA Reg. #7969-500, active ingredient glufosinate), and (GUP)Warrant (EPA
+                 Reg. #524-591, active ingredient acetochlor).
+                 Applicator listed on PII wind was between 1.8mpn and 2 mph blowing toward complaint's property.
+                 PPDL stated in part, "The photos show dying plants, including completely dead, bleaching, chlorosis, and necrotic spotting. I
+                 didnot see much twisting or deformation of plants (maybe 2-3 plants, but it is not clear), and there did not seemto be any drift
+                 patterns. Some of the symptoms mentioned above could be associated with herbicide exposure(Bleaching/chlorosis - glyphosate;
+                 spotting - glufosinate)."
+                 OISC's Residue Lab reported detecting the active ingredients in Roundup PowerMax 3, Liberty Ultra, and Warrant. Detecting
+                 levels in sample #25-4-0929 8 (1 yard from target field) appear to be direct application levels. In addition, sample #25-4-0930 8
+                 and sample #25-4-0931 2 show levels consistent with drift.
+                 Submitted By:                     Paul Jay Kelley
+                 Role:                             Investigator
+                 Drift:                            Confirmed
+
+  02/16/2026 Disposition Summary
+             Robert A. Gray was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow label
+             directions regarding downwind sensitive areas, wind speed, buffer restrictions, and contact with desirable vegetation. A civil
+             penalty in the amount of $500.00 was assessed for this violation pursuant to IC 15-16-5-66(c)(6). Consideration was given to the
+             fact a general use pesticide was involved with adverse effect. However, the civil penalty was reduced to $400.00 due to the fact
+             Robert A. Gray cooperated during the investigation.
+                 Submitted By:                     James M. Trimble
+                 Role:                             Compliance Officer
+
+
+Chronology of Events
+  07/14/2025 Intake Referral Filed
+                 On July 14, 2025 Linda Stuart contacted OISC to state that she believes her property has been drifted onto by a neighboring
+                 agricultural herbicide application. Mrs. Stuart stated she has observed injury to the vegetation on her property.
+           Original Event:                  Intake Referral (Pesticide) #3829
+           Complainant:                     Lisa Stuart
+           Respondent:                      Unknown
+           Submitted By:                    Garret A. Creason
+           Assigned To:                     Paul Jay Kelley
+
+07/14/2025 Investigator Called Complainant
+           Communication
+               On July 14, 2025, I spoke with Lisa Stuart. Ms. Stuart alleges her property was drifted onto by and application made to a farm
+               field west of her property. Ms. Stuart stated she spoke with the wife of Kyle Bechman to resolve the issue but was
+               unsuccessful. Ms. Stuart stated the application was sometime during the week of July 7-12, 2025. Ms. Stuart stated
+               vegetation on her property has brown, distorted leaves.
+           Original Event:                  Investigation Activity (Pesticide) #8845
+           Subject:                         Lisa Stuart
+           Submitted By:                    Paul Jay Kelley
+
+07/14/2025 Case Created
+           Original Event:                  Case PS25-0221
+           Submitted By:                    Garret A. Creason
+           Assigned To:                     Paul Jay Kelley
+
+07/23/2025 Investigator Met with Complainant
+           Photographs
+               On July 23, 2025, met with Lisa Stuart at her residence in Cross Plains, Indiana. Ms. Stuart stated a field pesticide application
+               injured vegetation on the backside of her property. Ms. Stuart stated the property line is staked off and additional property line
+               indicators are present.
+               I observed an approximate 15 foot by 2 foot area on Ms. Stuarts property to be brown and dead. The area was characteristic
+               of a spray boom that extended over the property line approximate 2 feet. I did not observed evidence characteristic of drift or
+               a drift pattern.
+               I photographed the area and collected investigative samples for OISC's Residue Lab. In addition, the photographs were sent
+               to Purdue's Plant and Pest Diagnostic Lab for a visual analysis. "Photographic only" samples were decided upon due to lack
+               of viable vegetation.
+                     Attachments
+
+
+
+
+                              File 178070         File 178071          File 178072         File 178073          File 178074          File 178075
+
+
+
+
+                              File 178076         File 178077          File 178078         File 178079          File 178080          File 178081
+
+
+
+
+                              File 178082         File 178083          File 178084         File 178085          File 178086          File 178087
+
+
+
+
+                              File 178088         File 178089
+
+           Screenshots
+               Site Diagram show samples.
+                     Attachments
+                         File 187920; Site Diagram.pdf
+                            https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pk4/1pyw/MSY/PEOSOm2yf4eWg8ss1vXCzv6reewXOj79rmdkJULlD98-
+
+           Original Event:                   Investigation Activity (Pesticide) #8925
+           Subject:                          Lisa Stuart
+           Submitted By:                     Paul Jay Kelley
+
+07/23/2025 External Lab Sample Collected
+           Original Event:          External Lab Sample Collection #336702 (X25-293B81)
+           Client:                  Lisa Stuart
+           Submitted By:            Paul Jay Kelley
+           Lab:                     Purdue Plant and Pest Diagnostic Laboratory
+           Sample:                  X25-293B81 | Photographs only
+           Attachments:             File 178112; PPDL-Stuart ps25-0221.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pk4/1pAG/KkM/hcPoCbRlz8So7usUsu1rLDzZfRwBlg_
+                                           BZpvUGrnU7cs-
+
+
+07/23/2025 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #3233
+           Client:                   Lisa Stuart
+           Firm Representative:      Lisa Stuart
+           Submitted By:             Paul Jay Kelley
+           Attachments:              File 178113; noi.pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pk4/1pAH/KkN/gwHvilf.S4fIm4C0hWTPDNVMgwYavSj
+                                            Q9HZShsM8O5k-
+
+
+07/23/2025 Residue Samples Collected
+           Original Event:         Residue Collection #336704 (25-4-0926 7)
+           Client:                 Lisa Stuart
+           Submitted By:           Paul Jay Kelley
+           Sample:                 25-4-0926 7 | Soil; Grab; 0-2"; Target
+           Sample:                 25-4-0927 9 | Veg; Comp; Target
+           Sample:                 25-4-0928 0 | Veg; Ctrl; OFF-T
+           Sample:                 25-4-0929 8 | Veg; Comp; OFF-T, Grad1, 1yd
+           Sample:                 25-4-0930 8 | Veg; Comp; OFF-T, Grad2, 11yd
+           Sample:                 25-4-0931 2 | Veg; Comp; OFF-T, Grad3, 27yd
+
+07/23/2025 New Respondent Identified
+           Original Event:         Investigation Change #707
+           Respondent:             Robert Andrew Gray
+           Submitted By:           Paul Jay Kelley
+
+07/23/2025 Investigator Sent Fax/Email to Applicator
+           Records
+               On July 23, 2025, I received a PII from Robert Gray applicator for Helena Agri in Dillsboro, Indiana. Mr. Gray listed he made an
+               application on July 8, 2025, between 3:29pm and 4:39pm with the wind out of the southwest at 1.8mph at the start, ending at
+               2mph out of the west southwest. Mr. Gray listed (GUP)Enlist One (EPA Reg. #62719-695, active ingredient 2, 4D),
+               (GUP)Roundup PowerMax 3 (EPA Reg. #524-659, active ingredient glyphosate), (GUP) Liberty Ultra (EPA Reg. #7969-500,
+               active ingredient glufosinate), and (GUP) Warrant (EPA Reg. #524-591, active ingredient acetochlor).
+                     Attachments
+                         File 178126; Home 1 As Applied Map 7-8-25.pdf
+                            https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pk4/1pB4/Kl0/nfKJKNHqK7aJbkvV7sxApplW.5.W9qZ.giorj6GIGNc-
+
+                             File 178127; Home 1 Map.pdf
+                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pk4/1pB4/Kl1/kuOzlpGG6KxKaHywEkQ6_1yKyrDfVHOZIokFZtFKJDI-
+
+                             File 178128; P11- Helena.pdf
+                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pk4/1pB4/Kl2/qGwWfISUfFBXgJ6a44aayymgbYmic4MRZuZNtuGK1CI-
+
+           Investigation Inquiry
+               On July 23, 2025, I received a PII from Robert Gray applicator for Helena Agri in Dillsboro, Indiana. Mr. Gray listed he made an
+               application on July 8, 2025, between 3:29pm and 4:39pm with the wind out of the southwest at 1.8mph at the start, ending at
+               2mph out of the west southwest. Mr. Gray listed (GUP)Enlist One (EPA Reg. #62719-695, active ingredient 2, 4D),
+               (GUP)Roundup PowerMax 3 (EPA Reg. #524-659, active ingredient glyphosate), (GUP) Liberty Ultra (EPA Reg. #7969-500,
+               active ingredient glufosinate), and (GUP) Warrant (EPA Reg. #524-591, active ingredient acetochlor).
+                     Attachments
+                         File 186767; Home 1 As Applied Map 7-8-25.pdf
+                            https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pk4/1pB4/MAn/1DNvEJN1Ctn4U2HJWWWJw3sdK9S3LrFDG0Qtpx9hC9s-
+
+                             File 186768; Home 1 Map.pdf
+                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pk4/1pB4/MAo/JvEyCEMRqalEYiPRAjqAqV4Afm7C.aFWUgs5I9vomoM-
+
+                             File 186766; P11- Helena.pdf
+                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pk4/1pB4/MAm/lAwFYgFcBEcEO9iuXNBY_gYeQIgCGMRSt_TwRCwKPWw-
+
+                Inquiry Overview
+                     Certified Applicator Robert Gray
+                     Company             Helena Agri
+                     Application Type    Commercial
+                     Target Field        Home 1 38.9286553, -85.176457
+
+                Tank Mix
+                     Product                     EPA       Rate
+                     Enlist One                  62719-695 40 oz/ac
+                     Roundup Powermax 3 524-659            32 oz/ac
+                     Liberty Ultra               7969-500 40 oz/ac
+                     Warrant                     524-591   48 oz/ac
+
+                Application Date
+                     Date            Start End
+                     07/08/2025 15:29 16:39
+
+                Air Conditions
+                     Time Direction Speed
+                     Start SW           1.8mph
+                     End WSW            2mph
+
+           Attachments
+                File 178123; Home 1 As Applied Map 7-8-25.pdf
+                   https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pk4/1pB4/KkX/szPOkQYqgf0Dlpd59LlUQLkq07maHf3dNWfoIam12do-
+
+                File 178124; Home 1 Map.pdf
+                   https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pk4/1pB4/KkY/bZ3IJQy2T5sOUuNXe.6Mvo.0A3ihX3HbCZUXsA10RFs-
+
+                File 178125; P11- Helena.pdf
+                   https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pk4/1pB4/KkZ/9zr5H1xLLKscCr6ntSFh7uhhD5tP_NQmEOgfwxhqrTY-
+
+           Original Event:                       Investigation Activity (Pesticide) #8931
+           Subject:                              Robert Andrew Gray
+           Submitted By:                         Paul Jay Kelley
+           PPLS Labels:                          000524-00591-20200618.pdf
+                                                    https://www3.epa.gov/pesticides/chem_search/ppls/000524-00591-20200618.pdf
+
+                                                 000524-00659-20241213.pdf
+                                                   https://www3.epa.gov/pesticides/chem_search/ppls/000524-00659-20241213.pdf
+
+                                                 062719-00695-20240125.pdf
+                                                   https://www3.epa.gov/pesticides/chem_search/ppls/062719-00695-20240125.pdf
+
+                                                 007969-00500-20241206.pdf
+                                                   https://www3.epa.gov/pesticides/chem_search/ppls/007969-00500-20241206.pdf
+
+
+07/23/2025 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #1031
+           Submitted By:             Paul Jay Kelley
+           Target Analyte:           enlist one
+           Target Analyte:           Roundup PowerMax 3
+           Target Analyte:           Liberty Ultra
+           Target Analyte:           Warrant
+           PPLS Labels:              000524-00591-20200618.pdf
+                                        https://www3.epa.gov/pesticides/chem_search/ppls/000524-00591-20200618.pdf
+
+                                                 000524-00659-20241213.pdf
+                                                   https://www3.epa.gov/pesticides/chem_search/ppls/000524-00659-20241213.pdf
+                                           062719-00695-20240125.pdf
+                                             https://www3.epa.gov/pesticides/chem_search/ppls/062719-00695-20240125.pdf
+
+                                           007969-00500-20241206.pdf
+                                             https://www3.epa.gov/pesticides/chem_search/ppls/007969-00500-20241206.pdf
+
+           Attachments:                    File 178117; Enlist.pdf
+                                              https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pk4/1pAR/KkR/Xv_K6nwnjB9wraopeQFV1HS6IZA8hS
+                                                  ZPBxny5IyghlQ-
+
+                                           File 178118; liberty.pdf
+                                              https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pk4/1pAR/KkS/F7IMITsGR2BZbjO9ezSfKa8oR54dbAL
+                                                  h2Gsk5ueWIZM-
+
+                                           File 178119; roundup.pdf
+                                              https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pk4/1pAR/KkT/qVjgXZNdV0b_hNNY.H94ez6O6YSdJ5f
+                                                  .GD_kMh6DNbU-
+
+                                           File 178120; warrant.pdf
+                                              https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pk4/1pAR/KkU/WaMf6S9Yc_O3KnM2dzMpw0px8zra
+                                                  MtYYuk66B9arQx8-
+
+
+07/25/2025 Received External Lab Report
+           Original Event:          External Lab Report #336907 (X25-293B81)
+           Submitted By:            Paul Jay Kelley
+           Sample:                  X25-293B81
+           Attachments:             File 178294; FinalReport_Jay Kelley.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pk4/1pDZ/KnI/BUB_xqc8fkewyf.ku38Mz3ZKOlO8T.jW
+                                           6qRsmriPg20-
+
+
+02/10/2026 Received Residue Lab Report Current
+           Investigatory Summary
+               On February 10, 2026, OISC's Residue Lab reported detecting the active ingredients in Roundup PowerMax 3, Liberty Ultra,
+               and Warrant. Detecting levels in sample #25-4-0929 8 (1 yard from target field) appear to be direct application levels. In
+               addition, sample #25-4-0930 8 and sample #25-4-0931 2 show levels consistent with drift.
+           First Page of Lab Report
+
+
+
+
+           Original Event:                 Residue Lab Report #349807 (336704-R3625)
+           Submitted By:                   SYSTEM
+           Lab Report:                     Lab Report 336704-R3625.pdf
+
+02/11/2026 New Respondent Identified
+             Original Event:                  Investigation Change #799
+             Respondent:                      Helena Agri Enterprises LLC
+             Submitted By:                    Paul Jay Kelley
+
+02/11/2026 Investigation Activity
+             Roundup PowerMax 3
+                 label language for Roundup PowerMax 3 states in part, "Do not allow the herbicide solution to mist, drip, drift, or splash onto
+                 desirable vegetation, as small quantities of this product can cause severe damage or destruction to the crop, plants, or other
+                 vegetation on which
+                 application was not intended."
+             Enlist One
+                 Enlist One label states in part, "Applicator must maintain a 30-foot downwind buffer (in the direction in which the wind is
+                 blowing) from
+                 any area except:
+                 1. Roads, paved or gravel surfaces.
+                 2. Planted agricultural fields. (Except those crops listed in the "Susceptible Plants" section.)
+                 3. Agricultural fields that have been prepared for planting.
+                 4. Areas covered by the footprint of a building, shade house, silo, feed crib, or other man-made
+                  structure with walls and/or a roof."
+             Liberty Ultra
+                 Label language for Liberty Ultra has a mandatory downwind buffer for ground applications of 10 feet. Mr. Gray's PII
+                 documents no buffer.
+             Warrant
+                 Label language for Warrant states in part, "Apply this product only when the potential for drift to adjacent sensitive areas (e.g.,
+                 residential areas, bodies of water, known habitat for threatened or endangered species, non-target crops) is minimal (e.g.,
+                 when wind is blowing away from the sensitive areas). Wind was blowing toward at time of application according to PII.
+             Original Event:                  Investigation Activity (Pesticide) #9527
+             Subject:                         Robert Andrew Gray
+             Submitted By:                    Paul Jay Kelley
+             PPLS Labels:                     000524-00591-20200618.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/000524-00591-20200618.pdf
+
+                                              000524-00659-20241213.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/000524-00659-20241213.pdf
+
+                                              062719-00695-20240125.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/062719-00695-20240125.pdf
+
+                                              007969-00500-20251030.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/007969-00500-20251030.pdf
+
+
+02/16/2026 Proposed Judgement; Civil Penalty Assessed
+             Civil Penalty
+                 Robert A. Gray was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow
+                 label directions regarding downwind sensitive areas, wind speed, buffer restrictions, and contact with desirable vegetation. A
+                 civil penalty in the amount of $500.00 was assessed for this violation pursuant to IC 15-16-5-66(c)(6). Consideration was
+                 given to the fact a general use pesticide was involved with adverse effect. However, the civil penalty was reduced to $400.00
+                 due to the fact Robert A. Gray cooperated during the investigation.
+             Original Event:                  Judgement #2164
+             Primary:                         Robert Andrew Gray
+             Business:                        Helena Agri Enterprises LLC
+             Submitted By:                    James M. Trimble
+             Legal Citation:                  IC 15-16-5-65(2)
+             Penalty Amount:                  400
+
+04/24/2026 Notice of Proposed Enforcement Mailed to Target
+              Disclosure Notice sent to Robert A. Gray via regular mail. A copy of the notice was also emailed to Helena Agri Enterprises
+              LLC at: bedelj@helenaagri.com
+             Original Event:                  Outgoing Mail #5237
+             To:                              Robert Andrew Gray
+             Submitted By:                    Joni D. Herman
+             Enclosed:                        Notice of Proposed Enforcement
+             Attachments:                     File 192585; PS25-0221 Disclosure Notice to Robert A. Gray 4-24-26 - Mitigated CP.docx
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pk4/1uLZ/O6d/pD98nzchrB5Vij4BcLx_oAV3P3xQgYM
+                                                     2R2xUmWAlx2M-
+                                              File 192587; PS25-0221 EMAIL COPY of Disclosure Notice to Helena Agri - J. Bedel 4-24-26.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pk4/1uLZ/O6f/jC6v90sE3EUJNPRkgWHc1p3iY6BlY5q
+                                                     raRb7fYnpGic-
+
+
+05/14/2026 Judgement; Civil Penalty Assessed
+             Civil Penalty
+                 Robert A. Gray was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow
+                 label directions regarding downwind sensitive areas, wind speed, buffer restrictions, and contact with desirable vegetation. A
+                 civil penalty in the amount of $500.00 was assessed for this violation pursuant to IC 15-16-5-66(c)(6). Consideration was
+                 given to the fact a general use pesticide was involved with adverse effect. However, the civil penalty was reduced to $400.00
+                 due to the fact Robert A. Gray cooperated during the investigation.
+             Original Event:                  Judgement #2229
+             Primary:                         Robert Andrew Gray
+             Business:                        Helena Agri Enterprises LLC
+             Submitted By:                    Aaron P. Kreider
+             Legal Citation:                  IC 15-16-5-65(2)
+             Penalty Amount:                  400
+
+05/29/2026 Notice of Enforcement Mailed to Target
+              Final Determination sent via certified mail to Robert A. Gray. A copy was also emailed to the business.
+             Original Event:                  Outgoing Mail #5401
+             To:                              Robert Andrew Gray
+             Submitted By:                    Joni D. Herman
+             USPS:                            7022 3330 0001 1980 1574
+             Enclosed:                        Notice of Enforcement
+             Attachments:                     File 197154; PS25-0221 EMAIL Copy of Final Enf for Robert A. Gray to Helena 5-29-26.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pk4/1vZY/PhU/Dm9iY3j8yoGYdwSJnkvTi_LfDkuYZD8
+                                                     PwVWu8oq.FGg-
+
+                                              File 197153; PS25-0221 Final Enf to Robert A. Gray 5-29-26 - Mitigated CP.docx
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pk4/1vZY/PhT/MvVrZbkStmn.KYGhpnka8AKkrvvoJDL
+                                                     0uftwce09GfM-
+
+
+06/05/2026 Received Mail Confirmation for Applicator
+           Original Event:          Compliance Receipt #3358
+           Subject:                 Robert Andrew Gray
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7022 3330 0001 1980 1574
+           Received:                06/05/2026
+           Attachments:             File 198864; CM 7022 3330 0001 1980 1574 - Robert A. Gray 5-29-26 - PS25-0221 - Received
+                                         6-5-2026.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pk4/1wBs/PJu/H0fF3nyvbRTePfTpDpdAg6ogpnIrD5Xj.
+                                           iUL65i.Tc0-
+
+
+06/19/2026 Received Penalty Payment for Applicator
+           Original Event:         Compliance Receipt #3357
+           Subject:                Robert Andrew Gray
+           Submitted By:           Jacob A. Hatfield
+           Payment Expected:       $400.00
+           Payment Received:       $400.00
+           Attachments:            File 198782; PS25-0221 - Robert A. Gray - CP Received 6-19-2026.pdf
+                                      https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pk4/1wBr/PIa/9nvgvAm5jusSWZe.nhETWuegNpAaKjX
+                                          LLcLiAyT8UEI-
+
+
+06/29/2026 Notice of Case Closure Mailed to Complainant
+           Original Event:          Outgoing Mail #5498
+           To:                      Lisa Stuart
+           Submitted By:            Jacob A. Hatfield
+           Enclosed:                Notice of Case Closure
+           Attachments:             File 199195; PS25-0221 - Lisa Stuart - Case Closed Letter 6-29-2026.docx
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pk4/1wLp/POP/O2.PdNB2gEUXx3vCuW9G9iok4oLef
+                                           DX4KBynbvOTUNk-
+
+
+06/29/2026 Notice of Case Closure Mailed to Applicator
+           Original Event:          Outgoing Mail #5499
+           To:                      Robert Andrew Gray
+           Submitted By:            Jacob A. Hatfield
+           Enclosed:                Notice of Case Closure
+              Attachments:                       File 199196; PS25-0221 - Robert A. Gray - Case Closed Letter 6-29-2026.docx
+                                                    https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pk4/1wLr/POQ/TfpP9QMV9iAu.iTRQL59FgY.U7cYidAy
+                                                        fUY33dELzT0-
+
+
+  06/29/2026 Notice of Case Closure Mailed to Business
+                A case-closed notification was also sent via email to Helena Agri-Enterprises LLC.
+              Original Event:                    Outgoing Mail #5500
+              To:                                Helena Agri-Enterprises LLC
+              Submitted By:                      Jacob A. Hatfield
+              Enclosed:                          Notice of Case Closure
+              Attachments:                       File 199197; PS25-0221 - Helena Agri Enterprises LLC - Case Closed Letter 6-29-2026.docx
+                                                    https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pk4/1wLs/POR/jEh6VtsotuTtB.YPtIkm6e_SseEBvOqL
+                                                        SEE5l9bOL00-
+
+
+
+Chain of Custody
+  07/23/2025 Sample 25-4-0926 7
+             Original Event:                     Chain of Custody #18982 (25-4-0926 7)
+             07/23/2025 10:00:                   Sample Collected by Paul Jay Kelley (Intact)
+             07/24/2025 10:00:                   Sample Delivered to Kylo (Intact)
+             07/25/2025 12:36:                   Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/23/2025 Sample 25-4-0927 9
+             Original Event:                     Chain of Custody #18983 (25-4-0927 9)
+             07/23/2025 10:00:                   Sample Collected by Paul Jay Kelley (Intact)
+             07/24/2025 10:00:                   Sample Delivered to Kylo (Intact)
+             07/25/2025 12:36:                   Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/23/2025 Sample 25-4-0928 0
+             Original Event:                     Chain of Custody #18984 (25-4-0928 0)
+             07/23/2025 10:00:                   Sample Collected by Paul Jay Kelley (Intact)
+             07/24/2025 10:00:                   Sample Delivered to Kylo (Intact)
+             07/25/2025 12:36:                   Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/23/2025 Sample 25-4-0929 8
+             Original Event:                     Chain of Custody #18985 (25-4-0929 8)
+             07/23/2025 10:00:                   Sample Collected by Paul Jay Kelley (Intact)
+             07/24/2025 10:00:                   Sample Delivered to Kylo (Intact)
+             07/25/2025 12:36:                   Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/23/2025 Sample 25-4-0930 8
+             Original Event:                     Chain of Custody #18986 (25-4-0930 8)
+             07/23/2025 10:00:                   Sample Collected by Paul Jay Kelley (Intact)
+             07/24/2025 10:00:                   Sample Delivered to Kylo (Intact)
+             07/25/2025 12:36:                   Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/23/2025 Sample 25-4-0931 2
+             Original Event:                     Chain of Custody #18987 (25-4-0931 2)
+             07/23/2025 10:00:                   Sample Collected by Paul Jay Kelley (Intact)
+             07/24/2025 10:00:                   Sample Delivered to Kylo (Intact)
+             07/25/2025 12:36:                   Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 10/29/2026)
+No holds found
+
+
+                    This record was generated on October 29, 2026, 11:09 AM EDT. Information displayed may contain errors or omissions.
+                                    Official records may only be obtained directly from the Office of Indiana State Chemist.
+

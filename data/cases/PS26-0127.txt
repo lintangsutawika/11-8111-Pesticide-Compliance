@@ -1,0 +1,374 @@
+                      This record was generated on October 27, 2026, 12:10 PM EDT. Information displayed may contain errors or omissions.
+                                      Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS26-0127
+    Agency          Office of Indiana State Chemist
+
+  Department        Pesticide
+
+   Originated       04/27/2026
+
+  Assigned To       Paul Jay Kelley
+
+    Status          Closed
+
+
+Involved Parties
+             Complainant               Ryan Patrick Edwards
+                                       Columbus, IN 47203
+
+                Applicator             Brian Keith Arnholt
+                                       Columbus, IN 47203
+
+
+
+Overviews
+  06/26/2026 Investigation Summary
+             On April 27, 2026 Ryan Edwards contacted OISC to state that he believes an agricultural herbicide application made to an
+             adjacent farm field has caused injury to vegetation on his property.
+                 Brian Arnholt, applicator of the field south of Mr. Edwards made an application on April 26, 2026, with winds reported out of the
+                 east, northeast at 8mph, blowing away from Mr. Edward's property. The Columbus airport reported winds out of the east at 8mph,
+                 blowing parallel to Mr. Edward's property.
+                 PPDL reported the visual analysis indicated the symptoms were likely from synthetic auxin herbicide (I.E. 2,4-D). However, 2,4-D
+                 was not in Mr. Arnholt's tank mix.
+                 OISC's Residue Lab reported atrazine was detected in the samples but the other active ingredients in the tank mix were not
+                 detected. Analysis indicates drift was not likely but, atmospheric deposition of atrazine occurred.
+                 Submitted By:                     Paul Jay Kelley
+                 Role:                             Investigator
+
+  09/01/2026 Disposition Summary
+             No violation of the Indiana Pesticide Use and Application Law was documented at this time.
+                 Submitted By:                     Aaron P. Kreider
+                 Role:                             Compliance Officer
+
+
+Chronology of Events
+  04/27/2026 Intake Referral Filed
+                 On April 27, 2026 Ryan Edwards contacted OISC to state that he believes an agricultural herbicide application made to an
+                 adjacent farm field has caused injury to vegetation on his property.
+                 Original Event:                   Intake Referral (Pesticide) #4048
+                 Complainant:                      Ryan Patrick Edwards
+                 Respondent:                       Unknown
+                 Submitted By:                     Garret A. Creason
+                 Assigned To:                      Paul Jay Kelley
+
+  04/27/2026 Investigator Called Complainant
+                 Communication
+                     On April 27, 2026, I spoke with Ryan Edwards. Mr. Edwards stated a burndown application to a neighboring farm field to his
+                     south drifted onto his property causing leaf chlorosis, cupping and stunting on multiple plants.
+                 Original Event:                   Investigation Activity (Pesticide) #9762
+                 Subject:                          Ryan Patrick Edwards
+                 Submitted By:                     Paul Jay Kelley
+
+  04/27/2026 Case Created
+             Original Event:                       Case PS26-0127
+             Submitted By:                         Garret A. Creason
+             Assigned To:                          Paul Jay Kelley
+04/29/2026 New Respondent Identified
+           Original Event:         Investigation Change #833
+           Respondent:             Brian Keith Arnholt
+           Submitted By:           Paul Jay Kelley
+
+04/29/2026 Investigator Called Applicator
+          Communication
+              On April 29, 2026, I spoke with Brian Arnholt. Mr. Arnholt confirmed he made an application to the farm field south of the
+              Edwards' property. Mr. Arnholt assured me he followed all label instructions. In addition, Mr. Arnholt stated the wind was
+              blowing away from the Edwards' property at the time of the application.
+              I informed Mr. Arnholt I would email him a Pesticide Investigation Inquiry (PII) form to complete, sign, and return.
+          Original Event:                      Investigation Activity (Pesticide) #9779
+          Subject:                             Brian Keith Arnholt
+          Submitted By:                        Paul Jay Kelley
+
+04/29/2026 Investigator Received Fax/Email from Applicator
+          Investigation Inquiry
+              On April 29, 2026, I received a completed PII and weather data from Brian Arnholt. Mr. Arnholt pointed out in his email that his
+              application was the day before the complaint was made. Furthermore, Mr. Arnholt documented the wind was out of the east,
+              northeast blowing away from the Edwards' property.
+                    Attachments
+                        File 193309; newkirk 2026 OISC.pdf
+                           https://ocm.oisc.purdue.edu/p/f/i/6Qd/1uPt/1uXl/OhT/ulYGVdInP.FNb2gMb4YKZxWKaT2BwU3pUwBWzLR15eg-
+
+                            File 193310; Re_ Edwards drift investigation.pdf
+                               https://ocm.oisc.purdue.edu/p/f/i/6Qd/1uPt/1uXl/OhU/SVxOAom1OFUulTdsEYCK0m5._BPfDWAVmTmZtInUdHE-
+
+                            File 193311; weather.pdf
+                               https://ocm.oisc.purdue.edu/p/f/i/6Qd/1uPt/1uXl/OhV/Ph9GKLSunI_knmATrmTLqekSK5ofeSZe1ES0FDHRlOs-
+
+               Inquiry Overview
+                    Certified Applicator Brian Arnolt
+                    Application Type     Farmer
+                    Target Field         newkirk
+
+               Tank Mix
+                    Product            EPA         Rate
+                    Honcho K6          524-539 24oz
+                    atrazine           55467-13 32oz
+                    Exporer            100-1131 2.5 oz
+                    Anthem Maxx 279-3468 2.5oz
+
+               Application Date
+                    Date           Start     End
+                    04/26/2026 330pm 355pm
+
+               Air Conditions
+                    Time Direction Speed
+                    Start ENE           8mph
+                    End ENE             9mph
+
+          Original Event:                      Investigation Activity (Pesticide) #9782
+          Subject:                             Brian Keith Arnholt
+          Submitted By:                        Paul Jay Kelley
+          PPLS Labels:                         000100-01131-20260409.pdf
+                                                  https://www3.epa.gov/pesticides/chem_search/ppls/000100-01131-20260409.pdf
+
+                                               000279-03468-20260206.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/000279-03468-20260206.pdf
+
+                                               000524-00539-20200224.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/000524-00539-20200224.pdf
+
+                                               055467-00013-20211110.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/055467-00013-20211110.pdf
+04/29/2026 Wind Data Researched
+              On April 29, 2025, I searched weather data from the Columbus Municipal Airport 5.33 miles north west of Mr. Edwards'
+              property. Wind data indicates the wind was out of the east blowing parallel to Mr. Edwards property at 8.05 MPH.
+            Columbus Municiple Airport
+                 columbus, Indiana (5.33 miles SE of site)
+                 Time    Direction Speed (mph)
+                 1445pm E            8.05
+                 1545pm E            8.05
+
+            Attachments
+                 File 193315; asos-columbus.pdf
+                    https://ocm.oisc.purdue.edu/p/f/i/6Qd/1uPt/1uXp/OhZ/l68QsfkyT5Qw0PBHxtuDkYScNkV4XAagCL3OMwk3MFU-
+
+            Original Event:                   Wind Data #323
+            Submitted By:                     Paul Jay Kelley
+            Date of Weather:                  04/26/2026
+
+04/30/2026 Investigator Called Subject
+            Communication
+                 On April 30, 2026, I spoke with Jeff Linke. Mr. Linke farms a field west of Ryan Patrick's residence. Mr. Linke stated that field
+                 has not been sprayed yet.
+            Original Event:                   Investigation Activity (Pesticide) #9788
+            Subject:                          Jeffrey K Linke
+            Submitted By:                     Paul Jay Kelley
+
+05/04/2026 Investigator Met with Complainant
+            Photographs
+                 On May 4, 2026, I conducted a site investigation at the residence of Ryan Edwards. Mr. Edwards alleges after a field
+                 application on April 26, 2026, vegetation on his property on April 27, 2026, had leaf chlorosis, cupping and stunting on
+                 multiple plants. Applicator stated he made the application when wind was blowing parallel or away from complainant's
+                 property. During my site visit I observed green vegetation in the target field. I did not observe heavy exposure symptoms in
+                 tree row between field and property facing field. Furthermore, symptoms on complainant's property did not show a distinct
+                 pattern. Symptoms on leaves observed were similar on side facing field and side opposite field. Symptoms similar across
+                 property. Symptoms include stunting on new growth, cupping, and leaf distorting. Symptoms also appeared higher in the
+                 canopy rather than down low.
+                 I collected a sample to be visually analyzed by Purdue's Plant and Pest Diagnostic Lab (PPDL). I addition, I collected soil and
+                 vegetation for OISC's Residue Lab.
+        Attachments
+
+
+
+
+                 File 193776        File 193777        File 193778   File 193779   File 193780   File 193781
+
+
+
+
+                 File 193782        File 193783        File 193784   File 193785   File 193786   File 193787
+
+
+
+
+                 File 193788        File 193789        File 193790   File 193791   File 193792   File 193793
+
+
+
+
+                 File 193794        File 193795        File 193796   File 193797   File 193798   File 193799
+
+
+
+
+                 File 193800        File 193801        File 193802   File 193803   File 193804   File 193805
+
+
+
+
+                 File 193806        File 193807        File 193808   File 193809   File 193810   File 193811
+
+
+
+
+                 File 193812        File 193813        File 193814   File 193815   File 193816
+
+Screenshots
+   Site Diagram of Edwards property with samples plotted.
+                      Attachments
+
+
+
+
+                               File 199159
+
+            Original Event:                  Investigation Activity (Pesticide) #9807
+            Subject:                         Ryan Patrick Edwards
+            Submitted By:                    Paul Jay Kelley
+
+05/04/2026 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #3761
+           Client:                   Ryan Patrick Edwards
+           Firm Representative:      Ryan Edwards
+           Submitted By:             Paul Jay Kelley
+           Attachments:              File 193817; noi.pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6Qd/1uPt/1v4O/Oq5/tPCjJhC1d70_T0MldKnyvCHd9xGoBV
+                                            LAw.qX_91LY.Y-
+
+
+05/04/2026 External Lab Sample Collected
+           Original Event:          External Lab Sample Collection #357822 (X26-EC0C5C)
+           Client:                  Ryan Patrick Edwards
+           Submitted By:            Paul Jay Kelley
+           Lab:                     Purdue Plant and Pest Diagnostic Laboratory
+           Sample:                  X26-EC0C5C | Misc. vegetation
+           Attachments:             File 193818; Edwards ps26-0127.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qd/1uPt/1v5k/Oq6/E_YNqIqNCKAfwiE5P.3Ea6B8TFJKaZPl
+                                           cJIotu111Bg-
+
+
+05/04/2026 Residue Samples Collected
+           Original Event:         Residue Collection #357823 (26-4-0119 9)
+           Client:                 Ryan Patrick Edwards
+           Submitted By:           Paul Jay Kelley
+           Sample:                 26-4-0119 9 | Veg; Ctrl; OFF-T
+           Sample:                 26-4-0120 1 | Soil; Grab; 0-2"; Target
+           Sample:                 26-4-0121 7 | Veg; Comp; Target
+           Sample:                 26-4-0122 9 | Veg; Comp; OFF-T, Grad1, 10yd N
+           Sample:                 26-4-0123 8 | Veg; Comp; OFF-T, Grad2, 45yd N
+           Sample:                 26-4-0124 0 | Veg; Comp; OFF-T, Grad3, 75yd N
+
+05/04/2026 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #1109
+           Submitted By:             Paul Jay Kelley
+           Target Analyte:           Honcho K6
+           Target Analyte:           atrazine
+           Target Analyte:           Explorer
+           Target Analyte:           Anthem Maxx
+           PPLS Labels:              000100-01131-20260409.pdf
+                                        https://www3.epa.gov/pesticides/chem_search/ppls/000100-01131-20260409.pdf
+
+                                             000279-03468-20260206.pdf
+                                               https://www3.epa.gov/pesticides/chem_search/ppls/000279-03468-20260206.pdf
+
+                                             000524-00539-20200224.pdf
+                                               https://www3.epa.gov/pesticides/chem_search/ppls/000524-00539-20200224.pdf
+
+                                             055467-00013-20211110.pdf
+                                               https://www3.epa.gov/pesticides/chem_search/ppls/055467-00013-20211110.pdf
+
+
+05/10/2026 Received External Lab Report
+              PPDL reported the following, "There was no evidence of disease on the sample material. The leaves on Callery pear and
+              redbud showed curling and distorted growth that could be due to a synthetic auxin herbicide. Some black leaf spots were
+              scattered on the pear leaves. These appear to be due to contact burn but the numbers of spots were very low. Similar
+              distortion was noted in photos from the site."
+             Original Event:                  External Lab Report #358713 (X26-EC0C5C)
+             Submitted By:                    Paul Jay Kelley
+             Sample:                          X26-EC0C5C
+             Attachments:                     File 194362; FinalReport_Jay Kelley.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qd/1uPt/1vjH/OyS/bx3LRRAOH87WKPbyt11erm60YXXDA
+                                                     D06sUvNlJB5Su4-
+
+
+06/18/2026 Received Residue Lab Report Current
+             Investigatory Summary
+                 On June 25, 2025, OISC's Residue Lab reported detecting off-target atrazine residues, but the analytical results do not
+                 establish that the residues resulted from drift. The absence of the other applied active ingredients (Fluthiacet-methyl and
+                 mesotrione) in the off-target samples, together with documented wind blowing away from the sampling area during
+                 application, weakens the attribution of the detected atrazine to direct spray drift from the reported application as atmospheric
+                 deposition.
+             First Page of Lab Report
+
+
+
+
+             Original Event:                  Residue Lab Report #364143 (357823-R3880)
+             Submitted By:                    SYSTEM
+             Lab Report:                      Lab Report 357823-R3880.pdf
+
+09/01/2026 Case Closed; No Violation
+              No violation of the Indiana Pesticide Use and Application Law was documented at this time.
+             Original Event:                  Compliance Activity #2915
+             Submitted By:                    Aaron P. Kreider
+
+09/02/2026 Notice of Case Closure Mailed to Complainant
+              A case-closed notification was also sent via email to Mr. Edwards.
+             Original Event:                  Outgoing Mail #5639
+             To:                              Ryan Patrick Edwards
+             Submitted By:                    Jacob A. Hatfield
+             Enclosed:                        Notice of Case Closure
+             Attachments:                     File 204580; PS26-0127 - Ryan P. Edwards - Case Closed Letter 9-2-2026.docx
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qb/1uPt/1yjg/RdG/ymk8T7QYobhL_i7WjtQxYq0tFjf04iVlg6
+                                                     PNAF_5NCs-
+
+
+09/02/2026 Notice of Case Closure Mailed to Applicator
+              A case-closed notification was also sent via email to Mr. Arnholt.
+             Original Event:                  Outgoing Mail #5640
+             To:                              Brian Keith Arnholt
+             Submitted By:                    Jacob A. Hatfield
+             Enclosed:                        Notice of Case Closure
+             Attachments:
+                                                File 204581; PS26-0127 - Brian K. Arnholt - Case Closed Letter 9-2-2026.docx
+                                                   https://ocm.oisc.purdue.edu/p/f/i/6Qb/1uPt/1yjh/RdH/dLE1y0ek3IHAwjERtD.JSjm_whzU3qrm
+                                                       qpZFA.b6Wrk-
+
+
+
+Chain of Custody
+  05/04/2026 Sample 26-4-0119 9
+             Original Event:                    Chain of Custody #22299 (26-4-0119 9)
+             05/04/2026 09:30:                  Sample Collected by Paul Jay Kelley (Intact)
+             05/05/2026 09:40:                  Sample Delivered to Kylo (Intact)
+             05/05/2026 13:13:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/04/2026 Sample 26-4-0120 1
+             Original Event:                    Chain of Custody #22300 (26-4-0120 1)
+             05/04/2026 09:30:                  Sample Collected by Paul Jay Kelley (Intact)
+             05/05/2026 09:40:                  Sample Delivered to Kylo (Intact)
+             05/05/2026 13:13:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/04/2026 Sample 26-4-0121 7
+             Original Event:                    Chain of Custody #22301 (26-4-0121 7)
+             05/04/2026 09:30:                  Sample Collected by Paul Jay Kelley (Intact)
+             05/05/2026 09:40:                  Sample Delivered to Kylo (Intact)
+             05/05/2026 13:13:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/04/2026 Sample 26-4-0122 9
+             Original Event:                    Chain of Custody #22302 (26-4-0122 9)
+             05/04/2026 09:30:                  Sample Collected by Paul Jay Kelley (Intact)
+             05/05/2026 09:40:                  Sample Delivered to Kylo (Intact)
+             05/05/2026 13:13:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/04/2026 Sample 26-4-0123 8
+             Original Event:                    Chain of Custody #22303 (26-4-0123 8)
+             05/04/2026 09:30:                  Sample Collected by Paul Jay Kelley (Intact)
+             05/05/2026 09:40:                  Sample Delivered to Kylo (Intact)
+             05/05/2026 13:13:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/04/2026 Sample 26-4-0124 0
+             Original Event:                    Chain of Custody #22304 (26-4-0124 0)
+             05/04/2026 09:30:                  Sample Collected by Paul Jay Kelley (Intact)
+             05/05/2026 09:40:                  Sample Delivered to Kylo (Intact)
+             05/05/2026 13:13:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 10/27/2026)
+No holds found
+
+
+                   This record was generated on October 27, 2026, 12:10 PM EDT. Information displayed may contain errors or omissions.
+                                   Official records may only be obtained directly from the Office of Indiana State Chemist.
+

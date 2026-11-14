@@ -1,0 +1,185 @@
+                     This record was generated on October 29, 2026, 09:10 AM EDT. Information displayed may contain errors or omissions.
+                                     Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS26-0223
+    Agency         Office of Indiana State Chemist
+
+  Department       Pesticide
+
+   Originated      06/26/2026
+
+  Assigned To      Elizabeth C. Carter
+
+     Status        Closed
+
+
+Involved Parties
+              Complainant                Michael D Mycroft
+                                         West Lafayette, IN 47906
+
+
+
+Overviews
+  07/09/2026 Investigation Summary
+             On June 25, 2026, Michael Mycroft stated a herbicide application made to an adjacent farm field injured vegetation on his
+             property. Mr. Mycroft requested a documentary only investigation. On June 29, 2026, I met with Mr. and Mrs. Mycroft to conduct
+             the onsite investigation. I observed some sporadic leaf cupping and curling on indicator species such as oaks and red buds most
+             likely caused by volatility. I then photographed the site and collected a vegetation sample for The Purdue Plant and Pest
+             Diagnostic Lab (PPDL). The PPDL noted disease on walnut and red bud. The report also stated, "It is not clear if there was any
+             significant drift, though herbicide injury did occur on some plant species."
+                Submitted By:                      Elizabeth C. Carter
+                Role:                              Investigator
+
+  07/28/2026 Disposition Summary
+             This was a documentary pesticide exposure investigation only. No evidence was collected to assess the potential source of the
+             exposure or whether pesticides were used consistent with state or federal pesticide laws and regulations.
+                Submitted By:                      Aaron P. Kreider
+                Role:                              Compliance Officer
+
+
+Chronology of Events
+  06/25/2026 Intake Referral Filed
+                 Mike Mycroft stated a herbicide application made to an adjacent farm field injured vegetation on his property.
+                Original Event:                    Intake Referral (Pesticide) #4146
+                Complainant:                       Michael D Mycroft
+                Respondent:                        Unknown
+                Submitted By:                      Joseph D. Becovitz
+                Assigned To:                       Elizabeth C. Carter
+
+  06/26/2026 Investigator Called Complainant
+                Communication
+                    On June 26, 2026, I called Mr. Mycroft and scheduled the onsite investigation for Monday, June 29 at 8:00.
+                Original Event:                    Investigation Activity (Pesticide) #10077
+                Subject:                           Michael D Mycroft
+                Submitted By:                      Elizabeth C. Carter
+
+  06/26/2026 Case Created
+             Original Event:                       Case PS26-0223
+             Submitted By:                         Joseph D. Becovitz
+             Assigned To:                          Elizabeth C. Carter
+
+  06/29/2026 Investigator Met with Complainant
+            Interaction
+                On June 29, 2026, I met with Mr. and Mrs. Mycroft to conduct the onsite investigation. I issued Mr. Mycroft a Notice of
+                Inspection and confirmed his intent to file a documentary only investigation. I then walked the property with the Mycrofts and
+                listened to their concerns regarding their vegetation/ trees.
+
+                The Mycroft property was surrounded on all fours sides by soybean fields. There was a buffer/ pollinator forage area
+                approximately 5 foot wide along the east, west and south side of the property that separated the residence from the soybean
+                field. Additionally, there were three different vegetable gardens on the property. The property was densely vegetated with
+                significant competition. I observed some leaf cupping and curling on indicator species like red buds and oaks. Symptoms
+                were very sporadic. I also saw some necrotic spotting on walnut and red bud. Since the spotting was only on these species, it
+                appeared to be disease related. In the three gardens, I saw no symptoms of herbicide exposure. Additionally the buffer area
+                appeared healthy and without symptomology. No pattern of drift could be identified.
+
+                I then photographed the site and collected a vegetation sample for The Purdue Plant and Pest Diagnostic Lab (PPDL).
+                      Attachments
+
+
+
+
+                              File 200353         File 199201          File 199202         File 199203         File 199204         File 199205
+
+
+
+
+                              File 199206         File 199207          File 199208         File 199209         File 199210         File 199211
+
+
+
+
+                              File 199212         File 199213          File 199214         File 199215         File 199216         File 199217
+
+
+
+
+                              File 199218         File 199219          File 199220         File 199221         File 199222         File 199223
+
+
+
+
+                              File 199224         File 199225          File 199226
+
+            Original Event:                  Investigation Activity (Pesticide) #10088
+            Subject:                         Michael D Mycroft
+            Submitted By:                    Elizabeth C. Carter
+
+06/29/2026 External Lab Sample Collected
+           Original Event:          External Lab Sample Collection #364297 (X26-817F12)
+           Client:                  Michael D Mycroft
+           Submitted By:            Elizabeth C. Carter
+           Lab:                     Purdue Plant and Pest Diagnostic Laboratory
+           Sample:                  X26-817F12 | On June 29, 2026, I collected a variety of vegetation for submission to Purdue
+                                         Plant and Pest Diagnostic Lab (PPDL).
+           Attachments:
+                                                File 199227; carter OISC PPDL mycroft PS26-0223.pdf
+                                                   https://ocm.oisc.purdue.edu/p/f/i/6Qf/1wJE/1wLL/PPl/piU8DxW3Tw6KYViIvOv0ShOBLEqSw_
+                                                       YtguXp54TPvEg-
+
+
+  06/29/2026 Notice of Inspection Issued
+             Original Event:           Notice of Inspection #3914
+             Client:                   Michael D Mycroft
+             Firm Representative:      Michael Mycroft
+             Submitted By:             Elizabeth C. Carter
+             Photos:
+
+
+
+
+                                                    File 200354
+
+  06/30/2026 Received External Lab Report
+                The PPDL report stated the following in part: "The only plants that appeared to have any injury were located at the field edge
+                (redbud, oak, weedy species growing below them). Symptoms appear consistent with exposure to a growth regulator
+                (cupping, curling, and strapping).
+
+                   _The redbud foliage has small necrotic spots on the foliage. Examining them microscopically, we were not able to find any
+                   pathogens associated with the affected tissue. Symptoms appear similar to a disease on oak, spot anthracnose, which
+                   produces small spots that do not spread. Typically, this issue is does not appear to cause significant damage to the tree and
+                   can be ignored. We have not observed any cause or association with defoliation in redbud.
+
+                   The walnut sample has brown fungal leaf spots that appear to coalesce and spread. Black acervuli (a type of spore-bearing
+                   structure) are developing in the middle of the necrotic spots, both on the upper and lower sides of the foliage. Please see the
+                   attached photos. This fungus is called Marssonina and the disease it causes is called anthracnose. The disease may not cause
+                   significant damage unless under extended periods of wet weather.
+
+                   The photos of the garden show no herbicide injury that I could tell. It is not clear if there was any significant drift,
+                   though herbicide injury did occur on some plant species.
+               Original Event:                  External Lab Report #364450 (X26-817F12)
+               Submitted By:                    Elizabeth C. Carter
+               Sample:                          X26-817F12
+               Attachments:                     File 199472; ppdl final mycroft.pdf
+                                                   https://ocm.oisc.purdue.edu/p/f/i/6Qf/1wJE/1wOe/PTi/W.vV01cKcE4PQrcqb2fMvSMiCidLPUz
+                                                       6TW5EDnzcOq0-
+
+
+  07/28/2026 Case Closed; Documentary Only
+                This was a documentary pesticide exposure investigation only. No evidence was collected to assess the potential source of
+                the exposure or whether pesticides were used consistent with state or federal pesticide laws and regulations.
+               Original Event:                  Compliance Activity #2897
+               Submitted By:                    Aaron P. Kreider
+
+  07/28/2026 Notice of Case Closure Mailed to Complainant
+                A case-closed notification was also sent via email to Mr. Mycroft.
+               Original Event:                  Outgoing Mail #5576
+               To:                              Michael D Mycroft
+               Submitted By:                    Jacob A. Hatfield
+               Enclosed:                        Notice of Case Closure
+               Attachments:                     File 201762; PS26-0223 - Michael D. Mycroft - Case Closed Documentary Only Letter - 7-28-
+                                                     2026.docx
+                                                   https://ocm.oisc.purdue.edu/p/f/i/6Qf/1wJE/1xvs/Que/q_O11rihn0W10ymZPzb7gOC1qpN11I
+                                                       6mCPhNMdt4dMU-
+
+
+
+Chain of Custody
+No electronic chain of custody (CoC) found. Refer to paper CoC in instances where samples were collected.
+
+
+Outstanding Holds (as of 10/29/2026)
+No holds found
+This record was generated on October 29, 2026, 09:10 AM EDT. Information displayed may contain errors or omissions.
+                Official records may only be obtained directly from the Office of Indiana State Chemist.
+

@@ -1,0 +1,463 @@
+                     This record was generated on October 29, 2026, 01:09 PM EDT. Information displayed may contain errors or omissions.
+                                     Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS25-0087
+    Agency         Office of Indiana State Chemist
+
+  Department       Pesticide
+
+   Originated      05/12/2025
+
+  Assigned To      Elizabeth C. Carter
+
+     Status        Closed
+
+
+Involved Parties
+              Complainant                Jeff Vanhook
+                                         Frankfort, IN 46041
+
+              Respondent                 Austin White
+                                         Clarks Hill, IN 47930
+
+
+
+Overviews
+  07/14/2025 Investigation Summary
+             On May 9, 2025, Mr. Jeff Vanhook contacted the OISC to report his fruit trees were drifted on by a neighboring agricultural
+             pesticide application. Mr. Austin White was identified as the applicator. On May 14, 2025, I performed my onsite investigation. I
+             inspected the Vanhook property, took photos, and collected a variety samples for the OISC Residue Lab and the Purdue Pest and
+             Diagnostic Lab (PPDL). Based on my visual inspection, the PPDL report, the residue results, and the weather data, the
+             preponderance of the evidence suggests drift occurred. Two label violations were also documented.
+                Submitted By:                       Elizabeth C. Carter
+                Role:                               Investigator
+                Drift:                              Confirmed
+
+  07/22/2025 Disposition Summary
+             Austin White was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow label
+             directions regarding allowing sprays to drift onto adjacent desirable plants. A civil penalty in the amount of $500.00 was assessed
+             for this violation pursuant to I.C. 15-16-5-66(c)(6). However, the civil penalty was reduced to $400.00. Consideration was given to
+             the fact Mr. White cooperated during the investigation.
+                Submitted By:                       George Saxton
+                Role:                               Compliance Officer
+
+
+Chronology of Events
+  05/09/2025 Intake Referral Filed
+                 On May 9, 2025 Jeff Vanhook contact OISC to state that he believes his fruit trees were drifted onto by a neighboring
+                 agricultural pesticide application. Mr. Vanhook said that the fruit trees have leave that are turning brown on the south side.
+                Original Event:                     Intake Referral (Pesticide) #3692
+                Complainant:                        Jeff Vanhook
+                Respondent:                         Unknown
+                Submitted By:                       Garret A. Creason
+                Assigned To:                        Elizabeth C. Carter
+
+  05/12/2025 Investigator Called Applicator
+                Communication
+                    On May 12, 2025, I contacted Mrs. Dana White. She acknowledged that her son, Austin White, made the application in
+                    question. She reported that he applied Tribal, Salvo, Powermax, and Choice on April 24, 2025. I informed Mrs. White I would
+                    be sending him the Pesticide Investigation Inquiry in a few days.
+                Original Event:                     Investigation Activity (Pesticide) #8373
+                Subject:                            Austin White
+                Submitted By:                       Elizabeth C. Carter
+
+  05/12/2025 Case Created
+             Original Event:                        Case PS25-0087
+             Submitted By:                          Garret A. Creason
+             Assigned To:                           Elizabeth C. Carter
+05/14/2025 Investigator Met with Complainant
+          Interaction
+             On May 14, 2025, I met with Mr. Jeff Vanhook at his property to conduct my on-site investigation. I asked Mr. Vanhook if he
+             saw any applications being made. He stated he saw an application south of his house 'during windy conditions when the
+             wind was out of the south/southeast.' Mr. Vanhook then showed me around the property. He reported applying no pesticides
+             (including herbicides) to his yard.
+
+             During my investigation, I observed and photographed Mr.Vanhook's property and the surrounding agricultural fields. I
+             observed a large variety and quantity of trees and ornamental plants at the site. On the south side of the property, there was a
+             row of gum trees (5) running east/west, 3 rows of various fruit trees (20 in all), and then a row of maple trees (4). Upon
+             inspecting the entire property, symptoms seemed concentrated in this southern portion with all trees show varying levels of
+             symptomology. The fruit trees had the most pronounced symptoms which ranged from necrotic spotting, cupping, curling
+             and general distortion. The gum and red maple also had cupping, curling and necrosis, but not as severe as the fruit trees.
+             Symptoms seemed to diminish on the north side of the property.
+
+             I collected a variety of samples for the OISC Residue Lab which included gradient vegetation from the complaint's property
+             along with soil and weeds from the southern farm field Additionally, I collected a variety vegetation samples for submission to
+             the Purdue Pest and Diagnostic Lab (PPDL). All samples were submitted to the respective labs later that same day.
+                   10 fruit.JPG (File 170629)
+13 fruit.JPG (File 170632)
+
+
+
+
+16 fruit..JPG (File 170635)
+Vanhookfruit.JPG (File 170623)
+                      Attachments
+
+
+
+
+                              File 170620        File 170630          File 170631      File 170633   File 170634       File 170636
+
+
+
+
+                              File 170637        File 170638          File 170621      File 170639   File 170640       File 170641
+
+
+
+
+                              File 170642        File 170643          File 170644      File 170645   File 170646       File 170647
+
+
+
+
+                              File 170648        File 170649          File 170622      File 170650   File 170651       File 170652
+
+
+
+
+                              File 170653        File 170624          File 170625      File 170626   File 170627       File 170628
+
+            Original Event:                 Investigation Activity (Pesticide) #8394
+            Subject:                        Jeff Vanhook
+            Submitted By:                   Elizabeth C. Carter
+
+05/14/2025 Residue Samples Collected
+           Original Event:         Residue Collection #330092 (25-4-0315 8)
+           Client:                 Austin White
+           Submitted By:           Elizabeth C. Carter
+           Sample:                 25-4-0315 8 | Soil; Comp; 2-4"; Target
+           Sample:                 25-4-0316 2 | Veg; Comp; Target
+           Sample:                 25-4-0317 0 | Veg; Comp; OFF-T, Grad1, 50ft N
+           Sample:                 25-4-0318 9 | Veg; Comp; OFF-T, Grad2, 65ft N
+           Sample:                 25-4-0319 1 | Veg; Grab; OFF-T, Grad3, 105ft
+           Sample:                 25-4-0320 9 | Veg; Comp; OFF-T
+
+05/14/2025 External Lab Sample Collected
+           Original Event:          External Lab Sample Collection #330435 (X25-85C9CF)
+           Client:                  Jeff Vanhook
+           Submitted By:            Elizabeth C. Carter
+           Lab:                     Purdue Plant and Pest Diagnostic Laboratory
+           Sample:                  X25-85C9CF | I submitted a variety of vegetation samples to the Purdue Pest and Diagnostic Lab
+                                         for visual inspection.
+           Attachments:             File 171070; PPDL submission vanhook.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nKO/1nXB/Ivc/FblUZp8wRY8yNO6k3i145Xtz0oTS2tIXf
+                                            afQWwE3smU-
+
+
+05/14/2025 Lab Advised of Target Analytes
+            Original Event:                   Residue Collections Follow Up #964
+            Submitted By:                     Elizabeth C. Carter
+            Target Analyte:                   Tribal
+            Target Analyte:                   Salvo
+            Target Analyte:                   Powermax
+            PPLS Labels:                      034704-01127-20240514.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/034704-01127-20240514.pdf
+
+                                              034704-00609-20121023.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/034704-00609-20121023.pdf
+
+                                              000524-00659-20241213.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/000524-00659-20241213.pdf
+
+
+05/15/2025 Received External Lab Report
+              The Purdue Pest and Diagnostic Lab stated the following in part, "The apple and pear samples had contact burn symptoms
+              and the petioles of the pear were 'corkscrew' shaped, consistent with a contact herbicide and a synthetic auxin. No disease
+              was found. Photos show contact burn symptoms on the older leaves. New leaves appear undamaged so I think the trees will
+              grow out of the problem later in the year, although the pears are so severely damaged they may die. The peach shown in the
+              photo has peach leaf curl."
+            Original Event:                   External Lab Report #330436 (X25-85C9CF)
+            Submitted By:                     Elizabeth C. Carter
+            Sample:                           X25-85C9CF
+            Attachments:                      File 171081; FinalReport_vanhook.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nKO/1nXC/Ivn/2q58pOivBAhrsTt_5ev9rZFI8QAF8oWH
+                                                     Upcnlj5M95o-
+
+
+05/19/2025 Investigator Sent Fax/Email to Applicator
+            Communication
+                 On May 19, 2025, I emailed Mr. Austin White/ Dana White a Pesticide Investigation Inquiry and Notice of Inspection.
+                       Attachments
+
+
+
+
+                               File 171058
+
+            Original Event:                   Investigation Activity (Pesticide) #8416
+            Subject:                          Austin White
+            Submitted By:                     Elizabeth C. Carter
+
+05/19/2025 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #2972
+           Client:                   Austin White
+           Firm Representative:      Austin White
+           Submitted By:             Elizabeth C. Carter
+           Attachments:              File 171068; NOI White.pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nKO/1nXz/Iva/1VdFlrZIzCumLoapV.DhuGhs0itn1ekw2
+                                            SDSD9_xMEQ-
+
+
+05/20/2025 Investigator Received Fax/Email from Applicator
+            Investigation Inquiry
+                 According to the Pesticide Investigation Inquiry, Austin White applied Tribal (EPA Reg: 34704-1127 ai: metribuzin, metolachlor,
+                 sulfentrazone) Salvo (EPA Reg: 34704-609, ai: 2,4-D) and Powermax 3 (EPA reg: 524-659, ai: glyphosate) on April 24, 2025
+                 between noon and 2:00 PM. Mr. White reported the wind was blowing 8.5 miles per hour out of the southeast during the
+                 application.
+                    Attachments
+
+
+
+
+                               File 171910            File 171911     File 171912
+
+                            File 171909; application area as reported by white.jpeg.png
+                               https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nKO/1obb/IIJ/Q_FzFgEYtLWMawMyax7IelNggdhq9BrKLHirQefvmFI-
+
+               Inquiry Overview
+                    Non-Certified Applicator Austin White
+                    Application Type         Farmer
+
+               Tank Mix
+                    Product        EPA
+                    Tribal         34704-1127
+                    Salvo          34704-609
+                    Powermax 3 524-659
+
+               Application Date
+                    Date          Start End
+                    04/24/2025 noon 2:00 PM
+
+          Original Event:                     Investigation Activity (Pesticide) #8477
+          Subject:                            Austin White
+          Submitted By:                       Elizabeth C. Carter
+          PPLS Labels:                        034704-01127-20240514.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/034704-01127-20240514.pdf
+
+                                              034704-00609-20121023.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/034704-00609-20121023.pdf
+
+                                              000524-00659-20241213.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/000524-00659-20241213.pdf
+
+
+07/03/2025 Received Residue Lab Report Current
+          Investigatory Summary
+              The OISC Residue Lab analyzed six samples for this case. Two of the samples came from the farm field/ application site and
+              four came from the off target site (Vanhook). The three gradient vegetation samples from the off target (Vanhook) site all had
+              quantifiable residues of Tribal (Metolachlor, Metribuzin, Sulfentrazone) and Salvo (2,4-D), the active ingredients applied by the
+              farmer. Sample 320 served as the comparative control. The residue results indicate drift occurred.
+          First Page of Lab Report
+             Original Event:                    Residue Lab Report #334446 (330092-R3078)
+             Submitted By:                      SYSTEM
+             Lab Report:                        Lab Report 330092-R3078.pdf
+
+07/14/2025 Investigation Activity
+             Activity
+                 This is the sampling scheme I followed.
+                         Attachments
+
+
+
+
+                                  File 177926
+
+             Original Event:                    Investigation Activity (Pesticide) #8843
+             Submitted By:                      Elizabeth C. Carter
+
+07/14/2025 Wind Data Researched
+              According to the weather data from the Frankfort Airport, the wind was blowing approximately 5 to 9 miles per hour out of the
+              east/ southeast during the application. This means the wind would have been blowing from the point of application toward
+              the complainant's property. This weather data is consistent with the weather recorded on the PII from the applicator.
+             FKR Frankfort airport
+                 Frankfort, Indiana (1.5 miles NE of site)
+                 Time Speed (mph)
+                  12:55 8
+
+             Attachments
+
+
+
+
+                        File 176920
+
+             Original Event:                    Wind Data #278
+             Submitted By:                      Elizabeth C. Carter
+             Date of Weather:                   04/24/2025
+
+07/14/2025 Investigation Activity
+             Label Use
+                 Page 3 of the Salvo Label states, "Do not apply under circumstances where spray drift may occur to food, forage, or other
+                 plantings that might be damaged or crops thereof rendered unfit for sale, use or consumption. Susceptible crops include, but
+                 are not limited to, cotton, okra, flowers, grapes (in growing stage), fruit trees (foliage), soybeans (vegetative stage),
+                 ornamentals, sunflowers, tomatoes, beans, and other vegetables, or tobacco. Small amounts of spray drift that might not be
+                 visible may injure susceptible broad leaf plants."
+
+                 Page 5 of the Tribal Label states, "Do not allow sprays to drift onto adjacent desirable plants."
+                         Attachments
+                             File 176925; salvo label.pdf
+                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nKO/1pkA/K1D/oDMge7.HnGCRGuhv41xnEQn0AFXB3eQolvAcmm7AZQI-
+
+                               File 176926; Tribal label.pdf
+                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nKO/1pkA/K1E/MkoEiOtq1TseSHEl3hjOB5HgcdmodmsejqJDsydKJtQ-
+
+             Original Event:                    Investigation Activity (Pesticide) #8847
+             Submitted By:                      Elizabeth C. Carter
+             PPLS Labels:                       034704-01127-20240514.pdf
+                                                   https://www3.epa.gov/pesticides/chem_search/ppls/034704-01127-20240514.pdf
+
+                                                034704-00609-20121023.pdf
+                                                  https://www3.epa.gov/pesticides/chem_search/ppls/034704-00609-20121023.pdf
+
+
+07/22/2025 Proposed Judgement; Civil Penalty Assessed
+           Civil Penalty
+               Austin White was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow label
+               directions regarding allowing sprays to drift onto adjacent desirable plants. A civil penalty in the amount of $500.00 was
+               assessed for this violation pursuant to I.C. 15-16-5-66(c)(6). However, the civil penalty was reduced to $400.00. Consideration
+               was given to the fact Mr. White cooperated during the investigation.
+           Original Event:                  Judgement #1984
+           Primary:                         Austin White
+           Submitted By:                    George Saxton
+           Legal Citation:                  IC 15-16-5-65(2)
+           Penalty Amount:                  400
+
+11/20/2025 Notice of Proposed Enforcement Mailed to Target
+           Original Event:          Outgoing Mail #4806
+           To:                      Austin White
+           Submitted By:            Joni D. Herman
+           USPS:                    7022 3330 0001 1980 4407
+           Enclosed:                Notice of Proposed Enforcement
+           Attachments:             File 185858; PS25-0087 Proposed CIT-CP Mitigated - Austin White 11-20-2025.docx
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nKO/1skG/MlI/5mr1jzuNjyQZ_tWbeeQQYZLIOg2tXHP
+                                           7QGSn.SYOddE-
+
+
+11/28/2025 Received Mail Confirmation for Target
+           Original Event:          Compliance Receipt #3104
+           Subject:                 Austin White
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7022 3330 0001 1980 4407
+           Received:                11/28/2025
+           Attachments:             File 186227; CM 7022 3330 0001 1980 4407 - Austin White - PS25-0087 - Received 11-28-
+                                         2025.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nKO/1srD/MrF/QKaMiNv_khRKupG353VGxoQqlLWrh.
+                                           oD5UF1t3C77kM-
+
+
+12/08/2025 Judgement; Civil Penalty Assessed
+           Civil Penalty
+               Austin White was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow label
+               directions regarding allowing sprays to drift onto adjacent desirable plants. A civil penalty in the amount of $500.00 was
+               assessed for this violation pursuant to I.C. 15-16-5-66(c)(6). However, the civil penalty was reduced to $400.00. Consideration
+               was given to the fact Mr. White cooperated during the investigation.
+           Original Event:                  Judgement #2096
+           Primary:                         Austin White
+           Submitted By:                    James M. Trimble
+           Legal Citation:                  IC 15-16-5-65(2)
+           Penalty Amount:                  400
+
+01/09/2026 Notice of Enforcement Mailed to Target
+           Original Event:         Outgoing Mail #4903
+           To:                     Austin White
+           Submitted By:           Joni D. Herman
+           USPS:                   7020 3160 0000 9946 8861
+           Enclosed:               Notice of Enforcement
+           Attachments:            File 187034; PS25-0087 Final CIT-CP Mitigated - Austin White 1-9-2026.docx
+                                      https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nKO/1sKI/MEG/sHkFOuImMND0C7OjTbiUEWG_o4H5
+                                          xNyc3dY214yUh2w-
+
+
+01/24/2026 Received Mail Confirmation for Target
+           Original Event:          Compliance Receipt #3190
+           Subject:                 Austin White
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7020 3160 0000 9946 8861
+           Received:                01/24/2026
+           Attachments:             File 189601; CM 7020 3160 0000 9946 8861 - Austin White - PS25-0087 - Received 1-24-
+                                         2026.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nKO/1tGr/Nk5/ei1nLcEObwsxbvIrfHsukHZaBHERQlfc
+                                           xj4u91Lw.JQ-
+
+                                            File 189602; PS25-0087 - CM 7020 3160 0000 9946 8861 Austin White Recd 1-24-26Add.pdf
+                                               https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nKO/1tGr/Nk6/kESzPPoK24YO4Z.jEUq2plGHRFVyMI
+                                                   Mb6sMGMqJIcoM-
+  02/06/2026 Received Penalty Payment for Target
+             Original Event:         Compliance Receipt #3156
+             Subject:                Austin White
+             Submitted By:           Jacob A. Hatfield
+             Payment Expected:       $400.00
+             Payment Received:       $400.00
+             Attachments:            File 189434; PS25-0087 Austin White - CP Recd 2-6-26.pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nKO/1tD6/Nho/lurppCKfZ5jktAJ0qdT44mbR1puvR_xc
+                                            wIPaP5c.eAw-
+
+
+  03/12/2026 Notice of Case Closure Mailed to Complainant
+             Original Event:          Outgoing Mail #5015
+             To:                      Jeff Vanhook
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 189857; PS25-0087 - Jeff Vanhook - Case Closed Letter 3-12-2026.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nKO/1tK3/Nod/nGRovrR28V0q8D02NeU73FINc.nXGX
+                                             pyGz_cRgcBRSA-
+
+
+  03/12/2026 Notice of Case Closure Mailed to Applicator
+             Original Event:          Outgoing Mail #5016
+             To:                      Austin White
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 189856; PS25-0087 - Austin White - Case Closed Letter 3-12-2026.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nKO/1tK4/Noc/PmfCk22.1YekYY_CNkOJ_TcfMX9x3qi
+                                             WgTU.ZvWBiZo-
+
+
+
+Chain of Custody
+  05/14/2025 Sample 25-4-0315 8
+             Original Event:             Chain of Custody #18180 (25-4-0315 8)
+             05/14/2025 09:30:           Sample Collected by Elizabeth C. Carter (Intact)
+             05/14/2025 14:38:           Sample Delivered to Kylo (Intact)
+             05/16/2025 09:16:           Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/14/2025 Sample 25-4-0316 2
+             Original Event:             Chain of Custody #18181 (25-4-0316 2)
+             05/14/2025 09:30:           Sample Collected by Elizabeth C. Carter (Intact)
+             05/14/2025 14:38:           Sample Delivered to Kylo (Intact)
+             05/16/2025 09:16:           Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/14/2025 Sample 25-4-0317 0
+             Original Event:             Chain of Custody #18182 (25-4-0317 0)
+             05/14/2025 09:30:           Sample Collected by Elizabeth C. Carter (Intact)
+             05/14/2025 14:38:           Sample Delivered to Kylo (Intact)
+             05/16/2025 09:16:           Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/14/2025 Sample 25-4-0318 9
+             Original Event:             Chain of Custody #18183 (25-4-0318 9)
+             05/14/2025 09:30:           Sample Collected by Elizabeth C. Carter (Intact)
+             05/14/2025 14:38:           Sample Delivered to Kylo (Intact)
+             05/16/2025 09:16:           Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/14/2025 Sample 25-4-0319 1
+             Original Event:             Chain of Custody #18184 (25-4-0319 1)
+             05/14/2025 09:30:           Sample Collected by Elizabeth C. Carter (Intact)
+             05/14/2025 14:38:           Sample Delivered to Kylo (Intact)
+             05/16/2025 09:16:           Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/14/2025 Sample 25-4-0320 9
+             Original Event:             Chain of Custody #18185 (25-4-0320 9)
+             05/14/2025 09:30:           Sample Collected by Elizabeth C. Carter (Intact)
+             05/14/2025 14:38:           Sample Delivered to Kylo (Intact)
+             05/16/2025 09:16:           Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 10/29/2026)
+No holds found
+
+
+                 This record was generated on October 29, 2026, 01:09 PM EDT. Information displayed may contain errors or omissions.
+                                 Official records may only be obtained directly from the Office of Indiana State Chemist.
+

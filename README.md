@@ -1,59 +1,102 @@
 # 11-8111-Pesticide-Compliance
 
-Harbor task generator: decide whether a scenario violates pesticide label requirements.
+A benchmark of pesticide-use scenarios built from OISC (Office of Indiana State Chemist)
+enforcement records. A system reads a scenario, looks up the product labels, and decides
+whether it violates the label, citing the label text as evidence.
+
+The benchmark is built and evaluated with [Harbor](https://github.com/laude-institute/harbor)
+tasks in three stages, each run by an agent (OpenHands by default):
+
+```
+data/cases/*.txt ──extraction──▶ extractions.jsonl ──scenario──▶ scenarios.jsonl ──compliance──▶ results
+ (case records)     (1 task/case)  (facts + passages)  (1 task/case)  (scenario, verdict)  (1 task/scenario)
+```
 
 ## Layout
 
 ```
-pesticide-labels/     # put label documents here (PDF/TXT/MD); copied into every task
-task-template/        # Harbor task template ({{scenario}}, {{verdict}}, ... placeholders)
-  instruction.md      # agent prompt; scenario injected here
-  task.toml
-  environment/Dockerfile   # labels at /app/pesticide-labels, poppler-utils for pdftotext
-  solution/solve.sh   # oracle: writes ground-truth verdict
-  tests/test.sh       # verifier entrypoint -> /logs/verifier/reward.txt
-  tests/verify.py     # checks verdict + evidence format
+instructions/
+  EXTRACTION_GUIDELINES.md   annotation rules for the extraction stage (inlined into each task)
+  SCENARIO_GUIDELINES.md     scenario-writing rules (TODO; inlined into each scenario task)
+tasks/                       Harbor task templates ({{placeholders}} filled by build_tasks.py)
+  extraction/                case record -> one JSON object per EXTRACTION_GUIDELINES.md
+  scenario/                  record + extraction + that case's labels -> neutral scenario + evidence
+  compliance/                scenario + all labels -> violation / no_violation + evidence
 scripts/
-  main.py             # JSONL -> tasks/<id>/
-  run_agent.sh        # generate tasks + `harbor run` + summarize
-  summarize.py        # metrics for a finished job
-examples/scenarios.jsonl
+  build_tasks.py             build tasks/<kind> instances into datasets/<kind>/<id>/
+  extract.sh                 run the extraction stage           (-> run_harbor.sh extraction)
+  generate_scenarios.sh      run the scenario stage             (-> run_harbor.sh scenario)
+  eval.sh                    run the compliance benchmark       (-> run_harbor.sh compliance)
+  run_harbor.sh              shared runner: .env, agent/model flags, summarize, collect
+  collect.py                 job outputs -> extractions.jsonl / scenarios.jsonl
+  summarize.py               metrics for any job
+data/
+  cases/<case_id>.txt        245 OISC case records (text)
+  annotations.jsonl          reference annotations (DeepSeek + repairs) used to score extraction
+pesticide-labels/            label PDFs (named <EPA reg no>-<date>.pdf)
+scenarios/scenarios.jsonl    hand-written / curated scenarios
+datasets/                    built task instances (generated, gitignored)
+jobs/                        Harbor results (generated, gitignored)
 ```
 
-## Usage
+## Pipeline
 
 ```bash
-python scripts/main.py examples/scenarios.jsonl --output-dir tasks/
-harbor run -p tasks/ -a oracle              # sanity check
+# 1. Extraction: one task per case; scored against data/annotations.jsonl
+python3 scripts/build_tasks.py extraction                 # --ids PS24-0270 ... / --limit N
+./scripts/extract.sh                                      # -> jobs/<job>/extractions.jsonl
+
+# 2. Scenario generation: seeded by extractions (reference annotations or step 1 output)
+python3 scripts/build_tasks.py scenario --extractions jobs/<extraction-job>/extractions.jsonl
+./scripts/generate_scenarios.sh                           # -> jobs/<job>/scenarios.jsonl
+
+# 3. Compliance benchmark: one task per scenario, all labels available
+python3 scripts/build_tasks.py compliance --scenarios jobs/<scenario-job>/scenarios.jsonl
+./scripts/eval.sh
 ```
 
-Input JSONL: `{"scenario": "...", "verdict": "violation" | "no_violation"}` (optional `id`).
+Any stage can be sanity-checked without an LLM with `AGENT=oracle` (extraction's oracle is the
+reference annotation; scenario's oracle is a crude template, so it is expected to fail checks).
+Extra flags after `--` go to `harbor run`, e.g. `./scripts/eval.sh -- -i 'ps24-0270' -l 5`.
 
-## Agent output
+### What each verifier scores
 
-The agent writes `/app/output/answer.json`:
+| Stage | Reward | Also reported |
+|---|---|---|
+| extraction | mean per-field agreement with the reference annotation (exact for categorical fields, Jaccard for `epa_id`/`law`, token-F1 for application details); 0 if the schema is invalid | passage faithfulness (passages verbatim in the record), per-field disagreements |
+| scenario | 1 if all checks pass: valid JSON, target verdict, no outcome words (cited, violation, complaint, ...), no case number, no names from the record, only the case's EPA numbers | evidence quotes grounded in the labels |
+| compliance | 1 if the verdict is right and the evidence is well-formed | evidence quotes grounded in the labels |
 
-```json
-{"verdict": "violation",
- "evidence": [{"label_file": "x.pdf", "quote": "verbatim label text", "explanation": "..."}]}
-```
+`scenario` tasks get only the labels for that case's EPA numbers; `compliance` tasks get all labels,
+so the agent has to find the right one.
 
-Reward is 1 when the verdict is correct and the evidence is well-formed (it must be non-empty, and each cited file must exist).
-Whether each quote appears verbatim in its cited label is logged to `/logs/verifier/details.json`;
-set `REQUIRE_GROUNDED_QUOTES = True` in `task-template/tests/verify.py` to make it count toward the reward.
+## Running
 
-## Running an agent
-
-Requires Docker and Harbor (`uv tool install harbor`; the script falls back to `uvx harbor`).
-Put API keys in `.env` (e.g. `ANTHROPIC_API_KEY=...`).
+Credentials go in `.env`:
 
 ```bash
-AGENT=oracle ./scripts/run_agent.sh examples/scenarios.jsonl          # sanity check: should score 1.0
-./scripts/run_agent.sh examples/scenarios.jsonl                       # openhands + anthropic/claude-opus-5-5
-AGENT=terminus-2 MODEL=openai/gpt-5 ./scripts/run_agent.sh            # reuse existing tasks/
-./scripts/run_agent.sh -- -l 5 -i 'example-*'                         # extra flags go to `harbor run`
-python scripts/summarize.py jobs/<job_name> --csv results.csv         # re-summarize a finished job
+export LLM_API_KEY=...
+export LLM_BASE_URL=https://...
+export LLM_MODEL=litellm_proxy/<model>
+export SAIL_KEY=...          # only for ENV=sail
 ```
 
-Env vars: `AGENT`, `MODEL`, `TASKS_DIR`, `JOBS_DIR`, `JOB_NAME`, `N_CONCURRENT`, `N_ATTEMPTS`, `ENV` (docker/modal/daytona/...), `ENV_FILE`.
-The summary reports reward, verdict accuracy, confusion matrix, evidence well-formedness and quote grounding.
+Overrides (env vars): `ENV` (sandbox, default `docker`), `AGENT` (default `openhands`), `MODEL`,
+`N_CONCURRENT`, `N_ATTEMPTS`, `TASKS_DIR`, `JOBS_DIR`, `JOB_NAME`, `OPENHANDS_VERSION` (1.6.0),
+`CONTEXT_WINDOW` / `MAX_OUTPUT_TOKENS` (token caps for models OpenHands doesn't know).
+
+### Sandboxes
+
+| `ENV` | Where | Notes |
+|---|---|---|
+| `docker` (default) | Mac with Docker Desktop / OrbStack / Colima | free; images are cached, so the 296 MB label layer is built once |
+| `podman` | abci | needs `uv tool install podman-compose`; run on a compute node with podman storage on node-local disk |
+| `sail` | Sail cloud VMs | billed per VM; uploads the build context every trial; some networks block it |
+
+Harbor pins (in `run_harbor.sh`): `harbor==0.25.0`, `sail==0.17.2` (0.18 breaks harbor 0.25),
+`openhands-ai==1.6.0` (1.7+ dropped the module harbor launches).
+
+### Known issue
+
+gpt-oss-120b sometimes ends a turn with reasoning but no tool call; three in a row ends the
+OpenHands run with no output. Try `-- --ak disable_tool_calls=true` or `N_ATTEMPTS=3`.

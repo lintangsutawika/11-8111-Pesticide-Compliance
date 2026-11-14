@@ -1,0 +1,352 @@
+                     This record was generated on October 27, 2026, 12:10 PM EDT. Information displayed may contain errors or omissions.
+                                     Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS26-0169
+    Agency         Office of Indiana State Chemist
+
+  Department       Pesticide
+
+   Originated      05/22/2026
+
+  Assigned To      Andrew R. Roth
+
+     Status        Closed
+
+
+Involved Parties
+              Complainant             Kay Kummer
+                                      Fremont, IN 46737
+
+              Respondent              Blue Heron Ministries Inc
+                                      Angola, IN 46703
+
+
+
+Overviews
+  08/26/2026 Investigation Summary
+             I responded to a complaint of possible herbicide drift to grape vines on the property of Kay Kummer. Widespread leaf cupping
+             was observed on grape vines across the vineyard. The field which bordered the Kummer property was being converted to a native
+             prairie and was believed to have been sprayed recently. I collected plant samples for assessment by the Plant & Pest Diagnostic
+             Lab (PPDL) at Purdue as well as plant and soil samples for analysis by the OISC Residue Lab. I obtained application records for
+             the neighboring prairie field which was last sprayed in the fall of 2025. A corn field south of the prairie was sprayed after the onset
+             of symptoms on the grape vines. The PPDL indicated symptoms are suggestive of exposure to a growth regulator herbicide. The
+             OISC Residue Lab detected trace amounts of 2,4-D in the samples from the site but the levels do not support an incident of
+             particle drift. No violations were documented.
+                Submitted By:                     Andrew R. Roth
+                Role:                             Investigator
+
+  09/01/2026 Disposition Summary
+             No violation of the Indiana Pesticide Use and Application Law was documented at this time.
+                Submitted By:                     Aaron P. Kreider
+                Role:                             Compliance Officer
+
+
+Chronology of Events
+  05/21/2026 Intake Referral Filed
+                 Kay Kummer stated a herbicide application made to an adjacent field injured most of the grapevines in her vineyard.
+                Original Event:                   Intake Referral (Pesticide) #4090
+                Complainant:                      Kay Kummer
+                Respondent:                       Unknown
+                Submitted By:                     Joseph D. Becovitz
+                Assigned To:                      Andrew R. Roth
+
+  05/22/2026 Investigator Called Complainant
+                Communication
+                    On May 22, I called and left a message for Mrs. Kummer. After the weekend, we spoke and scheduled the on-site
+                    investigation.
+                Original Event:                   Investigation Activity (Pesticide) #9890
+                Subject:                          Kay Kummer
+                Submitted By:                     Andrew R. Roth
+
+  05/22/2026 Case Created
+             Original Event:                      Case PS26-0169
+             Submitted By:                        Joseph D. Becovitz
+             Assigned To:                         Andrew R. Roth
+
+  05/26/2026 Investigator Met with Complainant
+           Interaction
+               On May 26, I met Kay and Ron Kummer at their property on the south side of Clear Lake in Steuben County. They reported
+               that the Clear Lake Township Land Conservancy (CLTLC) purchased the field which borders their property on the south and
+               east sides and has been renovating it as a native prairie. Mrs. Kummer indicated Blue Heron was contracted for the work and
+               she has seen their equipment in the field, both spraying and planting. She reported she finished pruning the grape vines at
+               about the end of April and that she noticed leaves on the vines were cupped and curled a week to ten days after pruning was
+               complete. Mrs. Kummer indicated she believed the CLTLC field was sprayed last season and again this year. She reported
+               that Larry Satek, a local grape expert, looked at the vines and he thought the symptoms may have been caused by exposure
+               to clopyralid which is a growth regulator herbicide. Broadleaf weeds in the CLTLC field did not exhibit herbicide symptoms. A
+               field south of the CLTLC field, approximately 150 yards south of the grape vines, was planted to corn and appeared to have
+               been sprayed. That field was reportedly being farmed by Stoy Farms.
+
+               Approximately two acres of grape vines, consisting of three varieties, were located behind the Kummer garage across the
+               street from the homes on Clear Lake. Widespread leaf cupping and disctortion was observed on new growth across the
+               vineyard. I photographed the site and collected plant samples from the vines for assessment by the Plant & Pest Diagnostic
+               Lab (PPDL) at Purdue. I also collected three gradient plant samples from east-to-west across the vineyard, a control sample
+               from a tree northwest of the grapes and soil samples from the CLTLC field and the corn field. Those samples were submitted
+               to the OISC Residue Lab for analysis.
+
+               Mr. Kummer reported he sprayed the grape vines with Dithane and Quadris fungicides twice this year and also applied
+               Glyphosate 41% under the vines to control weeds and grasses.
+           Photographs
+               Photos from the site and an aerial photo with the locations where plant samples were collected for residue analysis.
+                     Attachments
+
+
+
+
+                             File 204098         File 196329         File 196330         File 196331         File 196332         File 196333
+
+
+
+
+                             File 196334         File 196335         File 196336         File 196337         File 196338         File 196339
+
+
+
+
+                             File 196340         File 196341         File 196342         File 196343         File 196344         File 196345
+
+
+
+
+                             File 196346         File 196347
+
+           Original Event:                 Investigation Activity (Pesticide) #9916
+           Subject:                        Kay Kummer
+           Submitted By:                   Andrew R. Roth
+
+05/26/2026 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #3810
+           Client:                   Kay Kummer
+           Firm Representative:      Kay Kummer
+           Submitted By:             Andrew R. Roth
+           Photos:
+                                                File 196348
+
+05/26/2026 External Lab Sample Collected
+           Original Event:          External Lab Sample Collection #360590 (X26-7B2D81)
+           Client:                  Kay Kummer
+           Submitted By:            Andrew R. Roth
+           Lab:                     Purdue Plant and Pest Diagnostic Laboratory
+           Sample:                  X26-7B2D81 | Plant samples were collected for assessment by the PPDL.
+           Attachments:             File 196355; 26-0169PPDLForm.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qd/1vHN/1vNY/P51/3l9iz.TIIIlYcRQQcyHdRT1MJ7Xpwn49
+                                           sIfJzj0A638-
+
+
+05/26/2026 Residue Samples Collected
+           Original Event:         Residue Collection #360595 (26-4-0380 0)
+           Client:                 Kay Kummer
+           Submitted By:           Andrew R. Roth
+           Sample:                 26-4-0380 0 | Veg; Ctrl; OFF-T
+           Sample:                 26-4-0381 6 | Veg; Comp; OFF-T, W
+           Sample:                 26-4-0382 8 | Veg; Comp; OFF-T
+           Sample:                 26-4-0383 7 | Veg; Comp; OFF-T, E
+           Sample:                 26-4-0384 4 | Soil; Comp; 0-2"; Target
+           Sample:                 26-4-0385 9 | Soil; Comp; 0-2"; Target
+
+05/26/2026 New Respondent Identified
+           Respondent Identified
+               On May 26, I left a voice message at the CLTLC regarding the complaint. I then got a call from Nate Simons, Executive
+               Director of Blue Heron Ministries, who confirmed the non-profit organization, which is a licensed pesticide business, has been
+               working with CLTLC at the site. He reported the field adjacent to the Kummer property was last sprayed with herbicides in
+               October 2025.
+           Original Event:                  Investigation Change #847
+           Respondent:                      Blue Heron Ministries Inc
+           Submitted By:                    Andrew R. Roth
+
+05/26/2026 Investigation Activity
+           Activity
+               On May 26, I spoke with Kevin Stoy, of Stoy Farms, who confirmed they have corn in the field south of the CLTLC field. He
+               reported the field was sprayed May 16 with a tank mix for corn which did not include a growth regulator herbicide. Mr. Stoy
+               stated they are aware that is a sensitive site due to the grape vines and they are cautious when spraying that particular field.
+               He forwarded the sprayer report which indicated the tank mix contained Mesotrione, Degree Xtra (acetochlor and atrazine)
+               and Roundup Powermax 3 (glyphosate).
+
+               I then contacted Andy Hruby who confirmed he has wheat in the field southeast of the CLTLC field. He reported the wheat
+               has not been sprayed with herbicides this season.
+                      Attachments
+                          File 200633; Salsbury-Marbo Overview Application.pdf
+                             https://ocm.oisc.purdue.edu/p/f/i/6Qd/1vHN/1xaf/Qc1/AUGcYgRX4KqybxJ6Hykn7EjB_uwofK5R0BzsnDUAkSE-
+
+           Original Event:                  Investigation Activity (Pesticide) #10191
+           Submitted By:                    Andrew R. Roth
+05/27/2026 Investigator Received Fax/Email from Business
+            Activity
+                After speaking with Mr. Simons, he forwarded a work report for activity Blue Heron Ministries workers had provided for CLTLC
+                since 2025. A herbicide application was made to the field which borders the Kummer property over two days in early October
+                2025. I then emailed a Pesticide Investigation Inquiry to Mr. Simons for the fall application to the field.
+                       Attachments
+                           File 196647; 26-0169BlueHeron-workreport.pdf
+                              https://ocm.oisc.purdue.edu/p/f/i/6Qd/1vHN/1vUJ/P9J/PJFpBtmlU4ZynRiHEsnEFHn7r4oO6L1VNYNx.FKBoa4-
+
+            Original Event:                  Investigation Activity (Pesticide) #9936
+            Subject:                         Blue Heron Ministries Inc
+            Submitted By:                    Andrew R. Roth
+
+05/27/2026 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #1122
+           Submitted By:             Andrew R. Roth
+           Target Analyte:           Aquamaster
+           Target Analyte:           LV400 2,4-D
+           Target Analyte:           Transline
+           PPLS Labels:              002217-00936-20210818.pdf
+                                        https://www3.epa.gov/pesticides/chem_search/ppls/002217-00936-20210818.pdf
+
+                                             000524-00343-20161018.pdf
+                                               https://www3.epa.gov/pesticides/chem_search/ppls/000524-00343-20161018.pdf
+
+                                             062719-00259-20160427.pdf
+                                               https://www3.epa.gov/pesticides/chem_search/ppls/062719-00259-20160427.pdf
+
+
+06/01/2026 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #3822
+           Client:                   Blue Heron Ministries Inc
+           Firm Representative:      Nate Simons
+           Submitted By:             Andrew R. Roth
+           Attachments:              File 196671; 26-0169NOI.pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6Qd/1vHN/1vUK/Pa7/rJSFOTeRYvcjv58aiUuylJ62s7itevUJB
+                                            szF31hIFj4-
+
+
+06/01/2026 Received External Lab Report
+              The PPDL report indicated the following:
+
+                The foliage that is present on the stems and in the photos provided are severely deformed, including cupped,twisted, and
+                strapped. Symptoms are suggestive of exposure to a growth regulator herbicide. No pathogens or insects were observed that
+                might contribute to symptoms of concern.
+
+                John Bonkowski
+            Original Event:                  External Lab Report #361022 (X26-7B2D81)
+            Submitted By:                    Andrew R. Roth
+            Sample:                          X26-7B2D81
+            Attachments:                     File 196676; 26-0169PPDLFinal Report.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qd/1vHN/1vUW/Pac/o4STmhjFO_gTaZqWRU2oOVSFLTjc
+                                                    _l3OHAa.RtkYo14-
+
+
+06/05/2026 Investigator Received Fax/Email from Business
+            Investigation Inquiry
+                On June 5, I received application information for the October 2025 application made to the CLTLC field from Mr. Simons. The
+                field was reportedly sprayed by two applicators, each on an ATV sprayer, over two days. On October 8 and 9, certified
+                applicators Eva Curtis and Josh Hall applied tank mixes containing Aquamaster (active ingredient glyphosate), Transline
+                (active ingredient clopyralid) and LV400 2,4-D.
+                       Attachments
+                           File 197417; 26-0169AppInfoEvaCurtis.pdf
+                              https://ocm.oisc.purdue.edu/p/f/i/6Qd/1vHN/1w5y/Pm9/cpG7ZjvfhQ5.jKxIhfd1y3uyTXCzNN9pFOF0L_xn3JI-
+
+                              File 197418; 26-0169AppInfoJoshHall.pdf
+                                 https://ocm.oisc.purdue.edu/p/f/i/6Qd/1vHN/1w5y/Pma/qeOxAMm1YOkJOFHjmHZsFcYGHrl1JkjLWJj9lehUhvk-
+                 Tank Mix
+                      Product      EPA          Rate
+                      Aquamaster 524-343        48oz/ac
+                      Transline    62719-259 21oz/ac
+                      LV4 2,4-D    2217-936 64oz/ac
+
+                 Application Date
+                      Date         Start End
+                      10/08/2025 10am 330pm
+                      10/09/2025 10am 330pm
+            Original Event:                    Investigation Activity (Pesticide) #9974
+            Subject:                           Blue Heron Ministries Inc
+            Submitted By:                      Andrew R. Roth
+            PPLS Labels:                       002217-00936-20210818.pdf
+                                                  https://www3.epa.gov/pesticides/chem_search/ppls/002217-00936-20210818.pdf
+
+                                               000524-00343-20161018.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/000524-00343-20161018.pdf
+
+                                               062719-00259-20160427.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/062719-00259-20160427.pdf
+
+
+06/11/2026 Received Residue Lab Report Current
+            Investigatory Summary
+                The OISC Residue Lab analyzed the samples for the growth regulator herbicide active ingredients 2,4-D and clopyralid which
+                were reportedly applied to the CLTLC field in October 2025. Trace amounts of 2,4-D were detected in all samples collected
+                from the site. Clopyralid was not detected in any of the samples. While growth regulator herbicide symptoms were observed
+                on grape vines on the Kummer property, the ultra-low levels of 2,4-D, reported in parts per billion, are not representative of
+                direct particle drift. Based on the evidence at the site, the application information and the lab results, it is suspected that 2,4-
+                D volatilized and moved as a vapor to the grape vines. The OISC was not able to identify the source(s) of the 2,4-D.
+            First Page of Lab Report
+
+
+
+
+            Original Event:                    Residue Lab Report #362078 (360595-R3831)
+            Submitted By:                      SYSTEM
+            Lab Report:                        Lab Report 360595-R3831.pdf
+
+09/01/2026 Case Closed; No Violation
+              No violation of the Indiana Pesticide Use and Application Law was documented at this time.
+               Original Event:                   Compliance Activity #2917
+               Submitted By:                     Aaron P. Kreider
+
+  09/02/2026 Notice of Case Closure Mailed to Complainant
+                A case-closed notification was also sent via email to Mrs. Kummer.
+               Original Event:                   Outgoing Mail #5643
+               To:                               Kay Kummer
+               Submitted By:                     Jacob A. Hatfield
+               Enclosed:                         Notice of Case Closure
+               Attachments:                      File 204584; PS26-0169 - Kay Kummer - Case Closed Letter 9-2-2026.docx
+                                                    https://ocm.oisc.purdue.edu/p/f/i/6Qb/1vHN/1yjk/RdK/D4ZKMgydzyNYwOgJjv5blht3xx0TRW
+                                                        oRq6CIjfp5tdY-
+
+
+  09/02/2026 Notice of Case Closure Mailed to Business
+                A case-closed notification was also sent via email to Blue Heron Ministries, Inc.
+               Original Event:                   Outgoing Mail #5644
+               To:                               Blue Heron Ministries Inc
+               Submitted By:                     Jacob A. Hatfield
+               Enclosed:                         Notice of Case Closure
+               Attachments:                      File 204585; PS26-0169 - Blue Heron Ministries, Inc. - Case Closed Letter 9-2-2026.docx
+                                                    https://ocm.oisc.purdue.edu/p/f/i/6Qb/1vHN/1yjl/RdL/8Y0ANQiQ5UMtc3gBYgp7dTiGMOHFE
+                                                        E77Edx_gI4VIh4-
+
+
+
+Chain of Custody
+  05/27/2026 Sample 26-4-0380 0
+             Original Event:                     Chain of Custody #22867 (26-4-0380 0)
+             05/26/2026 14:00:                   Sample Collected by Andrew R. Roth (Intact)
+             05/27/2026 14:48:                   Sample Delivered to Kylo (Intact)
+             05/28/2026 11:16:                   Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/27/2026 Sample 26-4-0381 6
+             Original Event:                     Chain of Custody #22868 (26-4-0381 6)
+             05/26/2026 14:00:                   Sample Collected by Andrew R. Roth (Intact)
+             05/27/2026 14:48:                   Sample Delivered to Kylo (Intact)
+             05/28/2026 11:16:                   Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/27/2026 Sample 26-4-0382 8
+             Original Event:                     Chain of Custody #22869 (26-4-0382 8)
+             05/26/2026 14:00:                   Sample Collected by Andrew R. Roth (Intact)
+             05/27/2026 14:48:                   Sample Delivered to Kylo (Intact)
+             05/28/2026 11:16:                   Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/27/2026 Sample 26-4-0383 7
+             Original Event:                     Chain of Custody #22870 (26-4-0383 7)
+             05/26/2026 14:00:                   Sample Collected by Andrew R. Roth (Intact)
+             05/27/2026 14:48:                   Sample Delivered to Kylo (Intact)
+             05/28/2026 11:16:                   Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/27/2026 Sample 26-4-0384 4
+             Original Event:                     Chain of Custody #22871 (26-4-0384 4)
+             05/26/2026 14:00:                   Sample Collected by Andrew R. Roth (Intact)
+             05/27/2026 14:48:                   Sample Delivered to Kylo (Intact)
+             05/28/2026 11:16:                   Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/27/2026 Sample 26-4-0385 9
+             Original Event:                     Chain of Custody #22872 (26-4-0385 9)
+             05/26/2026 14:00:                   Sample Collected by Andrew R. Roth (Intact)
+             05/27/2026 14:48:                   Sample Delivered to Kylo (Intact)
+             05/28/2026 11:16:                   Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 10/27/2026)
+No holds found
+
+
+                    This record was generated on October 27, 2026, 12:10 PM EDT. Information displayed may contain errors or omissions.
+                                    Official records may only be obtained directly from the Office of Indiana State Chemist.
+

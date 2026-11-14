@@ -1,0 +1,501 @@
+                      This record was generated on October 29, 2026, 01:07 PM EDT. Information displayed may contain errors or omissions.
+                                      Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS25-0125
+    Agency          Office of Indiana State Chemist
+
+  Department        Pesticide
+
+   Originated       05/30/2025
+
+  Assigned To       Dylan L. Mack
+
+     Status         Closed
+
+
+Involved Parties
+              Complainant              Dan Grelck
+                                       Lowell, IN 46356
+
+                Applicator             Dale R Huseman
+                                       Cedar Lake, IN 46303
+
+
+
+Overviews
+  10/18/2025 Investigation Summary
+             On May 30, 2025, Dan Grelck submitted a complaint to the Office of the Indiana State Chemist (OISC) reporting that a herbicide
+             application made to an adjacent farm field approximately two weeks prior had caused injury to numerous trees on his property. On
+             June 4, 2025, I, Investigator Mack, conducted an on-site investigation, during which I photographed the affected vegetation and
+             collected samples from two adjacent fields, one located north and one east of the complainant's property. The collected samples
+             were submitted to Purdue's Plant and Pest Diagnostic Laboratory (PPDL), which conducted a visual analysis and suggested
+             growth regulator exposure as the likely cause of the observed damage. OISC Residue Laboratory results of the samples provided
+             to them indicated a drift pattern consistent with off-target movement from both adjacent fields. After reviewing weather data for
+             the dates of applications and conducting label reviews, label violations were identified for both applicators. See case PS26-0011.
+                 Submitted By:                     Dylan L. Mack
+                 Role:                             Investigator
+                 Drift:                            Confirmed
+
+  11/10/2025 Disposition Summary
+             No violations of the Indiana Pesticide Use and Application Law were pursued at this time. Although two analytes from the target
+             field were found on the complainant's property, no gradient of those analytes were established and the wind was in the
+             applicator's favor. Growth regulator herbicides were used on two adjacent fields as well as the complainant's property and was
+             the only exposure symptom identified. Adverse effect could not be assigned to this applicator. Additionally, no label violations
+             were identified for anything other than not obtaining a bulletin regarding ESA, which was handled by compliance assistance.
+                 Submitted By:                     George Saxton
+                 Role:                             Compliance Officer
+
+
+Chronology of Events
+  05/30/2025 Intake Referral Filed
+                 Complainant stated a herbicide application made to an adjacent farm field approximately two weeks ago, injured numerous
+                 trees on his property.
+                 Original Event:                   Intake Referral (Pesticide) #3731
+                 Complainant:                      Dan Grelck
+                 Respondent:                       Unknown
+                 Submitted By:                     Joseph D. Becovitz
+                 Assigned To:                      Dylan L. Mack
+
+  05/30/2025 Case Created
+             Original Event:                       Case PS25-0125
+             Submitted By:                         Joseph D. Becovitz
+             Assigned To:                          Dylan L. Mack
+
+  06/02/2025 Investigator Called Complainant
+                 Interaction
+                     Spoke with subject via telephone to set up a time to meet on Wednesday 6/4/25.
+           Original Event:                 Investigation Activity (Pesticide) #8534
+           Subject:                        Dan Grelck
+           Submitted By:                   Dylan L. Mack
+
+06/04/2025 Investigator Met with Complainant
+           Photographs
+               On 6/4/25 I, Investigator Mack, conducted an inspection at 10909 W. 157TH AVE. Lowell IN, 46356 in reference to a drift
+               investigation. During inspection multiple trees appearing to have growth regulator symptoms were located east of the
+               property by the suspected target field. Samples of affected vegetation were collected for the Purdue Residue, along with
+               samples for Purdue Pest Diagnostic Lab for visual examination. Soil samples were collected from the east and north fields.
+                     Attachments
+
+
+
+
+                             File 172904         File 172905         File 172906         File 172907        File 172908         File 172909
+
+
+
+
+                             File 172910         File 172911         File 172912         File 172913        File 172914         File 172915
+
+
+
+
+                             File 172916         File 172917         File 172918         File 172919        File 172920         File 172921
+
+
+
+
+                             File 172922         File 172923         File 172924         File 172925        File 172926         File 172927
+
+
+
+
+                             File 172897         File 172898         File 172899         File 172900        File 172901         File 172902
+
+
+
+
+                             File 172903
+
+           Original Event:                 Investigation Activity (Pesticide) #8543
+           Subject:                        Dan Grelck
+           Submitted By:                   Dylan L. Mack
+
+06/04/2025 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #3051
+           Client:                   Dan Grelck
+           Firm Representative:      Dan Grelck
+           Submitted By:             Dylan L. Mack
+           Attachments:                   File 172928; NOI Complainant.pdf
+                                             https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oh8/1oqy/IZa/2DpAn4I17Z3Ol5Sg08oSUPTmDh6um.C
+                                                 sSt2t8ZF0eNo-
+
+
+06/04/2025 Residue Samples Collected
+           Original Event:         Residue Collection #332231 (25-4-0824 3)
+           Client:                 Dan Grelck
+           Submitted By:           Dylan L. Mack
+           Sample:                 25-4-0824 3 | Veg; Comp; OFF-T, Grad3, 15yd W
+           Sample:                 25-4-0826 2 | Veg; Comp; OFF-T, Grad1, 85yd W
+           Sample:                 25-4-0827 0 | Veg; Comp; OFF-T, Grad2, 55yd W
+           Sample:                 25-4-0829 1 | Soil; Comp; 2-4"; Target
+           Sample:                 25-4-0831 7 | Soil; Comp; 2-4"; Target
+           Sample:                 25-4-0833 8 | Veg; Comp; Target
+
+06/04/2025 External Lab Sample Collected
+           Original Event:          External Lab Sample Collection #333038 (X25-351C3B)
+           Client:                  Dan Grelck
+           Submitted By:            Dylan L. Mack
+           Lab:                     Purdue Plant and Pest Diagnostic Laboratory
+           Sample:                  X25-351C3B | Multiple vegetation samples
+           Attachments:             File 173944; PPDL-3-OISC.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oh8/1oDA/Jfy/zJngCbqR8A2IwrVmtecPXYniJEBpexPZ
+                                           KwwBo6Ar0kg-
+
+
+06/04/2025 Online Investigation Activity
+           Photographs
+               Attached is an image summary of my sample collection.
+                     Attachments
+                         File 174606; Screenshot 2025-06-02 093040.png
+                            https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oh8/1oLm/Jqe/e7g1SSH0O7Z2bpUeysZXpyyexscom9y6QPGnk2YyBoE-
+
+           Original Event:                Investigation Activity (Pesticide) #8642
+           Submitted By:                  Dylan L. Mack
+
+06/04/2025 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #983
+           Submitted By:             Dylan L. Mack
+           Target Analyte:           Ledger
+           Target Analyte:           Thunder Master
+           Target Analyte:           2-4D Lv6
+           Target Analyte:           Degree Extra
+           Target Analyte:           Incinerate
+           Target Analyte:           2-4D Lv6
+           Target Analyte:           RoundUp Power Max
+           PPLS Labels:              000100-01131-20180313.pdf
+                                        https://www3.epa.gov/pesticides/chem_search/ppls/000100-01131-20180313.pdf
+
+                                          000100-01162-20230622.pdf
+                                            https://www3.epa.gov/pesticides/chem_search/ppls/000100-01162-20230622.pdf
+
+                                          001381-00250-20171213.pdf
+                                            https://www3.epa.gov/pesticides/chem_search/ppls/001381-00250-20171213.pdf
+
+                                          002217-00539-20210806.pdf
+                                            https://www3.epa.gov/pesticides/chem_search/ppls/002217-00539-20210806.pdf
+
+                                          042750-00147-20160607.pdf
+                                            https://www3.epa.gov/pesticides/chem_search/ppls/042750-00147-20160607.pdf
+
+                                          000524-00511-20211110.pdf
+                                            https://www3.epa.gov/pesticides/chem_search/ppls/000524-00511-20211110.pdf
+
+                                          000524-00659-20241213.pdf
+                                            https://www3.epa.gov/pesticides/chem_search/ppls/000524-00659-20241213.pdf
+
+                                          081927-00039-20210625.pdf
+                                            https://www3.epa.gov/pesticides/chem_search/ppls/081927-00039-20210625.pdf
+06/06/2025 Received External Lab Report
+              PPDL final report
+          Original Event:                      External Lab Report #333039 (X25-351C3B)
+          Submitted By:                        Dylan L. Mack
+          Sample:                              X25-351C3B
+          Attachments:                         File 173945; FinalReport_Dylan Mack.pdf
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oh8/1oDB/Jfz/4IsFwWoZN5OQlpbcLiWkfg0wNLc8Y3
+                                                      WfNyHiC9_xoe8-
+
+
+06/19/2025 Investigator Received Fax/Email from Applicator
+          Investigation Inquiry
+              PII information supplied by Dale Huseman. This field is located north of the complainant's property.
+                    Attachments
+                        File 174722; fsa 41 map.pdf
+                           https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oh8/1oPa/Js6/wINXt0GpKQGYbosV8uVvKa9RecpEBd5DLkwYjCBW_ak-
+
+                            File 174723; state chemist form 41 fld.pdf
+                               https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oh8/1oPa/Js7/wGU8gcdjyFpcFgwzR8xZVFWYaUTY1tAmmKeYVscgZoQ-
+
+               Inquiry Overview
+                    Certified Applicator Dale Huseman
+                    Application Type   Farmer
+                    Target Field       Corn
+
+               Tank Mix
+                    Product                EPA              Rate
+                    Degree Xtra            524-511          3qt/acre
+                    Incinerate             100-1131-1381 3qt/acre
+                    24D Lv6                81927-39         1pt/acre
+                    Roundup Power Max 524-659               1pt/acre
+
+               Application Date
+                    Date           Start End
+                    05/13/2025 0750 0830
+
+               Air Conditions
+                    Time Direction Speed
+                    Start ESE          5mph
+                    End ESE            5mph
+
+          Original Event:                      Investigation Activity (Pesticide) #8665
+          Subject:                             Dale R Huseman
+          Submitted By:                        Dylan L. Mack
+          PPLS Labels:                         000100-01131-20180313.pdf
+                                                  https://www3.epa.gov/pesticides/chem_search/ppls/000100-01131-20180313.pdf
+
+                                               000524-00511-20211110.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/000524-00511-20211110.pdf
+
+                                               000524-00659-20241213.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/000524-00659-20241213.pdf
+
+                                               081927-00039-20210625.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/081927-00039-20210625.pdf
+
+
+06/24/2025 Complainant Called Investigator
+          Investigation Inquiry
+              On 6/24/25 /I spoke with Dan Grelck Via telephone about his own application to his property. I confirmed with Mr. Grelck that
+              the application was made on May 3rd as he previously stated and he supplied me with a EPA number of the product. After
+              research I discovered 2,4-D, Mecoprop-p, and dicamba as the active ingredients.
+                    Attachments
+                        File 174894; Document_20250624_0001.pdf
+                           https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oh8/1oRa/JuS/AAwYYkOmp_rmutA9xjCmmbwaqlUgcS1RkqeE9aEqNZ8-
+
+                            File 174893; Property Owner Chemical Application.pdf
+                               https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oh8/1oRa/JuR/FoHpqLvR2.wAS4JAcKUuYEMn2XViM709vsWqFpYAEB4-
+                 Inquiry Overview
+                      Non-Certified Applicator Dan Grelck
+                      Application Type       Homeowner
+
+                 Tank Mix
+                      Product EPA
+                      Trimec    2217-539-33955
+            Original Event:                   Investigation Activity (Pesticide) #8681
+            Subject:                          Dan Grelck
+            Submitted By:                     Dylan L. Mack
+            PPLS Labels:                      002217-00539-20210806.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/002217-00539-20210806.pdf
+
+
+09/15/2025 Received Residue Lab Report Current
+            Investigatory Summary
+                Acetochlor, atrazine, and mesotrione were applied to the field located north of the complainant's property, while metolachlor
+                and metribuzin were the active ingredients used in the east field.
+
+                Active ingredients from both fields were detected on the off-target area of the complainant's property. A gradient was
+                collected from east to west, and the results show a clear pattern of decreasing concentration from the samples taken closest
+                to the source fields to those taken further away.
+
+                Although comparative samples are typically collected from similar vegetation, the north field lacked vegetation at the time of
+                sampling, so soil samples were collected instead. The presence of atrazine--which was used in the north field--is notably less
+                persistent in soil than on vegetation, which likely explains why off-target vegetation samples showed higher concentrations
+                than the corresponding target field soil samples.
+            First Page of Lab Report
+
+
+
+
+            Original Event:                   Residue Lab Report #341321 (332231-R3124)
+            Submitted By:                     SYSTEM
+            Lab Report:                       Lab Report 332231-R3124.pdf
+
+10/14/2025 Wind Data Researched
+              The weather data was collected for Dale Huseman's application made on May 13th, 2025. The data was collected from the
+              above weather stations using Iowa Environmental Mesonet. 3 stations were observed to best triangulate the application
+              location.
+           Gary Regional
+               Gary, Indiana (29 miles N of site)
+               Time Temp (°F) Direction Speed (mph)
+                0800 66.20         CALM     6
+                0850 62.60         N        0
+
+           Valparaiso Weather
+               Valparaiso, Indiana (29 miles NE of site)
+               Time Temp (°F) Direction Speed (mph)
+                0756 62.00         ESE      4.60
+                0856 59.00         E        3.45
+
+           Rensselaer Weather
+               Rensselaer, Indiana (42 miles SE of site)
+                Time Temp (°F) Direction Speed (mph)
+                0755 60.80         ENE      4.60
+                0835 59.00         ENE      4.60
+
+           Original Event:                   Wind Data #296
+           Submitted By:                     Dylan L. Mack
+           Date of Weather:                  05/13/2025
+
+10/14/2025 Online Investigation Activity
+           Degree Xtra
+               The Degree Extra label instructs applicators that, under the Endangered Species Act, they must follow the measures
+               contained in the Endangered Species Protection Bulletin specific to the area where the product is applied. The applicator did
+               not provide any information or supporting documentation to verify that these requirements were reviewed or followed at the
+               time of application.
+
+               Endangered Species
+               It is a Federal offense to use any pesticide in a manner that results in an unauthorized "take" (e.g., kill or otherwise harm) of an
+               endangered species under the Endangered Species Act section 9. When using this
+               product, you must follow the measures contained in the Endangered Species Protection Bulletin for the area in which you are
+               applying the product. You must obtain a Bulletin no earlier than six months before
+               using this product. To obtain Bulletins, consult http://www.epa.gov/espp/, call 1-844-447-3813, or email ESPP@epa.gov. You
+               must use the Bulletin valid for the month in which you will apply the product."
+
+               I spoke with Mr. Huseman on 11/10/2025 to confirm that he did not check Bulletins Live before his application. Mr. Huseman
+               was then explained what the Endangered Species Act and Bulletins Live is and supplied information on both via email.
+                     Attachments
+                         File 183737; Degree Endangered Species.png
+                            https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oh8/1rqX/LNv/j1kPWhyezepsgrN3Jj8AcL.XuIZsUpsEgO7A6VLTnew-
+
+                             File 183548; Degree Xtra label.pdf
+                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oh8/1rqX/LKs/WJF8WlKRKXeIlPgLx0YrHIKkKk7Ep7QiZOfgXd0o7is-
+
+           Incinerate
+               Under the Incinerate label, the applicator would be in violation of the Spray Drift Management section, which states that the
+               applicator is responsible for avoiding off-site drift to non-target areas. Evidence collected during the investigation indicates
+               that off-target deposition occurred, demonstrating noncompliance with this label requirement.
+
+               Label Language:
+
+               The pesticide must only be applied when the potential for drift to adjacent sensitive areas (e.g., residential areas, bodies of
+               water, known habitat for threatened or endangered species, non-target crops) is minimal (e.g. when wind is blowing away
+               from the sensitive areas).
+                     Attachments
+                         File 183549; Incinerate Label.pdf
+                            https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oh8/1rqX/LKt/CqQ8znqG4OqCmobz1cdlum9v0yfIl9YhQ0jJcwM.bjA-
+
+                             File 183738; Incinerate screen shot.png
+                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oh8/1rqX/LNw/NMsJRQBrkiv248ZkbL6ZqG0aNDvUvtNKynnCSP7GHPM-
+
+           Original Event:                   Investigation Activity (Pesticide) #9303
+           Subject:                          Dale R Huseman
+           Submitted By:                     Dylan L. Mack
+           PPLS Labels:                      000100-01131-20180313.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/000100-01131-20180313.pdf
+                                              000524-00511-20211110.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/000524-00511-20211110.pdf
+
+
+11/10/2025 Proposed Judgement; Civil Penalty Assessed
+             Civil Penalty
+                 Dale R Huseman was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow
+                 label directions regarding drift and drift management. A civil penalty in the amount of $1,000.00 was assessed as provided by
+                 I.C. 15-16-5-66(d)(10). Consideration was given to the fact a restricted use pesticide was involved; there was an adverse
+                 effect; and this is Mr. Huseman's second violation of similar nature. See case number PS23-0165.
+
+                 Compliance assistance was rendered for violation of the Endangered Species Act (ESA).
+             Original Event:                  Judgement #2079
+             Primary:                         Dale R Huseman
+             Submitted By:                    George Saxton
+             Legal Citation:                  IC 15-16-5-65(2)
+             Penalty Amount:                  1000
+
+03/12/2026 Notice of Proposed Enforcement Mailed to Target
+              Disclosure Notice sent to Dale Huseman via email only.
+             Original Event:                  Outgoing Mail #5008
+             To:                              Dale R Huseman
+             Submitted By:                    Joni D. Herman
+             Enclosed:                        Notice of Proposed Enforcement
+             Attachments:                     File 189775; PS25-0125 Disclosure Notice to Dale R Huseman 3-12-26.docx
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oh8/1tJx/NmT/aYo6_0guYAyIiiL8QlnXAWgeNTHnoWY
+                                                     znNsOETqIfgU-
+
+                                              File 189776; PS25-0125 Email Disclosure Notice to Dale R Huseman 3-12-26.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oh8/1tJx/NmU/XErmdLHqIo0ZXkxNBeINTaCouVd2ssv
+                                                     9d7QcckZxyR4-
+
+
+03/16/2026 Informal Review Scheduled
+               On March 16, 2026, I spoke with Mr. Huseman, who did not agree with OISC's proposed judgment. Mr. Huseman stated the
+               wind was blowing away from the complainant's property during his application and did not believe he was at fault for the
+               growth regulator exposure symptoms on Mr. Grelck's property.
+
+                 I advised Mr. Huseman I would review the case and call him the following day.
+             Original Event:                  Compliance Activity #2732
+             Primary:                         Dale R Huseman
+             Submitted By:                    James M. Trimble
+             Stage:                           Informal Review
+
+03/17/2026 Informal Review Occurred
+               On March 17, 2026, I reviewed the evidence collected in this case. I believed the samples collected on the complainant's
+               property were inadequate to determine if Mr. Huseman's application had moved off-target and onto Mr. Grelck's property. I
+               also found that only growth regulator exposure symptoms (2,4-D, Dicamba, etc.) were found on Mr. Grelck's property, which
+               were used by the north target field, the east target field, and Mr. Grelck. The amount of growth regulator herbicides used by
+               the listed parties as well as other surrounding fields is enough to cause exposure symptoms without there being a direct drift
+               event. Additionally, although Atrazine and Acetochlor were found on Mr. Grelck's property, exposure symptoms from those
+               analytes were not found. Lastly, the label violation for winds blowing towards a sensitive area would not be valid as Mr.
+               Huseman's PII listed the wind as blowing away from Mr. Grelck's property, which was confirmed by the wind data.
+
+                 Taking the above information into consideration, I recommended an amended judgment of no violation for Mr. Huseman.
+             Original Event:                  Compliance Activity #2733
+             Primary:                         Dale R Huseman
+             Submitted By:                    James M. Trimble
+             Stage:                           Informal Review
+
+03/17/2026 Judgement
+             No Violation
+                 No violations of the Indiana Pesticide Use and Application Law were pursued at this time. Although two analytes from the
+                 target field were found on the complainant's property, no gradient of those analytes were established and the wind was in the
+                 applicator's favor. Growth regulator herbicides were used on two adjacent fields as well as the complainant's property and
+                 was the only exposure symptom identified. Adverse effect could not be assigned to this applicator. Additionally, no label
+                 violations were identified.
+             Original Event:                  Judgement #2194
+             Primary:                         Dale R Huseman
+             Submitted By:                    James M. Trimble
+  03/23/2026 Notice of Case Closure Mailed to Complainant
+             Original Event:          Outgoing Mail #5098
+             To:                      Dan Grelck
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 190423; PS25-0125 - Dan Grelck - Case Closed Letter 3-23-2026.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oh8/1tVA/Nxl/8E.QzSG9mMJ6hMbD_j_58dcgVIlrobiQ
+                                             V4dPmOTi.IQ-
+
+
+  03/23/2026 Notice of Case Closure Mailed to Applicator
+                A case-closed notification was also sent via email to DBHUSEMAN@COMCAST.NET.
+             Original Event:                    Outgoing Mail #5099
+             To:                                Dale R Huseman
+             Submitted By:                      Jacob A. Hatfield
+             Enclosed:                          Notice of Case Closure
+             Attachments:                       File 190424; PS25-0125 - Dale R. Huseman - Case Closed Letter 3-23-2026.docx
+                                                   https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oh8/1tVB/Nxm/kZ0cfSQSUlmjcTg3HYAcD3Dv9eHW0r
+                                                       TMzImb7EF_RGs-
+
+
+
+Chain of Custody
+  06/04/2025 Sample 25-4-0824 3
+             Original Event:                    Chain of Custody #18495 (25-4-0824 3)
+             06/04/2025 00:00:                  Sample Collected by Dylan L. Mack (Intact)
+             06/05/2025 11:30:                  Sample Delivered to Kylo (Intact)
+             06/09/2025 12:09:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/04/2025 Sample 25-4-0826 2
+             Original Event:                    Chain of Custody #18496 (25-4-0826 2)
+             06/04/2025 00:00:                  Sample Collected by Dylan L. Mack (Intact)
+             06/05/2025 11:30:                  Sample Delivered to Kylo (Intact)
+             06/09/2025 12:09:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/04/2025 Sample 25-4-0827 0
+             Original Event:                    Chain of Custody #18497 (25-4-0827 0)
+             06/04/2025 00:00:                  Sample Collected by Dylan L. Mack (Intact)
+             06/05/2025 11:30:                  Sample Delivered to Kylo (Intact)
+             06/09/2025 12:09:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/04/2025 Sample 25-4-0829 1
+             Original Event:                    Chain of Custody #18498 (25-4-0829 1)
+             06/04/2025 00:00:                  Sample Collected by Dylan L. Mack (Intact)
+             06/05/2025 11:30:                  Sample Delivered to Kylo (Intact)
+             06/09/2025 12:09:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/04/2025 Sample 25-4-0831 7
+             Original Event:                    Chain of Custody #18499 (25-4-0831 7)
+             06/04/2025 00:00:                  Sample Collected by Dylan L. Mack (Intact)
+             06/05/2025 11:30:                  Sample Delivered to Kylo (Intact)
+             06/09/2025 12:09:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/04/2025 Sample 25-4-0833 8
+             Original Event:                    Chain of Custody #18500 (25-4-0833 8)
+             06/04/2025 00:00:                  Sample Collected by Dylan L. Mack (Intact)
+             06/05/2025 11:30:                  Sample Delivered to Kylo (Intact)
+             06/09/2025 12:09:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 10/29/2026)
+No holds found
+
+
+                   This record was generated on October 29, 2026, 01:07 PM EDT. Information displayed may contain errors or omissions.
+                                   Official records may only be obtained directly from the Office of Indiana State Chemist.
+

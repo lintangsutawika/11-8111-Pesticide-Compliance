@@ -1,0 +1,167 @@
+                     This record was generated on October 29, 2026, 11:09 AM EDT. Information displayed may contain errors or omissions.
+                                     Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS26-0188
+    Agency         Office of Indiana State Chemist
+
+  Department       Pesticide
+
+   Originated      06/03/2026
+
+  Assigned To      Elizabeth C. Carter
+
+     Status        Closed
+
+
+Involved Parties
+              Complainant                Angelia Moore
+                                         Cloverdale, IN 46120
+
+              Respondent                 Unknown
+
+
+Overviews
+  06/17/2026 Investigation Summary
+             On June 2, 2026, Mrs. Angelia Moore contacted the Office of the Indiana State Chemist to report herbicide symptoms on her
+             property. On June 9, I completed my onsite investigation. Mrs. Moore requested the investigation type be changed to
+             documentary. I reviewed the site, took photos and collected a sample for the PPDL. PPDL stated symptoms were "consistent with
+             possible exposure to a growth regulator herbicide."
+                Submitted By:                      Elizabeth C. Carter
+                Role:                              Investigator
+
+  06/19/2026 Disposition Summary
+             This was a documentary pesticide exposure investigation only. No evidence was collected to assess the potential source of the
+             exposure or whether pesticides were used consistent with state or federal pesticide laws and regulations.
+                Submitted By:                      Aaron P. Kreider
+                Role:                              Compliance Officer
+
+
+Chronology of Events
+  06/02/2026 Intake Referral Filed
+                 Angelia Moore stated herbicide drift from an adjacent farm field injured her trees, shrubs and garden.
+                Original Event:                    Intake Referral (Pesticide) #4110
+                Complainant:                       Angelia Moore
+                Respondent:                        Unknown
+                Submitted By:                      Joseph D. Becovitz
+                Assigned To:                       Elizabeth C. Carter
+
+  06/03/2026 Case Created
+             Original Event:                       Case PS26-0188
+             Submitted By:                         Joseph D. Becovitz
+             Assigned To:                          Elizabeth C. Carter
+
+  06/03/2026 Investigator Called Complainant
+                Communication
+                    On June 3, 2026, I called Mrs. Moore and scheduled my onsite investigation for Tuesday at 10:00 AM.
+                Original Event:                    Investigation Activity (Pesticide) #9958
+                Subject:                           Angelia Moore
+                Submitted By:                      Elizabeth C. Carter
+
+  06/09/2026 Investigator Met with Complainant
+Interaction
+   On June 9, 2026, I met with Mrs. Moore regarding her complaint. During the course of the investigation, Mrs. Moore
+   requested the complaint type be changed to documentary.
+
+   The Moore property was very densely vegetated with a wide variety of trees and plants. The property had farm fields on both
+   the east and west side. On the east side of the property (the front), there was cupping and curling on red buds, oaks, and
+   ginko. On the back side (west) of the property, I also saw leaf cupping and curling on a mulberry tree and birch. There was a
+   large maple closer to the farm field that showed no symptoms/ leaf curling. In general, symptoms were sporadic throughout
+   the property and appeared to be growth regulator related.
+
+   I then photographed the site and collected a variety of vegetation for submission to the Purdue Pest and Diagnostic Lab
+   (PPDL).
+         IMG_2066.JPG (File 198318)
+
+
+
+
+         IMG_2068.JPG (File 198320)
+                       Attachments
+
+
+
+
+                               File 198309        File 198310          File 198311       File 198312        File 198313        File 198314
+
+
+
+
+                               File 198315        File 198316          File 198317       File 198319        File 198321
+
+            Original Event:                  Investigation Activity (Pesticide) #10002
+            Subject:                         Angelia Moore
+            Submitted By:                    Elizabeth C. Carter
+
+06/09/2026 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #3862
+           Client:                   Angelia Moore
+           Firm Representative:      Angelia Moore
+           Submitted By:             Elizabeth C. Carter
+           Photos:
+
+
+
+
+                                                 File 198443
+
+06/09/2026 External Lab Sample Collected
+           Original Event:          External Lab Sample Collection #362126 (X26-5D2FA1)
+           Client:                  Angelia Moore
+           Submitted By:            Elizabeth C. Carter
+           Lab:                     Purdue Plant and Pest Diagnostic Laboratory
+           Sample:                  X26-5D2FA1 | I collected a variety of vegetation and photos for submission to the Purdue Pest
+                                         and Diagnostic Lab (PPDL).
+           Attachments:             File 197844; carter oisc ppdl moore 26-0188.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1vWG/1wcK/Pt2/DtXNFBrqCA4yF0_BWRmZEaG_G9p3
+                                           cIpJRcJaEugXOKw-
+
+
+06/09/2026 Scope of Investigation Changed
+            Documentary Case
+                 Mrs. Moore requested the investigation be changed to a documentary.
+            Original Event:                  Investigation Change #860
+            Submitted By:                    Elizabeth C. Carter
+
+06/12/2026 Received External Lab Report
+              The PPDL reported stated the following, "Physical sample of Gingko, Birch, Mulberry and Redbud all show distinct leaf curl
+              and distortion consistent with possible exposure to a growth regulator herbicide. Yellowing found on birch and mulberry may
+              be linked to glyphosate but unsure. Unsure of cause of small leaf spots on redbud."
+            Original Event:                  External Lab Report #362129 (X26-5D2FA1)
+            Submitted By:                    Elizabeth C. Carter
+            Sample:                          X26-5D2FA1
+            Attachments:                     File 197845; ppdl final report for Moore 188.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1vWG/1wcN/Pt3/RkJO9MfVhxFKFjArxXiIvt_6mpgLioNq
+                                                    cI0LD0gbfgI-
+
+
+06/19/2026 Case Closed; Documentary Only
+              This was a documentary pesticide exposure investigation only. No evidence was collected to assess the potential source of
+              the exposure or whether pesticides were used consistent with state or federal pesticide laws and regulations.
+              Original Event:                    Compliance Activity #2857
+              Submitted By:                      Aaron P. Kreider
+
+  06/19/2026 Notice of Case Closure Mailed to Complainant
+                A case-closed notification was also sent via email to Mrs. Moore.
+              Original Event:                    Outgoing Mail #5470
+              To:                                Angelia Moore
+              Submitted By:                      Jacob A. Hatfield
+              Enclosed:                          Notice of Case Closure
+              Attachments:                       File 198755; PS26-0188 - Angelia Moore - Case Closed Documentary Only Letter - 6-19-
+                                                      2026.docx
+                                                    https://ocm.oisc.purdue.edu/p/f/i/6Qf/1vWG/1wB4/PHJ/8bvX7BCLQDF4YKazkMHzSyk39Ie2r
+                                                        kuHmqsxKbWwOdc-
+
+
+
+Chain of Custody
+No electronic chain of custody (CoC) found. Refer to paper CoC in instances where samples were collected.
+
+
+Outstanding Holds (as of 10/29/2026)
+No holds found
+
+
+                    This record was generated on October 29, 2026, 11:09 AM EDT. Information displayed may contain errors or omissions.
+                                    Official records may only be obtained directly from the Office of Indiana State Chemist.
+

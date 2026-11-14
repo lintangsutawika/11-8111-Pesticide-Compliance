@@ -1,0 +1,368 @@
+                     This record was generated on October 27, 2026, 12:10 PM EDT. Information displayed may contain errors or omissions.
+                                     Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS26-0144
+    Agency         Office of Indiana State Chemist
+
+  Department       Pesticide
+
+   Originated      05/04/2026
+
+  Assigned To      Elizabeth C. Carter
+
+     Status        Closed
+
+
+Involved Parties
+              Complainant                Denise Collins
+                                         Dunkirk, IN 47336
+
+              Respondent                 Douglas A Fisher
+                                         Dunkirk, IN 47336
+
+
+
+Overviews
+  08/05/2026 Investigation Summary
+             On May 4, 2026, Mrs. Denise Collins contacted the Office of the Indiana State Chemist (OISC) to report a neighboring herbicide
+             application injured vegetation on her property. On May 6, 2026, I conducted my onsite investigation. I photographed the site and
+             collected samples for the OISC Residue Lab and the Purdue Plant and Pest Diagnostic Lab (PPDL). Both neighboring farmers
+             were contacted. Mr. Doug Fisher was identified as the primary applicator.
+                The PPDL report stated in part, "I suspect that freeze/frost damage occurred on young foliage of some of the trees that have dead
+                foliage shortly after budbreak since we have had a number of coldsnaps in recent weeks. It appears that maybe there was some
+                amount of herbicide injury on the complainant's property, but it appears to be very little. Since there is also no growth regulator
+                injury symptoms, I think it is less likely that there was a significant drift event..." The OISC Residue Lab results were inconclusive.
+                Pesticide labels were reviewed; no evidence of label violations was found at this time.
+                Submitted By:                      Elizabeth C. Carter
+                Role:                              Investigator
+
+  09/01/2026 Disposition Summary
+             No violation of the Indiana Pesticide Use and Application Law was documented at this time.
+                Submitted By:                      Aaron P. Kreider
+                Role:                              Compliance Officer
+
+
+Chronology of Events
+  05/04/2026 Intake Referral Filed
+                 On May 4, 2026 Denise Collins contacted OISC to state that she believes a neighboring herbicide application has injured
+                 vegetation on her property. Mrs. Collins believes that Doug Fisher could be the applicator.
+                Original Event:                    Intake Referral (Pesticide) #4065
+                Complainant:                       Denise Collins
+                Respondent:                        Douglas A Fisher
+                Submitted By:                      Garret A. Creason
+                Assigned To:                       Elizabeth C. Carter
+
+  05/04/2026 Case Created
+             Original Event:                       Case PS26-0144
+             Submitted By:                         Garret A. Creason
+             Assigned To:                          Elizabeth C. Carter
+
+  05/05/2026 Investigator Called Complainant
+                Communication
+                    On May 5, 2026, I called Mrs. Collins and scheduled the onsite investigation for Wednesday, May 6.
+                Original Event:                    Investigation Activity (Pesticide) #9812
+                Subject:                           Denise Collins
+                Submitted By:                      Elizabeth C. Carter
+
+  05/05/2026 Investigator Sent Fax/Email to Applicator
+           Communication
+               On May 5, 2026, I emailed Mr. Douglas Fisher a Notice of Inspection and Pesticide Investigation Inquiry.
+           Original Event:                  Investigation Activity (Pesticide) #9814
+           Subject:                         Douglas A Fisher
+           Submitted By:                    Elizabeth C. Carter
+
+05/05/2026 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #3764
+           Client:                   Douglas A Fisher
+           Firm Representative:      Doug Fisher
+           Submitted By:             Elizabeth C. Carter
+           Attachments:              File 193853; Fisher NOI.pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6Qd/1v63/1v6S/OqF/DqMVedbEVIS39fLAmxsCLQTSqNp5j.
+                                            6z83lMhT.Lflo-
+
+
+05/06/2026 Investigator Met with Complainant
+           Interaction
+               On May 6, 2026, I met with Mrs. Collins to conduct my onsite investigation. Mrs. Collins stated drift was a recurring issue with
+               her and the neighboring farmer, Mr. Doug Fisher. She also mentioned that they had a very strained relationship. I asked Mrs.
+               Collins if she saw the application being made, and she said she did not. Mrs. Collins said her other neighbor told her Mr.
+               Fisher was spraying. As for symptoms of pesticide exposure on her property, Mrs. Collins reported leaf curling concentrated
+               on the southern side of the property.
+
+               The Collins property was surrounded by agricultural fields. The field north, south, and west was farmed by Doug Fisher, and
+               the field east and across the road was farmed by Mike Hostetler. Upon inspecting the property, I observed a maple tree that
+               had some yellow/ necrotic spotting. Additionally, I noted a crab apple with some purple spotting on the leaves. I also
+               observed multiple mulberries trees where the tree looked dead/ leaves were completely necrotic. These dead mulberry trees
+               were close to other healthy trees/vegetation. The mulberries seemed to have been impacted by an environmental condition
+               (like frost/freeze). I also observed a Catalpa that appeared mostly completely dead. While most 'impacted trees' were on the
+               south side of the property, there was no clear pattern of drift, and I did not see growth regulator (cupping/curling) symptoms.
+               There were healthy trees right next to what appeared to be dead trees.
+
+               I then photographed the site and collected samples for the OISC Residue Lab and the Purdue Plant and Pest and Diagnostic
+               Lab (PPDL).
+                     Attachments
+
+
+
+
+                             File 194944          File 194945         File 194946         File 194947          File 194948         File 194949
+
+
+
+
+                             File 194950          File 194951         File 194952         File 194953          File 194954         File 194955
+
+
+
+
+                             File 194956          File 194957         File 194958         File 194959          File 194960         File 194961
+
+
+
+
+                             File 194962          File 194963         File 194964         File 194965
+             Original Event:                  Investigation Activity (Pesticide) #9824
+             Subject:                         Denise Collins
+             Submitted By:                    Elizabeth C. Carter
+
+05/06/2026 Residue Samples Collected
+           Original Event:         Residue Collection #358020 (26-4-0588 0)
+           Client:                 Denise Collins
+           Submitted By:           Elizabeth C. Carter
+           Sample:                 26-4-0588 0 | Veg; Grab; OFF-T, Grad2, 115ft N
+           Sample:                 26-4-0589 8 | Veg; Grab; OFF-T, Grad1, 35ft N
+           Sample:                 26-4-0590 8 | Veg; Comp; Target
+           Sample:                 26-4-0591 2 | Soil; Comp; 2-4"; Target
+
+05/06/2026 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #3778
+           Client:                   Denise Collins
+           Firm Representative:      Desnise Collins
+           Submitted By:             Elizabeth C. Carter
+           Photos:
+
+
+
+
+                                                  File 194340
+
+05/06/2026 External Lab Sample Collected
+           Original Event:          External Lab Sample Collection #358921 (X26-B1498F)
+           Client:                  Denise Collins
+           Submitted By:            Elizabeth C. Carter
+           Lab:                     Purdue Plant and Pest Diagnostic Laboratory
+           Sample:                  X26-B1498F | A variety of vegetation was collected for the Purdue Pest and Diagnostic Lab.
+           Attachments:             File 194941; PPDL collins.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qd/1v63/1vn3/OId/J0shIy6quedU.i4o.2UlVk9shgyrHVFDf5
+                                           CZGMSe._4-
+
+
+05/06/2026 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #1111
+           Submitted By:             Elizabeth C. Carter
+           Target Analyte:           Panther
+           Target Analyte:           tricor
+           Target Analyte:           roundup
+           Target Analyte:           2,4-D
+
+05/12/2026 Received External Lab Report
+              The PPDL report stated the following in part, "There are some leaf lesions on maple and crabapple that are necrotic. On
+              maple, these lesions occurred earlier in leaf development and has caused some leaf deformation as the foliage expanded. On
+              crabapple, the foliage appears to have been fully expanded at the time of damage. I suspect that this could be related to a
+              contact herbicide, however, it is very strange as there is very little herbicide symptoms on many of the other plants in the
+              landscape, including trees closer to the farmer's field. The catalpa tree has significant stem dieback present, where fungal
+              cankers were observed on dead stem tips. This likely developed after some kind of environmental stress. It is not likely to have
+              developed this quickly after the application was made nearby. Little to no symptoms of growth regulator exposure was
+              observed, which should be a bigger indication of drift compared to the other products applied.
+
+                 I suspect that freeze/frost damage occurred on young foliage of some of the trees that have dead foliage shortly after
+                 budbreak since we have had a number of coldsnaps in recent weeks. It appears that maybe there was some amount of
+                 herbicide injury on the complainant's property, but it appears to be very little. Since there is also no growth regulator injury
+                 symptoms, I think it is less likely that there was a significant drift event..."
+             Original Event:                  External Lab Report #358922 (X26-B1498F)
+             Submitted By:                    Elizabeth C. Carter
+             Sample:                          X26-B1498F
+             Attachments:                     File 194943; PPDL final collins.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qd/1v63/1vn4/OIf/6c2TAEX0SFvxVj_vCG6mceSO9Zqu50y
+                                                     cLz0_iyYGi8o-
+
+
+05/13/2026 Investigation Activity
+          Activity
+              On May 13, 2026, I called Mr. Mike Hostetler, the grower east of the Collin's residence. He reported applying glyphosate and
+              2,4-D to the field. He said they normally till the ground before planting it to corn.
+          Original Event:                       Investigation Activity (Pesticide) #9862
+          Submitted By:                         Elizabeth C. Carter
+
+06/30/2026 Investigator Received Fax/Email from Applicator
+          Investigation Inquiry
+              According to the Pesticide Investigation Inquiry, Mr. Doug Fisher applied Panther, Tricor, 2,4-D and Roundup Powermax on
+              April 17, 2026 between 7:30- 8 AM. The wind was reported as being calm during the application.
+                     Attachments
+                         File 199575; completed pii 26-0144 fisher.pdf
+                            https://ocm.oisc.purdue.edu/p/f/i/6Qd/1v63/1wQJ/PUX/5I2vtMp49qu86fgW0xhHo9ttTOjFEFXKK5NsYlR.10k-
+
+               Inquiry Overview
+                     Application Type Farmer
+                     Target Field     burn down for soybeans
+
+               Tank Mix
+                     Product                EPA
+                     Panther SC             71368-113
+                     tricor                 70506-68
+                     2,4-D                  42750-15-55467
+                     Roundup Powermax 524-659
+
+               Application Date
+                     Date           Start End
+                     04/17/2026 7:30 8:00
+          Original Event:                       Investigation Activity (Pesticide) #10127
+          Subject:                              Douglas A Fisher
+          Submitted By:                         Elizabeth C. Carter
+          PPLS Labels:                          042750-00015-20240718.pdf
+                                                   https://www3.epa.gov/pesticides/chem_search/ppls/042750-00015-20240718.pdf
+
+                                                000524-00659-20241213.pdf
+                                                  https://www3.epa.gov/pesticides/chem_search/ppls/000524-00659-20241213.pdf
+
+                                                070506-00068-20240515.pdf
+                                                  https://www3.epa.gov/pesticides/chem_search/ppls/070506-00068-20240515.pdf
+
+                                                071368-00113-20180511.pdf
+                                                  https://www3.epa.gov/pesticides/chem_search/ppls/071368-00113-20180511.pdf
+
+
+07/08/2026 Received Residue Lab Report Current
+          Lab Remarks
+              Please note that Flumioxazin has a super short half-life in plants (days).
+          Investigatory Summary
+              The OISC Residue Lab analyzed two gradient vegetation samples along with a soil and vegetation sample from the
+              agricultural application field. The samples were analyzed for flumioxazin, the active ingredient in Panther, and metribuzin, the
+              active ingredient in Tricor. Quantifiable levels of flumioxazin and metribuzin were found in the samples from the application
+              field. Metribuzin was found in the off target samples; however, flumioxazin was BDL (below the detection limit.) The data is
+              inconclusive in the determination of drift.
+            First Page of Lab Report
+
+
+
+
+            Original Event:                    Residue Lab Report #365158 (358020-R3999)
+            Submitted By:                      SYSTEM
+            Lab Report:                        Lab Report 358020-R3999.pdf
+
+07/17/2026 Wind Data Researched
+              According to the weather data from the Muncie Airport and Portland Airport, the wind was calm to 3 miles per hour during the
+              application.
+            MIE- Muncie Airport
+                 Muncie, Indiana (12 miles SW of site)
+                 Time Direction Speed (mph)
+                 7:53 SW             3
+
+            PLD- Portland airport
+                 portland, Indiana (15 miles NE of site)
+                 Time Speed (mph)
+                 7:55 0
+
+            Attachments
+
+
+
+
+                       File 201068
+
+            Original Event:                    Wind Data #336
+            Submitted By:                      Elizabeth C. Carter
+            Date of Weather:                   04/17/2026
+
+08/04/2026 Investigation Activity
+            Activity
+                 This is the sampling scheme I followed for this investigation.
+                        Attachments
+
+
+
+
+                                File 202359
+               Original Event:                   Investigation Activity (Pesticide) #10307
+               Submitted By:                     Elizabeth C. Carter
+
+  08/04/2026 Investigation Activity
+               Label Use
+                   Upon reviewing the Panther SC and Tricor label, no evidence of label violations was found at this time.
+                         Attachments
+                             File 202360; Panther label.pdf
+                                https://ocm.oisc.purdue.edu/p/f/i/6Qd/1v63/1xIc/QDS/XuVWzRAvAb65eiYOgBihfCEgGIda_XOf6YDQqmzGv.I-
+
+                                 File 202361; TriCor 4F label.pdf
+                                    https://ocm.oisc.purdue.edu/p/f/i/6Qd/1v63/1xIc/QDT/0f1JNeyD2vffhPsx3IwDwJew3PfuQo6uNyem8PCe66Y-
+
+               Original Event:                   Investigation Activity (Pesticide) #10309
+               Submitted By:                     Elizabeth C. Carter
+               PPLS Labels:                      070506-00068-20240515.pdf
+                                                    https://www3.epa.gov/pesticides/chem_search/ppls/070506-00068-20240515.pdf
+
+                                                 071368-00113-20180511.pdf
+                                                   https://www3.epa.gov/pesticides/chem_search/ppls/071368-00113-20180511.pdf
+
+
+  09/01/2026 Case Closed; No Violation
+                No violation of the Indiana Pesticide Use and Application Law was documented at this time.
+               Original Event:                   Compliance Activity #2916
+               Submitted By:                     Aaron P. Kreider
+
+  09/02/2026 Notice of Case Closure Mailed to Complainant
+                A case-closed notification was also sent via email to Mrs. Collins.
+               Original Event:                   Outgoing Mail #5641
+               To:                               Denise Collins
+               Submitted By:                     Jacob A. Hatfield
+               Enclosed:                         Notice of Case Closure
+               Attachments:                      File 204582; PS26-0144 - Denise Collins - Case Closed Letter 9-2-2026.docx
+                                                    https://ocm.oisc.purdue.edu/p/f/i/6Qb/1v63/1yji/RdI/Qq86Hrumv2NKStnIpEhQ1UGcC3Jr9Mw
+                                                        _usSzxuLsgj0-
+
+
+  09/02/2026 Notice of Case Closure Mailed to Applicator
+             Original Event:          Outgoing Mail #5642
+             To:                      Douglas A Fisher
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 204583; PS26-0144 - Douglas A. Fisher - Case Closed Letter 9-2-2026.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6Qb/1v63/1yjj/RdJ/JC_p5EXFmIiJlCwu0w3Hj2l0.CM.7HIDm
+                                             gc2_OYKDhQ-
+
+
+
+Chain of Custody
+  05/06/2026 Sample 26-4-0588 0
+             Original Event:                     Chain of Custody #22335 (26-4-0588 0)
+             05/06/2026 10:30:                   Sample Collected by Elizabeth C. Carter (Intact)
+             05/08/2026 12:16:                   Sample Delivered to Kylo (Intact)
+             05/12/2026 12:07:                   Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/06/2026 Sample 26-4-0589 8
+             Original Event:                     Chain of Custody #22336 (26-4-0589 8)
+             05/06/2026 10:30:                   Sample Collected by Elizabeth C. Carter (Intact)
+             05/08/2026 12:16:                   Sample Delivered to Kylo (Intact)
+             05/12/2026 12:07:                   Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/06/2026 Sample 26-4-0590 8
+             Original Event:                     Chain of Custody #22337 (26-4-0590 8)
+             05/06/2026 10:30:                   Sample Collected by Elizabeth C. Carter (Intact)
+             05/08/2026 12:16:                   Sample Delivered to Kylo (Intact)
+             05/12/2026 12:07:                   Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/06/2026 Sample 26-4-0591 2
+             Original Event:                   Chain of Custody #22338 (26-4-0591 2)
+             05/06/2026 10:30:                 Sample Collected by Elizabeth C. Carter (Intact)
+             05/08/2026 12:16:                 Sample Delivered to Kylo (Intact)
+             05/12/2026 12:07:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 10/27/2026)
+No holds found
+
+
+                  This record was generated on October 27, 2026, 12:10 PM EDT. Information displayed may contain errors or omissions.
+                                  Official records may only be obtained directly from the Office of Indiana State Chemist.
+

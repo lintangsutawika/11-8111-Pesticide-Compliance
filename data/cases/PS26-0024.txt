@@ -1,0 +1,523 @@
+                      This record was generated on October 29, 2026, 08:36 AM EDT. Information displayed may contain errors or omissions.
+                                      Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS26-0024
+    Agency          Office of Indiana State Chemist
+
+  Department        Pesticide
+
+   Originated       10/31/2025
+
+  Assigned To       Andrew R. Roth
+
+     Status         Closed
+
+
+Involved Parties
+               Complainant             David Rogers
+              Respondent               Rochester, IN 46975
+
+                Business               Crop Fertility Specialists
+                                       Bourbon, IN 46504
+
+                Applicator             Aaron E Biehl
+                                       Fort Wayne, IN 46825
+
+
+
+Overviews
+  03/06/2026 Investigation Summary
+             I responded to a complaint of possible drift from an agricultural application to the property of David Rogers who reported the
+             adjacent field was sprayed while winds were blowing toward his property.
+                 Mr. Rogers was concerned the exotic plants in his garden area, including several varieties of bamboo, may have been contacted
+                 by herbicides. I collected samples for visual assessment and for residue analysis.
+                 I contacted Crop Fertility Specialists (Bourbon), confirmed their applicator sprayed the field and obtained application information.
+                 The Plant & Pest Diagnostic Lab identified insect and disease issues on the plant samples submitted. The OISC Residue Lab
+                 detected trace amounts of two herbicide active ingredients applied to the field in the off-target samples. The reported levels did
+                 not support particle drift. However, a label violation regarding spray drift management was documented.
+                 Submitted By:                     Andrew R. Roth
+                 Role:                             Investigator
+
+  03/16/2026 Disposition Summary
+             Aaron E. Biehl was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for using a restricted use
+             pesticide product in a manner inconsistent with its labeling regarding wind blowing towards a sensitive area and resulted in no
+             adverse effect. A civil penalty in the amount of $500.00 as prescribed by IC 15-16-5-66(c)(7) was assessed for this violation.
+             However, the civil penalty was reduced to $400.00. Consideration was given to the fact Mr. Biehl cooperated with the
+             investigation.
+                 Submitted By:                     James M. Trimble
+                 Role:                             Compliance Officer
+
+
+Chronology of Events
+  10/31/2025 Intake Referral Filed
+                 David Rogers stated he observed a silver truck with a spray boom make an application to a field to the west of his property at
+                 approximately 8:45am on October 31, 2025 when the wind was from the west blowing toward his property.
+                 Original Event:                   Intake Referral (Pesticide) #3944
+                 Complainant:                      David Rogers
+                 Respondent:                       Crop Fertility Specialists
+                 Submitted By:                     Joseph D. Becovitz
+                 Assigned To:                      Andrew R. Roth
+
+  10/31/2025 Investigator Called Complainant
+                 Communication
+                     On October 31, I spoke with David Rogers who reported he had trail-cam video footage of a sprayer making an application to
+                     a field upwind from his property. He was concerned about herbicide exposure to vegetation, including many varieties of
+                     bamboo, on his property.
+           Original Event:                  Investigation Activity (Pesticide) #9351
+           Subject:                         David Rogers
+           Submitted By:                    Andrew R. Roth
+
+10/31/2025 Investigator Sent Fax/Email to Business
+           Communication
+               On October 31, I contacted Evan Haupert at Crop Fertility Specialists (CFS) at Bourbon to ask if they had sprayed for Mike
+               Walters who farms the field west of the Rogers property. He confirmed the field was sprayed on October 31 with a fall
+               burndown mix containing Panoflex and Weedmaster.
+           Original Event:                  Investigation Activity (Pesticide) #9352
+           Subject:                         Crop Fertility Specialists
+           Submitted By:                    Andrew R. Roth
+
+10/31/2025 Case Created
+           Original Event:                  Case PS26-0024
+           Submitted By:                    Joseph D. Becovitz
+           Assigned To:                     Andrew R. Roth
+
+11/04/2025 Investigator Met with Complainant
+           Interaction
+               On November 4, I met David Rogers at his property on the south side of CR500 North in Fulton County. Mr. Rogers reported
+               that applications made to the field to the west seem to always occur when the wind is blowing toward his property. He
+               indicated his property is registered on Drift Watch for bees and nursery crops. While he realized herbicide exposure
+               symptoms may not be visible due to the application being made only four days prior, he was again concerned that herbicides
+               may have drifted onto exotic plants on his property. He indicated one of the bamboo plantings (Macon) browned over the
+               past few months, after a summer herbicide application was made. I conducted a drift investigation regarding that application
+               in late June 2025 (Case PS25-0178). The large garden area in the southwest portion of the property had mature evergreens
+               and other trees on four sides. We walked the garden area and looked at a variety of plants including species of bamboo,
+               Japanese maple, cherry, spindle tree and quince. Much of the bamboo planting (Macon) in the southwest portion of the
+               garden, which Mr. Rogers reported had declined over the course of the summer, had browned out and had necrotic leaves.
+               Most of the other bamboo varieties appeared healthy with green leaves. Minor cupping and strapping was observed on
+               leaves of cherry and Japanese maple trees. These symptoms appeared to be older and were likely the result of growth-
+               regulator herbicide volatility from earlier in the year. I photographed the site to document my observations. I collected plant
+               samples for assessment by the Plant & Pest Diagnostic Lab (PPDL) at Purdue. I also collected samples for analysis by the
+               OISC Residue Lab; those included vegetation from the target field, gradient plant samples from west-to-east across the
+               garden area and a control sample. Soil was collected from the target field, from the base of the Macon bamboo and from a
+               protected area toward the front of the property (control).
+           Photographs
+               Photos from the site and an aerial photo of the property, noting where residue samples were collected.
+                     Attachments
+
+
+
+
+                             File 184509        File 184488          File 184489      File 184490   File 184491   File 184492
+
+
+
+
+                             File 184494        File 184495          File 184496      File 184497   File 184498   File 184499
+
+
+
+
+                             File 184500        File 184501          File 184502      File 184503   File 184504   File 184505
+
+
+
+
+                             File 184506        File 184507          File 184508
+
+           Original Event:                 Investigation Activity (Pesticide) #9372
+           Subject:                        David Rogers
+           Submitted By:                   Andrew R. Roth
+
+11/04/2025 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #3453
+           Client:                   David Rogers
+           Firm Representative:      David Rogers
+           Submitted By:             Andrew R. Roth
+           Photos:
+
+
+
+
+                                               File 184510
+
+11/04/2025 External Lab Sample Collected
+           Original Event:          External Lab Sample Collection #345550 (X25-C3CDAA)
+           Client:                  David Rogers
+           Submitted By:            Andrew R. Roth
+           Lab:                     Purdue Plant and Pest Diagnostic Laboratory
+           Sample:                  X25-C3CDAA | Plant samples were collected for assessment by the PPDL.
+           Attachments:             File 184511; 26-0024PPDLform.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1rOZ/1rTo/LZZ/ajaPIkwP8yPK5JUOCjQ8JlhY_Q.mVLke
+                                           zPq74V7yg4c-
+
+
+11/04/2025 Residue Samples Collected
+           Original Event:                     Residue Collection #345553 (26-4-0326 2)
+           Client:                             David Rogers
+           Submitted By:                       Andrew R. Roth
+           Sample:                             26-4-0326 2 | Veg; Ctrl; OFF-T
+           Sample:                             26-4-0327 0 | Veg; Comp; OFF-T, 250ft
+           Sample:                             26-4-0328 9 | Veg; Comp; OFF-T, 180ft
+           Sample:                             26-4-0329 1 | Veg; Comp; OFF-T, 100ft
+           Sample:                             26-4-0330 1 | Veg; Comp; Target
+           Sample:                             26-4-0331 7 | Soil; Ctrl; 0-2"; OFF-T
+           Sample:                             26-4-0332 9 | Soil; Comp; 0-2"; OFF-T
+           Sample:                             26-4-0333 8 | Soil; Comp; 0-2"; Target
+
+11/04/2025 Investigator Received Fax/Email from Business
+           Communication
+               On November 4, I received application information from CFS which indicated Aaron Biehl sprayed the field adjacent to the
+               Rogers property on October 3 with a tank mix containing Panoflex and Weedmaster. Winds were reported as blowing from
+               the east. I contacted CFS for clarification on the application date and wind direction. Mr. Biehl replied that the date was
+               actually October 31 and the wind was from the west, blowing toward the east.
+           Investigation Inquiry
+               The application was reportedly made from 830am-10am on October 31 while winds were from the west, blowing toward the
+               Rogers property. The tank mix contained Weedmaster (EPA Reg#71368-34), active ingredients 2,4-D and dicamba, and
+               Panoflex (EPA Reg#279-9619), active ingredients tribenuron methyl and thifensulfuron-methyl.
+                     Attachments
+                         File 189059; 26-0024AppInfo.pdf
+                            https://ocm.oisc.purdue.edu/p/f/i/6Qf/1rOZ/1rTD/Nbl/Wir6MLNCr.4ooxkAIXcy993ARISpn2Q6vpJXt33WHco-
+
+                Inquiry Overview
+                     Certified Applicator Aaron Biehl
+                     Company            CFS-Bourbon
+                     Application Type   Commercial
+
+                Tank Mix
+                     Product        EPA        Rate
+                     Panoflex       279-9619 0.5oz/acre
+                     Weedmaster 71368-34 1.5pint/acre
+
+                Application Date
+                     Date         Start    End
+                     10/31/2025 830am 10am
+
+                Air Conditions
+                     Time Direction Speed
+                     Start W            8mph
+                     End W              8mph
+
+           Original Event:                     Investigation Activity (Pesticide) #9373
+           Subject:                            Crop Fertility Specialists
+           Submitted By:                       Andrew R. Roth
+           PPLS Labels:                        000279-09619-20190715.pdf
+                                                  https://www3.epa.gov/pesticides/chem_search/ppls/000279-09619-20190715.pdf
+
+                                               071368-00034-20150116.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/071368-00034-20150116.pdf
+
+
+11/04/2025 New Respondent Identified
+           Respondent Identified
+               Application information indicated Certified Applicator Aaron Biehl made the application to the field adjacent to the Rogers
+               property.
+           Original Event:                     Investigation Change #800
+           Respondent:                         Aaron E Biehl
+           Submitted By:                       Andrew R. Roth
+
+11/05/2025 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #1071
+           Submitted By:             Andrew R. Roth
+           Target Analyte:           Panoflex
+           Target Analyte:           Weedmaster
+           PPLS Labels:
+                                              000279-09619-20190715.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/000279-09619-20190715.pdf
+
+                                              071368-00034-20150116.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/071368-00034-20150116.pdf
+
+
+11/07/2025 Wind Data Researched
+              Recorded wind data at the Fulton County Airport confirmed winds were from the west, blowing toward the Rogers property,
+              during the application.
+             Fulton County Airport
+                 Rochester, Indiana (6 miles SW of site)
+                  Time Direction Speed (mph)
+                  835   W         8.05
+                  855   W         9.20
+                  915   W         6.90
+                  935   W         8.05
+                  955   W         6.90
+
+             Original Event:                  Wind Data #318
+             Submitted By:                    Andrew R. Roth
+             Date of Weather:                 10/31/2025
+
+11/10/2025 Received External Lab Report
+              There was very little damage shown in this sample that would point to herbicide injury. The main problem on the bittersweet is
+              a severe infestation of twospotted spider mites, The quince had some very tiny sunken spots on the leaves that may be a
+              contact bum, but the leaves remained attached and damage seems very limited.
+              The Prunus sample appeared to have normal fall color, no herbicide injury. The Japanese maple had anthracnose on the
+              upper leaves caused by the fungus Discula.
+
+                 The bamboo had substantial necrotic tissue on the leaf margins. The tissues were heavily colonized by Colletotrichum.
+                 Colletotrichum can cause leaf necrosis on a wide range of plants and has been reported as a pathogen on bamboo, but can
+                 also be an endophyte in bamboo (present in the tissue without causing disease)
+                 https://doi.org/10.1080/00275514.2020.1837567
+
+                 I suspect in this case the Colletotrichum is causing much of the necrosis but I can't rule out the possibility that some other
+                 type of earlier stress or injury may have caused the leaf damage, allowing the fungus to develop in the damaged areas. Wet
+                 weather earlier in the spring and early summer would promote fungal disease, whereas drought stress late in the summer may
+                 have be a contributing stress !actor. Given the location of the planting surrounded by mature evergreens I doubt herbicide
+                 injury is a major factor on the bamboo.
+
+                 Tom Creswell
+             Original Event:                  External Lab Report #345857 (X25-C3CDAA)
+             Submitted By:                    Andrew R. Roth
+             Sample:                          X25-C3CDAA
+             Attachments:                     File 184685; 26-0024PPDLFinalReport.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1rOZ/1rYl/M2N/GQ4ANYC2kDwvPzFp5WSarriHlIziRNII
+                                                     HANYtN23HD0-
+
+
+02/04/2026 Received Residue Lab Report Current
+             Investigatory Summary
+                 The OISC Residue Lab analyzed the samples for the four herbicide active ingredients reportedly applied to the field.
+                 Tribenuron methyl, thifensulfuron-methyl, 2,4-D and dicamba were all detected in the samples collected from the target field.
+                 Ultra-low levels of 2,4-D were detected in all samples from the Rogers property. Similarly, trace levels of dicamba were
+                 detected in all samples except the two control samples and the soil collected from the base of the Macon bamboo. According
+                 to the OISC Residue Lab Director, the levels of 2,4-D and dicamba detected, are in the environmental baseline range and do
+                 not support an incident of direct particle drift. Further, tribenuron methyl and thifensulfuron-methyl were not detected in any of
+                 the off-target samples.
+
+                 -Glufosinate and its breakdown product MPP were also included in the analyses as it was known to have been applied in the
+                 previous application to the field.
+             First Page of Lab Report
+
+
+
+
+             Original Event:                  Residue Lab Report #349739 (345553-R3623)
+             Submitted By:                    SYSTEM
+             Lab Report:                      Lab Report 345553-R3623.pdf
+
+03/05/2026 Online Investigation Activity
+             Label Use
+                 Based on the evidence in this case, direct particle drift was not confirmed. However, upon review of the herbicide labels, it
+                 was determined the application violated the Weedmaster label restrictions regarding spray drift management (wind).
+
+                 The label reads, in part, "Only apply this product if the wind direction favors on-target deposition and there are not sensitive
+                 areas (including, but not limited to, residential areas, bodies of water, known habitat for nontarget species, nontarget crops)
+                 within 250 feet downwind." It further states, "Do not spray near sensitive plants if wind is gusty or in excess of 5 mph and
+                 moving in the direction of nearby sensitive crops or if temperature inversion exists."
+                       Attachments
+                           File 189304; 71368-34_Weedmaster.pdf
+                              https://ocm.oisc.purdue.edu/p/f/i/6Qf/1rOZ/1tA7/Nfi/sOW9O5R3d6OxemBD0jkhYqpXcFytV6SmrzelL83rRDg-
+
+             Original Event:                  Investigation Activity (Pesticide) #9588
+             Submitted By:                    Andrew R. Roth
+             PPLS Labels:                     000279-09619-20190715.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/000279-09619-20190715.pdf
+
+                                              071368-00034-20150116.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/071368-00034-20150116.pdf
+
+
+03/16/2026 Proposed Judgement; Civil Penalty Assessed
+             Civil Penalty
+                 Aaron E. Biehl was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for using a restricted
+                 use pesticide product in a manner inconsistent with its labeling regarding wind blowing towards a sensitive area and resulted
+                 in no adverse effect. A civil penalty in the amount of $500.00 as prescribed by IC 15-16-5-66(c)(7) was assessed for this
+                 violation. However, the civil penalty was reduced to $400.00. Consideration was given to the fact Mr. Biehl cooperated with
+                 the investigation.
+             Original Event:                  Judgement #2189
+             Primary:                         Aaron E Biehl
+             Business:                        Crop Fertility Specialists
+             Submitted By:                    James M. Trimble
+             Legal Citation:                  IC 15-16-5-65(2)
+             Penalty Amount:                  400
+
+06/09/2026 Received External Lab Report
+              On June 9, I received a revised final report from the PPDL with a clarification regarding a plant which was misidentified in the
+              original report.
+             Original Event:                  External Lab Report #361718 (X25-C3CDAA)
+             Submitted By:                    Andrew R. Roth
+             Sample:                          X25-C3CDAA
+             Attachments:                     File 197470; 26-0024PPDLRevised Final Report.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1rOZ/1w6a/Pn0/ticlv6Fsnq3fqGvz7kRjdF7ld9DBe4rsu7
+                                                     PesnWRGJs-
+
+
+06/10/2026 Notice of Proposed Enforcement Mailed to Target
+              Disclosure Notice sent via email only to Aaron E. Biehl. Evan Haupert (Crop Fertility Specialists) was carbon copied on the
+              email.
+             Original Event:                  Outgoing Mail #5435
+             To:                              Aaron E Biehl
+             Submitted By:                    Joni D. Herman
+             Enclosed:                        Notice of Proposed Enforcement
+             Attachments:                     File 197474; PS26-0024 Disclosure Notice to Aaron E. Biehl 6.10.26 - Mitigated CP.docx
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1rOZ/1w6e/Pn4/QbAUX_zxk9ITSzc99i9Xh0zJMnRzDCJ
+                                                     OPsvgCiW_.fE-
+
+                                              File 197475; PS26-0024 Disclosure Notice to Aaron E. Biehl 6.10.26.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1rOZ/1w6e/Pn5/Nwwu_9FkxyLNPd5xH7qPQ4fnAjm9D
+                                                     U.WdgivcFDrCt0-
+
+
+06/26/2026 Judgement; Civil Penalty Assessed
+             Civil Penalty
+                 Aaron E. Biehl was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for using a restricted
+                 use pesticide product in a manner inconsistent with its labeling regarding wind blowing towards a sensitive area and resulted
+                 in no adverse effect. A civil penalty in the amount of $500.00 as prescribed by IC 15-16-5-66(c)(7) was assessed for this
+                 violation. However, the civil penalty was reduced to $400.00. Consideration was given to the fact Mr. Biehl cooperated with
+                 the investigation.
+             Original Event:                  Judgement #2243
+             Primary:                         Aaron E Biehl
+             Business:                        Crop Fertility Specialists
+             Submitted By:                    Aaron P. Kreider
+             Legal Citation:                  IC 15-16-5-65(2)
+             Penalty Amount:                  400
+
+07/01/2026 Notice of Enforcement Mailed to Target
+              Final Determination sent via email and certified mail to Aaron E. Biehl. Evan Haupert (Crop Fertility Specialists) was carbon
+              copied on the email.
+             Original Event:                  Outgoing Mail #5512
+             To:                              Aaron E Biehl
+             Submitted By:                    Jacob A. Hatfield
+             USPS:                            7015 1660 0000 4200 3742
+             Enclosed:                        Notice of Enforcement
+             Attachments:                     File 199584; PS26-0024 EMAIL Final Enf to Aaron E. Biehl 7-1-26 - Mitigated CP.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1rOZ/1wQn/PV6/bImTPwnZQVUieqE7ympivOTUzMEpk
+                                                     j.I2WRjaOj2DwY-
+
+                                              File 199583; PS26-0024 Final Enf to Aaron E. Biehl 7-1-26 - Mitigated CP.docx
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1rOZ/1wQn/PV5/oCqtMhu8EgvknvTn86988YNQ16rtWz
+                                                     B9FxfspiXI6f0-
+
+
+07/13/2026 Received Mail Confirmation for Target
+           Original Event:          Compliance Receipt #3378
+           Subject:                 Aaron E Biehl
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7015 1660 0000 4200 3742
+           Received:                07/13/2026
+           Attachments:             File 201240; CM 7015 1660 0000 4200 3742 - Aaron E. Biehl - PS26-0024 - Received 7-13-
+                                         2026.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1rOZ/1xjG/QlO/AkEwkEzwtstBEY5iinDbpQlSLNQxTa88
+                                           8wkJ1C0zk6w-
+
+
+07/17/2026 Received Penalty Payment for Applicator
+               Original Event:                  Compliance Receipt #3374
+               Subject:                         Aaron E Biehl
+               Submitted By:                    Jacob A. Hatfield
+               Payment Expected:                $400.00
+               Payment Received:                $400.00
+               Attachments:                     File 201089; PS26-0024 - Aaron E. Biehl - CP Received 7-17-2026.pdf
+                                                   https://ocm.oisc.purdue.edu/p/f/i/6Qf/1rOZ/1xhr/Qjn/kXtD2ujWvEZOyFbM5G51jrZs7SdiME35
+                                                       rwGhDHBGBFY-
+
+
+  08/03/2026 Notice of Case Closure Mailed to Complainant
+                On a previous case, Mr. Rogers requested a hard copy of the case summary, so I included one with the case closure letter as
+                well. A case-closed notification was also sent via email.
+               Original Event:                  Outgoing Mail #5585
+               To:                              David Rogers
+               Submitted By:                    Jacob A. Hatfield
+               Enclosed:                        Notice of Case Closure
+               Enclosed:                        Case Summary
+               Attachments:                     File 202232; PS26-0024 - David Rogers - Case Closed Letter with Summary 8-3-2026.docx
+                                                   https://ocm.oisc.purdue.edu/p/f/i/6Qd/1rOZ/1xFv/QBO/uUYm0FML3A.0KARQcnbLlCUDE8X
+                                                       QvH8JkQRSZBvHzuA-
+
+
+  08/03/2026 Notice of Case Closure Mailed to Business
+                A case-closed notification was also sent via email to Crop Fertility Specialists.
+               Original Event:                  Outgoing Mail #5586
+               To:                              Crop Fertility Specialists
+               Submitted By:                    Jacob A. Hatfield
+               Enclosed:                        Notice of Case Closure
+               Attachments:                     File 202233; PS26-0024 - Crop Fertility Specialists - Case Closed Letter 8-3-2026.docx
+                                                   https://ocm.oisc.purdue.edu/p/f/i/6Qd/1rOZ/1xFw/QBP/S4O2rHpGBIa5CAz76KjAxrDxWR8C5
+                                                       0iW9fN_wz5yt9U-
+
+
+  08/03/2026 Notice of Case Closure Mailed to Applicator
+                A case-closed notification was also sent via email to Mr. Biehl.
+               Original Event:                  Outgoing Mail #5587
+               To:                              Aaron E Biehl
+               Submitted By:                    Jacob A. Hatfield
+               Enclosed:                        Notice of Case Closure
+               Attachments:                     File 202234; PS26-0024 - Aaron E. Biehl - Case Closed Letter 8-3-2026.docx
+                                                   https://ocm.oisc.purdue.edu/p/f/i/6Qd/1rOZ/1xFx/QBQ/918lMbogamIMuJnKlvEs58GWt3hi1dI
+                                                       jJdNmpPG0QJw-
+
+
+  08/04/2026 Event Occurred
+                On August 4, 2026, Mr. Rogers emailed OISC to raise issues with the investigation. He included an image with his email.
+               Original Event:                  Compliance Activity #2900
+               Primary:                         David Rogers
+               Submitted By:                    Aaron P. Kreider
+               Stage:                           Disposition
+               Attachments:                     File 202469; PS26-0024 D. Rogers Email 8.4.26.png
+                                                   https://ocm.oisc.purdue.edu/p/f/i/6Qd/1rOZ/1xJF/QFD/kDjs3tNOAoUPynjqK9.15dmS0QS7tG
+                                                       nQLoIHLCLsnBE-
+
+               Photos:
+
+
+
+
+                                                    File 202470
+
+
+
+Chain of Custody
+  11/05/2025 Sample 26-4-0326 2
+             Original Event:                   Chain of Custody #20043 (26-4-0326 2)
+             11/04/2025 12:00:                 Sample Collected by Andrew R. Roth (Intact)
+             11/05/2025 13:20:                 Sample Delivered to Kylo (Intact)
+             11/06/2025 09:19:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  11/05/2025 Sample 26-4-0327 0
+             Original Event:                   Chain of Custody #20044 (26-4-0327 0)
+             11/04/2025 12:00:                 Sample Collected by Andrew R. Roth (Intact)
+             11/05/2025 13:20:                 Sample Delivered to Kylo (Intact)
+             11/06/2025 09:19:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  11/05/2025 Sample 26-4-0328 9
+             Original Event:                   Chain of Custody #20045 (26-4-0328 9)
+             11/04/2025 12:00:                 Sample Collected by Andrew R. Roth (Intact)
+             11/05/2025 13:20:                 Sample Delivered to Kylo (Intact)
+             11/06/2025 09:19:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  11/05/2025 Sample 26-4-0329 1
+             Original Event:                   Chain of Custody #20046 (26-4-0329 1)
+             11/04/2025 12:00:                 Sample Collected by Andrew R. Roth (Intact)
+             11/05/2025 13:20:                 Sample Delivered to Kylo (Intact)
+             11/06/2025 09:19:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  11/05/2025 Sample 26-4-0330 1
+             Original Event:                   Chain of Custody #20047 (26-4-0330 1)
+             11/04/2025 12:00:                 Sample Collected by Andrew R. Roth (Intact)
+             11/05/2025 13:20:                 Sample Delivered to Kylo (Intact)
+             11/06/2025 09:19:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  11/05/2025 Sample 26-4-0331 7
+             Original Event:                   Chain of Custody #20048 (26-4-0331 7)
+             11/04/2025 12:00:                 Sample Collected by Andrew R. Roth (Intact)
+             11/05/2025 13:20:                 Sample Delivered to Kylo (Intact)
+             11/06/2025 09:19:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  11/05/2025 Sample 26-4-0332 9
+             Original Event:                   Chain of Custody #20049 (26-4-0332 9)
+             11/04/2025 12:00:                 Sample Collected by Andrew R. Roth (Intact)
+             11/05/2025 13:20:                 Sample Delivered to Kylo (Intact)
+             11/06/2025 09:19:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  11/05/2025 Sample 26-4-0333 8
+             Original Event:                   Chain of Custody #20050 (26-4-0333 8)
+             11/04/2025 12:00:                 Sample Collected by Andrew R. Roth (Intact)
+             11/05/2025 13:20:                 Sample Delivered to Kylo (Intact)
+             11/06/2025 09:19:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 10/29/2026)
+No holds found
+
+
+                  This record was generated on October 29, 2026, 08:36 AM EDT. Information displayed may contain errors or omissions.
+                                  Official records may only be obtained directly from the Office of Indiana State Chemist.
+

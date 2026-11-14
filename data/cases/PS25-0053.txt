@@ -1,0 +1,463 @@
+                      This record was generated on October 29, 2026, 08:35 AM EDT. Information displayed may contain errors or omissions.
+                                      Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS25-0053
+    Agency          Office of Indiana State Chemist
+
+  Department        Pesticide
+
+   Originated       04/01/2025
+
+  Assigned To       Garret A. Creason
+
+     Status         Closed
+
+
+Involved Parties
+              Complainant               Office Of Indiana State Chemist
+               Complainant              Indiana Department of Environmental Management
+              Referred By
+
+                Business                Keystone Cooperative Inc
+                                        Rolling Prairie, IN 46371
+
+                Applicator              Adam John Demunck
+                                        Rolling Prairie, IN 46371
+
+
+
+Overviews
+  12/16/2025 Investigation Summary
+             On March 27, 2025 IDEM forwarded a report from an inspection they conducted at Keystone Co-op in Rolling Prairie, IN. During
+             the IDEM inspection it was indicated that Atrazine was found in the surface water on and adjacent to the property. Elevated nitrate
+             levels were also detected in the water.
+                 On May 14, 2025 an on-site inspection was conducted. During the inspection the site was photographed and RUP application
+                 records were collected.
+                 A review of the RUP applications records found that Adam Demunck was making RUP applications without proper licensing or
+                 direct supervision requirements.
+                 On November 19, 2025 a second inspection was conducted at the Keystone facility. During this inspection residue samples were
+                 collected from the site in a effort to identify if the atrazine detected on site was an ongoing issue or if it were a isolated spill
+                 incident. The OISC Residue lab detected atrazine in the samples collected, however the detects were very low and at levels
+                 consistent with a rinseate spill that could have occurred a year prior.
+                 On December 16, 2026 I confirmed with Mr. Mrozinski that Mr. Demunck was instructed by Keystone in Rolling Prarie to make the
+                 RUP applications and that they believed an RT was allowed to make the applications.
+                 Submitted By:                     Garret A. Creason
+                 Role:                             Investigator
+
+  12/17/2025 Disposition Summary
+             Keystone Cooperative was cited for five (5) counts for violation of section 65(10) of the Indiana Pesticide Use and Application Law
+             for unknowingly supervising the use of a Restricted Use Pesticide without meeting the direct supervision requirements. A civil
+             penalty in the amount of $2,500.00 (5 counts x $500.00 per count) was assessed pursuant to IC 15-16-5-66(c)(3). However, the
+             civil penalty was reduced to $2,000.00. Consideration was given to the fact Keystone Cooperative cooperated during the
+             investigation.
+                 Submitted By:                     James M. Trimble
+                 Role:                             Compliance Officer
+
+
+Chronology of Events
+  03/27/2025 Intake Referral Filed
+                 On March 27, 2025 IDEM forwarded a report from an inspection they conducted at Keystone Co-op in Rolling Prairie, IN.
+                 During the IDEM inspection it was indicated that Atrazine was found in the surface water on and adjacent to the property.
+                 Elevated nitrate levels were also detected in the water.
+                 Original Event:                   Intake Referral (Pesticide) #3656
+                 Complainant:                      Indiana Department of Environmental Management
+                 Respondent:                       Keystone Cooperative Inc
+                 Referred By:                      Indiana Department of Environmental Management
+                 Submitted By:                     Garret A. Creason
+           Attachments:                     File 167300; IDEM 032825.pdf
+                                               https://ocm.oisc.purdue.edu/p/f/i/6Qf/1msI/1msH/Hwo/Jz1NiFYyAfVyd9qB564JgAv6qQ2YTS
+                                                   EyNuya3irtIrw-
+
+
+04/01/2025 Investigator Sent Fax/Email to Anonymous Subject
+           Activity
+               I emailed the OISC product division for further information regarding Atrazine product registrations in Indiana.
+           Original Event:                  Investigation Activity (Pesticide) #8258
+           Submitted By:                    Melissa D. Rosch
+
+04/01/2025 Unknown Subject Called Investigator
+           Activity
+               I spoke to Liam Brown the Science Services Branch with the Indiana Department of Environmental Management (IDEM) and
+               he stated he conducts the risk assessment for the permitting process. Mr. Brown stated he will contact the program manager
+               to discuss the additional permitting process details.
+           Original Event:                  Investigation Activity (Pesticide) #8260
+           Submitted By:                    Melissa D. Rosch
+
+04/01/2025 Investigator Sent Fax/Email to Unknown Subject
+           Activity
+               I emailed Indiana Department of Transportation (INDOT) to verify any right-of-way spraying in the adjacent area.
+           Original Event:                  Investigation Activity (Pesticide) #8261
+           Submitted By:                    Melissa D. Rosch
+
+04/01/2025 Investigator Called Unknown Subject
+           Activity
+               I called Billy Stafford with Railroad Vegetation Management and he stated they did not have the contract to spray the CSX
+               Railroad areas in Indiana.
+           Original Event:                  Investigation Activity (Pesticide) #8262
+           Submitted By:                    Melissa D. Rosch
+
+04/01/2025 Investigator Received Fax/Email from Unknown Subject
+           Activity
+               I received an email from Matt Kraushar (Roadside Maintenance Specialist) with the Indiana Department of Transportation
+               (INDOT.) Mr. Kraushar stated the roadway along SR 20 would have been sprayed sometime in 2024 with two herbicides:
+               Method 240SL EPA Reg# 432-1565, Active Ingredient Aminocyclopyrachlor and Escort XP EPA Reg# 432-1549 Active
+               Ingredients Metsulfuron, Metsulfuron Methyl. Mr. Kraushar stated Deangelos Brothers is the company that was contracted to
+               do the herbicide spraying.
+           Original Event:                  Investigation Activity (Pesticide) #8263
+           Submitted By:                    Melissa D. Rosch
+
+04/01/2025 Case Created
+           Original Event:                  Case PS25-0053
+           Submitted By:                    Garret A. Creason
+
+05/14/2025 Investigator Met with Subject
+           Activity
+               On May 14, 2025, I, Investigator Rosch and Steinke, met with the manager Steve Mrozinski at 310 S Prairie St., Rolling
+               Prairie, Indiana. I issued Mr. Mrozinski a Notice of Inspection (NOI) and stated the Indiana Department of Environmental
+               Management (IDEM) had forwarded information regarding high levels of atrazine in the ditch area at this facility. Mr. Mrozinski
+               stated in part, "he believed the high levels of atrazine may have come from where they load the rinsate and the truck
+               overflowed." Mr. Mrozinski stated he has been an employee at this location for 45 years and a manager for 43 years. Mr.
+               Mrozinski stated he does not know about the sample results or when they are coming to take the samples at this location. I
+               walked over to the ditch area (as described in the IDEM report) and there was no water in it. I took photographs of the area
+               and requested copies of the restricted use sales and restricted use application records.
+                     Attachments
+                         File 170955; 20250514_150820476_iOS.jpg
+                         File 170956; 20250514_150844659_iOS.jpg
+                         File 170928; 20250514_150952915_iOS.jpg
+                         File 170929; 20250514_150952915_iOS.jpg
+                         File 170930; 20250514_151018912_iOS.jpg
+                         File 170931; 20250514_151020524_iOS.jpg
+                         File 170932; 20250514_151049143_iOS.jpg
+                         File 170933; 20250514_151055801_iOS.jpg
+                         File 170934; 20250514_151132665_iOS.jpg
+                         File 170935; 20250514_151211382_iOS.jpg
+                         File 170936; 20250514_151318449_iOS.jpg
+                         File 170937; 20250514_151421561_iOS.jpg
+                         File 170938; 20250514_151426895_iOS.jpg
+                         File 170939; 20250514_151444180_iOS.jpg
+                         File 170940; 20250514_151449346_iOS.jpg
+                         File 170941; 20250514_151457293_iOS.jpg
+                         File 170942; 20250514_151516535_iOS.jpg
+                         File 170943; 20250514_151518950_iOS.jpg
+                         File 170944; 20250514_151653964_iOS.jpg
+                         File 170945; 20250514_151708859_iOS.jpg
+                         File 170946; 20250514_151739040_iOS.jpg
+                         File 170947; 20250514_151748140_iOS.jpg
+                         File 170948; 20250514_151752949_iOS.jpg
+                         File 170949; 20250514_151804598_iOS.jpg
+                         File 170950; 20250514_152146876_iOS.jpg
+                         File 170951; 20250514_152148246_iOS.jpg
+                         File 170952; 20250514_152150271_iOS.jpg
+                         File 170953; 20250514_152208561_iOS.jpg
+                         File 170954; 20250514_152211110_iOS.jpg
+                         File 170695; P1030115.JPG
+                         File 170696; P1030116.JPG
+                         File 170697; P1030117.JPG
+                         File 170698; P1030118.JPG
+                         File 170699; P1030119.JPG
+                         File 170700; P1030120.JPG
+                         File 170701; P1030121.JPG
+                         File 170702; P1030122.JPG
+                         File 170703; P1030123.JPG
+                         File 170704; P1030124.JPG
+                         File 170714; P1030127.JPG
+                         File 170706; P1030129.JPG
+                         File 170707; P1030130.JPG
+                         File 170708; P1030131.JPG
+                         File 170709; P1030132.JPG
+                         File 170710; P1030133.JPG
+                         File 170711; P1030134.JPG
+                         File 170712; P1030135.JPG
+                         File 170713; P1030136.JPG
+                         File 170919; P1030136.JPG
+                         File 170921; P1030138.JPG
+                         File 170922; P1030139.JPG
+                         File 170923; P1030140.JPG
+                         File 170924; P1030141.JPG
+                         File 170925; P1030142.JPG
+                         File 170926; P1030143.JPG
+                         File 170927; P1030144.JPG
+           Original Event:                 Investigation Activity (Pesticide) #8397
+           Subject:                        Keystone Cooperative Inc
+           Submitted By:                   Melissa D. Rosch
+
+05/14/2025 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #2967
+           Client:                   Keystone Cooperative Inc
+           Firm Representative:      Steve Mrozinski
+           Submitted By:             Melissa D. Rosch
+
+05/16/2025 Investigator Sent Fax/Email to Unknown Subject
+           Communication
+               I emailed the manager the updated state requirements for the restricted use product dealer records and restricted use
+               product commercial applicator recordkeeping.
+             Original Event:                  Investigation Activity (Pesticide) #8411
+             Submitted By:                    Melissa D. Rosch
+
+05/27/2025 Investigator Received Fax/Email from Unknown Subject
+             Activity
+                 I received the updated restricted use application records.
+                        Attachments
+                            File 172185; 9-1-24 to 5-27-25 product rebate.pdf
+             Original Event:                  Investigation Activity (Pesticide) #8493
+             Submitted By:                    Melissa D. Rosch
+
+05/28/2025 Rup Application Records Inspection Conducted
+             RUP Application Records Inspection
+                 During my inspection, I identified a registered technician Adam Demunck had been making restricted use applications for hire
+                 after 2024 without the proper licensing.
+             Original Event:                  Pesticide Inspection (General) #3008
+             Client:                          Keystone Cooperative Inc
+             Firm Representative:             Steve Mrozinski
+             Submitted By:                    Melissa D. Rosch
+
+05/28/2025 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #3013
+           Client:                   Keystone Cooperative Inc
+           Firm Representative:      Adam Demunck
+           Submitted By:             Melissa D. Rosch
+
+05/28/2025 Action Order Issued
+              Stop making restricted use product applications for hire/handling any restricted use products until the proper licensing
+              qualifications have been met.
+             Original Event:                  Action Order #423
+             Issued To:                       Adam John Demunck
+             Firm Representative:             Adam Demunck
+             Submitted By:                    Melissa D. Rosch
+
+05/28/2025 Intake Referral Filed
+               I was conducting a restricted use records inspection at Keystone Coop. in Rolling Prairie, Indiana and identified one
+               registered technician making restricted use product applications for hire without the proper credentials.
+             Original Event:                  Intake Referral (Pesticide) #3727
+             Complainant:                     Office Of Indiana State Chemist
+             Respondent:                      Adam John Demunck
+             Entered By:                      Melissa D. Rosch
+
+11/19/2025 Residue Samples Collected
+           Original Event:         Residue Collection #346393 (26-4-0967 5)
+           Client:                 Keystone Cooperative Inc
+           Submitted By:           Garret A. Creason
+           Sample:                 26-4-0967 5 | Soil; Ctrl; 4-6"; West corner property
+           Sample:                 26-4-0968 1 | Soil; Grab; 4-6"; OFF-T
+           Sample:                 26-4-0969 9 | Soil; Grab; 4-6"; Target, Grad1
+           Sample:                 26-4-0970 2 | Soil; Grab; 4-6"; Target, Grad2
+           Sample:                 26-4-0971 8 | Soil; Grab; 4-6"; Target, Grad3
+
+11/19/2025 Investigator Met with Facility
+             Communication
+                 On November 19, 2025 I, Garret Creason, Met with Steve Mrozinski, manager at Keystone Rolling Prairie. I issued a Notice of
+                 Inspection and explained the reason for the visit. Mr. Mrozinski and I first went over the application records that indicate that
+                 Adam Demunck was making RUP applications while only having a RT license. Mr. Mrozinski stated that since the action order
+                 was issued Mr. Demunck has not made any further RUP applications and is working on obtaining full certification in Category
+                 1. I provided Mr. Mrozinski the One-Pager handout for supervising non-certified applicators while using RUPs. Mr. Mrozinski
+                 reviewed the document and confirmed that Keystone did not have the additional records that would allow Mr. Demunck to
+                 have applied RUP's without a license. I explained the requirements for making applications of RUP's.
+           Communication
+               Mr. Mrozinski and I then spoke about the atrazine found in the surface water when IDEM conducted testing. Mr. Mrozkinski
+               stated that in 2024 before IDEM conducted the testing, Keystone had a small spill of rinseate. He stated that an employee
+               was loading a truck with rinseate when the truck began to overflow. The employee quickly saw the liquid spilling and shut off
+               the valve. Mr. Mrozinksi stated that he believed 50 gallons or less of the rinseate spilled. The facility dug up the affected gravel
+               and dirt in the lot and placed it on a concrete loading pad until they were able to take it to a field and field apply it. Mr.
+               Mrozinksi showed me the area where the spill took place. I explained to Mr. Mrozinski that I would collect some reside
+               samples to confirm that the atrazine was not leaving the keystone property, and that it was not an ongoing issue. He then
+               asked about Bulk Pesticide Storage requirements and I provided to him the One-Pager for storing bulk pesticides. We walked
+               to one of the storage buildings on site and discussed the requirements for Mini-Bulks and stationary storage tanks. A the end
+               of the site visit I collected gradient residue samples on the property, a control sample, and one sample off the southwest
+               corner just beyond the Keystone property.
+           Original Event:                   Investigation Activity (Pesticide) #9420
+           Subject:                          Keystone Cooperative Inc
+           Submitted By:                     Garret A. Creason
+
+11/19/2025 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #3517
+           Client:                   Keystone Cooperative Inc
+           Firm Representative:      Steve Mrozinski
+           Submitted By:             Garret A. Creason
+           Attachments:              File 186044; keystone noi_251208_110635.pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6Qf/1msI/1soB/MoI/f7iumit1jEq5iLXwfamG34rboS.6dwpTD
+                                            7zCzUQRFtA-
+
+
+11/20/2025 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #1074
+           Submitted By:             Garret A. Creason
+           Target Analyte:           Atrazine 4L
+           PPLS Labels:              001381-00158-20211110.pdf
+                                       https://www3.epa.gov/pesticides/chem_search/ppls/001381-00158-20211110.pdf
+
+
+12/03/2025 Received Residue Lab Report Current
+           Investigatory Summary
+               The atrazine detected in the gradient samples is relatively low. Gradient 3 with 441ppb could indicate that the atrazine
+               collected in the lowest part of the ditch. The off-target sample is below the environmental baseline. It does not appear that the
+               atrazine is moving off-site.
+           First Page of Lab Report
+
+
+
+
+           Original Event:                   Residue Lab Report #347086 (346393-R3456)
+           Submitted By:                     SYSTEM
+           Lab Report:                       Lab Report 346393-R3456.pdf
+
+12/16/2025 Investigation Activity
+           Activity
+               Map of residue samples collected from the Keystone property in Rolling Prairie.
+                       Sample Collection Map (File 186462)
+
+
+
+
+            Original Event:                   Investigation Activity (Pesticide) #9471
+            Subject:                          Keystone Cooperative Inc
+            Submitted By:                     Garret A. Creason
+
+12/16/2025 Investigation Activity
+            Activity
+                 On December 16, 2025 while reviewing the Restricted Use Pesticide(RUP) application records provided by Keystone in
+                 Rolling Prarie, IN. It was found that several RUP applications had been made by Mr. Demunck without proper licensing or
+                 direct supervision requirements. Mr. Demunck made multiple applications of Atrazine 4L, EPA Reg# 1381-158, including two
+                 applications on 05/05/2025, three applications on 05/12/2025, and four applications 05/20/2025.
+            Original Event:                   Investigation Activity (Pesticide) #9472
+            Subject:                          Keystone Cooperative Inc
+            Submitted By:                     Garret A. Creason
+
+12/16/2025 Investigator Called Business
+            Communication
+                 On December 16, 2025 I called Mr. Mrozinski after reviewing the RUP application records. Mr. Mrozinski stated that Mr.
+                 Demunck was not working under the supervision of a certified applicator and that they believed Mr. Demunck was able to
+                 RUP applications with a Registered Technician license. Mr. Mrozinski stated that it was the decision of that Keystone facility
+                 to have Mr. Demunck make the RUP applications.
+            Original Event:                   Investigation Activity (Pesticide) #9473
+            Subject:                          Keystone Cooperative Inc
+            Submitted By:                     Garret A. Creason
+
+12/17/2025 Proposed Judgement; Civil Penalty Assessed
+            Civil Penalty
+                 Keystone Cooperative was cited for five (5) counts for violation of section 65(10) of the Indiana Pesticide Use and Application
+                 Law for unknowingly supervising the use of a Restricted Use Pesticide without meeting the direct supervision requirements. A
+                 civil penalty in the amount of $2,500.00 (5 counts x $500.00 per count) was assessed pursuant to IC 15-16-5-66(c)(3).
+                 However, the civil penalty was reduced to $2,000.00. Consideration was given to the fact Keystone Cooperative cooperated
+                 during the investigation.
+            Original Event:                   Judgement #2138
+            Primary:                          Keystone Cooperative Inc
+            Submitted By:                     James M. Trimble
+            Legal Citation:                   IC 15-16-5-65(10)
+            Penalty Amount:                   2000
+
+06/16/2026 Notice of Proposed Enforcement Mailed to Target
+              Disclosure Notice was sent to Keystone Cooperative-Rolling Prairie via email only. Elizabeth South & Jared Martin were
+              copied on the email.
+            Original Event:                   Outgoing Mail #5453
+            To:                               Keystone Cooperative Inc
+            Submitted By:                     Joni D. Herman
+            Enclosed:                         Notice of Proposed Enforcement
+             Attachments:                     File 198074; PS25-0053 Disclosure Notice to Keystone CoOp-Rolling Prairie 6-16-26 - Mitigated
+                                                   CP.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1msI/1wgW/PwK/n.PYRcpo1ERT6l2yzwEHkKLwgnh2O
+                                                     ylfO17uk6yBOyY-
+
+                                              File 198075; PS25-0053 EMAIL Disclosure Notice to Keystone CoOp-Rolling Prairie 6-16-26.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1msI/1wgW/PwL/_3MYs88ilTDuLRuyDkERtTdAJsRdbEj
+                                                     XoxSjoShjllc-
+
+
+07/01/2026 Judgement; Civil Penalty Assessed
+             Civil Penalty
+                 Keystone Cooperative was cited for five (5) counts for violation of section 65(10) of the Indiana Pesticide Use and Application
+                 Law for unknowingly supervising the use of a Restricted Use Pesticide without meeting the direct supervision requirements. A
+                 civil penalty in the amount of $2,500.00 (5 counts x $500.00 per count) was assessed pursuant to IC 15-16-5-66(c)(3).
+                 However, the civil penalty was reduced to $2,000.00. Consideration was given to the fact Keystone Cooperative cooperated
+                 during the investigation.
+             Original Event:                  Judgement #2244
+             Primary:                         Keystone Cooperative Inc
+             Submitted By:                    Aaron P. Kreider
+             Legal Citation:                  IC 15-16-5-65(10)
+             Penalty Amount:                  2000
+
+07/20/2026 Notice of Enforcement Mailed to Target
+              Final Determination sent to Keystone Cooperative-Rolling Prairie via email and certified mail. Elizabeth South & Jared Martin
+              were copied on the email.
+             Original Event:                  Outgoing Mail #5543
+             To:                              Keystone Cooperative Inc
+             Submitted By:                    Jacob A. Hatfield
+             USPS:                            7015 1660 0000 4200 1779
+             Enclosed:                        Notice of Enforcement
+             Attachments:                     File 201140; PS25-0053 Final Enf to Keystone CoOp-Rolling Prairie 7-20-26 - Mitigated CP.docx
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1msI/1xhU/Qkc/ZsIpbVO_mS4frkH9gg7Twh3TZ4bEmo
+                                                     mGpdGpw542zm0-
+
+
+07/27/2026 Received Mail Confirmation for Target
+           Original Event:          Compliance Receipt #3394
+           Subject:                 Keystone Cooperative Inc
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7015 1660 0000 4200 1779
+           Received:                07/27/2026
+           Attachments:             File 202159; CM 7015 1660 0000 4200 1779 - Keystone Cooperative, Inc. - PS25-0053 -
+                                         Received 7-27-2026.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1msI/1xEj/QAD/kk0590R9OLHvCUzrAiH.rPNAQRbhNk
+                                           Dp6uYjj4yEMts-
+
+
+07/29/2026 Received Penalty Payment for Business
+           Original Event:         Compliance Receipt #3388
+           Subject:                Keystone Cooperative Inc
+           Submitted By:           Jacob A. Hatfield
+           Payment Expected:       $2,000.00
+           Payment Received:       $2,000.00
+           Attachments:            File 201856; PS25-0053 - Keystone Cooperative, Inc. - CP Received 7-29-2026.pdf
+                                      https://ocm.oisc.purdue.edu/p/f/i/6Qf/1msI/1xxM/QvK/b8lJvsqvK.arOMdZ32aDLm5MPqnRyP
+                                          ABecP.bkq_dSg-
+
+
+08/24/2026 Notice of Case Closure Mailed to Business
+              A case-closed notification was also sent via email to Keystone Cooperative-Rolling Prairie. Elizabeth South & Jared Martin
+              were copied on the email.
+             Original Event:                  Outgoing Mail #5606
+             To:                              Keystone Cooperative Inc
+             Submitted By:                    Jacob A. Hatfield
+             Enclosed:                        Notice of Case Closure
+             Attachments:                     File 203748; PS25-0053 - Keystone Cooperative, Inc. - Case Closed Letter 8-24-2026.docx
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qd/1msI/1y7X/R0g/MvJdtdjAxYE7.EkWG_liSwCV4hl15Cm
+                                                     2uXuaH3F4m.M-
+Chain of Custody
+  11/20/2025 Sample 26-4-0967 5
+             Original Event:                    Chain of Custody #20143 (26-4-0967 5)
+             11/19/2025 11:00:                  Sample Collected by Garret A. Creason (Intact)
+             11/20/2025 10:00:                  Sample Delivered to Refrigerator (Intact)
+             11/21/2025 11:54:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  11/20/2025 Sample 26-4-0968 1
+             Original Event:                    Chain of Custody #20144 (26-4-0968 1)
+             11/19/2025 11:00:                  Sample Collected by Garret A. Creason (Intact)
+             11/20/2025 10:00:                  Sample Delivered to Refrigerator (Intact)
+             11/21/2025 11:54:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  11/20/2025 Sample 26-4-0969 9
+             Original Event:                    Chain of Custody #20145 (26-4-0969 9)
+             11/19/2025 11:00:                  Sample Collected by Garret A. Creason (Intact)
+             11/20/2025 10:00:                  Sample Delivered to Refrigerator (Intact)
+             11/21/2025 11:54:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  11/20/2025 Sample 26-4-0970 2
+             Original Event:                    Chain of Custody #20146 (26-4-0970 2)
+             11/19/2025 11:00:                  Sample Collected by Garret A. Creason (Intact)
+             11/20/2025 10:00:                  Sample Delivered to Refrigerator (Intact)
+             11/21/2025 11:54:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  11/20/2025 Sample 26-4-0971 8
+             Original Event:                    Chain of Custody #20147 (26-4-0971 8)
+             11/19/2025 11:00:                  Sample Collected by Garret A. Creason (Intact)
+             11/20/2025 10:00:                  Sample Delivered to Refrigerator (Intact)
+             11/21/2025 11:54:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 10/29/2026)
+No holds found
+
+
+                   This record was generated on October 29, 2026, 08:35 AM EDT. Information displayed may contain errors or omissions.
+                                   Official records may only be obtained directly from the Office of Indiana State Chemist.
+

@@ -1,0 +1,195 @@
+                     This record was generated on October 27, 2026, 12:09 PM EDT. Information displayed may contain errors or omissions.
+                                     Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS26-0225
+    Agency         Office of Indiana State Chemist
+
+  Department       Pesticide
+
+   Originated      06/29/2026
+
+  Assigned To      Parker A. Stouffer
+
+     Status        Closed
+
+
+Involved Parties
+              Complainant               Don Zollman
+                                        Pierceton, IN 46562
+
+              Respondent                Lucas D Ransbottom
+                                        Claypool, IN 46510
+
+
+
+Overviews
+  07/12/2026 Investigation Summary
+             On June 30, 2026, an inspection was conducted at Mr. Zollman's soybean field in response to a suspected herbicide drift
+             complaint. Damage was observed along the southeast edge of the soybean field, where plants exhibited cupped leaves, chlorosis,
+             necrosis, and reduced growth compared to unaffected areas of the field. Plant samples and photographs were collected and
+             submitted to the Purdue Plant and Pest Diagnostic Laboratory (PPDL). During the investigation, drone applicator Luke
+             Ransbottom confirmed he had applied Empyros Triad to the adjacent cornfield. PPDL analysis found symptoms consistent with
+             exposure to the active ingredients contained in Empyros Triad and concluded that the observed injury was consistent with
+             herbicide drift from the neighboring cornfield onto the soybean field edge.
+                Submitted By:                     Parker A. Stouffer
+                Role:                             Investigator
+
+  09/28/2026 Disposition Summary
+             This was a documentary pesticide exposure investigation only. No evidence was collected to assess the potential source of the
+             exposure or whether pesticides were used consistent with state or federal pesticide laws and regulations.
+                Submitted By:                     Aaron P. Kreider
+                Role:                             Compliance Officer
+
+
+Chronology of Events
+  06/26/2026 Intake Referral Filed
+                 Don Zollman stated a herbicide application made to an adjacent farm field injured 3 to 4 acres of his soybeans.
+                Original Event:                   Intake Referral (Pesticide) #4148
+                Complainant:                      Don Zollman
+                Respondent:                       Unknown
+                Submitted By:                     Joseph D. Becovitz
+                Assigned To:                      Parker A. Stouffer
+
+  06/29/2026 Investigator Called Complainant
+                Communication
+                    I called Mr. Zollman and made arrangements to meet him at his Soybean field at 9:30 am tomorrow, June 30th, 2026.
+                Original Event:                   Investigation Activity (Pesticide) #10096
+                Subject:                          Don Zollman
+                Submitted By:                     Parker A. Stouffer
+
+  06/29/2026 External Lab Sample Collected
+             Original Event:          External Lab Sample Collection #364754 (X26-71C2A1)
+             Client:                  Don Zollman
+             Submitted By:            Parker A. Stouffer
+             Lab:                     Purdue Plant and Pest Diagnostic Laboratory
+             Sample:                  X26-71C2A1 | Samples were taken for the Purdue Plant and Pest Diagnostic Lab.
+             Attachments:
+                                            File 199650; -0225_PPDL.pdf
+                                               https://ocm.oisc.purdue.edu/p/f/i/6Qd/1wLb/1wT8/PWa/zKwA6UrYwn.VuYVFi.ucLn.ogdTeTcs
+                                                   1utOSp5009BE-
+
+           Photos:
+
+
+
+
+                                                File 199644         File 199645          File 199646         File 199647
+
+
+
+
+                                                File 199648         File 199649
+
+06/29/2026 Case Created
+           Original Event:                  Case PS26-0225
+           Submitted By:                    Joseph D. Becovitz
+           Assigned To:                     Parker A. Stouffer
+
+06/30/2026 New Respondent Identified
+           Respondent Identified
+               Lucas was identified as the applicator. He was spraying a neighboring field when I arrived on-site.
+           Original Event:                  Investigation Change #878
+           Respondent:                      Lucas D Ransbottom
+           Submitted By:                    Parker A. Stouffer
+
+06/30/2026 Investigator Met with Farmer
+           Communication
+               On June 30, 2026, at 9:30 AM, I met Mr. Zollman at his soybean field, located north of the provided address. While I was
+               onsite, Mr. Zollman was applying Buccaneer to his crop. He pointed out damage in the southeast corner of his field, which he
+               attributed to herbicide drift from a cornfield south of 900 South. The affected soybeans exhibited cupped leaf edges, brown
+               and yellow spotting, and stunted growth compared to healthy plants 70 yards further inside the field.
+               I observed a drone operating nearby. Mr. Zollman identified the pilot as Luke Ransbottom, who was treating the adjacent
+               cornfield. I collected photos and plant samples from Mr. Zollman's field, as well as photos of the neighboring cornfield. I then
+               contacted the drone operator, who confirmed his name was Luke Ransbottom and that he had sprayed the neighboring
+               cornfield. Although he initially could not recall the chemical used, Mr. Ransbottom called me at 12:00 PM that same day to
+               confirm he had applied Empyros Triad via drone. All plant samples were forwarded to the Purdue Plant and Pest Diagnostic
+               Lab (PPDL) for analysis.
+           Photographs
+               June 30th pictures of Mr. Zollman's soybeans and the neighboring corn field.
+IMG_6556.JPG (File 199451)
+                       Attachments
+
+
+
+
+                               File 199447         File 199448         File 199449       File 199450         File 199452        File 199453
+
+
+
+
+                               File 199454         File 199455         File 199456       File 199457         File 199458        File 199459
+
+             Original Event:                 Investigation Activity (Pesticide) #10104
+             Subject:                        Don Zollman
+             Submitted By:                   Parker A. Stouffer
+
+06/30/2026 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #3897
+           Client:                   Don Zollman
+           Firm Representative:      Don Zollman
+           Submitted By:             Parker A. Stouffer
+           Attachments:              File 199460; -0225_PPDL.pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6Qd/1wLb/1wNK/PT6/qnihvR_U4amcNbNIBxA6.dpT08gPQ
+                                            GqYITNCdic60XA-
+
+
+07/01/2026 Received External Lab Report
+              PPDL reported: "The sample shows some deformation of the soybean leaves, in particular a draw string appearance near the
+              leaftip. This kind of symptom, causing an almost heart-shaped leaf to occur, is suggestive of a seedling shoot inhibitor
+              herbicide, such as metalochlor. Some foliage on affected soybeans also shows interveinal necrosis and chlorosis which could
+              be associated with atrazine. Lastly, there are photos of weeds with chloroticspotting and bleaching, which could be associated
+              with an HPPD herbicide (such as tolpyralate). All three herbicide active ingredients are listed in Empyros triad. One weed was
+              located in the grass between the cornand soybean fields and one weed was located within the soybean field itself. Based on
+              the symptoms andlocation of damaged plants, it appears that direct drift occurred, causing damage to the soybean field
+              edge."
+             Original Event:                 External Lab Report #364755 (X26-71C2A1)
+             Submitted By:                   Parker A. Stouffer
+             Sample:                         X26-71C2A1
+             Attachments:                    File 199651; -0225_PPDL_Report.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qd/1wLb/1wT9/PWb/qmWRnR9fxmiPL6ShJjlABPQ719iVp
+                                                    xEdIZcXKy.O.wo-
+
+
+09/28/2026 Case Closed; Documentary Only
+              This was a documentary pesticide exposure investigation only. No evidence was collected to assess the potential source of
+              the exposure or whether pesticides were used consistent with state or federal pesticide laws and regulations.
+             Original Event:                 Compliance Activity #2941
+             Submitted By:                   Aaron P. Kreider
+
+09/29/2026 Notice of Case Closure Mailed to Complainant
+              A case-closed notification was also sent via email to Mr. Zollman.
+             Original Event:                 Outgoing Mail #5726
+             To:                             Don Zollman
+             Submitted By:                   Jacob A. Hatfield
+             Enclosed:                       Notice of Case Closure
+             Attachments:                    File 206391; PS26-0225 - Don Zollman - Case Closed Documentary Only Letter - 9-29-
+                                                  2026.docx
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qb/1wLb/1yYO/RGT/tuc2RSnVPkzT.wWZlGXChU_zBkegJI
+                                                    lue5f0k7o64sc-
+
+
+09/29/2026 Notice of Case Closure Mailed to Applicator
+              A case-closed notification was also sent via email to Mr. Ransbottom.
+             Original Event:                    Outgoing Mail #5727
+             To:                                Lucas D Ransbottom
+             Submitted By:                      Jacob A. Hatfield
+             Enclosed:                          Notice of Case Closure
+             Attachments:                       File 206392; PS26-0225 - Lucas D. Ransbottom - Case Closed Documentary Only Letter - 9-29-
+                                                     2026.docx
+                                                   https://ocm.oisc.purdue.edu/p/f/i/6Qb/1wLb/1yYP/RGU/hOwMMzfaip1gOetMEEr9Js2x1qi2g
+                                                       YOgm1_HWG5t3ek-
+
+
+
+Chain of Custody
+No electronic chain of custody (CoC) found. Refer to paper CoC in instances where samples were collected.
+
+
+Outstanding Holds (as of 10/27/2026)
+No holds found
+
+
+                   This record was generated on October 27, 2026, 12:09 PM EDT. Information displayed may contain errors or omissions.
+                                   Official records may only be obtained directly from the Office of Indiana State Chemist.
+

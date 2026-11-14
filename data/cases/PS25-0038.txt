@@ -1,0 +1,351 @@
+                      This record was generated on October 29, 2026, 12:35 PM EDT. Information displayed may contain errors or omissions.
+                                      Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS25-0038
+    Agency          Office of Indiana State Chemist
+
+  Department        Pesticide
+
+   Originated       03/03/2025
+
+  Assigned To       William R. Reid
+
+     Status         Closed
+
+
+Involved Parties
+              Complainant              Kathryn Neilson
+                                       Indianapolis, IN 46227
+
+                Business               Select Physical Therapy                                                                         Complainant Business
+                                       Indianapolis, IN 46227
+
+                Business               Orkin Pest Control
+                                       Indianapolis, IN 46268
+
+                Applicator             Robert L Adams
+                                       Indianapolis, IN 46268
+
+
+
+Overviews
+  08/22/2025 Investigation Summary
+             I spoke with Katy Pippins (physical therapist), who was present during the application. She confirmed where the applicator
+             sprayed, and we discussed where the complainant was located during the application. Katy recalled the application and the
+             complainant. Katy also had the receptionist print off some invoices of the application for my records. The records showed that
+             Robert Adams, a fully certified technician for Orkin Pest Control, made a crack and crevice application during the complainant's
+             appointment. Mr. Robert Adams applied phantom termiticide/insecticide (EPA reg # 241-392). The invoice also stated that he
+             made a treatment of the interior main, common, and perimeter areas
+                 According to the complainant the applicator sprayed around her and wouldn't answer what he was spraying. The label for
+                 phantom termiticide/insecticide states, "Individuals without proper personal protective equipment should not be in the immediate
+                 vicinity during application. DO NOT apply in patient rooms while occupied. Remove patients before treating rooms in hospitals
+                 and nursing homes. Allow treated areas to dry before returning patients to treated rooms". The complainant also stated that she
+                 felt ill after the application.
+                 According to Mr. Robert Adams, he stated that he attempted to avoid areas where people were present. The patient area room
+                 where the complainant was came back with residue samples high with the active ingredient (chlorfenapyr) (phantom
+                 termiticide/insecticide). The room was also an open area with other clients in the area. I advised Mr. Robert Adams and his
+                 supervisor that they should wait to make applications until all clients are gone and to make sure they are wearing Personal
+                 Protective Equipment (PPE).
+                 Submitted By:                     William R. Reid
+                 Role:                             Investigator
+
+  09/03/2025 Disposition Summary
+             Robert Adams was warned for violation of section 65(2) of the Indiana Pesticide Use and Application Law for applying pesticides
+             in an area occupies by other persons. Consideration was given to the fact this was his first violation of similar nature and Mr.
+             Adams cooperated during the investigation.
+                 Submitted By:                     George Saxton
+                 Role:                             Compliance Officer
+
+
+Chronology of Events
+03/03/2025 Intake Referral Filed
+               On March 3, 2025 Kathryn Neilson contacted OISC to advise that while at a physical therapy appointment on Febuary 25,
+               2025, at Select Physical Therapy, a pest control company came into the building and made a pesticide application. She
+               stated that the applicator sprayed all around the interior of the building. Mrs. Neilson stated that the odor from the product
+               being used began to make her nose run and she began to feel ill. She stated she asked the applicator to stop the application
+               while she was in the room and he ignored her. She stated that the applicator also was not wearing a mask or gloves while
+               applying the product. Mrs. Neilson stated she felt ill for several days but was feeling better.
+             Original Event:                    Intake Referral (Pesticide) #3640
+             Complainant:                       Kathryn Neilson
+             Location:                          Select Physical Therapy
+             Respondent:                        Unknown
+             Submitted By:                      Garret A. Creason
+             Assigned To:                       William R. Reid
+
+03/03/2025 Case Created
+           Original Event:                      Case PS25-0038
+           Submitted By:                        Garret A. Creason
+           Assigned To:                         William R. Reid
+
+03/05/2025 Investigator Met with Business
+             Photographs
+                 Pictures of the interior of the Physical Therapy location. I conducted two swab sample tests. One on the corner near the front
+                 receptionist and the second target area behind the bicycles.
+                       Attachments
+
+
+
+
+                                  File 165516        File 165514          File 165517       File 165518         File 165519         File 165520
+
+
+
+
+                                  File 165521        File 165522
+
+                               File 165515; IMG_0414.JPG
+             Communication
+                 I spoke with Katy Pippins (physical therapist), who was present during the application. She confirmed where the applicator
+                 sprayed, and we discussed where the complainant was located during the application. Katy recalled the application and the
+                 complainant. Katy also had the receptionist print off some invoices of the application for my records. The records showed
+                 that Robert Adams a fully certified technician for Orkin Pest Control made a crack and crevice application during the
+                 complainant's appointment. Mr. Robert Adams applied phantom termiticide/insecticide (EPA reg # 241-392). The invoice also
+                 stated that he made a treatment of the interior main, common, and perimeter areas.
+             Records
+                 Invoice provided for Orkin.
+                       Attachments
+                           File 165532; Invoice Orkin Robert Adams.pdf
+                              https://ocm.oisc.purdue.edu/p/f/i/6Qf/1lNW/1lSl/H3S/GkXIioI_X89ViTzxeATxGp7ylYC0DPuoq_azyBN5Ntw-
+
+             Original Event:                    Investigation Activity (Pesticide) #8198
+             Subject:                           Select Physical Therapy
+             Submitted By:                      William R. Reid
+
+03/05/2025 Residue Samples Collected
+           Original Event:         Residue Collection #322422 (25-4-0267 7)
+           Client:                 Select Physical Therapy
+           Submitted By:           William R. Reid
+           Sample:                 25-4-0267 7 | Swab (Acetone); Trip Blank
+           Sample:                 25-4-0268 3 | Swab (Acetone); Ctrl; OFF-T
+           Sample:                 25-4-0269 6 | Swab (Acetone); Grab; Baseboard; Target
+           Sample:                 25-4-0270 4 | Swab (Acetone); Grab; Baseboard; Target
+           Photos:
+                                               File 165526         File 165525        File 165527
+
+03/05/2025 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #2639
+           Client:                   Select Physical Therapy
+           Firm Representative:      Katy Pippins
+           Submitted By:             William R. Reid
+           Attachments:              File 165531; NOI for Katy Pippins.pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6Qf/1lNW/1lSw/H3R/03MGdLXmf6FacoddwhVtwii9361ZGR
+                                            GF_6Sj8z.OmeQ-
+
+
+03/06/2025 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #943
+           Submitted By:             William R. Reid
+           Target Analyte:           Phantom Termiticide-insecticide
+           PPLS Labels:              000241-00392-20240823.pdf
+                                       https://www3.epa.gov/pesticides/chem_search/ppls/000241-00392-20240823.pdf
+
+           Attachments:                    File 165528; 000241-00392-20240823.pdf
+                                              https://ocm.oisc.purdue.edu/p/f/i/6Qf/1lNW/1lSr/H3O/mph0rSLPaMj7U5sRYcsnrSkQtIxZXqY
+                                                  XGUIw1cjqLn8-
+
+
+03/17/2025 Received Residue Lab Report Current
+           First Page of Lab Report
+
+
+
+
+           Original Event:                 Residue Lab Report #323699 (322422-R3022)
+           Submitted By:                   SYSTEM
+           Lab Report:                     Lab Report 322422-R3022.pdf
+
+03/20/2025 Investigator Received Fax/Email from Applicator
+           Screenshots
+               Mr. Robert Adams from Orkin was the pest control applicator who made an application at the physical therapy business. After
+               I spoke with him, he sent me a statement via email.
+                     Attachments
+
+
+
+
+                             File 180798
+
+           Original Event:                 Investigation Activity (Pesticide) #9140
+           Subject:                        Robert L Adams
+           Submitted By:                   William R. Reid
+09/03/2025 Proposed Judgement; Warning
+             Warning
+                 Robert Adams was warned for violation of section 65(2) of the Indiana Pesticide Use and Application Law for applying
+                 pesticides in an area occupies by other persons. Consideration was given to the fact this was his first violation of similar
+                 nature and Mr. Adams cooperated during the investigation.
+             Original Event:                  Judgement #2014
+             Primary:                         Robert L Adams
+             Business:                        Orkin Pest Control
+             Submitted By:                    George Saxton
+             Legal Citation:                  IC 15-16-5-65(2)
+
+11/25/2025 Notice of Proposed Enforcement Mailed to Target
+              A copy of the proposed determination letter was also sent via regular mail and email to Orkin Pest Control / Amy Manghelli as
+              follows:
+              Orkin PC - 8727 Commerce Park, Suite J, Indianapolis IN 46268 / amy.manghelli@orkin.com
+             Original Event:                  Outgoing Mail #4816
+             To:                              Robert L Adams
+             Submitted By:                    Joni D. Herman
+             USPS:                            7019 2280 0000 6272 6738
+             Enclosed:                        Notice of Proposed Enforcement
+             Attachments:                     File 186025; OISC Case # PS25-0038 Proposed Enf to Robert L. Adams.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1lNW/1snE/Mop/t_N0sTHWUwYU0K.0DmyPcz8tFn4Ntf
+                                                     KE6G531g.20cE-
+
+                                              File 186024; PS25-0038 Proposed WRN - Robert L. Adams 11-25-2025.docx
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1lNW/1snE/Moo/wCmPQpY8Js.Stoe6BRgPtnKAvjF6SP
+                                                     5BAdNceOgEcg4-
+
+
+12/10/2025 Mail Confirmation Not Received for Target
+              As of December 10, 2025, the certified mail card has not been returned to OISC. According to USPS tracking, it has been
+              available for pickup since November 28, 2025; it's assumed to have not been received.
+              On February 17, 2026, the certified mail was picked up from USPS. Documentation was added to show the CM was actually
+              received.
+             Original Event:                  Compliance Receipt #3111
+             Subject:                         Robert L Adams
+             Submitted By:                    Jacob A. Hatfield
+             USPS:                            7019 2280 0000 6272 6738
+             Attachments:                     File 186237; CM 7019 2280 0000 6272 6738 - Robert L. Adams - PS25-0038 - USPS Tracking
+                                                   Waiting for Pick-up 12-3-2025.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1lNW/1srS/MrP/mZrF7TwRo5id8rkSsMbkmKxw3.LgEml
+                                                     EYtnLnsldlvA-
+
+                                              File 189521; PS25-0038 - USPS Notice - CM 7019 2280 0000 6272 6738 Picked Up 2-17-26.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1lNW/1srS/NiN/S0KgjWABunr_6uQ0OzUlh9jWxwgA75q
+                                                     3Ty3QHZa9Y_Y-
+
+                                              File 189519; PS25-0038 ~ 2-20-26 Email RE Late Green Card - CM 7019 2280 0000 6272
+                                                   6738.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1lNW/1srS/NiL/YjfqGfhmKqaPlEbyo3JEA5pIrR12hIi9jT6
+                                                     u8KgxuPQ-
+
+                                              File 189520; PS25-0038 ~ green card_005 ~ Proposed CM picked up 2.17.26.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1lNW/1srS/NiM/Q2N_N3v.FV.PacLqgI6HT.U453icGKHP
+                                                     ErMEwbs90cE-
+
+
+12/10/2025 Mail Confirmation Assumed for Target
+              As of December 10, 2025, regular mail has not been returned to OISC. It is assumed to have been received.
+             Original Event:                  Compliance Receipt #3112
+             Subject:                         Robert L Adams
+             Submitted By:                    Jacob A. Hatfield
+
+12/10/2025 Judgement; Warning
+             Warning
+                 Robert Adams was warned for violation of section 65(2) of the Indiana Pesticide Use and Application Law for applying
+                 pesticides in an area occupies by other persons. Consideration was given to the fact this was his first violation of similar
+                 nature and Mr. Adams cooperated during the investigation.
+             Original Event:                 Judgement #2125
+             Primary:                        Robert L Adams
+             Business:                       Orkin Pest Control
+             Submitted By:                   James M. Trimble
+             Legal Citation:                 IC 15-16-5-65(2)
+
+02/11/2026 Notice of Enforcement Mailed to Target
+              Final Enforcement sent via certified mail. A copy was also emailed to Orkin / Amy Manghelli
+             Original Event:                 Outgoing Mail #4944
+             To:                             Robert L Adams
+             Submitted By:                   Joni D. Herman
+             USPS:                           7022 3330 0001 1980 3387
+             Enclosed:                       Notice of Enforcement
+             Attachments:                    File 187972; PS25-0038 Email Copy Final Enf. for Robert Adams to Orkin 2-11-26.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1lNW/1t4j/MTO/.9K5G0Aqmq.I6NgGFks4k199VNsNofK
+                                                    V3NKc.vvuSSs-
+
+                                             File 187971; PS25-0038 Final WRN - Robert L. Adams 2-11-26.docx
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1lNW/1t4j/MTN/qGGykxdruUptNbGKA5baHPM1b.uV_1
+                                                    vSNwP2fa2Maew-
+
+
+03/25/2026 Mail Confirmation Not Received for Target
+              As of March 25, 2026, the certified mail card has not been returned to OISC. According to USPS tracking, it has been in
+              transit to the next facility since February 21, 2026. It is assumed to have been lost. Email copy is assumed to have been
+              received.
+             Original Event:                 Compliance Receipt #3253
+             Subject:                        Robert L Adams
+             Submitted By:                   Jacob A. Hatfield
+             USPS:                           7022 3330 0001 1980 3387
+             Attachments:                    File 190536; PS25-0038 - CM 7022 3330 0001 1980 3387 Robert Adams - USPS Tracking In
+                                                  Transit Since 2-21-2026.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1lNW/1tXF/Nza/Piten1Yq45rXOUg9ZR8TbObSnUF5tIm
+                                                     RmGy.SgqBph0-
+
+
+03/25/2026 Notice of Case Closure Mailed to Complainant
+              A case-closed notification was also sent via email to kneilson135790@gmail.com
+             Original Event:                 Outgoing Mail #5132
+             To:                             Kathryn Neilson
+             Submitted By:                   Jacob A. Hatfield
+             Enclosed:                       Notice of Case Closure
+             Attachments:                    File 190538; PS25-0038 - Kathryn Neilson - Case Closed Letter 3-24-2026.docx
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1lNW/1tXI/Nzc/CgNX2qgmII4NmJWOsoRYA4g8ONVby
+                                                    0DxXO_JEh1y7F8-
+
+
+03/25/2026 Notice of Case Closure Mailed to Business
+           Original Event:          Outgoing Mail #5133
+           To:                      Select Physical Therapy
+           Submitted By:            Jacob A. Hatfield
+           Enclosed:                Notice of Case Closure
+           Attachments:             File 190539; PS25-0038 - Select Physical Therapy - Case Closed Letter 3-24-2026.docx
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1lNW/1tXJ/Nzd/iMSNxw8BqHOozH4T0Bgk3Ad3vxNJlf
+                                           5ZWgtmq_JObVc-
+
+
+03/25/2026 Notice of Case Closure Mailed to Business
+              A case-closed notification was also sent via email to amy.manghelli@orkin.com.
+             Original Event:                 Outgoing Mail #5134
+             To:                             Orkin Pest Control
+             Submitted By:                   Jacob A. Hatfield
+             Enclosed:                       Notice of Case Closure
+             Attachments:                    File 190540; PS25-0038 - Orkin Pest Control - Case Closed Letter 3-24-2026.docx
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1lNW/1tXK/Nze/03Yn0gKLmcDBGbEYFlJ69QDRQERM
+                                                    X94I1S3d3kd4N2M-
+
+
+03/25/2026 Notice of Case Closure Mailed to Applicator
+             Original Event:                    Outgoing Mail #5135
+             To:                                Robert L Adams
+             Submitted By:                      Jacob A. Hatfield
+             Enclosed:                          Notice of Case Closure
+             Attachments:                       File 190541; PS25-0038 - Robert L. Adams - Case Closed Letter 3-24-2026.docx
+                                                   https://ocm.oisc.purdue.edu/p/f/i/6Qf/1lNW/1tXL/Nzf/_OiU1A2M7wGyWtrF5D3VOEqOs10C6g
+                                                       FEa4ve5VkINN8-
+
+
+
+Chain of Custody
+  03/06/2025 Sample 25-4-0267 7
+             Original Event:                    Chain of Custody #16667 (25-4-0267 7)
+             03/05/2025 13:30:                  Sample Collected by William R. Reid (Intact)
+             03/06/2025 11:19:                  Sample Delivered to Vicki L. Vauters (Intact)
+             03/06/2025 11:19:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  03/06/2025 Sample 25-4-0268 3
+             Original Event:                    Chain of Custody #16668 (25-4-0268 3)
+             03/05/2025 13:30:                  Sample Collected by William R. Reid (Intact)
+             03/06/2025 11:19:                  Sample Delivered to Vicki L. Vauters (Intact)
+             03/06/2025 11:19:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  03/06/2025 Sample 25-4-0269 6
+             Original Event:                    Chain of Custody #16669 (25-4-0269 6)
+             03/05/2025 13:30:                  Sample Collected by William R. Reid (Intact)
+             03/06/2025 11:19:                  Sample Delivered to Vicki L. Vauters (Intact)
+             03/06/2025 11:19:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  03/06/2025 Sample 25-4-0270 4
+             Original Event:                    Chain of Custody #16670 (25-4-0270 4)
+             03/05/2025 13:30:                  Sample Collected by William R. Reid (Intact)
+             03/06/2025 11:19:                  Sample Delivered to Vicki L. Vauters (Intact)
+             03/06/2025 11:19:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 10/29/2026)
+No holds found
+
+
+                   This record was generated on October 29, 2026, 12:35 PM EDT. Information displayed may contain errors or omissions.
+                                   Official records may only be obtained directly from the Office of Indiana State Chemist.
+

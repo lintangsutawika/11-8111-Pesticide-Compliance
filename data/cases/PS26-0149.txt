@@ -1,0 +1,218 @@
+                    This record was generated on October 29, 2026, 10:59 AM EDT. Information displayed may contain errors or omissions.
+                                    Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS26-0149
+    Agency        Office of Indiana State Chemist
+
+  Department      Pesticide
+
+   Originated     05/12/2026
+
+  Assigned To     Garret A. Creason
+
+    Status        Closed
+
+
+Involved Parties
+             Complainant              Bernice Spurr
+                                      Lamar, IN 47550
+
+             Respondent               Superior Ag Resources Co Op
+                                      Huntingburg, IN 47542
+
+
+
+Overviews
+  05/19/2026 Investigation Summary
+             On May 13, 2025 I conducted a site visit at Mrs. Spurrs' property. While on site I did observe injury to the vegetation consistent
+             with a herbicide drift. However, Mrs. Spurr requested a documentary case, so no residue samples were collected for analysis.
+             PPDL samples were collected. The PPDL report indicated that the injury to the vegetation was suggestive of contact injury from
+             herbicide.
+                Submitted By:                     Garret A. Creason
+                Role:                             Investigator
+
+  07/15/2026 Disposition Summary
+             This was a documentary pesticide exposure investigation only. No evidence was collected to assess the potential source of the
+             exposure or whether pesticides were used consistent with state or federal pesticide laws and regulations.
+                Submitted By:                     Aaron P. Kreider
+                Role:                             Compliance Officer
+
+
+Chronology of Events
+  05/11/2026 Intake Referral Filed
+                 Bernice Spurr stated Superior Ag Resources made a herbicide application to an adjacent farm field which drifted and
+                 injured trees and shrubs on her property.
+                Original Event:                   Intake Referral (Pesticide) #4070
+                Complainant:                      Bernice Spurr
+                Respondent:                       Unknown
+                Submitted By:                     Joseph D. Becovitz
+                Assigned To:                      Garret A. Creason
+
+  05/12/2026 Investigator Called Complainant
+                Communication
+                    On May 12, 2026 I spoke with Mrs. Spurr and set up a time for a site visit on her property, on May 13, 2026. Mrs. Spurr
+                    stated that she believes the application was made to the field that is directly adjacent to her property on the north and
+                    west sides.
+                Original Event:                   Investigation Activity (Pesticide) #9852
+                Subject:                          Bernice Spurr
+                Submitted By:                     Garret A. Creason
+
+  05/12/2026 Investigator Called Responsible Party
+                Communication
+                    On May 12, 2026 I spoke with Superior Ag Huntingburg Manager, Chad Knies, about the complaint OISC had recived. Mr.
+                    Knies confirmed that their branch does make the herbicide applications to the field in question. I emailed Mr. Knies a PII
+                    and requested it be completed and sent back to me.
+           Original Event:             Investigation Activity (Pesticide) #9853
+           Subject:                    Superior Ag Resources Co Op
+           Submitted By:               Garret A. Creason
+
+05/12/2026 Case Created
+           Original Event:             Case PS26-0149
+           Submitted By:               Joseph D. Becovitz
+           Assigned To:                Garret A. Creason
+
+05/13/2026 External Lab Sample Collected
+           Original Event:          External Lab Sample Collection #359102 (X26-3F8B63)
+           Client:                  Bernice Spurr
+           Submitted By:            Garret A. Creason
+           Lab:                     Purdue Plant and Pest Diagnostic Laboratory
+           Sample:                  X26-3F8B63 | Apple and Holly tree samples collected for PPDL analysis.
+           Attachments:             File 195109; PPDL submission PS26-0149.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1vm1/1vpY/OKV/fxPsLjmsxVL8HE.xTRkzPCvE0rtOVc
+                                           0TgHnNc52ragQ-
+
+           Photos:
+
+
+
+
+                                           File 195084         File 195085        File 195086   File 195087
+
+
+
+
+                                           File 195088         File 195089        File 195090   File 195091
+
+
+
+
+                                           File 195092         File 195093        File 195094   File 195095
+
+
+
+
+                                           File 195096         File 195097        File 195098   File 195099
+                                               File 195100          File 195101         File 195102          File 195103
+
+
+
+
+                                               File 195104          File 195105         File 195106          File 195107
+
+
+
+
+                                               File 195108
+
+05/13/2026 Investigator Met with Complainant
+           Interaction
+               On May 13, 2026 I met with Mrs. Spurr at her property. Mrs. Spurr walked me through the northern end of her property that
+               is adjacent to the target field. Mr. Spurr was able to indicate all the affected vegetation. While on site I observed multiple
+               plant species including pear, apple, holly, and various weeds all showing spotting on the leaf material. The injury was more
+               visible on the north/northwestern portion of the property. I did not see any vegetation injury on the south eastern side of
+               the property. While on site I collected a sample of an apple tree and holly tree for PPDL analysis.
+
+               While speaking with Mrs. Spurr she stated that she wanted to go with a documentary investigation rather than a full
+               investigation, as she wanted to continue to try and work it out with the applicator.
+           Original Event:                 Investigation Activity (Pesticide) #9874
+           Subject:                        Bernice Spurr
+           Submitted By:                   Garret A. Creason
+
+05/13/2026 Investigator Received Fax/Email from Subject
+           Communication
+               On May 13, 2026 I received the completed PII back from Mr. Knies. However, since Mr. Spurr decided to not go forward
+               with a full investigation and opted to go with a documentary investigation, I advised Mr. Knies that the PII would not be
+               reviewed and would not be included in this case.
+           Original Event:                 Investigation Activity (Pesticide) #9875
+           Subject:                        Superior Ag Resources Co Op
+           Submitted By:                   Garret A. Creason
+
+05/13/2026 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #3797
+           Client:                   Bernice Spurr
+           Firm Representative:      Bernice Spurr
+           Submitted By:             Garret A. Creason
+           Photos:
+
+
+
+
+                                               File 195635
+
+05/13/2026 Scope of Investigation Changed
+           Documentary Case
+               Investigation changed from Full to Documentary.
+           Original Event:                 Investigation Change #897
+           Submitted By:                   Garret A. Creason
+  05/15/2026 Received External Lab Report
+                PPDL report stated:
+
+                   "The sample and photos show significant necrotic leaf spotting observed across multiple plant species. Damage is
+                   suggestive of contact injury. Saflufenacil is a PPO inhibitor that causes this kind of damage. It appears that direct drift
+                   occurred to the complainant's property.
+                   That being said, twisted, curled, and stunted foliage was observed on grapevines and tomatoes in the complainant's
+                   property. This injury is suggestive of exposure to a growth regulator herbicide. This was not one of the listed products
+                   applied by the applicator. It is possible injury occurred from volatilization of a growth regulator product applied to another
+                   field nearby."
+              Original Event:                   External Lab Report #359746 (X26-3F8B63)
+              Submitted By:                     Garret A. Creason
+              Sample:                           X26-3F8B63
+              Attachments:                      File 195634; FinalReport_PS26-0149.pdf
+                                                   https://ocm.oisc.purdue.edu/p/f/i/6Qf/1vm1/1vAm/OTo/UBZiQINbvu6v9UuR2V2lofI7Oj3erJ
+                                                       Ra1DYeYo7cFJE-
+
+
+  07/15/2026 Case Closed; Documentary Only
+                This was a documentary pesticide exposure investigation only. No evidence was collected to assess the potential source
+                of the exposure or whether pesticides were used consistent with state or federal pesticide laws and regulations.
+              Original Event:                   Compliance Activity #2885
+              Primary:                          Superior Ag Resources Co Op
+              Submitted By:                     Aaron P. Kreider
+
+  07/16/2026 Notice of Case Closure Mailed to Complainant
+                A case-closed notification was also sent via email to Mrs. Spurr.
+              Original Event:                   Outgoing Mail #5525
+              To:                               Bernice Spurr
+              Submitted By:                     Jacob A. Hatfield
+              Enclosed:                         Notice of Case Closure
+              Attachments:                      File 200881; PS26-0149 - Bernice Spurr - Case Closed Documentary Only Letter - 7-16-
+                                                     2026.docx
+                                                   https://ocm.oisc.purdue.edu/p/f/i/6Qf/1vm1/1xdA/Qg1/YZqCnkMWIHP0dcylTq4mgxVxdCN
+                                                       KVwwCPlzO5_RhX74-
+
+
+  07/16/2026 Notice of Case Closure Mailed to Business
+                A case-closed notification was also sent via email to Superior Ag Resources.
+              Original Event:                   Outgoing Mail #5526
+              To:                               Superior Ag Resources Co Op
+              Submitted By:                     Jacob A. Hatfield
+              Enclosed:                         Notice of Case Closure
+              Attachments:                      File 200884; PS26-0149 - Superior Ag Resources Co Op - Case Closed Documentary Only
+                                                     Letter - 7-16-2026.docx
+                                                   https://ocm.oisc.purdue.edu/p/f/i/6Qf/1vm1/1xdB/Qg4/X4Xbe3x61iMWk.8BwTyylzJGUjM8L
+                                                       flB_hUSU.BLC9k-
+
+
+
+Chain of Custody
+No electronic chain of custody (CoC) found. Refer to paper CoC in instances where samples were collected.
+
+
+Outstanding Holds (as of 10/29/2026)
+No holds found
+
+
+                  This record was generated on October 29, 2026, 10:59 AM EDT. Information displayed may contain errors or omissions.
+                                  Official records may only be obtained directly from the Office of Indiana State Chemist.
+

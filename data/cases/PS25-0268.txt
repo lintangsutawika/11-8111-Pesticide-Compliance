@@ -1,0 +1,379 @@
+                      This record was generated on October 29, 2026, 08:30 AM EDT. Information displayed may contain errors or omissions.
+                                      Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS25-0268
+    Agency          Office of Indiana State Chemist
+
+  Department        Pesticide
+
+   Originated       08/11/2025
+
+  Assigned To       Adam Brockman
+
+     Status         Closed
+
+
+Involved Parties
+              Complainant              Jay Dee Coles
+                                       Hanover, IN 47243
+
+                Applicator             Gregory T Brawner
+                                       Hanover, IN 47243
+
+                Business               BT Seed Solutions LLC
+                                       Hanover, IN 47243
+
+              Respondent               Indiana Dept Of Transportation
+                                       Seymour, IN 47274
+
+
+
+Overviews
+  07/01/2026 Investigation Summary
+             As of July 1, 2026, Based on the evidence collected in this investigation, OISC is unable to determine the cause of injury to Mr.
+             Coles watermelons. With little to no active ingredients detected on the property and the PPDL report indicating that there
+             appeared to be no symptoms of herbicide exposure, it is unclear what caused the suspected injury.
+                 Submitted By:                     Garret A. Creason
+                 Role:                             Investigator
+
+  08/24/2026 Disposition Summary
+             No violation of the Indiana Pesticide Use and Application Law was documented at this time.
+                 Submitted By:                     Aaron P. Kreider
+                 Role:                             Compliance Officer
+
+
+Chronology of Events
+  08/11/2025 Intake Referral Filed
+                 On August 11, 2025 Jay Coles contacted OISC to state that he believes approximately 20 acres of his watermelon field has
+                 been injured by a herbicide application.
+                 Original Event:                   Intake Referral (Pesticide) #3878
+                 Complainant:                      Jay Coles
+                 Respondent:                       Unknown
+                 Submitted By:                     Garret A. Creason
+                 Assigned To:                      Adam Brockman
+
+  08/11/2025 Case Created
+             Original Event:                       Case PS25-0268
+             Submitted By:                         Garret A. Creason
+             Assigned To:                          Adam Brockman
+
+  08/14/2025 New Respondent Identified
+             Original Event:         Investigation Change #795
+             Respondent:             Gregory T Brawner
+             Submitted By:           Adam Brockman
+
+  08/14/2025 New Respondent Identified
+           Original Event:                Investigation Change #796
+           Respondent:                    BT Seed Solutions LLC
+           Submitted By:                  Adam Brockman
+
+08/14/2025 Investigator Received Fax/Email from Applicator
+           Records
+               In August 2025, INDOT provided a work order indicating that they made an application of Milestone, EPA Reg# 62719-519,
+               and Escort XP, EPA Reg# 432-1549. The application took place along State Road 56 on May 7, 2025.
+                     Attachments
+                         File 199521; INDOT Work Order.pdf
+                            https://ocm.oisc.purdue.edu/p/f/i/6Qf/1q07/1wPx/PU5/mODkZwTQBjN7f_sTFfbtFDDx1IrAY2X2LkPIgYWNFDs-
+
+           Original Event:                Investigation Activity (Pesticide) #10110
+           Subject:                       Indiana Dept Of Transportation
+           Submitted By:                  Garret A. Creason
+
+08/14/2025 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #1048
+           Submitted By:             Adam Brockman
+           Target Analyte:           CLETHODIM 2EC
+           Target Analyte:           FORSYTE 1.88 SL
+           Target Analyte:           Milestone
+           Target Analyte:           Escort
+           PPLS Labels:              000432-01549-20210224.pdf
+                                       https://www3.epa.gov/pesticides/chem_search/ppls/000432-01549-20210224.pdf
+
+                                          062719-00519-20210204.pdf
+                                            https://www3.epa.gov/pesticides/chem_search/ppls/062719-00519-20210204.pdf
+
+                                          091234-00154-20210714.pdf
+                                            https://www3.epa.gov/pesticides/chem_search/ppls/091234-00154-20210714.pdf
+
+                                          091234-00165-20240429.pdf
+                                            https://www3.epa.gov/pesticides/chem_search/ppls/091234-00165-20240429.pdf
+
+           Attachments:                   File 182376; PII filled.pdf
+                                             https://ocm.oisc.purdue.edu/p/f/i/6Qf/1q07/1q2T/Lry/BgwUcibyAT7JwP7fEw0P4Dl_V.sr1aUriJ
+                                                 RMH74g.0M-
+
+                                          File 192157; _Work Order Summary (8).pdf
+                                             https://ocm.oisc.purdue.edu/p/f/i/6Qf/1q07/1q2T/NZj/W.UO9gVpet_EiDP1eS_.18vkaDQRsiPG
+                                                 O90_zqgLyf4-
+
+
+08/15/2025 Residue Samples Collected
+           Original Event:         Residue Collection #338443 (25-4-0106 3)
+           Client:                 Jay Coles
+           Submitted By:           Adam Brockman
+           Sample:                 25-4-0106 3 | Soil; Comp; 2-4"; Target
+           Sample:                 25-4-0107 1 | Veg; Comp; Target, OFF-T
+           Sample:                 25-4-0108 5 | Soil; Comp; 2-4"; OFF-T, Grad1, 25yd S
+           Sample:                 25-4-0109 2 | Veg; Comp; OFF-T, Grad1, 25yd S
+           Sample:                 25-4-0110 2 | Veg; Comp; OFF-T, Grad2, 75yd S
+           Sample:                 25-4-0111 8 | Veg; Comp; OFF-T, Grad3, 150yd S
+           Sample:                 25-4-0112 5 | Veg; Ctrl; OFF-T
+
+08/15/2025 Investigator Met with Complainant
+           Photographs
+               Photos taken from complainant's property.
+                     Attachments
+
+
+
+
+                             File 181690          File 181691         File 181692       File 181693        File 181694      File 181695
+
+
+
+
+                             File 181696          File 181697         File 181698       File 181699        File 181700      File 181701
+
+
+
+
+                             File 181702          File 181703         File 181704       File 181705
+
+           Original Event:                  Investigation Activity (Pesticide) #9198
+           Subject:                         Jay Dee Coles
+           Submitted By:                    Adam Brockman
+
+08/15/2025 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #3351
+           Client:                   Jay Dee Coles
+           Firm Representative:      Jay Coles
+           Submitted By:             Adam Brockman
+           Attachments:              File 181706; 268 coles.pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6Qf/1q07/1qIP/LgK/HXC0d_KvUlezahyOzi740yVlaMG5FStA
+                                            FMro0loZ1FM-
+
+
+08/18/2025 External Lab Sample Collected
+           Original Event:          External Lab Sample Collection #338460 (X25-31CCEB)
+           Client:                  Jay Dee Coles
+           Submitted By:            Adam Brockman
+           Lab:                     Purdue Plant and Pest Diagnostic Laboratory
+           Sample:                  X25-31CCEB | Various species of plant selected.
+           Attachments:             File 181684; PPDL.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1q07/1q32/Lgo/e6G1zIZtCC3LoY9coj8Dvu1.3NQp06fK
+                                           sCScufxKaxU-
+
+
+08/22/2025 Received External Lab Report
+              PPDL report stated:
+
+               "The sample shows very light to no leaf deformation. The majority of leaves were wilted and slightly wavy,
+               which is typical of watermelon leaves as well as some weeds. The photos do not appear to show significant
+               leaf deformation. I did not see any other possible symptoms of herbicide exposure and am unsure if drift
+               occurred to the complainant's field."
+           Original Event:                  External Lab Report #341043 (X25-31CCEB)
+           Submitted By:                    Adam Brockman
+           Sample:                          X25-31CCEB
+           Attachments:                     File 181685; FinalReport_Adam Brockman.pdf
+                                               https://ocm.oisc.purdue.edu/p/f/i/6Qf/1q07/1qIH/Lgp/rqwTif_dpGerbrTKhBBXExbb94Qhh6P7
+                                                   mEm4cx7xOhU-
+
+
+09/16/2025 Investigator Sent Fax/Email to Applicator
+           Communication
+               PII and NOI were sent to applicator.
+           Original Event:                        Investigation Activity (Pesticide) #9521
+           Subject:                               Gregory T Brawner
+           Submitted By:                          Adam Brockman
+
+09/16/2025 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #3569
+           Client:                   Gregory T Brawner
+           Firm Representative:      Gregory Brawner
+           Submitted By:             Adam Brockman
+           Attachments:              File 187799; noi sent.pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6Qf/1q07/1sZP/MR1/sUcuiFipD7iSAukKAzBMVbn3IkH9bK7
+                                            zlbBsfHrmdsQ-
+
+
+09/19/2025 Investigator Received Fax/Email from Applicator
+           Investigation Inquiry
+               On September 19, 2025, Mr. Brawner submitted a completed PII for the applications made to the field North of the
+               complainant property. The PII indicated that applications were made on June 20, 2025 and July 24, 2025. The PII indicated
+               that winds were blowing away from the complainant property during both applicaiton dates.
+                     Attachments
+                         File 199516; Brawner PII.pdf
+                            https://ocm.oisc.purdue.edu/p/f/i/6Qf/1q07/1wPt/PU0/OjelWr3MkMUqg_5C.LNJiznfrlkY_1FZ1HzAVnPCIOE-
+
+                Inquiry Overview
+                     Certified Applicator Gregory T. Brawner
+                     Application Type     Farmer
+                     Target Field         Geyman Field
+
+                Tank Mix #1
+                     Product            EPA          Rate
+                     Ceridian 2 EC 91234-154 8oz
+                     Forsyte            91234-165 18oz
+
+                Tank Mix #2
+                     Product            EPA          Rate
+                     Ceridian 2 EC 91234-154 8oz
+
+                Application #1
+                     Mix Date             Start      End
+                     TM1 06/20/2025 4:26pm 4:55pm
+
+                Application #2
+                     Mix Date             Start      End
+                     TM2 07/24/2025 5:10pm 5:39pm
+
+                Air Conditions During Application #1
+                     Time Direction Speed
+                     Start SSW           5.8mph
+                     End SSW             5.8mph
+
+                Air Conditions During Application #2
+                     Time Direction Speed
+                     Start SW            7.6mph
+                     End SW              7.6mph
+           Original Event:                        Investigation Activity (Pesticide) #10109
+           Subject:                               Gregory T Brawner
+           Submitted By:                          Garret A. Creason
+           PPLS Labels:                           091234-00154-20210714.pdf
+                                                     https://www3.epa.gov/pesticides/chem_search/ppls/091234-00154-20210714.pdf
+
+                                                  091234-00165-20240429.pdf
+                                                    https://www3.epa.gov/pesticides/chem_search/ppls/091234-00165-20240429.pdf
+
+
+02/18/2026 Received Residue Lab Report Superseded (v1 of 2)
+           Original Event:         Residue Lab Report #350782 (338443-R3630)
+           Submitted By:           SYSTEM
+           Lab Report:             Lab Report 338443-R3630.pdf
+05/13/2026 Received Residue Lab Report Current (v2 of 2)
+            Investigatory Summary
+                On May 13, 2026, the OISC Residue Lab issued a report indicating that the samples collected were analyzed for
+                Aminopyralid(Milestone EPA Reg#62719-519), Fomesafen(Forsyte 1.88 SL EPA Reg# 91234-165), and Metsulfuron-
+                methyl(Escort XP EPA Reg# 432-1549). There was no Aminopyralid detected in any of the residue samples. Fomesafen was
+                detected in low quantities in samples 25-4-0106(Target Field Soil), 25-4-0111(Off-Target Soil), and 25-4-0112(Control
+                Sample). Metsulfuron-methyl was only detected in the target vegetation sample 25-4-0107.
+
+                The sample results do not indicate a gradient drift pattern.
+            First Page of Lab Report
+
+
+
+
+            Original Event:                  Residue Lab Report #359175 (338443-R3719)
+            Submitted By:                    SYSTEM
+            Lab Report:                      Lab Report 338443-R3719.pdf
+
+07/01/2026 New Respondent Identified
+           Original Event:         Investigation Change #879
+           Respondent:             Indiana Dept Of Transportation
+           Submitted By:           Garret A. Creason
+
+07/01/2026 Investigation Activity
+            Screenshots
+                Diagram of the complainant property.
+                      Attachments
+
+
+
+
+                               File 199531
+
+            Original Event:                  Investigation Activity (Pesticide) #10113
+            Submitted By:                    Garret A. Creason
+
+08/24/2026 Case Closed; No Violation
+              No violation of the Indiana Pesticide Use and Application Law was documented at this time.
+              Original Event:                  Compliance Activity #2910
+              Submitted By:                    Aaron P. Kreider
+
+  08/25/2026 Notice of Case Closure Mailed to Complainant
+                A case-closed notification was also sent via email to Mr. Coles.
+              Original Event:                  Outgoing Mail #5612
+              To:                              Jay Dee Coles
+              Submitted By:                    Jacob A. Hatfield
+              Enclosed:                        Notice of Case Closure
+              Attachments:                     File 203795; PS25-0268 - Jay Dee Coles - Case Closed Letter 8-25-2026.docx
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qd/1q07/1y8m/R11/SHeOT0bI8zyHN6EWwznTs6cBmhAc
+                                                      1LByb.ZvMfG8ckY-
+
+
+  08/25/2026 Notice of Case Closure Mailed to Applicator
+                A case-closed notification was also sent via email to Mr. Brawner.
+              Original Event:                  Outgoing Mail #5613
+              To:                              Gregory T Brawner
+              Submitted By:                    Jacob A. Hatfield
+              Enclosed:                        Notice of Case Closure
+              Attachments:                     File 203796; PS25-0268 - Gregory T. Brawner - Case Closed Letter 8-25-2026.docx
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qd/1q07/1y8n/R12/dO2AkfFsDZ68SROpxFPBPk057Dw5e
+                                                      NQRZLp4czD.gqg-
+
+
+  08/25/2026 Notice of Case Closure Mailed to Subject
+                A case-closed notification was sent to INDOT via email only. Matt Kraushar was included on the email.
+              Original Event:                  Outgoing Mail #5614
+              To:                              Indiana Dept Of Transportation
+              Submitted By:                    Jacob A. Hatfield
+              Enclosed:                        Notice of Case Closure
+              Attachments:                     File 203797; PS25-0268 - Notice of Case Closure Email to INDOT - 8-25-2026.pdf
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qd/1q07/1y8o/R13/pwEr38VOXW45VKoOxG7Zg5RtQ6c5l
+                                                      XGFjsu1TR5rwzE-
+
+
+
+Chain of Custody
+  08/14/2025 Sample 25-4-0106 3
+             Original Event:                   Chain of Custody #19234 (25-4-0106 3)
+             08/15/2025 09:00:                 Sample Collected by Adam Brockman (Intact)
+             08/15/2025 13:19:                 Sample Delivered to kylo (Intact)
+             08/15/2025 13:25:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  08/14/2025 Sample 25-4-0107 1
+             Original Event:                   Chain of Custody #19235 (25-4-0107 1)
+             08/15/2025 09:00:                 Sample Collected by Adam Brockman (Intact)
+             08/15/2025 13:19:                 Sample Delivered to kylo (Intact)
+             08/15/2025 13:25:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  08/14/2025 Sample 25-4-0108 5
+             Original Event:                   Chain of Custody #19236 (25-4-0108 5)
+             08/15/2025 09:00:                 Sample Collected by Adam Brockman (Intact)
+             08/15/2025 13:19:                 Sample Delivered to kylo (Intact)
+             08/15/2025 13:25:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  08/14/2025 Sample 25-4-0109 2
+             Original Event:                   Chain of Custody #19237 (25-4-0109 2)
+             08/15/2025 09:00:                 Sample Collected by Adam Brockman (Intact)
+             08/15/2025 13:19:                 Sample Delivered to kylo (Intact)
+             08/15/2025 13:25:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  08/14/2025 Sample 25-4-0110 2
+             Original Event:                   Chain of Custody #19238 (25-4-0110 2)
+             08/15/2025 09:00:                 Sample Collected by Adam Brockman (Intact)
+             08/15/2025 13:19:                 Sample Delivered to kylo (Intact)
+             08/15/2025 13:25:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  08/14/2025 Sample 25-4-0111 8
+             Original Event:                   Chain of Custody #19239 (25-4-0111 8)
+             08/15/2025 09:00:                 Sample Collected by Adam Brockman (Intact)
+             08/15/2025 13:19:                 Sample Delivered to kylo (Intact)
+             08/15/2025 13:25:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  08/14/2025 Sample 25-4-0112 5
+             Original Event:                   Chain of Custody #19240 (25-4-0112 5)
+             08/15/2025 09:00:                 Sample Collected by Adam Brockman (Intact)
+             08/15/2025 13:19:                 Sample Delivered to kylo (Intact)
+             08/15/2025 13:25:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 10/29/2026)
+No holds found
+
+
+                  This record was generated on October 29, 2026, 08:30 AM EDT. Information displayed may contain errors or omissions.
+                                  Official records may only be obtained directly from the Office of Indiana State Chemist.
+

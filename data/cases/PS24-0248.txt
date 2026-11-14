@@ -1,0 +1,460 @@
+                     This record was generated on October 29, 2026, 01:09 PM EDT. Information displayed may contain errors or omissions.
+                                     Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS24-0248
+    Agency         Office of Indiana State Chemist
+
+  Department       Pesticide
+
+   Originated      07/12/2024
+
+  Assigned To      Aaron P. Kreider
+
+     Status        Closed
+
+
+Involved Parties
+              Complainant             Jamie Penfound
+                                      Lake Village, IN 46349
+
+              Respondent              Kenneth G Brinkmann
+                                      Momence, IL 60954
+
+              Respondent              Mark K Brinkmann
+                                      Momence, IL 60954
+
+
+
+Overviews
+  08/14/2025 Investigation Summary
+             The report from the OISC residue lab shows ingredients from Mr. Brinkmann's application were detected in the sample collected
+             from the Penfound sassafras trees. The report from PPDL shows Mr. Brinkmann's application could have contributed to the injury
+             observed on the Penfound sassafras trees. Based on the evidence, Mr. Brinkmann's application caused the injury to Mr.
+             Penfound's sassafras trees. Based on the evidence, Mr. Brinkmann's application violated the labels for the products used.
+                Submitted By:                     Aaron P. Kreider
+                Role:                             Investigator
+                Drift:                            Confirmed
+
+  08/15/2025 Disposition Summary
+             Kenneth Brinkman was warned for violation of section 65(2) of the Indiana Pesticide Use and Application for failure to follow label
+             directions regarding drift to sensitive vegetation. Consideration was given to the fact Mr. Brinkman cooperated during the
+             investigation; no restricted use pesticides were involved and this was Mr. Brinkman's first violation of similar nature.
+                Submitted By:                     George Saxton
+                Role:                             Compliance Officer
+
+
+Chronology of Events
+  07/11/2024 Intake Referral Filed
+                 Complainant stated his wife observed applicators spraying over the fence onto the trees on the northwest corner of the
+                 Penfound property.
+                Original Event:                   Intake Referral (Pesticide) #3529
+                Complainant:                      Jamie Penfound
+                Respondent:                       Unknown
+                Submitted By:                     Joseph D. Becovitz
+                Assigned To:                      Aaron P. Kreider
+
+  07/12/2024 Case Created
+             Original Event:                      Case PS24-0248
+             Submitted By:                        Joseph D. Becovitz
+             Assigned To:                         Aaron P. Kreider
+
+  07/15/2024 Investigator Called Complainant
+                Communication
+                    On July 15, 2024, I contacted Jamie Penfound regarding his complaint. He stated on June 26, 2024 at 10:10 AM, his wife
+                    witnessed two people spraying the fencerow that separates their property and the field to the west. Mr. Penfound stated the
+                    applicators were spraying up into their trees and affected 13 of them.
+          Original Event:                  Investigation Activity (Pesticide) #7836
+          Subject:                         Jamie Penfound
+          Submitted By:                    Aaron P. Kreider
+
+07/17/2024 Investigator Met with Complainant
+          Interaction
+              On July 17, 2024, I met with Mr. and Mrs. Penfound at their residence. I had them show me the vegetation they believed was
+              injured by pesticides. They identified a cluster of sassafras trees on the northwest side of the property. Many trees in the
+              cluster had brown leaves and some trees appeared to be missing most of their leaves.
+          Photographs
+              During my on-site investigation, I collected the following photographs. Figure 1 shows the fencerow that separates the
+              Penfound property (right) and the target field (left). Figures 2-4 show the injury that led to Mr. Penfound's complaint.
+                     Figure 1 (File 177108)
+
+
+
+
+                     Figure 2 (File 177111)
+Figure 3 (File 177117)
+
+
+
+
+Figure 4 (File 177119)
+                        Attachments
+                            File 177105; DSC_0001.JPG
+                            File 177106; DSC_0002.JPG
+                            File 177107; DSC_0003.JPG
+                            File 177109; DSC_0005.JPG
+                            File 177110; DSC_0006.JPG
+                            File 177112; DSC_0008.JPG
+                            File 177113; DSC_0009.JPG
+                            File 177114; DSC_0010.JPG
+                            File 177115; DSC_0011.JPG
+                            File 177116; DSC_0012.JPG
+                            File 177118; DSC_0014.JPG
+                            File 177120; DSC_0016.JPG
+                            File 177121; DSC_0017.JPG
+                            File 177122; DSC_0018.JPG
+                            File 177123; DSC_0019.JPG
+                            File 177124; DSC_0020.JPG
+                            File 177125; DSC_0021.JPG
+                            File 177126; DSC_0022.JPG
+             Original Event:                 Investigation Activity (Pesticide) #8862
+             Subject:                        Jamie Penfound
+             Submitted By:                   Aaron P. Kreider
+
+07/17/2024 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #3204
+           Client:                   Jamie Penfound
+           Firm Representative:      Jamie Penfound
+           Submitted By:             Aaron P. Kreider
+           Attachments:              File 177128; NOI (J. Penfound).pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6Qf/1hhO/1ppe/K4U/GiTU1Nqpl8iBeUewL_UD0xWa0W9_ik
+                                            p_DSpB9kxwLdI-
+
+
+07/17/2024 Residue Samples Collected
+           Original Event:         Residue Collection #305104 (24-4-0304 9)
+           Client:                 Jamie Penfound
+           Submitted By:           Aaron P. Kreider
+           Sample:                 24-4-0304 9 | Veg; Grab; Sassafras; OFF-T
+           Sample:                 24-4-0305 4 | Veg; Grab; Weeds; Target, W
+           Sample:                 24-4-0306 5 | Veg; Grab; Weeds; Target, N
+           Sample:                 24-4-0307 7 | Veg; Ctrl; Oak; OFF-T, Back Yard
+
+07/17/2024 External Lab Sample Collected
+              During my on-site investigation, I collected a sample of injured vegetation to submit to the Plant and Pest Diagnostic Lab
+              (PPDL) at Purdue.
+             Original Event:                 External Lab Sample Collection #335993 (X25-B8522D)
+             Client:                         Jamie Penfound
+             Submitted By:                   Aaron P. Kreider
+             Lab:                            Purdue Plant and Pest Diagnostic Laboratory
+             Sample:                         X25-B8522D | This sample contained branches from sassafras trees.
+             Attachments:                    File 177129; PS24-0148 PPDL Submission Form.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1hhO/1ppf/K4V/zawZli9VqGXv83S_SV_P131Ji4q9_RhD
+                                                    92mCsQ9hHC0-
+
+
+07/17/2024 Sample Collection Diagram
+             Activity
+                 This diagram shows the locations where samples were collected.
+                      Sample Collection Diagram (File 180242)
+
+
+
+
+           Original Event:                 Investigation Activity (Pesticide) #9085
+           Submitted By:                   Aaron P. Kreider
+
+07/18/2024 Investigator Called Target
+           Communication
+               On July 18, 2025, I contacted Mark Brinkmann regarding Mr. Penfound's complaint. Mr. Brinkmann confirmed he farms the
+               field west of Mr. Penfound's property. He stated his father and one of his employees sprayed the fencerow. Mr. Brinkmann
+               stated the tank mix consisted of Crossbow and 2,4-D.
+           Original Event:                 Investigation Activity (Pesticide) #8984
+           Subject:                        Mark K Brinkmann
+           Submitted By:                   Aaron P. Kreider
+
+07/18/2024 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #3250
+           Client:                   Mark K Brinkmann
+           Firm Representative:      Mark Brinkmann
+           Submitted By:             Aaron P. Kreider
+           Attachments:              File 178532; OISC Notice of Inspection (M. Brinkmann).pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6Qf/1hhO/1pHQ/Kry/ueLOuEs8Qcl6dWNxkba38BGdjL4enq
+                                            aJCWotSmmYeFk-
+
+
+07/18/2024 Lab Advised of Target Analytes
+          Original Event:                     Residue Collections Follow Up #900
+          Submitted By:                       Aaron P. Kreider
+          Target Analyte:                     Crossbow
+          Target Analyte:                     2,4-D LV6
+          Target Analyte:                     Enlist
+          Target Analyte:                     Liberty
+          Target Analyte:                     Glyphosate
+          PPLS Labels:                        062719-00260-20091106.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/062719-00260-20091106.pdf
+
+                                              081927-00039-20210625.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/081927-00039-20210625.pdf
+
+
+07/19/2024 Investigator Received Fax/Email from Target
+          Investigation Inquiry
+              On July 19, 2024, I received a Pesticide Investigation Inquiry (PII) from Mr. Brinkmann. The weather data provided shows
+              winds were blowing towards Mr. Penfound's property. Mr. Brinkmann listed wind speed as "5-10 mph" for both start and stop
+              times. Mr. Brinkmann included a statement in which he documented his efforts to contact Mr. Penfound in order to speak with
+              him and alleviate the situation.
+
+              On August 14, 2025, I contacted Mr. Brinkmann regarding questions about his PII. Mr. Brinkmann did not list his father or his
+              employee as applicators on the PII. Mr. Brinkmann confirmed his father made the application while his employee was driving.
+              The PII form below was updated based on this information.
+                    Attachments
+                        File 178531; PS24-0248 PII (Brinkmann).pdf
+                           https://ocm.oisc.purdue.edu/p/f/i/6Qf/1hhO/1pHL/Krx/VJisi4M.BWvNfwZvEZ.uwwPbTwUJu7l3mYcADEQ2ULE-
+
+               Inquiry Overview
+                    Certified Applicator Ken Brinkmann (PA277791)
+                    Application Type   Farmer
+                    Target Field       Fencerow
+
+               Tank Mix
+                    Product                EPA               Rate
+                    Crossbow               62719-260-55467 1/2% Solution
+                    2,4-D LV6              81927-39          1/2% Solution
+                    Array (Adjuvant)                         9 lb/100 gal
+                    Locktite (Adjuvant)                      1 qt/100 gal
+
+               Application Date
+                    Date           Start    End
+                    06/26/2024 9:30 AM 11:15 AM
+
+               Air Conditions
+                    Time Temp Direction Speed
+                    Start 75°F NNW            5mph
+                    End 75°F NNW              5mph
+          Original Event:                     Investigation Activity (Pesticide) #8983
+          Subject:                            Mark K Brinkmann
+          Submitted By:                       Aaron P. Kreider
+          PPLS Labels:                        062719-00260-20091106.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/062719-00260-20091106.pdf
+
+                                              081927-00039-20210625.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/081927-00039-20210625.pdf
+
+
+07/22/2024 Investigator Called Farmer
+          Communication
+              On July 22, 2024, I contacted Doug Dejong regarding Mr. Penfound's complaint. Mr. Dejong confirmed he farms the field
+              north of Mr. Penfound's property. He stated his field had been sprayed with Enlist, Roundup, and potentially Liberty.
+          Original Event:                     Investigation Activity (Pesticide) #9086
+          Submitted By:                       Aaron P. Kreider
+07/26/2024 Received External Lab Report
+              On July 26, 2024, I received a report from PPDL. The report stated, "The symptoms in the photos show whole stem dieback in
+              various areas of the tree's canopy. It appears that there have been dead limbs in the canopy from previous years. Foliage
+              shows Japanese beetle feeding damage which could be causing superficial browning of living leaves on the exterior of the tree
+              and the shrub in the images. Stems from the physical sample showed black/gray discoloration below the bark that extended
+              up the branches which could be associated with a vascular disease or a canker. We plated symptomatic tissue and isolated
+              Botryosphaeria (canker-causing fungus), Coniothyrium, and a Phoma-like fungus. There did not appear to be any symptoms of
+              deformation or necrosis in the images of the milkweed near the affected tree. There were few symptoms of a growth regulator
+              on the surrounding plants, but triclopyr can cause rapid necrosis and death of woody plant tissue. It is possible that the
+              Crossbow application could be causing death of foliage on the side closest to the fence. I do believe that Botryosphaeria is
+              contributing to branch death and plant decline."
+             Original Event:                 External Lab Report #335994 (X25-B8522D)
+             Submitted By:                   Aaron P. Kreider
+             Sample:                         X25-B8522D
+             Attachments:                    File 177130; PS24-0248 PPDL Report.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1hhO/1ppg/K4W/ykVNuTMk..fBiy1fGf_9Hd_8i1rGaoadr
+                                                    PbyVHYABJ0-
+
+
+01/06/2025 Received Residue Lab Report Current
+           First Page of Lab Report
+
+
+
+
+             Original Event:                 Residue Lab Report #317388 (305104-R2973)
+             Submitted By:                   SYSTEM
+             Lab Report:                     Lab Report 305104-R2973.pdf
+
+08/14/2025 Wind Data Researched
+              This weather data shows conditions during the application to the fencerow. It confirms what was reported on the PII. This
+              data shows winds would have been blowing towards Mr. Penfound's property during the application.
+             Greater Kankakee Airport
+                 Kankakee, Illinois (17.92 miles W of site)
+                 Time      Temp (°F) Direction Speed (mph) Gust (mph)
+                  9:15 AM 75          WNW       9               0
+                  9:35 AM 76          NW        11              21
+                  9:55 AM 76          NNW       11              17
+                  10:15 AM 75         NNW       11              0
+                  10:35 AM 74         NNW       8               0
+                  10:55 AM 74         NNE       6               0
+                  11:15 AM 75         NW        6               0
+
+             Attachments
+                  File 180253; NOAA Data 6.26.24 (KIKK).pdf
+                     https://ocm.oisc.purdue.edu/p/f/i/6Qf/1hhO/1q33/KTj/PLd8JzDROmiiQ1ysLw_5LbDoVend3k2YU6iqWhKj1fI-
+
+             Original Event:                 Wind Data #287
+             Submitted By:                   Aaron P. Kreider
+             Date of Weather:                06/26/2024
+
+08/14/2025 New Respondent Identified
+             Respondent Identified
+                 On August 14, 2025, after a conversation with Mr. Brinkmann, I identified Ken Brinkmann as the person responsible for the
+                 application to the fencerow.
+           Original Event:                   Investigation Change #724
+           Respondent:                       Kenneth G Brinkmann
+           Submitted By:                     Aaron P. Kreider
+
+08/14/2025 Investigator Reviewed Label
+           Label Use
+               The Crossbow label states, "Do not apply Crossbow directly to, or otherwise permit it to come into direct contact with cotton,
+               grapes, tobacco, vegetable crops, citrus, flowers, fruit or ornamental trees, or other desirable broadleaf plants and do not
+               permit spray mists containing it to drift onto them." The label states, "Only apply this product if the wind direction favors on-
+               target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known
+               habitat for nontarget species, nontarget crops) within 250 feet downwind."
+
+               The 2,4-D LV6 label states, "Only apply this product if the wind direction favors on-target deposition and there are not
+               sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for nontarget species, nontarget
+               crops) within 250 feet downwind."
+                     Attachments
+                         File 180266; 2,4-D LV 6 Label.pdf
+                            https://ocm.oisc.purdue.edu/p/f/i/6Qf/1hhO/1q3G/KTw/TjrZh8gMexXekKoVu.Bgb8RsrTc2hQXnFcM.tfg9tRQ-
+
+                             File 180260; Crossbow Label.pdf
+                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1hhO/1q3G/KTq/v3rH8JjHt7xqlxjyM780enm2Y4.rYA_HsDyakeDkzjc-
+
+           Original Event:                   Investigation Activity (Pesticide) #9089
+           Submitted By:                     Aaron P. Kreider
+           PPLS Labels:                      062719-00260-20250204.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/062719-00260-20250204.pdf
+
+                                             081927-00039-20210625.pdf
+                                               https://www3.epa.gov/pesticides/chem_search/ppls/081927-00039-20210625.pdf
+
+
+08/15/2025 Proposed Judgement; Warning
+           Warning
+               Kenneth Brinkman was warned for violation of section 65(2) of the Indiana Pesticide Use and Application for failure to follow
+               label directions regarding drift to sensitive vegetation. Consideration was given to the fact Mr. Brinkman cooperated during
+               the investigation; no restricted use pesticides were involved and this was Mr. Brinkman's first violation of similar nature.
+           Original Event:                   Judgement #2003
+           Primary:                          Kenneth G Brinkmann
+           Submitted By:                     George Saxton
+           Legal Citation:                   IC 15-16-5-65(2)
+
+11/20/2025 Notice of Proposed Enforcement Mailed to Target
+           Original Event:          Outgoing Mail #4792
+           To:                      Kenneth G Brinkmann
+           Submitted By:            Joni D. Herman
+           USPS:                    7022 3330 0001 1980 4377
+           Enclosed:                Notice of Proposed Enforcement
+           Attachments:             File 185839; PS24-0248 Proposed WRN - Kenneth G. Brinkmann 11-20-25.docx
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1hhO/1skj/Mlp/UBRBH7ANi_RECouugcEP_azylVMsf2H
+                                           SoD2uvBwmqZc-
+
+
+11/29/2025 Received Mail Confirmation for Target
+           Original Event:          Compliance Receipt #3102
+           Subject:                 Kenneth G Brinkmann
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7022 3330 0001 1980 4377
+           Received:                11/29/2025
+           Attachments:             File 186224; CM 7022 3330 0001 1980 4377 - Kenneth G. Brinkmann - PS24-0248 - Received
+                                         11-29-2025.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1hhO/1srA/MrC/hXNLlpc1cnXQuheYkxw.JwUA4oz1slw
+                                           o2QIOUaEejK0-
+
+
+12/08/2025 Judgement; Warning
+           Warning
+               Kenneth Brinkman was warned for violation of section 65(2) of the Indiana Pesticide Use and Application for failure to follow
+               label directions regarding drift to sensitive vegetation. Consideration was given to the fact Mr. Brinkman cooperated during
+               the investigation; no restricted use pesticides were involved and this was Mr. Brinkman's first violation of similar nature.
+              Original Event:                 Judgement #2108
+              Primary:                        Kenneth G Brinkmann
+              Submitted By:                   James M. Trimble
+              Legal Citation:                 IC 15-16-5-65(2)
+
+  01/09/2026 Notice of Enforcement Mailed to Target
+             Original Event:         Outgoing Mail #4902
+             To:                     Kenneth G Brinkmann
+             Submitted By:           Joni D. Herman
+             USPS:                   7020 3160 0000 9946 8977
+             Enclosed:               Notice of Enforcement
+             Attachments:            File 187033; PS24-0248 Final WRN - Kenneth G. Brinkmann 1-9-2026.docx
+                                        https://ocm.oisc.purdue.edu/p/f/i/6Qf/1hhO/1sKH/MEF/y6OTlpHGSBmhXKgKNJYWwIUoAK7
+                                            PPtmOOGeMlzpStbc-
+
+
+  01/17/2026 Received Mail Confirmation for Target
+                The certified mail card has not been returned to OISC. According to USPS tracking, it was delivered on January 17, 2026;
+                therefore, it is assumed to have been received.
+              Original Event:                 Compliance Receipt #3188
+              Subject:                        Kenneth G Brinkmann
+              Submitted By:                   Jacob A. Hatfield
+              USPS:                           7020 3160 0000 9946 8977
+              Received:                       01/17/2026
+              Attachments:                    File 189599; PS24-0248 - CM 7020 3160 0000 9946 8977 Kenneth Brinkmann Recd 1-17-26 per
+                                                   USPS.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1hhO/1tGp/Nk3/FM7Yuflw845ktMOHwTbiWnpXv6vH01
+                                                     hr7ic4DmGvGAA-
+
+
+  03/12/2026 Notice of Case Closure Mailed to Complainant
+                A case-closed notification was also sent via email to jpenfound@core.com.
+              Original Event:                 Outgoing Mail #4997
+              To:                             Jamie Penfound
+              Submitted By:                   Jacob A. Hatfield
+              Enclosed:                       Notice of Case Closure
+              Attachments:                    File 189757; PS24-0248 - Jamie Penfound - Case Closed Letter 3-12-2026.docx
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1hhO/1tJc/NmB/H1WvaYv8luqxEnDQQN7Gd.VhIMoQ8
+                                                     RcWkdLXCLxhpR4-
+
+
+  03/12/2026 Notice of Case Closure Mailed to Applicator
+             Original Event:          Outgoing Mail #4998
+             To:                      Kenneth G Brinkmann
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 189758; PS24-0248 - Kenneth G. Brinkmann - Case Closed Letter 3-12-2026.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6Qf/1hhO/1tJd/NmC/7pNUjweNQ15HiiTTOktNT4PwWiuHEr
+                                             S6v8yXfVNCeEc-
+
+
+  03/12/2026 Notice of Case Closure Mailed to Target
+                A case-closed notification was also sent via email to mbrinkmann@aol.com.
+              Original Event:                 Outgoing Mail #4999
+              To:                             Mark K Brinkmann
+              Submitted By:                   Jacob A. Hatfield
+              Enclosed:                       Notice of Case Closure
+              Attachments:                    File 189761; PS24-0248 - Mark K. Brinkmann - Case Closed Letter 3-12-2026.docx
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1hhO/1tJf/NmF/7aZdpNTQCewny1_ed9i8DTlhaJcjG32F
+                                                     zR_58O6JfBQ-
+
+
+
+Chain of Custody
+  07/17/2024 Sample 24-4-0304 9
+             Original Event:                  Chain of Custody #13574 (24-4-0304 9)
+             07/17/2024 11:00:                Sample Collected by Aaron P. Kreider (Intact)
+             07/17/2024 16:15:                Sample Delivered to Kylo (Intact)
+             07/18/2024 09:57:                Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/17/2024 Sample 24-4-0305 4
+             Original Event:                   Chain of Custody #13575 (24-4-0305 4)
+             07/17/2024 11:00:                 Sample Collected by Aaron P. Kreider (Intact)
+             07/17/2024 16:15:                 Sample Delivered to Kylo (Intact)
+             07/18/2024 09:57:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/17/2024 Sample 24-4-0306 5
+             Original Event:                   Chain of Custody #13576 (24-4-0306 5)
+             07/17/2024 11:00:                 Sample Collected by Aaron P. Kreider (Intact)
+             07/17/2024 16:15:                 Sample Delivered to Kylo (Intact)
+             07/18/2024 09:57:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/17/2024 Sample 24-4-0307 7
+             Original Event:                   Chain of Custody #13577 (24-4-0307 7)
+             07/17/2024 11:00:                 Sample Collected by Aaron P. Kreider (Intact)
+             07/17/2024 16:15:                 Sample Delivered to Kylo (Intact)
+             07/18/2024 09:57:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 10/29/2026)
+No holds found
+
+
+                  This record was generated on October 29, 2026, 01:09 PM EDT. Information displayed may contain errors or omissions.
+                                  Official records may only be obtained directly from the Office of Indiana State Chemist.
+

@@ -1,0 +1,425 @@
+                      This record was generated on October 29, 2026, 12:35 PM EDT. Information displayed may contain errors or omissions.
+                                      Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS25-0223
+    Agency          Office of Indiana State Chemist
+
+  Department        Pesticide
+
+   Originated       07/15/2025
+
+  Assigned To       Dylan L. Mack
+
+     Status         Closed
+
+
+Involved Parties
+              Complainant              Mark Hostetler
+                                       Milford, IN 46542
+
+                Business               Agri Flite SVCS Inc
+                                       Wakarusa, IN 46573
+
+                Applicator             Richard Allen Long
+                                       Wakarusa, IN 46573
+
+
+
+Overviews
+  10/14/2025 Investigation Summary
+             On July 15, 2025, Mark Hostetler contacted the Office of the Indiana State Chemist (OISC) to report a possible pesticide drift
+             incident. Mr. Hostetler stated that on July 14, 2025, he observed an aerial applicator making an application to a field directly north
+             of his hay field and noticed what appeared to be drift moving onto his property. On July 17, 2025, I conducted an on-site
+             investigation. Samples were collected from both the target field and the complainant's field for analysis by the OISC Residue
+             Laboratory. Review of weather data indicated that during the time of application, wind direction shifted toward the complainant's
+             property, creating conditions favorable for off-target drift. Laboratory results support this finding, showing a gradient pattern of the
+             active ingredients consistent with drift movement from the treated field. Based on these findings, this incident constitutes a label
+             violation due to application made when wind direction and atmospheric conditions favored off-target movement.
+                 Submitted By:                     Dylan L. Mack
+                 Role:                             Investigator
+                 Drift:                            Confirmed
+
+  11/07/2025 Disposition Summary
+             Richard Allen Long was warned for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow
+             label directions regarding application only when the wind is blowing away from a sensitive area. Consideration was given to the
+             fact no adverse effect was documented.
+                 Submitted By:                     George Saxton
+                 Role:                             Compliance Officer
+
+
+Chronology of Events
+  07/15/2025 Intake Referral Filed
+                 On July 15, 2025 Mark Hostetler contacted OISC to state that on July 14, 2025 he observed an aerial applicator making an
+                 application to the field directly adjacent to his hay field. Mr. Hostetler stated that he observed drift from the plane come onto
+                 his property.
+                 Original Event:                   Intake Referral (Pesticide) #3831
+                 Complainant:                      Mark Hostetler
+                 Respondent:                       Agri Flite SVCS Inc
+                 Submitted By:                     Garret A. Creason
+                 Assigned To:                      Dylan L. Mack
+
+  07/15/2025 Investigator Called Complainant
+                 Communication
+                     Spoke via telephone with complainant and set up a time to inspect the property on Wednesday 07/16/2025 at 0900 hours.
+                 Original Event:                   Investigation Activity (Pesticide) #8855
+                 Subject:                          Mark Hostetler
+                 Submitted By:                     Dylan L. Mack
+07/15/2025 Case Created
+           Original Event:                      Case PS25-0223
+           Submitted By:                        Garret A. Creason
+           Assigned To:                         Dylan L. Mack
+
+07/16/2025 Residue Samples Collected
+           Original Event:         Residue Collection #335996 (25-4-0967 3)
+           Client:                 Mark Hostetler
+           Submitted By:           Dylan L. Mack
+           Sample:                 25-4-0967 3 | Veg; Comp; Target
+           Sample:                 25-4-0969 4 | Veg; Ctrl; OFF-T, Grad1, 362yd S
+           Sample:                 25-4-0971 0 | Veg; Comp; OFF-T, Grad2, 162yd S
+           Sample:                 25-4-0973 4 | Veg; Comp; OFF-T, Grad3, 30yd S
+
+07/16/2025 Investigator Met with Complainant
+           Photographs
+               On 07/17/2025 at approximately 0900 hours, I, Investigator Mack, inspected a property located at 12795 N 500 W, Milford, IN
+               46542, in reference to a report of a possible aerial application drift.
+
+               Upon arrival, I spoke with the complainant, Mr. Mark Hostetler, who stated that on 07/14/2025 at approximately 1200 hours,
+               he was outside working on his property when he observed an aerial application being made to the corn field north of his
+               location. Mr. Hostetler advised that the aircraft appeared to be making north-south passes and that the pilot was turning off
+               the sprayer late, which he believed caused drift onto his property. He further stated that the plane continued south over his
+               property before turning around to make another northbound pass.
+
+               During my on-site observations, there were no visible signs of vegetation damage. Photographs were taken from the corn
+               field facing the complainant's residence, as well as from each sample collection point for visual reference. Residue samples
+               were collected for laboratory analysis, and a map diagram of the sample collection locations is attached.
+
+               Mr. Hostetler expressed concern regarding potential drift onto his organic hay fields.
+                     Attachments
+
+
+
+
+                               File 177257           File 177258          File 177254      File 177255        File 177256         File 177259
+
+           Original Event:                      Investigation Activity (Pesticide) #8870
+           Subject:                             Mark Hostetler
+           Submitted By:                        Dylan L. Mack
+
+07/16/2025 Investigator Received Fax/Email from Business
+           Investigation Inquiry
+               PII information provided by CEO, Kyle Tom.
+                     Attachments
+                         File 177262; 07162025.pdf
+                            https://ocm.oisc.purdue.edu/p/f/i/6Qf/1plw/1pqH/K74/I7s2u5lxCp_jXOu4DIToP9tFb.M.2R_4NrwEWuvMPD8-
+
+                Inquiry Overview
+                     Certified Applicator Richard Long
+                     Application Type     Commercial
+                     Target Field         Aerial Corn Fungicide Application
+
+                Tank Mix
+                     Product        EPA               Rate
+                     Province 2 100-1295-55467 1.92 fl oz
+                     Veltima        7969-409          7 fl oz
+
+                Application Date
+                     Date           Start End
+                     07/14/2025 1247 1406
+                Air Conditions
+                     Time Direction
+                     Start N
+                     End N
+           Original Event:                  Investigation Activity (Pesticide) #8871
+           Subject:                         Agri Flite SVCS Inc
+           Submitted By:                    Dylan L. Mack
+           PPLS Labels:                     000100-01295-20250703.pdf
+                                               https://www3.epa.gov/pesticides/chem_search/ppls/000100-01295-20250703.pdf
+
+                                            007969-00409-20201112.pdf
+                                              https://www3.epa.gov/pesticides/chem_search/ppls/007969-00409-20201112.pdf
+
+
+07/16/2025 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #3210
+           Client:                   Agri Flite SVCS Inc
+           Firm Representative:      Kyle Tom
+           Submitted By:             Dylan L. Mack
+           Attachments:              File 177266; Digital NOI 2.docx
+                                        https://ocm.oisc.purdue.edu/p/f/i/6Qf/1plw/1pqI/K78/B8I1mZKjMg.l2hzMvefbspv2V6gPUCCI
+                                             24RVpUEoh8g-
+
+
+07/16/2025 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #3211
+           Client:                   Mark Hostetler
+           Firm Representative:      Mark Hostetler
+           Submitted By:             Dylan L. Mack
+           Attachments:              File 177267; Complaintant NOI.pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6Qf/1plw/1pqJ/K79/CO7NWST7u5TMiBv9hdJzf6y60WV4Ur.
+                                            bSGt02sugrew-
+
+
+07/16/2025 New Respondent Identified
+           Respondent Identified
+               Kyle Tom, CEO of Agri Flight, identified the applicator as Richard Long through the PII form.
+           Original Event:                  Investigation Change #749
+           Respondent:                      Richard Allen Long
+           Submitted By:                    Dylan L. Mack
+
+07/16/2025 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #1024
+           Submitted By:             Dylan L. Mack
+           Target Analyte:           Province 2
+           Target Analyte:           Veltima
+           PPLS Labels:              000100-01295-20250703.pdf
+                                       https://www3.epa.gov/pesticides/chem_search/ppls/000100-01295-20250703.pdf
+
+                                            007969-00409-20201112.pdf
+                                              https://www3.epa.gov/pesticides/chem_search/ppls/007969-00409-20201112.pdf
+
+
+09/24/2025 Received Residue Lab Report Current
+           Investigatory Summary
+               After reviewing the laboratory results, it was observed that the samples collected from the off-target property tested positive
+               for the active ingredients used in the aerial application on the target field, showing a gradient pattern consistent with drift
+               movement.
+            First Page of Lab Report
+
+
+
+
+            Original Event:                   Residue Lab Report #342039 (335996-R3132)
+            Submitted By:                     SYSTEM
+            Lab Report:                       Lab Report 335996-R3132.pdf
+
+10/14/2025 Wind Data Researched
+              The location was triangulated from the 3 stations with Warsaw Municipal Airport being the closest. Warsaw has 3.45 mph
+              wind coming from the Northeast at 1:35 pm. This would have the wind blowing southwest towards the complainant's
+              property.
+            Warsaw Municipal Airport
+                 Warsaw, Indiana (15 miles SE of site)
+                 Time         Temp (°F) Direction Speed (mph)
+                 12:55 pm 70.50        N         0.00
+                 1:35 pm 73.40         E         3.45
+                 2:15 pm 75.20         ENE       3.45
+
+            Goshen Weather
+                 Goshen, Indiana (17 miles NE of site)
+                 Time      Temp (°F) Direction Speed (mph)
+                 12:53 pm 69           N         0.00
+                 1:53 pm 75            ESE       4.60
+                 2:53 pm 77            N         0.00
+
+            Plymouth Weather
+                 Plymouth, Indiana (29 miles SW of site)
+                 Time         Temp (°F) Direction Speed (mph)
+                 12:55 pm 69.80        N         0.00
+                 1:35 pm 73.40         NNE       3.45
+                 2:15 pm 77.0          ENE       5.75
+            Original Event:                   Wind Data #295
+            Submitted By:                     Dylan L. Mack
+            Date of Weather:                  07/14/2025
+
+10/14/2025 Online Investigation Activity
+            Province 2
+                 During the application, wind conditions shifted and began blowing toward the complainant's property, creating circumstances
+                 favorable for either a temperature inversion or off-target drift. Laboratory results support this conclusion, as residue samples
+                 collected from the off-target property exhibited a gradient pattern consistent with drift movement from the treated field.
+                 Review of the pesticide product labels for Province and Veltyma indicates that both products contain specific restrictions
+                 prohibiting applications during unfavorable wind. These label statements are intended to reduce the risk of off-target
+                 movement and potential drift. Conducting an aerial or ground application during unfavorable wind would therefore constitute
+                 a violation of label directions, as such conditions can cause suspended spray droplets to remain aloft and move off-target
+                 when air currents shift.
+
+                 Label Language:
+
+                 Spray drift requirements: Only apply this product if the wind direction favors on-target deposition.
+                       Attachments
+                           File 183550; Province II.pdf
+                              https://ocm.oisc.purdue.edu/p/f/i/6Qf/1plw/1rr0/LKu/Sd3Z7LWTlf8mM0q9EnicSNmNcG0xYBI1SwGKvnzAHgI-
+
+                              File 183551; Screenshot Province II.png
+                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1plw/1rr0/LKv/c1i_YaO3lybRnBibTlL_kcCWjsq39XF_bM08DrCzfOA-
+
+                              File 183556; Screenshot Veltyma.png
+                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1plw/1rr0/LKA/EBaNI3tsjb05u.vuls4CpKIPG8k4PZ0M1jaCwiaz48M-
+
+                              File 183555; Veltyma Label.pdf
+                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1plw/1rr0/LKz/SafsbG.OmQoIwVaCwIiAAc56UCInAeWA4M4G1TVAz.Q-
+
+            Veltyma
+                 Label Language:
+
+                 Spray drift management: DO NOT apply when conditions favor drift beyond the intended (target) application area. Drift-
+                 reduction measures
+                 include:
+                 1. DO NOT apply if wind speed is 15 mph or more. Use caution when applying if nontarget crops are downwind and wind is
+                 present. DO NOT apply if winds are gusty.
+                 2. Apply only when the potential for drift to adjacent sensitive areas (e.g. bodies of water or nontarget crops) is minimal and
+                 when wind is blowing away from sensitive areas.
+                 3. Use caution when conditions are favorable for drift (drought, high temperatures, low relative humidity).
+                 4. DO NOT apply during a temperature inversion. Consult local weather services before applying if conditions are favorable
+                 for inversion.
+            Original Event:                   Investigation Activity (Pesticide) #9305
+            Subject:                          Agri Flite SVCS Inc
+            Submitted By:                     Dylan L. Mack
+            PPLS Labels:                      000100-01295-20250703.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/000100-01295-20250703.pdf
+
+                                              007969-00409-20201112.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/007969-00409-20201112.pdf
+
+
+11/07/2025 Proposed Judgement; Warning
+            Warning
+                 Richard Allen Long was warned for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to
+                 follow label directions regarding application only when the wind is blowing away from a sensitive area. Consideration was
+                 given to the fact no adverse effect was documented.
+            Original Event:                   Judgement #2076
+            Primary:                          Richard Allen Long
+            Business:                         Agri Flite SVCS Inc
+            Submitted By:                     George Saxton
+            Legal Citation:                   IC 15-16-5-65(2)
+
+01/28/2026 Notice of Proposed Enforcement Mailed to Target
+              Sent via email only. A copy of the proposed enforcement was also emailed to Agri Flite Services (Kyle Tom, CEO & Janet).
+            Original Event:                   Outgoing Mail #4929
+            To:                               Richard Allen Long
+            Submitted By:                     Joni D. Herman
+            Enclosed:                         Notice of Proposed Enforcement
+            Attachments:                      File 187473; PS25-0223 Email Proposed Enf. to AgriFlite Svcs-Kyle-Janet 1-28-26.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1plw/1sTG/MLL/wFBCviMwuR6VmW4LpuQf8mNVoXd
+                                                     Zm2yDQATCvuzNnTg-
+                                              File 187472; PS25-0223 Email Proposed Enf. to Richard A Long 1-28-26.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1plw/1sTG/MLK/6J36hC68SL3Um_UDguBoNEANzrY94
+                                                     vHtIrWCqbIn5uc-
+
+                                              File 187471; PS25-0223 Proposed WRN - Richard A Long 1-28-2026.docx
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1plw/1sTG/MLJ/62NdICi7zZfoVApJ4GLEer2flWJIPlf7T.f
+                                                     POlVRpB0-
+
+
+02/17/2026 Judgement; Warning
+            Warning
+                 Richard Allen Long was warned for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to
+                 follow label directions regarding application only when the wind is blowing away from a sensitive area. Consideration was
+                 given to the fact no adverse effect was documented.
+            Original Event:                   Judgement #2169
+            Primary:                          Richard Allen Long
+            Business:                         Agri Flite SVCS Inc
+            Submitted By:                     James M. Trimble
+            Legal Citation:                   IC 15-16-5-65(2)
+
+02/18/2026 Notice of Enforcement Mailed to Target
+              Enforcement sent certified mail. A copy was also emailed to rlong1881@gmail.com and Agri Flite Services at the following
+              email addresses.
+              janet@agrifliteservices.com & kyle@agrifliteservices.com
+            Original Event:                   Outgoing Mail #4950
+            To:                               Richard Allen Long
+            Submitted By:                     Joni D. Herman
+            USPS:                             7022 3330 0001 1980 3448
+            Enclosed:                         Notice of Enforcement
+            Attachments:                      File 188637; PS25-0223 Email Copy Final Enf. to AgriFlite-Janet-Kyle 2-18-26.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1plw/1tk7/N4x/8Pnd21b.2e267.zi3wYGqbtKJf_FsWjs7d
+                                                     C01O5fhBo-
+
+                                              File 188636; PS25-0223 Email Final Enf. for Richard A. Long 2-18-26.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1plw/1tk7/N4w/awEPMFnp.gRr5iz9zg4V9GBv55o6CzVj
+                                                     KD47gk6ZmFk-
+
+                                              File 188635; PS25-0223 Final WRN - Richard A Long 2-18-2026.docx
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1plw/1tk7/N4v/Ld9sTN462PuaMSjYOkJ4aPlfhicC2Ck.
+                                                     WUR4azOz3jM-
+
+
+03/02/2026 Received Mail Confirmation for Target
+           Original Event:          Compliance Receipt #3211
+           Subject:                 Richard Allen Long
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7022 3330 0001 1980 3448
+           Received:                03/02/2026
+           Attachments:             File 189633; CM 7022 3330 0001 1980 3448 - Richard Long - PS25-0223 - Received 3-2-
+                                         2026.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1plw/1tH1/NkB/qwDUfjzWuqE3zuPUJ_VkqC0Hjpc2hv9
+                                           1e6L9pgzyZQw-
+
+
+03/23/2026 Notice of Case Closure Mailed to Complainant
+              A case-closed notification was also sent via email to markdhostetler@gmail.com.
+            Original Event:                   Outgoing Mail #5108
+            To:                               Mark Hostetler
+            Submitted By:                     Jacob A. Hatfield
+            Enclosed:                         Notice of Case Closure
+            Attachments:                      File 190433; PS25-0223 - Mark Hostletler - Case Closed Letter 3-23-2026.docx
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1plw/1tVL/Nxv/eKvRSnctQm4ro_gJTnWO7t.s0L5ru1zU
+                                                     PpTv9KA4hks-
+
+
+03/23/2026 Notice of Case Closure Mailed to Business
+              A case-closed notification was also sent via email to dave@agriflite.com.
+            Original Event:                   Outgoing Mail #5109
+            To:                               Agri Flite SVCS Inc
+            Submitted By:                     Jacob A. Hatfield
+            Enclosed:                         Notice of Case Closure
+            Attachments:
+                                                File 190434; PS25-0223 - Agri Flite Svcs., Inc. - Case Closed Letter 3-23-2026.docx
+                                                   https://ocm.oisc.purdue.edu/p/f/i/6Qf/1plw/1tVM/Nxw/QwJSKvOycf9s0742Xl5cXK3kfL.86a1k
+                                                       XV098t_Vdo0-
+
+
+  03/23/2026 Notice of Case Closure Mailed to Applicator
+                A case-closed notification was also sent via email to rlong1881@gmail.com.
+              Original Event:                   Outgoing Mail #5110
+              To:                               Richard Allen Long
+              Submitted By:                     Jacob A. Hatfield
+              Enclosed:                         Notice of Case Closure
+              Attachments:                      File 190435; PS25-0223 - Richard Allen Long - Case Closed Letter 3-23-2026.docx
+                                                   https://ocm.oisc.purdue.edu/p/f/i/6Qf/1plw/1tVN/Nxx/3wUbu_R_U3gZLbvmM7tQWFT_t.htJu7
+                                                       YZkIEYuQshcs-
+
+
+  03/26/2026 Compliance Activity
+               Email received from Mark Hostetler.
+              Original Event:                   Compliance Activity #2744
+              Primary:                          Mark Hostetler
+              Submitted By:                     Paul Jay Kelley
+              Attachments:                      File 190643; PS25-0223.pdf
+                                                   https://ocm.oisc.purdue.edu/p/f/i/6Qf/1plw/1tZm/NAT/FuHZySpBMVfAbCJkQr9pNF6c7EIANP
+                                                       d6_1UJ_N2HSjE-
+
+
+
+Chain of Custody
+  07/16/2025 Sample 25-4-0967 3
+             Original Event:                    Chain of Custody #18887 (25-4-0967 3)
+             07/16/2025 09:00:                  Sample Collected by Dylan L. Mack (Intact)
+             07/16/2025 13:12:                  Sample Delivered to Kylo (Intact)
+             07/16/2025 13:46:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/16/2025 Sample 25-4-0969 4
+             Original Event:                    Chain of Custody #18888 (25-4-0969 4)
+             07/16/2025 09:00:                  Sample Collected by Dylan L. Mack (Intact)
+             07/16/2025 13:12:                  Sample Delivered to Kylo (Intact)
+             07/16/2025 13:46:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/16/2025 Sample 25-4-0971 0
+             Original Event:                    Chain of Custody #18889 (25-4-0971 0)
+             07/16/2025 09:00:                  Sample Collected by Dylan L. Mack (Intact)
+             07/16/2025 13:12:                  Sample Delivered to Kylo (Intact)
+             07/16/2025 13:46:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/16/2025 Sample 25-4-0973 4
+             Original Event:                    Chain of Custody #18890 (25-4-0973 4)
+             07/16/2025 09:00:                  Sample Collected by Dylan L. Mack (Intact)
+             07/16/2025 13:12:                  Sample Delivered to Kylo (Intact)
+             07/16/2025 13:46:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 10/29/2026)
+No holds found
+
+
+                   This record was generated on October 29, 2026, 12:35 PM EDT. Information displayed may contain errors or omissions.
+                                   Official records may only be obtained directly from the Office of Indiana State Chemist.
+

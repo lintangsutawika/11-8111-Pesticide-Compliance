@@ -1,0 +1,163 @@
+                     This record was generated on October 29, 2026, 08:36 AM EDT. Information displayed may contain errors or omissions.
+                                     Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS26-0263
+    Agency         Office of Indiana State Chemist
+
+  Department       Pesticide
+
+   Originated      07/17/2026
+
+  Assigned To      Dylan L. Mack
+
+     Status        Closed
+
+
+Involved Parties
+              Complainant             Doug Lemon
+                                      Warsaw, IN 46580
+
+              Respondent              Unknown
+
+
+Overviews
+  08/01/2026 Investigation Summary
+             Doug Lemon filed a complaint alleging that herbicide drift from an adjacent soybean field killed grass and injured oak trees on his
+             property and requested a documentary-only investigation. During the on-site investigation, herbicide overspray was observed
+             extending approximately five feet onto the property, with greater distances in some areas. Sapling trees along the driveway
+             exhibited leaf distortion and contact burn, and symptomatic leaf samples were submitted to the Purdue Plant and Pest Diagnostic
+             Laboratory (PPDL) for analysis. PPDL determined that the birch and oak leaves exhibited marginal scorch and insect feeding
+             injury, while the purple plum leaves displayed shot-hole symptoms that could be attributed to either a leaf spot disease or spray
+             burn. The laboratory concluded that the observed scorch could be consistent with chemical injury but could not determine the
+             cause without information regarding the herbicide applied.
+                Submitted By:                     Dylan L. Mack
+                Role:                             Investigator
+
+  08/04/2026 Disposition Summary
+             This was a documentary pesticide exposure investigation only. No evidence was collected to assess the potential source of the
+             exposure or whether pesticides were used consistent with state or federal pesticide laws and regulations.
+                Submitted By:                     Aaron P. Kreider
+                Role:                             Compliance Officer
+
+
+Chronology of Events
+  07/16/2026 Intake Referral Filed
+                 Doug Lemon stated drift from a herbicide application made to an adjacent farm field killed grass and injured oak trees on his
+                 property. The complainant requested a documentary only investigation.
+                Original Event:                   Intake Referral (Pesticide) #4186
+                Complainant:                      Doug Lemon
+                Respondent:                       Unknown
+                Submitted By:                     Joseph D. Becovitz
+                Assigned To:                      Dylan L. Mack
+
+  07/17/2026 Case Created
+             Original Event:                      Case PS26-0263
+             Submitted By:                        Joseph D. Becovitz
+             Assigned To:                         Dylan L. Mack
+
+  07/21/2026 Investigator Called Complainant
+                Communication
+                    Spoke with complainant, Doug Lemon, via telephone and set up a time for 0800 am on Wednesday 7/22/26 to inspect his
+                    property.
+                Original Event:                   Investigation Activity (Pesticide) #10228
+                Subject:                          Doug Lemon
+                Submitted By:                     Dylan L. Mack
+
+  07/22/2026 Investigator Met with Complainant
+Photographs
+   On July 22, 2026, I, Investigator Mack, conducted an on-site investigation of Mr. Lemon's property. The area of concern was
+   located along the property line adjacent to a soybean field near the driveway. Herbicide overspray was readily apparent,
+   extending approximately five feet onto the complainant's property, with greater distances observed in some areas. Mr. Lemon
+   had planted numerous sapling trees along the driveway between the soybean field and the drive. Many of the saplings
+   exhibited unhealthy foliage with symptoms including leaf distortion and contact burn. Photographs were taken to document
+   the site conditions, and symptomatic leaf samples were collected from the affected trees and submitted to the Purdue Plant
+   and Pest Diagnostic Laboratory (PPDL) for analysis to determine whether disease or insect activity may have contributed to
+   the observed symptoms.
+         Overspray (File 201467)
+
+
+
+
+         P1041339.JPG (File 201468)
+                      Attachments
+
+
+
+
+                               File 201463        File 201464          File 201465       File 201466       File 201469        File 201470
+
+
+
+
+                               File 201459        File 201460          File 201461       File 201462
+
+            Original Event:                  Investigation Activity (Pesticide) #10243
+            Subject:                         Doug Lemon
+            Submitted By:                    Dylan L. Mack
+
+07/22/2026 External Lab Sample Collected
+           Original Event:          External Lab Sample Collection #366545 (X26-915D7E)
+           Client:                  Doug Lemon
+           Submitted By:            Dylan L. Mack
+           Lab:                     Purdue Plant and Pest Diagnostic Laboratory
+           Sample:                  X26-915D7E | Samples collected from multiple tree species.
+           Attachments:             File 201400; PPDL Request.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1xgf/1xm1/Qoo/2ZbPa35YxNA_4EgSYkndEbimXEZxp1
+                                           FJzAFwHpjBvMc-
+
+
+07/22/2026 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #3956
+           Client:                   Doug Lemon
+           Firm Representative:      Doug Lemon
+           Submitted By:             Dylan L. Mack
+           Attachments:              File 202170; noi.pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6Qf/1xgf/1xEp/QAO/_vLsomem4Zx1f6ar1O0G4s.h6FpfSxsZ
+                                            gBsDBvA.E9g-
+
+
+07/28/2026 Received External Lab Report
+              "7.28.2026
+              Birch and oak leaves showed some marginal scorch and insect feeding injury. Purple plum leaves had shothole symptom.
+              This can be caused by leaf spot disease or by spray burn. The scorch symptoms could be due to chemical burn but we don't
+              have information on what was applied.
+              Tom Creswell"
+            Original Event:                  External Lab Report #367686 (X26-915D7E)
+            Submitted By:                    Dylan L. Mack
+            Sample:                          X26-915D7E
+            Attachments:                     File 202171; FinalReport_Dylan Mack.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1xgf/1xEq/QAP/OUxdKsEx.f3fTuXpz1Q8lSsyw9awaBlT
+                                                    _PJ0WvP939M-
+
+
+08/04/2026 Case Closed; Documentary Only
+              This was a documentary pesticide exposure investigation only. No evidence was collected to assess the potential source of
+              the exposure or whether pesticides were used consistent with state or federal pesticide laws and regulations.
+            Original Event:                  Compliance Activity #2901
+            Submitted By:                    Aaron P. Kreider
+
+08/05/2026 Notice of Case Closure Mailed to Complainant
+              A case-closed notification was also sent via email to Mr. Lemon.
+            Original Event:                  Outgoing Mail #5593
+            To:                              Doug Lemon
+            Submitted By:                    Jacob A. Hatfield
+            Enclosed:                        Notice of Case Closure
+            Attachments:
+                                                File 202494; PS26-0263 - Doug Lemon - Case Closed Documentary Only Letter - 8-5-2026.docx
+                                                   https://ocm.oisc.purdue.edu/p/f/i/6Qd/1xgf/1xKw/QG2/Ek0P_muqcUyR1wsqdH.NHZCFBKIy.
+                                                       23jvNk0Tt2watk-
+
+
+
+Chain of Custody
+No electronic chain of custody (CoC) found. Refer to paper CoC in instances where samples were collected.
+
+
+Outstanding Holds (as of 10/29/2026)
+No holds found
+
+
+                   This record was generated on October 29, 2026, 08:36 AM EDT. Information displayed may contain errors or omissions.
+                                   Official records may only be obtained directly from the Office of Indiana State Chemist.
+

@@ -1,0 +1,524 @@
+                      This record was generated on October 29, 2026, 11:39 AM EDT. Information displayed may contain errors or omissions.
+                                      Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS25-0003
+    Agency          Office of Indiana State Chemist
+
+  Department        Pesticide
+
+   Originated       10/03/2024
+
+  Assigned To       James M. Trimble
+
+     Status         Closed
+
+
+Involved Parties
+              Complainant              Michael Robinson
+                                       Roachdale, IN 46172
+
+                Applicator             Christopher Shane
+                                       Danville, IN 46122
+
+                Business               Shane's Handyman Service
+                                       Danville, IN 46122
+
+                 Agency                Purdue Receivables & Collections
+                                       West Lafayette, IN 47907
+
+
+
+Overviews
+  11/27/2024 Investigation Summary
+             I found Ms. Miller and Mr. Robinson had hired Chris Shane, via Facebook.com, to complete a for-hire insecticide application at 11
+             W. Washington St. for flea eradication. On September 12, 2024, Mr. Shane (DBA Shane's Handyman Service) had applied an
+             unknown pesticide product to the interior of the above address and was paid $200, via personal check, by Mr. Robinson, which
+             was cashed later that day by Mr. Shane. Using the samples I collected from Mr. Shane's sprayer tank and Mr. Robinson residence,
+             the OISC Residue Lab report confirmed the insecticides found in Mr. Shane's sprayer (Permethrin & Pyriproxyfen) were also found
+             in Mr. Robinson's residence. Furthermore, on October 9, 2024, Mr. Shane admitted to me that he had completed the for-hire
+             pesticide application to Mr. Robinson's residence while he nor his business were licensed with OISC.
+                 Submitted By:                     James M. Trimble
+                 Role:                             Investigator
+
+  11/27/2024 Disposition Summary
+             Christopher Shane was cited for one (1) count of violation of section 65(9) of the Indiana Pesticide Use and Application Law for
+             unknowingly applying a pesticide for hire without having an Indiana pesticide business license. A civil penalty in the amount of
+             $500.00 as prescribed by I.C. 15-16-5-66(c)(3) was assessed. However, the civil penalty was reduced to $400.00. Consideration
+             was given to the fact Mr. Shane cooperated during the investigation; this was Mr. Shane's first violation of similar nature and no
+             restricted use pesticides were involved.
+                 Submitted By:                     George Saxton
+                 Role:                             Compliance Officer
+
+
+Chronology of Events
+  10/03/2024 Intake Referral Filed
+                 On 10-3-2024 I spoke with Ramona Miller, who was calling on behalf of complainant Michael Robinson. Mrs. Miller stated that
+                 on or around September 12, 2024 she had reached out on facebook to find someone to spray for fleas in Mr. Robinsons
+                 home. She advised she did this as Mr. Robinson did not have a smartphone. Mrs. Miller received a response from Chris
+                 Shane, stating that he could come that day to make an application. Mrs. Miller stated he came out and sprayed that day,
+                 however the flea problem did not go away. She has not been able to get a hold of Mr. Shane since and she believed he was
+                 not licensed to make the application. Mr. Miller provided screenshots of the conversation.
+                 Original Event:                   Intake Referral (Pesticide) #3601
+                 Complainant:                      Michael Robinson
+                 Respondent:                       Christopher Shane
+                 Submitted By:                     Garret A. Creason
+                 Assigned To:                      James M. Trimble
+                 Photos:
+                                              File 158311        File 158312        File 158313        File 158314
+
+
+
+
+                                              File 158315        File 158316        File 158317        File 158318
+
+
+
+
+                                              File 158319
+
+10/03/2024 Case Created
+           Original Event:                Case PS25-0003
+           Submitted By:                  Garret A. Creason
+           Assigned To:                   James M. Trimble
+
+10/03/2024 Complainant Sent Text Message to Investigator
+           Photographs
+               On October 3, 2024, Ms. Miller sent screenshots of her communications with Mr. Shane to OISC, which showed the contract
+               for services between them.
+Screenshot (File 161405)
+Screenshot (File 161407)
+           Screenshot (File 161406)
+
+
+
+
+          Attachments
+
+
+
+
+                  File 161397        File 161398          File 161399      File 161400   File 161402   File 161403
+
+Original Event:                 Investigation Activity (Pesticide) #8026
+Subject:                        Michael Robinson
+Submitted By:                   James M. Trimble
+10/04/2024 Investigator Called Complainant
+          Communication
+              On October 4, 2024, I called and spoke with Ms. Miller and Mr. Robinson. Mr. Robinson stated he met with Mr. Shane at his
+              residence to complete a pesticide application for a flea infestation. Mr. Robinson stated Mr. Shane arrived at his residence in
+              a full-sized pick-up truck without markings or placards. Mr. Robinson stated he then witnessed Mr. Shane utilize a handheld
+              pump-style sprayer to apply a liquid substance to the inside of his residence. Mr. Robinson stated that after Mr. Shane had
+              completed his application, he wrote a personal check to Chris Shane for $200 for the services Mr. Shane had provided. Mr.
+              Robinson stated Mr. Shane did not provide a receipt for the check he had wrote to Mr. Shane and had not yet checked his
+              bank to see if Mr. Shane had cashed the check. I asked Mr. Robinson to identify the status of his check and to provide me
+              with documentation from the bank if Mr. Shane had deposited his check.
+
+              Ms. Miller stated Mr. Shane's application was ineffective and the fleas inside Mr. Robinson's residence were still present. Ms.
+              Miller stated Mr. Shane guaranteed his work and stated he would come back to re-treat the house if needed. Ms. Miller stated
+              he had contacted Mr. Shane to schedule a re-treat, but Mr. Shane never showed and then ignored her messages.
+          Original Event:                  Investigation Activity (Pesticide) #7904
+          Subject:                         Michael Robinson
+          Submitted By:                    James M. Trimble
+
+10/04/2024 Complainant Sent Text Message to Investigator
+          Records
+              On October 4, 2024, Ms. Miller, on behalf of Mr. Robinson, sent a photograph that showed the $200 check Mr. Robinson had
+              written to Mr. Shane for his pesticide application on September 12, 2024 had been deposited by Mr. Shane on September 12,
+              2024.
+
+              Note: I redacted account information on the check before I uploaded it into this program.
+                      Deposited Check (File 158666)
+
+
+
+
+           Original Event:              Investigation Activity (Pesticide) #7916
+           Subject:                     Michael Robinson
+           Submitted By:                James M. Trimble
+
+10/08/2024 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #937
+           Submitted By:             James M. Trimble
+           Target Analyte:           Ortho Home Defense
+           PPLS Labels:              001021-01674-20200918.pdf
+                                       https://www3.epa.gov/pesticides/chem_search/ppls/001021-01674-20200918.pdf
+
+                                        000239-02774-20200908.pdf
+                                          https://www3.epa.gov/pesticides/chem_search/ppls/000239-02774-20200908.pdf
+
+                                        009688-00252-20140514.pdf
+                                          https://www3.epa.gov/pesticides/chem_search/ppls/009688-00252-20140514.pdf
+                                          009688-00309-20130115.pdf
+                                            https://www3.epa.gov/pesticides/chem_search/ppls/009688-00309-20130115.pdf
+
+
+10/08/2024 Investigator Met with Complainant
+          Photographs
+              On October 8, 2024, I met with Mr. Robinson at his residence, where I conducted my on-site investigation. Mr. Robinson
+              stated no one was currently living in the house, but he was attempting to exterminate the fleas out of the structure. Mr.
+              Robinson stated he witnessed Mr. Shane apply the liquid substance from a sprayer to the floor, door thresholds, and in open
+              seams on wall's paneling. Mr. Robinson stated he did not spray the outside of the structure, only the inside. Mr. Robinson
+              stated Mr. Shane did not identify to him what product he had applied.
+
+              During my on-site investigation, I observed and photographed the structure. I observed the inside of the structure to be in
+              poor condition and to have a cockroach infestation. Mr. Robinson stated he had used approximately nine insecticide "Hot
+              Shot" foggers prior to Mr. Shane's application and had not used any insecticides inside the residence after Mr. Shane's
+              application. I collected two swab samples from inside of the structure where Mr. Robinson identified Mr. Shane had sprayed,
+              along with one control swab sample from outside of the structure.
+                     Application Area (File 158669)
+
+
+
+
+                    Attachments
+
+
+
+
+                            File 158667         File 158668         File 158670        File 158671         File 158672         File 158673
+
+
+
+
+                            File 158674         File 158675         File 158676        File 158677
+
+          Original Event:                 Investigation Activity (Pesticide) #7917
+          Subject:                        Michael Robinson
+          Submitted By:                   James M. Trimble
+10/08/2024 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #2474
+           Client:                   Michael Robinson
+           Firm Representative:      Michael Robinson
+           Submitted By:             James M. Trimble
+           Attachments:              File 159111; Robinson NOI.pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6Qf/1iTO/1jbO/Foj/YjfYdXDykY88mXvIPAG68Z0kaGjox0ZF
+                                            G.yGKz6rJ8I-
+
+
+10/08/2024 Residue Samples Collected
+           Original Event:         Residue Collection #311270 (25-4-0645 3)
+           Client:                 Michael Robinson
+           Submitted By:           James M. Trimble
+           Sample:                 25-4-0645 3 | Swab (Acetone); Grab; Wall; Target
+           Sample:                 25-4-0646 9 | Swab (Acetone); Grab; Backdoor threshold; Target
+           Sample:                 25-4-0647 6 | Swab (Acetone); Grab; Window; OFF-T
+           Sample:                 25-4-0648 2 | Swab (Acetone); Trip Blank
+
+10/09/2024 Investigator Met with Business
+           Photographs
+               On October 9, 2024, I called and later met with Christopher Shane at 184 High St., Danville. Mr. Shane advised he was the
+               owner/operator of Shane's Handyman Service. Mr. Shane admitted he had performed a for-hire insecticide application at 11
+               W. Washington St., Roachdale, for Mr. Robinson and Ms. Miller. Mr. Shane stated he was unaware he needed to obtain an
+               applicator's and a pesticide business license from OISC to legally complete for-hire pesticide applications in Indiana. Mr.
+               Shane stated he has owned his handyman business for a short period of time and is doing mostly construction jobs, but also
+               completes other odd jobs to make ends meet. Mr. Shane stated he had not advertised his business for pesticide applications,
+               but was initially contacted by Ms. Miller on Facebook.com.
+
+               Mr. Shane stated he utilized a handheld pump-style sprayer to apply a liquid insecticide to the interior of Mr. Robinson's
+               house. Mr. Shane stated he purchased and applied a liquid "flea & tick killer" from Lowes, but no longer had the product's
+               container. Mr. Shane retrieved the pump sprayer he used for the application, which he believed still had the insecticide he had
+               used of the application at Mr. Robinson's house. Mr. Shane stated he had also utilized the sprayer and other products for use
+               around his own property. Mr. Shane stated he didn't have a receipt for the purchase of the insecticide product he used at Mr.
+               Robinson's house, but searched Lowes.com on his cell phone to find the product he had applied. Mr. Shane wasn't certain,
+               but identified Ortho Home Defense (EPA Reg. #239-2774, active ingredients of Bifenthrin & Zeta-Cypermethrin) as the
+               possible product he applied.
+
+               Mr. Shane stated he unknowingly completed a for-hire pesticide application while he nor his business were licensed with
+               OISC. Mr. Shane stated he wanted to become a licensed applicator and requested information for the steps to obtain the
+               correct licenses. I then issued Mr. Shane an Action Order, which he agreed to obey the order and signed the form.
+                        Application Equipment (File 158679)
+
+
+
+
+                       Attachments
+
+
+
+
+                               File 158681
+
+             Original Event:                  Investigation Activity (Pesticide) #7918
+             Subject:                         Christopher Shane
+             Submitted By:                    James M. Trimble
+
+10/09/2024 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #2466
+           Client:                   Christopher Shane
+           Firm Representative:      Chris Shane
+           Submitted By:             James M. Trimble
+           Attachments:              File 158682; Shane NOI.pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6Qf/1iTO/1j1D/Fho/mvzvEA09dfDdx6pZOdVwbkU.HDzSoW.
+                                            cgfYOPG__Teo-
+
+
+10/09/2024 Action Order Issued
+              Stop advertising or making pesticide applications for hire until your business location is credentialed by OISC as a Licensed
+              Pesticide Business.
+
+                 Stop advertising or making pesticide applications in a category for which you or your business are not currently licensed.
+             Original Event:                  Action Order #392
+             Issued To:                       Christopher Shane
+             Firm Representative:             Christopher Shane
+             Submitted By:                    James M. Trimble
+             Attachments:                     File 158686; Shane AO.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1iTO/1j1G/Fhs/YRDv5x6OW_t3IvLam6I3w4KEheBCGT6
+                                                     upqs2WKXBO6k-
+
+
+10/09/2024 Residue Samples Collected
+          Original Event:                 Residue Collection #311293 (25-4-0649 5)
+          Client:                         Christopher Shane
+          Submitted By:                   James M. Trimble
+          Sample:                         25-4-0649 5 | Swab (Acetone); Grab; tank mix; inside of sprayer tank
+
+10/09/2024 New Respondent Identified
+          Respondent Identified
+              On October 9, 2024, I confirmed Christopher Shane, Owner of Shane's Handyman Service, had completed an unlicensed
+              pesticide application.
+          Original Event:                 Investigation Change #593
+          Respondent:                     Shane's Handyman Service
+          Submitted By:                   James M. Trimble
+
+11/11/2024 Received Residue Lab Report Current
+          Investigatory Summary
+              On November 11, 2024, I received the first lab report from the OISC Residue Lab, which detected Permethrin & Pyriproxyfen
+              in the swab sample I collected from inside the tank of Mr. Shane's application sprayer. The results confirmed Mr. Shane's tank
+              was used to apply pesticides.
+          First Page of Lab Report
+
+
+
+
+          Original Event:                 Residue Lab Report #314127 (311293-R2858)
+          Submitted By:                   SYSTEM
+          Lab Report:                     Lab Report 311293-R2858.pdf
+
+11/11/2024 Received Residue Lab Report Current
+          Investigatory Summary
+              On November 11, 2024, I received the second lab report from the OISC Residue Lab, which detected Bifenthrin, Cyhalothrin,
+              Cypermethrin, Permethrin, and Pyriproxyfen on both of the swab samples I collected from inside Mr. Robinson's residence
+              (Samples #25-4-0645 & #25-4-0646). The swab sample I collected from outside of the residence (#25-4-0647), along with the
+              trip blank sample (#25-4-0648), were negative. When this lab report (#314129) is compared with the first lab report (#314127),
+              it confirmed the analytes used in Mr. Shane's sprayer (Pyriproxyfen & Permethrin) were used in Mr. Robinson's residence. The
+              other analytes detected were consistent with the products Mr. Robinson stated he had used in his residence prior to hiring Mr.
+              Shane.
+          First Page of Lab Report
+           Original Event:                 Residue Lab Report #314129 (311270-R2862)
+           Submitted By:                   SYSTEM
+           Lab Report:                     Lab Report 311270-R2862.pdf
+
+11/27/2024 Online Investigation Activity
+           Activity
+               To conclude my investigation, I found Ms. Miller and Mr. Robinson had hired Chris Shane, via Facebook.com, to complete a
+               for-hire insecticide application at 11 W. Washington St. for flea eradication. On September 12, 2024, Mr. Shane (DBA Shane's
+               Handyman Service) had applied an unknown pesticide product to the interior of the above address and was paid $200, via
+               personal check, by Mr. Robinson, which was cashed later that day by Mr. Shane. Using the samples I collected from Mr.
+               Shane's sprayer tank and Mr. Robinson residence, the OISC Residue Lab report confirmed the insecticides found in Mr.
+               Shane's sprayer (Permethrin & Pyriproxyfen) were also found in Mr. Robinson's residence. Furthermore, on October 9, 2024,
+               Mr. Shane admitted to me that he had completed the for-hire pesticide application to Mr. Robinson's residence while he nor
+               his business were licensed with OISC.
+           Original Event:                 Investigation Activity (Pesticide) #8027
+           Subject:                        Christopher Shane
+           Submitted By:                   James M. Trimble
+
+11/27/2024 Proposed Judgement; Civil Penalty Assessed
+           Civil Penalty
+               Christopher Shane was cited for one (1) count of violation of section 65(9) of the Indiana Pesticide Use and Application Law
+               for unknowingly applying a pesticide for hire without having an Indiana pesticide business license. A civil penalty in the
+               amount of $500.00 as prescribed by I.C. 15-16-5-66(c)(3) was assessed. However, the civil penalty was reduced to $400.00.
+               Consideration was given to the fact Mr. Shane cooperated during the investigation; this was Mr. Shane's first violation of
+               similar nature and no restricted use pesticides were involved.
+           Original Event:                 Judgement #1792
+           Primary:                        Christopher Shane
+           Business:                       Shane's Handyman Service
+           Submitted By:                   George Saxton
+           Legal Citation:                 IC 15-16-5-65(9)
+           Penalty Amount:                 400
+
+02/03/2025 Notice of Proposed Enforcement Mailed to Target
+           Original Event:          Outgoing Mail #3911
+           To:                      Christopher Shane
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7022 2410 0002 6982 7002
+           Enclosed:                Notice of Proposed Enforcement
+           Attachments:             File 163383; PS25-0003 Proposed CIT-CP Mitigated - Christopher Shane 2-3-25.docx
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1iTO/1l5P/Gvd/ASPbbXNOnOD9sJvPZunJ3NTzadmiTx
+                                           O8ZOgcX.8hONs-
+
+
+02/08/2025 Received Mail Confirmation for Target
+           Original Event:          Compliance Receipt #2735
+           Subject:                 Christopher Shane
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7022 2410 0002 6982 7002
+           Received:                02/08/2025
+           Attachments:             File 164433; CM 7022 2410 0002 6982 7002 - Christopher Shane - PS25-0003 - Received 2-8-
+                                         2025.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1iTO/1lrM/GM9/YzF59szn0gFg_AJxqtqE.54a_n47hfhfW
+                                           n3w4HiWSQo-
+
+
+02/18/2025 Judgement; Civil Penalty Assessed
+           Civil Penalty
+               Christopher Shane was cited for one (1) count of violation of section 65(9) of the Indiana Pesticide Use and Application Law
+               for unknowingly applying a pesticide for hire without having an Indiana pesticide business license. A civil penalty in the
+               amount of $500.00 as prescribed by I.C. 15-16-5-66(c)(3) was assessed. However, the civil penalty was reduced to $400.00.
+               Consideration was given to the fact Mr. Shane cooperated during the investigation; this was Mr. Shane's first violation of
+               similar nature and no restricted use pesticides were involved.
+           Original Event:                 Judgement #1851
+           Primary:                        Christopher Shane
+           Business:                       Shane's Handyman Service
+           Submitted By:                   George Saxton
+           Legal Citation:                 IC 15-16-5-65(9)
+           Penalty Amount:                 400
+
+03/05/2025 Notice of Enforcement Mailed to Target
+             Original Event:                 Outgoing Mail #4023
+             To:                             Christopher Shane
+             Submitted By:                   Jacob A. Hatfield
+             USPS:                           7022 2410 0002 6982 7361
+             Enclosed:                       Notice of Enforcement
+             Attachments:                    File 165452; PS25-0003 Final CIT-CP Mitigated - Christopher Shane 3-5-25.docx
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1iTO/1lR9/H2A/Klvz6jJn1ZNgw8xYhrX_lhrSJ7EWCvBx2
+                                                    JUiQZGLOik-
+
+
+03/20/2025 Mail Service Returned for Target
+              On March 20, 2025, regular mail was returned to OISC. According to USPS tracking delivery address was vacant. Certified
+              mail has not been returned at this time.
+             Original Event:                 Compliance Receipt #2796
+             Subject:                        Christopher Shane
+             Submitted By:                   Jacob A. Hatfield
+             Returned:                       03/20/2025
+             Attachments:                    File 166635; PS25-0003 - Christopher Shane - Regular Mail Returned 3-20-2025.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1iTO/1mgy/HlF/PYJm5X.diuUvcURdJynKvwU0lK0UQd
+                                                    StEWaiBaAYzHc-
+
+
+04/01/2025 Mail Service Returned for Target
+              On April 1, 2025, certified mail was returned to OISC. Regular mail stated the property was vacant. Looking into an alternative
+              mailing address.
+             Original Event:                 Compliance Receipt #2826
+             Subject:                        Christopher Shane
+             Submitted By:                   Jacob A. Hatfield
+             USPS:                           7022 2410 0002 6982 7361
+             Returned:                       04/01/2025
+             Attachments:                    File 167467; CM 7022 2410 0002 6982 7361 - Chrisopher Shane - PS25-0003 - CM Returned 4-
+                                                  1-2025.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1iTO/1mvZ/Hz5/dNLJ1f5xE9nlBAhPvjLt9.6L173AhX3S
+                                                    wWGy9JxRcvI-
+
+
+04/07/2025 Notice of Enforcement Mailed to Target
+              Final enforcement letter sent via email after USPS returned regular & certified mail to OISC indicating the address was vacant.
+              The email delivery receipt is also attached.
+             Original Event:                 Outgoing Mail #4116
+             To:                             Christopher Shane
+             Submitted By:                   Joni D. Herman
+             Enclosed:                       Notice of Enforcement
+             Attachments:                    File 167734; PS25-0003 Email Delivery Receipt - Christopher Shane 4.7.25.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1iTO/1mFB/HDo/3RdVB2h4Q72eLh65yHqGfSSKZBJa
+                                                    G4cg19rC9oJk3EM-
+
+                                             File 167733; PS25-0003 Email to Christopher Shane 4.7.2025 ~ CIT-CP Mitigated Resend.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1iTO/1mFB/HDn/flrI_lUEJcpeXvsaQwGZG9E7vOnbtMN
+                                                    xzwCXENRoDO0-
+
+
+06/08/2026 Penalty Payment Not Received for Applicator
+              As of June 8, 2026, Christopher Shane has not paid the $400.00 civil penalty. The case will be forwarded to collections.
+             Original Event:                 Compliance Receipt #3341
+             Subject:                        Christopher Shane
+             Submitted By:                   Jacob A. Hatfield
+             Payment Expected:               $400.00
+             Payment Received:               $0
+
+06/08/2026 Sent to Collections
+              As of June 8, 2026, Christopher Shane had not paid the $400.00 civil penalty. The case was closed and forwarded to
+              collections.
+             Original Event:                 Compliance Activity #2829
+             Primary:                        Christopher Shane
+             Agency:                         Purdue Receivables & Collections
+             Submitted By:                   Jacob A. Hatfield
+
+06/08/2026 Notice of Case Closure Mailed to Applicator
+              Notification of collection proceedings was sent via email only.
+              Original Event:                 Outgoing Mail #5427
+              To:                             Christopher Shane
+              Submitted By:                   Jacob A. Hatfield
+              Enclosed:                       Notice of Case Closure
+              Attachments:                    File 197382; PS25-0003 - Christopher Shane - Case Closed Letter - CP FWD - 6-8-2026.docx
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1iTO/1w4q/PlA/n_Kr9auzdrErqx06CitSe6tOJt8bFbicPre
+                                                     CQO0TQy8-
+
+                                              File 197381; PS25-0003 - Christopher Shane - Email Delivery Receipt 6-8-2026.docx
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1iTO/1w4q/Plz/mvHo1i9Ee3YvT.yE8PPV4S3IMcLkR71s
+                                                     pavvJxOIM6k-
+
+                                              File 197380; PS25-0003 - Notice of Case Closure - FWD to Collections Email - 6-8-2026.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1iTO/1w4q/Ply/DgvA5KsHx_6aGp_xHxgQMQGYFTYoU
+                                                     gPQYMv0nH.bIsA-
+
+
+  06/08/2026 Notice of Case Closure Mailed to Complainant
+             Original Event:          Outgoing Mail #5428
+             To:                      Michael Robinson
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 197376; PS25-0003 - Michael Robinson - Case Closed Letter 6-8-2026.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6Qf/1iTO/1w4r/Plu/0MUPHGjZ_0rbDo5SDYNiatJXmK7coAB
+                                             eTDBOFaD8l1k-
+
+
+  07/20/2026 Notice of Collections Mailed to Subject
+                Case sent for Purdue Collections via email to the BioChem Business Office group. Copy of enforcement letter, case report,
+                certified mail documentation, and case closed letter included in the email.
+              Original Event:                 Outgoing Mail #5552
+              To:                             Purdue Receivables & Collections
+              Submitted By:                   Jacob A. Hatfield
+              Enclosed:                       Notice of Collections
+              Attachments:                    File 201199; Purdue Collections - PS25-0003 Christopher Shane Email 7-20-2026.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1iTO/1xio/Ql9/6yQeE1AAsUq620JazROYotB5losrO4Kj6
+                                                     eCqXnpZ1rI-
+
+
+
+Chain of Custody
+  10/08/2024 Sample 25-4-0645 3
+             Original Event:                  Chain of Custody #14909 (25-4-0645 3)
+             10/08/2024 10:30:                Sample Collected by James M. Trimble (Intact)
+             10/09/2024 11:25:                Sample Delivered to Nayane P. Udawatte (Intact)
+             10/09/2024 11:25:                Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  10/08/2024 Sample 25-4-0646 9
+             Original Event:                  Chain of Custody #14910 (25-4-0646 9)
+             10/08/2024 10:30:                Sample Collected by James M. Trimble (Intact)
+             10/09/2024 11:25:                Sample Delivered to Nayane P. Udawatte (Intact)
+             10/09/2024 11:25:                Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  10/08/2024 Sample 25-4-0647 6
+             Original Event:                  Chain of Custody #14911 (25-4-0647 6)
+             10/08/2024 10:30:                Sample Collected by James M. Trimble (Intact)
+             10/09/2024 11:25:                Sample Delivered to Nayane P. Udawatte (Intact)
+             10/09/2024 11:25:                Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  10/08/2024 Sample 25-4-0648 2
+             Original Event:                  Chain of Custody #14912 (25-4-0648 2)
+             10/08/2024 10:30:                Sample Collected by James M. Trimble (Intact)
+             10/09/2024 11:25:                Sample Delivered to Nayane P. Udawatte (Intact)
+             10/09/2024 11:25:                Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  10/09/2024 Sample 25-4-0649 5
+             Original Event:                  Chain of Custody #14918 (25-4-0649 5)
+             10/09/2024 09:00:                Sample Collected by James M. Trimble (Intact)
+             10/09/2024 11:26:                Sample Delivered to Nayane P. Udawatte (Intact)
+             10/09/2024 11:26:                Delivery Affirmed by Vicki L. Vauters (Intact)
+Outstanding Holds (as of 10/29/2026)
+No holds found
+
+
+                  This record was generated on October 29, 2026, 11:39 AM EDT. Information displayed may contain errors or omissions.
+                                  Official records may only be obtained directly from the Office of Indiana State Chemist.
+

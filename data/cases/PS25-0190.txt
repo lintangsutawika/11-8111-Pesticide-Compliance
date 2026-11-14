@@ -1,0 +1,494 @@
+                     This record was generated on October 29, 2026, 11:39 AM EDT. Information displayed may contain errors or omissions.
+                                     Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS25-0190
+    Agency         Office of Indiana State Chemist
+
+  Department       Pesticide
+
+   Originated      07/01/2025
+
+  Assigned To      Melissa D. Rosch
+
+    Status         Closed
+
+
+Involved Parties
+             Complainant              Cory Dennie
+                                      Culver, IN 46511
+
+                Business              Deangelo Contracting Services LLC
+                                      Perrysburg, OH 43551
+
+                Business              Mishler Spray SVC Inc
+                                      Bremen, IN 46506
+
+                Business              G & T SVCS Inc
+                                      New Haven, IN 46774
+
+                Subject               Dave Lewallen
+                                      Plymouth, IN 46563
+
+                Business              Mint City Utility Svcs LLC
+                                      Bremen, IN 46506
+
+
+
+Overviews
+  03/10/2026 Investigation Summary
+             On June 30, 2025, The complainant Corrie Dennie stated a ROW application made on June 2, 2025, at about noon drifted onto his
+             pine trees injuring them.
+                It appears the trees in question may be located within the utility easement and would require a property survey to determine if any
+                right-of-way application was off-target.
+                Submitted By:                     Melissa D. Rosch
+                Role:                             Investigator
+
+  06/08/2026 Disposition Summary
+             No violation of the Indiana Pesticide Use and Application Law was documented at this time.
+                Submitted By:                     Aaron P. Kreider
+                Role:                             Compliance Officer
+
+
+Chronology of Events
+  06/30/2025 Intake Referral Filed
+                 Complainant stated a ROW application made on June 2, 2025 at about noon drifted onto his pine trees injuring them.
+                Original Event:                   Intake Referral (Pesticide) #3800
+                Complainant:                      Cory Dennie
+                Respondent:                       Deangelo Contracting Svcs LLC
+                Submitted By:                     Joseph D. Becovitz
+                Assigned To:                      Melissa D. Rosch
+
+  07/01/2025 Case Created
+             Original Event:                      Case PS25-0190
+             Submitted By:                        Joseph D. Becovitz
+             Assigned To:                         Melissa D. Rosch
+
+  07/07/2025 Investigator Called Complainant
+           Activity
+               I spoke with the complainant and scheduled an appointment to sample. The tree is located near 10191 19th Road, Argos, IN.
+                      Attachments
+                          File 176449; 20250709_195504000_iOS.png
+                          File 176448; IMG_5627.jpg
+           Original Event:                  Investigation Activity (Pesticide) #8773
+           Subject:                         Cory Dennie
+           Submitted By:                    Melissa D. Rosch
+
+07/09/2025 Investigator Sent Fax/Email to Business
+           Activity
+               I received the spray record from Deangelo Contracting Services.
+                      Attachments
+                          File 176439; DRS Export - 2025-07-09T134757.749.pdf
+           Original Event:                  Investigation Activity (Pesticide) #8799
+           Subject:                         Deangelo Contracting Svcs LLC
+           Submitted By:                    Melissa D. Rosch
+
+07/09/2025 Investigator Sent Fax/Email to Subject
+           Activity
+               I emailed Mishler Spray Services to see if they had made any applications in the area.
+           Original Event:                  Investigation Activity (Pesticide) #8819
+           Subject:                         Mishler Spray SVC Inc
+           Submitted By:                    Melissa D. Rosch
+
+07/10/2025 Residue Samples Collected
+           Original Event:         Residue Collection #335451 (25-4-0576 4)
+           Client:                 Deangelo Contracting Svcs LLC
+           Submitted By:           Melissa D. Rosch
+           Sample:                 25-4-0576 4 | Veg; Grab; Dead Tree Branch; OFF-T
+
+07/10/2025 Investigator Called Subject
+           Activity
+               I spoke to Michael Voelker with G&T's site services. Mr. Voelker stated that they have not made any right of way applications
+               in this area.
+           Original Event:                  Investigation Activity (Pesticide) #8818
+           Subject:                         G & T SVCS Inc
+           Submitted By:                    Melissa D. Rosch
+
+07/10/2025 External Lab Sample Collected
+20250710_132842231_iOS.jpg (File 176791)
+
+
+
+
+Original Event:          External Lab Sample Collection #335585 (X25-9D3A3C)
+Client:                  Cory Dennie
+Submitted By:            Melissa D. Rosch
+Lab:                     Purdue Plant and Pest Diagnostic Laboratory
+Sample:                  X25-9D3A3C | Tree Branch
+Photos:
+                                       File 176773   File 176774   File 176775   File 176776
+
+
+
+
+                                       File 176777   File 176778   File 176779   File 176782
+
+
+
+
+                                       File 176783   File 176784   File 176785   File 176786
+
+
+
+
+                                       File 176787   File 176780   File 176781   File 176790
+
+
+
+
+                                       File 176792   File 176793   File 176794   File 176795
+
+
+
+
+                                       File 176796   File 176797   File 176798   File 176799
+
+
+
+
+                                       File 176800   File 176801   File 176802   File 176788
+
+
+
+
+                                       File 176789
+
+07/10/2025 Lab Advised of Target Analytes
+             Original Event:                  Residue Collections Follow Up #1014
+             Submitted By:                    Melissa D. Rosch
+             Target Analyte:                  method
+             Target Analyte:                  escort
+             PPLS Labels:                     000432-01549-20210224.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/000432-01549-20210224.pdf
+
+                                              000432-01565-20221028.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/000432-01565-20221028.pdf
+
+
+07/13/2025 Received External Lab Report
+              The Purdue Plant and Pest Diagnostic Laboratory (PPPDL) report states, "No disease symptoms were observed on the
+              sample provided. Stems appeared green within and there were curled leaves on affected plants. Based on the information
+              provided, the affected trees appear to be following the powerlines above. Symptoms on deciduous trees appear consistent
+              with exposure to a growth regulator herbicide. It is not clear if a recent application was made near the powerlines or within the
+              area, so it is not clear what could be causing the damage at this time."
+             Original Event:                  External Lab Report #335586 (X25-9D3A3C)
+             Submitted By:                    Melissa D. Rosch
+             Sample:                          X25-9D3A3C
+
+07/14/2025 Investigator Called Business
+             Activity
+                 I spoke to Wayne Mishler and he stated they have not made any pesticide applications in the area for over four (4) years.
+             Original Event:                  Investigation Activity (Pesticide) #8850
+             Subject:                         Mishler Spray SVC Inc
+             Submitted By:                    Melissa D. Rosch
+
+07/15/2025 Subject Called Investigator
+             Activity
+                 I spoke to Dave Lewallen with Marshall County REMC. Mr. Lewallen stated Mint City Utilities Services 1808 Dogwood Rd
+                 Suite A, Bremen, IN 46506 https://mintcityutilityservices.com/ Dillion Dicus - 219-851-4977 is the contact information for their
+                 right of way spraying.
+             Original Event:                  Investigation Activity (Pesticide) #8858
+             Subject:                         Dave Lewallen
+             Submitted By:                    Melissa D. Rosch
+
+08/07/2025 Received Residue Lab Report Current
+             Investigatory Summary
+                 The OISC Pesticide Residue Lab Report shows the tree sample is positive for Aminocyclopyrachlor.
+             First Page of Lab Report
+
+
+
+
+             Original Event:                  Residue Lab Report #337962 (335451-R3104)
+             Submitted By:                    SYSTEM
+             Lab Report:                      Lab Report 335451-R3104.pdf
+
+08/12/2025 Investigator Called Complainant
+             Activity
+                 I called complainant and advised of case status and additional testing.
+             Original Event:                  Investigation Activity (Pesticide) #9067
+             Subject:                         Cory Dennie
+             Submitted By:                    Melissa D. Rosch
+
+08/21/2025 Investigator Called Business
+             Activity
+                 I called Mint City Utilities Services 1808 Dogwood Rd Suite A, Bremen, IN 46506 Dillion Dicus - 219-851-4977 and was
+                 unable to leave voice mail.
+             Original Event:                  Investigation Activity (Pesticide) #9134
+             Subject:                         Mint City Utility Svcs LLC
+             Submitted By:                    Melissa D. Rosch
+08/21/2025 Investigator Called Subject
+           Activity
+               I spoke to Dillon Dicus at Mint City Utility Svcs. Mr. Dicus stated they did spray along 19th Rd. possibly within the last year or
+               two. Mr. Dicus was going to check his records and call me back.
+           Original Event:                  Investigation Activity (Pesticide) #9136
+           Subject:                         Mint City Utility Svcs LLC
+           Submitted By:                    Melissa D. Rosch
+
+08/21/2025 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #3312
+           Client:                   Mint City Utility Svcs LLC
+           Firm Representative:      Dillon Dicus via email
+           Submitted By:             Melissa D. Rosch
+
+08/21/2025 Investigation Activity
+           Activity
+               I attached the map of the initial tree sample. This location is approximately 200+ feet from US31 where DeAngelo Brothers
+               made their application on May 21, 2025.
+                      Attachments
+
+
+
+
+                              File 180782
+
+           Original Event:                  Investigation Activity (Pesticide) #9137
+           Submitted By:                    Melissa D. Rosch
+
+09/03/2025 Online Investigation Activity
+           Activity
+               I received records from Mint City Utility Services (Dillon Dicus) stating there was a herbicide application on 6/13/24 in the 19th
+               Rd easement area. The products used were Vastlan EPA REG# 62719-687 Active Ingredient Triclopyr, Method 240 SL EPA
+               REG# 432-1565 Active Ingredient Aminocyclopyrachlor potassium salt, and Escort XP EPA REG# 432-1549 Active Ingredient
+               Metsulfuron, Metsulfuron-methyl.
+                      Attachments
+                          File 194994; 000432-01549 Escort XP Label.pdf
+                          File 194997; 062719-00687 Vastlan Label.pdf
+                          File 194995; 2024 Billing Information Part 2.png
+                          File 194996; 2024 Billing Information.png
+                          File 194998; Form 80.pdf
+                          File 194999; Marshall 2022 Map 3.pdf
+           Original Event:                  Investigation Activity (Pesticide) #9866
+           Submitted By:                    Melissa D. Rosch
+
+09/04/2025 Residue Samples Collected
+           Original Event:         Residue Collection #340882 (25-4-0600 5)
+           Client:                 Cory Dennie
+           Submitted By:           Melissa D. Rosch
+           Sample:                 25-4-0600 5 | Veg; Ctrl; near pond; OFF-T
+           Sample:                 25-4-0601 4 | Soil; Ctrl; 2-4"; OFF-T
+           Sample:                 25-4-0602 2 | Soil; Grab; 2-4"; by small tree; OFF-T
+           Sample:                 25-4-0603 3 | Soil; Grab; 2-4"; OFF-T
+           Sample:                 25-4-0604 6 | Soil; Grab; 2-4"; Target
+           Sample:                 25-4-0605 1 | Veg; Grab; tree line west; OFF-T
+
+09/04/2025 Investigator Met with Complainant
+           Activity
+               On September 4th, 2025, field staff supervisor Joe Becovitz and I went to the site to take additional samples. While on site,
+               we surveyed the area, took photographs, and sampled soil and vegetation to submit to the OISC pesticide residue laboratory
+               for residue analysis.
+                     Attachments
+
+
+
+
+                             File 190444        File 190445          File 190446      File 190447    File 190448          File 190449
+
+
+
+
+                             File 190450        File 190452          File 190453      File 190454    File 190455          File 190456
+
+
+
+
+                             File 190457        File 190459          File 190460      File 190461    File 190462          File 190463
+
+
+
+
+                             File 190464        File 190465          File 190466
+
+           Original Event:                 Investigation Activity (Pesticide) #9643
+           Subject:                        Cory Dennie
+           Submitted By:                   Melissa D. Rosch
+
+09/05/2025 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #1058
+           Submitted By:             Melissa D. Rosch
+           Target Analyte:           Vastlan
+           Target Analyte:           Method
+           Target Analyte:           Escort
+           PPLS Labels:              000432-01549-20210224.pdf
+                                       https://www3.epa.gov/pesticides/chem_search/ppls/000432-01549-20210224.pdf
+
+                                           000432-01565-20221028.pdf
+                                             https://www3.epa.gov/pesticides/chem_search/ppls/000432-01565-20221028.pdf
+
+                                           062719-00687-20171206.pdf
+                                             https://www3.epa.gov/pesticides/chem_search/ppls/062719-00687-20171206.pdf
+
+
+11/17/2025 Received Residue Lab Report Superseded (v1 of 2)
+           Original Event:         Residue Lab Report #346235 (340882-R3414)
+           Submitted By:           SYSTEM
+           Lab Report:             Lab Report 340882-R3414.pdf
+
+12/08/2025 Received Residue Lab Report Current (v2 of 2)
+           First Page of Lab Report
+
+
+
+
+           Original Event:                 Residue Lab Report #347551 (340882-R3545)
+           Submitted By:                   SYSTEM
+           Lab Report:                     Lab Report 340882-R3545.pdf
+
+03/24/2026 Online Investigation Activity
+           Activity
+               I attached 2 maps outlining the property lines from the Marshall County Property Records.
+                      GIS 1.jpg (File 190497)
+
+
+
+
+                      Attachments
+
+
+
+
+                             File 190498
+            Original Event:                     Investigation Activity (Pesticide) #9647
+            Submitted By:                       Melissa D. Rosch
+
+05/11/2026 Online Investigation Activity
+            Activity
+                 I added Google map with sample locations from 7-10-25, 9-4-25, and Marshall County GIS Overlay. The red line is the
+                 approximate location of the fenceline. The sample #25-4-0605 1 (Veg; Grab; tree line west; off-t) is the same tree/location as
+                 the dead tree sample taken on 7-10-25.
+                        Google Map with Samples and Property Line Overlay.jpg (File 194378)
+
+
+
+
+            Activity
+                 I attached a map of the area where the utility lines are visible. It is unclear if the tree(s) are located in the utility easement.
+                        GIS 2.jpg (File 195686)
+
+
+
+
+            Original Event:                     Investigation Activity (Pesticide) #9846
+            Submitted By:                       Melissa D. Rosch
+
+06/08/2026 Case Closed; No Violation
+              No violation of the Indiana Pesticide Use and Application Law was documented at this time.
+            Original Event:                     Compliance Activity #2828
+            Submitted By:                       Aaron P. Kreider
+
+06/08/2026 Notice of Case Closure Mailed to Complainant
+              A case-closed notification was also sent via email to Mr. Dennie.
+               Original Event:                 Outgoing Mail #5421
+               To:                             Cory Dennie
+               Submitted By:                   Jacob A. Hatfield
+               Enclosed:                       Notice of Case Closure
+               Attachments:                    File 197323; PS25-0190 - Cory Dennie - Case Closed Letter 6-8-2026.docx
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oXk/1w3N/PkD/0oNWU7pmHXc93M0RSAyWhl2b8Pb
+                                                      RVNpXcQsD5rjX2ME-
+
+
+  06/08/2026 Notice of Case Closure Mailed to Business
+                A case-closed notification was also sent via email to Deangelo Contracting Services LLC.
+               Original Event:                 Outgoing Mail #5422
+               To:                             Deangelo Contracting Services LLC
+               Submitted By:                   Jacob A. Hatfield
+               Enclosed:                       Notice of Case Closure
+               Attachments:                    File 197324; PS25-0190 - Deangelo Contracting Svcs LLC - Case Closed Letter 6-8-2026.docx
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oXk/1w3O/PkE/BrMCyTo7G6UdAI6iyBo75Oll1J1rZikjn
+                                                      RRYWITQlrU-
+
+
+  06/08/2026 Notice of Case Closure Mailed to Business
+                A case-closed notification was also sent via email to BMISHLER@FOURWAY.NET.
+               Original Event:                 Outgoing Mail #5423
+               To:                             Mishler Spray SVC Inc
+               Submitted By:                   Jacob A. Hatfield
+               Enclosed:                       Notice of Case Closure
+               Attachments:                    File 197325; PS25-0190 - Mishler Spray SVC, Inc. - Case Closed Letter 6-8-2026.docx
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oXk/1w3P/PkF/I3WFxxs7xqqqibP_UwBkZfkMgCGUzd
+                                                      RifV3NxvzTPEo-
+
+
+  06/08/2026 Notice of Case Closure Mailed to Business
+                A case-closed notification was also sent via email to G & T SVCS, Inc.
+               Original Event:                 Outgoing Mail #5424
+               To:                             G & T SVCS Inc
+               Submitted By:                   Jacob A. Hatfield
+               Enclosed:                       Notice of Case Closure
+               Attachments:                    File 197326; PS25-0190 - G & T SVSC, Inc. - Case Closed Letter 6-8-2026.docx
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oXk/1w3Q/PkG/sL9ruoYpcrcbD9fso.siGwG6eWhUbM
+                                                      DoXTKX3IBtBV0-
+
+
+  06/08/2026 Notice of Case Closure Mailed to Subject
+             Original Event:          Outgoing Mail #5425
+             To:                      Dave Lewallen
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 197330; PS25-0190 - Dave Lewallen - Case Closed Letter 6-8-2026.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oXk/1w3T/PkK/mwxi7TldmMuTMyTWzV0OuS63UAee
+                                             _kYeKok2CnKMY8U-
+
+
+  06/08/2026 Notice of Case Closure Mailed to Business
+                A case-closed notification was also sent via email to Mint City Utility Svcs LLC.
+               Original Event:                 Outgoing Mail #5426
+               To:                             Mint City Utility Svcs LLC
+               Submitted By:                   Jacob A. Hatfield
+               Enclosed:                       Notice of Case Closure
+               Attachments:                    File 197335; PS25-0190 - Mint City Utility Svcs LLC - Case Closed Letter 6-8-2026.docx
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oXk/1w3U/PkP/j_DYmR2HB17YYdwFvigDb3Unk5yGR
+                                                      1OLwzu7Al3n0pY-
+
+
+
+Chain of Custody
+  07/10/2025 Sample 25-4-0576 4
+             Original Event:                   Chain of Custody #18823 (25-4-0576 4)
+             07/10/2025 00:00:                 Sample Collected by Melissa D. Rosch (Intact)
+             07/10/2025 14:04:                 Sample Delivered to kylo (Intact)
+             07/10/2025 14:51:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+  09/05/2025 Sample 25-4-0600 5
+             Original Event:                   Chain of Custody #19435 (25-4-0600 5)
+             09/04/2025 10:29:                 Sample Collected by Melissa D. Rosch (Intact)
+             09/05/2025 13:49:                 Sample Delivered to kylo (Intact)
+             09/08/2025 13:30:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  09/05/2025 Sample 25-4-0601 4
+             Original Event:                   Chain of Custody #19436 (25-4-0601 4)
+             09/04/2025 10:29:                 Sample Collected by Melissa D. Rosch (Intact)
+             09/05/2025 13:49:                 Sample Delivered to kylo (Intact)
+             09/08/2025 13:30:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  09/05/2025 Sample 25-4-0602 2
+             Original Event:                   Chain of Custody #19437 (25-4-0602 2)
+             09/04/2025 10:29:                 Sample Collected by Melissa D. Rosch (Intact)
+             09/05/2025 13:49:                 Sample Delivered to kylo (Intact)
+             09/08/2025 13:30:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  09/05/2025 Sample 25-4-0603 3
+             Original Event:                   Chain of Custody #19438 (25-4-0603 3)
+             09/04/2025 10:29:                 Sample Collected by Melissa D. Rosch (Intact)
+             09/05/2025 13:49:                 Sample Delivered to kylo (Intact)
+             09/08/2025 13:30:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  09/05/2025 Sample 25-4-0604 6
+             Original Event:                   Chain of Custody #19439 (25-4-0604 6)
+             09/04/2025 10:29:                 Sample Collected by Melissa D. Rosch (Intact)
+             09/05/2025 13:49:                 Sample Delivered to kylo (Intact)
+             09/08/2025 13:30:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  09/05/2025 Sample 25-4-0605 1
+             Original Event:                   Chain of Custody #19440 (25-4-0605 1)
+             09/04/2025 10:29:                 Sample Collected by Melissa D. Rosch (Intact)
+             09/05/2025 13:49:                 Sample Delivered to kylo (Intact)
+             09/08/2025 13:30:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 10/29/2026)
+No holds found
+
+
+                  This record was generated on October 29, 2026, 11:39 AM EDT. Information displayed may contain errors or omissions.
+                                  Official records may only be obtained directly from the Office of Indiana State Chemist.
+

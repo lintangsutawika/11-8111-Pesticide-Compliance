@@ -1,0 +1,476 @@
+                     This record was generated on October 29, 2026, 11:09 AM EDT. Information displayed may contain errors or omissions.
+                                     Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS25-0172
+    Agency         Office of Indiana State Chemist
+
+  Department       Pesticide
+
+   Originated      06/20/2025
+
+  Assigned To      Aaron P. Kreider
+
+     Status        Closed
+
+
+Involved Parties
+              Complainant             Mary Logan
+                                      Hagerstown, IN 47346
+
+              Respondent              Ted Jester
+                                      New Castle, IN 47362
+
+
+
+Overviews
+  04/09/2026 Investigation Summary
+             The report from the OISC residue lab shows ingredients from Mr. Jester's application were detected in the samples collected from
+             Mrs. Logan's property. The report from PPDL shows the injury to Mrs. Logan's vegetation was consistent with the ingredients in
+             Mr. Jester's application. Based on the evidence, Mr. Jester's application drifted onto Mrs. Logan's property and led to the
+             observed injury.
+                Submitted By:                     Aaron P. Kreider
+                Role:                             Investigator
+                Drift:                            Confirmed
+
+  04/13/2026 Disposition Summary
+             Ted Jester was cited for violation of section 65(20) of the Indiana Pesticide Use and Application Law for applying a pesticide in a
+             manner that allowed it to drift from the target site in a sufficient quantity to cause an adverse effect to a nontarget site. A civil
+             penalty in the amount of $500.00 was assessed for this violation pursuant to I.C. 15-16-5-66(C)(8). Consideration was given to the
+             fact a general use pesticide was involved and there was an adverse effect. However, the civil penalty was reduced to $400.00.
+             Consideration was also given to the fact Ted Jester cooperated during the investigation.
+                Submitted By:                     Paul Jay Kelley
+                Role:                             Compliance Officer
+
+
+Chronology of Events
+  06/20/2025 Intake Referral Filed
+                 On June 20, 2025 Mary Logan contacted OISC to state that she believes her lawn and flowers have been injured by a
+                 neighboring agricultural herbicide application.
+                Original Event:                   Intake Referral (Pesticide) #3779
+                Complainant:                      Mary Logan
+                Respondent:                       Unknown
+                Submitted By:                     Garret A. Creason
+                Assigned To:                      Aaron P. Kreider
+
+  06/20/2025 Case Created
+             Original Event:                      Case PS25-0172
+             Submitted By:                        Garret A. Creason
+             Assigned To:                         Aaron P. Kreider
+
+  06/20/2025 Investigator Called Complainant
+                Communication
+                    On June 20, 2025, I spoke with Mary Logan regarding her complaint. She stated approximately two weeks ago she witnessed
+                    someone spraying the borders of a neighboring hay field. Mrs. Logan stated she stopped the applicator and asked him not to
+                    spray her property because it had happened in the past. She stated the application injured a portion of her lawn and nearby
+                    flowers. Mrs. Logan stated the applicator was using a tank in the back of a John Deere UTV. She stated she has photographs
+                    that were taken after she noticed the injury.
+          Original Event:                    Investigation Activity (Pesticide) #8671
+          Subject:                           Mary Logan
+          Submitted By:                      Aaron P. Kreider
+
+06/20/2025 Investigator Received Fax/Email from Complainant
+          Photographs
+              After our initial conversation, Mrs. Logan sent me photographs from before and after the application. She also sent a video
+              from her doorbell camera showing the application. The video shows a UTV approaching the affected area on June 2, 2025 at
+              2:23 PM.
+                    Attachments
+
+
+
+
+                               File 175304        File 175305          File 175306      File 175307        File 175308         File 175309
+
+
+
+
+                               File 175310        File 175311          File 175312      File 175313        File 175314
+
+                            File 175315; Doorbell Video (M. Logan).mp4
+                               https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oP6/1oU8/JBF/U_WT2yazziUIULju5DFmS7WLqWGxwNzn0SCgZZ.sTXM-
+
+          Original Event:                    Investigation Activity (Pesticide) #8704
+          Subject:                           Mary Logan
+          Submitted By:                      Aaron P. Kreider
+
+06/27/2025 Investigator Met with Complainant
+          Interaction
+              On June 27, 2025, I met Mrs. Logan and her husband at their residence. I had them show me the injured area that led to their
+              complaint. There was a brown patch of grass that was wider at the fence and became narrower as it moved across the Logan
+              property. The Hosta next to the injured grass area had brown leaves on its side closest to the fence. The nearby rose had
+              brown spots on its leaves.
+          Photographs
+              During my on-site investigation, I collected the following photographs. Figure 1 shows the fence row that separates the Logan
+              property (Right) and the target property (Left). Figures 2-4 show the injury that led to Mrs. Logan's complaint.
+Figure 1 (File 175365)
+
+
+
+
+Figure 2 (File 175366)
+           Figure 3 (File 175369)
+
+
+
+
+           Figure 4 (File 175374)
+
+
+
+
+          Attachments
+              File 175364; DSC_0001.JPG
+              File 175367; DSC_0004.JPG
+              File 175368; DSC_0005.JPG
+              File 175370; DSC_0007.JPG
+              File 175371; DSC_0008.JPG
+              File 175372; DSC_0009.JPG
+              File 175373; DSC_0010.JPG
+              File 175375; DSC_0012.JPG
+Original Event:              Investigation Activity (Pesticide) #8711
+Subject:                     Mary Logan
+Submitted By:                Aaron P. Kreider
+06/27/2025 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #3137
+           Client:                   Mary Logan
+           Firm Representative:      Mary Logan
+           Submitted By:             Aaron P. Kreider
+           Attachments:              File 175399; NOI (M. Logan).pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oP6/1oVO/JD1/ruKfLEdKgIKeGfU7JJrafenqtXUj3QovF
+                                            Ob018G_kBA-
+
+
+06/27/2025 Residue Samples Collected
+           Original Event:         Residue Collection #334125 (25-4-0035 0)
+           Client:                 Mary Logan
+           Submitted By:           Aaron P. Kreider
+           Sample:                 25-4-0035 0 | Veg; Grab; Grass; OFF-T
+           Sample:                 25-4-0036 6 | Soil; Grab; 4-6"; Affected Area; OFF-T
+           Sample:                 25-4-0037 8 | Veg; Grab; Grass; Target
+           Sample:                 25-4-0038 4 | Soil; Grab; 4-6"; Target
+           Sample:                 25-4-0039 7 | Veg; Ctrl; Maple; OFF-T, Back Yard
+
+06/27/2025 External Lab Sample Collected
+              Following my on-site investigation, I submitted the photographs I collected for analysis by the Plant and Pest Diagnostic Lab
+              (PPDL) at Purdue.
+             Original Event:                 External Lab Sample Collection #334169 (X25-F55EC3)
+             Client:                         Mary Logan
+             Submitted By:                   Aaron P. Kreider
+             Lab:                            Purdue Plant and Pest Diagnostic Laboratory
+             Sample:                         X25-F55EC3 | This sample was digital and only consisted of photographs.
+             Attachments:                    File 175400; PPDL-3-OISC (PS25-0172).pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oP6/1oVP/JD2/d.FljRWTMnhEj3ffp0DdCHIoFMPMixY
+                                                    G1Ptg52FCAwk-
+
+
+06/27/2025 Sample Collection Diagram
+             Activity
+                 This diagram shows the locations where samples were collected.
+                      Sample Collection Diagram (File 189987)
+
+
+
+
+           Original Event:                 Investigation Activity (Pesticide) #8716
+           Submitted By:                   Aaron P. Kreider
+
+07/15/2025 Investigator Called Target
+           Communication
+               On July 15, 2025, I contacted Ted Jester regarding Mrs. Logan's complaint. Mr. Jester confirmed he rents the pasture next to
+               Mrs. Logan's and stated he made the application to the fence row. He stated the incident was an accident and he wasn't
+               being as careful as he usually is. Mr. Jester stated he was applying Roundup and 2,4-D. He stated he would visit the the
+               Logan's and attempt to remedy the situation.
+           Original Event:                 Investigation Activity (Pesticide) #8854
+           Subject:                        Ted Jester
+           Submitted By:                   Aaron P. Kreider
+
+07/15/2025 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #3200
+           Client:                   Ted Jester
+           Firm Representative:      Ted Jester
+           Submitted By:             Aaron P. Kreider
+           Attachments:              File 177032; OISC Notice of Inspection (T. Jester).pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oP6/1pnx/K3m/RM0ur2lkTtR1Iwiq13HVWxNYr.gJmB8
+                                            HS_XqaV8aGeU-
+
+
+07/15/2025 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #1023
+           Submitted By:             Aaron P. Kreider
+           Target Analyte:           Cornerstone Plus
+           Target Analyte:           2,4-D LV6
+           PPLS Labels:
+                                             001381-00192-20201201.pdf
+                                               https://www3.epa.gov/pesticides/chem_search/ppls/001381-00192-20201201.pdf
+
+                                             001381-00250-20171213.pdf
+                                               https://www3.epa.gov/pesticides/chem_search/ppls/001381-00250-20171213.pdf
+
+
+07/16/2025 Target Called Investigator
+            Communication
+                 On July 16, 2025, I received a call from Mr. Jester. He stated he visited with Mrs. Logan's husband and they discussed the
+                 situation. Mr. Jester stated he offered to compensate for the damages or hire a professional landscaper to repair the damage.
+                 He stated Mrs. Logan's husband declined both offers. Mr. Jester stated they came to an agreement to mow and string trim
+                 the area to prevent future incidents. He stated he gave Mrs. Logan's husband a business card to contact him with any issues
+                 in the future.
+            Original Event:                  Investigation Activity (Pesticide) #8860
+            Subject:                         Ted Jester
+            Submitted By:                    Aaron P. Kreider
+
+07/18/2025 Received External Lab Report
+              On July 18, 2025, I received a report from PPDL. The report stated, "Contact damage appears to have occurred killing the
+              grass and damaging the hostas next to a shed on the complainant's [property], showing a clear drift pattern. The rose shows
+              possible injury as well, but the majority of leaves have holes and window-paning which is caused by Japanese beetle and rose
+              sawfly larvae feeding."
+            Original Event:                  External Lab Report #334170 (X25-F55EC3)
+            Submitted By:                    Aaron P. Kreider
+            Sample:                          X25-F55EC3
+            Attachments:                     File 178026; PS25-0172 PPDL Report.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oP6/1oVQ/Kjo/OZOpLwnZH6NqVpH48AKdmqG4ZiaIa
+                                                    OIB1A0yKEzzYX4-
+
+
+10/30/2025 Received Residue Lab Report Current
+            Investigatory Summary
+                 This report shows the ingredients from Mr. Jester's application were found in the samples collected from the affected area of
+                 Mrs. Logan's property.
+            First Page of Lab Report
+
+
+
+
+            Original Event:                  Residue Lab Report #345358 (334125-R3360)
+            Submitted By:                    SYSTEM
+            Lab Report:                      Lab Report 334125-R3360.pdf
+03/13/2026 Wind Data Researched
+              The following data shows weather conditions during Mr. Jester's application. It shows winds were blowing away from Mrs.
+              Logan's property during the application.
+            New Castle - Henry County Municipal Airport
+                New Castle, Indiana (8.75 miles WSW of site)
+                Time    Temp (°F) Direction Speed (mph) Gust (mph)
+                 2:15 PM 68              W           6                0
+                 2:35 PM 70              WNW         5                0
+
+            Attachments
+                 File 189989; ISUM Data 6.2.25 (KUWL).pdf
+                    https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oP6/1tNb/Nql/I3MBEX78H5cdWomVPYOJcHBEZwVCKfKT7nQQQ.o951k-
+
+            Original Event:                        Wind Data #320
+            Submitted By:                          Aaron P. Kreider
+            Date of Weather:                       06/02/2025
+
+03/20/2026 Investigator Received Fax/Email from Target
+            Investigation Inquiry
+                On March 20, 2026, I received a Pesticide Investigation Inquiry (PII) from Mr. Jester. The wind data provided shows winds
+                were blowing away from Mrs. Logan's property during the application.
+                      Attachments
+                          File 190473; PS25-0172 PII (T. Jester).pdf
+                             https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oP6/1tWf/Ny9/s7PGpqyZh1z5YWDrERdjLWd3CgBx4mi0wUCqJqI1oSE-
+
+                 Inquiry Overview
+                      Non-Certified Applicator Ted Jester
+                      Application Type         Farmer
+                      Target Field             Fencerow
+
+                 Tank Mix
+                      Product                EPA         Rate
+                      Cornerstone Plus 1381-192 2% solution
+                      2,4-D LV6              1381-250 2% solution
+
+                 Application Date
+                      Date           Start     End
+                      06/02/2025 2:23 PM 2:24 PM
+
+                 Air Conditions
+                      Time Direction
+                      Start W
+                      End W
+            Original Event:                        Investigation Activity (Pesticide) #9645
+            Subject:                               Ted Jester
+            Submitted By:                          Aaron P. Kreider
+            PPLS Labels:                           001381-00192-20201201.pdf
+                                                      https://www3.epa.gov/pesticides/chem_search/ppls/001381-00192-20201201.pdf
+
+                                                   001381-00250-20171213.pdf
+                                                     https://www3.epa.gov/pesticides/chem_search/ppls/001381-00250-20171213.pdf
+
+
+03/23/2026 Investigator Reviewed Label
+            Label Use
+                I reviewed the labels for the products Mr. Jester used to make his application. No label violations could be documented.
+                      Attachments
+                          File 190479; 2,4-D LV6 Label.pdf
+                             https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oP6/1tWi/Nyf/Fbv9293p_0Azwbpcwu41tqlaEDg4ozSPq_6a93u8Ie8-
+
+                              File 190478; Cornerstone Plus Label.pdf
+                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oP6/1tWi/Nye/UGxBWPXA1iyQtjw1uG5YlOwO6mODkKIAvvnooGxbXao-
+
+            Original Event:                        Investigation Activity (Pesticide) #9646
+            Submitted By:                          Aaron P. Kreider
+            PPLS Labels:
+                                               001381-00192-20201201.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/001381-00192-20201201.pdf
+
+                                               001381-00250-20171213.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/001381-00250-20171213.pdf
+
+
+04/13/2026 Proposed Judgement; Civil Penalty Assessed
+             Civil Penalty
+                 Ted Jester was cited for violation of section 65(20) of the Indiana Pesticide Use and Application Law for applying a pesticide
+                 in a manner that allowed it to drift from the target site in a sufficient quantity to cause an adverse effect to a nontarget site. A
+                 civil penalty in the amount of $500.00 was assessed for this violation pursuant to I.C. 15-16-5-66(C)(8). Consideration was
+                 given to the fact a general use pesticide was involved and there was an adverse effect. However, the civil penalty was
+                 reduced to $400.00. Consideration was also given to the fact Ted Jester cooperated during the investigation.
+             Original Event:                   Judgement #2213
+             Primary:                          Ted Jester
+             Submitted By:                     Paul Jay Kelley
+             Legal Citation:                   IC 15-16-5-65(20)
+             Penalty Amount:                   400
+
+05/06/2026 Notice of Proposed Enforcement Mailed to Target
+              Disclosure Notice sent via email only to Ted Jester (tjester@nltc.net)
+             Original Event:                   Outgoing Mail #5272
+             To:                               Ted Jester
+             Submitted By:                     Joni D. Herman
+             Enclosed:                         Notice of Proposed Enforcement
+             Attachments:                      File 194003; PS25-0172 Disclosure Notice to Ted Jester 5-6-26 - Mitigated CP.docx
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oP6/1v8t/Ot5/lMzG8uZC1eTDdCkRb4eZXegJt.UWlAC
+                                                      OAcHqDq6fqlY-
+
+                                               File 194004; PS25-0172 EMAIL Disclosure Notice to Ted Jester 5-6-26.pdf
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oP6/1v8t/Ot6/oSHKbafmpGP.sA0jZo4RNzbU2Rnqi6f2
+                                                      yHJaWkaUH9c-
+
+
+05/07/2026 Target Called Investigator
+             Communication
+                 On May 7, 2026, Mr. Jester contacted me to discuss the investigation. He stated he had looked at wind data that showed
+                 winds were blowing away from Mrs. Logan's property during the application. I explained to Mr. Jester the winds were not the
+                 reason for the violation. I went over the OISC lab report, on-site photographs, and PPDL report to show Mr. Jester drift with
+                 an adverse effect was documented. Mr. Jester stated he would like to move forward with the appeal process. I stated I would
+                 have the Interim Compliance Officer contact him.
+             Original Event:                   Investigation Activity (Pesticide) #9832
+             Subject:                          Ted Jester
+             Submitted By:                     Aaron P. Kreider
+
+05/07/2026 Compliance Activity
+             On May 7, 2026, I spoke with Ted Jester. Mr. Jester was upset for receiving a civil penalty. After a very cordial conversation,
+             Mr. Jester stated he did not want to file an appeal. Mr. Jester stated he just want to vent his frustrations.
+             Original Event:                   Compliance Activity #2781
+             Primary:                          Ted Jester
+             Submitted By:                     Paul Jay Kelley
+
+05/21/2026 Judgement; Civil Penalty Assessed
+             Civil Penalty
+                 Ted Jester was cited for violation of section 65(20) of the Indiana Pesticide Use and Application Law for applying a pesticide
+                 in a manner that allowed it to drift from the target site in a sufficient quantity to cause an adverse effect to a nontarget site. A
+                 civil penalty in the amount of $500.00 was assessed for this violation pursuant to I.C. 15-16-5-66(C)(8). Consideration was
+                 given to the fact a general use pesticide was involved and there was an adverse effect. However, the civil penalty was
+                 reduced to $400.00. Consideration was also given to the fact Ted Jester cooperated during the investigation.
+             Original Event:                   Judgement #2234
+             Primary:                          Ted Jester
+             Submitted By:                     Paul Jay Kelley
+             Legal Citation:                   IC 15-16-5-65(20)
+             Penalty Amount:                   400
+
+05/29/2026 Notice of Enforcement Mailed to Target
+              Final Determination sent via certified mail and email.
+               Original Event:                 Outgoing Mail #5405
+               To:                             Ted Jester
+               Submitted By:                   Joni D. Herman
+               USPS:                           7022 3330 0001 1980 1536
+               Enclosed:                       Notice of Enforcement
+               Attachments:                    File 197173; PS25-0172 EMAIL Final Enf to Ted Jester 5-29-26.pdf
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oP6/1w08/Pid/hW0GKGKC817R_AFiRDCUiJ6JRuQ_t
+                                                      CMl_vqNrIRQwvU-
+
+                                               File 197172; PS25-0172 Final Enf to Ted Jester 5-29-26 - Mitigated CP.docx
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oP6/1w08/Pic/DJXtHOXUxWYZ2JVniTMKAUxMMYmg
+                                                      tG_1.En_G_7BlkE-
+
+
+  06/06/2026 Received Mail Confirmation for Target
+             Original Event:          Compliance Receipt #3349
+             Subject:                 Ted Jester
+             Submitted By:            Jacob A. Hatfield
+             USPS:                    7022 3330 0001 1980 1536
+             Received:                06/06/2026
+             Attachments:             File 197759; CM 7022 3330 0001 1980 1536 - Ted Jester - PS25-0172 - Received 6-6-2026.pdf
+                                         https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oP6/1wb6/PrF/PiYdGRBc1q4VpCKjNWWIg9z4IiJpLj.
+                                             WHpZtJTmSZ0c-
+
+
+  06/09/2026 Received Penalty Payment for Target
+             Original Event:         Compliance Receipt #3344
+             Subject:                Ted Jester
+             Submitted By:           Jacob A. Hatfield
+             Payment Expected:       $400.00
+             Payment Received:       $400.00
+             Attachments:            File 197428; PS25-0172 - Ted Jester - CP Received 6-9-2026.pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oP6/1w5H/Pmk/cfFu0Siotxy7SCCFjCz0RPd4ZygcV1r
+                                            8B3IsO1Dv1ok-
+
+
+  06/29/2026 Notice of Case Closure Mailed to Complainant
+                A case-closed notification was also sent via email to Mrs. Logan.
+               Original Event:                 Outgoing Mail #5491
+               To:                             Mary Logan
+               Submitted By:                   Jacob A. Hatfield
+               Enclosed:                       Notice of Case Closure
+               Attachments:                    File 199188; PS25-0172 - Mary Logan - Case Closed Letter 6-29-2026.docx
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oP6/1wLg/POI/YIHvZkBbCVf.BxzToBpVFyxcT1n9EwV
+                                                      OqN3UXPmddF0-
+
+
+  06/29/2026 Notice of Case Closure Mailed to Target
+                A case-closed notification was also sent via email to Mr. Jester.
+               Original Event:                 Outgoing Mail #5492
+               To:                             Ted Jester
+               Submitted By:                   Jacob A. Hatfield
+               Enclosed:                       Notice of Case Closure
+               Attachments:                    File 199189; PS25-0172 - Ted Jester - Case Closed Letter 6-29-2026.docx
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oP6/1wLh/POJ/5i0fgYP6fD6390.WqyQbdmft4JTEQmu
+                                                      tcsrRQx_JY94-
+
+
+
+Chain of Custody
+  06/27/2025 Sample 25-4-0035 0
+             Original Event:                   Chain of Custody #18728 (25-4-0035 0)
+             06/27/2025 10:20:                 Sample Collected by Aaron P. Kreider (Intact)
+             06/27/2025 16:45:                 Sample Delivered to Kylo (Intact)
+             07/01/2025 11:39:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/27/2025 Sample 25-4-0036 6
+             Original Event:                   Chain of Custody #18729 (25-4-0036 6)
+             06/27/2025 10:20:                 Sample Collected by Aaron P. Kreider (Intact)
+             06/27/2025 16:45:                 Sample Delivered to Kylo (Intact)
+             07/01/2025 11:39:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+  06/27/2025 Sample 25-4-0037 8
+             Original Event:                   Chain of Custody #18730 (25-4-0037 8)
+             06/27/2025 10:20:                 Sample Collected by Aaron P. Kreider (Intact)
+             06/27/2025 16:45:                 Sample Delivered to Kylo (Intact)
+             07/01/2025 11:39:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/27/2025 Sample 25-4-0038 4
+             Original Event:                   Chain of Custody #18731 (25-4-0038 4)
+             06/27/2025 10:20:                 Sample Collected by Aaron P. Kreider (Intact)
+             06/27/2025 16:45:                 Sample Delivered to Kylo (Intact)
+             07/01/2025 11:39:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/27/2025 Sample 25-4-0039 7
+             Original Event:                   Chain of Custody #18732 (25-4-0039 7)
+             06/27/2025 10:20:                 Sample Collected by Aaron P. Kreider (Intact)
+             06/27/2025 16:45:                 Sample Delivered to Kylo (Intact)
+             07/01/2025 11:39:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 10/29/2026)
+No holds found
+
+
+                  This record was generated on October 29, 2026, 11:09 AM EDT. Information displayed may contain errors or omissions.
+                                  Official records may only be obtained directly from the Office of Indiana State Chemist.
+

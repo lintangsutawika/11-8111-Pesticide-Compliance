@@ -1,0 +1,178 @@
+                    This record was generated on October 29, 2026, 10:59 AM EDT. Information displayed may contain errors or omissions.
+                                    Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS26-0150
+    Agency        Office of Indiana State Chemist
+
+  Department      Pesticide
+
+   Originated     05/12/2026
+
+  Assigned To     Garret A. Creason
+
+    Status        Closed
+
+
+Involved Parties
+             Complainant              Gary Hoyle
+                                      Newburgh, IN 47630
+
+             Respondent               Unknown
+
+
+Overviews
+  05/19/2026 Investigation Summary
+             On May 13, 2026 I conducted a site visit of Mr. Hoyles' property and observed symptoms of growth regulator herbicide
+             exposure. Based on the on-site investigation and the PPDL report it appears that the injury is from a volatility event and cold
+             injury.
+                Submitted By:                     Garret A. Creason
+                Role:                             Investigator
+
+  07/15/2026 Disposition Summary
+             This was a documentary pesticide exposure investigation only. No evidence was collected to assess the potential source of the
+             exposure or whether pesticides were used consistent with state or federal pesticide laws and regulations.
+                Submitted By:                     Aaron P. Kreider
+                Role:                             Compliance Officer
+
+
+Chronology of Events
+  05/11/2026 Intake Referral Filed
+                 Gary Hoyle stated he has extensive injury to the plants on his property from drift of a herbicide application made to a
+                 neighboring farm field.
+                Original Event:                   Intake Referral (Pesticide) #4071
+                Complainant:                      Gary Hoyle
+                Respondent:                       Unknown
+                Submitted By:                     Joseph D. Becovitz
+                Assigned To:                      Garret A. Creason
+
+  05/12/2026 Investigator Called Complainant
+                Communication
+                    On May 12, 2026 I spoke with Mr. Hoyle and set up a time for a site visit at his property for May 13, 2026.
+                Original Event:                   Investigation Activity (Pesticide) #9854
+                Subject:                          Gary Hoyle
+                Submitted By:                     Garret A. Creason
+
+  05/12/2026 Case Created
+             Original Event:                      Case PS26-0150
+             Submitted By:                        Joseph D. Becovitz
+             Assigned To:                         Garret A. Creason
+
+  05/13/2026 Investigator Met with Complainant
+           Communication
+               On May 13, 2026 I met with Mr. Hoyle at his residence. While on site Mr. Hoyle walked me around his property and showed
+               me the affected vegetation. While on site I observed trees such as red bud and box elder to have cupped and curled
+               leaves consistent with a growth regulator exposure. However, the affected trees were spread sporadically throughout his
+               property. Other trees and plants including maples did not show any symptoms of herbicide exposure. I explained to Mr.
+               Hoyle that the sporadic injury was not indicative of a direct pesticide particle drift, but rather likely caused by a volatility
+               event. With the information I provided to Mr. Hoyle, he decided to go with a documentary investigation rather than a full
+               investigation.
+
+               While on site I collected a PPDL sample and photographs.
+           Original Event:                  Investigation Activity (Pesticide) #9876
+           Subject:                         Gary Hoyle
+           Submitted By:                    Garret A. Creason
+
+05/13/2026 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #3798
+           Client:                   Gary Hoyle
+           Firm Representative:      Gary Hoyle
+           Submitted By:             Garret A. Creason
+           Photos:
+
+
+
+
+                                                File 195643
+
+05/13/2026 Scope of Investigation Changed
+           Documentary Case
+               Investigation changed from Full to Documentary.
+           Original Event:                  Investigation Change #896
+           Submitted By:                    Garret A. Creason
+
+05/13/2026 External Lab Sample Collected
+           Original Event:          External Lab Sample Collection #359776 (X26-2713FC)
+           Client:                  Gary Hoyle
+           Submitted By:            Garret A. Creason
+           Lab:                     Purdue Plant and Pest Diagnostic Laboratory
+           Sample:                  X26-2713FC | Vegetation Sample collected for PPDL Analysis.
+           Attachments:             File 195673; PPDL submission PS26-0150.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1vm6/1vAQ/OU1/5nnTv76OfY9boqmPbiPHev0K.YSn
+                                           wtePjzkmK5psi4U-
+
+           Photos:
+
+
+
+
+                                                File 195645          File 195646          File 195647         File 195648
+
+
+
+
+                                                File 195649          File 195650          File 195651         File 195652
+
+
+
+
+                                                File 195653          File 195654          File 195655         File 195656
+                                                  File 195657         File 195658        File 195659         File 195660
+
+
+
+
+                                                  File 195661         File 195662        File 195663         File 195664
+
+
+
+
+                                                  File 195665         File 195666        File 195667         File 195668
+
+
+
+
+                                                  File 195669         File 195670        File 195671         File 195672
+
+  05/15/2026 Received External Lab Report
+                PPDL report stated:
+
+                   "The sample and photos show multiple plant species, including box elder, that have stunted, curled foliage. These
+                   symptoms are suggestive of exposure to a growth regulator herbicide. Some foliage also has necrotic foliage, which
+                   appears to be related to cold damage. It is not clear based on the photos.
+                   No diseases or insects were observed that might contribute to the deformed foliage."
+              Original Event:                 External Lab Report #359777 (X26-2713FC)
+              Submitted By:                   Garret A. Creason
+              Sample:                         X26-2713FC
+              Attachments:                    File 195674; FinalReport_PS26-0150.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1vm6/1vAR/OU2/3RHRv8BxpkSE2NqmWHURkqSW
+                                                     cxffRaxYIO7JkqTTY8Y-
+
+
+  07/15/2026 Case Closed; Documentary Only
+                This was a documentary pesticide exposure investigation only. No evidence was collected to assess the potential source
+                of the exposure or whether pesticides were used consistent with state or federal pesticide laws and regulations.
+              Original Event:                 Compliance Activity #2884
+              Submitted By:                   Aaron P. Kreider
+
+  07/16/2026 Notice of Case Closure Mailed to Complainant
+             Original Event:         Outgoing Mail #5527
+             To:                     Gary Hoyle
+             Submitted By:           Jacob A. Hatfield
+             Enclosed:               Notice of Case Closure
+             Attachments:            File 200885; PS26-0150 - Gary Hoyle - Case Closed Documentary Only Letter - 7-16-
+                                          2026.docx
+                                        https://ocm.oisc.purdue.edu/p/f/i/6Qf/1vm6/1xdD/Qg5/cQKwS19wfwaRjCvuLdx7OJM0WG
+                                            QBNxuM0TbhuMgy210-
+
+
+
+Chain of Custody
+No electronic chain of custody (CoC) found. Refer to paper CoC in instances where samples were collected.
+Outstanding Holds (as of 10/29/2026)
+No holds found
+
+
+                 This record was generated on October 29, 2026, 10:59 AM EDT. Information displayed may contain errors or omissions.
+                                 Official records may only be obtained directly from the Office of Indiana State Chemist.
+

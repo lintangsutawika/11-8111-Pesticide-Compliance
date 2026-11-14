@@ -1,0 +1,398 @@
+                     This record was generated on October 29, 2026, 08:38 AM EDT. Information displayed may contain errors or omissions.
+                                     Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS25-0277
+    Agency         Office of Indiana State Chemist
+
+  Department       Pesticide
+
+   Originated      08/18/2025
+
+  Assigned To      Garret A. Creason
+
+     Status        Closed
+
+
+Involved Parties
+              Complainant              Shawn Bryant
+                                       Hebron, IN 46341
+
+              Respondent               Joshua J Perzee
+                                       Wheatfield, IN 46392
+
+
+
+Overviews
+  12/08/2025 Investigation Summary
+             On August 18, 2025, Shawn Bryant contacted OISC to state he believes vegetation on his property was injured as the result of a
+             herbicide application made to an adjacent soybean field.
+                On August 20, 2025 an On-Site investigation was conducted at Mr. Bryant's property. The property was photographed and
+                residue samples were collected for analysis by the OISC Residue Lab. A sample was also collected for PPDL.
+                The applicator for the soybean field to the south was identified as Joshua Perzee. Mr. Perzee provided a PII indicating that on
+                August 9, 2025 Liberty 280 SL was applied to the soybean field to the south of the residential properties, while the wind was
+                blowing from the south toward the residential properties.
+                The OISC Residue lab detected Glufosinate on the complainant property in sufficient quantities to indicate a drift event occurred.
+                Submitted By:                     Garret A. Creason
+                Role:                             Investigator
+
+  12/10/2025 Disposition Summary
+             Joshua J. Perzee was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow label
+             directions regarding drift management. However, Joshua J. Perzee had already been cited and fined for this violative pesticide
+             application in Case PS25-0272.
+                Submitted By:                     James M. Trimble
+                Role:                             Compliance Officer
+
+
+Chronology of Events
+  08/15/2025 Case Created
+             Original Event:                      Case PS25-0272
+             Submitted By:                        Garret A. Creason
+
+  08/18/2025 Intake Referral Filed
+                 On August 18, 2025, Shawn Bryant contacted OISC to state he believes vegetation on his property was injured as the result
+                 of a herbicide application made to an adjacent soybean field.
+                Original Event:                   Intake Referral (Pesticide) #3887
+                Complainant:                      Shawn Bryant
+                Respondent:                       J Perzee Farms LLC
+                Submitted By:                     Joseph D. Becovitz
+                Assigned To:                      Melissa D. Rosch
+
+  08/18/2025 Investigator Called Complainant
+                Activity
+                    I talked to the complainant Shawn Bryant and he stated he saw some of the leaves off of his tree after a storm on Wednesday
+                    August 13th. Mr. Bryant stated he did not take any photos yet but said the south end of the property is the worst but also has
+                    damage on the trees in the front.
+           Original Event:              Investigation Activity (Pesticide) #9115
+           Subject:                     Shawn Bryant
+           Submitted By:                Melissa D. Rosch
+
+08/18/2025 Case Created
+           Original Event:              Case PS25-0277
+           Submitted By:                Joseph D. Becovitz
+           Assigned To:                 Garret A. Creason
+
+08/20/2025 Residue Samples Collected
+           Original Event:         Residue Collection #338924 (25-4-0586 1)
+           Client:                 Gary McIntire
+           Submitted By:           Melissa D. Rosch
+           Sample:                 25-4-0586 1 | Veg; Grab; Target
+           Sample:                 25-4-0587 4 | Veg; Grab; Target, buffer
+
+08/20/2025 Residue Samples Collected
+           Original Event:         Residue Collection #338940 (25-4-0596 3)
+           Client:                 Shawn Bryant
+           Submitted By:           Melissa D. Rosch
+           Sample:                 25-4-0596 3 | Veg; Ctrl; OFF-T
+           Sample:                 25-4-0597 1 | Veg; Grab; OFF-T, Grad1
+           Sample:                 25-4-0598 5 | Veg; Grab; OFF-T, Grad2
+           Sample:                 25-4-0599 2 | Veg; Grab; OFF-T, Grad3
+
+08/20/2025 External Lab Sample Collected
+           Original Event:          External Lab Sample Collection #346216 (X25-2C25D8)
+           Client:                  Shawn Bryant
+           Submitted By:            Garret A. Creason
+           Lab:                     Purdue Plant and Pest Diagnostic Laboratory
+           Sample:                  X25-2C25D8 | vegetation samples collected for PPDL analysis.
+           Attachments:             File 185045; 25-01556 MPM - 0277.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1q6m/1s48/M8B/XaDwje.DzzssuctBV0xJ.TQK5lkzHUo
+                                           KzvZRPwdrZoI-
+
+           Photos:
+
+
+
+
+                                            File 185013         File 185015        File 185016   File 185017
+
+
+
+
+                                            File 185018         File 185019        File 185021   File 185022
+
+
+
+
+                                            File 185023         File 185024        File 185027   File 185028
+
+
+
+
+                                            File 185029         File 185030        File 185031   File 185032
+                                               File 185033        File 185034        File 185036       File 185037
+
+
+
+
+                                               File 185038        File 185039        File 185040       File 185041
+
+
+
+
+                                               File 185042        File 185043        File 185044       File 185035
+
+08/20/2025 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #1053
+           Submitted By:             Melissa D. Rosch
+           Target Analyte:           Liberty
+           Target Analyte:           Dicamba
+
+08/20/2025 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #1056
+           Submitted By:             Melissa D. Rosch
+           Assigned To:              Garret A. Creason
+           Target Analyte:           Liberty
+           PPLS Labels:              007969-00448-20250603.pdf
+                                        https://www3.epa.gov/pesticides/chem_search/ppls/007969-00448-20250603.pdf
+
+
+08/25/2025 Received External Lab Report
+              PPDL report stated: "Japanese magnolia: the leaf symptoms are due in part to late summer powdery mildew infections, which
+              cause
+              early color changes and causes some leaf loss. The spots may be caused by an injury, such as a contact burn,
+              but I can't ID a specific cause.
+              Red oak: Most of the leave symptoms are due to Tubakia leaf spot, Anthracnose (Discula) and nutrient
+              deficiency but some contact burn is also possible.
+              The hosta is probably showing stress from heat and being in direct sun with gravel mulch. The leaves
+              probably burn like that every year and will have secondary fungi (anthracnose).
+              Tradescantia plants (purple flowers): Can't rule out burn but late season diseases and heat stress could be a
+              factor.
+              I can't tell much about the birch and oak trees from the photos. The oak likely has several disease problems
+              and the birch may be in decline due to all the activity around the base (soil compaction and root damage)."
+            Original Event:                External Lab Report #346218 (X25-2C25D8)
+            Submitted By:                  Garret A. Creason
+            Sample:                        X25-2C25D8
+            Attachments:                   File 185046; 25-01556 final report.pdf
+                                              https://ocm.oisc.purdue.edu/p/f/i/6Qf/1q6m/1s4a/M8C/mC.Hq_mDY.kjiuyZnieudLL0g_zu4gA.
+                                                  _csawvGJU00-
+
+
+09/23/2025 Received Residue Lab Report Current
+          First Page of Lab Report
+
+
+
+
+          Original Event:                    Residue Lab Report #341682 (338924-R3131)
+          Submitted By:                      SYSTEM
+          Lab Report:                        Lab Report 338924-R3131.pdf
+
+11/17/2025 Investigator Called Applicator
+          Communication
+              On November 17, 2025 I spoke with Mr. Perzee about the application made to the field in question. Mr. Perzee confirmed that
+              only Liberty(Glufosinate) was applied to the field. I emailed him the PII and he stated that he would fill it out and send it back.
+          Original Event:                    Investigation Activity (Pesticide) #9406
+          Subject:                           J Perzee Farms LLC
+          Submitted By:                      Garret A. Creason
+
+11/21/2025 Investigator Received Fax/Email from Applicator
+          Investigation Inquiry
+              On November 21, 2025 I received the completed PII from Mr. Perzee which indicated his application occurred on August 9,
+              2025 while the wind was blowing from the south, towards the residential properties.
+                    Attachments
+
+
+
+
+                              File 185735
+
+               Inquiry Overview
+                    Certified Applicator Josh Perzee
+
+               Tank Mix
+                    Product         EPA        Rate
+                    Liberty 280 SL 7969-448 32 oz/ac
+
+               Application Date
+                    Date         Start End
+                    08/09/2025 6:59 10:59
+
+               Air Conditions
+                    Time Direction Speed
+                    Start CALM       0mph
+                    End S            5mph
+
+          Original Event:                    Investigation Activity (Pesticide) #9439
+          Subject:                           Joshua J Perzee
+          Submitted By:                      Garret A. Creason
+          PPLS Labels:                       007969-00448-20250603.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/007969-00448-20250603.pdf
+11/21/2025 New Respondent Identified
+           Respondent Identified
+               On November 21, 2025 I received the PII from Mr. Perzee that confirmed he was the applicator to the target field.
+           Original Event:                  Investigation Change #770
+           Respondent:                      Joshua J Perzee
+           Submitted By:                    Garret A. Creason
+
+11/24/2025 Received Residue Lab Report Current
+           First Page of Lab Report
+
+
+
+
+           Original Event:                  Residue Lab Report #346638 (338940-R3450)
+           Submitted By:                    SYSTEM
+           Lab Report:                      Lab Report 338940-R3450.pdf
+
+12/03/2025 Investigation Activity
+           Liberty 280 SL
+               On December 3, 2025 I reviewed the label for the pesticide product Mr. Perzee applied on August 9, 2025 to the target field
+               while the wind was blowing from the south toward the residential areas. After reviewing the label for Liberty 280 SL (EPA
+               Reg# 7969-448, active ingredient of Glufosinate) I found the following violation:
+
+               "Sensitive Areas. The pesticide must only be applied when the potential for drift to adjacent sensitive areas(e.g., residential
+               areas, bodies of water, and known habitats for threatened or endangered species, nontarget crops) is minimal (e.g., when
+               wind is blowing away from the sensitive areas)."
+
+               Based on the evidence collected in this investigation it was found that Mr. Perzee's applied a pesticide in a manner that
+               allowed it to drift from the target site in a sufficient quantity to cause an adverse effect to nontarget sites.
+                      Attachments
+                          File 185740; Liberty 280 SL.PDF
+                             https://ocm.oisc.purdue.edu/p/f/i/6Qf/1q6m/1sie/MjO/9iysaDD2TXFV3S6PYyeWSwn3AyJ5wYZW6Fnu5WuVLnI-
+
+           Original Event:                  Investigation Activity (Pesticide) #9440
+           Subject:                         Joshua J Perzee
+           Submitted By:                    Garret A. Creason
+           PPLS Labels:                     007969-00448-20250603.pdf
+                                               https://www3.epa.gov/pesticides/chem_search/ppls/007969-00448-20250603.pdf
+
+
+12/08/2025 Investigation Activity
+           Activity
+               Map of target Field.
+                      Attachments
+                          File 186128; Map.png
+           Original Event:                  Investigation Activity (Pesticide) #9455
+           Subject:                         Joshua J Perzee
+           Submitted By:                    Garret A. Creason
+
+12/10/2025 Proposed Judgement; Citation
+           Citation
+               Joshua J. Perzee was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow
+               label directions regarding drift management. However, Joshua J. Perzee had already been cited and fined for this violative
+               pesticide application in Case PS25-0272.
+             Original Event:                  Judgement #2134
+             Primary:                         Joshua J Perzee
+             Submitted By:                    James M. Trimble
+             Legal Citation:                  IC 15-16-5-65(2)
+
+04/27/2026 Notice of Proposed Enforcement Mailed to Target
+              Disclosure Notice sent to Joshua J. Perzee via email only.
+             Original Event:                  Outgoing Mail #5251
+             To:                              Joshua J Perzee
+             Submitted By:                    Joni D. Herman
+             Enclosed:                        Notice of Proposed Enforcement
+             Attachments:                     File 192816; PS25-0277 Disclosure Notice to Joshua J. Perzee 4-27-26 - Linked to 0272.docx
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1q6m/1uQm/O9W/WqbF6S.cWP1VlHlOQ4JKUClw9fzj1
+                                                     0UsGT7VL5Soymk-
+
+                                              File 192817; PS25-0277 EMAIL Disclosure Notice to Joshua J. Perzee 4-27-26.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1q6m/1uQm/O9X/tMZ1jcbJLpjQe9yURRrw2vPW.ykrq_
+                                                     KhQpFPc0USHJ0-
+
+
+05/14/2026 Judgement; Citation
+             Citation
+                 Joshua J. Perzee was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow
+                 label directions regarding drift management. However, Joshua J. Perzee was cited and fined for this violation in Case PS25-
+                 0272.
+             Original Event:                  Judgement #2226
+             Primary:                         Joshua J Perzee
+             Submitted By:                    Aaron P. Kreider
+             Legal Citation:                  IC 15-16-5-65(2)
+
+06/22/2026 Notice of Enforcement Mailed to Target
+              Final Determination sent via certified mail and email.
+             Original Event:                  Outgoing Mail #5479
+             To:                              Joshua J Perzee
+             Submitted By:                    Jacob A. Hatfield
+             USPS:                            7017 2620 0000 1393 8391
+             Enclosed:                        Notice of Enforcement
+             Attachments:                     File 198793; PS25-0277 Final Enf to Joshua J. Perzee 6-22-26 - Linked to 0272.docx
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1q6m/1wBz/PIl/cmJ1oeL.H6AL06mXYuav4VprjZH0kW
+                                                     MrV3_iSogqtMg-
+
+                                              File 198794; PS25-0277 Final Enf to Joshua J. Perzee 6-22-26 EMAIL - Linked to 0272.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1q6m/1wBz/PIm/MWTWhcm8odjB3dBxDkvrkpnbqDKi0
+                                                     lfUZKMyivOuQFk-
+
+
+07/10/2026 Received Mail Confirmation for Target
+           Original Event:          Compliance Receipt #3376
+           Subject:                 Joshua J Perzee
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7017 2620 0000 1393 8391
+           Received:                07/10/2026
+           Attachments:             File 201156; CM 7017 2620 0000 1393 8391 - Joshua J. Perzee - PS25-0277 - 7-10-2026.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1q6m/1xi6/Qks/y.Lqe_nGEjk5iQZ.5CUN7gA6e5epGZ8P
+                                           95k3XTliAvc-
+
+
+07/27/2026 Notice of Case Closure Mailed to Complainant
+              A case-closed notification was also sent via email to Mr. Bryant.
+             Original Event:                  Outgoing Mail #5572
+             To:                              Shawn Bryant
+             Submitted By:                    Jacob A. Hatfield
+             Enclosed:                        Notice of Case Closure
+             Attachments:                     File 201691; PS25-0277 - Shawn Bryant - Case Closed Letter 7-27-2026.docx
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1q6m/1xsW/Qt5/tudKPg0ZtFw7qEZsdtPu6KyvermVNJl
+                                                     p4.sVctTv8bY-
+
+
+07/27/2026 Notice of Case Closure Mailed to Target
+              A case-closed notification was also sent via email to Mr. Perzee.
+             Original Event:                    Outgoing Mail #5573
+             To:                                Joshua J Perzee
+             Submitted By:                      Jacob A. Hatfield
+             Enclosed:                          Notice of Case Closure
+             Attachments:                       File 201693; PS25-0277 - Joshua J. Perzee - Case Closed Letter 7-27-2026.docx
+                                                   https://ocm.oisc.purdue.edu/p/f/i/6Qf/1q6m/1xsX/Qt7/auSFT0vcRNH349Em3WBTspCQlDS8n
+                                                       nwldNAzFsHE.Ck-
+
+
+
+Chain of Custody
+  08/20/2025 Sample 25-4-0586 1
+             Original Event:                    Chain of Custody #19318 (25-4-0586 1)
+             08/20/2025 00:00:                  Sample Collected by Melissa D. Rosch (Intact)
+             08/20/2025 18:39:                  Sample Delivered to kylo (Intact)
+             08/22/2025 09:45:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  08/20/2025 Sample 25-4-0587 4
+             Original Event:                    Chain of Custody #19319 (25-4-0587 4)
+             08/20/2025 00:00:                  Sample Collected by Melissa D. Rosch (Intact)
+             08/20/2025 18:39:                  Sample Delivered to kylo (Intact)
+             08/22/2025 09:45:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  08/20/2025 Sample 25-4-0596 3
+             Original Event:                    Chain of Custody #19328 (25-4-0596 3)
+             08/20/2025 18:54:                  Sample Collected by Melissa D. Rosch (Intact)
+             08/20/2025 18:54:                  Sample Delivered to kylo (Intact)
+             08/22/2025 10:45:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  08/20/2025 Sample 25-4-0597 1
+             Original Event:                    Chain of Custody #19329 (25-4-0597 1)
+             08/20/2025 18:54:                  Sample Collected by Melissa D. Rosch (Intact)
+             08/20/2025 18:54:                  Sample Delivered to kylo (Intact)
+             08/22/2025 10:45:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  08/20/2025 Sample 25-4-0598 5
+             Original Event:                    Chain of Custody #19330 (25-4-0598 5)
+             08/20/2025 18:54:                  Sample Collected by Melissa D. Rosch (Intact)
+             08/20/2025 18:54:                  Sample Delivered to kylo (Intact)
+             08/22/2025 10:45:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  08/20/2025 Sample 25-4-0599 2
+             Original Event:                    Chain of Custody #19331 (25-4-0599 2)
+             08/20/2025 18:54:                  Sample Collected by Melissa D. Rosch (Intact)
+             08/20/2025 18:54:                  Sample Delivered to kylo (Intact)
+             08/22/2025 10:45:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 10/29/2026)
+No holds found
+
+
+                   This record was generated on October 29, 2026, 08:38 AM EDT. Information displayed may contain errors or omissions.
+                                   Official records may only be obtained directly from the Office of Indiana State Chemist.
+

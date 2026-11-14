@@ -1,0 +1,249 @@
+                      This record was generated on October 29, 2026, 01:09 PM EDT. Information displayed may contain errors or omissions.
+                                      Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS25-0289
+    Agency          Office of Indiana State Chemist
+
+  Department        Pesticide
+
+   Originated       09/02/2025
+
+  Assigned To       Andrew R. Roth
+
+     Status         Closed
+
+
+Involved Parties
+              Complainant              Vernon Grider
+                                       Markleville, IN 46056
+
+                Applicator             Nathan Oliver Wood
+                                       Pendleton, IN 46064
+
+
+
+Overviews
+  12/18/2025 Investigation Summary
+             I responded to a complaint of possible herbicide drift from a farm field to the property of Vernon Grider who reported his apple
+             and peach trees were not producing fruit.
+                 Growth regulator herbicide symptoms were observed on pear and maple trees but symptoms were not widespread. Plant samples
+                 were collected for visual assessment. After a discussion with Mr. Grider, it was decided residue analysis was not necessary.
+                 I contacted Nathan Wood who confirmed he farmed the adjacent field. He indicated it was last sprayed with herbicide in early July
+                 and later provided application information.
+                 The Plant & Pest Diagnostic Lab indicated growth regulator herbicide symptoms were present on some plants. Insect damage and
+                 disease organisms were also identified as issues on the fruit trees. The report indicated the lack of fruit was related to
+                 environmental factors and not the result of herbicide exposure.
+                 While growth regulator symptoms were observed on some plants on the Grider property, the lack of pattern and the absence of
+                 symptoms from other herbicides in the tank mix suggest the symptoms were a result of volatility, not direct particle drift.
+                 Submitted By:                     Andrew R. Roth
+                 Role:                             Investigator
+
+  12/19/2025 Disposition Summary
+             No violation of the Indiana Pesticide Use & Application Law was documented. Only minor growth regulator symptoms were
+             observed on the complainant's property without a visible drift pattern or symptoms from other herbicides in the applicator's tank
+             mix.
+                 Submitted By:                     James M. Trimble
+                 Role:                             Compliance Officer
+
+
+Chronology of Events
+  09/02/2025 Intake Referral Filed
+                 Vernon Grider stated a herbicide application made to a farm field to the south of his property injured his fruit trees.
+                 Original Event:                   Intake Referral (Pesticide) #3900
+                 Complainant:                      Vernon Grider
+                 Respondent:                       Unknown
+                 Submitted By:                     Joseph D. Becovitz
+                 Assigned To:                      Andrew R. Roth
+
+  09/02/2025 Investigator Called Complainant
+                 Communication
+                     On September 2, I called and left a voice message for Vernon Grider. The next day, he called and reported his fruit trees did
+                     not produce fruit and he believed it was a result of drift from an application made to the soybean field across the road from
+                     his property.
+                 Original Event:                   Investigation Activity (Pesticide) #9176
+                 Subject:                          Vernon Grider
+                 Submitted By:                     Andrew R. Roth
+09/02/2025 Case Created
+           Original Event:                  Case PS25-0289
+           Submitted By:                    Joseph D. Becovitz
+           Assigned To:                     Andrew R. Roth
+
+09/03/2025 Investigator Met with Complainant
+           Interaction
+               On September 3, I met with Mr. Grider at his property on the north side of CR1000 in southern Madison County. He reported
+               apple and peach trees near the garden at the front of his property produced very little fruit this year. He indicated the few
+               peaches that set earlier in the year dried up and rotted after an application was made to the field across the road. A pear tree
+               in the same area of the yard was loaded with fruit but leaves and stems were distorted. Leaves on the apple trees exhibited
+               slight cupping and brown lesions. A maple near the driveway exhibited leaf strapping. While it was the end of the growing
+               season, tomato plants in the garden had been productive and were reportedly not affected. The symptoms observed are
+               consistent with exposure to growth regulator herbicides such as 2,4-D and dicamba. There was no pattern to the symptoms
+               and exposure symptoms related to other herbicide types were not observed. We discussed possible routes of exposure
+               including volatility (vapor drift) and direct particle drift.
+
+               Corn was planted in fields on the west, north and east sides of the property. Mr. Grider stated he only has drift issues from the
+               field across the road to the south. It should be noted he had the OISC investigate a drift complaint regarding an application to
+               that field in 2019. We discussed collecting plant samples for residue analysis. Mr. Grider indicated his goal was to avoid drift
+               issues in the future and to make the applicator more aware and cautious when spraying near his property. Ultimately, it was
+               decided I would follow up with the applicator and look into the application and not collect residue samples. I photographed
+               the site and collected plant samples for assessment by the Plant & Pest Diagnostic Lab (PPDL) at Purdue.
+           Photographs
+               Photos from the site and an aerial photo of the property.
+                     Attachments
+
+
+
+
+                              File 185261         File 181394         File 181395          File 181396         File 181397          File 181398
+
+
+
+
+                              File 181399         File 181400         File 181401          File 181402         File 181403          File 181404
+
+
+
+
+                              File 181405         File 181406         File 181407
+
+           Original Event:                  Investigation Activity (Pesticide) #9181
+           Subject:                         Vernon Grider
+           Submitted By:                    Andrew R. Roth
+
+09/03/2025 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #3334
+           Client:                   Vernon Grider
+           Firm Representative:      Vernon Grider
+           Submitted By:             Andrew R. Roth
+           Photos:
+
+
+
+
+                                                File 181281
+09/03/2025 New Respondent Identified
+             Respondent Identified
+                 I learned Nathan Wood farms the field south of the Grider property. I contacted Mr. Wood and informed him of the complaint.
+                 He confirmed he recently began farming the field and it was last sprayed with herbicide in early July. Mr. Wood indicated he
+                 was open to speaking with Mr. Grider regarding his concerns.
+             Original Event:                  Investigation Change #729
+             Respondent:                      Nathan Oliver Wood
+             Submitted By:                    Andrew R. Roth
+
+09/03/2025 External Lab Sample Collected
+           Original Event:          External Lab Sample Collection #340829 (X25-E62E62)
+           Client:                  Vernon Grider
+           Submitted By:            Andrew R. Roth
+           Lab:                     Purdue Plant and Pest Diagnostic Laboratory
+           Sample:                  X25-E62E62 | I collected plant samples from fruit trees on the Grider property for assessment by
+                                         the PPDL.
+           Attachments:             File 181408; 25-0289PPDLform.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1qCw/1qFf/LbW/66tnU0RYrtX6qSl7x_lSqujidwY7gN6lfs
+                                           zrBxtjLD0-
+
+
+09/04/2025 Investigator Received Fax/Email from Applicator
+             Records
+                 On September 4, I received application information from Mr. Wood via email. The email also included detailed sprayer
+                 recordings, wind data, pesticide labels and nozzle information. Mr. Wood noted that he had spoken to Mr. Grider about
+                 spraying at the site. According to the records provided, Mr. Wood sprayed the field from 941am-1126am on July 8 with a tank
+                 mix containing the following:
+
+                 -Enlist One (EPA Reg#62719-695), active ingredient 2,4-D
+                 -Outlook (EPA Reg#7969-156), active ingredient dimethenamid
+                 -Buccaneer 5 Plus (EPA Reg#55467-15), active ingredient glyphosate
+                 -Volunteer (EPA Reg#70506-484-55467), active ingredient clethodim
+                 -Crusader 2ME (EPA Reg#42750-395), active ingredient lambda cyhalothrin
+
+                 Winds were reported as blowing from the west, away from the Grider property, at 4mph during the application.
+
+                 A check of recorded wind data at the three closest official weather stations to the site was inconclusive as there were no
+                 recordings during the time of the application on July 8.
+                       Attachments
+                           File 181409; 25-0289AppInfo.pdf
+                              https://ocm.oisc.purdue.edu/p/f/i/6Qf/1qCw/1qFg/LbX/TVSqcMSPgv3u1zvlMRsKM.ylxeE7YqO6pKnCeCBDTbE-
+
+             Original Event:                  Investigation Activity (Pesticide) #9187
+             Subject:                         Nathan Oliver Wood
+             Submitted By:                    Andrew R. Roth
+
+09/05/2025 Received External Lab Report
+              Both the photos and the sample show evidence of damage from a synthetic auxin herbicide, such as 2,4-D or dicamba.
+              Corkscrew petioles and leaf distortion were noted on several of the plants, including severe twisting on pear and maple.
+
+                 Yellowing on the maple leaves could be due to glyphosate drift but I did not see that elsewhere.
+
+                 A few apple leaves had yellowing on the margins. If this is a Honeycrisp apple variety this could be Honeycrisp chlorosis, a
+                 genetic disorder:
+                 https://www.canr.msu.edu/news/honeycrisp_leaf_yellowing_showing_up_on_michigan_apples
+
+                 Many of the apple leaves had damage from insect feeding, some skeletonizing that might be from Japanese beetle, others
+                 that appear to be from caterpillar feeding. A few leaves had apple black rot (Diplodia) lesions.
+
+                 The pear sample had some fungal leaf spots. Several pear fruit were badly decayed from a combination of beetle injury (sap
+                 beetles) and fungal decay.
+
+                 The peach had a brown rot (Monilinia) infected fruit on the stem. Some minor insect feeding was also present. The amount of
+                 fruit would be more related to general care, pollination problems or weather at the time of fruit set and should not be the result
+                 of herbicide injury.
+
+                 Tom Creswell
+             Original Event:                  External Lab Report #340880 (X25-E62E62)
+             Submitted By:                    Andrew R. Roth
+             Sample:                          X25-E62E62
+               Attachments:                      File 181492; 25-0289PPDLFinalReport.pdf
+                                                    https://ocm.oisc.purdue.edu/p/f/i/6Qf/1qCw/1qG4/Ldi/VW5gBe.4.dgBB6luu_kpMSCEYCcLhz
+                                                        nyDpHcB_pBE2g-
+
+
+  12/18/2025 Investigation Activity
+               Activity
+                   While growth regulator herbicide exposure symptoms were observed on some sensitive plants on the Grider property, the
+                   lack of symptoms associated with the other herbicides in the tank mix and the PPDL report do not support an incident of
+                   direct particle drift. Rather, the symptoms are likely the result of volatility (vapor movement) from a growth regulator herbicide.
+                   A specific source was not identified. Upon examination of the labels of the pesticides applied to the adjacent field, no
+                   violation could be documented.
+               Original Event:                   Investigation Activity (Pesticide) #9476
+               Submitted By:                     Andrew R. Roth
+
+  12/19/2025 Case Closed; No Violation
+                No violation of the Indiana Pesticide Use & Application Law was documented. Only minor growth regulator symptoms were
+                observed on the complainant's property without a visible drift pattern or symptoms from other herbicides in the applicator's
+                tank mix.
+               Original Event:                   Compliance Activity #2674
+               Primary:                          Vernon Grider
+               Secondary:                        Nathan Oliver Wood
+               Submitted By:                     James M. Trimble
+
+  01/07/2026 Notice of Case Closure Mailed to Complainant
+             Original Event:          Outgoing Mail #4878
+             To:                      Vernon Grider
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 186783; PS25-0289 - Vernon Grider - Case Closed Letter 1-7-2026.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6Qf/1qCw/1sDM/MAD/lSTk8Lu144lZqQvVApszGufEQSg0k7
+                                             JR4O_N5MIG0Sc-
+
+
+  01/07/2026 Notice of Case Closure Mailed to Applicator
+             Original Event:          Outgoing Mail #4879
+             To:                      Nathan Oliver Wood
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 186784; PS25-0289 - Nathan O. Wood - Case Closed Letter 1-7-2026.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6Qf/1qCw/1sDN/MAE/S17uYLJTF5iDE5s4ocbUAsHzVWp2
+                                             4hJ_.wEJrAe9FhY-
+
+
+
+Chain of Custody
+No electronic chain of custody (CoC) found. Refer to paper CoC in instances where samples were collected.
+
+
+Outstanding Holds (as of 10/29/2026)
+No holds found
+
+
+                    This record was generated on October 29, 2026, 01:09 PM EDT. Information displayed may contain errors or omissions.
+                                    Official records may only be obtained directly from the Office of Indiana State Chemist.
+

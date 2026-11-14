@@ -1,0 +1,168 @@
+                     This record was generated on October 29, 2026, 08:40 AM EDT. Information displayed may contain errors or omissions.
+                                     Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS26-0253
+    Agency         Office of Indiana State Chemist
+
+  Department       Pesticide
+
+   Originated      07/13/2026
+
+  Assigned To      Elizabeth C. Carter
+
+     Status        Closed
+
+
+Involved Parties
+              Complainant                William Jackson
+                                         Wolcott, IN 47995
+
+
+
+Overviews
+  07/20/2026 Investigation Summary
+             On July 10, 2026, Mr. William Jackson stated a herbicide application made to the fencerow along a stretch of road killed his trees
+             and pasture grass. On July 14, I conducted my onsite investigation. The scope of the investigation was changed to documentary
+             only. I photographed the site and collected vegetation samples for the Purdue Plant and Pest Diagnostic Lab (PPDL). The PPDL
+             reported in part, "Leaf distortion consistent with a growth regulator herbicide was found on the mulberry sample. Other symptoms
+             present, along with dieback and death of plants shown in the photos likely involve other herbicides."
+                Submitted By:                      Elizabeth C. Carter
+                Role:                              Investigator
+
+  07/27/2026 Disposition Summary
+             This was a documentary pesticide exposure investigation only. No evidence was collected to assess the potential source of the
+             exposure or whether pesticides were used consistent with state or federal pesticide laws and regulations.
+                Submitted By:                      Aaron P. Kreider
+                Role:                              Compliance Officer
+
+
+Chronology of Events
+  07/10/2026 Intake Referral Filed
+                 William Jackson stated a herbicide application made to the fencerow along a stretch of road killed his trees and pasture
+                 grass.
+                Original Event:                    Intake Referral (Pesticide) #4176
+                Complainant:                       William Jackson
+                Respondent:                        Unknown
+                Submitted By:                      Joseph D. Becovitz
+                Assigned To:                       Elizabeth C. Carter
+
+  07/13/2026 Investigator Called Complainant
+                Communication
+                    On July 13, 2026, I called Mr. William Jackson and scheduled the onsite investigation for July 14 at 8 AM.
+                Original Event:                    Investigation Activity (Pesticide) #10182
+                Subject:                           William Jackson
+                Submitted By:                      Elizabeth C. Carter
+
+  07/13/2026 Case Created
+             Original Event:                       Case PS26-0253
+             Submitted By:                         Joseph D. Becovitz
+             Assigned To:                          Elizabeth C. Carter
+
+  07/14/2026 Investigator Met with Complainant
+Interaction
+   On July 14, 2026, I met with Mr. and Mrs. Jackson regarding their complaint. The Jacksons stated they first noticed dying
+   vegetation in their fence row and pasture around July 4. They were very concerned about the over-spray and it's impact on
+   their cattle and property. The Jacksons were unsure who sprayed the ditch. The scope of the investigation was changed from
+   full to documentary.
+
+   Upon inspecting the property, I observed dead and dying vegetation along the east side of 600 W, stretching for
+   approximately a quarter-mile north of the Jackson residence. Symptoms were concentrated in spots containing 'undesirable
+   trees and weeds' across the property line. While some of the affected vegetation was within the right-of-way, distinct areas
+   inside the Jackson's pasture showed clear signs of herbicide over-spray. Since it appeared the symptoms were the result of
+   vandalism, I encouraged the Jacksons to contact the sheriff's office to report the situation. (I verified with the White County
+   Highway Department that no herbicide applications had been made this year. Additionally the neighboring farmer reported no
+   herbicide applications to the Jacksons' fence row.)
+
+   I then photographed the site and collected vegetation sample for the Purdue Plant and Pest Diagnostic Lab (PPDL).
+         IMG_2233.JPG (File 200686)
+IMG_2211.JPG (File 200664)
+
+
+
+
+IMG_2223.JPG (File 200676)
+                       Attachments
+
+
+
+
+                               File 200662        File 200663          File 200665         File 200666      File 200667        File 200668
+
+
+
+
+                               File 200669        File 200670          File 200671         File 200672      File 200673        File 200674
+
+
+
+
+                               File 200675        File 200677          File 200678         File 200679      File 200680        File 200681
+
+
+
+
+                               File 200682        File 200683          File 200684         File 200685      File 200687        File 200688
+
+            Original Event:                  Investigation Activity (Pesticide) #10194
+            Subject:                         William Jackson
+            Submitted By:                    Elizabeth C. Carter
+
+07/14/2026 Scope of Investigation Changed
+            Documentary Case
+                 Mr. Jackson requested the investigation type be changed to documentary.
+            Original Event:                  Investigation Change #899
+            Submitted By:                    Elizabeth C. Carter
+
+07/16/2026 External Lab Sample Collected
+           Original Event:          External Lab Sample Collection #366044 (X26-1F83BC)
+           Client:                  William Jackson
+           Submitted By:            Elizabeth C. Carter
+           Lab:                     Purdue Plant and Pest Diagnostic Laboratory
+           Sample:                  X26-1F83BC | A variety of vegetation and photos were submitted to the Purdue Plant and Pest
+                                         Diagnostic Lab (PPDL).
+           Attachments:             File 200932; carter oisc ppdl jackson ps 26-0253.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1x7z/1xdW/QgQ/fWs2aM6f2mLRtNeNgEu9rcMVaRysPt
+                                           hUUX2pcP6Qm3Y-
+
+
+07/16/2026 Received External Lab Report
+              The PPDL report stated in part, "Leaf distortion consistent with a growth regulator herbicide was found on the mulberry
+              sample. Other symptoms present, along with dieback and death of plants shown in the photos likely involve other herbicides."
+            Original Event:                  External Lab Report #366113 (X26-1F83BC)
+            Submitted By:                    Elizabeth C. Carter
+            Sample:                          X26-1F83BC
+            Attachments:                     File 200976; ppdl final jackson.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1x7z/1xf3/Qhy/_B2sxzhTtXclq7m998jtcvYCmvYcQgGo
+                                                    cj2iWjkEu5Q-
+
+
+07/27/2026 Case Closed; Documentary Only
+              This was a documentary pesticide exposure investigation only. No evidence was collected to assess the potential source of
+              the exposure or whether pesticides were used consistent with state or federal pesticide laws and regulations.
+             Original Event:                    Compliance Activity #2895
+             Submitted By:                      Aaron P. Kreider
+
+  07/27/2026 Notice of Case Closure Mailed to Complainant
+             Original Event:          Outgoing Mail #5560
+             To:                      William Jackson
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 201659; PS26-0253 - William Jackson - Case Closed Documentary Only Letter - 7-27-
+                                           2026.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6Qf/1x7z/1xsF/Qsz/.hs7j48wpZzgnB__o5odDQh.8STWbrag
+                                             ZrslViokZK4-
+
+
+
+Chain of Custody
+No electronic chain of custody (CoC) found. Refer to paper CoC in instances where samples were collected.
+
+
+Outstanding Holds (as of 10/29/2026)
+No holds found
+
+
+                   This record was generated on October 29, 2026, 08:40 AM EDT. Information displayed may contain errors or omissions.
+                                   Official records may only be obtained directly from the Office of Indiana State Chemist.
+

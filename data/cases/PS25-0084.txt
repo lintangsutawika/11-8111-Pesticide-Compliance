@@ -1,0 +1,594 @@
+                     This record was generated on October 29, 2026, 08:36 AM EDT. Information displayed may contain errors or omissions.
+                                     Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS25-0084
+    Agency         Office of Indiana State Chemist
+
+  Department       Pesticide
+
+   Originated      05/08/2025
+
+  Assigned To      Kevin W. Gibson
+
+    Status         Closed
+
+
+Involved Parties
+             Complainant               Richard Gingerich
+                                       Nappanee, IN 46550
+
+             Respondent                Jeff B Fervida
+                                       Milford, IN 46542
+
+
+
+Overviews
+  12/02/2025 Investigation Summary
+             Complainant Richard Gingerich contacted OISC to report a pesticide application made to a neighboring farm field had drifted onto
+             his property and caused damage to his trees.
+                Agent Mack and I met with the complainant. We observed leaf cupping, burnt edges on some leaves and wilting of other
+                vegetation leaves. We took photographs of the impacted vegetation. We obtained environmental samples for submission to
+                Purdue Plant and Pest Diagnostic Lab (PPPDL) for analysis and also for the OISC residue lab for analysis.
+                Agent Mack and I met with the neighboring farmer/pesticide applicator Jeff Fervida at his request. During our conversation, Mr.
+                Fervida told us he had already had a conversation with the complainant. He said he apologized to the complainant for damaging
+                his trees and offered to pay for the damages.
+                I received a completed Pesticide Investigation Inquiry (PII) for applicator Fervida. According to the PII, Mr. Fervida applied
+                PowerMax3, 2,4-D LV6, Rancor 75 DF and Flumi 51% WDG on 5/2/25.
+                I received analysis results from PPPDL, "Contact burn type injury was noted on maple, rhubarb and strawberry included in the
+                sample. Necrotic spots with coalescing areas consistent with contact burn was noted. No disease was found. The photos show
+                leaf distortion consistent with synthetic auxin herbicide injury. Yellowing may be a symptom of nutrient problems or glyphosate
+                injury."
+                Wind data from the National Oceanic Atmospheric Administration (NOAA) weather stations within 50 miles indicated the wind was
+                blowing toward the complainant's property at the time of the pesticide application.
+                Analysis results from the OISC residue lab revealed significant amounts of the active ingredients for PowerMax3 (glyphosate),
+                Flumi 51% WDG (flumioxazin), Rancor 75DF (metribuzin) and 2,4-D LV6 (2,4-D) were found in the environmental samples
+                obtained from the complainant's property.
+                The label for PowerMax3 (EPA #524-659; active ingredient: glyphosate) reads in part, "Do not allow the herbicide solution to mist,
+                drip, drift, or splash onto desirable vegetation, as small quantities of this product can cause severe damage or destruction to the
+                crop, plants, or other vegetation on which application was not intended.
+                Jeff Fervida was in violation of the label for PowerMax3 (EPA #524-659; active ingredient: glyphosate) when he allowed it to "mist,
+                drip, drift or splash onto desirable vegetation" on the complainant's property.
+                Jeff Fervida was in violation of the label for Shredder 2, 4-D LV6 (EPA #1381-250; active ingredient; 2, 4-D) when he applied this
+                product while the wind direction favored off-target deposition and there were sensitive areas (including, but not limited to,
+                residential areas, bodies of water, known habitat for non-target species, non-target crops) within 250 feet downwind."
+                Jeff Fervida was in violation of the label for Flumi 51% WDG(EPA #95055-14; active ingredient: flumioxazin) when he allowed it to
+                drift to adjacent sensitive areas (e.g. residential areas, bodies of water, known habitat for threatened or endangered species, non-
+                target crops) while the wind is blowing away toward the sensitive areas).
+                Jeff Fervida was in violation of the label for Rancor 75 DF (EPA #91234-57; active ingredient: metribuzin) when he allowed it to
+                drift to adjacent sensitive areas (e.g. residential areas, bodies of water, known habitat for threatened or endangered species, non-
+                target crops) while the wind is blowing away toward the sensitive areas).
+                Submitted By:                     Kevin W. Gibson
+                Role:                             Investigator
+                Drift:                            Confirmed
+
+  12/10/2025 Disposition Summary
+               Jeff B. Fervida was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow label
+               directions regarding drift management. A civil penalty in the amount of $500.00 was assessed for this violation pursuant to IC 15-
+               16-5-66(c)(6). Consideration was given to the fact a general use pesticide was involved with adverse effect. However, the civil
+               penalty was reduced to $400.00. Consideration was given to the fact Jeff B. Fervida cooperated during the investigation.
+               Submitted By:                     James M. Trimble
+               Role:                             Compliance Officer
+
+
+Chronology of Events
+  05/08/2025 Intake Referral Filed
+                 On May 8, 2025 Richard Gingerich contacted OISC to state that he believes his property was drifted onto by an neighboring
+                 agricultural pesticide application on May 2nd, 2025. Mr. Gingerich stated that he watch the application taking place. Mr.
+                 Gingerich state he watch the product blow onto his property and even felt it on his skin. Mr. Gingerich stated trees on his
+                 property are now damaged and have leaves dying. Mr. Gingerich stated he believes Jeff Fervida was the applicator.
+               Original Event:                   Intake Referral (Pesticide) #3689
+               Complainant:                      Richard Gingerich
+               Respondent:                       Jeff B Fervida
+               Submitted By:                     Garret A. Creason
+               Assigned To:                      Kevin W. Gibson
+
+  05/08/2025 Case Created
+             Original Event:                     Case PS25-0084
+             Submitted By:                       Garret A. Creason
+             Assigned To:                        Kevin W. Gibson
+
+  05/09/2025 Investigator Called Complainant
+               Interaction
+                   I spoke to complainant Richard Gingerich about the complaint. He told me he believed he had trees that were dying because
+                   of a pesticide application which was made to the field west of his property. We set a date and time for an initial meeting
+                   ((5/13/25) 9:30am).
+               Original Event:                   Investigation Activity (Pesticide) #8368
+               Subject:                          Richard Gingerich
+               Submitted By:                     Kevin W. Gibson
+
+  05/13/2025 Residue Samples Collected
+             Original Event:         Residue Collection #330029 (25-4-0507 8)
+             Client:                 Richard Gingerich
+             Submitted By:           Kevin W. Gibson
+             Sample:                 25-4-0507 8 | Veg; Ctrl; barn corner
+             Sample:                 25-4-0508 4 | Veg; Grab; Front Yard, Grad1
+             Sample:                 25-4-0509 7 | Veg; Grab; Front Yard, Grad2
+             Sample:                 25-4-0510 7 | Veg; Grab; Front Yard, Grad3
+             Sample:                 25-4-0511 1 | Veg; Grab; Front Yard, Grad4
+             Sample:                 25-4-0512 4 | Veg; Grab; Back Yard, Grad5
+             Sample:                 25-4-0513 0 | Soil; Grab; 2-4"; Target
+             Photos:
+
+
+
+
+                                                     File 170571          File 170565         File 170567          File 170568
+
+
+
+
+                                                     File 170566          File 170570
+
+  05/13/2025 Investigator Met with Complainant
+          Interaction
+              Agent Dylan Mack and I met with the complainant at his residence. He told us he had spoken to the farmer/applicator Jeff
+              Fervida about the trees on his property. Mr. Gingrich told us Mr. Fervida admitted he caused damage to the complainant's
+              trees and offered to pay for them. Mr. Gingrich said he gets drifted on each year and thinks it is appropriate that something is
+              done, hence the reason he called OISC. Mr. Gingrich explained he was outside when Mr. Fervida made the application on
+              Friday 5/2/25. He said he was moving one of his vehicles when he felt the "cloud of mist". He did not keep his clothing
+              because by the time he thought to contact OISC, it was too late. He offered to search for it, but I told him it would not be
+              worth it to the lab. We explained to him we would take samples to the Purdue Plant and Pest Diagnostic Lab (PPPDL) and the
+              OISC Residue Lab for analysis. He was issued a Notice of Inspection (NOI).
+          Photographs
+              We took photographs of the impacted vegetation on the complainant's property.
+                    Attachments
+
+
+
+
+                            File 170577          File 170578         File 170579         File 170580          File 170581         File 170587
+
+
+
+
+                            File 170588          File 170589         File 170582         File 170583          File 170584         File 170585
+
+
+
+
+                            File 170586          File 170594         File 170590         File 170591          File 170592         File 170593
+
+          Interaction
+              Agent Mack and I checked the vegetation on the complainant's property for possible herbicide exposure. We found leaf
+              cupping and curling on some of the maple tree leaves as well as blackish leaf wilting. Strawberry plants appeared to have
+              been impacted with burnt leaf edges. The rhubarb leaves also exhibited the burnt edges. We obtained vegetation samples of
+              strawberry plants, rhubarb, maple tree limbs and leaves, and unknown tree variety (front yard) for submission to the PPPDL
+              for analysis. We also obtained vegetation samples of maples tree leaves, strawberry plants, unknown tree variety and target
+              field soil for submission to the OISC Residue Lab for analysis.
+                    Attachments
+
+
+
+
+                            File 180180
+
+          Original Event:                  Investigation Activity (Pesticide) #8392
+          Subject:                         Richard Gingerich
+          Submitted By:                    Kevin W. Gibson
+
+05/13/2025 Investigator Met with Applicator
+            Interaction
+                 Agent Dylan Mack and I met with the respondent/applicator Jeff Fervida at his request. We explained what we did at the
+                 complainant's property (in terms of the investigation). Mr. Fervida immediately told us he was unsure why the complainant
+                 called us. After all, Mr. Fervida said he told the complainant he admitted to damaging the complainant's trees and offered to
+                 pay for them. I explained that despite his offer the complainant had the right to file the complaint and we were obligated to
+                 investigate it. Mr. Fervida told us he applied products containing 2, 4-D, glyphosate and metribuzin for a "burn down". He
+                 said he had never used 2, 4-D as a burn down and didn't realize it was so "volatile". He said he thought he would be okay
+                 because the wind was 11 mph from the north-northwest on a south-southeasterly direction at the time of application. I told
+                 him from our observations, it appeared some of the vegetation had "burn marks" which was consistent with metribuzin but
+                 instead of rendering an opinion, we were submitting samples to Purdue Plant and Pest Diagnostic Lab (PPPDL) for analysis.
+                 Other samples would be submitted to the OISC Residue Lab for analysis. I told him a Pesticide Investigation Inquiry (PII)
+                 would be sent to him at a later date to be returned to me.
+            Original Event:                   Investigation Activity (Pesticide) #8393
+            Subject:                          Jeff B Fervida
+            Submitted By:                     Kevin W. Gibson
+
+05/13/2025 External Lab Sample Collected
+              I obtained vegetation samples for submission to the Purdue Plant and Pest Diagnostic Lab (PPPDL).
+            Original Event:                   External Lab Sample Collection #332157 (X25-C85EB4)
+            Client:                           Richard Gingerich
+            Submitted By:                     Kevin W. Gibson
+            Lab:                              Purdue Plant and Pest Diagnostic Laboratory
+            Sample:                           X25-C85EB4 | Maple, rhubarb and strawberry included in the sample.
+            Photos:
+
+
+
+
+                                                  File 172795         File 172788         File 172787         File 172794
+
+
+
+
+                                                  File 172789         File 172790         File 172793         File 172791
+
+
+
+
+                                                  File 172792
+
+05/13/2025 Notice of Inspection Issued
+              Notice of Inspection (NOI) was issued to complainant Richard Gingrich pursuant to a complaint he filed.
+            Original Event:                   Notice of Inspection #3290
+            Client:                           Richard Gingerich
+            Firm Representative:              Richard Gingerich
+            Submitted By:                     Kevin W. Gibson
+            Photos:
+
+
+
+
+                                                  File 180181
+
+05/13/2025 Lab Advised of Target Analytes
+            Original Event:                   Residue Collections Follow Up #963
+            Submitted By:                     Kevin W. Gibson
+            Target Analyte:                   Powermax 3
+            Target Analyte:                   2, 4D LV 6
+            Target Analyte:                   Rancor 75 DF
+            Target Analyte:                   Flumi 51% WDG
+            PPLS Labels:                      001381-00250-20171213.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/001381-00250-20171213.pdf
+
+                                              000524-00659-20241213.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/000524-00659-20241213.pdf
+
+                                              091234-00057-20200526.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/091234-00057-20200526.pdf
+
+                                              095055-00014-20240327.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/095055-00014-20240327.pdf
+
+            Attachments:                      File 180464; PII.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nFp/1nRb/KWI/JvR59CFR0eInFjsYn8Yk.4JrU8iNNxm5
+                                                     RpGIZeHHst8-
+
+
+05/15/2025 Received External Lab Report
+              Contact burn type injury was noted on maple, rhubarb and strawberry included in the sample. Necrotic spots with coalescing
+              areas consistent with contact burn was noted. No disease was found. The photos show leaf distortion consistent with
+              synthetic auxin herbicide injury. Yellowing may be a symptom of nutrient problems or glyphosate injury.
+            Original Event:                   External Lab Report #332158 (X25-C85EB4)
+            Submitted By:                     Kevin W. Gibson
+            Sample:                           X25-C85EB4
+            Attachments:                      File 172796; FinalReport_Kevin Gibson-12.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nFp/1opo/IX2/GEsdW7tlLFqE44R4W0PLhhTKPMDm.r
+                                                     x3qnza.ERwStk-
+
+
+05/16/2025 Investigation Inquiry Request Mailed to Target
+               PII sent to Jeff Fervida as requested by Kevin Gibson.
+            Original Event:                   Outgoing Mail #4258
+            To:                               Jeff B Fervida
+            Submitted By:                     Joni D. Herman
+            USPS:                             7020 3160 0001 0012 6322
+            Enclosed:                         Investigation Inquiry Request
+            Enclosed:                         Notice
+            Attachments:                      File 171054; PS25-0084 PII Letter - Jeff Fervida 5.16.2025.docx
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nFp/1nXc/IuW/EiCXWWVI_SIq1UPQNz9XU1YBuaGDg
+                                                     yGuuV6NxorAwno-
+
+                                              File 171055; PS25-0084 PII to Jeff Fervida 5.16.25.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nFp/1nXc/IuX/CpFLRMLajOu1k0wktZewfz5zzN8i2X2A
+                                                     _CipO0GV..A-
+
+
+06/04/2025 Received Mail Confirmation for Target
+           Original Event:          Compliance Receipt #2916
+           Subject:                 Jeff B Fervida
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7020 3160 0001 0012 6322
+           Received:                06/04/2025
+           Attachments:             File 174044; CM 7020 3160 0001 0012 6322 - Jeff B. Fervida - PS25-0084 - Received 6-4-
+                                         2025.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nFp/1oEW/Jha/vWbOwc09mS9p490gg3ffPnA4LvQpL
+                                           b4l86N2GrULRYw-
+
+
+10/30/2025 Received Residue Lab Report Current
+            Investigatory Summary
+                 The significant amounts of active ingredients from PowerMax 3 (glyphosate), Rancer 75DF (metribuzin) and Flumi WDG
+                 (flumioxazin) found in the environmental samples taken from the complainant's property indicated a drift from the target field
+                 to the complainant's property.
+          First Page of Lab Report
+
+
+
+
+          Original Event:                        Residue Lab Report #345353 (330029-R3360)
+          Submitted By:                          SYSTEM
+          Lab Report:                            Lab Report 330029-R3360.pdf
+
+11/03/2025 Investigator Received Fax/Email from Applicator
+          Investigation Inquiry
+              Private applicator Jeff Fervida made a a pesticide application of PowerMax 3, 2, 4-D LV6, Rancer and Flumi WDG to his
+              soybean field on 5/2/25. He reported the wind at 10 mph from the west-northwest blowing in a east-southeasterly direction
+              toward the complainant's property. direction toward the complainant's property at the start of his application. He reported the
+              wind at 12 mph from the west-northwest blowing in a east-southeasterly direction toward the complainant's property at the
+              end of his application.
+                    Attachments
+                        File 184403; PII.pdf
+                           https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nFp/1rR7/LYf/m2PWZjCoLZV7zb9MmvO3xqR0QHkPeZUbBJgZranH7Ig-
+
+               Inquiry Overview
+                    Certified Applicator Jeff Fervida
+                    Application Type   Farmer
+                    Target Field       Soybeans
+
+               Tank Mix
+                    Product                EPA             Rate
+                    PowerMax 3             524-659         1 quart /acre
+                    2, 4-D LV 6            1381-250        1 quart/acre
+                    Rancer 75DF            91234-57        2 oz./acre
+                    Flumi 51% WDG 95055-14-93809
+
+               Application Date
+                    Date           Start         End
+                    05/02/2025 12:00pm 1:20pm
+
+               Air Conditions
+                    Time Direction Speed
+                    Start WNW          10mph
+                    End WNW            12mph
+            Original Event:                     Investigation Activity (Pesticide) #9357
+            Subject:                            Jeff B Fervida
+            Submitted By:                       Kevin W. Gibson
+            PPLS Labels:                        001381-00250-20171213.pdf
+                                                   https://www3.epa.gov/pesticides/chem_search/ppls/001381-00250-20171213.pdf
+
+                                                000524-00659-20241213.pdf
+                                                  https://www3.epa.gov/pesticides/chem_search/ppls/000524-00659-20241213.pdf
+
+                                                091234-00057-20250623.pdf
+                                                  https://www3.epa.gov/pesticides/chem_search/ppls/091234-00057-20250623.pdf
+
+                                                095055-00014-20240327.pdf
+                                                  https://www3.epa.gov/pesticides/chem_search/ppls/095055-00014-20240327.pdf
+
+
+11/07/2025 Wind Data Researched
+              Two airports (Fort Wayne International Airport and Logansport Municipal Airport) reported the wind blowing toward the
+              complainant's property from the west-southwest at 10 to 18 miles per hour (MPH). Fort Wayne International Airport reported
+              wind gusts up to 28 MPH during the application. Elkhart Municipal Airport repored the wind blowing from the northwest at 10
+              MPH at the start of the application but blowing from variable directions at the end of the application.
+            Elkhart Municipal Airport
+                 Elkhart, Indiana (17 miles N of site)
+                 Time       Direction Speed (mph)
+                 12:00pm NNW           10
+                 1:20pm VAR
+
+            Logansport Municipal Airport
+                 Logansport, Indiana (51 miles SW of site)
+                 Time         Direction Speed (mph)
+                 12:00pm W             10
+                 1:20pm SW             17
+
+            Fort Wayne International Airport
+                 Fort Wayne, Indiana (48 miles SE of site)
+                 Time         Direction Speed (mph) Gust (mph)
+                 12:00pm W             18                28
+                 1:20pm WSW            15
+
+            Attachments
+                 File 184634; Elkhart Municipal Airport.pdf
+                    https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nFp/1rXk/M1Y/0X.PoKuXRKr4uT3iYQcIWCN22zjhKveC3SbVx4CkyO0-
+
+                 File 184638; Fort Wayne International Airport.pdf
+                    https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nFp/1rXk/M22/X9pupc.3P.KlTJx1Q33qXKDaTugYhDE6_Gz1BdP4GGE-
+
+                 File 184639; Logansport Municipal Airport.pdf
+                    https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nFp/1rXk/M23/HEFnPMaGcH3w9T2YmY0nKIY1gvf8uuwROGMCvXWrK9Y-
+
+            Original Event:                     Wind Data #305
+            Submitted By:                       Kevin W. Gibson
+            Date of Weather:                    05/02/2025
+
+12/02/2025 Investigation Activity
+            Label Use
+                 The label for PowerMax (EPA #524-659; active ingredient: glyphosate) reads in part, "Do not allow the herbicide solution to
+                 mist, drip, drift, or splash onto desirable vegetation, as small quantities of this product can cause severe damage or
+                 destruction to the crop, plants, or other vegetation on which application was not intended. The label for Shredder 2, 4-D LV6
+                 reads in part, "Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas
+                 (including, but not limited to, residential areas, bodies of water, known habitat for non-target species, non-target crops) within
+                 250 feet downwind." The label for Flumi 51% WDG (EPA #95055-14; active ingredient: flumioxazin) reads in part, "the
+                 pesticide must only be applied when the potential for drift to adjacent sensitive areas (e.g. residential areas, bodies of water,
+                 known habitat for threatened or endangered species, non-target crops) is minimal (e.g. when wind is blowing away from the
+                 sensitive areas)". And the label for Rancor 75 DF (EPA #91234-57; active ingredient: metribuzin) reads in part, "Only apply this
+                 product when the potential for drift to adjacent sensitive areas (e.g., residential areas, bodies of water, known habitat for
+                 threatened or endangered species, non-target crops) is minimal (e.g., when wind is blowing away from the sensitive areas)".
+                       Attachments
+                           File 186246; Flumi 51_ WDG.pdf
+                              https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nFp/1ss3/MrY/Lg4.JEQ_rsjNS41VmSRHDXuSwToZKPZI86Cd19J9mhk-
+
+                               File 186247; Rancor 75 DF (metribuzin).pdf
+                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nFp/1ss3/MrZ/1aI9uKn6P7ptOmWWvXEt5Wuu0ANiBtD5Xr8Plv9lx2E-
+
+                               File 186248; ROUNDUP POWERMAX 3 HERBICIDE (1).pdf
+                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nFp/1ss3/Ms0/x9bsfcJt2m3I_jZzj835mnrvLtFho299L_3QNFvn54g-
+
+                               File 186249; Shredder LV6.pdf
+                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nFp/1ss3/Ms1/TN6IKGZN59OqlWANF0DJkosfP1vsfEOJWJaex68tk4Y-
+
+             Original Event:                   Investigation Activity (Pesticide) #9464
+             Subject:                          Jeff B Fervida
+             Submitted By:                     Kevin W. Gibson
+             PPLS Labels:                      001381-00250-20171213.pdf
+                                                  https://www3.epa.gov/pesticides/chem_search/ppls/001381-00250-20171213.pdf
+
+                                               000524-00659-20241213.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/000524-00659-20241213.pdf
+
+                                               091234-00057-20250623.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/091234-00057-20250623.pdf
+
+                                               095055-00014-20240327.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/095055-00014-20240327.pdf
+
+
+12/10/2025 Proposed Judgement; Civil Penalty Assessed
+             Civil Penalty
+                 Jeff B. Fervida was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow
+                 label directions regarding drift management. A civil penalty in the amount of $500.00 was assessed for this violation pursuant
+                 to I.C. 15-16-5-66(C)(6). Consideration was given to the fact a general use pesticide was involved with adverse effect.
+                 However, the civil penalty was reduced to $400.00. Consideration was given to the fact Jeff B. Fervida cooperated during the
+                 investigation.
+             Original Event:                   Judgement #2129
+             Primary:                          Jeff B Fervida
+             Submitted By:                     James M. Trimble
+             Legal Citation:                   IC 15-16-5-65(2)
+             Penalty Amount:                   400
+
+04/24/2026 Notice of Proposed Enforcement Mailed to Target
+              Disclosure Notice was sent to Jeff B. Fervida via regular mail.
+             Original Event:                   Outgoing Mail #5240
+             To:                               Jeff B Fervida
+             Submitted By:                     Joni D. Herman
+             Enclosed:                         Notice of Proposed Enforcement
+             Attachments:                      File 192599; PS25-0084 Disclosure Notice to Jeff B. Fervida 4-24-26 - Mitigated CP.docx
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nFp/1uMi/O6r/WNmUaDhuTFhV5aYAHaJYDcyfnj4GC
+                                                      VpICnU7AtLitlM-
+
+
+04/30/2026 Meeting Occurred
+             On April 30, 2026, Mr. Fervida contacted OISC to discuss the Disclosure Notice he received. He stated he expected to receive
+             a warning for a first time violation. I explained to Mr. Fervida how violations are assessed under IC 15-16-5-66.
+             Original Event:                   Compliance Activity #2774
+             Primary:                          Jeff B Fervida
+             Submitted By:                     Aaron P. Kreider
+             Stage:                            Disposition
+
+05/13/2026 Judgement; Civil Penalty Assessed
+             Civil Penalty
+                 Jeff B. Fervida was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow
+                 label directions regarding drift management. A civil penalty in the amount of $500.00 was assessed for this violation pursuant
+                 to IC 15-16-5-66(c)(6). Consideration was given to the fact a general use pesticide was involved with adverse effect. However,
+                 the civil penalty was reduced to $400.00. Consideration was given to the fact Jeff B. Fervida cooperated during the
+                 investigation.
+            Original Event:                 Judgement #2221
+            Primary:                        Jeff B Fervida
+            Submitted By:                   Aaron P. Kreider
+            Legal Citation:                 IC 15-16-5-65(2)
+            Penalty Amount:                 400
+
+05/29/2026 Notice of Enforcement Mailed to Target
+              Final Determination sent via certified mail.
+            Original Event:                 Outgoing Mail #5407
+            To:                             Jeff B Fervida
+            Submitted By:                   Joni D. Herman
+            USPS:                           7022 3330 0001 1980 1512
+            Enclosed:                       Notice of Enforcement
+            Attachments:                    File 197176; PS25-0084 Final Enf to Jeff B. Fervida 5-29-26 - Mitigated CP.docx
+                                               https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nFp/1w0a/Pig/GiL3nTiZUcSXTIDCPRviKTg9wy11.xI0P
+                                                   MOVMyUHe_s-
+
+
+06/26/2026 Mail Service Returned for Target
+              On June 26, 2026, certified mail was returned to OISC. According to USPS mail was marked as "Unclaimed". The letter will
+              be resent via regular mail.
+            Original Event:                 Compliance Receipt #3363
+            Subject:                        Jeff B Fervida
+            Submitted By:                   Jacob A. Hatfield
+            USPS:                           7022 3330 0001 1980 1512
+            Returned:                       06/26/2026
+            Attachments:                    File 199122; CM 7022 3330 0001 1980 1512 - Jeff B. Fervida - PS25-0084 - Returned 6-26-
+                                                 2026.pdf
+                                               https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nFp/1wKn/PNE/jyxeoFzYItdnqfKS_jHkTEPvpPpfKRUj
+                                                   BxS.qBNHL04-
+
+
+07/01/2026 Notice of Enforcement Mailed to Target; Second Attempt
+              Final Determination was resent via regular mail.
+            Original Event:                 Outgoing Mail #5513
+            To:                             Jeff B Fervida
+            Submitted By:                   Jacob A. Hatfield
+            Enclosed:                       Notice of Enforcement
+            Attachments:                    File 199585; PS25-0084 Final Enf to Jeff B. Fervida 7-1-26 - Mitigated CP ~ RESEND.docx
+                                               https://ocm.oisc.purdue.edu/p/f/i/6Qf/1nFp/1wQo/PV7/cW9Xis0sZIImhLNDU4p8mrb39AFaiC
+                                                   Mc8aFbJPIQNA4-
+
+
+07/31/2026 Received Penalty Payment for Target
+           Original Event:         Compliance Receipt #3393
+           Subject:                Jeff B Fervida
+           Submitted By:           Jacob A. Hatfield
+           Payment Expected:       $400.00
+           Payment Received:       $400.00
+           Attachments:            File 202158; PS25-0084 - Jeff B. Fervida - CP Received 7-31-2026.pdf
+                                      https://ocm.oisc.purdue.edu/p/f/i/6Qd/1nFp/1xEi/QAC/TXTBoCNSN0_Io2VBuyvHRess6rOrRo
+                                          ipKkJbKGsBIJM-
+
+
+08/03/2026 Notice of Case Closure Mailed to Complainant
+           Original Event:          Outgoing Mail #5580
+           To:                      Richard Gingerich
+           Submitted By:            Jacob A. Hatfield
+           Enclosed:                Notice of Case Closure
+           Attachments:             File 202227; PS25-0084 - Richard Gingerich - Case Closed Letter 8-3-2026.docx
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qd/1nFp/1xFq/QBJ/gcZyhpswcGbN0zy4TuBLp32wcFE1G
+                                           p_VjXwxseXjA60-
+
+
+08/03/2026 Notice of Case Closure Mailed to Target
+           Original Event:          Outgoing Mail #5581
+           To:                      Jeff B Fervida
+           Submitted By:            Jacob A. Hatfield
+           Enclosed:                Notice of Case Closure
+           Attachments:
+                                                File 202228; PS25-0084 - Jeff B. Fervida - Case Closed Letter 8-3-2026.docx
+                                                   https://ocm.oisc.purdue.edu/p/f/i/6Qd/1nFp/1xFr/QBK/1xUPhUx3MVObTA9ERMreKfycb3q9z
+                                                       z6TMQ9XXJKBqsw-
+
+
+
+Chain of Custody
+  05/13/2025 Sample 25-4-0507 8
+             Original Event:                    Chain of Custody #18152 (25-4-0507 8)
+             05/13/2025 00:00:                  Sample Collected by Kevin W. Gibson (Intact)
+             05/14/2025 08:52:                  Sample Delivered to Vicki L. Vauters (Intact)
+             05/14/2025 08:52:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/13/2025 Sample 25-4-0508 4
+             Original Event:                    Chain of Custody #18153 (25-4-0508 4)
+             05/13/2025 00:00:                  Sample Collected by Kevin W. Gibson (Intact)
+             05/14/2025 08:52:                  Sample Delivered to Vicki L. Vauters (Intact)
+             05/14/2025 08:52:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/13/2025 Sample 25-4-0509 7
+             Original Event:                    Chain of Custody #18154 (25-4-0509 7)
+             05/13/2025 00:00:                  Sample Collected by Kevin W. Gibson (Intact)
+             05/14/2025 08:52:                  Sample Delivered to Vicki L. Vauters (Intact)
+             05/14/2025 08:52:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/13/2025 Sample 25-4-0510 7
+             Original Event:                    Chain of Custody #18155 (25-4-0510 7)
+             05/13/2025 00:00:                  Sample Collected by Kevin W. Gibson (Intact)
+             05/14/2025 08:52:                  Sample Delivered to Vicki L. Vauters (Intact)
+             05/14/2025 08:52:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/13/2025 Sample 25-4-0511 1
+             Original Event:                    Chain of Custody #18156 (25-4-0511 1)
+             05/13/2025 00:00:                  Sample Collected by Kevin W. Gibson (Intact)
+             05/14/2025 08:52:                  Sample Delivered to Vicki L. Vauters (Intact)
+             05/14/2025 08:52:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/13/2025 Sample 25-4-0512 4
+             Original Event:                    Chain of Custody #18157 (25-4-0512 4)
+             05/13/2025 00:00:                  Sample Collected by Kevin W. Gibson (Intact)
+             05/14/2025 08:52:                  Sample Delivered to Vicki L. Vauters (Intact)
+             05/14/2025 08:52:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/13/2025 Sample 25-4-0513 0
+             Original Event:                    Chain of Custody #18158 (25-4-0513 0)
+             05/13/2025 00:00:                  Sample Collected by Kevin W. Gibson (Intact)
+             05/14/2025 08:52:                  Sample Delivered to Vicki L. Vauters (Intact)
+             05/14/2025 08:52:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 10/29/2026)
+No holds found
+
+
+                   This record was generated on October 29, 2026, 08:36 AM EDT. Information displayed may contain errors or omissions.
+                                   Official records may only be obtained directly from the Office of Indiana State Chemist.
+

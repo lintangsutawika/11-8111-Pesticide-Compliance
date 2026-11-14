@@ -1,0 +1,176 @@
+                      This record was generated on October 29, 2026, 12:33 PM EDT. Information displayed may contain errors or omissions.
+                                      Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS26-0118
+    Agency          Office of Indiana State Chemist
+
+  Department        Pesticide
+
+   Originated       04/23/2026
+
+  Assigned To       Andrew R. Roth
+
+     Status         Closed
+
+
+Involved Parties
+               Complainant             Michael Scherer
+              Respondent               Cicero, IN 46034
+
+               Respondent              Unknown
+
+
+Overviews
+  05/07/2026 Investigation Summary
+             I met with Michael Scherer at his residence to conduct a documentary-only investigation into a complaint regarding perennial
+             mums in one of his beds. Plants on one side of the bed were cupped and curled. Plants on the other two sides were necrotic.
+             Grass was unaffected.
+                 Plant samples and photos were submitted to the Plant & Pest Diagnostic Lab (PPDL) at Purdue. The report indicated there was
+                 isolated Pythium root rot. It further stated the symptoms are consistent with a contact burn but they could not be tied to a specific
+                 herbicide.
+                 This was a documentary-only investigation. No application information or residue samples were collected.
+                 Submitted By:                     Andrew R. Roth
+                 Role:                             Investigator
+
+  05/07/2026 Disposition Summary
+             This was a documentary pesticide exposure investigation only. No evidence was collected to assess the potential source of the
+             exposure or whether pesticides were used consistent with state or federal pesticide laws and regulations.
+                 Submitted By:                     Aaron P. Kreider
+                 Role:                             Compliance Officer
+
+
+Chronology of Events
+  04/23/2026 Intake Referral Filed
+                 On April 23, 2026 Michael Scherer contacted OISC to state that he believes a herbicide application made to the neighboring
+                 residence has injured vegetation on his property. Mr. Scherer requested a documentary investigation.
+                 Original Event:                   Intake Referral (Pesticide) #4039
+                 Complainant:                      Michael Scherer
+                 Respondent:                       Unknown
+                 Submitted By:                     Garret A. Creason
+                 Assigned To:                      Andrew R. Roth
+
+  04/23/2026 Case Created
+             Original Event:                       Case PS26-0118
+             Submitted By:                         Garret A. Creason
+             Assigned To:                          Andrew R. Roth
+
+  04/24/2026 Investigator Met with Complainant
+           Interaction
+               On April 24, I contacted Mike Scherer who reported hardy mum plants in a perennial bed on his property recently turned
+               brown. He indicated his neighbor had a landscape company cut a bed and install mulch on April 22. The next day, he noticed
+               the mums were discolored. He indicated he was not sure if the plants had been sprayed with a herbicide but the timing of the
+               work and the onset of symptoms aligned. Mr. Scherer indicated he would appreciate assistance with problem identification on
+               the plants.
+
+               I then met Mr. Scherer at his residence. He indicated his bed, in which there is a utility box, has had the perennial mums in it
+               for three years. The neighbor's bed connected to the north side of his bed at the property line. Mums on the west side of the
+               utility box, near the sidewalk, appeared to have been sprayed with a growth regulator herbicide as they exhibited leaf curl and
+               distortion. Mr. Scherer indicated he believed those were mistakenly sprayed. Mums on the south and east side of the box
+               exhibited chlorotic leaves and necrotic spots; no growth regulator symptoms were observed on those plants. The mums
+               which were near the base of the ornamental grass plantings were greener and seemingly unaffected. Similarly, the new
+               growth on the ornamental grass was green and unaffected. We discussed the recent cold temps as a possible cause but the
+               mums are reportedly hardy and there were healthy, green mums in a small bed near the front porch. I photographed the site
+               and forwarded the photos to the Plant & Pest Diagnostic Lab (PPDL) at Purdue for assessment. Because it was Friday
+               afternoon, I did not collect a physical sample for submission. However, I informed the PPDL I could provide a sample after the
+               weekend if needed.
+           Photographs
+               Photos from the site.
+                     Attachments
+
+
+
+
+                             File 192651          File 192652         File 192653         File 192654          File 192655         File 192656
+
+
+
+
+                             File 192657          File 192658         File 192659         File 192660          File 192661         File 192662
+
+           Original Event:                  Investigation Activity (Pesticide) #9740
+           Subject:                         Michael Scherer
+           Submitted By:                    Andrew R. Roth
+
+04/24/2026 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #3724
+           Client:                   Michael Scherer
+           Firm Representative:      Mike Scherer
+           Submitted By:             Andrew R. Roth
+           Photos:
+
+
+
+
+                                                File 192663
+
+04/24/2026 External Lab Sample Collected
+           Original Event:          External Lab Sample Collection #356673 (X26-B4CDD2)
+           Client:                  Michael Scherer
+           Submitted By:            Andrew R. Roth
+           Lab:                     Purdue Plant and Pest Diagnostic Laboratory
+           Sample:                  X26-B4CDD2 | Photos of the plants were forwarded to the PPDL.
+           Attachments:             File 192664; 26-0118PPDLform.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1uJU/1uMN/O7u/bLowVny_vwwG4FA9mdjAGrkIVjbi0x
+                                           w8WB9qXTW85Dg-
+
+
+04/28/2026 Investigator Met with Complainant
+              Interaction
+                   On April 28, I contacted the PPDL to ask if a physical sample would be beneficial. It was determined a plant sample would
+                   help with diagnostics. I went to the site, spoke with Mr. Scherer and collected a plant sample for the PPDL. It was submitted
+                   later that day.
+              Original Event:                    Investigation Activity (Pesticide) #9823
+              Subject:                           Michael Scherer
+              Submitted By:                      Andrew R. Roth
+
+  05/01/2026 Received External Lab Report
+                Some roots were rotting on the physical sample and Pythium was isolated but I don't think Pythium root rot is causing
+                significant damage to the planting, but may be causing minor stress.
+
+                   The leaf necrosis appears to be an injury. Symptoms and rapid onset would be consistent with a contact burn but I can't tie it
+                   to a specific herbicide.
+
+                   The photos showing curled leaves suggests injury from an auxin herbicide such as 2,4-D or Dicamba. I thinkthe plants may
+                   grow out of the damage later this year.
+
+                   The plant is listed as unknown because we are unsure of the ID.
+
+                   Tom Creswell
+              Original Event:                    External Lab Report #357721 (X26-B4CDD2)
+              Submitted By:                      Andrew R. Roth
+              Sample:                            X26-B4CDD2
+              Attachments:                       File 193690; 26-0118PPDLFinalReport.pdf
+                                                    https://ocm.oisc.purdue.edu/p/f/i/6Qf/1uJU/1v3H/Oo2/c0M89cvAb.Bi0L7HvzUyGlmYl4l1njeH
+                                                        _iqxfwFexkM-
+
+
+  05/07/2026 Case Closed; Documentary Only
+                This was a documentary pesticide exposure investigation only. No evidence was collected to assess the potential source of
+                the exposure or whether pesticides were used consistent with state or federal pesticide laws and regulations.
+              Original Event:                    Compliance Activity #2784
+              Primary:                           Michael Scherer
+              Submitted By:                      Aaron P. Kreider
+
+  05/11/2026 Notice of Case Closure Mailed to Complainant
+             Original Event:          Outgoing Mail #5284
+             To:                      Michael Scherer
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 194375; PS26-0118 - Michael Scherer - Case Closed Letter 5-11-2026.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6Qf/1uJU/1vk1/Oz5/trEgexf.crSONu24E_bmh5WOGSFBvgt
+                                             HugywJcG7ZIw-
+
+
+
+Chain of Custody
+No electronic chain of custody (CoC) found. Refer to paper CoC in instances where samples were collected.
+
+
+Outstanding Holds (as of 10/29/2026)
+No holds found
+
+
+                    This record was generated on October 29, 2026, 12:33 PM EDT. Information displayed may contain errors or omissions.
+                                    Official records may only be obtained directly from the Office of Indiana State Chemist.
+

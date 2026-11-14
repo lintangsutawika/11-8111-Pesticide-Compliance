@@ -1,0 +1,398 @@
+                      This record was generated on October 29, 2026, 12:35 PM EDT. Information displayed may contain errors or omissions.
+                                      Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS26-0063
+    Agency          Office of Indiana State Chemist
+
+  Department        Pesticide
+
+   Originated       02/18/2026
+
+  Assigned To       Dylan L. Mack
+
+     Status         Closed
+
+
+Involved Parties
+              Complainant              Philip Tyler Shafer
+                                       Andrews, IN 46702
+
+                Applicator             Matthew J Bohrer
+                                       Huntington, IN 46750
+
+
+
+Overviews
+  03/03/2026 Investigation Summary
+             On July 7, 2025, Phil Shafer contacted the Office of the Indiana State Chemist (OISC) alleging dicamba injury to his soybean field,
+             and on July 8, 2025, Investigator Mack conducted an on-site inspection at 1000 S 500 E, Warren, Indiana. Mr. Shafer reported that
+             the suspected applicator, informed him that a dicamba product had been applied on June 12, 2025, to a corn field southwest of
+             the soybean field. During the inspection, cupping, curling, and whitening of soybean leaf tips were observed across approximately
+             115 acres, with more pronounced symptoms on the western portion of the field. Photographs and vegetation samples were
+             collected for Purdue's Plant and Pest Diagnostic Laboratory (PPDL), and soil samples were submitted to the Residue Lab from
+             surrounding corn fields and the affected soybean field, including gradient soil and vegetation samples. Laboratory analysis
+             indicated that all analytes detected were below established environmental baseline levels, showing no evidence of elevated
+             residues consistent with recent off-target movement or misapplication. AMPA, a breakdown product of glyphosate, was detected
+             in an off-target soil sample at levels consistent with historical, lawful glyphosate use and not indicative of recent drift. Overall, the
+             analytical results support that observed residues reflect background environmental conditions and prior agricultural practices
+             rather than a recent exposure event, and no label violations were identified following label review.
+                 Submitted By:                     Dylan L. Mack
+                 Role:                             Investigator
+
+  03/28/2026 Disposition Summary
+             No violation of the Indiana Pesticide Use and Application Law was documented.
+                 Submitted By:                     James M. Trimble
+                 Role:                             Compliance Officer
+
+
+Chronology of Events
+  07/07/2025 Intake Referral Filed
+                 On July 7, 2025 Phil Shafer contacted OISC to state that he believes his soybeans have been injured by Dicamba.
+                 Original Event:                   Intake Referral (Pesticide) #3812
+                 Complainant:                      Philip Tyler Shafer
+                 Respondent:                       Unknown
+                 Submitted By:                     Garret A. Creason
+                 Assigned To:                      Dylan L. Mack
+
+  07/08/2025 Investigator Called Complainant
+                 Communication
+                     Spoke with complainant and scheduled time for 1300 on 07/08/2025 to meet at ag field for photos and samples.
+                 Original Event:                   Investigation Activity (Pesticide) #8793
+                 Subject:                          Philip Tyler Shafer
+                 Submitted By:                     Dylan L. Mack
+
+  07/08/2025 Investigator Met with Complainant
+Photographs
+   On 07/08/2025 I, Investigator Mack, conducted an inspection located at 1000 S 500 E Warren IN 46792, in reference to an
+   herbicide complaint. Upon arrival I spoke with complainant, Philip Shafer, who stated he had spoken with the applicator he
+   believed caused the damage and identified him as Jason Worster. Mr. Shafer stated that Mr. Worster informed him he had
+   applicated a dicamba product on June 12th to a corn field located southwest of Mr. Shafer's soybean field. While at the
+   property I observed cupping, curling, and whiting of the leaf tips over the approximate 115-acre soybean field. Symptoms in
+   the west of the soybean field appeared to be worse than the east side of the field. Photos and samples were collected for
+   Purdue's PPDL. Residue lab soil samples were collected from the southwest, northwest, and northeast corn fields along with
+   a soil sample from the soybean field just south of Mr. Shafer's field. A gradient soil and vegetation sample was collected from
+   Mr. Shafer's field.
+         P1040510.JPG (File 176353)
+                      Sample Map (File 190414)
+
+
+
+
+                     Attachments
+
+
+
+
+                             File 176345        File 176346          File 176347      File 176348   File 176349    File 176350
+
+
+
+
+                             File 176351        File 176352          File 176354
+
+           Original Event:                 Investigation Activity (Pesticide) #8796
+           Subject:                        Philip Tyler Shafer
+           Submitted By:                   Dylan L. Mack
+
+07/08/2025 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #3179
+           Client:                   Philip Tyler Shafer
+           Firm Representative:      Philip Tyler Shafer
+           Submitted By:             Dylan L. Mack
+           Attachments:              File 176355; Complaintant NOI.pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6Qf/1taR/1pdD/JSr/z4p2lpjAbX5yrvM6k_NIdNwOqxRq.Iox
+                                             WEHquV9zqN4-
+07/08/2025 External Lab Sample Collected
+              Photos and samples of the damaged soybeans were collected for PPDL.
+           Original Event:               External Lab Sample Collection #335274 (X25-F8330A)
+           Client:                       Philip Tyler Shafer
+           Submitted By:                 Dylan L. Mack
+           Lab:                          Purdue Plant and Pest Diagnostic Laboratory
+           Sample:                       X25-F8330A | Soybeans.
+           Attachments:                  File 176356; PPDL-3-OISC.pdf
+                                            https://ocm.oisc.purdue.edu/p/f/i/6Qf/1taR/1pdE/JSs/jHRwYV3f5yGlc55JAEoS.oSBOAYpxk_a
+                                                 0m1_k0yFxPg-
+
+
+07/08/2025 INCIDENTAL Residue Samples Collected
+           Original Event:        Residue Collection #335275 (25-4-0850 5)
+           Linked From:           Chain of Custody #18798 (25-4-0850 5), Chain of Custody #18799 (25-4-0852 2), and 10 other
+                                       events
+           Client:                Philip Tyler Shafer
+           Submitted By:          Dylan L. Mack
+           Sample:                25-4-0850 5 | Soil; Comp; 2-4"; Target
+           Sample:                25-4-0852 2 | Soil; Comp; 2-4"; Target
+           Sample:                25-4-0854 6 | Soil; Comp; 2-4"; Target
+           Sample:                25-4-0855 1 | Soil; Comp; 2-4"; Target
+           Sample:                25-4-0857 9 | Soil; Comp; 2-4"; OFF-T, Grad1, 400yd NE
+           Sample:                25-4-0859 8 | Soil; Comp; 2-4"; OFF-T, Grad2, 200yd NE
+           Sample:                25-4-0861 1 | Soil; Comp; 2-4"; OFF-T, Grad3, 50yd NE
+           Sample:                25-4-0863 0 | Veg; Comp; OFF-T, Grad1, 400yd NE
+           Sample:                25-4-0865 3 | Veg; Comp; OFF-T, Grad2, 200yd NE
+           Sample:                25-4-0867 6 | Veg; Comp; OFF-T, Grad3, 50yd NE
+
+07/08/2025 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #1012
+           Submitted By:             Dylan L. Mack
+           Target Analyte:           Oracle
+           Target Analyte:           RUP3
+           Target Analyte:           Triad
+           Target Analyte:           Tebucanazole 3.6F Foliar Fungicide
+           Target Analyte:           Lamcap II
+           Target Analyte:           Liberty 280 SL
+           Target Analyte:           Section Three
+           Target Analyte:           Zidua SC
+           PPLS Labels:              000100-01295-20250703.pdf
+                                        https://www3.epa.gov/pesticides/chem_search/ppls/000100-01295-20250703.pdf
+
+                                         032938-00001-20171027.pdf
+                                           https://www3.epa.gov/pesticides/chem_search/ppls/032938-00001-20171027.pdf
+
+                                         000524-00659-20241213.pdf
+                                           https://www3.epa.gov/pesticides/chem_search/ppls/000524-00659-20241213.pdf
+
+                                         066330-00414-20130411.pdf
+                                           https://www3.epa.gov/pesticides/chem_search/ppls/066330-00414-20130411.pdf
+
+                                         007969-00374-20250318.pdf
+                                           https://www3.epa.gov/pesticides/chem_search/ppls/007969-00374-20250318.pdf
+
+                                         083772-00012-20191231.pdf
+                                           https://www3.epa.gov/pesticides/chem_search/ppls/083772-00012-20191231.pdf
+
+                                         084229-00044-20220330.pdf
+                                           https://www3.epa.gov/pesticides/chem_search/ppls/084229-00044-20220330.pdf
+
+                                         092647-00013-20210301.pdf
+                                           https://www3.epa.gov/pesticides/chem_search/ppls/092647-00013-20210301.pdf
+
+                                         033658-00030-20100326.pdf
+                                           https://www3.epa.gov/pesticides/chem_search/ppls/033658-00030-20100326.pdf
+
+
+07/09/2025 Received External Lab Report
+              PPDL final report.
+           Original Event:               External Lab Report #335458 (X25-F8330A)
+           Submitted By:                 Dylan L. Mack
+           Sample:                       X25-F8330A
+           Attachments:                         File 176593; FinalReport_Dylan Mack.pdf
+                                                   https://ocm.oisc.purdue.edu/p/f/i/6Qf/1taR/1pgC/JWh/.V.soFvV6lFrF6H8Knh3hEDnZTgeuJizc
+                                                       B6.kgdYrtQ-
+
+
+07/10/2025 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #3231
+           Client:                   Matthew J Bohrer
+           Firm Representative:      Matt Bohrer
+           Submitted By:             Dylan L. Mack
+           Attachments:              File 178101; Digital NOI.docx
+                                        https://ocm.oisc.purdue.edu/p/f/i/6Qf/1taR/1pyD/KkB/uCG_ja_Apq4AvNZ7cr.8ahFphVb68Q7.
+                                            C8fQtP6rF48-
+
+
+07/22/2025 Investigator Received Fax/Email from Applicator
+           Investigation Inquiry
+               PII information provided by Matt Bohrer. Field is located east of complainant's field.
+                     Attachments
+                         File 178100; 7-22-2025 PPI (Signed) (Shaffer-Wooster Dicamba Injury).pdf
+                            https://ocm.oisc.purdue.edu/p/f/i/6Qf/1taR/1pyC/KkA/mysx22ilh9B9Z2_8ObcyyV8lRy8Alg3jLtclKgESeZ4-
+
+                Inquiry Overview
+                     Certified Applicator Matt Bohrer
+                     Application Type   Farmer
+                     Target Field       Corn
+
+                Tank Mix
+                     Product                                 EPA              Rate
+                     Tebucanazole 3.6F Foliar Fungicide 84229-44-5905 6 oz
+                     Lamcap II                               100-1295         1.6 oz
+
+                Application Date
+                     Date           Start End
+                     07/01/2025 1630 1730
+
+                Air Conditions
+                     Time Direction Speed
+                     Start W            5mph
+                     End W              5mph
+           Original Event:                      Investigation Activity (Pesticide) #8927
+           Subject:                             Matthew J Bohrer
+           Submitted By:                        Dylan L. Mack
+           PPLS Labels:                         000100-01295-20250703.pdf
+                                                   https://www3.epa.gov/pesticides/chem_search/ppls/000100-01295-20250703.pdf
+
+                                                084229-00044-20220330.pdf
+                                                  https://www3.epa.gov/pesticides/chem_search/ppls/084229-00044-20220330.pdf
+
+
+07/22/2025 Investigator Called Applicator
+           Communication
+               Mr. Bohrer supplied me with his application information for the application made on 7/1/25.
+           Original Event:                      Investigation Activity (Pesticide) #9583
+           Subject:                             Matthew J Bohrer
+           Submitted By:                        Dylan L. Mack
+
+02/10/2026 Received Residue Lab Report Current
+            Investigatory Summary
+                 Laboratory analysis of the submitted samples indicates that all analytes tested were detected at concentrations below
+                 established environmental baseline levels. These results suggest no evidence of elevated residues consistent with recent off-
+                 target pesticide movement or misapplication.
+
+                 Additionally, AMPA (aminomethylphosphonic acid), the primary metabolite of glyphosate, was detected in the off-target soil
+                 sample. The concentration observed is consistent with residual breakdown from a historical glyphosate application occurring
+                 months prior, such as a routine burndown treatment within the field. The presence and level of AMPA detected are not
+                 indicative of a recent drift or off-target application event.
+
+                 Overall, the analytical findings support the conclusion that detected residues reflect background environmental levels and
+                 prior lawful agricultural use rather than a recent exposure or drift incident.
+            First Page of Lab Report
+
+
+
+
+            Original Event:                   Residue Lab Report #349804 (335275-R3625)
+            Submitted By:                     SYSTEM
+            Lab Report:                       Lab Report 335275-R3625.pdf
+
+02/17/2026 Intake Referral Filed
+               On July 7, 2025 Phil Shafer contacted OISC to state that he believes his soybeans have been injured by Dicamba. Label
+               Review.
+               Original Case: PS25-0204
+            Original Event:                   Intake Referral (Pesticide) #3983
+            Complainant:                      Philip Tyler Shafer
+            Respondent:                       Matthew J Bohrer
+            Entered By:                       Dylan L. Mack
+            Submitted By:                     Garret A. Creason
+
+02/18/2026 Case Created
+           Original Event:                    Case PS26-0063
+           Submitted By:                      Garret A. Creason
+           Assigned To:                       Dylan L. Mack
+
+02/21/2026 Wind Data Researched
+              There was no recorded wind data to contradict the provided wind information during the application on 07/01/2025.
+            Original Event:                   Wind Data #315
+            Submitted By:                     Dylan L. Mack
+            Date of Weather:                  07/01/2025
+
+02/21/2026 Investigation Activity
+            Tebucanazole 3.6F Foliar Fungicide
+                 No violations were located during label review.
+                       Attachments
+                           File 188600; Tebucanazole.pdf
+                              https://ocm.oisc.purdue.edu/p/f/i/6Qf/1taR/1tjU/N3W/kvlzCoV7JGJ6dI.3ypg6wSwYErAmr_cbf1OMtDBlg_0-
+              Lamcap II
+                  No violations were located during label review.
+                        Attachments
+                            File 188601; Lamcap II.pdf
+                               https://ocm.oisc.purdue.edu/p/f/i/6Qf/1taR/1tjU/N3X/MyxH8qrymphzOx3eBdq4B9MCe1gYvKzgv5RUG_xJ5i0-
+
+              Original Event:                  Investigation Activity (Pesticide) #9557
+              Subject:                         Matthew J Bohrer
+              Submitted By:                    Dylan L. Mack
+              PPLS Labels:                     000100-01295-20250703.pdf
+                                                  https://www3.epa.gov/pesticides/chem_search/ppls/000100-01295-20250703.pdf
+
+                                               084229-00044-20220330.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/084229-00044-20220330.pdf
+
+
+  03/28/2026 Case Closed; No Violation
+                No violation of the Indiana Pesticide Use and Application Law was documented.
+              Original Event:                  Compliance Activity #2746
+              Primary:                         Matthew J Bohrer
+              Secondary:                       Philip Tyler Shafer
+              Submitted By:                    James M. Trimble
+
+  03/30/2026 Notice of Case Closure Mailed to Complainant
+             Original Event:          Outgoing Mail #5163
+             To:                      Philip Tyler Shafer
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 190765; PS26-0063 - Philip T. Shafer - Case Closed Letter 3-30-2026.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6Qf/1taR/1u1n/NCR/tbhdUeokZONGqgt7rJlLDL3SyIYflp6IV
+                                              eS.9EaqvTw-
+
+
+  03/30/2026 Notice of Case Closure Mailed to Applicator
+                A case-closed notification was also sent via email to BOHRERFARMS@YAHOO.COM.
+              Original Event:                  Outgoing Mail #5164
+              To:                              Matthew J Bohrer
+              Submitted By:                    Jacob A. Hatfield
+              Enclosed:                        Notice of Case Closure
+              Attachments:                     File 190766; PS26-0063 - Matthew J. Bohrer - Case Closed Letter 3-30-2026.docx
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1taR/1u1o/NCS/8G5O9lQFFLMM6lgx1z.efrLz7FUUWD
+                                                      AsCLGjOnoN89M-
+
+
+
+Chain of Custody
+  07/08/2025 Sample 25-4-0850 5
+             Original Event:                   Chain of Custody #18798 (25-4-0850 5)
+             07/08/2025 13:00:                 Sample Collected by Dylan L. Mack (Intact)
+             07/09/2025 11:06:                 Sample Delivered to Kylo (Intact)
+             07/10/2025 14:34:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/08/2025 Sample 25-4-0852 2
+             Original Event:                   Chain of Custody #18799 (25-4-0852 2)
+             07/08/2025 13:00:                 Sample Collected by Dylan L. Mack (Intact)
+             07/09/2025 11:06:                 Sample Delivered to Kylo (Intact)
+             07/10/2025 14:34:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/08/2025 Sample 25-4-0854 6
+             Original Event:                   Chain of Custody #18800 (25-4-0854 6)
+             07/08/2025 13:00:                 Sample Collected by Dylan L. Mack (Intact)
+             07/09/2025 11:06:                 Sample Delivered to Kylo (Intact)
+             07/10/2025 14:34:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/08/2025 Sample 25-4-0855 1
+             Original Event:                   Chain of Custody #18801 (25-4-0855 1)
+             07/08/2025 13:00:                 Sample Collected by Dylan L. Mack (Intact)
+             07/09/2025 11:06:                 Sample Delivered to Kylo (Intact)
+             07/10/2025 14:34:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/08/2025 Sample 25-4-0857 9
+             Original Event:                   Chain of Custody #18802 (25-4-0857 9)
+             07/08/2025 13:00:                 Sample Collected by Dylan L. Mack (Intact)
+             07/09/2025 11:06:                 Sample Delivered to Kylo (Intact)
+             07/10/2025 14:34:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/08/2025 Sample 25-4-0859 8
+             Original Event:                   Chain of Custody #18803 (25-4-0859 8)
+             07/08/2025 13:00:                 Sample Collected by Dylan L. Mack (Intact)
+             07/09/2025 11:06:                 Sample Delivered to Kylo (Intact)
+             07/10/2025 14:34:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/08/2025 Sample 25-4-0861 1
+             Original Event:                   Chain of Custody #18804 (25-4-0861 1)
+             07/08/2025 13:00:                 Sample Collected by Dylan L. Mack (Intact)
+             07/09/2025 11:06:                 Sample Delivered to Kylo (Intact)
+             07/10/2025 14:34:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/08/2025 Sample 25-4-0863 0
+             Original Event:                   Chain of Custody #18805 (25-4-0863 0)
+             07/08/2025 13:00:                 Sample Collected by Dylan L. Mack (Intact)
+             07/09/2025 11:06:                 Sample Delivered to Kylo (Intact)
+             07/10/2025 14:34:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/08/2025 Sample 25-4-0865 3
+             Original Event:                   Chain of Custody #18806 (25-4-0865 3)
+             07/08/2025 13:00:                 Sample Collected by Dylan L. Mack (Intact)
+             07/09/2025 11:06:                 Sample Delivered to Kylo (Intact)
+             07/10/2025 14:34:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/08/2025 Sample 25-4-0867 6
+             Original Event:                   Chain of Custody #18807 (25-4-0867 6)
+             07/08/2025 13:00:                 Sample Collected by Dylan L. Mack (Intact)
+             07/09/2025 11:06:                 Sample Delivered to Kylo (Intact)
+             07/10/2025 14:34:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 10/29/2026)
+No holds found
+
+
+                  This record was generated on October 29, 2026, 12:35 PM EDT. Information displayed may contain errors or omissions.
+                                  Official records may only be obtained directly from the Office of Indiana State Chemist.
+

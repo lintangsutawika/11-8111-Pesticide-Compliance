@@ -1,0 +1,456 @@
+                      This record was generated on October 29, 2026, 11:09 AM EDT. Information displayed may contain errors or omissions.
+                                      Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS25-0214
+    Agency          Office of Indiana State Chemist
+
+  Department        Pesticide
+
+   Originated       07/10/2025
+
+  Assigned To       Paul Jay Kelley
+
+     Status         Closed
+
+
+Involved Parties
+              Complainant              Linda Skelton
+                                       Hazleton, IN 47640
+
+                Applicator             Michael Chris Heidenreich
+                                       Princeton, IN 47670
+
+
+
+Overviews
+  02/11/2026 Investigation Summary
+             On July 10, 2025, complainant contacted OISC to state that she believes her property was drifted onto by a neighboring
+             agricultural herbicide application.
+                 Chris Heidenreich (applicator) documented he applied AgSaver Glyphosate 53.8% (EPA Reg. #83772-12, active ingredient
+                 glyphosate), Enlist One (EPA Reg. #62719-695, active ingredient 2, 4D) and Interline (EPA Reg. #70506-310, active ingredient
+                 glufosinate) on July 3, 2025, between 5:33pm and 5:44pm. Wind was listed as out of the northwest at 4mph.
+                 Wind was blowing out of the north west, blowing toward complainant's property.
+                 OISC's Residue Lab reported detecting glyphosate and glufosinate in samples on complainant's property. Both pesticides were
+                 applied by applicator in tank mix.
+                 Submitted By:                     Paul Jay Kelley
+                 Role:                             Investigator
+                 Drift:                            Confirmed
+
+  02/16/2026 Disposition Summary
+             Michael C. Heidenreich was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to
+             follow label directions regarding downwind sensitive areas, buffer restrictions, and contact with desirable vegetation. A civil
+             penalty in the amount of $500.00 was assessed for this violation pursuant to IC 15-16-5-66(c)(6). Consideration was given to the
+             fact a general use pesticide was involved with adverse effect. However, the civil penalty was reduced to $400.00 due to the fact
+             Michael C. Heidenreich cooperated during the investigation.
+                 Submitted By:                     James M. Trimble
+                 Role:                             Compliance Officer
+
+
+Chronology of Events
+  07/10/2025 Intake Referral Filed
+                 On July 10, 2025 Linda Skelton contacted OISC to state that she believes her property was drifted onto by a neighboring
+                 agricultural herbicide application. Mrs. Skelton stated that sassafras trees and vines on her property appear to have been
+                 injured.
+                 Original Event:                   Intake Referral (Pesticide) #3822
+                 Complainant:                      Linda Skelton
+                 Respondent:                       Unknown
+                 Submitted By:                     Garret A. Creason
+                 Assigned To:                      Paul Jay Kelley
+
+  07/10/2025 Investigator Called Complainant
+                 Communication
+                     On July 10, 2025, I spoke with Linda Skelton. Mrs. Skelton stated her sassafras trees have symptoms of pesticide exposure
+                     from an application to an adjacent farm field to her west. Mrs. Skelton stated she spoke with the farmer, Chris Heidenreich,
+                     who told her he would be out to look at the damage.
+           Original Event:                       Investigation Activity (Pesticide) #8815
+           Subject:                              Linda Skelton
+           Submitted By:                         Paul Jay Kelley
+
+07/10/2025 Investigator Called Applicator
+           Communication
+               On July 10, 2025, I spoke with Chris Heidenreich. Mr. Heidenreich stated he made a pesticide application to his Enlist
+               soybean field on July 3, 2025. Mr. Heidenreich stated he applied 2, 4D, Roundup, and Liberty.
+               I informed Mr. Heidenreich I would email him a Pesticide Investigation Inquiry form (PII) to complete and return.
+           Original Event:                       Investigation Activity (Pesticide) #8816
+           Subject:                              Michael Chris Heidenreich
+           Submitted By:                         Paul Jay Kelley
+
+07/10/2025 Case Created
+           Original Event:                       Case PS25-0214
+           Submitted By:                         Garret A. Creason
+           Assigned To:                          Paul Jay Kelley
+
+07/15/2025 Investigation Activity
+           Investigation Inquiry
+               On July 15, 2025, I received an email from Chris Heidenreich containing a completed PII. Mr. Heidenreich documented he
+               applied AgSaver Glyphosate 53.8% (EPA Reg. #83772-12, active ingredient glyphosate), Enlist One (EPA Reg. #62719-695,
+               active ingredient 2, 4D) and Interline (EPA Reg. #70506-310, active ingredient glufosinate) on July 3, 2025, between 5:33pm
+               and 5:44pm. Wind was listed as out of the northwest at 4mph.
+                     Attachments
+                         File 186764; P11-heid farm.pdf
+                            https://ocm.oisc.purdue.edu/p/f/i/6Qf/1ph7/1sDq/MAk/GD2KED.m8oYuL0SWoXUqzCzmOIBAxKFTWffLLNjFb70-
+
+                Inquiry Overview
+                     Certified Applicator Michael Chris Heidenreich
+                     Application Type     Farmer
+                     Target Field         attached map
+
+                Tank Mix
+                     Product        EPA          Rate
+                     AgSaver        83772-12 32oz
+                     Enlist One 62719-695 1quart
+
+                Application Date
+                     Date           Start   End
+                     07/03/2025 5:33pm 5:44pm
+
+                Air Conditions
+                     Time Direction Speed
+                     Start NW             4mph
+                     End NW               4mph
+
+           Original Event:                       Investigation Activity (Pesticide) #9490
+           Subject:                              Michael Chris Heidenreich
+           Submitted By:                         Paul Jay Kelley
+           PPLS Labels:                          062719-00695-20240125.pdf
+                                                    https://www3.epa.gov/pesticides/chem_search/ppls/062719-00695-20240125.pdf
+
+                                                 083772-00012-20191231.pdf
+                                                   https://www3.epa.gov/pesticides/chem_search/ppls/083772-00012-20191231.pdf
+
+
+07/16/2025 Investigator Met with Complainant
+           Photographs
+               On July 16, 2025, I conducted a site investigation at the property of Linda Skelton. Mrs. Skelton's property is densely
+               populated with buildings and outbuildings with established trees and vegetation throughout. Mrs. Skelton stated an
+               application was made to the adjacent Enlist soybean field on July 3, 2025. Mrs. Skelton stated trees (mostly sassafras) are
+               showing signs of pesticide exposure. Symptoms included twisted stems, strapping, chlorosis, browning of leaf edges, leaf
+               dis-colorization( yellowing and orange). Symptoms not consistent from plant to plant. Those most susceptible show signs of
+               pesticide exposure. Symptoms high up into canopy and across small wooded property. Symptoms appear consistent across
+               property.
+               I photographed the site and collected vegetation for visual analysis by Purdue's Plant and Pest Diagnostic (PPDL) Lab.
+               Furthermore, I collected vegetation (and soil) from target field and vegetation from client's property for OISC's Residue Lab.
+          Attachments
+
+
+
+
+                  File 177135         File 177136         File 177137      File 177138   File 177139       File 177140
+
+
+
+
+                  File 177141         File 177142         File 177143      File 177144   File 177145       File 177146
+
+
+
+
+                  File 177147         File 177148         File 177149      File 177150   File 177151       File 177152
+
+
+
+
+                  File 177153         File 177154         File 177155      File 177156   File 177157       File 177158
+
+
+
+
+                  File 177159         File 177160         File 177161      File 177162   File 177163       File 177164
+
+
+
+
+                  File 177165         File 177166         File 177167      File 177168   File 177169       File 177170
+
+
+
+
+                  File 177171         File 177172         File 177173      File 177174
+
+Screenshots
+    Site Diagram showing location of sample collection.
+          Attachments
+              File 187906; Site Diagram.pdf
+                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1ph7/1ppu/MSK/JVsuVfs.RFZf1PZZo3mbyyfPEfc1fxeZ_k3k8vRsIXY-
+
+Original Event:                 Investigation Activity (Pesticide) #8863
+Subject:                        Linda Skelton
+Submitted By:                   Paul Jay Kelley
+07/16/2025 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #3205
+           Client:                   Linda Skelton
+           Firm Representative:      Linda Skelton
+           Submitted By:             Paul Jay Kelley
+           Attachments:              File 177175; noi.pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6Qf/1ph7/1ppv/K5F/eEtPue2Mn9kZStCVvN8ExK6xN6TkwT
+                                            Te1WXfvGsJ_Kc-
+
+
+07/16/2025 External Lab Sample Collected
+           Original Event:          External Lab Sample Collection #336010 (X25-9885EF)
+           Client:                  Linda Skelton
+           Submitted By:            Paul Jay Kelley
+           Lab:                     Purdue Plant and Pest Diagnostic Laboratory
+           Sample:                  X25-9885EF | misc. vegetation, sassafras
+           Attachments:             File 177176; PPDL skelton.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1ph7/1ppw/K5G/fXN7T5utyPLvyHb5I.k3_s4_8OzolsQS
+                                           d8hB9J5ZwDQ-
+
+
+07/16/2025 Residue Samples Collected
+           Original Event:         Residue Collection #336014 (25-4-0916 3)
+           Client:                 Linda Skelton
+           Submitted By:           Paul Jay Kelley
+           Sample:                 25-4-0916 3 | Veg; Ctrl; OFF-T
+           Sample:                 25-4-0917 1 | Soil; Grab; 0-2"; Target
+           Sample:                 25-4-0918 5 | Veg; Comp; Target
+           Sample:                 25-4-0919 2 | Veg; Comp; OFF-T, Grad1, 15yd
+           Sample:                 25-4-0920 5 | Veg; Comp; OFF-T, Grad2, 30yd
+           Sample:                 25-4-0921 4 | Veg; Comp; OFF-T, Grad3, 55yd
+
+07/16/2025 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #1025
+           Submitted By:             Paul Jay Kelley
+           Target Analyte:           AgSaver Glyphosate 53.8%
+           Target Analyte:           Enlist One
+           Target Analyte:           Interline
+           PPLS Labels:              062719-00695-20240125.pdf
+                                        https://www3.epa.gov/pesticides/chem_search/ppls/062719-00695-20240125.pdf
+
+                                              070506-00310-20240314.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/070506-00310-20240314.pdf
+
+                                              083772-00012-20191231.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/083772-00012-20191231.pdf
+
+             Attachments:                     File 177178; AGSaver.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1ph7/1ppH/K5I/fCkdqXw0w.17NLL07ZhFIprqxnGUFJP
+                                                     u16O1SKjWlEY-
+
+                                              File 177179; enlist one.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1ph7/1ppH/K5J/BzAo4JoVGbxXpcGypj6ISbzxUl2xDeV
+                                                     pi7.4HsH7f5w-
+
+                                              File 177180; interline.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1ph7/1ppH/K5K/JURI4iXAu4DAT2fvMS6A.Lhg99bwEIb
+                                                     vPQuJXzga88s-
+
+
+07/17/2025 Received External Lab Report
+              On July 17, 2025, PPDL reported, "Plants along wood-line show necrotic spotting consistent with exposure to glufosinate.
+              Various plants in the wood-line show significant deformation symptoms suggestive of a direct exposure to a growth regulator
+              herbicide. The rest of the plants show mild to light symptoms suggestive of growth regulator exposure, likely due to volatility.
+              I don't typically think that sassafras is highly susceptible to growth regulator herbicides, but the sheer number of trees
+              showing the same symptoms suggests an abiotic cause for plant stress. This could be related to growth regulator
+              volatilization, but I am unsure. Cutting into the stems provided, we did not see any major cankers or general stem
+              discoloration except close to dead twigs."
+             Original Event:                  External Lab Report #336081 (X25-9885EF)
+             Submitted By:                    Paul Jay Kelley
+             Sample:                          X25-9885EF
+             Attachments:
+                                            File 177260; FinalReport_Jay Kelley.pdf
+                                               https://ocm.oisc.purdue.edu/p/f/i/6Qf/1ph7/1pqF/K72/WzWJPmQWwvI58DJ9s.5kGZ3Y8ErT5
+                                                   4hfU6gVMD2cAlM-
+
+
+02/10/2026 Received Residue Lab Report Current
+           First Page of Lab Report
+
+
+
+
+           Original Event:                  Residue Lab Report #349805 (336014-R3625)
+           Submitted By:                    SYSTEM
+           Lab Report:                      Lab Report 336014-R3625.pdf
+
+02/11/2026 Investigation Activity
+           AGSaver
+               Label language for AgSaver states in part, "AVOID DRIFT. EXTREME CARE MUST BE USED WHEN APPLYING THIS
+               PRODUCT TO PREVENT INJURY TO DESIRABLE PLANTS AND CROPS.
+
+               DO NOT APPLY WHEN WINDS ARE GUSTY OR UNDER ANY OTHER CONDITIONS WHICH WILL ALLOW DRIFT. DRIFT MAY
+               CAUSE DAMAGE TO ANY VEGETATION CONTACTED TO WHICH TREATMENT IS NOT INTENDED. TO PREVENT INJURY
+               TO ADJACENT DESIRABLE VEGETATION, APPROPRIATE BUFFER ZONES MUST BE MAINTAINED.
+
+               Do not allow the herbicide solution to mist, drip, drift, or splash onto desirable vegetation since minute
+               quantities of this product can cause severe damage or destruction to the crop, plants, or other areas on
+               which treatment was not intended."
+           Enlist One
+               Enlist One label states in part, "Applicator must maintain a 30-foot downwind buffer (in the direction in which the wind is
+               blowing) from
+               any area except:
+               1. Roads, paved or gravel surfaces.
+               2. Planted agricultural fields. (Except those crops listed in the "Susceptible Plants" section.)
+               3. Agricultural fields that have been prepared for planting.
+               4. Areas covered by the footprint of a building, shade house, silo, feed crib, or other man-made
+                structure with walls and/or a roof."
+           Interline
+               Label language for Interline states in part, "DO NOT apply directly to or allow drift to contact desirable green tissue or green,
+               thin, or uncalloused bark of desirable vegetation."
+           Original Event:                  Investigation Activity (Pesticide) #9526
+           Subject:                         Michael Chris Heidenreich
+           Submitted By:                    Paul Jay Kelley
+           PPLS Labels:                     062719-00695-20240125.pdf
+                                               https://www3.epa.gov/pesticides/chem_search/ppls/062719-00695-20240125.pdf
+                                              070506-00310-20240314.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/070506-00310-20240314.pdf
+
+                                              083772-00012-20191231.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/083772-00012-20191231.pdf
+
+
+02/16/2026 Proposed Judgement; Civil Penalty Assessed
+             Civil Penalty
+                 Michael C. Heidenreich was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to
+                 follow label directions regarding downwind sensitive areas, buffer restrictions, and contact with desirable vegetation. A civil
+                 penalty in the amount of $500.00 was assessed for this violation pursuant to IC 15-16-5-66(c)(6). Consideration was given to
+                 the fact a general use pesticide was involved with adverse effect. However, the civil penalty was reduced to $400.00 due to
+                 the fact Michael C. Heidenreich cooperated during the investigation.
+             Original Event:                  Judgement #2166
+             Primary:                         Michael Chris Heidenreich
+             Submitted By:                    James M. Trimble
+             Legal Citation:                  IC 15-16-5-65(2)
+             Penalty Amount:                  400
+
+04/24/2026 Notice of Proposed Enforcement Mailed to Target
+              Disclosure Notice sent to Michael C. Heidenreich via email only (heidfarm91@gmail.com).
+             Original Event:                  Outgoing Mail #5238
+             To:                              Michael Chris Heidenreich
+             Submitted By:                    Joni D. Herman
+             Enclosed:                        Notice of Proposed Enforcement
+             Attachments:                     File 192588; PS25-0214 Disclosure Notice to Michael C. Heidenreich 4-24-26 - Mitigated
+                                                   CP.docx
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1ph7/1uMc/O6g/JmFHvu6gyK1m9i2cPCoM7We2qFT0
+                                                     RihCj2pce1Xxw8M-
+
+                                              File 192589; PS25-0214 EMAIL Disclosure Notice to Michael C. Heidenreich 4-24-26.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1ph7/1uMc/O6h/jLrIzlQs1Q9kX3zUf7GwWTOnins1Ndnz
+                                                     TaEkIWZR5mA-
+
+
+05/14/2026 Judgement; Civil Penalty Assessed
+             Civil Penalty
+                 Michael C. Heidenreich was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to
+                 follow label directions regarding downwind sensitive areas, buffer restrictions, and contact with desirable vegetation. A civil
+                 penalty in the amount of $500.00 was assessed for this violation pursuant to IC 15-16-5-66(c)(6). Consideration was given to
+                 the fact a general use pesticide was involved with adverse effect. However, the civil penalty was reduced to $400.00 due to
+                 the fact Michael C. Heidenreich cooperated during the investigation.
+             Original Event:                  Judgement #2228
+             Primary:                         Michael Chris Heidenreich
+             Submitted By:                    Aaron P. Kreider
+             Legal Citation:                  IC 15-16-5-65(2)
+             Penalty Amount:                  400
+
+05/29/2026 Notice of Enforcement Mailed to Target
+              Final Determination sent via certified mail and email.
+             Original Event:                  Outgoing Mail #5402
+             To:                              Michael Chris Heidenreich
+             Submitted By:                    Joni D. Herman
+             USPS:                            7022 3330 0001 1980 1567
+             Enclosed:                        Notice of Enforcement
+             Attachments:                     File 197156; PS25-0214 EMAIL Final Enf to Michael C. Heidenreich 5-29-26.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1ph7/1vZZ/PhW/Jy.wu9FSb1HfmsAqCbRbrt..5fCxhi6lC
+                                                     5JJ4kraC_A-
+
+                                              File 197155; PS25-0214 Final Enf to Michael C. Heidenreich 5-29-26 - Mitigated CP.docx
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1ph7/1vZZ/PhV/yVqSlPi9z.1uSfLosOYR.lk4p83BcqXP9
+                                                     _77mtq9AU0-
+
+
+06/10/2026 Received Mail Confirmation for Target
+           Original Event:          Compliance Receipt #3352
+           Subject:                 Michael Chris Heidenreich
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7022 3330 0001 1980 1567
+           Received:                06/10/2026
+           Attachments:
+                                               File 197886; CM 7022 3330 0001 1980 1567 - Michael C. Heidenreich - PS25-0214 - Received
+                                                    6-10-2026.pdf
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1ph7/1wcV/PtI/JLWIzZh5e3C3m.HySGND_FWhM1K6o
+                                                      EHyjJl6HOwIrJk-
+
+                                               File 197887; CM 7022 3330 0001 1980 1567 - Michael C. Heidenreich - PS25-0214 - USPS
+                                                    Tracking May Have Been Received 6-10-2026.pdf
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1ph7/1wcV/PtJ/mlma4eDMzFslpaZfM.fzXulEBmSUIU_P
+                                                       f9XkgWq0ryE-
+
+
+  06/18/2026 Received Penalty Payment for Applicator
+             Original Event:         Compliance Receipt #3355
+             Subject:                Michael Chris Heidenreich
+             Submitted By:           Jacob A. Hatfield
+             Payment Expected:       $400.00
+             Payment Received:       $400.00
+             Attachments:            File 198564; PS25-0214 - Michael C. Heidenreich - CP Received 6-18-2026.pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6Qf/1ph7/1wyC/PEE/xmQAPKf40G2xR.z9RfU04Am8z0smw
+                                            VqKDqsLP9jjFO0-
+
+
+  06/29/2026 Notice of Case Closure Mailed to Complainant
+             Original Event:          Outgoing Mail #5496
+             To:                      Linda Skelton
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 199193; PS25-0214 - Linda Skelton - Case Closed Letter 6-29-2026.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6Qf/1ph7/1wLn/PON/Qv_T5vUUkPNqTszddTKhE_p1as7hT
+                                             NLP8YrzFJrh_dY-
+
+
+  06/29/2026 Notice of Case Closure Mailed to Applicator
+                A case-closed notification was also sent via email to Mr. Heidenreich.
+              Original Event:                  Outgoing Mail #5497
+              To:                              Michael Chris Heidenreich
+              Submitted By:                    Jacob A. Hatfield
+              Enclosed:                        Notice of Case Closure
+              Attachments:                     File 199194; PS25-0214 - Michael C. Heidenreich - Case Closed Letter 6-29-2026.docx
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1ph7/1wLo/POO/KONKMQahJ99.D653zdQIa55SWypG
+                                                      GDswBqTyT57uyDY-
+
+
+
+Chain of Custody
+  07/16/2025 Sample 25-4-0916 3
+             Original Event:                   Chain of Custody #18891 (25-4-0916 3)
+             07/16/2025 09:40:                 Sample Collected by Paul Jay Kelley (Intact)
+             07/17/2025 09:14:                 Sample Delivered to Kylo (Intact)
+             07/17/2025 10:05:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/16/2025 Sample 25-4-0917 1
+             Original Event:                   Chain of Custody #18892 (25-4-0917 1)
+             07/16/2025 09:40:                 Sample Collected by Paul Jay Kelley (Intact)
+             07/17/2025 09:14:                 Sample Delivered to Kylo (Intact)
+             07/17/2025 10:05:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/16/2025 Sample 25-4-0918 5
+             Original Event:                   Chain of Custody #18893 (25-4-0918 5)
+             07/16/2025 09:40:                 Sample Collected by Paul Jay Kelley (Intact)
+             07/17/2025 09:14:                 Sample Delivered to Kylo (Intact)
+             07/17/2025 10:05:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/16/2025 Sample 25-4-0919 2
+             Original Event:                   Chain of Custody #18894 (25-4-0919 2)
+             07/16/2025 09:40:                 Sample Collected by Paul Jay Kelley (Intact)
+             07/17/2025 09:14:                 Sample Delivered to Kylo (Intact)
+             07/17/2025 10:05:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/16/2025 Sample 25-4-0920 5
+             Original Event:                   Chain of Custody #18895 (25-4-0920 5)
+             07/16/2025 09:40:                 Sample Collected by Paul Jay Kelley (Intact)
+             07/17/2025 09:14:                 Sample Delivered to Kylo (Intact)
+             07/17/2025 10:05:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/16/2025 Sample 25-4-0921 4
+             Original Event:                   Chain of Custody #18896 (25-4-0921 4)
+             07/16/2025 09:40:                 Sample Collected by Paul Jay Kelley (Intact)
+             07/17/2025 09:14:                 Sample Delivered to Kylo (Intact)
+             07/17/2025 10:05:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 10/29/2026)
+No holds found
+
+
+                  This record was generated on October 29, 2026, 11:09 AM EDT. Information displayed may contain errors or omissions.
+                                  Official records may only be obtained directly from the Office of Indiana State Chemist.
+

@@ -1,4 +1,6 @@
-tasks/
+*.pdf
+datasets/
 __pycache__/
 jobs/
 .env
+.DS_Store

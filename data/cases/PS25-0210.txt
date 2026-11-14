@@ -1,0 +1,463 @@
+                     This record was generated on October 29, 2026, 08:35 AM EDT. Information displayed may contain errors or omissions.
+                                     Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS25-0210
+    Agency         Office of Indiana State Chemist
+
+  Department       Pesticide
+
+   Originated      07/09/2025
+
+  Assigned To      Andrew R. Roth
+
+     Status        Closed
+
+
+Involved Parties
+              Complainant             Luke Kunk
+                                      Portland, IN 47371
+
+              Respondent              Fred Schmitmeyer
+                                      Coldwater, OH 45828
+
+
+
+Overviews
+  11/26/2025 Investigation Summary
+             I responded to a complaint of possible herbicide drift from an ag field to the property of Luke Kunk where trees had turned brown
+             and were dropping leaves.
+                Plant samples were collected for assessment by the Plant & Pest Diagnostic Lab (PPDL) at Purdue and for analysis by the OISC
+                Residue Lab.
+                I contacted Fred Schmitmeyer who confirmed he sprayed the field and later provided application records.
+                The PPDL identified herbicide exposure symptoms on some plant samples but also cited canker, scale and other environmental
+                factors as causes for tree decline. The OISC Residue Lab detected herbicide active ingredients in off-target vegetation in a
+                gradient pattern leading from the field.
+                Drift was confirmed and label violations were identified.
+                Submitted By:                     Andrew R. Roth
+                Role:                             Investigator
+
+  12/08/2025 Disposition Summary
+             Fred Schmitmeyer was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow
+             label directions regarding drift management. A civil penalty in the amount of $500.00 was assessed for this violation pursuant to IC
+             15-16-5-66(c)(6). Consideration was given to the fact a general use pesticide was involved with adverse effect. However, the civil
+             penalty was reduced to $400.00. Consideration was given to the fact Fred Schmitmeyer cooperated during the investigation.
+                Submitted By:                     James M. Trimble
+                Role:                             Compliance Officer
+
+
+Chronology of Events
+  07/09/2025 Intake Referral Filed
+                 On July 9, 2025 I spoke with Luke Kunk who stated that he believes his trees and garden have been injured by a herbicide
+                 application made by Fred Schmitmeyer.
+                Original Event:                   Intake Referral (Pesticide) #3818
+                Complainant:                      Luke Kunk
+                Respondent:                       Fred Schmitmeyer
+                Submitted By:                     Garret A. Creason
+                Assigned To:                      Andrew R. Roth
+
+  07/09/2025 Investigator Called Complainant
+                Communication
+                    On July 9, I spoke with Luke Kunk who reported he believed trees on his property were affected by drift from a herbicide
+                    application made to the adjacent farm field. He indicated trees along the west side of the property near the field had browned
+                    leaves and a tree at the back of his house was dropping leaves prematurely.
+                Original Event:                   Investigation Activity (Pesticide) #8808
+                Subject:                          Luke Kunk
+                Submitted By:                     Andrew R. Roth
+07/09/2025 Case Created
+           Original Event:                  Case PS25-0208
+           Submitted By:                    Garret A. Creason
+           Assigned To:                     Andrew R. Roth
+
+07/09/2025 Case Created
+           Original Event:                  Case PS25-0210
+           Submitted By:                    Garret A. Creason
+           Assigned To:                     Andrew R. Roth
+
+07/10/2025 Investigator Met with Complainant
+           Interaction
+               On July 10, I met Luke Kunk at his residence on the north side of Treaty Line Road in Jay County.The triangular property was
+               bordered on the west and north sides by a soybean field farmed by Fred Schmitmeyer. Mature willows lined the west side of
+               the property near the field. The trees were fully leafed-out but significant portions of the trees exhibited dieback and brown
+               leaves. There was no pattern to the browning as there were suckers on the trunks which appeared unaffected with green
+               leaves. River birch and pear trees in the west side yard exhibited distorted stems and cupped leaves, symptoms consistent
+               with exposure to growth regulator herbicides such as 2,4-D. A mature maple at the back of the house had considerable leaf-
+               drop, mainly from the ends of branches in the upper canopy. Herbicide exposure symptoms were not observed on the maple.
+               A small oak on the east side of the property had leaves with marginal browning, which did not appear to be herbicide related.
+               There was no pattern of dead weeds or grasses extending from the field edge onto the Kunk property. Weeds in the driveway
+               appeared to have been sprayed. Mr. Kunk showed me a container of Farm General 41% Glyphosate which he had applied to
+               weeds in the driveway.
+
+               I photographed the site and collected plant samples for assessment by the Plant & Pest Diagnostic lab (PPDL) at Purdue. I
+               also collected gradient plant samples from west-to-east across the western portion of the property. Foliage from willow, pear
+               and maple were collected. I collected a soil sample from the target field as there was a lack of vegetation available. The
+               samples were submitted to the OISC Residue Lab for analysis.
+           Photographs
+               An aerial photo of the property and photos from the site.
+                     Attachments
+
+
+
+
+                             File 184406         File 184407          File 184408        File 184409         File 184410         File 184411
+
+
+
+
+                             File 184412         File 184413          File 184414        File 184415         File 184416         File 184417
+
+
+
+
+                             File 184418         File 184419          File 184420        File 184421         File 184422         File 184423
+
+
+
+
+                             File 184424
+
+           Original Event:                  Investigation Activity (Pesticide) #8823
+           Subject:                         Luke Kunk
+           Submitted By:                    Andrew R. Roth
+07/10/2025 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #3187
+           Client:                   Luke Kunk
+           Firm Representative:      Luke Kunk
+           Submitted By:             Andrew R. Roth
+           Photos:
+
+
+
+
+                                               File 176762
+
+07/10/2025 External Lab Sample Collected
+           Original Event:          External Lab Sample Collection #335533 (X25-68AF2D)
+           Client:                  Luke Kunk
+           Submitted By:            Andrew R. Roth
+           Lab:                     Purdue Plant and Pest Diagnostic Laboratory
+           Sample:                  X25-68AF2D | Plant samples were collected for assessment by the PPDL.
+           Attachments:             File 176764; 25-0210PPDLform.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pe8/1phP/JZ2/Pm6nvzQBXtbWe8JHeACIWpLSbaEZO
+                                           uX4wyF6uFOznuk-
+
+
+07/10/2025 Residue Samples Collected
+           Original Event:         Residue Collection #335534 (25-4-0220 0)
+           Client:                 Luke Kunk
+           Submitted By:           Andrew R. Roth
+           Sample:                 25-4-0220 0 | Veg; Comp; OFF-T, 40yd E
+           Sample:                 25-4-0221 6 | Veg; Comp; OFF-T, 25yd
+           Sample:                 25-4-0222 8 | Veg; Comp; OFF-T
+           Sample:                 25-4-0223 7 | Soil; Comp; 0-2"; Target
+
+07/10/2025 Investigator Called Applicator
+           Communication
+               On July 10, I spoke with Fred Schmitmeyer and informed him of the complaint. He confirmed he farmed the field in question
+               and sprayed it approximately two weeks prior.
+           Original Event:                 Investigation Activity (Pesticide) #8824
+           Subject:                        Fred Schmitmeyer
+           Submitted By:                   Andrew R. Roth
+
+07/10/2025 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #1017
+           Submitted By:             Andrew R. Roth
+           Target Analyte:           Buccaneer 5 Extra
+           Target Analyte:           Enlist One
+           Target Analyte:           Zidua SC
+           PPLS Labels:              055467-00015-20180920.pdf
+                                       https://www3.epa.gov/pesticides/chem_search/ppls/055467-00015-20180920.pdf
+
+                                           062719-00695-20240125.pdf
+                                             https://www3.epa.gov/pesticides/chem_search/ppls/062719-00695-20240125.pdf
+
+                                           007969-00374-20250318.pdf
+                                             https://www3.epa.gov/pesticides/chem_search/ppls/007969-00374-20250318.pdf
+07/15/2025 Received External Lab Report
+              The photos show significant stem dieback in the willow trees, which is caused by Cytospora canker. This is not the only issue
+              that could be contributing to dieback. Willow trees are highly susceptible to canker problems, especially since they are also
+              prone to drought stress.
+
+                 Please see the following link for more information on this issue:
+
+                 https://purduelandscapereport.org/article/what-is-happening-to-the-weeping-willows/
+
+                 https://purduelandscapereport.org/article/opportunistic-canker-pathogens/
+
+                 Multiple plant species show leaf deformation consistent with exposure to a growth regulator herbicide. I do not think that this
+                 is causing all of the leaf loss observed in the yard.
+
+                 The white oak has some stem dieback due to Kermes scale and likely a fungal canker. The young red oak tree has symptoms
+                 suggestive of physiological drought (marginal necrosis). This is not usually disease-related but due to environmental
+                 conditions. I would recommend evaluating planting depth, mulching around the tree, and testing the soil pH, which I suspect
+                 is high.
+
+                 I would recommend having an arborist look at the trees with significant stem dieback and to evaluate the base of the trees for
+                 any other issue that might be contributing to further leaf loss. Loss of green leaves in this amount is strange, especially near
+                 the stem tips. Zidua (pyroxasulfone) should not be causing significant damage to the trees, to my knowledge.
+
+                 To contact an ISA-certified arborist, please see the following link:
+                 https://www.treesaregood.org/findanarborist
+
+                 John Bonkowski
+             Original Event:                   External Lab Report #335966 (X25-68AF2D)
+             Submitted By:                     Andrew R. Roth
+             Sample:                           X25-68AF2D
+             Attachments:                      File 177069; 25-0210PPDLFinalReport.pdf
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pe8/1poO/K3X/xrpVPYZttxTfxVQluBOLEV7o.q6QsY8
+                                                      G4rfysckEzFk-
+
+
+07/22/2025 Investigation Inquiry Request Mailed to Target
+               Per Andy's request a Pesticide Investigation Inquiry letter and form were sent to Fred Schmitmeyer. (Case #s PS25-0208 &
+               PS25-0210 / 2 Complainants)
+             Original Event:                   Outgoing Mail #4391
+             To:                               Fred Schmitmeyer
+             Submitted By:                     Joni D. Herman
+             USPS:                             7022 3330 0001 1980 4049
+             Enclosed:                         Investigation Inquiry Request
+             Enclosed:                         Notice
+             Attachments:                      File 178198; PS25-0208 & PS25-0210 - PII Letter - Fred Schmitmeyer 7.22.2025.docx
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pe8/1pCe/Kma/7XJ4Q290BfVr.GXplRah_0xxTnZb1buT
+                                                      2CMoY84RDgE-
+
+
+07/30/2025 Received Mail Confirmation for Target
+           Original Event:          Compliance Receipt #2948
+           Subject:                 Fred Schmitmeyer
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7022 3330 0001 1980 4049
+           Received:                07/30/2025
+           Attachments:             File 180986; CM 7022 3330 0001 1980 4049 - Fred Schmitmeyer - PS25-0208 - PS25-0210 -
+                                         Received 7-30-2025.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pe8/1qzx/L58/PyUrjUmgIgJR9paDA8EmN1MPFqNKD
+                                           S4kOb4Maw.dEyw-
+
+
+08/18/2025 Investigator Received Mail from Applicator
+           Records
+               On August 18, the OISC received mail from Mr. Schmitmeyer with application information which indicated he sprayed the field
+               adjacent to the Kunk property from 3pm-4pm on June 24. The tank mix included the following:
+
+               -Bucanneer 5 Extra EPA Reg#55467-15, active ingredient glyphosate
+               -Zidua SC EPA Reg#7969-374, active ingredient pyroxasulfone
+               -Enlist One EPA Reg#62719-695, active ingredient 2,4-D
+
+               Winds were reported as blowing from the southwest, toward the Kunk property, at 7mph at the beginning and end of the
+               application.
+
+               Recorded wind data at the Portland Municipal Airport, which is 8 miles northwest of the site, confirmed winds were at 6.9mph
+               from the southwest at 315pm on June 24.
+                     Attachments
+                         File 180462; 25-0208&25-0210AppInfo.pdf
+                            https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pe8/1q6D/KWG/8XHds_ZxB7hXKD7I9oVpesbo3MeI7FQG1vrFwIm7OLI-
+
+           Original Event:                  Investigation Activity (Pesticide) #9114
+           Subject:                         Fred Schmitmeyer
+           Submitted By:                    Andrew R. Roth
+
+10/30/2025 Received Residue Lab Report Superseded (v1 of 2)
+           Investigatory Summary
+               The OISC Residue Lab analyzed the samples for two herbicide active ingredients, 2,4-D and pyroxasulfone, which were in the
+               tank mix applied to the field. Both analytes were detected in all samples. Trace amounts were detected in the pear and maple
+               foliage but an elevated level of 2,4-D was detected in the willow foliage. The 4530 parts per billion detected in the willow
+               foliage was 24 times higher than the level detected in the second gradient sample (pear foliage) which was collected 25 yards
+               from the field. The herbicide active ingredient in Zidua SC, pyroxasulfone, was also detected in all samples in a gradient
+               pattern with higher concentrations closer to the field. After consulting the OISC Residue Lab Director regarding the
+               preliminary results, it was decided the samples would be analyzed for glyphosate.
+           Original Event:                  Residue Lab Report #345359 (335534-R3360)
+           Submitted By:                    SYSTEM
+           Lab Report:                      Lab Report 335534-R3360.pdf
+
+11/17/2025 Received Residue Lab Report Current (v2 of 2)
+           Investigatory Summary
+               The samples were analyzed for the herbicide active ingredient, glyphosate (and its breakdown product AMPA), which was
+               applied to the field (Buccaneer 5 Extra). It was detected in all samples, with the highest concentration being closest to the
+               field.
+           First Page of Lab Report
+            Original Event:                    Residue Lab Report #346234 (335534-R3413)
+            Submitted By:                      SYSTEM
+            Lab Report:                        Lab Report 335534-R3413.pdf
+
+11/24/2025 Investigation Activity
+            Activity
+                 Growth regulator herbicide symptoms were observed on vegetation on the Kunk property. While the PPDL identified canker
+                 as the cause for the significant dieback in the willows, the herbicide active ingredient 2,4-D, which was applied to the field
+                 (Enlist), was detected in the willow foliage at a level consistent with direct particle drift. Similar to the 2,4-D, glyphosate was
+                 also detected in foliage samples from the Kunk property at higher levels closest to the field. The established gradient leading
+                 from the field supports an incident of off-target herbicide movement to the Kunk property. Additionally, the application
+                 information provided by Mr. Schmitmeyer indicated he did not leave a downwind buffer. The composite soil sample, in which
+                 2,4-D was also detected, was collected from the east (downwind) side of the southern portion of the field and was within
+                 fifteen feet of the Kunk property line. The Enlist One label reads, in part,
+
+                 "Applicator must maintain a 30 foot downwind buffer (in the direction in which the wind is blowing) from any area except:
+
+                 1 Roads, paved or gravel surfaces
+                 2 Planted agricultural fields (Except those crops listed in the "Susceptible Plants" section)
+                 3 Agricultural fields that have been prepared for planting
+                 4 Areas covered by the footprint of a building, shade house, silo, feed crib, or other man-made structure with walls and/or a
+                 roof
+
+                 To maintain the required downwind buffer zone:
+
+                 -Measure wind direction prior to the start of any swath that is within 30 feet of a sensitive area
+                 -No application swath can be initiated in, or into an area that is within 30 feet of a sensitive area if the wind direction is
+                 towards the sensitive area"
+
+                 The application in this case generated a separate complaint filed by another homeowner adjacent to the field (Case PS25-
+                 0208). Mr. Schmitmeyer was warned for the above referenced label violation in that case.
+                       Attachments
+                           File 185282; Enlist One 62719-695.pdf
+                              https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pe8/1s9V/Mcq/9Wp1Ss3buhVCHWxcMLmHafMlJSbe1lj3o.gOs0Sjtpg-
+
+            Original Event:                    Investigation Activity (Pesticide) #9414
+            Submitted By:                      Andrew R. Roth
+
+12/08/2025 Proposed Judgement; Civil Penalty Assessed
+            Civil Penalty
+                 Fred Schmitmeyer was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow
+                 label directions regarding drift management. A civil penalty in the amount of $500.00 was assessed for this violation pursuant
+                 to IC 15-16-5-66(c)(6). Consideration was given to the fact a general use pesticide was involved with adverse effect. However,
+                 the civil penalty was reduced to $400.00. Consideration was given to the fact Fred Schmitmeyer cooperated during the
+                 investigation.
+            Original Event:                    Judgement #2114
+            Primary:                           Fred Schmitmeyer
+            Submitted By:                      James M. Trimble
+            Legal Citation:                    IC 15-16-5-65(2)
+            Penalty Amount:                    400
+
+01/30/2026 Compliance Activity
+             In Case #PS23-0180, Mr. Schmitmeyer was cited for violations of the Indiana Pesticide Use and Application Law. In response
+             to the violations, Mr. Schmitmeyer was assessed a $1,500.00 civil penalty. However, $500.00 of the civil penalty was held in
+             abeyance and would not be assessed unless Mr. Schmitmeyer was found to have committed further violations of the Indiana
+             Pesticide Use and Application Law within two (2) years starting from the original notice of October 20, 2023.
+
+                 In this case, #PS25-0210, an additional violation of the Indiana Pesticide Use and Application Law was proposed for Mr.
+                 Schmitmeyer for his June 24, 2025 application. If it's determined that Mr. Schmitmeyer committed a violation in this case, he
+                 would also be in violation of the abeyance agreement set in #PS23-0180 and would be reassessed the $500.00 civil penalty.
+            Original Event:                    Compliance Activity #2689
+            Primary:                           Fred Schmitmeyer
+            Submitted By:                      James M. Trimble
+
+04/24/2026 Notice of Proposed Enforcement Mailed to Target
+              Disclosure Notice sent via regular mail to Mr. Schmitmeyer.
+            Original Event:                    Outgoing Mail #5235
+            To:                                Fred Schmitmeyer
+            Submitted By:                      Joni D. Herman
+            Enclosed:                          Notice of Proposed Enforcement
+            Attachments:                      File 192545; PS25-0210 Disclosure Notice to Fred Schmitmeyer 4-24-26 - Mitigated CP.docx
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pe8/1uKN/O5z/ywOYpKu3EqMzFcU3KqeScCXYIsNB
+                                                     o84k_XQgPIdrXW0-
+
+
+05/13/2026 Judgement; Civil Penalty Assessed
+            Civil Penalty
+                 Fred Schmitmeyer was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow
+                 label directions regarding drift management. A civil penalty in the amount of $500.00 was assessed for this violation pursuant
+                 to IC 15-16-5-66(c)(6). Consideration was given to the fact a general use pesticide was involved with adverse effect. However,
+                 the civil penalty was reduced to $400.00. Consideration was given to the fact Fred Schmitmeyer cooperated during the
+                 investigation.
+            Original Event:                   Judgement #2220
+            Primary:                          Fred Schmitmeyer
+            Submitted By:                     Aaron P. Kreider
+            Legal Citation:                   IC 15-16-5-65(2)
+            Penalty Amount:                   400
+
+05/29/2026 Notice of Enforcement Mailed to Target
+              Final Determination sent via certified mail. An attempt to send via email bounced back as "undeliverable". Documentation
+              included.
+            Original Event:                   Outgoing Mail #5403
+            To:                               Fred Schmitmeyer
+            Submitted By:                     Joni D. Herman
+            USPS:                             7022 3330 0001 1980 1550
+            Enclosed:                         Notice of Enforcement
+            Attachments:                      File 197167; PS25-0210 EMAIL BOUNCE BACK RECEIPT - Fred Schmitmeyer 5-29-26pdf.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pe8/1w02/Pi7/4cNiOITp2v8z6d6.2pDBvPykcS48RB5o
+                                                     JKsa.Lc1Lfw-
+
+                                              File 197166; PS25-0210 EMAIL Final Enf to Fred Schmitmeyer 5-29-26 BOUNCED BACK.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pe8/1w02/Pi6/WioxGX8qSCsjMMOTFHfOf8g3AOa62g
+                                                     2gKLrAT2faNJc-
+
+                                              File 197165; PS25-0210 Final Enf to Fred Schmitmeyer 5-29-26 - Mitigated CP.docx
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pe8/1w02/Pi5/zWb3Zf6mNm7DtE7VH2o8knBgPhraaS
+                                                     kXMFYamxmcbJ0-
+
+
+06/05/2026 Received Mail Confirmation for Target
+           Original Event:          Compliance Receipt #3350
+           Subject:                 Fred Schmitmeyer
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7022 3330 0001 1980 1550
+           Received:                06/05/2026
+           Attachments:             File 197761; CM 7022 3330 0001 1980 1550 - Fred Schmitmeyer - PS25-0210 - Received 6-5-
+                                         2026.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pe8/1wb7/PrH/5zVCHNwkkxqOhysMxnsKedoZiwqv7o
+                                           MVMB8kIzRJsd8-
+
+
+06/12/2026 Received Penalty Payment for Applicator
+           Original Event:         Compliance Receipt #3351
+           Subject:                Fred Schmitmeyer
+           Submitted By:           Jacob A. Hatfield
+           Payment Expected:       $400.00
+           Payment Received:       $400.00
+           Attachments:            File 197762; PS25-0210 - Fred Schmitmeyer - CP Received 6-12-2026.pdf
+                                      https://ocm.oisc.purdue.edu/p/f/i/6Qf/1pe8/1wb8/PrI/RxNXDVEzx4H2YmMRzbjj_up4a48PUo
+                                          M6eJIc9a0Fsto-
+
+
+08/24/2026 Notice of Case Closure Mailed to Complainant
+           Original Event:          Outgoing Mail #5602
+           To:                      Luke Kunk
+           Submitted By:            Jacob A. Hatfield
+           Enclosed:                Notice of Case Closure
+           Attachments:             File 203743; PS25-0210 - Luke Kunk - Case Closed Letter 8-24-2026.docx
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qd/1pe8/1y7N/R0b/BR4K312PqC8NoQFs8GNoit95PS.pay
+                                           O1YjxNfpe3uNM-
+
+
+08/24/2026 Notice of Case Closure Mailed to Applicator
+             Original Event:                    Outgoing Mail #5603
+             To:                                Fred Schmitmeyer
+             Submitted By:                      Jacob A. Hatfield
+             Enclosed:                          Notice of Case Closure
+             Attachments:                       File 203745; PS25-0210 - Fred Schmitmeyer - Case Closed Letter 8-24-2026.docx
+                                                   https://ocm.oisc.purdue.edu/p/f/i/6Qd/1pe8/1y7U/R0d/nzaxn9knOgGZjHXW8x.vXw5k9qIULq
+                                                       QbaaW0R7PkAPo-
+
+
+
+Chain of Custody
+  07/10/2025 Sample 25-4-0220 0
+             Original Event:                    Chain of Custody #18842 (25-4-0220 0)
+             07/10/2025 10:00:                  Sample Collected by Andrew R. Roth (Intact)
+             07/11/2025 09:43:                  Sample Delivered to Kylo (Intact)
+             07/14/2025 10:08:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/10/2025 Sample 25-4-0221 6
+             Original Event:                    Chain of Custody #18843 (25-4-0221 6)
+             07/10/2025 10:00:                  Sample Collected by Andrew R. Roth (Intact)
+             07/11/2025 09:43:                  Sample Delivered to Kylo (Intact)
+             07/14/2025 10:08:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/10/2025 Sample 25-4-0222 8
+             Original Event:                    Chain of Custody #18844 (25-4-0222 8)
+             07/10/2025 10:00:                  Sample Collected by Andrew R. Roth (Intact)
+             07/11/2025 09:43:                  Sample Delivered to Kylo (Intact)
+             07/14/2025 10:08:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/10/2025 Sample 25-4-0223 7
+             Original Event:                    Chain of Custody #18845 (25-4-0223 7)
+             07/10/2025 10:00:                  Sample Collected by Andrew R. Roth (Intact)
+             07/11/2025 09:43:                  Sample Delivered to Kylo (Intact)
+             07/14/2025 10:08:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 10/29/2026)
+No holds found
+
+
+                   This record was generated on October 29, 2026, 08:35 AM EDT. Information displayed may contain errors or omissions.
+                                   Official records may only be obtained directly from the Office of Indiana State Chemist.
+

@@ -1,0 +1,166 @@
+                     This record was generated on October 27, 2026, 12:10 PM EDT. Information displayed may contain errors or omissions.
+                                     Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS26-0243
+    Agency         Office of Indiana State Chemist
+
+  Department       Pesticide
+
+   Originated      07/07/2026
+
+  Assigned To      Parker A. Stouffer
+
+     Status        Closed
+
+
+Involved Parties
+              Complainant               Lynn Wegmann
+                                        Woodburn, IN 46797
+
+
+
+Overviews
+  07/14/2026 Investigation Summary
+             On July 8, 2026, I met with Mr. Wegmann at his residence in Woodburn, Indiana, to investigate a complaint of possible herbicide
+             drift affecting tomato plants. The tomato plants exhibited minor leaf stress, vine twisting, and leaf distortion. A soybean field
+             immediately west of the property appeared to have been recently treated, although the complainant was unsure of the product
+             applied. Field observations revealed minimal weed presence, along with some yellowing and insect damage to nearby ground
+             vegetation, but no widespread evidence of significant agricultural herbicide drift. Plant samples were collected and submitted to
+             the Purdue Plant and Pest Diagnostic Lab (PPDL). Laboratory findings identified leaf curl and distortion consistent with exposure
+             to a growth regulator herbicide. While symptoms consistent with growth regulator herbicide injury were confirmed on the
+             submitted samples, field observations indicated the damage was limited in scope.
+                Submitted By:                     Parker A. Stouffer
+                Role:                             Investigator
+
+  09/28/2026 Disposition Summary
+             This was a documentary pesticide exposure investigation only. No evidence was collected to assess the potential source of the
+             exposure or whether pesticides were used consistent with state or federal pesticide laws and regulations.
+                Submitted By:                     Aaron P. Kreider
+                Role:                             Compliance Officer
+
+
+Chronology of Events
+  07/06/2026 Intake Referral Filed
+                 Lynn Wegmann stated a herbicide application made to an adjacent farm field injured vegtation on his property. Mr. Wegmann
+                 requested a documentary only case.
+                Original Event:                   Intake Referral (Pesticide) #4166
+                Complainant:                      Lynn Wegmann
+                Respondent:                       Unknown
+                Submitted By:                     Joseph D. Becovitz
+                Assigned To:                      Parker A. Stouffer
+
+  07/07/2026 Case Created
+             Original Event:                      Case PS26-0243
+             Submitted By:                        Joseph D. Becovitz
+             Assigned To:                         Parker A. Stouffer
+
+  07/08/2026 Investigator Called Complainant
+                Communication
+                    On July 8th, 2026 I called Mr. Wegmann and made arrangements to meet him at his house at noon the same day.
+                Original Event:                   Investigation Activity (Pesticide) #10151
+                Subject:                          Lynn Wegmann
+                Submitted By:                     Parker A. Stouffer
+
+  07/08/2026 External Lab Sample Collected
+          Original Event:                  External Lab Sample Collection #365221 (X26-529926)
+          Client:                          Lynn Wegmann
+          Submitted By:                    Parker A. Stouffer
+          Lab:                             Purdue Plant and Pest Diagnostic Laboratory
+          Sample:                          X26-529926 | Tomato plants were taken from Mr. Wegmann's vegetable garden. The plants
+                                                showed signs of stress from heat and some insect damage closer to the ground. Samples
+                                                were taken and will be forwarded to the Purdue Plant and Pest Diagnostic Lab.
+          Attachments:                     File 200103; PPDL_0243.pdf
+                                              https://ocm.oisc.purdue.edu/p/f/i/6Qd/1wWG/1x0F/Q3t/LMgPDRenVyc3xQBlqnQar67XcG0X
+                                                  ZTMXXhSE3zv0iU0-
+
+          Photos:
+
+
+
+
+                                                  File 200098     File 200099         File 200100        File 200101
+
+
+
+
+                                                  File 200102
+
+07/08/2026 Investigator Met with Complainant
+          Interaction
+              On July 8th, 2026, I met with Mr. Wegmann at his home in Woodburn, Indiana. He showed me some tomato plants with a
+              small amount of stress on the leaves and twisting on the vines. I located a soybean field directly West of Mr. Wegmann's
+              property that appeared to have winter wheat left over with almost zero weeds. Mr. Wegmann believed the soybean farmer
+              sprayed around July 1st but was unsure what they were spraying. I noticed some yellowing and insect damage on some
+              lower leaves of the ground vegetation. None of the plants appeared to show significant signs of damage from an agricultural
+              drift. Samples were taken for the Purdue Plant and Pest Diagnostic Lab (PPDL).
+          Photographs
+              Pictures taken on July 8th, 2026.
+IMG_6658.JPG (File 200543)
+                     IMG_6659.JPG (File 200544)
+
+
+
+
+                    Attachments
+
+
+
+
+                            File 200541        File 200542          File 200545
+
+          Original Event:                 Investigation Activity (Pesticide) #10177
+          Subject:                        Lynn Wegmann
+          Submitted By:                   Parker A. Stouffer
+
+07/08/2026 Notice of Inspection Issued
+               Original Event:                   Notice of Inspection #3919
+               Client:                           Lynn Wegmann
+               Firm Representative:              Lynn Wegmann
+               Submitted By:                     Parker A. Stouffer
+               Attachments:                      File 200548; -0243_NOI.pdf
+                                                    https://ocm.oisc.purdue.edu/p/f/i/6Qd/1wWG/1x7d/QaE/OQK2iW.J9e1DEnmTYjEueB7KcmBv
+                                                        4KDMzSCwZePoKXY-
+
+
+  07/10/2026 Received External Lab Report
+                PPDL reported the following: Symptoms of leaf curl and distortion, consistent with injury from a growth regulator herbicide,
+                were found on the the sample and in the photos.
+               Original Event:                   External Lab Report #365624 (X26-529926)
+               Submitted By:                     Parker A. Stouffer
+               Sample:                           X26-529926
+               Attachments:                      File 200641; PPDL_FInal_-0243.pdf
+                                                    https://ocm.oisc.purdue.edu/p/f/i/6Qd/1wWG/1x7a/Qc9/UKWIDOFJXcxz6i_Q_nYgyDeanoui0
+                                                        emCOdt76gf5pc8-
+
+
+  09/28/2026 Case Closed; Documentary Only
+                This was a documentary pesticide exposure investigation only. No evidence was collected to assess the potential source of
+                the exposure or whether pesticides were used consistent with state or federal pesticide laws and regulations.
+               Original Event:                   Compliance Activity #2942
+               Submitted By:                     Aaron P. Kreider
+
+  09/29/2026 Notice of Case Closure Mailed to Complainant
+                A case-closed notification was also sent via email to Mr. Wegmann.
+               Original Event:                   Outgoing Mail #5725
+               To:                               Lynn Wegmann
+               Submitted By:                     Jacob A. Hatfield
+               Enclosed:                         Notice of Case Closure
+               Attachments:                      File 206390; PS26-0243 - Lynn Wegman - Case Closed Documentary Only Letter - 9-29-
+                                                      2026.docx
+                                                    https://ocm.oisc.purdue.edu/p/f/i/6Qb/1wWG/1yYG/RGS/IrhU5voUvswvZIB3jt11URDvIQ6bFR
+                                                        XADv3y_hjbLjs-
+
+
+
+Chain of Custody
+No electronic chain of custody (CoC) found. Refer to paper CoC in instances where samples were collected.
+
+
+Outstanding Holds (as of 10/27/2026)
+No holds found
+
+
+                    This record was generated on October 27, 2026, 12:10 PM EDT. Information displayed may contain errors or omissions.
+                                    Official records may only be obtained directly from the Office of Indiana State Chemist.
+

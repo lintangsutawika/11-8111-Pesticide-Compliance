@@ -1,0 +1,333 @@
+                      This record was generated on October 27, 2026, 12:10 PM EDT. Information displayed may contain errors or omissions.
+                                      Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS26-0274
+    Agency          Office of Indiana State Chemist
+
+  Department        Pesticide
+
+   Originated       07/27/2026
+
+  Assigned To       Garret A. Creason
+
+     Status         Closed
+
+
+Involved Parties
+              Complainant               Eric Stickdorn
+                                        Cambridge City, IN 47327
+
+                Business                Dungan Aerial Svc Inc
+                                        Falmouth, IN 46127
+
+                Applicator              Drayden L P Weston
+                                        Connersville, IN 47331
+
+
+
+Overviews
+  09/04/2026 Investigation Summary
+             On July 27, 2026 I conducted a site visit at the complainant's property, Eric Stickdorn, after he filed a possible drift complaint on
+             July 24, 2026. Mr. Stickdorn was concerned that an aerial application that took place on July 23, 2026, potentially drifted onto his
+             cattle pasture. A full site investigation was conducted. Dungan Aerial Service was contacted and confirmed their applicator,
+             Drayden Weston, made the application. OISC Residue Lab did not detect any residue on Mr. Stickdorn's property from the July 23
+             application. No label violations were found in this application and based on the evidence in this case it does not appear a drift
+             event occurred.
+                 Submitted By:                     Garret A. Creason
+                 Role:                             Investigator
+
+  09/17/2026 Disposition Summary
+             No violation of the Indiana Pesticide Use and Application Law was documented at this time.
+                 Submitted By:                     Aaron P. Kreider
+                 Role:                             Compliance Officer
+
+
+Chronology of Events
+  07/24/2026 Intake Referral Filed
+                 Eric Stickdorn stated an aerial application made to an adjacent farm field drifted onto his pasture and stampeded his cattle.
+                 Original Event:                   Intake Referral (Pesticide) #4197
+                 Complainant:                      Eric Stickdorn
+                 Respondent:                       Dungan Aerial Svc Inc
+                 Submitted By:                     Joseph D. Becovitz
+                 Assigned To:                      Garret A. Creason
+
+  07/24/2026 Investigator Sent Fax/Email to Complainant
+                 Communication
+                     On July 24, 2026 I emailed Mr. Stickdorn to set up a site visit for 10am Monday July 27. Mr. Stickdorn confirmed the meeting.
+                 Original Event:                   Investigation Activity (Pesticide) #10252
+                 Subject:                          Eric Stickdorn
+                 Submitted By:                     Garret A. Creason
+
+  07/27/2026 Investigator Met with Complainant
+           Communication
+               On July 27, 2026 I met with Mr. Stickdorn at his property. I spoke with Mr. Stickdorn about the aerial application that was
+               made on July 23. He stated that he was on his front porch looking south while the application was being made. Mr. Stickdorn
+               stated that while he was observing the application he believed he could see the plane fly over his pasture at a very low
+               altitude causing his cattle to stampede. Mr. Stickdorn stated that he was concerned that his pasture was exposed to the
+               pesticide and unfit for his cattle to graze on. I showed Mr. Stickdorn and aerial map of his property to confirm locations and I
+               advised him where I intended to collect residue samples. After speaking with Mr. Stickdorn I began assessing the property,
+               collected residue samples and photographs.
+           Photographs
+               Photographs collected from Mr. Stickdorn's property and of the target field.
+                     Attachments
+
+
+
+
+                              File 201832         File 201833          File 201834         File 201835         File 201836          File 201837
+
+
+
+
+                              File 201838         File 201839          File 201840         File 201841
+
+           Original Event:                  Investigation Activity (Pesticide) #10263
+           Subject:                         Eric Stickdorn
+           Submitted By:                    Garret A. Creason
+
+07/27/2026 Investigator Called Business
+           Communication
+               On July 27, 2026 I called Dungan Aerial SVC to confirm if they made the application to the target field. I spoke with Jennifer,
+               who stated they did and that she had spoken to Mr. Stickdorn the week prior. I advised her that I would email her a PII, and
+               requested that it be filled out and sent back to me along with the application map.
+           Original Event:                  Investigation Activity (Pesticide) #10264
+           Subject:                         Dungan Aerial Svc Inc
+           Submitted By:                    Garret A. Creason
+
+07/27/2026 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #3949
+           Client:                   Dungan Aerial Svc Inc
+           Firm Representative:      Nathan Foreman
+           Submitted By:             Garret A. Creason
+           Attachments:              File 201766; Dungan PII.pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6Qd/1xo3/1xw1/Qui/SZPx9Q5NYOsaC9YajkL7wU7NdUj0cz
+                                            mAiW72z3FZnGw-
+
+
+07/27/2026 Residue Samples Collected
+           Original Event:         Residue Collection #367065 (26-4-1138 1)
+           Client:                 Eric Stickdorn
+           Submitted By:           Garret A. Creason
+           Sample:                 26-4-1138 1 | Veg; Ctrl; Front Yard
+           Sample:                 26-4-1139 9 | Veg; Grab; OFF-T, Grad1, 50yd N
+           Sample:                 26-4-1140 4 | Veg; Grab; OFF-T, Grad2, 15yd N
+           Sample:                 26-4-1141 5 | Veg; Grab; OFF-T, Grad1, 100yd N
+           Sample:                 26-4-1142 7 | Veg; Grab; OFF-T, Grad2, 50yd N
+           Sample:                 26-4-1143 6 | Veg; Grab; OFF-T, Grad3, 15yd N
+           Sample:                 26-4-1144 3 | Veg; Grab; Target
+
+07/27/2026 Investigator Received Fax/Email from Business
+           Investigation Inquiry
+               On July 27, 2026, Dungan Aerial Svc provided a completed PII indicating that on July 23, 2026 Certified Applicator Drayden
+               Weston made an application of Veltyma, EPA Reg# 7969-409, to the target field. Dungan's did confirm via email that the field
+               was being applied to in the 8:00am hour, and that the times on the PII are reflective of times for an entire application packet
+               that includes multiple fields.
+                      Attachments
+                          File 201763; Dungan Application map.pdf
+                             https://ocm.oisc.purdue.edu/p/f/i/6Qd/1xo3/1xw0/Quf/hO.65MZY.F.VmQ8Fxj5cO3xGeTxVcd4ha1aitVFm.5A-
+
+                             File 201764; Dungan PII Email communication.pdf
+                                https://ocm.oisc.purdue.edu/p/f/i/6Qd/1xo3/1xw0/Qug/4.p_4fYqFzH0pJ4MiChAsVRj9nqJ74F2drtEIiu4lmg-
+
+                             File 201765; Dungan PII.pdf
+                                https://ocm.oisc.purdue.edu/p/f/i/6Qd/1xo3/1xw0/Quh/LkfgI7e0HYV7.ceghRZPZLf8PQyyVfpu1.uWTyuFnKU-
+
+                Inquiry Overview
+                      Certified Applicator Drayden Weston
+                      Application Type    Commercial
+                      Target Field        Strange
+
+                Tank Mix
+                      Product EPA             Rate
+                      Veltyma        7969-409 7oz/acre
+                      Franchise
+
+                Application Date
+                      Date            Start   End
+                      07/23/2026 9:50am 10:48am
+
+                Air Conditions
+                      Time Direction Speed
+                      Start VAR           1mph
+                      End VAR             1mph
+           Original Event:                       Investigation Activity (Pesticide) #10269
+           Subject:                              Dungan Aerial Svc Inc
+           Submitted By:                         Garret A. Creason
+           PPLS Labels:                          007969-00409-20201112.pdf
+                                                    https://www3.epa.gov/pesticides/chem_search/ppls/007969-00409-20201112.pdf
+
+
+07/27/2026 New Respondent Identified
+           Respondent Identified
+               Drayden Weston was identified as the applicator in this investigation.
+           Original Event:                       Investigation Change #911
+           Respondent:                           Drayden L P Weston
+           Submitted By:                         Garret A. Creason
+
+07/27/2026 Case Created
+           Original Event:                       Case PS26-0274
+           Submitted By:                         Joseph D. Becovitz
+           Assigned To:                          Garret A. Creason
+
+07/27/2026 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #1167
+           Submitted By:             Garret A. Creason
+           Target Analyte:           Veltyma
+           PPLS Labels:              007969-00409-20201112.pdf
+                                       https://www3.epa.gov/pesticides/chem_search/ppls/007969-00409-20201112.pdf
+
+
+07/29/2026 Investigation Activity
+           Activity
+               Sampling Diagram indicating where samples were collected.
+                     Sample Diagram.jpg (File 201843)
+
+
+
+
+          Original Event:                 Investigation Activity (Pesticide) #10273
+          Submitted By:                   Garret A. Creason
+
+08/20/2026 Received Residue Lab Report Current
+          Investigatory Summary
+              On August 20, 2026 the OISC Residue Lab provided the complete lab report which analyzed the residue samples collected
+              for Mefentrifluconazole and Pyraclostrobin, the active ingredients in Veltyma, EPA Reg# 7969-409. The OISC Residue Lab did
+              NOT detect any Mefentrifluconazole and Pyraclostrobin in the Off-Target samples. The target field samples did detect
+              Mefentrifluconazole and Pyraclostrobin at levels consistent with a direct application.
+            First Page of Lab Report
+
+
+
+
+            Original Event:                  Residue Lab Report #369698 (367065-R4183)
+            Submitted By:                    SYSTEM
+            Lab Report:                      Lab Report 367065-R4183.pdf
+
+09/04/2026 Wind Data Researched
+              On September 4, 2026 I researched the weather during the time of the application. During the application the wind was
+              between 3 and 5 mph out of the North East.
+            New Castle Henry County Municipal Airport
+                 New Castle, Indiana (5.78 miles WNW of site)
+                 Time    Direction Speed (mph)
+                 7:55am CALM
+                 7:59am NE         3
+                 8:15am NE         3
+                 9:59am NE         5
+
+            Attachments
+
+
+
+
+                     File 204876
+
+            Original Event:                  Wind Data #341
+            Submitted By:                    Garret A. Creason
+            Date of Weather:                 07/23/2026
+
+09/04/2026 Investigation Activity
+            Veltyma Fungicide
+                 On September 4, 2026 a Label Review of the Veltyma Fungicide, EPA Reg. 7969-409, was completed. No Label Use
+                 Violations were identified for Mr. Weston's application that took place on July 23, 2026.
+                         Attachments
+                             File 204869; Veltyma.pdf
+                                https://ocm.oisc.purdue.edu/p/f/i/6Qd/1xo3/1yn2/Ril/hMIjFdJuzPqUFv.mmOALoqAbClWRR0ThSZWCyA6u.Sg-
+
+              Original Event:                  Investigation Activity (Pesticide) #10404
+              Subject:                         Drayden L P Weston
+              Submitted By:                    Garret A. Creason
+              PPLS Labels:                     007969-00409-20201112.pdf
+                                                  https://www3.epa.gov/pesticides/chem_search/ppls/007969-00409-20201112.pdf
+
+
+  09/17/2026 Case Closed; No Violation
+                No violation of the Indiana Pesticide Use and Application Law was documented at this time.
+              Original Event:                  Compliance Activity #2926
+              Submitted By:                    Aaron P. Kreider
+
+  09/18/2026 Notice of Case Closure Mailed to Complainant
+                A case-closed notification was also sent via email to Mr. Stickdorn.
+              Original Event:                  Outgoing Mail #5689
+              To:                              Eric Stickdorn
+              Submitted By:                    Jacob A. Hatfield
+              Enclosed:                        Notice of Case Closure
+              Attachments:                     File 205741; PS26-0274 - Eric Stickdorn - Case Closed Letter 9-18-2026.docx
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qb/1xo3/1yJ2/Rwp/NNUSmUUbPxxn3gs1VF_IEw6Uvas8
+                                                       UUrnVZfmp0f8FMs-
+
+
+  09/18/2026 Notice of Case Closure Mailed to Business
+                A case-closed notification was also sent via email to Dungan Aerial Svc, Inc.
+              Original Event:                  Outgoing Mail #5690
+              To:                              Dungan Aerial Svc Inc
+              Submitted By:                    Jacob A. Hatfield
+              Enclosed:                        Notice of Case Closure
+              Attachments:                     File 205742; PS26-0274 - Dungan Aerial Svc, Inc. - Case Closed Letter 9-18-2026.docx
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qb/1xo3/1yJ5/Rwq/90J3JsqyZuWPkPItKyLB6ltTD5ejonJW
+                                                      6vuYxmdpW5s-
+
+
+  09/18/2026 Notice of Case Closure Mailed to Applicator
+                A case-closed notification was also sent via email to Mr. Weston.
+              Original Event:                  Outgoing Mail #5691
+              To:                              Drayden L P Weston
+              Submitted By:                    Jacob A. Hatfield
+              Enclosed:                        Notice of Case Closure
+              Attachments:                     File 205743; PS26-0274 - Drayden Weston - Case Closed Letter 9-18-2026.docx
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qb/1xo3/1yJ6/Rwr/PakN701rTTzVNxIbDp4MqjR1gW.GCU
+                                                      UEvOEF19eV754-
+
+
+
+Chain of Custody
+  07/27/2026 Sample 26-4-1138 1
+             Original Event:                   Chain of Custody #23788 (26-4-1138 1)
+             07/27/2026 11:45:                 Sample Collected by Garret A. Creason (Intact)
+             07/28/2026 10:13:                 Sample Delivered to Kylo (Intact)
+             07/29/2026 11:11:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/27/2026 Sample 26-4-1139 9
+             Original Event:                   Chain of Custody #23789 (26-4-1139 9)
+             07/27/2026 11:45:                 Sample Collected by Garret A. Creason (Intact)
+             07/28/2026 10:13:                 Sample Delivered to Kylo (Intact)
+             07/29/2026 11:11:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/27/2026 Sample 26-4-1140 4
+             Original Event:                   Chain of Custody #23790 (26-4-1140 4)
+             07/27/2026 11:45:                 Sample Collected by Garret A. Creason (Intact)
+             07/28/2026 10:13:                 Sample Delivered to Kylo (Intact)
+             07/29/2026 11:11:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/27/2026 Sample 26-4-1141 5
+             Original Event:                   Chain of Custody #23791 (26-4-1141 5)
+             07/27/2026 11:45:                 Sample Collected by Garret A. Creason (Intact)
+             07/28/2026 10:13:                 Sample Delivered to Kylo (Intact)
+             07/29/2026 11:11:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/27/2026 Sample 26-4-1142 7
+             Original Event:                   Chain of Custody #23792 (26-4-1142 7)
+             07/27/2026 11:45:                 Sample Collected by Garret A. Creason (Intact)
+             07/28/2026 10:13:                 Sample Delivered to Kylo (Intact)
+             07/29/2026 11:11:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/27/2026 Sample 26-4-1143 6
+             Original Event:                   Chain of Custody #23793 (26-4-1143 6)
+             07/27/2026 11:45:                 Sample Collected by Garret A. Creason (Intact)
+             07/28/2026 10:13:                 Sample Delivered to Kylo (Intact)
+             07/29/2026 11:11:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/27/2026 Sample 26-4-1144 3
+             Original Event:                   Chain of Custody #23794 (26-4-1144 3)
+             07/27/2026 11:45:                 Sample Collected by Garret A. Creason (Intact)
+             07/28/2026 10:13:                 Sample Delivered to Kylo (Intact)
+             07/29/2026 11:11:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 10/27/2026)
+No holds found
+
+
+                  This record was generated on October 27, 2026, 12:10 PM EDT. Information displayed may contain errors or omissions.
+                                  Official records may only be obtained directly from the Office of Indiana State Chemist.
+

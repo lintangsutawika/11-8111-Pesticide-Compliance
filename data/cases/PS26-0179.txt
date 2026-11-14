@@ -1,0 +1,234 @@
+                     This record was generated on October 27, 2026, 12:10 PM EDT. Information displayed may contain errors or omissions.
+                                     Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS26-0179
+    Agency         Office of Indiana State Chemist
+
+  Department       Pesticide
+
+   Originated      05/30/2026
+
+  Assigned To      Elizabeth C. Carter
+
+     Status        Closed
+
+
+Involved Parties
+              Complainant                Tony Boller
+                                         Roachdale, IN 46172
+
+              Respondent                 Unknown
+                Agency                   IDEM - Office of Water Quality
+                                         Indianapolis, IN 46204
+
+
+
+Overviews
+  09/08/2026 Investigation Summary
+             On May 29, 2026, Mr. Tony Boller contacted the Office of the Indiana State Chemist (OISC) to report his well water developed a
+             bad taste and odor soon after the surrounding farm fields received a large amount of rain. On June 1, 2026, I met with Mr. Boller to
+             conduct my onsite investigation. The Boller property had characteristics of Karst geology meaning there were sinkholes, caves,
+             and disappearing streams on the property. I photographed the site and collected a water sample from an outside spigot on the
+             east side of the house. The OISC Residue Lab performed a comprehensive herbicide screen on the water submitted and detected
+             several analytes in the sample. Based on the Minnesota Department of Health (MDH) standards, the herbicide levels detected
+             were significantly below established drinking water health advisory levels (HAL) and equivalent action thresholds. Since the low
+             level residue originated from a non-point source, application records were not collected.
+                Submitted By:                      Elizabeth C. Carter
+                Role:                              Investigator
+
+  09/16/2026 Disposition Summary
+             No violation of the Indiana Pesticide Use and Application Law was documented at this time.
+                Submitted By:                      Aaron P. Kreider
+                Role:                              Compliance Officer
+
+
+Chronology of Events
+  05/29/2026 Intake Referral Filed
+                 Tony Boller stated his well water developed a bad taste and odor soon after the surrounding farm fields received a large
+                 amount of rain. Mr. Boller stated the odor of his well water mimicks the odor observed when the adjacent farm fields had
+                 herbicide applied.
+                Original Event:                    Intake Referral (Pesticide) #4101
+                Complainant:                       Tony Boller
+                Respondent:                        Unknown
+                Submitted By:                      Joseph D. Becovitz
+                Assigned To:                       Elizabeth C. Carter
+
+  05/30/2026 Case Created
+             Original Event:                       Case PS26-0179
+             Submitted By:                         Joseph D. Becovitz
+             Assigned To:                          Elizabeth C. Carter
+
+  06/01/2026 Residue Samples Collected
+             Original Event:         Residue Collection #360974 (26-4-0608 8)
+             Client:                 Tony Boller
+             Submitted By:           Elizabeth C. Carter
+             Sample:                 26-4-0608 8 | Ground Water; Grab; Outdoor spigot
+
+  06/02/2026 Lab Advised of Target Analytes
+          Original Event:                   Residue Collections Follow Up #1125
+          Submitted By:                     Elizabeth C. Carter
+
+06/02/2026 Investigator Met with Complainant
+          Interaction
+              On June 1, 2026, I met with Mr. Boller and his neighbor, Mr. William Coe. Mr. Boller explained that approximately three weeks
+              ago, he noticed the water in his house had a strange odor/ bad taste. When I asked him to explain the smell and taste, he
+              stated it 'smelled and tasted like chemical.' He also later said, "It tasted like drinking out of water hose that sat in the sun for a
+              while." Mr. Boller said that his girlfriend had diarrhea and headache from what he suspected was drinking the water. He said
+              that they have ceased drinking or bathing with the water. Mr. Coe interjected that he got blisters in his mouth after tasting the
+              water from a sink hole east of the Boller's house.
+
+              Mr. Boller then explained that that his property had characteristics of Karst geology meaning there were sinkholes, caves, and
+              disappearing streams. He said all the farm fields around his house were tiled. He identified three such tile drainage areas
+              where he noticed a strong odor similar to the odor he identified in his house water. All of these areas were east and north of
+              his property. Conversely, he said none of the tile drainage west and north had any odor.
+
+              Mr. Boller reported his well was drilled and at least 80 years old. He estimated the well was 80-100 feet deep. The well cap
+              was underground approximately 10 feet. The walls surrounding the underground housing had some cracks. The well was
+              located approximately 550 feet north of the Boller residence. It was approximately 225 feet west of the eastern farm field, and
+              125 feet south of the northern field. The farm fields to the west of the Boller residence were reportedly farmed by Jimmy
+              Reed, and to the east Mark and Kyle Kesler.
+
+              Mr. Boller showed me around the property and surrounding farms. We inspected five different locations which included the
+              'three problematic tile discharge areas' as identified by Mr. Boller, the well, and a location across the road where the water
+              flowed into the creek. I could not detect any abnormal odor or discoloration. Mr. Boller said the odor was worse after a big
+              rain, but had diminished since then.
+
+              I then asked Mr. Boller about pesticide use on his property. He reported using Crossbow last year, Sure Start to his garden,
+              and 'spider control' around his house.
+
+              I then photographed the site and collected a water sample from an outside spigot on the east side of the house.
+                     boller sampling scheme.jpg (File 196732)
+well cap below ground (File 196750)
+
+
+
+
+well cover (File 196753)
+                    Attachments
+
+
+
+
+                            File 196733         File 196734         File 196735         File 196736         File 196737         File 196738
+
+
+
+
+                            File 196739         File 196740         File 196741         File 196742         File 196743         File 196744
+
+
+
+
+                            File 196745         File 196746         File 196747         File 196748         File 196749         File 196751
+
+
+
+
+                            File 196752
+
+          Original Event:                 Investigation Activity (Pesticide) #9934
+          Subject:                        Tony Boller
+          Submitted By:                   Elizabeth C. Carter
+
+08/12/2026 Investigator Received Fax/Email from Subject
+          Communication
+              I received the following email communication from Alisha Turnbow, a Geologist at IDEM's Office of Water Quality. Ms.
+              Turnbow also sampled ground water at the Boller's residence. The communication stated in part, "We have received the
+              results of analysis for well water samples collected at your residence on 6/18/2026 by staff from the Ground Water Section.
+              The tests were performed by a laboratory contracted by our agency. The analysis included testing for Volatile organic
+              compounds (VOCs), Semi-volatile organic compounds (SVOCs), and Nitrogen. Based on this sample and the analysis
+              conducted, there were no VOCs nor SVOCs detected. Nitrogen, measured as Nitrate (NO2) plus Nitrite (NQ3), was present in
+              the samples below the maximum contaminant level (MCL) that is allowed in public water supplies for Nitrate and above the
+              MCL for Nitrite. Since the results are combined with Nitrate and Nitrite, we are unable to determine what portion of the 3.4
+              mg/L was Nitrate and what portion was Nitrite. See the table below for the analyte result that was detected when tested and
+              the MCLs."
+                    Attachments
+                        File 204521; IDEM response lettere.pdf
+                           https://ocm.oisc.purdue.edu/p/f/i/6Qd/1vTh/1yhE/RcJ/FL1GlJVgwGprYs.XrX2tWbH0Dhuinl_vSA4kBluH7TA-
+
+          Original Event:                 Investigation Activity (Pesticide) #10390
+          Subject:                        Indiana Department of Environmental Management
+          Submitted By:                   Elizabeth C. Carter
+
+08/27/2026 Received Residue Lab Report Current
+             Investigatory Summary
+                 The OISC Residue Lab performed a comprehensive herbicide screen on the water submitted, detecting and quantifying
+                 several analytes. The results were interpreted using guidance/ data from the Minnesota Department of Health (MDH) and the
+                 Minnesota Department of Agriculture (MDA). The results are as follows:
+
+                 Ampa - According to the MDH, the official Chronic Health Risk Limit (HRL) in drinking water for AMPA is 1,000 ug/L
+                 (micrograms per liter which is equivalent to parts per billion) The Residue Lab reported levels of 0.0174 ppb for AMPA
+                 which is well below 1000 ppb threshold for AMPA.
+
+                 Glyphosate- The MDH guidance value for glyphosate in drinking water is 500,000 ng/L (500ppb). The EPA Maximum
+                 Contaminant Level for glyphosate in drinking water is set at 700,000 ng/L (700ppb). The Residue Lab reported .00929 ppb
+                 which is well below 500 ppb threshold for glyphosate.
+
+                 Dicamba- The MDA chronic Health Risk Limit (HRL) for dicamba in drinking water is 200 ug/L (micrograms per liter which is
+                 equivalent to parts per billion). The Residue Lab reported 0.0598 ppb which is well below 200 ppb threshold for dicamba.
+
+                 Dimethenamid- MDH exposure guidance levels vary by duration, with the most stringent threshold set at 300 ppb. The
+                 Residue Lab reported 0.279 ppb which is well below 300 ppb threshold for dimethenamid.
+
+                 Based on MDH standards, the herbicide levels detected were significantly below established drinking water health advisory
+                 levels (HAL) or equivalent action thresholds.
+             First Page of Lab Report
+
+
+
+
+             Original Event:                 Residue Lab Report #369799 (360974-R4194)
+             Submitted By:                   SYSTEM
+             Lab Report:                     Lab Report 360974-R4194.pdf
+
+09/08/2026 Investigation Activity
+             Activity
+                 Because this case involved ground water and unique geological features, the exact source of these trace residues was
+                 unclear. Consequently application records from nearby farm fields were not collected because the low level residue orginated
+                 from a non-point source.
+             Original Event:                 Investigation Activity (Pesticide) #10409
+             Submitted By:                   Elizabeth C. Carter
+
+09/16/2026 Case Closed; No Violation
+              No violation of the Indiana Pesticide Use and Application Law was documented at this time.
+             Original Event:                 Compliance Activity #2925
+             Submitted By:                   Aaron P. Kreider
+
+09/17/2026 Notice of Case Closure Mailed to Complainant
+           Original Event:          Outgoing Mail #5682
+           To:                      Tony Boller
+           Submitted By:            Jacob A. Hatfield
+           Enclosed:                Notice of Case Closure
+           Attachments:             File 205655; PS26-0179 - Tony Boller - Case Closed Letter 9-17-2026.docx
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qb/1vTh/1yGQ/Rv1/C8loyQCHWmD7qMXdlk5C._it1XjgBK
+                                           MS5sJuZimNYgI-
+
+
+09/17/2026 Notice of Case Closure Mailed to Subject
+              A case-closed notification was also sent via email only to Alisha Turnbow, Geologist with IDEM's Office of Water Quality.
+             Original Event:                 Outgoing Mail #5683
+             To:                             Indiana Department of Environmental Management
+             Submitted By:                   Jacob A. Hatfield
+             Enclosed:                       Notice of Case Closure
+             Attachments:                       File 205656; PS26-0179 - Notice of Case Closure Email to Alisha Turnbow - 9-17-2026.pdf
+                                                   https://ocm.oisc.purdue.edu/p/f/i/6Qb/1vTh/1yGR/Rv2/l_4mTbWK3.e.ZVTss3zD1xpRFlEd1lZl
+                                                       xv48UmhPOVo-
+
+
+
+Chain of Custody
+  06/01/2026 Sample 26-4-0608 8
+             Original Event:                    Chain of Custody #22965 (26-4-0608 8)
+             06/01/2026 11:00:                  Sample Collected by Elizabeth C. Carter (Intact)
+             06/01/2026 13:30:                  Sample Delivered to kylo (Intact)
+             06/02/2026 10:57:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 10/27/2026)
+No holds found
+
+
+                   This record was generated on October 27, 2026, 12:10 PM EDT. Information displayed may contain errors or omissions.
+                                   Official records may only be obtained directly from the Office of Indiana State Chemist.
+

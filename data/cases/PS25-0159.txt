@@ -1,0 +1,643 @@
+                      This record was generated on October 29, 2026, 12:35 PM EDT. Information displayed may contain errors or omissions.
+                                      Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS25-0159
+    Agency          Office of Indiana State Chemist
+
+  Department        Pesticide
+
+   Originated       06/16/2025
+
+  Assigned To       Dylan L. Mack
+
+     Status         Closed
+
+
+Involved Parties
+              Complainant              Wayne Reinhard
+                                       Bluffton, IN 46714
+
+                Business               G & T SVCS Inc
+                                       New Haven, IN 46774
+
+                Applicator             Bryan A Comito
+                                       New Haven, IN 46774
+
+
+
+Overviews
+  10/29/2025 Investigation Summary
+             On June 16, 2025, Wayne Reinhard contacted the Office of the Indiana State Chemist (OISC) to report suspected pesticide runoff
+             originating from the Indiana Michigan Power station in Liberty Center, which he believes has been causing crop damage in his
+             agricultural field. Mr. Reinhard stated that this issue has been ongoing for approximately five years. On June 17, 2025, I,
+             Investigator Mack, conducted an onsite investigation, collecting photographs and samples for analysis by both the Plant and Pest
+             Diagnostic Laboratory (PPDL) and the OISC Residue Laboratory. Three potential target fields were identified and sampled during
+             the visit. A review of the residue laboratory results confirmed off-target pesticide movement from all three target fields. Label
+             violations were identified for each of the three applicators involved. See case PS26-0018 and PS26-0019 for further information.
+                 Submitted By:                     Dylan L. Mack
+                 Role:                             Investigator
+                 Drift:                            Confirmed
+
+  11/07/2025 Disposition Summary
+             Bryan A Comito was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow label
+             directions regarding an application that contacted desirable vegetation. A civil penalty in the amount of $500.00 as prescribed by
+             I.C. 15-16-5-66(C)(6)was assessed for this violation. Consideration was given to the fact there was an adverse effect. However, the
+             civil penalty was reduced to $400.00. Consideration was given to the fact no restricted use pesticides were involved and Mr.
+             Comito cooperated during the investigation.
+                 Submitted By:                     George Saxton
+                 Role:                             Compliance Officer
+
+
+Chronology of Events
+  06/16/2025 Intake Referral Filed
+                 On June 16, 2025 Wayne Reinhard contact OISC to state that he believes pesticide run off from the Indiana Michigan Power
+                 station in Liberty Center is damaging the crops in his agricultural field. Mr. Reinhard stated this has been an ongoing issue for
+                 the last 5 years.
+                 Original Event:                   Intake Referral (Pesticide) #3766
+                 Complainant:                      Wayne Reinhard
+                 Respondent:                       Unknown
+                 Submitted By:                     Garret A. Creason
+                 Assigned To:                      Dylan L. Mack
+
+  06/16/2025 Investigator Called Complainant
+                 Communication
+                     Made contact with complainant and set up a time for Tuesday 6/17/25 for sampling.
+                 Original Event:                   Investigation Activity (Pesticide) #8613
+                 Subject:                          Wayne Reinhard
+                 Submitted By:                     Dylan L. Mack
+06/16/2025 Case Created
+           Original Event:                 Case PS25-0159
+           Submitted By:                   Garret A. Creason
+           Assigned To:                    Dylan L. Mack
+
+06/17/2025 Residue Samples Collected
+           Original Event:         Residue Collection #333332 (25-4-0838 6)
+           Client:                 Wayne Reinhard
+           Submitted By:           Dylan L. Mack
+           Sample:                 25-4-0838 6 | Soil; Comp; 2-4"; Target
+           Sample:                 25-4-0840 8 | Soil; Comp; 2-4"; Target
+           Sample:                 25-4-0841 2 | Veg; Comp; Target
+           Sample:                 25-4-0843 1 | Soil; Comp; 2-4"; Target
+           Sample:                 25-4-0845 4 | Veg; Comp; OFF-T, Grad1, 30yd W
+           Sample:                 25-4-0847 7 | Veg; Comp; OFF-T, Grad2, 20yd W
+           Sample:                 25-4-0849 6 | Veg; Comp; OFF-T, Grad3, 10yd W
+           Sample:                 25-4-0851 4 | Soil; Comp; 2-4"; OFF-T, Grad1, 30yd SW
+           Sample:                 25-4-0853 3 | Soil; Comp; 2-4"; OFF-T, Grad2, 20yd SW
+           Sample:                 25-4-0842 0 | Soil; Comp; 2-4"; OFF-T, Grad3, 10yd SW
+           Sample:                 25-4-0844 9 | Soil; Comp; 2-4"; OFF-T, Grad1, 50yd NW
+           Sample:                 25-4-0846 5 | Soil; Comp; 2-4"; OFF-T, Grad2, 40yd NW
+           Sample:                 25-4-0848 3 | Soil; Comp; 2-4"; OFF-T, Grad3, 30yd NW
+
+06/17/2025 Investigator Met with Complainant
+           Photographs
+               On 06/17/2025 I, Investigator Mack, conducted an inspection at 3350 W 300 S Liberty Center IN, 46766 in reference to a
+               possible run off issue. While photographing the area I observed standing water traveling from the ditch line in front of
+               American Electric Power's (AEP) substation heading west by the complainant's field. At the northeast corner of the
+               complainant's field the crop appeared affected and approximately 30 yards down the ditch line it appeared to show the same
+               symptoms entering the field. I also located an area on the south side of the AEP substation where the south target field was
+               running off on AEP and then AEP and the south field were both running off into the complainant's field. Soil and vegetation
+               samples were taken from AEP, soil was taken from both the north and south neighboring fields, and a vegetation gradient was
+               taken from the complainant's field along with a soil gradient from both run off areas I located. There were no samples
+               collected for PPDL.
+                     Sample Map (File 174421)
+AEP Drainage Ditch (File 174425)
+
+
+
+
+South side of AEP Substation (File 174433)
+                     Drainage Ditch (File 174410)
+
+
+
+
+                    Attachments
+
+
+
+
+                            File 174422        File 174423          File 174424      File 174426   File 174427   File 174428
+
+
+
+
+                            File 174429        File 174430          File 174431      File 174432   File 174434   File 174435
+
+
+
+
+                            File 174436        File 174409          File 174411      File 174412   File 174413   File 174414
+
+
+
+
+                            File 174415        File 174416          File 174417      File 174418   File 174419   File 174420
+
+          Original Event:                 Investigation Activity (Pesticide) #8630
+          Subject:                        Wayne Reinhard
+          Submitted By:                   Dylan L. Mack
+
+06/17/2025 Notice of Inspection Issued
+           Original Event:              Notice of Inspection #3104
+           Client:                      Wayne Reinhard
+           Firm Representative:         Wayne Reinhard
+           Submitted By:                Dylan L. Mack
+           Attachments:                 File 174443; Complaintant NOI.pdf
+                                           https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oFp/1oKh/JnB/f6QHMaAU53zb72sHDPupuMbLLFhLc
+                                               4Wg8PfDj7yC8Xc-
+
+
+06/17/2025 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #995
+           Submitted By:             Dylan L. Mack
+           Target Analyte:           Anthem Max
+           Target Analyte:           Cornerstone
+           Target Analyte:           Class Act
+           Target Analyte:           Interlock
+           Target Analyte:           Esplanade 200 SC
+           Target Analyte:           RoundUp Pro
+           Target Analyte:           Method 240 SL
+           Target Analyte:           Arsenal 2NS
+           Target Analyte:           RUP3
+           Target Analyte:           Sharpen
+           Target Analyte:           Tyrant
+           Target Analyte:           Tigris Sulfen 4 SC
+           PPLS Labels:              000100-01162-20230622.pdf
+                                        https://www3.epa.gov/pesticides/chem_search/ppls/000100-01162-20230622.pdf
+
+                                        001381-00241-20201123.pdf
+                                          https://www3.epa.gov/pesticides/chem_search/ppls/001381-00241-20201123.pdf
+
+                                        000241-00346-20121004.pdf
+                                          https://www3.epa.gov/pesticides/chem_search/ppls/000241-00346-20121004.pdf
+
+                                        000279-03468-20200320.pdf
+                                          https://www3.epa.gov/pesticides/chem_search/ppls/000279-03468-20200320.pdf
+
+                                        035915-00003-20211110.pdf
+                                          https://www3.epa.gov/pesticides/chem_search/ppls/035915-00003-20211110.pdf
+
+                                        000432-01516-20220921.pdf
+                                          https://www3.epa.gov/pesticides/chem_search/ppls/000432-01516-20220921.pdf
+
+                                        000432-01565-20221028.pdf
+                                          https://www3.epa.gov/pesticides/chem_search/ppls/000432-01565-20221028.pdf
+
+                                        000524-00529-20241120.pdf
+                                          https://www3.epa.gov/pesticides/chem_search/ppls/000524-00529-20241120.pdf
+
+                                        000524-00659-20241213.pdf
+                                          https://www3.epa.gov/pesticides/chem_search/ppls/000524-00659-20241213.pdf
+
+                                        007969-00278-20240910.pdf
+                                          https://www3.epa.gov/pesticides/chem_search/ppls/007969-00278-20240910.pdf
+
+                                        007969-00374-20250318.pdf
+                                          https://www3.epa.gov/pesticides/chem_search/ppls/007969-00374-20250318.pdf
+
+                                        007969-00501-20250516.pdf
+                                          https://www3.epa.gov/pesticides/chem_search/ppls/007969-00501-20250516.pdf
+
+                                        089167-00038-20211110.pdf
+                                          https://www3.epa.gov/pesticides/chem_search/ppls/089167-00038-20211110.pdf
+
+                                        089167-00047-20240111.pdf
+                                          https://www3.epa.gov/pesticides/chem_search/ppls/089167-00047-20240111.pdf
+
+                                        089168-00083-20191003.pdf
+                                          https://www3.epa.gov/pesticides/chem_search/ppls/089168-00083-20191003.pdf
+
+                                        092647-00006-20240517.pdf
+                                          https://www3.epa.gov/pesticides/chem_search/ppls/092647-00006-20240517.pdf
+
+
+06/25/2025 Investigator Met with Business
+           Communication
+               On 06/25/2025 I, Investigator Mack, met with James Huffleman at G&T Services located at 1630 Summit St. New Haven IN.
+               46774. Mr. Huffleman was issued a NOI and records were requested for an AEP substation they service in Liberty Center.
+               Later in the day I was contacted via telephone by owner, Mike Voelker, who supplied an email I could forward a PII to.
+           Original Event:                      Investigation Activity (Pesticide) #8720
+           Subject:                             G & T SVCS Inc
+           Submitted By:                        Dylan L. Mack
+
+06/25/2025 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #3138
+           Client:                   G & T SVCS Inc
+           Firm Representative:      Mike Voelker
+           Submitted By:             Dylan L. Mack
+           Attachments:              File 175405; Document_20210322_0001.pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oFp/1oVX/JD7/gx9x38NuosfbYpXG3LXoyXl7XZw_bRp
+                                            4qMdZyljE1_I-
+
+
+06/27/2025 Investigator Received Fax/Email from Complainant
+           Investigation Inquiry
+               PII information supplied by the nephew of the complainant, Logan Reinhard, who is also the applicator. Both of these
+               applications took place before my sample collection.
+                     Attachments
+
+
+
+
+                               File 175402           File 175404          File 175403
+
+                Inquiry Overview
+                     Certified Applicator Logan Reinhard
+                     Application Type    Farmer
+                     Target Field        Corn
+
+                Tank Mix #1
+                     Product            EPA                 Rate
+                     Atrazine 90 DF 35915-3-60063 .5lb
+                     Centavo            89168-83-89391 8.3oz
+                     Surtain            7969-501            9.8
+                     Envy Six Max 89167-47-89391 25oz
+
+                Tank Mix #2
+                     Product EPA                     Rate
+                     Atra-V 4L 89167-38-89391 32oz
+                     Zidua SC 7969-374               1oz
+
+                Application #1
+                     Mix Date            Start End
+                     TM1 05/26/2025 1310 1345
+
+                Application #2
+                     Mix Date            Start End
+                     TM2 06/12/2025 1830 1900
+
+                Air Conditions During Application #1
+                     Time Direction Speed
+                     Start ENE          12mph
+                     End ENE            11mph
+
+                Air Conditions During Application #2
+                     Time Direction Speed
+                     Start SSW          5mph
+                     End SSW            4mph
+          Original Event:                      Investigation Activity (Pesticide) #8719
+          Subject:                             Wayne Reinhard
+          Submitted By:                        Dylan L. Mack
+          PPLS Labels:                         035915-00003-20211110.pdf
+                                                  https://www3.epa.gov/pesticides/chem_search/ppls/035915-00003-20211110.pdf
+
+                                               007969-00374-20250318.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/007969-00374-20250318.pdf
+
+                                               007969-00501-20250516.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/007969-00501-20250516.pdf
+
+                                               089167-00038-20211110.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/089167-00038-20211110.pdf
+
+                                               089167-00047-20240111.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/089167-00047-20240111.pdf
+
+                                               089168-00083-20191003.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/089168-00083-20191003.pdf
+
+
+07/08/2025 New Respondent Identified
+          Respondent Identified
+              Applicator identified as Bryan Comito from the PII supplied by GT Services on 7/8/25.
+          Original Event:                      Investigation Change #756
+          Respondent:                          Bryan A Comito
+          Submitted By:                        Dylan L. Mack
+
+07/09/2025 Investigator Received Fax/Email from Business
+          Investigation Inquiry
+              PII information was provided by Mike Voelker.
+                    Attachments
+                        File 176357; PII form Liberty Center.pdf
+                           https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oFp/1pdS/JSt/7OcBpPbt5p2tJNkNbiR4xZjNmYUuVGlA_U7sCBXHtxc-
+
+               Inquiry Overview
+                    Certified Applicator Bryan Comito
+                    Supervisor         Mike Voelker
+                    Application Type   Commercial
+                    Target Field       AEP Substation
+
+               Tank Mix
+                    Product             EPA         Rate
+                    Esplanade 200SC 432-1516 4oz
+                    RoundUp Pro         524-529 32oz
+                    Method 240 SL       432-1665 12oz
+                    Arsenal 2NS         241-346 12oz
+
+               Application Date
+                    Date           Start End
+                    05/19/2025 1650 1721
+
+               Air Conditions
+                    Time Direction Speed
+                    Start NE           7mph
+                    End NE             7mph
+          Original Event:                      Investigation Activity (Pesticide) #8797
+          Subject:                             G & T SVCS Inc
+          Submitted By:                        Dylan L. Mack
+          PPLS Labels:                         000241-00346-20121004.pdf
+                                                  https://www3.epa.gov/pesticides/chem_search/ppls/000241-00346-20121004.pdf
+
+                                               000432-01516-20220921.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/000432-01516-20220921.pdf
+
+                                               000524-00529-20241120.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/000524-00529-20241120.pdf
+10/10/2025 Received Residue Lab Report Current
+             Investigatory Summary
+                 Imazapyr (Arsenal) and Indaziflam (Esplanade) were applied to American Electric Power's (AEP) substation property, located
+                 just east of the complainant's off-target agricultural field. Similar residue levels of these active ingredients were detected in
+                 both the soil and vegetation samples collected from the off-target field, indicating pesticide movement from the AEP site.
+
+                 The second applicator, located north of the complainant's field, used Metolachlor and Metribuzin (Tyrant), Saflufenacil,
+                 Sulfentrazone (Sharpen), and Sulfentrazone (Tigris). These analytes were also detected on the off-target property, appearing in
+                 both the northern and southern gradient samples.
+
+                 The third applicator, whose field was located east of the complainant's property, used Pyroxasulfone. This analyte was
+                 likewise detected in the north and south gradient samples collected from the complainant's field.
+
+                 Both soil and vegetation gradient samples were collected from east to west across the off-target field. After reviewing the
+                 laboratory results, analytes associated with all three applicators were detected within the complainant's field.
+             First Page of Lab Report
+
+
+
+
+             Original Event:                   Residue Lab Report #343644 (333332-R3238)
+             Submitted By:                     SYSTEM
+             Lab Report:                       Lab Report 333332-R3238.pdf
+
+10/29/2025 Wind Data Researched
+              Wind was out of the east blowing west towards the off-target field. Weather data was collected from a station located in
+              Huntington IN, located 17 miles northwest of the application location. Wind data matches PII submitted by GT Services.
+             HHG Huntington
+                 Huntington, Indiana (17 miles NW of site)
+                 Time Temp (°F) Direction Speed (mph)
+                  0435 58.30       ENE        6.90
+                  0535 61.50       NNE        4.60
+             Original Event:                   Wind Data #299
+             Submitted By:                     Dylan L. Mack
+             Date of Weather:                  05/19/2025
+
+10/29/2025 Online Investigation Activity
+            Label Use
+                 Both Esplanade and Arsenal were detected in samples collected from the complainant's off-target field. This finding
+                 constitutes a potential violation of the Esplanade use restriction, which states:
+
+                 "Do not apply or otherwise permit this product or sprays containing this product to come into contact with any non-target
+                 crop or desirable plants growing outside the treatment site."
+
+                 The label further cautions:
+
+                 "Do not apply in situations where the soil can be easily washed, blown, or moved onto cropland or land containing desirable
+                 vegetation. Crops and desirable vegetation may be injured if treated soil is deposited into areas where desirable vegetation is
+                 growing. Factors that can affect soil movement include surface soil texture, the intensity and direction of prevailing winds,
+                 vegetative cover, site slope, rainfall, and drainage patterns."
+
+                 The AEP substation property features a drainage ditch running parallel to the roadway in an east-west direction, which may
+                 have facilitated soil or water movement from the treated area onto the complainant's adjacent agricultural field.
+                       Attachments
+                           File 184136; Arsenal Label.pdf
+                              https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oFp/1rLP/LTW/JWAGmARGP3VsTAyQmejtlurhNwDQNI5ZtUjvKFRzrgQ-
+
+                              File 184134; Esplanade Label.pdf
+                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oFp/1rLP/LTU/3DdayiW7vRREDRaCZdxIa.RT_VWoQ.1p6LTz3iDwGBs-
+
+                              File 184137; Screenshot Arsenal.png
+                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oFp/1rLP/LTX/cYkb6ywvPtkAAsaJ6syemZsGSw6uPAx3eBJWwA5.9HI-
+
+                              File 184135; Screenshot Esplanade.png
+                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oFp/1rLP/LTV/5vcQnLIPTj71ggcUWr_43gSzienWs9T2jB.omktnbx4-
+
+            Original Event:                    Investigation Activity (Pesticide) #9337
+            Subject:                           G & T SVCS Inc
+            Submitted By:                      Dylan L. Mack
+            PPLS Labels:                       000241-00346-20121004.pdf
+                                                  https://www3.epa.gov/pesticides/chem_search/ppls/000241-00346-20121004.pdf
+
+                                               000432-01516-20220921.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/000432-01516-20220921.pdf
+
+
+10/29/2025 Case Created
+           Original Event:                     Case PS26-0018
+           Submitted By:                       Garret A. Creason
+           Assigned To:                        Dylan L. Mack
+
+10/29/2025 Case Created
+           Original Event:                     Case PS26-0019
+           Submitted By:                       Garret A. Creason
+           Assigned To:                        Dylan L. Mack
+
+11/07/2025 Proposed Judgement; Civil Penalty Assessed
+            Civil Penalty
+                 Bryan A Comito was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow
+                 label directions regarding an application that contacted desirable vegetation. A civil penalty in the amount of $500.00 as
+                 prescribed by I.C. 15-16-5-66(C)(6)was assessed for this violation. Consideration was given to the fact there was an adverse
+                 effect. However, the civil penalty was reduced to $400.00. Consideration was given to the fact no restricted use pesticides
+                 were involved and Mr. Comito cooperated during the investigation.
+            Original Event:                    Judgement #2075
+            Primary:                           Bryan A Comito
+            Business:                          G & T SVCS Inc
+            Submitted By:                      George Saxton
+            Legal Citation:                    IC 15-16-5-65(2)
+            Penalty Amount:                    400
+
+02/04/2026 Notice of Proposed Enforcement Mailed to Target
+              Sent via email only. A copy of the proposed enforcement was also emailed to G & T Services / Mike Voelker, Owner.
+            Original Event:                    Outgoing Mail #4934
+            To:                                Bryan A Comito
+            Submitted By:                      Joni D. Herman
+            Enclosed:                          Notice of Proposed Enforcement
+            Attachments:
+                                              File 187744; PS25-0159 Email Proposed Enf to Bryan A Comito 2-4-26.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oFp/1sYf/MQ8/xZm2g0u5SqD5ujOWbEvrOCSdJFgLZ
+                                                     o396_98ajc03P8-
+
+                                              File 187745; PS25-0159 Email Proposed Enf to G&T Svcs 2-4-26.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oFp/1sYf/MQ9/CKkz0ZwHRH5CYZTQeJRSgFvvqsG6
+                                                     9zvuRxKIzQ4OUz4-
+
+                                              File 187743; PS25-0159 Proposed CIT-CP Mitigated - Bryan A. Comito 2-4-26.docx
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oFp/1sYf/MQ7/v9kW5byKnM322rbSXw.LC_8096_ULe
+                                                     hYaTM.B1Tgb5c-
+
+
+02/19/2026 Judgement; Civil Penalty Assessed
+             Civil Penalty
+                 Bryan A Comito was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow
+                 label directions regarding an application that contacted desirable vegetation. A civil penalty in the amount of $500.00 as
+                 prescribed by I.C. 15-16-5-66(C)(6)was assessed for this violation. Consideration was given to the fact there was an adverse
+                 effect. However, the civil penalty was reduced to $400.00. Consideration was given to the fact no restricted use pesticides
+                 were involved and Mr. Comito cooperated during the investigation.
+             Original Event:                  Judgement #2173
+             Primary:                         Bryan A Comito
+             Business:                        G & T SVCS Inc
+             Submitted By:                    James M. Trimble
+             Legal Citation:                  IC 15-16-5-65(2)
+             Penalty Amount:                  400
+
+02/25/2026 Notice of Enforcement Mailed to Target
+              Final enforcement letter sent via certified mail and email. A copy was also emailed to G & T Services - Mike Voelker, Owner
+              (mvoelker@gtsiteservices.com).
+             Original Event:                  Outgoing Mail #4978
+             To:                              Bryan A Comito
+             Submitted By:                    Joni D. Herman
+             USPS:                            7022 3330 0001 1980 3707
+             Enclosed:                        Notice of Enforcement
+             Attachments:                     File 188962; PS25-0159 Email Final Enf. for B. Comito to G&T Svcs. 2-25-26.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oFp/1tqf/N9M/Z2rP_qDvAV6or2VY_tXY6gg5Rk_unX8
+                                                     WTldjWAxacjI-
+
+                                              File 188961; PS25-0159 Email Final Enf. to Bryan A. Comito 2-25-26.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oFp/1tqf/N9L/eG9fcQ5dbP.AjeO3H2ThN1dL4Vzzg5Jpr
+                                                     mD4Mftf5ic-
+
+                                              File 188960; PS25-0159 Final CIT-CP Mitigated - Bryan A. Comito 2-25-26.docx
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oFp/1tqf/N9K/hm9eHElwveLKMZE255y7zllNlo3mQz_p
+                                                     B4v02jXud9A-
+
+
+03/09/2026 Received Mail Confirmation for Target
+              The certified mail card has not been returned to OISC. According to USPS tracking, it was delivered on March 9, 2026;
+              therefore, it is assumed to have been received.
+             Original Event:                  Compliance Receipt #3252
+             Subject:                         Bryan A Comito
+             Submitted By:                    Jacob A. Hatfield
+             USPS:                            7022 3330 0001 1980 3707
+             Received:                        03/09/2026
+             Attachments:                     File 190535; PS25-0159 - CM 7022 3330 0001 1980 3707 Bryan Comito.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oFp/1tXE/Nz9/i9QnaQEEmLcbcrXaj4gfcRIkkqj11kPxTf
+                                                     vDJwcFbD4-
+
+
+03/23/2026 Received Penalty Payment for Applicator
+           Original Event:         Compliance Receipt #3247
+           Subject:                Bryan A Comito
+           Submitted By:           Jacob A. Hatfield
+           Payment Expected:       $400.00
+           Payment Received:       $400.00
+           Attachments:            File 190467; PS25-0159 - Bryan A. Comito - CP Received 3-23-2026.pdf
+                                      https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oFp/1tWa/Ny3/hP2wUcqIqW.hYHk2Q7qKzrrDIKMxA.T
+                                          KLNfEWxZ_QAI-
+  03/30/2026 Notice of Case Closure Mailed to Complainant
+             Original Event:          Outgoing Mail #5154
+             To:                      Wayne Reinhard
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 190747; PS25-0159 - Wayne Reinhard - Case Closed Letter 3-30-2026.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oFp/1u18/NCz/ZLx_r3_9Z7fz6de4uwdMuEPVTe_qOrb
+                                             Z6T2hFwkyZTg-
+
+
+  03/30/2026 Notice of Case Closure Mailed to Business
+                A case-closed notification was also sent via email to mvoelker@gtsiteservices.com.
+              Original Event:                 Outgoing Mail #5155
+              To:                             G & T SVCS Inc
+              Submitted By:                   Jacob A. Hatfield
+              Enclosed:                       Notice of Case Closure
+              Attachments:                    File 190749; PS25-0159 - G & T SVCS, Inc - Case Closed Letter 3-30-2026.docx
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oFp/1u19/NCB/cnig1JA5PZZD.WAM7bDAp1Bzk.LGnt
+                                                     Vp_DXHpi.AD4o-
+
+
+  03/30/2026 Notice of Case Closure Mailed to Applicator
+                A case-closed notification was also sent via email to BACOMITO@GMAIL.COM.
+              Original Event:                 Outgoing Mail #5156
+              To:                             Bryan A Comito
+              Submitted By:                   Jacob A. Hatfield
+              Enclosed:                       Notice of Case Closure
+              Attachments:                    File 190750; PS25-0159 - Bryan A. Comito - Case Closed Letter 3-30-2026.docx
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1oFp/1u1a/NCC/V_Yy55kcWVzCD1lrp70ByvH5hMQRE
+                                                     YCOrwTtwt_tPQs-
+
+
+
+Chain of Custody
+  06/17/2025 Sample 25-4-0838 6
+             Original Event:                  Chain of Custody #18626 (25-4-0838 6)
+             06/17/2025 09:00:                Sample Collected by Dylan L. Mack (Intact)
+             06/17/2025 15:54:                Sample Delivered to Kylo (Intact)
+             06/18/2025 13:21:                Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/17/2025 Sample 25-4-0840 8
+             Original Event:                  Chain of Custody #18627 (25-4-0840 8)
+             06/17/2025 09:00:                Sample Collected by Dylan L. Mack (Intact)
+             06/17/2025 15:54:                Sample Delivered to Kylo (Intact)
+             06/18/2025 13:21:                Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/17/2025 Sample 25-4-0841 2
+             Original Event:                  Chain of Custody #18628 (25-4-0841 2)
+             06/17/2025 09:00:                Sample Collected by Dylan L. Mack (Intact)
+             06/17/2025 15:54:                Sample Delivered to Kylo (Intact)
+             06/18/2025 13:21:                Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/17/2025 Sample 25-4-0842 0
+             Original Event:                  Chain of Custody #18629 (25-4-0842 0)
+             06/17/2025 09:00:                Sample Collected by Dylan L. Mack (Intact)
+             06/17/2025 15:54:                Sample Delivered to Kylo (Intact)
+             06/18/2025 13:21:                Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/17/2025 Sample 25-4-0843 1
+             Original Event:                  Chain of Custody #18630 (25-4-0843 1)
+             06/17/2025 09:00:                Sample Collected by Dylan L. Mack (Intact)
+             06/17/2025 15:54:                Sample Delivered to Kylo (Intact)
+             06/18/2025 13:21:                Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/17/2025 Sample 25-4-0844 9
+             Original Event:                  Chain of Custody #18631 (25-4-0844 9)
+             06/17/2025 09:00:                Sample Collected by Dylan L. Mack (Intact)
+             06/17/2025 15:54:                Sample Delivered to Kylo (Intact)
+             06/18/2025 13:21:                Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/17/2025 Sample 25-4-0845 4
+             Original Event:                   Chain of Custody #18632 (25-4-0845 4)
+             06/17/2025 09:00:                 Sample Collected by Dylan L. Mack (Intact)
+             06/17/2025 15:54:                 Sample Delivered to Kylo (Intact)
+             06/18/2025 13:21:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/17/2025 Sample 25-4-0846 5
+             Original Event:                   Chain of Custody #18633 (25-4-0846 5)
+             06/17/2025 09:00:                 Sample Collected by Dylan L. Mack (Intact)
+             06/17/2025 15:54:                 Sample Delivered to Kylo (Intact)
+             06/18/2025 13:21:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/17/2025 Sample 25-4-0847 7
+             Original Event:                   Chain of Custody #18634 (25-4-0847 7)
+             06/17/2025 09:00:                 Sample Collected by Dylan L. Mack (Intact)
+             06/17/2025 15:54:                 Sample Delivered to Kylo (Intact)
+             06/18/2025 13:21:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/17/2025 Sample 25-4-0848 3
+             Original Event:                   Chain of Custody #18635 (25-4-0848 3)
+             06/17/2025 09:00:                 Sample Collected by Dylan L. Mack (Intact)
+             06/17/2025 15:54:                 Sample Delivered to Kylo (Intact)
+             06/18/2025 13:21:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/17/2025 Sample 25-4-0849 6
+             Original Event:                   Chain of Custody #18636 (25-4-0849 6)
+             06/17/2025 09:00:                 Sample Collected by Dylan L. Mack (Intact)
+             06/17/2025 15:54:                 Sample Delivered to Kylo (Intact)
+             06/18/2025 13:21:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/17/2025 Sample 25-4-0851 4
+             Original Event:                   Chain of Custody #18637 (25-4-0851 4)
+             06/17/2025 09:00:                 Sample Collected by Dylan L. Mack (Intact)
+             06/17/2025 15:54:                 Sample Delivered to Kylo (Intact)
+             06/18/2025 13:21:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/17/2025 Sample 25-4-0853 3
+             Original Event:                   Chain of Custody #18638 (25-4-0853 3)
+             06/17/2025 09:00:                 Sample Collected by Dylan L. Mack (Intact)
+             06/17/2025 15:54:                 Sample Delivered to Kylo (Intact)
+             06/18/2025 13:21:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 10/29/2026)
+No holds found
+
+
+                  This record was generated on October 29, 2026, 12:35 PM EDT. Information displayed may contain errors or omissions.
+                                  Official records may only be obtained directly from the Office of Indiana State Chemist.
+

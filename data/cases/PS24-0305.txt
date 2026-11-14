@@ -1,0 +1,589 @@
+                      This record was generated on October 29, 2026, 11:39 AM EDT. Information displayed may contain errors or omissions.
+                                      Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS24-0305
+    Agency          Office of Indiana State Chemist
+
+  Department        Pesticide
+
+   Originated       09/10/2024
+
+  Assigned To       Aaron P. Kreider
+
+     Status         Closed
+
+
+Involved Parties
+               Complainant             Anonymous
+               Referred By             Environmental Protection Agency
+                Business               Salsbery Brothers Landscaping Inc
+                                       Carmel, IN 46033
+
+                Registrant             Prime Source LLC
+              Respondent               Valdosta, GA 31602
+
+
+
+Overviews
+  11/08/2024 Product Registration Summary
+             Product has not been distributed in Indiana since 2022, when it was registered. Full label was not available to compare to master
+             label.
+                 Submitted By:                     Victoria J. Matsumura
+                 Role:                             Product Registration Specialist
+
+  11/05/2025 Investigation Summary
+             The report from the OISC residue lab shows ingredients from products in SBL's inventory were found in an eroded area on the
+             neighboring property. Based on the evidence, SBL was improperly disposing of pesticide waste. During the investigation, SBL
+             was found to be in possession of an unregistered product. Based on the evidence, the product was purchased while its
+             registration was active and kept after its registration expired. Mr. Goss agreed to properly dispose of the product.
+                 Submitted By:                     Aaron P. Kreider
+                 Role:                             Investigator
+
+  03/09/2026 Disposition Summary
+             Salsbery Brothers Landscaping was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure
+             to follow label directions regarding pesticide disposal. The evidence collected in this case showed pesticide runoff from the
+             property of Salsbery Brothers Landscaping and onto an adjacent property. A civil penalty in the amount of $500.00 was assessed
+             for this violation pursuant to I.C. 15-16-5-66(C)(6). Consideration was given to the fact a general use pesticide was involved and
+             caused an adverse effect. However, the civil penalty was reduced to $400.00 due to the fact they cooperated during the
+             investigation.
+                 Submitted By:                     James M. Trimble
+                 Role:                             Compliance Officer
+
+
+Chronology of Events
+  09/09/2024 Intake Referral Filed
+                 Anonymous complainant wrote;Salsbery Bros Landscaping is having employees dump chemicals in an unsafe manner which
+                 allows the chemicals to flow onto an adjoining property killing off the grass and affecting surrounding trees plus wildlife.
+                 Chemicals such as Ranger Pro, Surge, which are weed killers and other chemicals alike are being dumped every week on the
+                 east side of the property by the employee meeting facility.
+                 Original Event:                   Intake Referral (Pesticide) #3588
+                 Complainant:                      Anonymous
+                 Respondent:                       Salsbery Brothers Landscaping Inc
+                 Referred By:                      Environmental Protection Agency
+                 Submitted By:                     Joseph D. Becovitz
+                 Assigned To:                      Aaron P. Kreider
+09/10/2024 Case Created
+           Original Event:                  Case PS24-0305
+           Submitted By:                    Joseph D. Becovitz
+           Assigned To:                     Aaron P. Kreider
+
+09/13/2024 General Inspection Conducted
+           Credentials Inspection
+               On September 13, 2024, I visited Salsbery Brothers Landscaping (SBL) to perform an inspection in conjunction with case
+               PS24-0305. During the inspection, I ask Mr. Goss if he had any additions or subtractions in employees from the roster OISC
+               had in its database. Mr. Goss informed me Luke Pettijohn was recently added as an applicator for SBL. He stated Mr.
+               Pettijohn recently attended an RT training. Mr. Pettijohn was not listed on the OISC database roster. From information I
+               obtained, I was able to determine Mr. Pettijohn attended RT training on August 22, 2024. I informed Mr. Goss I would check
+               with OISC licensing to determine if we had received an email or paperwork for Mr. Pettijohn.
+           Disposal Inspection
+               During the inspection, I observed two areas of potential runoff. One area, I believed to be from the initial complaint, was near
+               what Mr. Goss identified as an equipment wash pad. He stated the area was caused by SBL cleaning dirt off equipment. The
+               other area, north of the first, appeared to be caused by water leaving the parking lot.
+           Lawn & Landscape Inspection
+               During the inspection, Mr. Goss informed me all applicators are provided PPE. I observed employees on-site wearing long
+               sleeves and pants.
+           Original Event:                  Pesticide Inspection (General) #2645
+           Client:                          Salsbery Brothers Landscaping Inc
+           Firm Representative:             Steve Goss
+           Submitted By:                    Aaron P. Kreider
+
+09/13/2024 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #2435
+           Client:                   Salsbery Brothers Landscaping Inc
+           Firm Representative:      Steve Goss
+           Submitted By:             Aaron P. Kreider
+           Attachments:              File 158022; NOI (S. Goss).pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6Qf/1ixL/1iG0/F6K/yzaGJNyL8WSyCDjdU_HUxrsV9cWBLV
+                                            WRvbLKI.wg2TA-
+
+
+09/13/2024 Investigator Collected Photographs
+           Photographs
+               During my on-site investigation, I collected the following photographs. Figures 1 and 2 show the erosion area by the SBL
+               wash pad area. Figures 3 and 4 show an erosion area north of the wash pad area.
+                     Figure 1 (File 158931)
+Figure 2 (File 158934)
+
+
+
+
+Figure 3 (File 158939)
+                      Figure 4 (File 158940)
+
+
+
+
+                      Attachments
+
+
+
+
+                             File 158930        File 158932          File 158933      File 158935   File 158936   File 158937
+
+
+
+
+                             File 158938        File 158941
+
+           Original Event:                 Investigation Activity (Pesticide) #7941
+           Submitted By:                   Aaron P. Kreider
+
+09/13/2024 Residue Samples Collected
+           Original Event:         Residue Collection #310101 (24-4-0326 4)
+           Client:                 Salsbery Brothers Landscaping Inc
+           Submitted By:           Aaron P. Kreider
+           Sample:                 24-4-0326 4 | Swab (Not Charged); Grab; Potential Spill; OFF-T
+           Sample:                 24-4-0327 2 | Soil; Grab; 4-6"; OFF-T, S
+           Sample:                 24-4-0328 6 | Soil; Grab; 4-6"; OFF-T, N
+           Sample:                 24-4-0329 3 | Swab (Acetone); Trip Blank
+
+09/13/2024 Sample Collection Diagram
+           Activity
+               This diagram shows the locations where samples were collected.
+                      Sample Collection Diagram (File 159130)
+
+
+
+
+           Original Event:                 Investigation Activity (Pesticide) #7949
+           Submitted By:                   Aaron P. Kreider
+
+09/16/2024 Investigation Activity
+           Activity
+               On September 16, 2024, I reviewed the products SBL had in its inventory and found a product I believed to be unregistered in
+               Indiana. The product in question was Abamectin 0.15EC (EPA Reg. #89442-20). I contacted the OISC products section and
+               was informed Abamectin 0.15EC had not been registered for use in Indiana since 2022.
+           Original Event:                 Investigation Activity (Pesticide) #7945
+           Submitted By:                   Aaron P. Kreider
+
+09/16/2024 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #933
+           Submitted By:             Aaron P. Kreider
+           Target Analyte:           Ranger Pro
+           Target Analyte:           Surge
+           Target Analyte:           TZone
+           Target Analyte:           Abamectin 0.15EC
+           Target Analyte:           Triclopyr 4
+           Target Analyte:           Drive XLR8
+           Target Analyte:           ImiGold 2F
+           Target Analyte:           Bifen I/T
+           Target Analyte:           Lontrel
+           PPLS Labels:              002217-00867-20240802.pdf
+                                        https://www3.epa.gov/pesticides/chem_search/ppls/002217-00867-20240802.pdf
+
+                                           002217-00976-20240821.pdf
+                                             https://www3.epa.gov/pesticides/chem_search/ppls/002217-00976-20240821.pdf
+
+                                           000524-00517-20100518.pdf
+                                             https://www3.epa.gov/pesticides/chem_search/ppls/000524-00517-20100518.pdf
+                                              053883-00118-20180222.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/053883-00118-20180222.pdf
+
+                                              062719-00305-20200723.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/062719-00305-20200723.pdf
+
+                                              070506-00150-20131231.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/070506-00150-20131231.pdf
+
+                                              007969-00272-20191101.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/007969-00272-20191101.pdf
+
+                                              081927-00011-20210628.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/081927-00011-20210628.pdf
+
+                                              089442-00020-20141222.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/089442-00020-20141222.pdf
+
+
+09/17/2024 Investigation Activity
+             Activity
+                 On September 17, 2024, I contacted the OISC licensing section to determine the credential status of Mr. Pettijohn. I was
+                 informed Mr. Pettijohn did not send an email within 5 days of completing his RT training and OISC had not received a
+                 credential application with payment.
+             Original Event:                  Investigation Activity (Pesticide) #7944
+             Submitted By:                    Aaron P. Kreider
+
+09/18/2024 Investigator Met with Target
+             Interaction
+                 On September 18, 2024, I met with Mr. Goss to issue SBL and Mr. Pettijohn an Action Order (AO) since OISC had not
+                 received his certification application and payment. I also issued a Stop Sale Order (SSO) for Prime Source Abamectin 0.15EC
+                 since it was not registered for use in Indiana. I requested records for all applications containing Prime Source Abamectin
+                 0.15EC from January 1, 2023 until September 18, 2024 and records of the product's purchase. I informed Mr. Goss he could
+                 dispose of the remaining quantity of Abamectin 0.15EC through locally offered pesticide disposal or bring it to an OISC Clean
+                 Sweep location in 2025. I requested a confirmation the product was disposed of properly.
+             Original Event:                  Investigation Activity (Pesticide) #7948
+             Subject:                         Salsbery Brothers Landscaping Inc
+             Submitted By:                    Aaron P. Kreider
+
+09/18/2024 Action Order Issued
+              Luke Pettijohn must stop making pesticide and fertilizer applications until OISC receives application for credential and
+              payment.
+             Original Event:                  Action Order #396
+             Issued To:                       Salsbery Brothers Landscaping Inc
+             Firm Representative:             Steven R. Goss
+             Submitted By:                    Aaron P. Kreider
+             Attachments:                     File 159091; Action Order (SBL-L. Pettijohn).pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1ixL/1jbh/FnZ/Osij.GLX2sYKQodPw9i3lY3N0RP4w7iVO
+                                                     yszwtzG_3c-
+
+
+09/18/2024 Stop Sale Order Issued
+           Original Event:                    Action Order #395
+           Issued To:                         Salsbery Brothers Landscaping Inc
+           Registrant:                        Prime Source LLC
+           Firm Representative:               Seven R. Goss
+           Submitted By:                      Aaron P. Kreider
+           Attachments:                       File 159082; Stop Sale Order (SBL).pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1ixL/1jbg/FnQ/njR7kHGAglhultPzxV2ruW47x6tXgTrXe8
+                                                     Qhi_9ImLM-
+
+             Photos:
+                                                File 159083         File 159084         File 159085         File 159086
+
+
+
+
+                                                File 159087         File 159088         File 159089         File 159090
+
+09/19/2024 Investigation Activity
+            Activity
+                On September 19, 2024, I received an email from the OISC licensing section. The email was to inform me the licensing
+                section received Mr. Pettijohn's license application.
+            Original Event:                 Investigation Activity (Pesticide) #9203
+            Submitted By:                   Aaron P. Kreider
+
+09/23/2024 Investigator Received Fax/Email from Target
+            Records
+                On September 24, 2024, I received purchase invoices from Mr. Goss. These invoices show the purchase of an Abamectin
+                0.15EC from Target Specialty Product. They do not specify the manufacturer or EPA registration number. The invoice on
+                3.31.23 shows an initial order of 5 cases. The invoice on 4.3.23 shows 3 cases being delivered. The invoice on 4.7.23 shows 2
+                cases being delivered.
+                       Attachments
+
+
+
+
+                              File 159135         File 159136         File 159137
+
+            Original Event:                 Investigation Activity (Pesticide) #7951
+            Subject:                        Salsbery Brothers Landscaping Inc
+            Submitted By:                   Aaron P. Kreider
+
+09/24/2024 Investigator Received Fax/Email from Target
+            Communication
+                On September 23, 2024, I received two Excel documents showing SBL applications containing Abamectin 0.15EC. These
+                records show 528 applications (One took place at SBL) made in 2023 and 266 applications made in 2024. After reviewing the
+                Excel documents, I noticed some items required for RUP application records, which would be required for Abamectin 0.15EC
+                (EPA Reg. #89442-20), were missing. I sent a follow-up email to Mr. Goss requesting additional information and full records
+                for 6 applications between both documents.
+            Original Event:                 Investigation Activity (Pesticide) #7950
+            Subject:                        Salsbery Brothers Landscaping Inc
+            Submitted By:                   Aaron P. Kreider
+
+10/21/2024 Notice of Stop Sale Sent
+              Notification of SSURO was sent 10.21.24. Product last registered in 2022
+            Original Event:                 Pesticide Products Activity #107
+            Primary:                        Prime Source LLC
+            Submitted By:                   Victoria J. Matsumura
+            Attachments:                    File 159125; Notification of Stop Sale Prime Source.pdf
+                                               https://ocm.oisc.purdue.edu/p/f/i/6Qf/1ixL/1jce/Fox/9OW_DYb4VoE0nJOLd4KUXwTe.iGBdsL
+                                                    CgoD6NiKvKfQ-
+
+
+10/23/2024 Investigator Received Fax/Email from Target
+          Communication
+              On October 24, 2024, Mr. Goss replied to my follow-up email. His response whether or not the application records were for
+              the unregistered Abamectin 0.15EC product was, "Honestly, I doubt if there were many treated with that specific product. It
+              was an old jug pulled out of one of our Tree and Shrub trucks during a truck cleaning. Our tracking up to this point, inventory
+              wise, has only been based on chemical names and not on the Manufacturer, since we occasionally get products from different
+              suppliers. Upon further investigation into what the manufacturers were for the Abamectin we ordered for 2023/2024, 2023
+              purchased through Target Specialty Products was Albaugh Abamectin 0.15 Select (EPA# 83100-5-89442) and 2024
+              purchased through Advanced Turf Solutions was Quali-Pro Abamectin 0.15 EC (EPA# 53883-371)." Mr. Goss provided 6
+              application records I requested along with labels for the products used.
+                    Attachments
+                        File 182739; abamectin (QUALI PRO) label.pdf
+                           https://ocm.oisc.purdue.edu/p/f/i/6Qf/1ixL/1qT3/Lxp/j8hNrg2_GktrEy8ycGGrvn7xznBRv_xuh7P7FizCjmw-
+
+                            File 182761; abamectin-0.15 (ALBAUGH) LABEL.pdf
+                               https://ocm.oisc.purdue.edu/p/f/i/6Qf/1ixL/1qT3/LxL/9T4wM177nIUpKGZwWucXe70xMX_NkByywB_c01O6_vs-
+
+                            File 182740; ARMORTECH CLT 720 FUNGICIDE - LABEL.pdf
+                               https://ocm.oisc.purdue.edu/p/f/i/6Qf/1ixL/1qT3/Lxq/pKVkTCwEXq7PCwcv9X4vQy4k_m_QdDKI84al4JpWwlw-
+
+                            File 182741; armortech-tm-462-label.pdf
+                               https://ocm.oisc.purdue.edu/p/f/i/6Qf/1ixL/1qT3/Lxr/CNddhWKHYr0lLQ4DNAWE9w0QtsrhXaFFFKYkQ4BwkcM-
+
+                            File 182734; Chlorothalonil720F LABEL.pdf
+                               https://ocm.oisc.purdue.edu/p/f/i/6Qf/1ixL/1qT3/Lxk/y9K06HL51QuaG_sFqMcduccPLNleUqLytnKQXhu2BJM-
+
+                            File 182722; Clay Center Elem 7.20.24.pdf
+                               https://ocm.oisc.purdue.edu/p/f/i/6Qf/1ixL/1qT3/Lx8/kWg1IZO80Z06eEe34nWTyCQLA8PBBzXKAsUheZVREr0-
+
+                            File 182721; Collegewood Elem 4.7.23.pdf
+                               https://ocm.oisc.purdue.edu/p/f/i/6Qf/1ixL/1qT3/Lx7/qaQbGRssJ4PvgUVgehga7RHR.luopAXhNAWJOGQr.Xg-
+
+                            File 182733; Collegewood Elem 7.25.24.pdf
+                               https://ocm.oisc.purdue.edu/p/f/i/6Qf/1ixL/1qT3/Lxj/uAlzMY4UCJ_gjCPLItDrZnwHUp5f9Ri8z64is8eyO2s-
+
+                            File 182735; PROPICONAZOLE 14.3 LABEL.pdf
+                               https://ocm.oisc.purdue.edu/p/f/i/6Qf/1ixL/1qT3/Lxl/6v_..51jFkQB3Veld7ORXBDBCE3eIJiIR9uu.ChP6kk-
+
+                            File 182742; Talstar P Professional LABEL.pdf
+                               https://ocm.oisc.purdue.edu/p/f/i/6Qf/1ixL/1qT3/Lxs/KGFZa.Z6ozG4iDjjoO1AM4T778MdF4LjFzlr.gW4130-
+
+                            File 182736; TETRASAN LABEL.pdf
+                               https://ocm.oisc.purdue.edu/p/f/i/6Qf/1ixL/1qT3/Lxm/RWei_GFh60hd3jhfC4TaSo6OlifiUKs8HSSf21IE2pc-
+
+                            File 182725; Towne Meadow Elem 7.20.24.pdf
+                               https://ocm.oisc.purdue.edu/p/f/i/6Qf/1ixL/1qT3/Lxb/3iyaY5wG1reofoHIUaDL1gB9yDUGTAxL8ZLjSkmQj9Q-
+
+                            File 182726; West Clay Elem 7.21.24.pdf
+                               https://ocm.oisc.purdue.edu/p/f/i/6Qf/1ixL/1qT3/Lxc/.DszUEPh0FtnVkiXht0Ux7qUShmiYMBT2tBW9yJXxnA-
+
+                            File 182729; West Clay Elem Pond 7.21.24.pdf
+                               https://ocm.oisc.purdue.edu/p/f/i/6Qf/1ixL/1qT3/Lxf/bWaDAVO0WRgxsV3iQH3oxOf66jjjlFTm_F77HND0nF0-
+
+          Original Event:                   Investigation Activity (Pesticide) #9226
+          Subject:                          Salsbery Brothers Landscaping Inc
+          Submitted By:                     Aaron P. Kreider
+
+11/08/2024 Stop Sale Modified for Return/Disposal
+          Abamectin 0.15EC
+              Product was last sold in indiana in 2022 when it was registered. Registrant confirmed they are no longer distributing it and it
+              has not been sold in Indiana since 2022. Product in field appeared old. Company was instructed to dispose or return.
+                    Attachments
+                        File 160220; SSURO Release Return Letter.pdf
+                           https://ocm.oisc.purdue.edu/p/f/i/6Qf/1ixL/1jCD/FGc/LMPyKE0CMv8WR20igM1FETd4j3BEkmSVKBbMiP5tJlg-
+
+          Original Event:                   Stop Sale Release (PS) #82
+          Issued To:                        Salsbery Brothers Landscaping Inc
+          Registrant:                       Prime Source LLC
+          Submitted By:                     Victoria J. Matsumura
+
+01/31/2025 Received Residue Lab Report Current
+          Investigatory Summary
+              This report shows ingredients from products used by SBL were detected in samples collected in the adjacent property.
+          First Page of Lab Report
+
+
+
+
+          Original Event:                   Residue Lab Report #319402 (310101-R2988)
+          Submitted By:                     SYSTEM
+          Lab Report:                       Lab Report 310101-R2988.pdf
+
+11/03/2025 Investigator Reviewed Label
+          Label Use
+              I reviewed labels for the products with ingredients that were found on the property neighboring SBL.
+
+              The Ranger Pro label states, "PESTICIDE DISPOSAL: To avoid wastes, use all material in this container, including rinsate, by
+              application in accordance with label directions. If wastes cannot be avoided, offer remaining product to a waste disposal
+              facility or pesticide disposal program. Such programs are often run by state or local governments or by industry. All disposal
+              must be in accordance with applicable Federal, State and local procedures."
+
+              The Triclopyr 4 label states, "PESTICIDE DISPOSAL: Wastes resulting from the use of this product (that cannot be used
+              according to label instructions) must be disposed of on site or at an approved waste disposal facility."
+                    Attachments
+                        File 184483; Ranger Pro Label.pdf
+                           https://ocm.oisc.purdue.edu/p/f/i/6Qf/1ixL/1rT3/LZx/zWYkF0R802XKscPKQ3uCfAkkTGgLq9x88_pun22akUg-
+
+                            File 184484; Surge Label.pdf
+                               https://ocm.oisc.purdue.edu/p/f/i/6Qf/1ixL/1rT3/LZy/ofLxjmPtG9MiSR3dMf.8OS5FDUvYf.U.hkUpWEJhoDY-
+
+                            File 184485; T Zone Label.pdf
+                               https://ocm.oisc.purdue.edu/p/f/i/6Qf/1ixL/1rT3/LZz/fDmPi9Vnm2nrlWBWf1g2.Dfpjc91uJtaxs1oxUFnVNI-
+
+                            File 184486; Triclopyr 4 Label.pdf
+                               https://ocm.oisc.purdue.edu/p/f/i/6Qf/1ixL/1rT3/LZA/iKKnbseECyEz2L5tN5DcGg1i1Y.mC4dRPYQq5JGEmsI-
+
+          Original Event:                   Investigation Activity (Pesticide) #9371
+          Submitted By:                     Aaron P. Kreider
+          PPLS Labels:                      002217-00867-20240802.pdf
+                                               https://www3.epa.gov/pesticides/chem_search/ppls/002217-00867-20240802.pdf
+
+                                            002217-00976-20240821.pdf
+                                              https://www3.epa.gov/pesticides/chem_search/ppls/002217-00976-20240821.pdf
+
+                                            000524-00517-20100518.pdf
+                                              https://www3.epa.gov/pesticides/chem_search/ppls/000524-00517-20100518.pdf
+
+                                            081927-00011-20210628.pdf
+                                              https://www3.epa.gov/pesticides/chem_search/ppls/081927-00011-20210628.pdf
+11/05/2025 Investigator Sent Fax/Email to Target
+            Communication
+                On November 5, 2025, I emailed Mr. Goss to determine if he disposed of the unregistered Abamectin 0.15EC.
+            Original Event:                  Investigation Activity (Pesticide) #9501
+            Subject:                         Salsbery Brothers Landscaping Inc
+            Submitted By:                    Aaron P. Kreider
+
+12/08/2025 Investigator Received Fax/Email from Target
+            Communication
+                On December 8, 2025, I received an email from Mr. Goss. He stated he had not disposed of the unregistered Abamectin
+                0.15EC. Mr. Goss stated it was quarantined in a box.
+            Original Event:                  Investigation Activity (Pesticide) #9502
+            Subject:                         Salsbery Brothers Landscaping Inc
+            Submitted By:                    Aaron P. Kreider
+
+01/27/2026 Investigator Sent Fax/Email to Target
+            Communication
+                On January 27, 2026, I emailed Mr. Goss. I requested he notify me when he disposed of the unregistered Abamectin 0.15EC
+                product. I informed him he could take it to a local disposal program or bring it to the OISC Clean Sweep program.
+            Original Event:                  Investigation Activity (Pesticide) #9503
+            Subject:                         Salsbery Brothers Landscaping Inc
+            Submitted By:                    Aaron P. Kreider
+
+02/04/2026 Investigator Received Fax/Email from Target
+            Communication
+                On February 4, 2026, Mr. Goss sent an email to inform me he disposed of the unregistered Abamectin 0.15EC. He included a
+                receipt of its disposal.
+            Original Event:                  Investigation Activity (Pesticide) #9512
+            Subject:                         Salsbery Brothers Landscaping Inc
+            Submitted By:                    Aaron P. Kreider
+
+03/09/2026 Proposed Judgement; Civil Penalty Assessed
+            Civil Penalty
+                Salsbery Brothers Landscaping was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for
+                failure to follow label directions regarding pesticide disposal. The evidence collected in this case showed pesticide runoff from
+                the property of Salsbery Brothers Landscaping and onto an adjacent property. A civil penalty in the amount of $500.00 was
+                assessed for this violation pursuant to I.C. 15-16-5-66(C)(6). Consideration was given to the fact a general use pesticide was
+                involved and caused an adverse effect. However, the civil penalty was reduced to $400.00 due to the fact they cooperated
+                during the investigation.
+            Original Event:                  Judgement #2181
+            Primary:                         Salsbery Brothers Landscaping Inc
+            Submitted By:                    James M. Trimble
+            Legal Citation:                  IC 15-16-5-65(2)
+            Penalty Amount:                  400
+
+04/24/2026 Notice of Proposed Enforcement Mailed to Target
+              Disclosure Notice for Salsbery Brothers Landscaping was sent via email only to: Steve Goss (sgoss@salsberybros.com). A
+              copy of the letter was also emailed to Justin (justin@salsberybros.com).
+            Original Event:                  Outgoing Mail #5236
+            To:                              Salsbery Brothers Landscaping Inc
+            Submitted By:                    Joni D. Herman
+            Enclosed:                        Notice of Proposed Enforcement
+            Attachments:                     File 192577; PS24-0305 Disclosure Notice to Salsbery Brothers Landscaping 4-24-26 - Mitigated
+                                                  CP.docx
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1ixL/1uKR/O65/0itmwaxti5YyIM2lYmGnPZb9SVVMqn0
+                                                    1Znd0bgcwrUY-
+
+                                             File 192579; PS24-0305 EMAIL Disclosure Notice to Salsbery Brothers Landscaping 4-24-26.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qf/1ixL/1uKR/O67/mUBdmnCnayCiCu1WQXwlqIoJ7_5UJ
+                                                    n0SAGQ71Rdq1MI-
+
+
+05/11/2026 Judgement; Civil Penalty Assessed
+             Civil Penalty
+                 Salsbery Brothers Landscaping was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for
+                 failure to follow label directions regarding pesticide disposal. The evidence collected in this case showed pesticide runoff from
+                 the property of Salsbery Brothers Landscaping and onto an adjacent property. A civil penalty in the amount of $500.00 was
+                 assessed for this violation pursuant to I.C. 15-16-5-66(C)(6). Consideration was given to the fact a general use pesticide was
+                 involved and caused an adverse effect. However, the civil penalty was reduced to $400.00 due to the fact they cooperated
+                 during the investigation.
+             Original Event:                  Judgement #2218
+             Primary:                         Salsbery Brothers Landscaping Inc
+             Submitted By:                    Paul Jay Kelley
+             Legal Citation:                  IC 15-16-5-65(2)
+             Penalty Amount:                  400
+
+05/11/2026 Notice of Enforcement Mailed to Target
+              Final Enforcement sent to Salsbery Brothers Landscaping via certified mail & email. (Email: Steve Goss & Justin).
+             Original Event:                  Outgoing Mail #5289
+             To:                              Salsbery Brothers Landscaping Inc
+             Submitted By:                    Joni D. Herman
+             USPS:                            7017 2620 0000 1393 8353
+             Enclosed:                        Notice of Enforcement
+             Attachments:                     File 194408; PS24-0305 EMAIL Final Enf to Salsbery Brothers Landscaping 5-11-26.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1ixL/1vkt/OzC/ChNrg1qmDzEhYtLiOaLaXXWCjwnRUA6
+                                                     2kHRCqOgCO94-
+
+                                              File 194407; PS24-0305 Final Enf to Salsbery Brothers Landscaping 5-11-26 - Mitigated CP.docx
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1ixL/1vkt/OzB/RkHMVmLISIqyUIyhyqDtKqHebZt6Zkvq
+                                                     w26OgSwFZFo-
+
+
+05/19/2026 Received Penalty Payment for Business
+           Original Event:         Compliance Receipt #3304
+           Subject:                Salsbery Brothers Landscaping Inc
+           Submitted By:           Jacob A. Hatfield
+           Payment Expected:       $400.00
+           Payment Received:       $400.00
+           Attachments:            File 195642; PS24-0305 - Salsbery Brothers Landscaping, Inc. - CP Received 5-19-2026.pdf
+                                      https://ocm.oisc.purdue.edu/p/f/i/6Qf/1ixL/1vAN/OTw/h2GYFapxCAx61sSJKJ72yh4tvtUJaDp
+                                          qa_7dKe9ID0E-
+
+
+05/20/2026 Received Mail Confirmation for Target
+           Original Event:          Compliance Receipt #3315
+           Subject:                 Salsbery Brothers Landscaping Inc
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7017 2620 0000 1393 8353
+           Received:                05/20/2026
+           Attachments:             File 196204; CM 7017 2620 0000 1393 8353 - Salsbery Brothers Landscaping, Inc. - PS24-0305
+                                         - Received 5-20-2026.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qf/1ixL/1vLT/P2A/sHvzF70_T4faNP__a9GeqkNG8.KB81YI
+                                            pFoGz._AcCk-
+
+                                              File 196205; CM 7017 2620 0000 1393 8353 - Salsbery Brothers Landscaping, Inc. - PS24-0305
+                                                   - USPS Tracking Received 5-20-2026.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1ixL/1vLT/P2B/Aho5hD65w_Q4DtE6jnAt_UXyiwFit1Siuk
+                                                      7LM9o3P.Q-
+
+
+06/10/2026 Notice of Case Closure Mailed to Business
+              A case-closed notification was also sent via email to Salsbery Brothers Landscaping, Inc. (Email: Steve Goss & Justin)
+             Original Event:                  Outgoing Mail #5432
+             To:                              Salsbery Brothers Landscaping Inc
+             Submitted By:                    Jacob A. Hatfield
+             Enclosed:                        Notice of Case Closure
+             Attachments:                     File 197468; PS24-0305 - Salsbery Brothers Landscaping, Inc. - Case Closed Letter 6-10-
+                                                   2026.docx
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qf/1ixL/1w68/PmY/kMwHohBhgQQv2mIvbYC7pOnp7jIdH
+                                                     Zve.lIT6EWVZSM-
+
+
+06/10/2026 Notice of Case Closure Mailed to Registrant
+              A case-closed notification was also sent via email to Prime Source LLC.
+             Original Event:                    Outgoing Mail #5433
+             To:                                Prime Source LLC
+             Submitted By:                      Jacob A. Hatfield
+             Enclosed:                          Notice of Case Closure
+             Attachments:                       File 197469; PS24-0305 - Prime Source LLC - Case Closed Letter 6-10-2026.docx
+                                                   https://ocm.oisc.purdue.edu/p/f/i/6Qf/1ixL/1w69/PmZ/KbXZ7W0b7LU9_tkQwAPA7.H2DZuJtP
+                                                       VWAjgSxYcZGgY-
+
+
+
+Chain of Custody
+  09/13/2024 Sample 24-4-0326 4
+             Original Event:                    Chain of Custody #14670 (24-4-0326 4)
+             09/13/2024 12:30:                  Sample Collected by Aaron P. Kreider (Intact)
+             09/16/2024 16:19:                  Sample Delivered to C-3PO (Intact)
+             09/19/2024 09:01:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  09/13/2024 Sample 24-4-0327 2
+             Original Event:                    Chain of Custody #14671 (24-4-0327 2)
+             09/13/2024 12:30:                  Sample Collected by Aaron P. Kreider (Intact)
+             09/16/2024 16:19:                  Sample Delivered to C-3PO (Intact)
+             09/19/2024 09:01:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  09/13/2024 Sample 24-4-0328 6
+             Original Event:                    Chain of Custody #14672 (24-4-0328 6)
+             09/13/2024 12:30:                  Sample Collected by Aaron P. Kreider (Intact)
+             09/16/2024 16:19:                  Sample Delivered to C-3PO (Intact)
+             09/19/2024 09:01:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  09/13/2024 Sample 24-4-0329 3
+             Original Event:                    Chain of Custody #14673 (24-4-0329 3)
+             09/13/2024 12:30:                  Sample Collected by Aaron P. Kreider (Intact)
+             09/16/2024 16:19:                  Sample Delivered to C-3PO (Intact)
+             09/19/2024 09:01:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 10/29/2026)
+No holds found
+
+
+                   This record was generated on October 29, 2026, 11:39 AM EDT. Information displayed may contain errors or omissions.
+                                   Official records may only be obtained directly from the Office of Indiana State Chemist.
+
