@@ -8,7 +8,7 @@ The benchmark is built and evaluated with [Harbor](https://github.com/laude-inst
 tasks in three stages, each run by an agent (OpenHands by default):
 
 ```
-data/cases/*.txt ──extraction──▶ extractions.jsonl ──scenario──▶ scenarios.jsonl ──compliance──▶ results
+data/cases/*.txt ──extraction──▶ extractions.jsonl ──scenario──▶ scenarios/<pair>.json ──compliance──▶ results
  (case records)     (1 task/case)  (facts + passages)  (1 task/case)  (scenario, verdict)  (1 task/scenario)
 ```
 
@@ -17,7 +17,8 @@ data/cases/*.txt ──extraction──▶ extractions.jsonl ──scenario─�
 ```
 instructions/
   EXTRACTION_GUIDELINES.md   annotation rules for the extraction stage (inlined into each task)
-  SCENARIO_GUIDELINES.md     scenario-writing rules (TODO; inlined into each scenario task)
+  SCENARIO_GUIDELINES.md     scenario-writing rules (inlined into each scenario task)
+  SCENARIO_RUBRIC.md         rubric the scenario judge scores against (also shown to the writer)
 tasks/                       Harbor task templates ({{placeholders}} filled by build_tasks.py)
   extraction/                case record -> one JSON object per EXTRACTION_GUIDELINES.md
   scenario/                  record + extraction + that case's labels -> neutral scenario + evidence
@@ -28,13 +29,13 @@ scripts/
   generate_scenarios.sh      run the scenario stage             (-> run_harbor.sh scenario)
   eval.sh                    run the compliance benchmark       (-> run_harbor.sh compliance)
   run_harbor.sh              shared runner: .env, agent/model flags, summarize, collect
-  collect.py                 job outputs -> extractions.jsonl / scenarios.jsonl
+  collect.py                 job outputs -> extractions.jsonl / scenarios.jsonl (+ scenarios/ pair files)
   summarize.py               metrics for any job
 data/
   cases/<case_id>.txt        245 OISC case records (text)
   annotations.jsonl          reference annotations (DeepSeek + repairs) used to score extraction
 pesticide-labels/            label PDFs (named <EPA reg no>-<date>.pdf)
-scenarios/scenarios.jsonl    hand-written / curated scenarios
+scenarios/<pair_id>.json     benchmark items, one file per pair (case item + twin) with a review status
 datasets/                    built task instances (generated, gitignored)
 jobs/                        Harbor results (generated, gitignored)
 ```
@@ -49,9 +50,13 @@ python3 scripts/build_tasks.py extraction                 # --ids PS24-0270 ... 
 # 2. Scenario generation: seeded by extractions (reference annotations or step 1 output)
 python3 scripts/build_tasks.py scenario --extractions jobs/<extraction-job>/extractions.jsonl
 ./scripts/generate_scenarios.sh                           # -> jobs/<job>/scenarios.jsonl
+python3 scripts/collect.py jobs/<job> --kind scenario --pairs-only --to-dir scenarios
+# Human check: edit scenarios/<pair_id>.json and set "review": {"status": "approved", ...}
+# (or "rejected"). Files that are no longer "pending" are never overwritten by collect.py.
 
-# 3. Compliance benchmark: one task per scenario, all labels available
-python3 scripts/build_tasks.py compliance --scenarios jobs/<scenario-job>/scenarios.jsonl
+# 3. Compliance benchmark: one task per item (two per pair), all labels available
+python3 scripts/build_tasks.py compliance --status approved      # reads scenarios/
+
 ./scripts/eval.sh
 ```
 
@@ -64,8 +69,14 @@ Extra flags after `--` go to `harbor run`, e.g. `./scripts/eval.sh -- -i 'ps24-0
 | Stage | Reward | Also reported |
 |---|---|---|
 | extraction | mean per-field agreement with the reference annotation (exact for categorical fields, Jaccard for `epa_id`/`law`, token-F1 for application details); 0 if the schema is invalid | passage faithfulness (passages verbatim in the record), per-field disagreements |
-| scenario | 1 if all checks pass: valid JSON, target verdict, no outcome words (cited, violation, complaint, ...), no case number, no names from the record, only the case's EPA numbers | evidence quotes grounded in the labels |
+| scenario | 0 unless all hard checks pass (valid JSON, target verdict, no outcome words, no case number, no names from the record, only the case's EPA numbers); then the mean LLM-judge rubric score (faithful, complete, neutral, derivable, evidence, anonymous; 0–2 each, /2). A scenario is *passed* (collected) only if no rubric criterion scores 0 | evidence quotes grounded in the labels, judge reasons and suggested fix in `verifier/details.json` |
 | compliance | 1 if the verdict is right and the evidence is well-formed | evidence quotes grounded in the labels |
+
+The scenario judge (`tasks/scenario/tests/judge.py`) runs in the verifier and calls an
+OpenAI-compatible endpoint: `JUDGE_MODEL` (default `us.anthropic.claude-sonnet-5`, a
+different family from the gpt-oss writer), `JUDGE_BASE_URL`/`JUDGE_API_KEY` (default to
+`LLM_BASE_URL`/`LLM_API_KEY`). `JUDGE=off` skips it (reward = hard checks only). The
+judge sees the record, extraction, labels, guidelines and rubric.
 
 `scenario` tasks get only the labels for that case's EPA numbers; `compliance` tasks get all labels,
 so the agent has to find the right one.
@@ -83,7 +94,8 @@ export SAIL_KEY=...          # only for ENV=sail
 
 Overrides (env vars): `ENV` (sandbox, default `docker`), `AGENT` (default `openhands`), `MODEL`,
 `N_CONCURRENT`, `N_ATTEMPTS`, `TASKS_DIR`, `JOBS_DIR`, `JOB_NAME`, `OPENHANDS_VERSION` (1.6.0),
-`CONTEXT_WINDOW` / `MAX_OUTPUT_TOKENS` (token caps for models OpenHands doesn't know).
+`CONTEXT_WINDOW` / `MAX_OUTPUT_TOKENS` (token caps for models OpenHands doesn't know),
+`JUDGE`, `JUDGE_MODEL`, `JUDGE_BASE_URL`, `JUDGE_API_KEY` (scenario judge).
 
 ### Sandboxes
 

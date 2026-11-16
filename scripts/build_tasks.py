@@ -2,16 +2,16 @@
 
   extraction   one task per case record     data/cases/*.txt          -> datasets/extraction/<id>
   scenario     one task per extracted case  extractions JSONL         -> datasets/scenario/<id>
-  compliance   one task per scenario        scenarios JSONL           -> datasets/compliance/<id>
+  compliance   one task per scenario        scenarios/ pair files     -> datasets/compliance/<id>
 
 Pipeline:  extraction --(scripts/collect.py)--> extractions.jsonl
-           scenario   --(scripts/collect.py)--> scenarios.jsonl
+           scenario   --(scripts/collect.py --to-dir scenarios)--> scenarios/<pair_id>.json
            compliance (the benchmark itself)
 
 Usage:
   python scripts/build_tasks.py extraction [--ids PS24-0270 ...] [--limit N]
   python scripts/build_tasks.py scenario   [--extractions data/annotations.jsonl] [--select applied]
-  python scripts/build_tasks.py compliance --scenarios scenarios/scenarios.jsonl
+  python scripts/build_tasks.py compliance [--scenarios scenarios/] [--status approved]
 """
 
 from __future__ import annotations
@@ -36,9 +36,15 @@ TEXT_SUFFIXES = {".md", ".toml", ".sh", ".py", ".json", ".txt", ""}
 PLACEHOLDER = re.compile(r"\{\{\s*([A-Za-z_][A-Za-z0-9_]*)\s*\}\}")
 NM = "not_mentioned"
 
-VIOLATION = {"violation", "violates", "violated", "yes", "true", "1", "cited", "not comply"}
+# Benchmark verdicts. Items are planning questions ("can I go ahead?"):
+#   possible_violation  as described, the application would go against a label requirement
+#   proceed             everything described is allowed by the labels
+# Older labels (violation / no_violation, ...) are mapped onto these.
+POSSIBLE_VIOLATION, PROCEED = "possible_violation", "proceed"
+VIOLATION = {"possible_violation", "possible violation", "violation", "violates", "violated",
+             "yes", "true", "1", "cited", "not comply"}
 NO_VIOLATION = {
-    "no_violation", "no violation", "no-violation", "not_violation", "compliant",
+    "proceed", "no_violation", "no violation", "no-violation", "not_violation", "compliant",
     "complies", "comply", "does_not_violate", "no", "false", "0",
 }
 
@@ -47,9 +53,9 @@ NO_VIOLATION = {
 def normalize_verdict(value) -> str:
     v = str(value).strip().lower()
     if v in VIOLATION:
-        return "violation"
+        return POSSIBLE_VIOLATION
     if v in NO_VIOLATION:
-        return "no_violation"
+        return PROCEED
     raise ValueError(f"unrecognized verdict: {value!r}")
 
 
@@ -166,6 +172,21 @@ def forbidden_names(record: str) -> list[str]:
     return sorted(names, key=str.lower)
 
 
+GENERIC_PLACE_TOKENS = {
+    "indiana", "in", "county", "co", "township", "twp", "city", "town", "of", "the", "and",
+    "road", "rd", "street", "st", "avenue", "ave", "highway", "hwy", "state", "us", "sr",
+    "north", "south", "east", "west", "near", "not_mentioned", "unclear", "usa",
+}
+
+
+def forbidden_places(ext: dict) -> list[str]:
+    """Town / county words from the extraction's location (scenarios give a region only)."""
+    loc = str(ext.get("location") or "")
+    toks = re.findall(r"[A-Za-z][A-Za-z'\-]+", loc)
+    return sorted({t for t in toks if t.lower() not in GENERIC_PLACE_TOKENS and len(t) >= 3
+                   and t[0].isupper()}, key=str.lower)
+
+
 # --------------------------------------------------------------------------- builders
 def build_extraction(args) -> int:
     cases = case_files(args.cases_dir)
@@ -194,17 +215,18 @@ def scenario_target(ext: dict, select: str) -> str | None:
                   ("application_site", "application_date", "application_method"))
     av = str(ext.get("application_violation", "")).lower()
     if av == "yes":
-        return "violation"
+        return POSSIBLE_VIOLATION
     if select == "violations":
         return None
     if str(ext.get("verdict", "")).lower() == "no_violation" and (applied or select == "all"):
-        return "no_violation"
+        return PROCEED
     return None
 
 
 def build_scenario(args) -> int:
     cases = case_files(args.cases_dir)
     guidelines = (INSTRUCTIONS / "SCENARIO_GUIDELINES.md").read_text()
+    rubric = (INSTRUCTIONS / "SCENARIO_RUBRIC.md").read_text()
     n = skipped = 0
     for ext in read_jsonl(args.extractions):
         case_id = ext.get("case_id")
@@ -214,21 +236,30 @@ def build_scenario(args) -> int:
         if target is None or case_id not in cases:
             skipped += 1
             continue
+        twin = PROCEED if target == POSSIBLE_VIOLATION else POSSIBLE_VIOLATION
         task_dir = instantiate("scenario", slugify(case_id), args.output_dir,
-                               {"guidelines": guidelines, "case_id": case_id,
-                                "target_verdict": target})
+                               {"guidelines": guidelines, "rubric": rubric,
+                                "case_id": case_id, "target_verdict": target,
+                                "twin_verdict": twin})
         env = task_dir / "environment"
         (env / "case").mkdir(parents=True, exist_ok=True)
         record = cases[case_id].read_text(errors="ignore")
         shutil.copy2(cases[case_id], env / "case" / "record.txt")
         (env / "case" / "extraction.json").write_text(json.dumps(ext, indent=2) + "\n")
+        # Copies for the verifier's rubric judge (tests/ is mounted only at verify time).
+        shutil.copy2(cases[case_id], task_dir / "tests" / "record.txt")
+        (task_dir / "tests" / "extraction.json").write_text(json.dumps(ext, indent=2) + "\n")
+        (task_dir / "tests" / "rubric.md").write_text(rubric)
+        (task_dir / "tests" / "guidelines.md").write_text(guidelines)
         labels = copy_labels(env / "pesticide-labels", args.labels_dir, ext.get("epa_id") or [])
         (env / "pesticide-labels" / ".keep").touch()  # COPY needs the dir even if empty
         spec = {
             "case_id": case_id,
             "target_verdict": target,
+            "twin_verdict": twin,
             "allowed_epa_ids": ext.get("epa_id") or [],
             "forbidden_names": forbidden_names(record),
+            "forbidden_places": forbidden_places(ext),
             "labels": labels,
         }
         (task_dir / "tests" / "spec.json").write_text(json.dumps(spec, indent=2) + "\n")
@@ -239,16 +270,39 @@ def build_scenario(args) -> int:
     return n
 
 
+def read_scenarios(path: Path, status: str | None) -> list[tuple[str, dict]]:
+    """Scenario items as (source, row). `path` is a directory of pair files
+    (<pair_id>.json: {"pair_id", "review": {"status"}, "items": [...]}) or a JSONL file
+    with one item per row. `status` keeps only pair files with that review status."""
+    if path.is_dir():
+        rows = []
+        for f in sorted(path.glob("*.json")):
+            try:
+                doc = json.loads(f.read_text())
+            except json.JSONDecodeError as e:
+                sys.exit(f"{f}: invalid JSON ({e})")
+            review = str((doc.get("review") or {}).get("status", "pending"))
+            if status and review != status:
+                continue
+            for j, it in enumerate(doc.get("items") or []):
+                rows.append((f"{f} item {j + 1}",
+                             {"pair_id": doc.get("pair_id"), "review_status": review, **it}))
+        return rows
+    if status:
+        sys.exit("--status needs a directory of pair files, not a JSONL")
+    return [(f"{path} row {i + 1}", r) for i, r in enumerate(read_jsonl(path))]
+
+
 def build_compliance(args) -> int:
     seen = set()
     n = 0
-    for i, rec in enumerate(read_jsonl(args.scenarios)):
+    for i, (where, rec) in enumerate(read_scenarios(args.scenarios, args.status)):
         missing = {"scenario", "verdict"} - rec.keys()
         if missing:
-            sys.exit(f"{args.scenarios} row {i + 1}: missing keys {sorted(missing)}")
+            sys.exit(f"{where}: missing keys {sorted(missing)}")
         task_id = slugify(rec["id"]) if "id" in rec else f"task-{i:04d}"
         if task_id in seen:
-            sys.exit(f"{args.scenarios} row {i + 1}: duplicate task id {task_id!r}")
+            sys.exit(f"{where}: duplicate task id {task_id!r}")
         seen.add(task_id)
         extra = {k: v for k, v in rec.items() if isinstance(v, (str, int, float))}
         try:
@@ -256,7 +310,7 @@ def build_compliance(args) -> int:
                       "verdict": normalize_verdict(rec["verdict"])}
             task_dir = instantiate("compliance", task_id, args.output_dir, values)
         except (KeyError, ValueError) as e:
-            sys.exit(f"{args.scenarios} row {i + 1}: {e}")
+            sys.exit(f"{where}: {e}")
         (task_dir / "tests" / "expected.json").write_text(
             json.dumps({"verdict": values["verdict"]}, indent=2) + "\n")
         copy_labels(task_dir / "environment" / "pesticide-labels", args.labels_dir)
@@ -293,7 +347,9 @@ def main() -> int:
 
     p = sub.add_parser("compliance", help="one task per scenario")
     common(p, "compliance")
-    p.add_argument("--scenarios", type=Path, default=ROOT / "scenarios" / "scenarios.jsonl")
+    p.add_argument("--scenarios", type=Path, default=ROOT / "scenarios",
+                   help="directory of pair files (<pair_id>.json) or a JSONL of items")
+    p.add_argument("--status", help="only pair files with this review status (e.g. approved)")
 
     args = ap.parse_args()
     if not args.keep and args.output_dir.exists():

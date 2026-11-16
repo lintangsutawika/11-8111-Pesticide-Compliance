@@ -15,6 +15,7 @@
 #   CONTEXT_WINDOW=131072  MAX_OUTPUT_TOKENS=16384
 #   TASKS_DIR=datasets/<kind>  JOBS_DIR=jobs  JOB_NAME=<kind>-<agent>-<model>-<time>
 #   N_CONCURRENT=4  N_ATTEMPTS=1  ENV_FILE=.env
+#   TRIM_EVERY=300          seconds between task-image cleanup + Colima disk trims (ENV=docker with Colima)
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
@@ -60,7 +61,10 @@ cmd=($HARBOR run
     -k "$N_ATTEMPTS"
     -o "$JOBS_DIR"
     --job-name "$JOB_NAME"
-    --artifact /app/output)
+    --artifact /app/output
+    # Auto-confirm passing host env vars into [verifier.env] (the scenario judge's
+    # endpoint and key) instead of prompting.
+    -y)
 
 if [[ "$AGENT" != "oracle" ]]; then
     [[ -n "$MODEL" ]] || { echo "set LLM_MODEL in $ENV_FILE or MODEL=..." >&2; exit 2; }
@@ -83,11 +87,37 @@ if [[ "$AGENT" != "oracle" ]]; then
 fi
 cmd+=(${EXTRA_ARGS[@]+"${EXTRA_ARGS[@]}"})
 
+# Colima's VM disk is a sparse file on the Mac that grows with every trial (each one
+# installs the agent into a fresh container) and does not shrink when Docker deletes
+# things. Without trimming, a long job fills the Mac's disk and corrupts Docker's store.
+# Harbor also keeps each finished trial's image (<task>__<id>__env-main, ~0.3 GB for
+# scenario tasks), so images not used by a running container are removed first.
+prune_task_images() {
+    local inuse img
+    inuse=$(docker ps --format '{{.Image}}' | sed 's/:latest$//')
+    docker images --format '{{.Repository}}' | grep -E '__env-main$' | while read -r img; do
+        grep -qxF "$img" <<<"$inuse" || docker rmi -f "$img:latest" >/dev/null 2>&1 || true
+    done
+}
+trim_pid=""
+if [[ "$ENV" == "docker" ]] && command -v colima >/dev/null && colima status >/dev/null 2>&1; then
+    ( while sleep "${TRIM_EVERY:-300}"; do
+          prune_task_images
+          colima ssh -- sudo fstrim /var/lib/docker >/dev/null 2>&1 || true
+      done ) &
+    trim_pid=$!
+fi
+
 echo ">> [$KIND] ${cmd[*]}"
 set +e
 "${cmd[@]}"
 status=$?
 set -e
+if [[ -n "$trim_pid" ]]; then
+    kill "$trim_pid" 2>/dev/null || true
+    prune_task_images
+    colima ssh -- sudo fstrim /var/lib/docker >/dev/null 2>&1 || true
+fi
 
 JOB="$JOBS_DIR/$JOB_NAME"
 echo

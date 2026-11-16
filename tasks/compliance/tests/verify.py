@@ -21,12 +21,21 @@ import re
 import subprocess
 import sys
 
-VALID_VERDICTS = {"violation", "no_violation"}
+# Unicode hyphens/dashes (non-breaking hyphen, en dash, minus, ...) -> "-"
+HYPHENS = re.compile("[\u2010-\u2015\u2212\ufe63\uff0d]")
+
+VALID_VERDICTS = {"possible_violation", "proceed"}
 REQUIRE_GROUNDED_QUOTES = False
 
 
+def alnum(s: str) -> str:
+    """Letters and digits only, for matching quotes against PDF text, where line
+    breaks split words ("non-\\ntarget"), and hyphens, quotes and spacing vary."""
+    return re.sub(r"[^a-z0-9]", "", str(s).lower())
+
+
 def normalize(text: str) -> str:
-    text = text.replace("­", "")  # soft hyphens from PDF extraction
+    text = HYPHENS.sub("-", text.replace("­", ""))  # soft hyphens from PDF extraction
     text = re.sub(r"[‘’]", "'", text)
     text = re.sub(r"[“”]", '"', text)
     return re.sub(r"\s+", " ", text).strip().lower()
@@ -123,7 +132,7 @@ def main() -> int:
             if path not in text_cache:
                 text_cache[path] = extract_text(path)
             text = text_cache[path]
-            grounded = text is not None and normalize(quote) in normalize(text)
+            grounded = text is not None and bool(alnum(quote)) and alnum(quote) in alnum(text)
         rec["quote_grounded"] = grounded
         grounded_all &= grounded
         details["evidence"].append(rec)

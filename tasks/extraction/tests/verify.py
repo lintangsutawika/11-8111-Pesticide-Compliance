@@ -7,7 +7,8 @@ Checks
              (whitespace collapsed, case-insensitive)
   agreement  per-field agreement with the reference annotation (if /tests/reference.json exists)
                exact      case_id, date, verdict, application_violation, pesticide_type
-               set        epa_id, law  (Jaccard after normalisation)
+               set        epa_id, law, product_name  (Jaccard after normalisation)
+               (only fields present in the reference are scored)
                free text  application details (1 if both not_mentioned, 0 if only one is,
                           otherwise token F1)
 
@@ -25,12 +26,19 @@ import os
 import re
 import sys
 
+# Unicode hyphens/dashes (non-breaking hyphen, en dash, minus, ...) -> "-"
+HYPHENS = re.compile("[\u2010-\u2015\u2212\ufe63\uff0d]")
+
 FIELDS = [
     "case_id", "date", "verdict", "law", "pesticide_type", "epa_id",
     "application_violation", "application_date", "application_site", "location",
     "weather", "application_method", "application_rate", "equipment",
+    # added after the reference annotations were made; scored only when the
+    # reference has them
+    "product_name", "application_time", "applicator", "target", "nearby_sites",
+    "buffer", "findings", "label_text_cited",
 ]
-LIST_FIELDS = {"law", "epa_id"}
+LIST_FIELDS = {"law", "epa_id", "product_name", "label_text_cited"}
 ENUMS = {
     "verdict": {"cited", "warned", "no_violation", "documentary_only", "referred_to_epa",
                 "mixed", "unclear"},
@@ -39,14 +47,16 @@ ENUMS = {
                        "repellent", "other", "mix", "unclear", "not_mentioned"},
 }
 EXACT = ["case_id", "date", "verdict", "application_violation", "pesticide_type"]
-SETS = ["epa_id", "law"]
+SETS = ["epa_id", "law", "product_name"]
 FREE = ["application_date", "application_site", "location", "weather",
-        "application_method", "application_rate", "equipment"]
+        "application_method", "application_rate", "equipment",
+        "application_time", "applicator", "target", "nearby_sites", "buffer", "findings",
+        "label_text_cited"]
 NM = "not_mentioned"
 
 
 def norm_ws(s: str) -> str:
-    s = s.replace("­", "")
+    s = HYPHENS.sub("-", s.replace("­", ""))
     s = re.sub(r"[‘’]", "'", s)
     s = re.sub(r"[“”]", '"', s)
     return re.sub(r"\s+", " ", s).strip().lower()
@@ -117,17 +127,33 @@ def passage_report(out: dict, record_norm: str) -> list[dict]:
     return rows
 
 
+def norm_name(x: str) -> str:
+    return re.sub(r"[^a-z0-9]", "", re.sub(r"\(.*?\)", "", str(x).lower()))
+
+
+def as_text(v) -> str:
+    return " ".join(map(str, v)) if isinstance(v, list) else str(v)
+
+
 def agreement(out: dict, ref: dict) -> dict[str, float]:
+    """Per-field agreement, only for fields the reference annotates."""
     scores = {}
     for f in EXACT:
-        scores[f] = float(norm_ws(str(out.get(f, ""))) == norm_ws(str(ref.get(f, ""))))
+        if f in ref:
+            scores[f] = float(norm_ws(str(out.get(f, ""))) == norm_ws(str(ref.get(f, ""))))
     for f in SETS:
-        n = norm_epa if f == "epa_id" else norm_law
+        if f not in ref:
+            continue
+        n = {"epa_id": norm_epa, "law": norm_law, "product_name": norm_name}[f]
         a = {n(x) for x in as_list(out.get(f))}
         b = {n(x) for x in as_list(ref.get(f))}
         scores[f] = 1.0 if not a and not b else len(a & b) / len(a | b)
     for f in FREE:
-        a, b = str(out.get(f, NM)), str(ref.get(f, NM))
+        if f not in ref:
+            continue
+        a, b = as_text(out.get(f, NM)), as_text(ref.get(f, NM))
+        a = NM if a.strip() == "" else a
+        b = NM if b.strip() == "" else b
         a_nm, b_nm = norm_ws(a) == NM, norm_ws(b) == NM
         scores[f] = 1.0 if a_nm and b_nm else 0.0 if a_nm != b_nm else token_f1(a, b)
     return scores

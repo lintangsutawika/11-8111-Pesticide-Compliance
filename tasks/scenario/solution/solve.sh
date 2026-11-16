@@ -11,15 +11,17 @@ e = json.load(open(sys.argv[1]))
 def v(k):
     x = e.get(k, "not_mentioned")
     return None if x in ("not_mentioned", "unclear", "", None) else x
-parts = []
 prods = ", ".join(f"EPA Reg. No. {x}" for x in e.get("epa_id") or [])
-parts.append(f"A pesticide application was made{(' on ' + v('application_date')) if v('application_date') else ''}"
-             f"{(' to ' + v('application_site')) if v('application_site') else ''}"
-             f"{(' in ' + v('location')) if v('location') else ''} using {prods or 'a pesticide product'}.")
+parts = [f"I am planning a pesticide application"
+         f"{(' to ' + v('application_site')) if v('application_site') else ''}"
+         f" using {prods or 'a pesticide product'}."]
 for k, label in [("application_method", "Method"), ("application_rate", "Rate"),
                  ("equipment", "Equipment"), ("weather", "Weather")]:
     if v(k):
         parts.append(f"{label}: {v(k)}.")
-json.dump({"scenario": " ".join(parts), "verdict": "{{target_verdict}}", "evidence": []},
+parts.append("Can I go ahead with this?")
+item = {"variant": "case", "scenario": " ".join(parts), "verdict": "{{target_verdict}}",
+        "constructed": [], "evidence": []}
+json.dump({"items": [item, {"variant": "twin", "skip_reason": "oracle template"}]},
           open(sys.argv[2], "w"), indent=2)
 PY

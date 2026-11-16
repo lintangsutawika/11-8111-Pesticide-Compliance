@@ -54,12 +54,12 @@ def report_compliance(rows: list[dict]) -> list[dict]:
     print(f"evidence well-formed: {mean(float(x['evidence_well_formed']) for x in out):.3f}")
     print(f"quotes grounded:      {mean(float(x['quotes_grounded']) for x in out):.3f}")
     cm = Counter((x["expected"], x["predicted"]) for x in out)
-    labels = ["violation", "no_violation"]
+    labels = ["possible_violation", "proceed"]
     print("\nconfusion (rows=expected, cols=predicted):")
-    print(f"{'':>14}" + "".join(f"{c:>14}" for c in labels + ["other/none"]))
+    print(f"{'':>20}" + "".join(f"{c:>20}" for c in labels + ["other/none"]))
     for e in labels:
         other = sum(v for (ee, p), v in cm.items() if ee == e and p not in labels)
-        print(f"{e:>14}" + "".join(f"{cm[(e, p)]:>14}" for p in labels) + f"{other:>14}")
+        print(f"{e:>20}" + "".join(f"{cm[(e, p)]:>20}" for p in labels) + f"{other:>20}")
     return out
 
 
@@ -87,25 +87,46 @@ def report_extraction(rows: list[dict]) -> list[dict]:
 
 
 def report_scenario(rows: list[dict]) -> list[dict]:
+    """One table row per item (case / twin) per trial."""
     out = []
-    fails = Counter()
+    fails, rubric = Counter(), defaultdict(list)
+    skipped = Counter()
     for r in rows:
         d = r["details"]
-        checks = d.get("checks", {})
-        fails.update(k for k, v in checks.items() if not v)
-        out.append({"trial": r["trial"], "reward": r["reward"], "case_id": d.get("case_id"),
-                    "target_verdict": d.get("target_verdict"), "passed": d.get("passed", False),
-                    "failed_checks": ";".join(k for k, v in checks.items() if not v),
-                    "outcome_terms": ";".join(d.get("outcome_terms_found") or []),
-                    "names": ";".join(d.get("names_found") or []),
-                    "evidence_grounded_rate": d.get("evidence_grounded_rate", 0.0),
-                    "error": d.get("error", "")})
-    print(f"scenarios passing all checks: {mean(float(x['passed']) for x in out):.3f}")
-    print(f"evidence grounded (mean):     {mean(x['evidence_grounded_rate'] for x in out):.3f}")
+        if d.get("skip_reason") or d.get("error"):
+            skipped["whole case" if d.get("skip_reason") else "error"] += 1
+            out.append({"trial": r["trial"], "reward": r["reward"], "case_id": d.get("case_id"),
+                        "variant": "", "passed": False, "failed_checks": "", "rubric": "",
+                        "evidence_grounded_rate": 0.0,
+                        "error": d.get("skip_reason") or d.get("error", "")})
+            continue
+        for variant, it in (d.get("items") or {}).items():
+            if it.get("skip_reason"):
+                skipped[variant] += 1
+            checks = it.get("checks", {})
+            fails.update(f"{variant}.{k}" for k, v in checks.items() if not v)
+            for c, v in (it.get("rubric") or {}).items():
+                rubric[(variant, c)].append(v)
+            j = it.get("judge") or {}
+            out.append({"trial": r["trial"], "reward": r["reward"], "case_id": d.get("case_id"),
+                        "variant": variant, "passed": it.get("passed", False),
+                        "failed_checks": ";".join(k for k, v in checks.items() if not v),
+                        "rubric": ";".join(f"{c}={v}" for c, v in (it.get("rubric") or {}).items()),
+                        "evidence_grounded_rate": it.get("evidence_grounded_rate", 0.0),
+                        "error": it.get("skip_reason") or j.get("error", "")})
+    items = [x for x in out if x["variant"]]
+    print(f"items passing checks + rubric: {sum(x['passed'] for x in items)}/{len(items)}")
+    print(f"evidence grounded (mean):      {mean(x['evidence_grounded_rate'] for x in items):.3f}")
+    if skipped:
+        print("skipped: " + ", ".join(f"{k}={v}" for k, v in skipped.items()))
+    if rubric:
+        print("\nrubric means (0-2):")
+        for (variant, c), v in sorted(rubric.items()):
+            print(f"  {variant:<5} {c:<16} {mean(v):.2f}")
     if fails:
         print("\nfailed checks:")
         for k, v in fails.most_common():
-            print(f"  {k:<20} {v}")
+            print(f"  {k:<26} {v}")
     return out
 
 
@@ -138,7 +159,8 @@ def main() -> int:
     if failed:
         print(f"\ntrials with reward < 1 ({len(failed)}):")
         for r, t in failed[:30]:
-            why = t.get("error") or t.get("failed_checks") or t.get("disagreements") or ""
+            why = (t.get("error") or t.get("failed_checks") or t.get("disagreements")
+                   or t.get("rubric") or "")
             print(f"  {r['trial']}: reward={r['reward']:.2f} {why}"[:200])
 
     if args.csv:

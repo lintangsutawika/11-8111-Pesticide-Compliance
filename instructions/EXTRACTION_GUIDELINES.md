@@ -13,6 +13,10 @@ You are annotating OISC (Office of Indiana State Chemist) pesticide case records
 | **Investigation Summary** | `date`, facts of application, `pesticide_type`, `epa_id`, `application_violation` |
 | **Disposition Summary** | `verdict`, `law` |
 | Chronology of Events | Fallback for `epa_id` (PPLS label filenames like `001021-02597-…pdf` → `1021-2597`) and for application details missing from summaries |
+| Chronology: "Investigator Received … Investigation Inquiry" (PII), "Application Records", interview entries | `applicator`, `application_time`, `weather` as the applicator reported it, `buffer` as the applicator stated it, `product_name` corrections |
+| Chronology: "Wind Data Researched", weather entries | `weather` from another source (station, distance from site) — see "Facts reported by more than one source" |
+| Chronology: sample, lab report, PPDL entries; Investigation Summary | `findings`: what was found, where samples were taken, lab conclusions |
+| Chronology: "Investigator Reviewed Label" / "Label Use" entries | `label_text_cited`: the label sentences quoted in quotation marks |
 
 When a value appears in more than one section, take it from the **Investigation Summary or Disposition Summary** rather than the Chronology.
 
@@ -33,9 +37,17 @@ Files have a repeating structure. Find the dated blocks labeled `Investigation S
  "weather": "...", "weather-passage": "...",
  "application_method": "...", "application_method-passage": "...",
  "application_rate": "...", "application_rate-passage": "...",
- "equipment": "...", "equipment-passage": "..."}
+ "equipment": "...", "equipment-passage": "...",
+ "product_name": [...], "product_name-passage": [...],
+ "application_time": "...", "application_time-passage": "...",
+ "applicator": "...", "applicator-passage": "...",
+ "target": "...", "target-passage": "...",
+ "nearby_sites": "...", "nearby_sites-passage": "...",
+ "buffer": "...", "buffer-passage": "...",
+ "findings": "...", "findings-passage": "...",
+ "label_text_cited": [...], "label_text_cited-passage": [...]}
 ```
-Note: `law` and `epa_id` are JSON LISTS; `law-passage` and `epa_id-passage` are also lists, with passages in the same order as their values.
+Note: `law`, `epa_id`, `product_name` and `label_text_cited` are JSON LISTS; their passages are also lists, with passages in the same order as their values.
 
 ## Value conventions
 - **Not in the record:** `"not_mentioned"`. Use when the record has no such information.
@@ -93,6 +105,21 @@ Use `no` for:
 - `application_method` — broadcast, spot treatment, aerial, crack-and-crevice, fogging, right-of-way spraying, etc.
 - `application_rate` — e.g. "32 oz/acre" (or fl oz, etc.).
 - `equipment` — backpack sprayer, hand-held sprayer, ground rig, airplane, drone, etc.
+- `application_time` — time of day or time window of the application, as written ("2:02pm–2:52pm"). `not_mentioned` if only the date is given.
+- `applicator` — who applied, by ROLE and certification, never by name: "certified commercial applicator", "private applicator", "registered technician", "unlicensed applicator applying for hire", "homeowner", "farm cooperative employee". Combine what the record says ("certified commercial applicator (farm cooperative)").
+- `target` — the crop, plant or pest the application was meant for ("soybeans", "weeds along the right-of-way", "bed bugs", "mosquitoes"). `application_site` is WHERE; `target` is WHAT FOR.
+- `nearby_sites` — crops, homes, gardens, water, schools, beehives or other sensitive areas next to or downwind of the application, with how they relate to the treated area (adjacent, across the road, along the right-of-way) and their direction and distance as given ("adjoining non-GMO corn to the east, no barrier"; "bean field along the right-of-way"). Include the complainant's property described by what it is, never by name.
+- `buffer` — any buffer or setback distance the record gives: the distance the applicator kept or intended, a required buffer, or the distance to a sensitive site. ALWAYS say what the distance is measured between ("applicator stated spraying extends 25' from the field edge"), never a bare number. Several distances → join them with "; ".
+- `findings` — what was found AFTER the application, in this order when given: where each sample or observation was taken (with its distance and what that distance is measured from), what was observed (injury, symptoms), and lab or residue results including the lab's conclusion ("sample taken 40' from the field edge; leaf cupping; lab: injury consistent with the product applied; residue of X detected"). `not_mentioned` if none.
+
+### product_name
+The trade name of each product applied or at issue, as written ("Method 240SL", "Escort XP", "Enlist One"). Add the active ingredient in parentheses when the record gives it ("Enlist One (2,4-D choline)"). Use the corrected name when the record corrects one ("Escort VM" corrected to "Escort XP" → `"Escort XP"`). Order does not have to match `epa_id`. `[]` if no product is named.
+
+### label_text_cited
+Each label statement the record quotes as relevant to the case, usually in quotation marks in an "Investigator Reviewed Label" / "Label Use" entry of the Chronology. The value is the quoted label text only, without the quotation marks or the investigator's lead-in ("The Method X label states,"); the passage is the span containing it. Use a paraphrase from a summary ONLY if the record never quotes the label. `[]` if the record cites no label text (e.g. registration-only or no-violation cases).
+
+### Facts reported by more than one source
+When sources disagree (e.g. the applicator's records and the investigator's weather station data give different wind directions), do NOT pick one and do not use `unclear`. Record each, labeled by source, in the value: `"Applicator's records: wind W 5 mph, 72°F. Weather station data (12 mi away): wind SW 10-15 mph"`. In this case only, the passage may be a LIST of verbatim spans, one per source, in the same order as in the value.
 
 ## Worked calibrations
 
@@ -113,7 +140,7 @@ Use `no` for:
 - **When unsure:** use `"unclear"` and put the de-zeroing passage in the passage field.
 
 ## Critical rules
-1. EVERY `<label>` MUST have its `<label>-passage`. Passages are word-for-word copies, line breaks collapsed to single spaces. Do NOT paraphrase.
+1. EVERY `<label>` MUST have its `<label>-passage`. Passages are word-for-word copies of ONE continuous span, line breaks collapsed to single spaces. Do NOT paraphrase, do NOT use "..." to skip text, do NOT join separate spans, and do NOT add your own words (e.g. "EPA" before a number). If the support is in two places, use the single span that supports the value best (lists: one span per item).
 2. `verdict` ALWAYS comes from the Disposition Summary — never invent it from the Investigation Summary.
 3. `date` is the Investigation Summary line date, MM/DD/YYYY.
 4. When a case has NO pesticide application (registration/sale/distribution, documentary-only without application details), all application-detail fields = `not_mentioned` with `""` passages.

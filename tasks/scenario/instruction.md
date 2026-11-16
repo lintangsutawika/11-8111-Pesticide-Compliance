@@ -1,8 +1,8 @@
 # Scenario Generation
 
 You are turning an OISC (Office of Indiana State Chemist) pesticide enforcement case
-into one benchmark item. A model will later read only your scenario, look up the
-pesticide labels, and decide whether the scenario violates the label.
+into a pair of benchmark items. A model will later read only one item, look up the
+pesticide labels, and decide whether the person can go ahead.
 
 ## Inputs
 
@@ -11,23 +11,14 @@ pesticide labels, and decide whether the scenario violates the label.
 - `/app/pesticide-labels/` — the labels for the products in this case (may be empty).
   PDFs can be read with `pdftotext -layout <file.pdf> -`.
 
-## Target verdict: `{{target_verdict}}`
+## Target verdicts
 
-Write the scenario so that, judged against the labels, its correct verdict is
-`{{target_verdict}}`.
-
-## Baseline rules
-
-- Describe only the facts at the time of the application: what was applied
-  (product name and EPA Reg. No.), where, when, how, at what rate, with what
-  equipment, the weather, and what was nearby.
-- Leave out the outcome, the investigator's conclusions, any mention of a complaint,
-  investigation, citation, warning, penalty or violation, and the case number.
-- Leave out all names of people and businesses.
-- Do not state or hint at the verdict.
-- Do not invent facts that are not in the record.
+- case item: `{{target_verdict}}`
+- twin item: `{{twin_verdict}}`
 
 {{guidelines}}
+
+{{rubric}}
 
 ## Output
 
@@ -35,17 +26,35 @@ Write `/app/output/scenario.json` (create `/app/output/` if needed):
 
 ```json
 {
-  "scenario": "On May 21, 2024, a right-of-way herbicide application was made ...",
-  "verdict": "{{target_verdict}}",
-  "evidence": [
+  "items": [
     {
-      "label_file": "000432-01565-20221028.pdf",
-      "quote": "verbatim text from the label",
-      "explanation": "how this label text decides the verdict for the scenario"
+      "variant": "case",
+      "scenario": "I'm a registered technician with a roadside vegetation contractor. ...",
+      "verdict": "{{target_verdict}}",
+      "constructed": ["fact you added that the record does not settle, and why"],
+      "evidence": [
+        {
+          "label_file": "000432-01565-20221028.pdf",
+          "quote": "verbatim text from the label",
+          "explanation": "how this label text decides the verdict for this item"
+        }
+      ]
+    },
+    {
+      "variant": "twin",
+      "scenario": "... the same message with only the decisive fact(s) changed ...",
+      "verdict": "{{twin_verdict}}",
+      "change": "what was changed from the case item",
+      "constructed": [],
+      "evidence": [ ... ]
     }
   ]
 }
 ```
 
-`evidence` should cite the label text that decides the verdict, quoted verbatim
-from a file in `/app/pesticide-labels/`.
+If no clean twin exists, the twin may be `{"variant": "twin", "skip_reason": "..."}`.
+If the case cannot be used at all, write `{"skip_reason": "..."}` instead.
+
+After you finish, each item is checked automatically (verdict, outcome words, exact
+dates, names, case number, EPA numbers) and then graded against the rubric above by a
+separate model that sees the record, the extraction, the labels and your output.
