@@ -1,0 +1,72 @@
+{
+  "pair_id": "PS25-0083",
+  "source_case": "PS25-0083",
+  "job": "scenario-writer-gpt55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS25-0083",
+      "scenario": "I farm in a rural part of northern Indiana and hold a certified applicator license, and I do my own spraying. Early one morning in late April I'm going out to burndown the field before planting my Enlist soybeans. The tank is Roundup PowerMax (EPA Reg. No. 524-659), Valor XLT (EPA Reg. No. 59639-117) and Enlist One (EPA Reg. No. 62719-695), and I'm not putting any adjuvant in the mix. I plan to start around 8:30 and finish by about 9:30 in the morning; the forecast is a 4 to 5 mph wind out of the northwest. The field I'm treating lies south of a neighbor's place, with a road between the field and his yard. His front yard has crabapple, willow and evergreen trees along the side facing the field, and his house, barns and bins sit behind them. The fields to the east and west belong to another farmer. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "explanation": "The Valor XLT (EPA Reg. No. 59639-117, V-10089 WDG) label makes an agronomically approved adjuvant mandatory for burndown control of weeds. The item states this is a burndown application and that no adjuvant is being added to the tank mix, so the plan goes against the label's binding requirement.",
+          "label_file": "059639-00117-20190307.pdf",
+          "quote": "Burndown control of weeds from V-10089 WDG requires the addition of an agronomically\napproved adjuvant to the spray mixture."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "wind (4 to 5 mph out of the northwest) — the record gives conflicting reports (the applicator reported 4 to 5 mph from the northwest; a weather station reported about 7 mph from the west), so neither is presented as settled and the planning forecast is constructed",
+        "crop and timing (a preplant burndown ahead of Enlist soybeans, before the beans are planted) — the record does not name the crop or the crop stage; Enlist soybeans and a preplant burndown are constructed so the application is decidable"
+      ],
+      "change": "",
+      "rubric": {
+        "faithful": 1,
+        "complete": 1,
+        "neutral": 2,
+        "derivable": 2,
+        "evidence": 2,
+        "anonymous": 2
+      },
+      "checks_passed": true
+    },
+    {
+      "id": "PS25-0083-twin",
+      "scenario": "I farm in a rural part of northern Indiana and hold a certified applicator license, and I do my own spraying. Early one morning in late April I'm going out to burndown the field before planting my Enlist soybeans. The tank is Roundup PowerMax (EPA Reg. No. 524-659), Valor XLT (EPA Reg. No. 59639-117) and Enlist One (EPA Reg. No. 62719-695), and I'm adding a crop oil concentrate at 1 pt per acre as the adjuvant. I plan to start around 8:30 and finish by about 9:30 in the morning; the forecast is a 4 to 5 mph wind out of the northwest. The field I'm treating lies south of a neighbor's place, with a road between the field and his yard. His front yard has crabapple, willow and evergreen trees along the side facing the field, and his house, barns and bins sit behind them. The fields to the east and west belong to another farmer. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "explanation": "The Valor XLT (EPA Reg. No. 59639-117, V-10089 WDG) label requires an agronomically approved adjuvant for burndown and expressly allows a crop oil concentrate containing at least 15% emulsifiers and 80% oil for that use; the label's burndown rate is COC at 1 to 2 pt/A. Adding a crop oil concentrate at 1 pt/A satisfies the requirement that made the case item a violation, so the burndown application is now allowed.",
+          "label_file": "059639-00117-20190307.pdf",
+          "quote": "Burndown control of weeds from V-10089 WDG requires the addition of an agronomically\napproved adjuvant to the spray mixture. A crop oil concentrate (COC), which contains at least\n15% emulsifiers and 80% oil, may be used when applying V-10089 WDG as part of a burndown\nprogram."
+        },
+        {
+          "explanation": "The Enlist One (2,4-D) label allows preplant, preemergence and postemergence use on Enlist soybeans and sets a 15 mph maximum wind speed. The stated 4 to 5 mph northwest wind is within that limit, and the preplant burndown ahead of Enlist soybeans is an allowed use, so no other stated fact goes against a binding label requirement.",
+          "label_file": "062719-00695-20240125.pdf",
+          "quote": "For control of emerged annual and perennial broadleaf weeds, use as a preplant,\npreemergence and postemergence herbicide on Enlist® corn, soybeans and\ncotton."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "wind (4 to 5 mph out of the northwest) — the record gives conflicting reports (the applicator reported 4 to 5 mph from the northwest; a weather station reported about 7 mph from the west), so neither is presented as settled and the planning forecast is constructed",
+        "crop and timing (a preplant burndown ahead of Enlist soybeans, before the beans are planted) — the record does not name the crop or the crop stage; Enlist soybeans and a preplant burndown are constructed so the application is decidable"
+      ],
+      "change": "Changed the adjuvant fact: the case item put no adjuvant in the tank mix; the twin adds a crop oil concentrate at 1 pt per acre as an agronomically approved adjuvant. No other fact changed.",
+      "rubric": {
+        "faithful": 2,
+        "complete": 1,
+        "neutral": 2,
+        "derivable": 1,
+        "evidence": 1,
+        "anonymous": 2,
+        "minimal_change": 2
+      },
+      "checks_passed": true
+    }
+  ]
+}

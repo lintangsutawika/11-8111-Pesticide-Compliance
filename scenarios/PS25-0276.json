@@ -1,0 +1,70 @@
+{
+  "pair_id": "PS25-0276",
+  "source_case": "PS25-0276",
+  "job": "scenario-writer-gpt55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS25-0276",
+      "scenario": "I'm a certified applicator, and this morning I'm getting ready to spray weeds in a field of LibertyLink soybeans with Liberty 280 SL (EPA Reg. No. 7969-448) at 32 oz/ac. It's a soybean field in northern Indiana and I'll be applying it by air, running from about 7 in the morning until 11. A group of residential properties borders the field on the north side. Conditions are calm when I start, and by the end of the pass the wind is about 5 mph coming out of the south. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "007969-00448-20250603.pdf",
+          "quote": "DO NOT apply when winds are gusty or when conditions will favor movement of spray particles off the desired spray target.",
+          "explanation": "This binding restriction from the Application Restrictions section prohibits application when conditions favor spray moving off the target. The item plans an aerial application while the wind is from the south, blowing the spray off the soybean field toward the residential properties on the north side, so conditions favor off-target movement toward a sensitive area and the application would go against the label."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "The soybean field is LibertyLink / glufosinate-resistant — the record says only 'soybean field', and the label permits in-crop postemergence use only on soybeans designated LibertyLink or glufosinate-resistant."
+      ],
+      "change": "",
+      "rubric": {
+        "faithful": 1,
+        "complete": 1,
+        "neutral": 2,
+        "derivable": 2,
+        "evidence": 2,
+        "anonymous": 2
+      },
+      "checks_passed": true
+    },
+    {
+      "id": "PS25-0276-twin",
+      "scenario": "I'm a certified applicator, and this morning I'm getting ready to spray weeds in a field of LibertyLink soybeans with Liberty 280 SL (EPA Reg. No. 7969-448) at 32 oz/ac. It's a soybean field in northern Indiana and I'll be applying it by air, running from about 7 in the morning until 11. A group of residential properties borders the field on the north side. Conditions are calm when I start, and by the end of the pass the wind is about 5 mph coming out of the north. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "007969-00448-20250603.pdf",
+          "quote": "DO NOT apply when wind speeds exceed 10 miles per hour at the application site.",
+          "explanation": "This Mandatory Spray Drift Mitigation bullet caps the wind speed at the application site. The plan applies at about 5 mph, within the 10 mph maximum."
+        },
+        {
+          "label_file": "007969-00448-20250603.pdf",
+          "quote": "DO NOT apply when winds are gusty or when conditions will favor movement of spray particles off the desired spray target.",
+          "explanation": "This binding Application Restrictions bullet prohibits application when conditions favor spray moving off the target. With the wind from the north, the spray is carried away from the residential properties on the north side and off-target movement toward them is not favored, so the plan satisfies this restriction and can proceed."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "The soybean field is LibertyLink / glufosinate-resistant — the record says only 'soybean field', and the label permits in-crop postemergence use only on soybeans designated LibertyLink or glufosinate-resistant."
+      ],
+      "change": "Wind direction reversed: the end-of-pass wind is now from the north (blowing away from the residential properties on the north side) instead of from the south (blowing toward them). Everything else is unchanged.",
+      "rubric": {
+        "faithful": 2,
+        "complete": 1,
+        "neutral": 2,
+        "derivable": 2,
+        "evidence": 2,
+        "anonymous": 2,
+        "minimal_change": 2
+      },
+      "checks_passed": true
+    }
+  ]
+}

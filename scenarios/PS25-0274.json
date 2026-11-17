@@ -1,0 +1,71 @@
+{
+  "pair_id": "PS25-0274",
+  "source_case": "PS25-0274",
+  "job": "scenario-writer-gpt55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS25-0274",
+      "scenario": "I'm a certified applicator and I farm a soybean field here in northwest Indiana. Tomorrow morning, in early August, I plan to spray Liberty 280 SL (EPA Reg. No. 7969-448) at 32 oz/ac for weed control across the field. I'll start around 7 in the morning and finish by about 11. The forecast calls for calm conditions, near 0 mph, at the start, and a south wind around 5 mph by the end. Just north of the field are residential properties, with fruit trees and yard grass along their south edge. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "007969-00448-20250603.pdf",
+          "quote": "DO NOT apply when winds are gusty or when conditions will favor movement of spray particles off the desired spray target.",
+          "explanation": "This binding Application Restrictions bullet governs the planned application. The soybean field lies south of the residential properties and the forecast wind is from the south, so the spray particles would be carried off the desired spray target toward the neighboring homes and fruit trees. With the wind blowing toward that non-target area, the conditions favor movement of spray particles off the target, which the label prohibits."
+        }
+      ],
+      "variant": "case",
+      "constructed": [],
+      "change": "",
+      "rubric": {
+        "faithful": 0,
+        "complete": 2,
+        "neutral": 2,
+        "derivable": 2,
+        "evidence": 2,
+        "anonymous": 2
+      },
+      "checks_passed": true
+    },
+    {
+      "id": "PS25-0274-twin",
+      "scenario": "I'm a certified applicator and I farm a soybean field here in northwest Indiana. Tomorrow morning, in early August, I plan to spray Liberty 280 SL (EPA Reg. No. 7969-448) at 32 oz/ac for weed control across the field. I'll start around 7 in the morning and finish by about 11. The forecast calls for calm conditions, near 0 mph, at the start, and a north wind around 5 mph by the end. Just north of the field are residential properties, with fruit trees and yard grass along their south edge. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "007969-00448-20250603.pdf",
+          "quote": "DO NOT apply when winds are gusty or when conditions will favor movement of spray particles off the desired spray target.",
+          "explanation": "This Application Restrictions bullet is satisfied: with a north wind the spray moves away from the residential properties (which lie north of the field) and toward open ground, so conditions do not favor movement of spray particles off the desired spray target toward a sensitive area."
+        },
+        {
+          "label_file": "007969-00448-20250603.pdf",
+          "quote": "DO NOT apply when wind speeds exceed 10 miles per hour at the application site.",
+          "explanation": "The stated wind is calm at the start and about 5 mph at the end, both below the 10 mph maximum, so the planned application meets this Mandatory Spray Drift Mitigation restriction."
+        },
+        {
+          "label_file": "007969-00448-20250603.pdf",
+          "quote": "DO NOT apply more than 43 ﬂ ozs/A (0.79 lb ai/A) in a single application.",
+          "explanation": "The planned rate of 32 oz/ac on the soybean field is below the 43 ﬂ ozs/A single-application maximum for LibertyLink or glufosinate-resistant soybeans, so the rate is allowed."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [],
+      "change": "Changed the wind direction from south to north, so the wind now blows away from the residential properties north of the field toward the open south. Everything else is identical.",
+      "rubric": {
+        "faithful": 2,
+        "complete": 2,
+        "neutral": 2,
+        "derivable": 1,
+        "evidence": 1,
+        "anonymous": 2,
+        "minimal_change": 2
+      },
+      "checks_passed": true
+    }
+  ]
+}

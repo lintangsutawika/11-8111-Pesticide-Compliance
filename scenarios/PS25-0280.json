@@ -1,0 +1,76 @@
+{
+  "pair_id": "PS25-0280",
+  "source_case": "PS25-0280",
+  "job": "scenario-writer-gpt55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS25-0280",
+      "scenario": "I'm a certified commercial applicator and I do aerial work in northern Indiana. In late August, on a morning I'm flying Miravis Neo (EPA Reg. No. 100-1605) onto a corn field at 13.7 fluid ounces per acre to control fungal disease. I'll make the pass by airplane between about 9:10 and 9:20 in the morning. It's around 68 degrees, and the wind is steady out of the north at about 4 mph. A home with a truck parked in its yard sits directly south of the field. Can I go ahead with this? Is this OK under the labels?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "000100-01605-20230427.pdf",
+          "quote": "DO NOT apply this pesticide when the product may drift to non-target areas (i.e. residential areas, bodies of water, known habitat for threatened or endangered species, non-target crops).",
+          "explanation": "The application is an aerial spray of a corn field with a home directly south of the field, and the item states the wind is blowing out of the north at about 4 mph — that is, toward the residence. With a residential area lying downwind of the application, the product may drift to that non-target area, which this binding prohibition forbids."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "wind direction (out of the north) — the record's two wind reports conflict (applicator logged E to NE; the airport station reported N/NNW), and the record does not settle a single direction, so a steady north wind toward the residence to the south is constructed",
+        "wind speed (about 4 mph) — the record's reports conflict (0.00–7 mph), so a steady 4 mph is constructed; keeps within the label's 3–10 mph window",
+        "temperature (about 68 degrees) — consistent with the record's 67.5–67.6 degrees, given as a single figure",
+        "the residence is directly south of the field — the record places the corn field north of/behind the complainant's residence, so the residence lies south of the field; the exact side and distance are not otherwise stated"
+      ],
+      "change": "",
+      "rubric": {
+        "faithful": 0,
+        "complete": 2,
+        "neutral": 2,
+        "derivable": 1,
+        "evidence": 2,
+        "anonymous": 2
+      },
+      "checks_passed": true
+    },
+    {
+      "id": "PS25-0280-twin",
+      "scenario": "I'm a certified commercial applicator and I do aerial work in northern Indiana. In late August, on a morning I'm flying Miravis Neo (EPA Reg. No. 100-1605) onto a corn field at 13.7 fluid ounces per acre to control fungal disease. I'll make the pass by airplane between about 9:10 and 9:20 in the morning. It's around 68 degrees, and the wind is steady out of the south at about 4 mph. A home with a truck parked in its yard sits directly south of the field. Can I go ahead with this? Is this OK under the labels?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "000100-01605-20230427.pdf",
+          "quote": "DO NOT apply this pesticide when the product may drift to non-target areas (i.e. residential areas, bodies of water, known habitat for threatened or endangered species, non-target crops).",
+          "explanation": "The only non-target area stated is the home south of the field. With the wind now out of the south at about 4 mph, the spray moves away from the residence rather than toward it, so the product is not expected to drift to a non-target area and this prohibition is satisfied."
+        },
+        {
+          "label_file": "000100-01605-20230427.pdf",
+          "quote": "DO NOT apply when the wind speed is greater than 10 mph or during periods of temperature inversions. DO NOT apply at wind speeds below 3 mph.",
+          "explanation": "The stated wind speed of about 4 mph is above the 3 mph lower limit and well under the 10 mph ceiling in the Spray Drift Management section, and no temperature inversion is stated, so the wind conditions described satisfy the label's wind-speed restrictions."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "wind direction (out of the south) — the record's two wind reports conflict (applicator logged E to NE; the airport station reported N/NNW), and the record does not settle a single direction, so a steady south wind blowing away from the residence is constructed",
+        "wind speed (about 4 mph) — the record's reports conflict (0.00–7 mph), so a steady 4 mph is constructed; keeps within the label's 3–10 mph window",
+        "temperature (about 68 degrees) — consistent with the record's 67.5–67.6 degrees, given as a single figure",
+        "the residence is directly south of the field — the record places the corn field north of/behind the complainant's residence, so the residence lies south of the field; the exact side and distance are not otherwise stated"
+      ],
+      "change": "Wind direction flipped from out of the north to out of the south, so the wind now blows away from the residence south of the field rather than toward it; everything else, including the wind speed and all other facts, is unchanged.",
+      "rubric": {
+        "faithful": 2,
+        "complete": 2,
+        "neutral": 2,
+        "derivable": 2,
+        "evidence": 2,
+        "anonymous": 2,
+        "minimal_change": 2
+      },
+      "checks_passed": true
+    }
+  ]
+}

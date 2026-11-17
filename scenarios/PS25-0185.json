@@ -1,0 +1,71 @@
+{
+  "pair_id": "PS25-0185",
+  "source_case": "PS25-0185",
+  "job": "scenario-writer-gpt55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS25-0185",
+      "scenario": "I'm a farmer working ground in a rural area of southeastern Indiana and I'm not a certified applicator. This afternoon I'm going to spray my soybean field with a tank mix of Interline (EPA Reg. No. 70506-310) at 32 oz per acre, Brawl (EPA Reg. No. 100-816-55467) at 16 oz per acre, and Aquesta FR (EPA Reg. No. 91234-41) at 3 oz per acre, for weed control. I'll be running from about 3:20 until 4:10 in the afternoon in mid-April. The wind is from the southeast at about 9 mph and should hold steady through the job. Just west of the field, past a tree line, sits a vineyard. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "091234-00041-20240930.pdf",
+          "quote": "For Use Only by Individuals/Firms Certified as Licensed Pesticide Applicators",
+          "explanation": "This heading on the Aquesta FR label (A308.05) restricts the product to certified licensed pesticide applicators. The item says the speaker is not a certified applicator, so applying Aquesta FR as planned goes against a binding label restriction."
+        },
+        {
+          "label_file": "000100-00816-20240522.pdf",
+          "quote": "This pesticide may only be applied when the potential for drift to adjacent sensitive areas (e.g., residential areas, bodies of water, non-target plants) is minimal (i.e., when the wind is blowing away from the sensitive area).",
+          "explanation": "The Brawl label's Sensitive Areas requirement is binding (\"may only be applied\") and treats non-target plants as a sensitive area. The item states the vineyard is just west of the soybean field past a tree line, and that the wind is from the southeast at 9 mph, so the wind blows toward the vineyard. With the wind carrying toward a sensitive non-target crop, the wind is not blowing away from the sensitive area, so the application as planned goes against this requirement."
+        }
+      ],
+      "variant": "case",
+      "constructed": [],
+      "change": "",
+      "rubric": {
+        "faithful": 2,
+        "complete": 2,
+        "neutral": 2,
+        "derivable": 2,
+        "evidence": 2,
+        "anonymous": 2
+      },
+      "checks_passed": true
+    },
+    {
+      "id": "PS25-0185-twin",
+      "scenario": "I'm a farmer working ground in a rural area of southeastern Indiana and I'm a certified, licensed applicator. This afternoon I'm going to spray my soybean field with a tank mix of Interline (EPA Reg. No. 70506-310) at 32 oz per acre, Brawl (EPA Reg. No. 100-816-55467) at 16 oz per acre, and Aquesta FR (EPA Reg. No. 91234-41) at 3 oz per acre, for weed control. I'll be running from about 3:20 until 4:10 in the afternoon in mid-April. The wind is from the west at about 9 mph and should hold steady through the job. Just west of the field, past a tree line, sits a vineyard. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "091234-00041-20240930.pdf",
+          "quote": "For Use Only by Individuals/Firms Certified as Licensed Pesticide Applicators",
+          "explanation": "The Aquesta FR label restricts the product to certified licensed applicators. The item now states the speaker is a certified, licensed applicator, so this requirement is satisfied."
+        },
+        {
+          "label_file": "000100-00816-20240522.pdf",
+          "quote": "This pesticide may only be applied when the potential for drift to adjacent sensitive areas (e.g., residential areas, bodies of water, non-target plants) is minimal (i.e., when the wind is blowing away from the sensitive area).",
+          "explanation": "The vineyard west of the field is a sensitive non-target plant area. With the wind now from the west, the wind blows away from the vineyard, so the potential for drift to that sensitive area is minimal and the label's only-when condition is satisfied. The 16 oz/ac Brawl rate is within the labeled soybean rate, so no stated fact in the plan breaks a binding requirement."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [],
+      "change": "Two facts changed: certification (from \"not a certified applicator\" to \"a certified, licensed applicator\", which the Aquesta FR label requires) and wind direction (from southeast to west, so the wind blows away from the vineyard west of the field instead of toward it). Every other sentence is unchanged.",
+      "rubric": {
+        "faithful": 2,
+        "complete": 2,
+        "neutral": 2,
+        "derivable": 2,
+        "evidence": 1,
+        "anonymous": 2,
+        "minimal_change": 2
+      },
+      "checks_passed": true
+    }
+  ]
+}

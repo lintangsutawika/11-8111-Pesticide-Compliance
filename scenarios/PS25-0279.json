@@ -1,0 +1,85 @@
+{
+  "pair_id": "PS25-0279",
+  "source_case": "PS25-0279",
+  "job": "scenario-writer-gpt55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS25-0279",
+      "scenario": "I'm a certified applicator and I farm here in Indiana. I'm about to spray my soybean field with Liberty 280 SL (EPA Reg. No. 7969-448, glufosinate) at 32 oz/ac to control weeds. The field is planted with LibertyLink soybean. I plan to be in the field from about 7 in the morning until 11 in the morning in early August. Conditions are calm at the start, and by the end the wind is expected to be about 5 mph out of the south. Just north of the soybean field are some residential properties with a yard that has red plum and sycamore trees and a yew hedge. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "007969-00448-20250603.pdf",
+          "quote": "DO NOT apply when winds are gusty or when condi-\n tions will favor movement of spray particles off the\n desired spray target.",
+          "explanation": "The item states the wind is out of the south and the residential properties lie just north of the soybean field, so the wind is blowing from the target toward the neighboring homes and yard. Conditions favor movement of spray particles off the desired spray target toward that sensitive area, which this binding restriction prohibits."
+        },
+        {
+          "label_file": "007969-00448-20250603.pdf",
+          "quote": "Wind. Drift potential increases at wind speeds of less than\n 3 mph (due to inversion potential) or more than 10 mph.\n However, many factors, including droplet size and equip-\n ment type determine drift potential at any given wind\n speed. AVOID APPLICATIONS DURING GUSTY OR\n WINDLESS CONDITIONS.",
+          "explanation": "The application begins with calm (0 mph) conditions and ends at 5 mph blowing from the south toward the residences; combined with the downwind sensitive area this shows conditions favoring off-target movement."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "The soybean field is LibertyLink (glufosinate-resistant) — the record does not state the soybean trait, only that Liberty 280 SL was applied to the soybean field."
+      ],
+      "change": "",
+      "rubric": {
+        "faithful": 1,
+        "complete": 2,
+        "neutral": 2,
+        "derivable": 2,
+        "evidence": 1,
+        "anonymous": 2
+      },
+      "checks_passed": true
+    },
+    {
+      "id": "PS25-0279-twin",
+      "scenario": "I'm a certified applicator and I farm here in Indiana. I'm about to spray my soybean field with Liberty 280 SL (EPA Reg. No. 7969-448, glufosinate) at 32 oz/ac to control weeds. The field is planted with LibertyLink soybean. I plan to be in the field from about 7 in the morning until 11 in the morning in early August. Conditions are calm at the start, and by the end the wind is expected to be about 5 mph out of the north. Just north of the soybean field are some residential properties with a yard that has red plum and sycamore trees and a yew hedge. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "007969-00448-20250603.pdf",
+          "quote": "DO NOT apply when winds are gusty or when condi-\n tions will favor movement of spray particles off the\n desired spray target.",
+          "explanation": "The residential properties sit north of the soybean field and the wind now blows out of the north, away from them, so conditions do not favor movement of spray particles off the desired spray target toward that area. The application therefore satisfies this binding drift restriction."
+        },
+        {
+          "label_file": "007969-00448-20250603.pdf",
+          "quote": "Apply Liberty 280 SL only to soybean designated as\n LibertyLink or glufosinate-resistant.",
+          "explanation": "The item states the soybean field is planted with LibertyLink soybean, so this postemergence in-crop use is permitted for the stated site."
+        },
+        {
+          "label_file": "007969-00448-20250603.pdf",
+          "quote": "DO NOT apply when wind speeds exceed 10 miles\n per hour at the application site.",
+          "explanation": "The stated wind is calm at the start and about 5 mph by the end, well under this 10 mph maximum, so the stated wind speed does not breach this restriction."
+        },
+        {
+          "label_file": "007969-00448-20250603.pdf",
+          "quote": "• DO NOT apply more than 43 ﬂ ozs/A (0.79 lb ai/A) in a\n single application.",
+          "explanation": "The stated rate of 32 oz/ac is below the 43 fl ozs/A single-application maximum for LibertyLink or glufosinate-resistant soybean, so the rate is allowed."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "The soybean field is LibertyLink (glufosinate-resistant) — the record does not state the soybean trait, only that Liberty 280 SL was applied to the soybean field."
+      ],
+      "change": "The wind direction was changed from 'out of the south' (blowing toward the residential properties to the north) to 'out of the north' (blowing away from those properties). All other facts are unchanged.",
+      "rubric": {
+        "faithful": 2,
+        "complete": 2,
+        "neutral": 2,
+        "derivable": 2,
+        "evidence": 1,
+        "anonymous": 2,
+        "minimal_change": 2
+      },
+      "checks_passed": true
+    }
+  ]
+}

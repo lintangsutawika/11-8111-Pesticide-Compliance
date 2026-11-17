@@ -1,0 +1,85 @@
+{
+  "pair_id": "PS25-0268",
+  "source_case": "PS25-0268",
+  "job": "scenario-writer-gpt55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS25-0268",
+      "scenario": "I'm a certified applicator and I farm ground here in a rural county in southern Indiana. In late June I plan to spray a field of soybeans, from about 4:30 to 5 in the afternoon, with a tank mix of Ceridian 2 EC (EPA Reg. No. 91234-154) at 8 fl oz per acre and Forsyte (EPA Reg. No. 91234-165) at 18 fl oz per acre. The forecast calls for a steady 5.8 mph wind from the south-southwest during that window, and a watermelon field lies just south of the field I'll be spraying. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "091234-00165-20240429.pdf",
+          "quote": "This product is a selective herbicide which may be applied pre-plant surface, pre-emergence and/or post-emergence for control or partial control of broadleaf weeds, grasses and sedges in cotton, dry beans, potatoes, snap beans and soybeans.",
+          "explanation": "Forsyte (fomesafen) is labeled for use on soybeans, the constructed crop in the item, so spraying a soybean field is an allowed use site for this product."
+        },
+        {
+          "label_file": "091234-00165-20240429.pdf",
+          "quote": "Do not apply more than 1.6 pints (0.376 lbs. a.i.) per acre per application in Region 1 and Region 2.",
+          "explanation": "Southern Indiana is south of Interstate 70, which places the field in Region 2 for Forsyte. The item's rate of 18 fl oz per acre equals 1.125 pints per acre, below the 1.6 pint per acre per application maximum, so the rate is allowed."
+        },
+        {
+          "label_file": "091234-00154-20210714.pdf",
+          "quote": "DO NOT apply more than 16 fl. oz./A (0.25 lb a.i./A) in a single application.",
+          "explanation": "Ceridian 2 EC (clethodim) is labeled on soybeans, and the item's rate of 8 fl oz per acre is below this 16 fl oz per acre single-application maximum, so the Ceridian rate is allowed."
+        },
+        {
+          "label_file": "091234-00154-20210714.pdf",
+          "quote": "DO NOT apply when wind speeds exceed 10 miles per hour at the application site.",
+          "explanation": "Ceridian 2 EC is the more restrictive of the two tank-mix products on wind speed. The item states a steady 5.8 mph wind at the application site, which is below this 10 mile-per-hour maximum, so the mandatory wind limit is met; because the wind is from the south-southwest and the watermelon field lies south of the treated soybean field, the wind also carries spray away from that neighbour."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "Crop/use site: the treated field is planted to soybeans. The record says only that it is the field north of the complainant's property and does not name the crop grown there; soybeans is a plausible labelled crop for both tank-mix products and contradicts nothing in the record."
+      ],
+      "change": "",
+      "rubric": {
+        "faithful": 2,
+        "complete": 2,
+        "neutral": 2,
+        "derivable": 2,
+        "evidence": 1,
+        "anonymous": 2
+      },
+      "checks_passed": true
+    },
+    {
+      "id": "PS25-0268-twin",
+      "scenario": "I'm a certified applicator and I farm ground here in a rural county in southern Indiana. In late June I plan to spray a field of soybeans, from about 4:30 to 5 in the afternoon, with a tank mix of Ceridian 2 EC (EPA Reg. No. 91234-154) at 8 fl oz per acre and Forsyte (EPA Reg. No. 91234-165) at 18 fl oz per acre. The forecast calls for a steady 12 mph wind from the south-southwest during that window, and a watermelon field lies just south of the field I'll be spraying. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "091234-00165-20240429.pdf",
+          "quote": "This product is a selective herbicide which may be applied pre-plant surface, pre-emergence and/or post-emergence for control or partial control of broadleaf weeds, grasses and sedges in cotton, dry beans, potatoes, snap beans and soybeans.",
+          "explanation": "Forsyte (fomesafen) is labeled for use on soybeans, the constructed crop in the item, so the use site itself is allowed for this product."
+        },
+        {
+          "label_file": "091234-00154-20210714.pdf",
+          "quote": "DO NOT apply when wind speeds exceed 10 miles per hour at the application site.",
+          "explanation": "Ceridian 2 EC (clethodim) is one of the two tank-mix products. The item states a steady 12 mph wind at the application site, which is above this 10 mile-per-hour maximum, so the planned application breaks this binding 'DO NOT'; the tank mix must follow the most restrictive of the two product labels."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "Crop/use site: the treated field is planted to soybeans. The record says only that it is the field north of the complainant's property and does not name the crop grown there; soybeans is a plausible labelled crop for both tank-mix products and contradicts nothing in the record."
+      ],
+      "change": "Changed only the wind speed from 5.8 mph to 12 mph, so the wind at the application site now exceeds the Ceridian 2 EC maximum. The crop (soybeans), products, rates, timing, wind direction and the neighbouring watermelon field to the south are unchanged.",
+      "rubric": {
+        "faithful": 2,
+        "complete": 2,
+        "neutral": 2,
+        "derivable": 2,
+        "evidence": 1,
+        "anonymous": 2,
+        "minimal_change": 2
+      },
+      "checks_passed": true
+    }
+  ]
+}

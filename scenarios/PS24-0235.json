@@ -1,0 +1,67 @@
+{
+  "pair_id": "PS24-0235",
+  "source_case": "PS24-0235",
+  "job": "scenario-writer-gpt55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS24-0235",
+      "scenario": "I'm a certified applicator and I farm corn in central Indiana. In late May I plan to spray a tank mix of Resicore (EPA Reg. No. 62719-693) at 2.5 quarts per acre and Atrazine 4L (EPA Reg. No. 34704-69) at 1 quart per acre to control weeds in one of my corn fields. I'll start around 9 and finish by about 9:30 at night. The forecast is about 80°F with a 9 mph wind out of the southeast at the start, staying the same by the end. Just north of this field, a neighbor grows flowers as a crop. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "062719-00693-20170524.pdf",
+          "quote": "Do not apply when wind conditions favor drift to non-target sites.",
+          "explanation": "The planned application is a Resicore + Atrazine 4L tank mix on a corn field whose only named neighbor is a property where flowers are grown as a crop, sitting just north of the field. With the wind out of the southeast at 9 mph, the wind blows toward that flowering property, so wind conditions favor drift to a non-target site, which the Resicore label prohibits."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "wind direction (southeast) — the record's PII reports a southeast wind while the weather-station reports show west, south-southwest and southwest, so the record does not settle it",
+        "compass direction of the flower property (north) — the record says the treated field lies south of the complainant's property and only names that one neighbor"
+      ],
+      "change": "",
+      "rubric": {
+        "faithful": 2,
+        "complete": 2,
+        "neutral": 2,
+        "derivable": 2,
+        "evidence": 1,
+        "anonymous": 2
+      },
+      "checks_passed": true
+    },
+    {
+      "id": "PS24-0235-twin",
+      "scenario": "I'm a certified applicator and I farm corn in central Indiana. In late May I plan to spray a tank mix of Resicore (EPA Reg. No. 62719-693) at 2.5 quarts per acre and Atrazine 4L (EPA Reg. No. 34704-69) at 1 quart per acre to control weeds in one of my corn fields. I'll start around 9 and finish by about 9:30 at night. The forecast is about 80°F with a 9 mph wind out of the north at the start, staying the same by the end. Just north of this field, a neighbor grows flowers as a crop. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "062719-00693-20170524.pdf",
+          "quote": "Do not apply when wind conditions favor drift to non-target sites.",
+          "explanation": "The planned corn-field application uses Resicore at 2.5 quarts per acre and Atrazine 4L at 1 quart per acre, and the only named neighbour is the flowering property just north of the field. With a 9 mph wind out of the north, the wind blows away from that property to the south, so wind conditions do not favor drift to a non-target site as the Resicore label requires; the 9 mph wind is also below the label's drift limits."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "wind direction (north) — the record's PII reports a southeast wind while the weather-station reports show west, south-southwest and southwest, so the record does not settle it",
+        "compass direction of the flower property (north) — the record says the treated field lies south of the complainant's property and only names that one neighbor"
+      ],
+      "change": "Wind direction changed from southeast (blowing toward the flower property just north of the field) to north (blowing away from it, toward the south); every other fact is unchanged.",
+      "rubric": {
+        "faithful": 2,
+        "complete": 2,
+        "neutral": 2,
+        "derivable": 2,
+        "evidence": 1,
+        "anonymous": 2,
+        "minimal_change": 2
+      },
+      "checks_passed": true
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "pair_id": "PS26-0291",
+  "source_case": "PS26-0291",
+  "job": "scenario-writer-gpt55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS26-0291",
+      "scenario": "I work for a small city water department, and one of my jobs is keeping the weeds down around the fire hydrants on our routes. In mid-summer I plan to spot-treat the weeds and sunflowers growing around a fire hydrant in the southeast corner of a homeowner's front yard, using a two-gallon hand sprayer. I'll mix Farmworks 41% Glyphosate Grass and Weed Killer (EPA Reg. No. 84009-12) at 4 ounces per gallon and spray the vegetation around the base of the hydrant. While I spray, nobody else is out in the yard; the homeowner stays inside, so no one else is in or near the area I'm treating. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "084009-00012-20240801.pdf",
+          "quote": "Do not apply this product in a way that will contact workers or other persons, either directly or through drift. Only protected handlers may be in the area during application.",
+          "explanation": "This binding Directions for Use statement governs who may be in the area during application. The item states that nobody else is out in the yard and no one else is in or near the treated area, so only the protected handler (me) is present and the application will not contact other persons directly or through drift. This is the decisive requirement and the plan satisfies it."
+        },
+        {
+          "label_file": "084009-00012-20240801.pdf",
+          "quote": "Apply to foliage of vegetation to be controlled. For applications made on a spray-to-wet basis, spray coverage should be uniform and complete. Do not spray to the point of runoff. Use coarse sprays only.",
+          "explanation": "This is the Hand-Held and High-Volume Equipment direction. It confirms that hand sprayers such as the two-gallon sprayer in the item may be used to treat weed foliage, and the item sprays the weeds around the hydrant. The label states no binding maximum concentration per gallon of spray solution for such hand-held use, so the recorded 4 ounces per gallon mix does not break a binding requirement."
+        },
+        {
+          "label_file": "084009-00012-20240801.pdf",
+          "quote": "LABELED USES: Non-crop areas including airports, apartment complexes, Christmas tree farms, commercial sites, Conservation Reserve Program (CRP) areas, ditch banks, dry ditches, dry canals, fencerows, golf courses, greenhouses, industrial sites, landscape areas, lumber yards, manufacturing sites, municipal sites, natural areas, office complexes, ornamentals, parks, parking areas, pastures, petroleum tank farms and pumping installations, plant nurseries, public areas, railroads, rangeland, recreational areas, residential areas, rights-of-way, roadsides, schools, sod or turf seed farms, sports complexes, storage areas, substations, turfgrass areas, utility sites, warehouse areas, and wildlife management areas.",
+          "explanation": "The site in the item - weeds around a fire hydrant in a residential front yard, maintained by a city water department - is a listed non-crop use area (municipal sites, residential areas, utility sites), so the product is labeled for the stated site."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "No one else is present in or near the treated area during the application — the record does not say who, if anyone, was in the yard when the hydrant was sprayed, and this detail is needed for the item to be decidable."
+      ],
+      "change": "",
+      "rubric": {
+        "faithful": 2,
+        "complete": 2,
+        "neutral": 1,
+        "derivable": 2,
+        "evidence": 1,
+        "anonymous": 2
+      },
+      "checks_passed": true
+    },
+    {
+      "id": "PS26-0291-twin",
+      "scenario": "I work for a small city water department, and one of my jobs is keeping the weeds down around the fire hydrants on our routes. In mid-summer I plan to spot-treat the weeds and sunflowers growing around a fire hydrant in the southeast corner of a homeowner's front yard, using a two-gallon hand sprayer. I'll mix Farmworks 41% Glyphosate Grass and Weed Killer (EPA Reg. No. 84009-12) at 4 ounces per gallon and spray the vegetation around the base of the hydrant. The homeowner is standing right beside the hydrant, a couple of feet from the weeds I'm about to spray, watching me work. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "084009-00012-20240801.pdf",
+          "quote": "Do not apply this product in a way that will contact workers or other persons, either directly or through drift. Only protected handlers may be in the area during application.",
+          "explanation": "The twin states that the homeowner is standing right beside the hydrant, a couple of feet from the vegetation being sprayed. Applying the product then would be expected to contact another person directly or through drift while someone other than a protected handler is in the area, which this binding Directions for Use statement prohibits."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [],
+      "change": "Changed only the decisive fact about who is present: in the case item nobody else is in the yard, while in the twin the homeowner is standing a couple of feet from the weeds being sprayed, so spraying would contact another person. Every other sentence is unchanged.",
+      "rubric": {
+        "faithful": 2,
+        "complete": 2,
+        "neutral": 2,
+        "derivable": 2,
+        "evidence": 2,
+        "anonymous": 2,
+        "minimal_change": 2
+      },
+      "checks_passed": true
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "pair_id": "PS25-0223",
+  "source_case": "PS25-0223",
+  "job": "scenario-writer-gpt55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS25-0223",
+      "scenario": "I'm a certified commercial applicator and this week I'll be flying a corn field in northern Indiana. I'm planning a tank mix of Province 2 (EPA Reg. No. 100-1295-55467) at 1.92 fl oz per acre and Veltyma (EPA Reg. No. 7969-409) at 7 fl oz per acre on the corn, spraying from the airplane from about 12:45 in the afternoon until just after 2 in mid-July. It should be around 73°F with the wind coming out of the northeast at about 3 to 4 mph. An organic hay field runs directly along the south edge of the corn field. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "007969-00409-20201112.pdf",
+          "quote": "Apply only when the potential for drift to adjacent sensitive areas (e.g. bodies of water or nontarget crops) is minimal and when wind is blowing away from sensitive areas.",
+          "explanation": "This binding requirement in the Veltyma Spray Drift Management section governs the planned tank mix on the corn. The organic hay field directly along the south edge is a nontarget crop (a sensitive area), and a northeast wind carries spray toward it, so drift is not minimal and the wind is not blowing away from the sensitive area."
+        },
+        {
+          "label_file": "007969-00409-20201112.pdf",
+          "quote": "DO NOT apply when conditions favor drift beyond the intended (target) application area.",
+          "explanation": "The Veltyma label prohibits application when conditions favor drift past the target. With a northeast wind blowing toward the organic hay field south of the corn, conditions favor drift onto that off-target sensitive area."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "wind direction (northeast) — the record's reports conflict: the applicator's own records give north at start and end, while the nearest weather station gives northeast; the direction is needed to decide whether wind blows toward the sensitive hay field"
+      ],
+      "change": "",
+      "rubric": {
+        "faithful": 2,
+        "complete": 2,
+        "neutral": 2,
+        "derivable": 2,
+        "evidence": 2,
+        "anonymous": 2
+      },
+      "checks_passed": true
+    },
+    {
+      "id": "PS25-0223-twin",
+      "scenario": "I'm a certified commercial applicator and this week I'll be flying a corn field in northern Indiana. I'm planning a tank mix of Province 2 (EPA Reg. No. 100-1295-55467) at 1.92 fl oz per acre and Veltyma (EPA Reg. No. 7969-409) at 7 fl oz per acre on the corn, spraying from the airplane from about 12:45 in the afternoon until just after 2 in mid-July. It should be around 73°F with the wind coming out of the south at about 3 to 4 mph. An organic hay field runs directly along the south edge of the corn field. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "007969-00409-20201112.pdf",
+          "quote": "Apply only when the potential for drift to adjacent sensitive areas (e.g. bodies of water or nontarget crops) is minimal and when wind is blowing away from sensitive areas.",
+          "explanation": "This binding requirement is satisfied: the only nearby sensitive area is the organic hay field along the south edge of the corn, and a south wind blows away from it, so drift toward that nontarget crop is minimal."
+        },
+        {
+          "label_file": "007969-00409-20201112.pdf",
+          "quote": "DO NOT apply more than 10 ﬂ ozs (0.13 lb mefentriﬂuconazole, 0.13 lb pyraclostrobin) per acre per application.",
+          "explanation": "The Veltyma corn use restriction caps a single application at 10 fl oz per acre, and the stated 7 fl oz per acre is under that maximum, so the rate is allowed."
+        },
+        {
+          "label_file": "000100-01295-20250703.pdf",
+          "quote": "Do not apply when wind speeds exceed 15 mph at the application site.",
+          "explanation": "This mandatory aerial-application drift requirement for the Province 2 (EPA Reg. No. 100-1295-55467) product is met: the stated wind of about 3 to 4 mph is well under the 15 mph limit, so the speed condition is satisfied."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "wind direction (south) — the record's reports conflict: the applicator's own records give north at start and end, while the nearest weather station gives northeast; the direction is needed to decide whether wind blows toward the sensitive hay field"
+      ],
+      "change": "Wind direction changed from northeast (blowing toward the sensitive organic hay field directly along the south edge) to south (blowing away from that hay field). Every other fact is unchanged.",
+      "rubric": {
+        "faithful": 2,
+        "complete": 1,
+        "neutral": 2,
+        "derivable": 2,
+        "evidence": 2,
+        "anonymous": 2,
+        "minimal_change": 2
+      },
+      "checks_passed": true
+    }
+  ]
+}

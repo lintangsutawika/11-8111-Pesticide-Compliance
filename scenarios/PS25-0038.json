@@ -1,0 +1,61 @@
+{
+  "pair_id": "PS25-0038",
+  "source_case": "PS25-0038",
+  "job": "scenario-writer-gpt55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS25-0038",
+      "scenario": "I'm a certified pest control technician. I'm planning an interior crack and crevice application at a physical therapy clinic in central Indiana, using Phantom termiticide-insecticide, EPA Reg. No. 241-392. I'd treat the main, common and perimeter areas inside the building, including the patient treatment room and the open common area. I'd make the application in late February during clinic hours, while a patient is in the patient treatment room receiving therapy and other clients are in the open common area near where I'd be working. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "explanation": "This is from the Use Restrictions for General Pest Control, so it governs the crack and crevice application described. The item states that the technician plans to treat the clinic's patient treatment room in late February during clinic hours while a patient is in that room receiving therapy, with other clients in the open common area. A patient treatment room occupied by a patient is a patient room that is occupied, so the plan goes against this binding 'DO NOT' restriction; the label requires patients to be removed (or treatment deferred) before applying, which the item does not provide for.",
+          "label_file": "000241-00392-20240823.pdf",
+          "quote": "DO NOT apply in patient rooms while occupied. Remove patients before treating rooms in hospitals and nursing homes. Allow treated areas to dry before returning patients to treated rooms."
+        }
+      ],
+      "variant": "case",
+      "constructed": [],
+      "change": "",
+      "rubric": {
+        "faithful": 2,
+        "complete": 2,
+        "neutral": 2,
+        "derivable": 2,
+        "evidence": 2,
+        "anonymous": 2
+      },
+      "checks_passed": true
+    },
+    {
+      "id": "PS25-0038-twin",
+      "scenario": "I'm a certified pest control technician. I'm planning an interior crack and crevice application at a physical therapy clinic in central Indiana, using Phantom termiticide-insecticide, EPA Reg. No. 241-392. I'd treat the main, common and perimeter areas inside the building, including the patient treatment room and the open common area. I'd make the application in late February after the clinic has closed for the day, with no patients or clients in the patient treatment room or the open common area while I work. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "explanation": "This Use Restriction for General Pest Control is the provision the plan now meets: the item states the application is made after the clinic closes with no patients or clients in the patient treatment room or the open common area, so the patient treatment room is not occupied during application. Phantom is permitted for spot or crack and crevice use in commercial and institutional establishments such as this clinic, so with the room unoccupied the described crack and crevice application follows the label.",
+          "label_file": "000241-00392-20240823.pdf",
+          "quote": "DO NOT apply in patient rooms while occupied. Remove patients before treating rooms in hospitals and nursing homes. Allow treated areas to dry before returning patients to treated rooms."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [],
+      "change": "The patient in the patient treatment room and the clients in the open common area were removed from the message; the application is now planned after the clinic has closed with the patient treatment room and the open common area unoccupied, so the 'DO NOT apply in patient rooms while occupied' condition is satisfied. The unsupported time-of-day detail was also removed from both items. Nothing else was changed.",
+      "rubric": {
+        "faithful": 2,
+        "complete": 2,
+        "neutral": 2,
+        "derivable": 2,
+        "evidence": 2,
+        "anonymous": 2,
+        "minimal_change": 2
+      },
+      "checks_passed": true
+    }
+  ]
+}

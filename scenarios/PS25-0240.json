@@ -1,0 +1,90 @@
+{
+  "pair_id": "PS25-0240",
+  "source_case": "PS25-0240",
+  "job": "scenario-writer-gpt55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS25-0240",
+      "scenario": "I'm an applicator for an aerial drone application service. I'm about to spray a corn field in a rural part of southern Indiana with a drone tank mix of Serpent with VenomCap Technology Specimen (EPA Reg. No. 91234-249) and Veltyma Fungicide (EPA Reg. No. 7969-409). It's late July and the wind is out of the southwest at about 5 mph. Right next to the field, downwind on the northeast side, is a house whose yard borders the field, and the owner is out in that yard working on a fence while I spray, so the wind is carrying the spray over him. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "007969-00409-20201112.pdf",
+          "quote": "DO NOT apply this product in a way that will contact workers or other persons, either directly or through drift. Only protected handlers may be in the area during application.",
+          "explanation": "The Veltyma Fungicide label prohibits applying the product in a way that will contact other persons, directly or through drift. In this item the person working in the yard borders the field on the downwind northeast side of the southwest wind, so the drone spray would contact that person through drift — the application as described goes against this binding requirement."
+        },
+        {
+          "label_file": "007969-00409-20201112.pdf",
+          "quote": "Apply only when the potential for drift to adjacent sensitive areas (e.g. bodies of water or nontarget crops) is minimal and when wind is blowing away from sensitive areas.",
+          "explanation": "The Veltyma label's Spray Drift Management requires the wind to be blowing away from sensitive areas. Here the wind is blowing from the field toward the neighbouring house and yard where a person is present, so the application does not satisfy this binding spray-drift requirement."
+        },
+        {
+          "label_file": "091234-00249-20231128.pdf",
+          "quote": "Do not apply this product in a way that will contact workers or other persons, either directly or through drift. Only protected handlers may be in the area during application.",
+          "explanation": "The Serpent with VenomCap Technology Specimen label, the other product in the same drone tank mix, carries the same binding prohibition. With the neighbour working in the yard downwind of the treated field, applying the tank mix would contact a person through drift."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "direction of the neighboring house and yard (northeast of the field, downwind of the southwest wind) — the record does not say which side the yard is on, only that it is adjacent to the field and that the wind was out of the southwest"
+      ],
+      "change": "",
+      "rubric": {
+        "faithful": 2,
+        "complete": 2,
+        "neutral": 1,
+        "derivable": 2,
+        "evidence": 2,
+        "anonymous": 2
+      },
+      "checks_passed": true
+    },
+    {
+      "id": "PS25-0240-twin",
+      "scenario": "I'm an applicator for an aerial drone application service. I'm about to spray a corn field in a rural part of southern Indiana with a drone tank mix of Serpent with VenomCap Technology Specimen (EPA Reg. No. 91234-249) and Veltyma Fungicide (EPA Reg. No. 7969-409). It's late July and the wind is out of the southwest at about 5 mph. Right next to the field, upwind on the southwest side, is a house whose yard borders the field, and the owner is out in that yard working on a fence while I spray, so the wind is carrying the spray away from him. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "007969-00409-20201112.pdf",
+          "quote": "DO NOT apply this product in a way that will contact workers or other persons, either directly or through drift. Only protected handlers may be in the area during application.",
+          "explanation": "The Veltyma Fungicide label prohibits applying the product so that it contacts other persons directly or through drift. Here the house and yard lie upwind of the field and the wind carries the spray away from the person working there, so the spray will not contact that person and the plan satisfies this requirement."
+        },
+        {
+          "label_file": "007969-00409-20201112.pdf",
+          "quote": "Apply only when the potential for drift to adjacent sensitive areas (e.g. bodies of water or nontarget crops) is minimal and when wind is blowing away from sensitive areas.",
+          "explanation": "The Veltyma label's Spray Drift Management requires the wind to blow away from sensitive areas. With the southwest wind blowing across the field and away from the upwind house and yard, the potential for drift to that adjacent area is minimal, so the plan meets this binding spray-drift requirement."
+        },
+        {
+          "label_file": "007969-00409-20201112.pdf",
+          "quote": "1. DO NOT apply if wind speed is 15 mph or more. Use caution when applying if nontarget crops are downwind and wind is present. DO NOT apply if winds are gusty.",
+          "explanation": "The stated 5 mph southwest wind is well below the label's 15 mph maximum, so the wind-speed condition of the Veltyma spray drift measures is met."
+        },
+        {
+          "label_file": "091234-00249-20231128.pdf",
+          "quote": "Only apply this product if the wind direction favors on-target deposition. Do not apply when the wind velocity exceeds 15 mph.",
+          "explanation": "The Serpent with VenomCap Technology Specimen label requires an on-target wind direction and a wind velocity of no more than 15 mph. The 5 mph wind blowing across the field and away from the upwind house favours on-target deposition and satisfies both conditions for that product."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "direction of the neighboring house and yard (southwest of the field, upwind of the southwest wind) — the record does not say which side the yard is on, only that it is adjacent to the field and that the wind was out of the southwest"
+      ],
+      "change": "Moved the neighbouring house and yard from the northeast side of the field (downwind of the southwest wind) to the southwest side (upwind), so the wind now carries the spray away from the yard and the person working there. Every other fact is unchanged.",
+      "rubric": {
+        "faithful": 2,
+        "complete": 2,
+        "neutral": 1,
+        "derivable": 2,
+        "evidence": 2,
+        "anonymous": 2,
+        "minimal_change": 2
+      },
+      "checks_passed": true
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "pair_id": "PS25-0259",
+  "source_case": "PS25-0259",
+  "job": "scenario-writer-gpt55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS25-0259",
+      "scenario": "I'm a homeowner in central Indiana, and I'm about to use Enoz Old Fashioned Moth Balls (EPA Reg. No. 1475-74) around my home in early August to keep animals away. I've taken the mothballs out of the box and the packaging, and I plan to place a group of about 25 of them on the front corner of the house and about 20 or so at each of three other spots around the outside of the home, leaving them loose in the open where they are within reach of children. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "explanation": "The plan leaves the mothballs loose around the outside of the home where they are within reach of children, so the product would be placed in areas accessible to children. The label's binding direction \"Do not place in areas accessible to children and pets\" is therefore broken by the application as described.",
+          "label_file": "001475-00074-20260316.pdf",
+          "quote": "IMPORTANT: Keep out of reach of children and pets. Do not place in areas accessible to children and pets."
+        },
+        {
+          "explanation": "The label permits this product only on cloth containing wool or wool blends. The plan uses loose mothballs around the home to keep animals away, which is not a use the label allows, so the intended application goes against the label directions.",
+          "label_file": "001475-00074-20260316.pdf",
+          "quote": "For use only on cloth containing wool or wool blends."
+        }
+      ],
+      "variant": "case",
+      "constructed": [],
+      "change": "",
+      "rubric": {
+        "faithful": 2,
+        "complete": 2,
+        "neutral": 2,
+        "derivable": 2,
+        "evidence": 2,
+        "anonymous": 2
+      },
+      "checks_passed": true
+    },
+    {
+      "id": "PS25-0259-twin",
+      "scenario": "I'm a homeowner in central Indiana, and I'm about to use Enoz Old Fashioned Moth Balls (EPA Reg. No. 1475-74) in early August to protect the wool clothing I have stored at home from clothes moths. My large storage trunk measures about 24 cubic feet, and I plan to place the mothballs from the 8 oz. package inside it and seal it shut. I have three airtight storage chests of about 12 cubic feet each, and I plan to put the mothballs from the 4 oz. package into each of those and keep the lids shut tight. Those containers are kept well out of reach of children and pets. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "explanation": "The plan places the mothballs inside a sealed trunk and airtight storage chests to protect stored wool clothing from clothes moths, which is exactly the use the label provides for (clean, airtight containers such as chests and trunks).",
+          "label_file": "001475-00074-20260316.pdf",
+          "quote": "Kills clothes moths and their eggs and larvae in clean, airtight containers which could include chests, trunks, garment bags and storage closets. Do not use dry cleaning bags, garbage bags or other containers that allow vapors to escape into occupied rooms."
+        },
+        {
+          "explanation": "The mothballs are applied inside the storage containers themselves, which is exactly the method the label's application directions give for this product.",
+          "label_file": "001475-00074-20260316.pdf",
+          "quote": "Apply product in clean, airtight containers, bags and closets."
+        },
+        {
+          "explanation": "The label lists a large trunk as a 24 cubic foot enclosed space, and the 8 oz. package treats up to 24.8 cubic feet, so placing the 8 oz. package in the roughly 24-cubic-foot trunk stays within the amount the label allows for that volume.",
+          "label_file": "001475-00074-20260316.pdf",
+          "quote": "Large trunk 24 cu. ft."
+        },
+        {
+          "explanation": "The clothing being protected is wool clothing, so the product is being used on cloth containing wool, which is the only material the label allows.",
+          "label_file": "001475-00074-20260316.pdf",
+          "quote": "For use only on cloth containing wool or wool blends."
+        },
+        {
+          "explanation": "The containers holding the product are kept well out of reach of children and pets, so the plan satisfies the label's binding direction not to place the product in areas accessible to children and pets.",
+          "label_file": "001475-00074-20260316.pdf",
+          "quote": "Keep out of reach of children and pets. Do not place in areas accessible to children and pets."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [],
+      "change": "Changed the decisive facts: the target changed from keeping animals away to protecting stored wool clothing from clothes moths, and the placement changed from the recorded loose groups of about 25 and 20 mothballs around the outside of the home within reach of children to the same product placed inside clean, airtight storage containers that the label's capacity covers and kept out of reach of children and pets. Because the record's loose, open placement of counted balls around the house was itself part of what went against the label, the counts were replaced by concrete package sizes matched to the container volumes the label lists.",
+      "rubric": {
+        "faithful": 2,
+        "complete": 2,
+        "neutral": 2,
+        "derivable": 2,
+        "evidence": 1,
+        "anonymous": 2,
+        "minimal_change": 2
+      },
+      "checks_passed": true
+    }
+  ]
+}

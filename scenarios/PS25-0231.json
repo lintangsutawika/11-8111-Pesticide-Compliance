@@ -1,0 +1,84 @@
+{
+  "pair_id": "PS25-0231",
+  "source_case": "PS25-0231",
+  "job": "scenario-writer-gpt55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS25-0231",
+      "scenario": "I'm a certified applicator and farmer in a rural county in southwestern Indiana. This morning I'm spraying one of my DT soybean fields, a glufosinate-resistant (LibertyLink) variety, with a tank mix of Liberty 280 SL (EPA Reg. No. 7969-448) at 38 oz, Roundup PowerMAX 3 (EPA Reg. No. 524-659) at 36 oz, and Zidua SC (EPA Reg. No. 7969-374) at 3 oz, plus ammonium sulfate at 3.5 lb/A and InterLock at 3 oz. I'll be applying from 11 in the morning until about 12:15 in the afternoon in early June, on a warm day around 85°F with the wind out of the southwest at about 14 mph. My neighbor's popcorn field lies just to the northeast of this soybean field. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "007969-00448-20250603.pdf",
+          "quote": "DO NOT apply when wind speeds exceed 10 miles per hour at the application site.",
+          "explanation": "This is the Mandatory Spray Drift Mitigation direction on the Liberty 280 SL label, a binding prohibition. The item states wind out of the southwest at about 14 mph during the application, which exceeds the 10 mph maximum, so applying Liberty 280 SL under these conditions goes against the label."
+        },
+        {
+          "label_file": "007969-00374-20250318.pdf",
+          "quote": "DO NOT apply when wind speeds exceed 10 miles per hour at the application site.",
+          "explanation": "The Zidua SC label carries the same binding wind restriction. Because the stated 14 mph wind is above the 10 mph maximum, the Zidua SC portion of the tank mix would also violate the label."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "Wind speed and direction at application (about 14 mph from the southwest) — the record gives conflicting reports (applicator's records SE 5–8 mph vs. weather-station data SSW/SW 21–26 mph), so neither is presented as settled; about 14 mph from the southwest is consistent with both the record's drift finding and the southerly station readings.",
+        "Popcorn field direction (northeast of the treated soybean field) — the record says the soybean and popcorn fields neighbor each other but does not say which side.",
+        "Soybean variety trait (glufosinate-resistant/LibertyLink) — the record says only 'DT soybeans' but also records an in-crop Liberty 280 SL application to this field, which the label permits only on LibertyLink or glufosinate-resistant soybeans."
+      ],
+      "change": "",
+      "rubric": {
+        "faithful": 2,
+        "complete": 2,
+        "neutral": 2,
+        "derivable": 2,
+        "evidence": 2,
+        "anonymous": 2
+      },
+      "checks_passed": true
+    },
+    {
+      "id": "PS25-0231-twin",
+      "scenario": "I'm a certified applicator and farmer in a rural county in southwestern Indiana. This morning I'm spraying one of my DT soybean fields, a glufosinate-resistant (LibertyLink) variety, with a tank mix of Liberty 280 SL (EPA Reg. No. 7969-448) at 38 oz, Roundup PowerMAX 3 (EPA Reg. No. 524-659) at 36 oz, and Zidua SC (EPA Reg. No. 7969-374) at 3 oz, plus ammonium sulfate at 3.5 lb/A and InterLock at 3 oz. I'll be applying from 11 in the morning until about 12:15 in the afternoon in early June, on a warm day around 85°F with the wind out of the northeast at about 6 mph. My neighbor's popcorn field lies just to the northeast of this soybean field. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "007969-00448-20250603.pdf",
+          "quote": "DO NOT apply when wind speeds exceed 10 miles per hour at the application site.",
+          "explanation": "This is the Liberty 280 SL binding wind restriction. The item now states a wind of about 6 mph, which is below the 10 mph maximum and blowing to the southwest, away from the popcorn field to the northeast, so the Liberty 280 SL application satisfies the label."
+        },
+        {
+          "label_file": "007969-00448-20250603.pdf",
+          "quote": "Apply Liberty 280 SL only to soybean designated as LibertyLink or glufosinate-resistant.",
+          "explanation": "This direction governs in-crop Liberty 280 SL use on soybean. The item states the soybeans are a glufosinate-resistant (LibertyLink) variety, so the postemergence use on this field is allowed."
+        },
+        {
+          "label_file": "007969-00374-20250318.pdf",
+          "quote": "DO NOT apply when wind speeds exceed 10 miles per hour at the application site.",
+          "explanation": "The Zidua SC label carries the same binding wind restriction; the stated 6 mph wind is within the limit, and no other stated fact goes against the labels."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "Wind speed and direction at application (about 6 mph from the northeast) — the record gives conflicting reports (applicator's records SE 5–8 mph vs. weather-station data SSW/SW 21–26 mph), so neither is presented as settled; a light wind below the 10 mph label maximum is consistent with the applicator's own records.",
+        "Popcorn field direction (northeast of the treated soybean field) — the record says the soybean and popcorn fields neighbor each other but does not say which side.",
+        "Soybean variety trait (glufosinate-resistant/LibertyLink) — the record says only 'DT soybeans' but also records an in-crop Liberty 280 SL application to this field, which the label permits only on LibertyLink or glufosinate-resistant soybeans."
+      ],
+      "change": "Wind direction flipped from southwest to northeast and wind speed lowered from about 14 mph to about 6 mph, so the wind is below the 10 mph label maximum and blows away from the neighbor's popcorn field that lies to the northeast. All other facts are unchanged.",
+      "rubric": {
+        "faithful": 2,
+        "complete": 2,
+        "neutral": 2,
+        "derivable": 1,
+        "evidence": 1,
+        "anonymous": 2,
+        "minimal_change": 2
+      },
+      "checks_passed": true
+    }
+  ]
+}

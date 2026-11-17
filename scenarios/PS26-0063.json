@@ -1,0 +1,75 @@
+{
+  "pair_id": "PS26-0063",
+  "source_case": "PS26-0063",
+  "job": "scenario-writer-gpt55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS26-0063",
+      "scenario": "I'm a certified applicator and I farm my own corn ground in northern Indiana. I'm getting ready to spray a corn field with a tank mix of Tebucanazole 3.6F Foliar Fungicide (EPA Reg. No. 84229-44-5905) at 6 oz per acre and Lamcap II (EPA Reg. No. 100-1295) at 1.6 oz per acre, to treat the corn. I plan to spray in early July, starting about 4:30 in the afternoon and finishing around 5:30. The wind is forecast to be out of the west at about 5 mph when I start and still about 5 mph from the west when I finish. A soybean field of roughly 115 acres lies just west of the corn field. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "000100-01295-20141113.pdf",
+          "quote": "Only apply this product if the wind direction favors on-target deposition.",
+          "explanation": "The wind is forecast out of the west and the corn field is being treated with a west wind, so the wind direction favors on-target deposition as this spray drift requirement for the Lamcap II (Warrior II with Zeon Technology) product demands."
+        },
+        {
+          "label_file": "000100-01295-20141113.pdf",
+          "quote": "Do not apply when the wind velocity exceeds 15 mph.",
+          "explanation": "The application is planned in a 5 mph west wind, below the 15 mph ceiling this binding spray drift requirement sets for the Lamcap II product, so the stated wind does not break the label."
+        },
+        {
+          "label_file": "084229-00044-20220330.pdf",
+          "quote": "Corn Rust (Puccinia spp.) 4-6 Apply AmTide TEBU 3.6F Foliar\n(sweet Northern Leaf Blight Fungicide in a protective spray\ncorn, field (Helminthosporium schedule or when weather conditions\ncorn, field turcicum) are favorable for disease\ncorn Southern Leaf Blight development.\ngrown for (Helminthosporium Repeat applications at 7- to 14-day\nseed, and maydis) intervals, or as necessary to maintain\npopcorn)* Northern Leaf Spot control.",
+          "explanation": "This is the complete corn foliar use row of the Tebuconazole (AmTide TEBU 3.6F) label: corn is a listed crop and the row gives a 4-6 fl oz per acre rate, so the stated 6 oz per acre rate is within the labeled range for the stated site. The associated restriction confirms the season cap: 'Do not apply more than 24 fl. oz. (1.5 pints) of AmTide TEBU 3.6F Foliar Fungicide per acre per crop season.'"
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "soybean field direction (west of the corn field) — the record does not settle which side of the corn field it is on: the complainant said the corn field was southwest of his soybean field, while the applicator reported his field was east of the complainant's."
+      ],
+      "change": "",
+      "rubric": {
+        "faithful": 2,
+        "complete": 2,
+        "neutral": 2,
+        "derivable": 2,
+        "evidence": 1,
+        "anonymous": 2
+      },
+      "checks_passed": true
+    },
+    {
+      "id": "PS26-0063-twin",
+      "scenario": "I'm a certified applicator and I farm my own corn ground in northern Indiana. I'm getting ready to spray a corn field with a tank mix of Tebucanazole 3.6F Foliar Fungicide (EPA Reg. No. 84229-44-5905) at 6 oz per acre and Lamcap II (EPA Reg. No. 100-1295) at 1.6 oz per acre, to treat the corn. I plan to spray in early July, starting about 4:30 in the afternoon and finishing around 5:30. The wind is forecast to be out of the west at about 18 mph when I start and still about 18 mph from the west when I finish. A soybean field of roughly 115 acres lies just west of the corn field. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "000100-01295-20141113.pdf",
+          "quote": "Do not apply when the wind velocity exceeds 15 mph.",
+          "explanation": "The plan is to spray the tank mix containing Lamcap II in an 18 mph west wind, which exceeds the 15 mph velocity this binding spray drift requirement prohibits, so the application as described goes against a label requirement."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "soybean field direction (west of the corn field) — the record does not settle which side of the corn field it is on: the complainant said the corn field was southwest of his soybean field, while the applicator reported his field was east of the complainant's."
+      ],
+      "change": "The wind was changed from about 5 mph out of the west at the start and end to about 18 mph out of the west at the start and end, putting the application above the labels' 15 mph limit.",
+      "rubric": {
+        "faithful": 2,
+        "complete": 2,
+        "neutral": 2,
+        "derivable": 2,
+        "evidence": 2,
+        "anonymous": 2,
+        "minimal_change": 2
+      },
+      "checks_passed": true
+    }
+  ]
+}

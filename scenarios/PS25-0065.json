@@ -1,0 +1,67 @@
+{
+  "pair_id": "PS25-0065",
+  "source_case": "PS25-0065",
+  "job": "scenario-writer-gpt55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS25-0065",
+      "scenario": "I'm a certified commercial applicator for an agricultural cooperative. In mid-April I'm set to spray a farm field of weeds, running from about 11:43 in the morning until 7:17 in the evening. My tank mix is 2,4-D LV6 (EPA Reg. No. 1381-250) at 12 oz and Roundup Powermax 3 (EPA Reg. No. 524-659) at 36 oz. The field is in a rural area of southwestern Indiana; other farm fields lie to the south and to the west. A residential property with fruit trees, a tulip-poplar, turf, weeds and strawberry plants is just to the northwest of the treated field, within a couple hundred feet. The wind is forecast to be out of the southeast at 14 mph when I start and southeast at 13 mph when I finish. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "001381-00250-20171213.pdf",
+          "quote": "Do not apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for non-target species, non-target crops) within 250 feet downwind.",
+          "explanation": "The 2,4-D LV6 label prohibits application when sensitive areas, including residential areas and non-target crops, lie within 250 feet downwind. The item states the wind is out of the southeast, blowing toward the northwest where a residential property with fruit trees sits within a couple hundred feet. That places a sensitive area within 250 feet downwind, so the planned application goes against this binding restriction."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "direction of the residential property from the treated field (northwest) — the record states the southeast wind was toward the property but does not give its compass direction from the field",
+        "distance to the residential property (within a couple hundred feet) — the record places it adjacent to the field but gives no distance"
+      ],
+      "change": "",
+      "rubric": {
+        "faithful": 2,
+        "complete": 2,
+        "neutral": 2,
+        "derivable": 2,
+        "evidence": 2,
+        "anonymous": 2
+      },
+      "checks_passed": true
+    },
+    {
+      "id": "PS25-0065-twin",
+      "scenario": "I'm a certified commercial applicator for an agricultural cooperative. In mid-April I'm set to spray a farm field of weeds, running from about 11:43 in the morning until 7:17 in the evening. My tank mix is 2,4-D LV6 (EPA Reg. No. 1381-250) at 12 oz and Roundup Powermax 3 (EPA Reg. No. 524-659) at 36 oz. The field is in a rural area of southwestern Indiana; other farm fields lie to the south and to the west. A residential property with fruit trees, a tulip-poplar, turf, weeds and strawberry plants is just to the northwest of the treated field, within a couple hundred feet. The wind is forecast to be out of the northwest at 14 mph when I start and northwest at 13 mph when I finish. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "001381-00250-20171213.pdf",
+          "quote": "Do not apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for non-target species, non-target crops) within 250 feet downwind.",
+          "explanation": "With the wind out of the northwest, it blows toward the southeast, away from the residential property that lies to the northwest of the field, so no sensitive area is within 250 feet downwind and the wind direction favors on-target deposition. The stated wind speeds of 14 mph and 13 mph are below the 15 mph maximum, so the plan satisfies this binding restriction."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "direction of the residential property from the treated field (northwest) — the record states the southeast wind was toward the property but does not give its compass direction from the field",
+        "distance to the residential property (within a couple hundred feet) — the record places it adjacent to the field but gives no distance"
+      ],
+      "change": "Wind direction changed from southeast to northwest, so it now blows toward the southeast, away from the residential property to the northwest. Wind speeds kept at 14 mph start and 13 mph end, below the 15 mph maximum.",
+      "rubric": {
+        "faithful": 2,
+        "complete": 2,
+        "neutral": 2,
+        "derivable": 1,
+        "evidence": 2,
+        "anonymous": 2,
+        "minimal_change": 2
+      },
+      "checks_passed": true
+    }
+  ]
+}

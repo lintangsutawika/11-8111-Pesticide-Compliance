@@ -1,0 +1,76 @@
+{
+  "pair_id": "PS26-0212",
+  "source_case": "PS26-0212",
+  "job": "scenario-writer-gpt55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS26-0212",
+      "scenario": "I'm a non-certified applicator on a county facilities management crew in central Indiana. I'm about to spray a glyphosate herbicide, Hi-Yield Killz All 4+ (Killzall 4+), EPA Reg. No. 7401-506, at 38 ounces mixed into 25 gallons of water, to control weeds in the vegetation along the drives to the parking lot on the grounds of a county office complex. I'll start around 11:15 in the morning and finish by about 12:07 in the afternoon in mid-June, with a 5 mph wind out of the northwest. The building's main doors, where people come out, are on the west side and face the parking lot. I'll spray only when no one is outside, and I'll stop and wait any time someone comes near or walks out of the building. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "007401-00506-20160916.pdf",
+          "quote": "Do not apply this product in a way that will contact workers or other persons, either directly or through drift.",
+          "explanation": "The plan keeps people out of and away from the treated drives while spraying — the applicator sprays only when no one is outside and stops when someone comes near — so the application is not made in a way that will contact workers or other persons."
+        },
+        {
+          "label_file": "007401-00506-20160916.pdf",
+          "quote": "Use in airports, apartment complexes, Christmas tree farms, ditch banks, dry ditches, dry canals, fencerows, golf courses, industrial sites, lumber yards, manufacturing sites, office complexes, ornamental nurseries, parks, parking areas, petroleum tank farms and pumping installations, railroads, recreational areas, residential areas, roadsides, sod or turf seed farms, schools, storage areas, utility substations, warehouse areas, and other public areas.",
+          "explanation": "The treated site — the drives to the parking lot on the grounds of a county office complex — is a listed non-agricultural use site, so spraying weeds in that vegetation is an allowed use."
+        },
+        {
+          "label_file": "007401-00506-20160916.pdf",
+          "quote": "25 Gal 1 pt 1 qt 1 ½ qt 2 qt 5 qt 10 qt",
+          "explanation": "This is the 25-gallon row of the hand-held sprayer mixing table, giving 1 pt, 1 qt, 1 ½ qt, 2 qt, 5 qt and 10 qt for ½%, 1%, 1½%, 2%, 5% and 10% solutions; the stated 38 ounces in 25 gallons falls between the 1 qt and 1½ qt entries, i.e. within a listed dilution."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "Wind speed and direction (5 mph out of the northwest) — the record only reports 'windy conditions' from the complainant and does not settle the speed or direction.",
+        "The plan to spray only when no one is outside and stop when someone comes near — the record gives this as the applicator's practice, but a planned application needs the entry/contact plan stated to be decidable."
+      ],
+      "change": "",
+      "rubric": {
+        "faithful": 2,
+        "complete": 1,
+        "neutral": 2,
+        "derivable": 1,
+        "evidence": 1,
+        "anonymous": 2
+      },
+      "checks_passed": true
+    },
+    {
+      "id": "PS26-0212-twin",
+      "scenario": "I'm a non-certified applicator on a county facilities management crew in central Indiana. I'm about to spray a glyphosate herbicide, Hi-Yield Killz All 4+ (Killzall 4+), EPA Reg. No. 7401-506, at 38 ounces mixed into 25 gallons of water, to control weeds in the vegetation along the drives to the parking lot on the grounds of a county office complex. I'll start around 11:15 in the morning and finish by about 12:07 in the afternoon in mid-June, with a 5 mph wind out of the northwest. The building's main doors, where people come out, are on the west side and face the parking lot. Employees will be walking along those drives right where I'm spraying while I work. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "007401-00506-20160916.pdf",
+          "quote": "Do not apply this product in a way that will contact workers or other persons, either directly or through drift.",
+          "explanation": "The plan states that employees will be walking along the drives right where the applicator is spraying, so the application is made in a way that will contact other persons, either directly or through drift."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "Wind speed and direction (5 mph out of the northwest) — the record only reports 'windy conditions' from the complainant and does not settle the speed or direction."
+      ],
+      "change": "Changed only the people-in-the-treated-area facts: the case item's plan (spray only when no one is outside, and stop whenever someone comes near or walks out) is replaced by employees walking along the drives in the treated area while the applicator sprays.",
+      "rubric": {
+        "faithful": 2,
+        "complete": 2,
+        "neutral": 2,
+        "derivable": 2,
+        "evidence": 2,
+        "anonymous": 2,
+        "minimal_change": 2
+      },
+      "checks_passed": true
+    }
+  ]
+}

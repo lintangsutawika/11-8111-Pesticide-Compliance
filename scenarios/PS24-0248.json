@@ -1,0 +1,77 @@
+{
+  "pair_id": "PS24-0248",
+  "source_case": "PS24-0248",
+  "job": "scenario-writer-gpt55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS24-0248",
+      "scenario": "I'm a certified private applicator making a farmer application on a fencerow along a field west of a neighbor's property here in northwest Indiana. This morning, in late June, I'm going to spray that fencerow, running from about 9:30 to 11:15. My tank mix is Crossbow (EPA Reg. No. 62719-260-55467) at a half-percent solution and 2,4-D LV6 (EPA Reg. No. 81927-39) at a half-percent solution, with Array at 9 lb per 100 gallons and Locktite at 1 quart per 100 gallons. It's about 75°F with a steady 5 to 6 mph wind out of the north-northwest. My neighbor's property, with their sassafras trees right along the east side of the fencerow, sits downwind of where I'll be working. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "062719-00260-20091106.pdf",
+          "quote": "Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for nontarget species, nontarget crops) within 250 feet downwind.",
+          "explanation": "Crossbow is being applied to the fencerow with a north-northwest wind, so drift carries toward the neighbor's residential property and its sassafras trees, which sit on the east side of the fencerow downwind of the spray. Those trees and the neighboring residence are sensitive areas within 250 feet downwind, so the wind does not favor on-target deposition and the product may not be applied as planned."
+        },
+        {
+          "label_file": "081927-00039-20210625.pdf",
+          "quote": "Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for nontarget species, nontarget crops) within 250 feet downwind.",
+          "explanation": "The 2,4-D LV6 in the same tank mix carries the identical restriction. With a north-northwest wind, the neighbor's residence and sassafras trees lie within 250 feet downwind of the treated fencerow, so the application as described does not meet the label's condition."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "compass direction of the neighbor's sassafras trees relative to the sprayed fencerow (east side, downwind) — the record only says the trees are on the northwest side of the neighbor's property and that the wind was blowing toward the neighbor's property, not which side of the fencerow they sit on",
+        "wind speed set at a single 5 to 6 mph — the record conflicts (applicator's PII 5 mph vs. weather station 6-11 mph); the direction (north-northwest) is consistent across both sources"
+      ],
+      "change": "",
+      "rubric": {
+        "faithful": 0,
+        "complete": 2,
+        "neutral": 2,
+        "derivable": 2,
+        "evidence": 1,
+        "anonymous": 2
+      },
+      "checks_passed": true
+    },
+    {
+      "id": "PS24-0248-twin",
+      "scenario": "I'm a certified private applicator making a farmer application on a fencerow along a field west of a neighbor's property here in northwest Indiana. This morning, in late June, I'm going to spray that fencerow, running from about 9:30 to 11:15. My tank mix is Crossbow (EPA Reg. No. 62719-260-55467) at a half-percent solution and 2,4-D LV6 (EPA Reg. No. 81927-39) at a half-percent solution, with Array at 9 lb per 100 gallons and Locktite at 1 quart per 100 gallons. It's about 75°F with a steady 5 to 6 mph wind out of the east, blowing toward my field. My neighbor's property, with their sassafras trees right along the east side of the fencerow, sits upwind of where I'll be working. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "062719-00260-20091106.pdf",
+          "quote": "Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for nontarget species, nontarget crops) within 250 feet downwind.",
+          "explanation": "With a 5 to 6 mph easterly wind, Crossbow drift is carried toward the target field to the west, and the neighbor's residence and sassafras trees on the east side of the fencerow are upwind, not within 250 feet downwind. The wind now favors on-target deposition, so this condition is satisfied, and the fencerow is a listed non-crop use site."
+        },
+        {
+          "label_file": "081927-00039-20210625.pdf",
+          "quote": "Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for nontarget species, nontarget crops) within 250 feet downwind.",
+          "explanation": "The 2,4-D LV6 share of the tank mix meets its identical restriction as well: the easterly wind carries drift onto the target field and leaves no sensitive area within 250 feet downwind. The fencerow is a listed non-crop site and the light wind and mixing rate are within the label limits."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "compass direction of the neighbor's sassafras trees relative to the sprayed fencerow (east side) — the record only says the trees are on the northwest side of the neighbor's property, not which side of the fencerow they sit on",
+        "wind speed set at a single 5 to 6 mph — the record conflicts (applicator's PII 5 mph vs. weather station 6-11 mph)"
+      ],
+      "change": "Flipped the wind direction from north-northwest (blowing toward the neighbor's trees downwind) to easterly (blowing toward the target field), so that the neighbor's property and sassafras trees are now upwind and no sensitive area lies within 250 feet downwind. All other facts are unchanged.",
+      "rubric": {
+        "faithful": 2,
+        "complete": 2,
+        "neutral": 2,
+        "derivable": 1,
+        "evidence": 1,
+        "anonymous": 2,
+        "minimal_change": 2
+      },
+      "checks_passed": true
+    }
+  ]
+}

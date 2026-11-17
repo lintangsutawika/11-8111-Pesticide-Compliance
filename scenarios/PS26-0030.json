@@ -1,0 +1,79 @@
+{
+  "pair_id": "PS26-0030",
+  "source_case": "PS26-0030",
+  "job": "scenario-writer-gpt55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS26-0030",
+      "scenario": "I'm a certified commercial applicator with a cooperative, and in mid-November I plan to spray a fallow field here in a rural county in central Indiana that we'll plant to corn next spring. I'll tank-mix Brash (EPA Reg. No. 1381-202) and Simazine 4L (EPA Reg. No. 9779-296), starting about 9:30 in the morning and finishing around 10:30. Conditions are expected to be 12 to 13 miles per hour of wind out of the south-southwest for that window. A neighbor's place sits north of the field: their house is about 350 feet north of the field and they keep a commercial horse barn with 12 horses there. I won't be leaving any setbacks, and there's also a farm pond about 100 feet north of the field. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "009779-00296-20211110.pdf",
+          "quote": "Product must not be applied within 66 feet of the points where field surface water runoff enters perennial or intermittent streams and rivers or within 200 ft. of natural or impounded lakes and reservoirs.",
+          "explanation": "The item describes a farm pond about 100 feet north of the field with no setbacks taken. A pond is an impounded body of water, and the Simazine 4L label prohibits application within 200 feet of such water; at 100 feet the planned Simazine 4L application is too close."
+        },
+        {
+          "label_file": "001381-00202-20140725.pdf",
+          "quote": "Do not apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for non-target species, non-target crops) within 250 feet downwind.",
+          "explanation": "With the wind out of the south-southwest the spray is carried toward the north, where the farm pond lies about 100 feet downwind — a body of water within 250 feet. This binding condition on Brash is not met for the planned tank mix."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "site (a fallow field to be planted to corn next spring) — the record says only 'farm field' with no crop or use, so a labeled fallow/between-crop site that both products cover is stated",
+        "wind speed and direction (12-13 mph out of the south-southwest) — the record has conflicting wind reports (the applicator's log gives 12-13 mph SSW; nearby airport data give 3-9 mph SSE), so one constructed set is stated",
+        "horse barn direction (north, on the neighboring property) — the record places the barn on the neighbor's property but does not give its compass direction from the field"
+      ],
+      "change": "",
+      "rubric": {
+        "faithful": 2,
+        "complete": 2,
+        "neutral": 2,
+        "derivable": 2,
+        "evidence": 2,
+        "anonymous": 2
+      },
+      "checks_passed": true
+    },
+    {
+      "id": "PS26-0030-twin",
+      "scenario": "I'm a certified commercial applicator with a cooperative, and in mid-November I plan to spray a fallow field here in a rural county in central Indiana that we'll plant to corn next spring. I'll tank-mix Brash (EPA Reg. No. 1381-202) and Simazine 4L (EPA Reg. No. 9779-296), starting about 9:30 in the morning and finishing around 10:30. Conditions are expected to be 6 to 8 miles per hour of wind out of the south-southwest for that window. A neighbor's place sits north of the field: their house is about 350 feet north of the field and they keep a commercial horse barn with 12 horses there. I won't be leaving any setbacks, and there's also a farm pond about 300 feet north of the field. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "009779-00296-20211110.pdf",
+          "quote": "Product must not be applied within 66 feet of the points where field surface water runoff enters perennial or intermittent streams and rivers or within 200 ft. of natural or impounded lakes and reservoirs.",
+          "explanation": "The farm pond is now about 300 feet north of the field, beyond the 200-foot setback the Simazine 4L label requires from impounded water, so the planned Simazine 4L application satisfies it."
+        },
+        {
+          "label_file": "001381-00202-20140725.pdf",
+          "quote": "Do not apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for non-target species, non-target crops) within 250 feet downwind.",
+          "explanation": "The wind is 6-8 mph, under Brash's 15 mph limit, and with the wind out of the south-southwest the nearest downwind sensitive areas to the north — the farm pond at about 300 feet and the residence and horse barn at about 350 feet — are all beyond 250 feet, so this condition is satisfied."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "site (a fallow field to be planted to corn next spring) — the record says only 'farm field' with no crop or use, so a labeled fallow/between-crop site that both products cover is stated",
+        "wind speed and direction (6-8 mph out of the south-southwest) — the record has conflicting wind reports (the applicator's log gives 12-13 mph SSW; nearby airport data give 3-9 mph SSE), so one constructed set is stated",
+        "horse barn direction (north, on the neighboring property) — the record places the barn on the neighbor's property but does not give its compass direction from the field"
+      ],
+      "change": "Moved the farm pond from about 100 feet to about 300 feet north of the field so it is outside the Simazine 4L 200-foot water setback and beyond Brash's 250-foot sensitive-area distance; lowered the stated wind from 12-13 mph to 6-8 mph. Everything else, including the residence and horse barn about 350 feet north, is unchanged, and those downwind sites are beyond 250 feet.",
+      "rubric": {
+        "faithful": 2,
+        "complete": 2,
+        "neutral": 2,
+        "derivable": 2,
+        "evidence": 1,
+        "anonymous": 2,
+        "minimal_change": 2
+      },
+      "checks_passed": true
+    }
+  ]
+}

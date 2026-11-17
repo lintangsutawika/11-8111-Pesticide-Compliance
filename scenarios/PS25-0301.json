@@ -1,0 +1,71 @@
+{
+  "pair_id": "PS25-0301",
+  "source_case": "PS25-0301",
+  "job": "scenario-writer-gpt55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS25-0301",
+      "scenario": "I'm an applicator with a pest control company in central Indiana. In July I'm doing a post-construction termite treatment on a house, treating the exterior foundation perimeter. The structure measures 226 linear feet around the outside, and the footing is about 2 feet below grade. There are concrete obstructions along the south and east exterior foundation walls. I plan to use Termidor SC (EPA Reg. No. 7969-210) and I've worked out a total of 148.8 gallons of finished \"Use\" dilution for the job. Rather than digging a trench, I'm going to apply the dilution directly into the soil along the exterior of the foundation where I can get the rod in, and I'm going to skip drilling the front and rear porch concrete. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "007969-00210-20240430.pdf",
+          "quote": "When conducting an exterior perimeter application, Termidor SC finished dilution must be applied to provide a continuous treatment zone to prevent termites from infesting the structure.",
+          "explanation": "The plan applies the dilution directly into the soil only where the rod will go in, without trenching and rodding along the foundation, so it does not establish the continuous treatment zone the label requires for an exterior perimeter application."
+        },
+        {
+          "label_file": "007969-00210-20240430.pdf",
+          "quote": "Drilling and sub-slab injection treatment of sub-soil is necessary for exterior concrete structures adjoining the foundation (e.g., patios, porches, sidewalks) to complete the exterior perimeter treatment zone.",
+          "explanation": "The structure has front and rear porch concrete adjoining the foundation, and the plan expressly skips drilling them. The label states that drilling and sub-slab injection for such exterior concrete structures is necessary to complete the exterior perimeter treatment zone, so the described plan goes against the label."
+        }
+      ],
+      "variant": "case",
+      "constructed": [],
+      "change": "",
+      "rubric": {
+        "faithful": 2,
+        "complete": 2,
+        "neutral": 2,
+        "derivable": 2,
+        "evidence": 1,
+        "anonymous": 2
+      },
+      "checks_passed": true
+    },
+    {
+      "id": "PS25-0301-twin",
+      "scenario": "I'm an applicator with a pest control company in central Indiana. In July I'm doing a post-construction termite treatment on a house, treating the exterior foundation perimeter. The structure measures 226 linear feet around the outside, and the footing is about 2 feet below grade. There are concrete obstructions along the south and east exterior foundation walls. I plan to use Termidor SC (EPA Reg. No. 7969-210) and I'll apply 4 gallons of finished \"Use\" dilution per 10 linear feet per foot of depth, a total of 180.8 gallons. I'll trench and rod into the trench along the exterior of the foundation, and I'll drill the front and rear porch concrete and inject below the slabs, mixing the dilution into the soil as it's replaced. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "007969-00210-20240430.pdf",
+          "quote": "When conducting an exterior perimeter application, Termidor SC finished dilution must be applied to provide a continuous treatment zone to prevent termites from infesting the structure.",
+          "explanation": "Trenching and rodding along the foundation and drilling and injecting the porch concrete complete the exterior perimeter treatment zone the label requires, so this exterior perimeter application satisfies the binding method requirement."
+        },
+        {
+          "label_file": "007969-00210-20240430.pdf",
+          "quote": "Drilling and sub-slab injection treatment of sub-soil is necessary for exterior concrete structures adjoining the foundation (e.g., patios, porches, sidewalks) to complete the exterior perimeter treatment zone.",
+          "explanation": "The plan now drills the front and rear porch concrete and injects below the slabs, which is exactly the porches-adjoining-the-foundation step the label requires to complete the exterior perimeter zone, so nothing stated goes against the label."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [],
+      "change": "Changed the method from applying directly into the soil without trenching and skipping the porch concrete to trenching and rodding into the trench along the exterior foundation plus drilling the front and rear porch concrete and sub-slab injection; changed the total volume from 148.8 gallons to the label-required 4 gallons per 10 linear feet per foot of depth over 226 linear feet at 2 feet of depth (180.8 gallons).",
+      "rubric": {
+        "faithful": 1,
+        "complete": 2,
+        "neutral": 2,
+        "derivable": 2,
+        "evidence": 1,
+        "anonymous": 2,
+        "minimal_change": 1
+      },
+      "checks_passed": true
+    }
+  ]
+}

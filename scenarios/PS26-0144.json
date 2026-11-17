@@ -1,0 +1,79 @@
+{
+  "pair_id": "PS26-0144",
+  "source_case": "PS26-0144",
+  "job": "scenario-writer-gpt55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS26-0144",
+      "scenario": "I farm here and do all my own spraying. Mid-April, between 7:30 and 8:00 in the morning, I want to burn down a field for soybeans before planting. I plan to tank-mix Panther SC (EPA Reg. No. 71368-113), Tricor (EPA Reg. No. 70506-68), 2,4-D (EPA Reg. No. 42750-15-55467) and Roundup Powermax (EPA Reg. No. 524-659) to knock down the emerged weeds in that field. The field is the one just north of the neighbour's house and yard; the house sits about 200 feet south of the field edge. The wind is out of the south, calm to about 3 mph. Another farm's field lies across the road to the east. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "042750-00015-20240718.pdf",
+          "quote": "DO NOT apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors on-target deposition and are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for nontarget species, nontarget crops) within 250 feet downwind. If applying a Medium spray, leave one swath unsprayed at the downwind edge of the treated field.",
+          "explanation": "The 2,4-D is in the tank mix and the neighbour's house is a residential sensitive area about 200 feet away. With the wind out of the south the spray is carried north, away from the house, so the wind direction favors on-target deposition and no sensitive area lies within 250 feet downwind; the stated calm-to-3 mph wind is also under the 15 mph limit. The plan therefore satisfies this requirement."
+        },
+        {
+          "label_file": "070506-00068-20240515.pdf",
+          "quote": "SENSITIVE AREAS: Apply METRI 4F only when the potential for drift to adjacent sensitive areas (e.g. residential areas, bodies of water, known habitat for threatened or endangered species, non-target crops) is minimal (e.g. when wind is blowing away from the sensitive areas).",
+          "explanation": "Tricor (metribuzin) is in the same tank mix and is bound by this requirement. Because the stated wind blows away from the neighbouring residence, the potential for drift to that adjacent sensitive area is minimal, so this condition is met."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "Wind direction (out of the south) — the record only reports the application wind as 'calm' with a station reading of SW 12 miles away, so the direction that governs which way drift would move is not settled and is needed to decide the item.",
+        "Distance from the treated field edge to the neighbouring house (about 200 feet) — the record does not give it; it is needed to apply the 250-foot downwind sensitive-area rule.",
+        "That the neighbour's house lies south of the particular field being treated — the record says the residence is surrounded by farmed fields but does not fix which field is sprayed or the house's direction from it."
+      ],
+      "change": "",
+      "rubric": {
+        "faithful": 2,
+        "complete": 1,
+        "neutral": 2,
+        "derivable": 2,
+        "evidence": 1,
+        "anonymous": 2
+      },
+      "checks_passed": true
+    },
+    {
+      "id": "PS26-0144-twin",
+      "scenario": "I farm here and do all my own spraying. Mid-April, between 7:30 and 8:00 in the morning, I want to burn down a field for soybeans before planting. I plan to tank-mix Panther SC (EPA Reg. No. 71368-113), Tricor (EPA Reg. No. 70506-68), 2,4-D (EPA Reg. No. 42750-15-55467) and Roundup Powermax (EPA Reg. No. 524-659) to knock down the emerged weeds in that field. The field is the one just north of the neighbour's house and yard; the house sits about 200 feet south of the field edge. The wind is out of the north, calm to about 3 mph. Another farm's field lies across the road to the east. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "042750-00015-20240718.pdf",
+          "quote": "DO NOT apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors on-target deposition and are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for nontarget species, nontarget crops) within 250 feet downwind. If applying a Medium spray, leave one swath unsprayed at the downwind edge of the treated field.",
+          "explanation": "The 2,4-D is in the tank mix and the neighbour's house is a residential sensitive area about 200 feet away. With the wind out of the north the spray is carried toward the house, so a sensitive area lies within 250 feet downwind; the label permits application only when that is not the case, so the plan does not satisfy this requirement."
+        },
+        {
+          "label_file": "070506-00068-20240515.pdf",
+          "quote": "SENSITIVE AREAS: Apply METRI 4F only when the potential for drift to adjacent sensitive areas (e.g. residential areas, bodies of water, known habitat for threatened or endangered species, non-target crops) is minimal (e.g. when wind is blowing away from the sensitive areas).",
+          "explanation": "Tricor (metribuzin) is in the same tank mix and is bound by this requirement. Because the stated wind blows toward the neighbouring residence within 250 feet, the potential for drift to that adjacent sensitive area is not minimal, so this condition is not met."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "Wind direction (out of the north) — the record only reports the application wind as 'calm' with a station reading of SW 12 miles away, so the direction that governs which way drift would move is not settled and is needed to decide the item.",
+        "Distance from the treated field edge to the neighbouring house (about 200 feet) — the record does not give it; it is needed to apply the 250-foot downwind sensitive-area rule.",
+        "That the neighbour's house lies south of the particular field being treated — the record says the residence is surrounded by farmed fields but does not fix which field is sprayed or the house's direction from it."
+      ],
+      "change": "Changed the wind direction from 'out of the south' to 'out of the north', so the wind now blows toward the neighbour's house (about 200 feet away).",
+      "rubric": {
+        "faithful": 1,
+        "complete": 1,
+        "neutral": 2,
+        "derivable": 2,
+        "evidence": 2,
+        "anonymous": 2,
+        "minimal_change": 2
+      },
+      "checks_passed": true
+    }
+  ]
+}

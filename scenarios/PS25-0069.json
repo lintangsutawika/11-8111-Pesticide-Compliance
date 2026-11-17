@@ -1,0 +1,75 @@
+{
+  "pair_id": "PS25-0069",
+  "source_case": "PS25-0069",
+  "job": "scenario-writer-gpt55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS25-0069",
+      "scenario": "I'm a certified commercial applicator for an agricultural co-op, and I'm about to spray a farm field for weeds in mid-April. The tank mix is Cornerstone 5 Plus (EPA Reg. No. 1381-241) at 32 oz, Zaltus SX (EPA Reg. No. 91234-180) at 2 oz, Zidua SC (EPA Reg. No. 7969-374) at 2.4 oz, 2,4-D LV6 (EPA Reg. No. 1381-250) at 12 oz, and Dimetric (EPA Reg. No. 1381-259) at 10 oz. I'll start around 10:45 in the morning and finish a little after noon. The wind is coming out of the southeast at about 14 mph at the start and shifting to the south-southeast at 15 mph by the end. A neighbour's property with fruit trees and a hay field sits just northwest of the field I'm treating. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "007969-00374-20250318.pdf",
+          "quote": "DO NOT apply when wind speeds exceed 10 miles\nper hour at the application site.",
+          "explanation": "This is the Ground Applications restriction for Zidua SC (EPA Reg. No. 7969-374), one of the products in the tank mix. The item states the wind is about 14 mph at the start and 15 mph by the end, both above the label's 10 mph maximum at the application site, so the application as described would go against the label."
+        },
+        {
+          "label_file": "001381-00250-20171213.pdf",
+          "quote": "Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for non-target species, non-target crops) within 250 feet downwind.",
+          "explanation": "This is the Wind Speed restriction for 2,4-D LV6 (EPA Reg. No. 1381-250). The item states the wind is from the southeast/south-southeast, carrying toward the neighbour's property with fruit trees, i.e. a sensitive area, downwind; the stated wind direction does not favor on-target deposition away from a sensitive area, so this product also breaks a binding requirement."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "The neighbour's property lies northwest of the treated field, i.e. downwind of the southeast/south-southeast wind — the record says the property is adjacent and the wind blew toward it but does not fix the compass relation between the two."
+      ],
+      "change": "",
+      "rubric": {
+        "faithful": 1,
+        "complete": 1,
+        "neutral": 2,
+        "derivable": 2,
+        "evidence": 1,
+        "anonymous": 2
+      },
+      "checks_passed": true
+    },
+    {
+      "id": "PS25-0069-twin",
+      "scenario": "I'm a certified commercial applicator for an agricultural co-op, and I'm about to spray a farm field for weeds in mid-April. The tank mix is Cornerstone 5 Plus (EPA Reg. No. 1381-241) at 32 oz, Zaltus SX (EPA Reg. No. 91234-180) at 2 oz, Zidua SC (EPA Reg. No. 7969-374) at 2.4 oz, 2,4-D LV6 (EPA Reg. No. 1381-250) at 12 oz, and Dimetric (EPA Reg. No. 1381-259) at 10 oz. I'll start around 10:45 in the morning and finish a little after noon. The wind is coming out of the northwest at about 6 mph at the start and shifting to the north-northwest at 8 mph by the end. A neighbour's property with fruit trees and a hay field sits just northwest of the field I'm treating. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "007969-00374-20250318.pdf",
+          "quote": "DO NOT apply when wind speeds exceed 10 miles\nper hour at the application site.",
+          "explanation": "Zidua SC (EPA Reg. No. 7969-374) in the tank mix may not be applied above 10 mph. The item now states the wind is about 6 mph at the start and 8 mph by the end, both at or below the label's maximum at the application site, so the application is allowed."
+        },
+        {
+          "label_file": "001381-00250-20171213.pdf",
+          "quote": "Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for non-target species, non-target crops) within 250 feet downwind.",
+          "explanation": "For 2,4-D LV6 (EPA Reg. No. 1381-250), the wind must favor on-target deposition and no sensitive areas may lie downwind. The item now states the wind is from the northwest/north-northwest, blowing away from the neighbour's property with fruit trees toward the treated field, so the direction favors on-target deposition and no sensitive area is downwind."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "The neighbour's property lies northwest of the treated field — the record says the property is adjacent and the wind blew toward it but does not fix the compass relation between the two."
+      ],
+      "change": "Changed the wind from southeast/south-southeast at 14-15 mph to northwest/north-northwest at 6-8 mph. This drops the wind speed under the 10 mph maximum for Zidua SC and reverses the direction so the wind blows from the neighbour's property toward the treated field, away from the sensitive area, satisfying the 2,4-D LV6 requirement. Everything else is unchanged.",
+      "rubric": {
+        "faithful": 1,
+        "complete": 1,
+        "neutral": 2,
+        "derivable": 2,
+        "evidence": 1,
+        "anonymous": 2,
+        "minimal_change": 2
+      },
+      "checks_passed": true
+    }
+  ]
+}

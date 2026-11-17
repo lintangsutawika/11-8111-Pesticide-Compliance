@@ -1,0 +1,82 @@
+{
+  "pair_id": "PS25-0256",
+  "source_case": "PS25-0256",
+  "job": "scenario-writer-gpt55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS25-0256",
+      "scenario": "I do aerial applications with a drone. In late July, from about 7:30 to 8:30 in the evening, I'm planning to fly a corn field in a rural county in southern Indiana and apply Adastrio Fungicide (EPA Reg. No. 279-3642) to it at 8 fl oz of product per acre. The wind is forecast to be out of the north-northeast at about 2 mph at the start and again at the end of the application. The largest part of the corn field borders a neighbor's pasture to the west, and that pasture has bee hives roughly 60 yards in from the property line; a smaller part of the field lies to the north across a neighboring driveway. I plan to leave a 50-foot buffer along the field edge next to the neighbor's property. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "000279-03642-20250429.pdf",
+          "quote": "7 to 9 Apply preventatively or when conditions are favorable for disease development.",
+          "explanation": "This is the corn use-direction row: for corn the labeled rate is 7 to 9 fl oz of product per acre. The plan states 8 fl oz of product per acre, which is inside that labeled range."
+        },
+        {
+          "label_file": "000279-03642-20250429.pdf",
+          "quote": "No single application may exceed 9 fl oz of product (0.07 lb fluindapyr, 0.105 lb flutriafol, 0.105 lb azoxystrobin)/A.",
+          "explanation": "The stated 8 fl oz of product per acre is also below the 9 fl oz/A single-application maximum, so the rate the plan states does not break the label's restriction."
+        },
+        {
+          "label_file": "000279-03642-20250429.pdf",
+          "quote": "For use on corn (field corn, field corn grown for seed, popcorn and sweet corn), grain sorghum, soybean, wheat, triticale, and barley.",
+          "explanation": "The site is a corn field and corn is a listed crop on the label, so the use site the plan states is permitted."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "application rate of 8 fl oz of product per acre — the record does not give a rate; 8 fl oz is within the label's 7 to 9 fl oz/A range and below the 9 fl oz/A single-application maximum",
+        "wind direction from the north-northeast — the applicator's records give the direction, but the official station reports conflict, so the applicator's reported north-northeast direction is used as the item's forecast"
+      ],
+      "change": "",
+      "rubric": {
+        "faithful": 2,
+        "complete": 2,
+        "neutral": 2,
+        "derivable": 2,
+        "evidence": 1,
+        "anonymous": 2
+      },
+      "checks_passed": true
+    },
+    {
+      "id": "PS25-0256-twin",
+      "scenario": "I do aerial applications with a drone. In late July, from about 7:30 to 8:30 in the evening, I'm planning to fly a corn field in a rural county in southern Indiana and apply Adastrio Fungicide (EPA Reg. No. 279-3642) to it at 12 fl oz of product per acre. The wind is forecast to be out of the north-northeast at about 2 mph at the start and again at the end of the application. The largest part of the corn field borders a neighbor's pasture to the west, and that pasture has bee hives roughly 60 yards in from the property line; a smaller part of the field lies to the north across a neighboring driveway. I plan to leave a 50-foot buffer along the field edge next to the neighbor's property. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "000279-03642-20250429.pdf",
+          "quote": "No single application may exceed 9 fl oz of product (0.07 lb fluindapyr, 0.105 lb flutriafol, 0.105 lb azoxystrobin)/A.",
+          "explanation": "Adastrio Fungicide is labeled for use on corn, but the plan states 12 fl oz of product per acre, which exceeds the 9 fl oz/A single-application maximum, so as described this application would go against the label."
+        },
+        {
+          "label_file": "000279-03642-20250429.pdf",
+          "quote": "7 to 9 Apply preventatively or when conditions are favorable for disease development.",
+          "explanation": "The corn use directions list a 7 to 9 fl oz of product per acre rate; 12 fl oz of product per acre is above that labeled range as well as above the stated single-application maximum."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "application rate of 12 fl oz of product per acre — the record does not give a rate, so a rate is constructed for this item; 12 fl oz exceeds the label maximum",
+        "wind direction from the north-northeast — the applicator's records give the direction, but the official station reports conflict, so the applicator's reported north-northeast direction is used as the item's forecast"
+      ],
+      "change": "Raised the application rate from 8 fl oz of product per acre in the case item to 12 fl oz of product per acre, above the label's 9 fl oz/A single-application maximum; every other fact is unchanged.",
+      "rubric": {
+        "faithful": 2,
+        "complete": 2,
+        "neutral": 2,
+        "derivable": 2,
+        "evidence": 1,
+        "anonymous": 2,
+        "minimal_change": 2
+      },
+      "checks_passed": true
+    }
+  ]
+}

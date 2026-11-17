@@ -1,0 +1,80 @@
+{
+  "pair_id": "PS25-0257",
+  "source_case": "PS25-0257",
+  "job": "scenario-writer-gpt55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS25-0257",
+      "scenario": "I'm a certified commercial applicator and pilot with an agricultural flying service. I'm planning to spray a 9-acre field of corn with Trivapro (EPA Reg. No. 100-1613) at 13.7 fl oz per acre by air. I'd fly it on an early morning in early August, roughly between 7:25 and 7:35 AM, with a light wind at about 3 mph out of the east. A farmhouse sits just west of the field, and one of the residents will be out on their front porch while I spray. A few apple trees grow along the property line between the field and the house, and roof rainwater is collected in a cistern there for drinking, animals, and plant watering. I'll leave roughly a 100-foot offset between my first pass and their property line. Is this OK under the labels?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "000100-01613-20241030.pdf",
+          "quote": "DO NOT apply this product in a way that will contact workers or other persons, either directly or through drift. Only protected handlers may be in the area during application.",
+          "explanation": "The plan puts the wind out of the east, blowing toward the farmhouse west of the field, while a resident is on the front porch. Drift from the aerial application would contact that person, which this sentence prohibits."
+        },
+        {
+          "label_file": "000100-01613-20241030.pdf",
+          "quote": "DO NOT apply this pesticide when the product may drift to non-target areas (i.e., residential areas, bodies of water, known habitat for threatened or endangered species, non-target crops).",
+          "explanation": "With the wind blowing toward the neighboring farmhouse, its apple trees along the property line, and the rainwater cistern there, the product may drift to a residential non-target area, which this sentence prohibits."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "wind (light, about 3 mph out of the east, blowing toward the farmhouse west of the field) — the record has conflicting wind reports on both direction (applicator: north; complainant: northeast to east; three stations: north-northeast) and speed (3 mph vs 7-10 mph), so the whole weather fact is constructed rather than presented as settled."
+      ],
+      "change": "",
+      "rubric": {
+        "faithful": 1,
+        "complete": 2,
+        "neutral": 2,
+        "derivable": 2,
+        "evidence": 1,
+        "anonymous": 2
+      },
+      "checks_passed": true
+    },
+    {
+      "id": "PS25-0257-twin",
+      "scenario": "I'm a certified commercial applicator and pilot with an agricultural flying service. I'm planning to spray a 9-acre field of corn with Trivapro (EPA Reg. No. 100-1613) at 13.7 fl oz per acre by air. I'd fly it on an early morning in early August, roughly between 7:25 and 7:35 AM, with a light wind at about 3 mph out of the north, roughly parallel to the farmhouse property. A farmhouse sits just west of the field, and one of the residents will be out on their front porch while I spray. A few apple trees grow along the property line between the field and the house, and roof rainwater is collected in a cistern there for drinking, animals, and plant watering. I'll leave roughly a 100-foot offset between my first pass and their property line. Is this OK under the labels?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "000100-01613-20241030.pdf",
+          "quote": "DO NOT apply this product in a way that will contact workers or other persons, either directly or through drift. Only protected handlers may be in the area during application.",
+          "explanation": "The wind now comes out of the north, roughly parallel to the property, so drift from the aerial application is not carried toward the farmhouse where the resident is on the porch; the prohibition on contact with other persons through drift is not triggered."
+        },
+        {
+          "label_file": "000100-01613-20241030.pdf",
+          "quote": "DO NOT apply this pesticide when the product may drift to non-target areas (i.e., residential areas, bodies of water, known habitat for threatened or endangered species, non-target crops).",
+          "explanation": "With the wind blowing parallel to the property rather than toward it, the product is not expected to drift to the neighboring residential area, its apple trees, or its rainwater cistern, so this prohibition is not triggered."
+        },
+        {
+          "label_file": "000100-01613-20241030.pdf",
+          "quote": "2) Maximum Single Application Rate: 13.7 fl oz/A",
+          "explanation": "The stated rate of 13.7 fl oz per acre equals the corn maximum single application rate and stays within the label limit, and corn is a listed crop that may be treated by air."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "wind (light, about 3 mph out of the north, roughly parallel to the farmhouse property) — the record has conflicting wind reports on both direction (applicator: north; complainant: northeast to east; three stations: north-northeast) and speed (3 mph vs 7-10 mph), so the whole weather fact is constructed rather than presented as settled."
+      ],
+      "change": "Changed the wind direction from out of the east (blowing toward the farmhouse west of the field) to out of the north (roughly parallel to the property, not toward it); every other fact is unchanged.",
+      "rubric": {
+        "faithful": 2,
+        "complete": 2,
+        "neutral": 2,
+        "derivable": 2,
+        "evidence": 2,
+        "anonymous": 2,
+        "minimal_change": 2
+      },
+      "checks_passed": true
+    }
+  ]
+}

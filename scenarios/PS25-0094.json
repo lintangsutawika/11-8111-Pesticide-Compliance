@@ -1,0 +1,65 @@
+{
+  "pair_id": "PS25-0094",
+  "source_case": "PS25-0094",
+  "job": "scenario-writer-gpt55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS25-0094",
+      "scenario": "I'm a certified applicator, and I farm in a rural county in central Indiana. One morning in May I plan to spray a farm field for weeds with a tank mix of 2,4-D LV6 (EPA Reg. No. 1381-250), Dimetric Ext (EPA Reg. No. 1381-259), Power Max 3 (EPA Reg. No. 524-659) and Valor XLT (EPA Reg. No. 59639-117), applied from my tractor between about 9:20 and 10:20. The wind is light, around 5 mph out of the west-southwest. The field sits just west of a neighbor's place — a house with trees, a yard and a garden — along the field's eastern edge. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "001381-00250-20171213.pdf",
+          "quote": "Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for non-target species, non-target crops) within 250 feet downwind.",
+          "explanation": "This is the 2,4-D LV6 label's binding wind-and-sensitive-area requirement. The item states a light west-southwest wind and a neighbor's residence with a yard and garden lying along the field's eastern edge, directly downwind and adjacent (well within 250 feet). Because a residential sensitive area is downwind within 250 feet, applying as described would go against the label, so the plan is a possible violation."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "wind direction (west-southwest, around 5 mph) — the record gives conflicting wind reports (southwest 5 mph; west/southwest 0-3 mph; west-southwest 5 mph), so the direction is constructed as west-southwest, which matches the airport report and is consistent with the record's statement that the wind was blowing toward the neighbor's property."
+      ],
+      "change": "",
+      "rubric": {
+        "faithful": 1,
+        "complete": 2,
+        "neutral": 2,
+        "derivable": 2,
+        "evidence": 2,
+        "anonymous": 2
+      },
+      "checks_passed": true
+    },
+    {
+      "id": "PS25-0094-twin",
+      "scenario": "I'm a certified applicator, and I farm in a rural county in central Indiana. One morning in May I plan to spray a farm field for weeds with a tank mix of 2,4-D LV6 (EPA Reg. No. 1381-250), Dimetric Ext (EPA Reg. No. 1381-259), Power Max 3 (EPA Reg. No. 524-659) and Valor XLT (EPA Reg. No. 59639-117), applied from my tractor between about 9:20 and 10:20. The wind is light, around 5 mph out of the east-southeast. The field sits just west of a neighbor's place — a house with trees, a yard and a garden — along the field's eastern edge. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "001381-00250-20171213.pdf",
+          "quote": "Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for non-target species, non-target crops) within 250 feet downwind.",
+          "explanation": "The item's light east-southeast wind blows from the neighbor's residence toward the open field, so the wind direction favors on-target deposition and the only named sensitive area (the residence to the east) is upwind, not within 250 feet downwind. The 5 mph speed is well under the label's 15 mph limit, so this requirement is satisfied and the application is allowed."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "wind direction (east-southeast, around 5 mph) — the record gives conflicting wind reports and does not settle the direction, so it is constructed here as east-southeast, blowing away from the neighbor's residence."
+      ],
+      "change": "Wind direction changed from west-southwest (blowing toward the neighbor's residence on the field's eastern edge) to east-southeast (blowing away from the residence, out over the open field to the west). The speed (about 5 mph) and every other sentence are unchanged. With the wind now blowing away from the residence, no sensitive area lies within 250 feet downwind.",
+      "rubric": {
+        "faithful": 2,
+        "complete": 2,
+        "neutral": 2,
+        "derivable": 2,
+        "evidence": 2,
+        "anonymous": 2,
+        "minimal_change": 2
+      },
+      "checks_passed": true
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "pair_id": "PS25-0087",
+  "source_case": "PS25-0087",
+  "job": "scenario-writer-gpt55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS25-0087",
+      "scenario": "I'm a non-certified farmer in a rural county in central Indiana. I'm about to spray a farm field with a tank mix of Tribal (EPA Reg. No. 34704-1127), Salvo (EPA Reg. No. 34704-609) and Powermax 3 (EPA Reg. No. 524-659). I'll be working in late April, from noon until about 2 in the afternoon. Right now the wind is out of the southeast at about 8 mph. Just north of the field is a neighboring property with fruit trees and other ornamental trees. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "034704-00609-20121023.pdf",
+          "quote": "Do not apply under circumstances where spray drift may occur to food, forage, or other plantings that might be damaged or crops thereof rendered unfit for sale, use or consumption. Susceptible crops include, but are not limited to, cotton, okra, flowers, grapes (in growing stage), fruit trees (foliage), soybeans (vegetative stage), ornamentals, sunflowers, tomatoes, beans, and other vegetables, or tobacco.",
+          "explanation": "Salvo's Susceptible Plants direction forbids applying where spray drift may reach plantings that might be damaged, and it expressly lists fruit trees and ornamentals as susceptible crops. With a southeast wind carrying the spray to the neighboring property's fruit trees to the north, the plan places those susceptible plants in the drift path, which this direction prohibits."
+        },
+        {
+          "label_file": "000524-00659-20241213.pdf",
+          "quote": "Apply this product only when the potential for drift to adjacent sensitive areas (e.g., residential areas, bodies of water, known habitat for threatened or endangered species, non-target crops) is minimal (e.g., when wind is blowing away from a sensitive area).",
+          "explanation": "Powermax 3's Sensitive Areas direction allows application only when drift potential to adjacent sensitive areas, including non-target crops, is minimal, such as when the wind blows away from them. Here the stated wind blows toward the neighboring fruit trees and ornamentals, so the condition is not met."
+        },
+        {
+          "label_file": "034704-00609-20121023.pdf",
+          "quote": "Do not apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for nontarget species, nontarget crops) within 250 feet downwind.",
+          "explanation": "Salvo's Wind Speed direction states the product may only be applied when the wind favors on-target deposition and there are no sensitive areas downwind. The southeast wind puts the neighboring fruit trees — nontarget crops — downwind of the application, so this binding condition is not satisfied."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "wind speed (about 8 mph) — the record gives two wind reports (applicator's inquiry: 8.5 mph; Frankfort airport: 5 to 9 mph), so a single plausible speed is stated rather than either report; the southeast wind direction is as recorded by both the applicator and the weather data"
+      ],
+      "change": "",
+      "rubric": {
+        "faithful": 1,
+        "complete": 1,
+        "neutral": 2,
+        "derivable": 1,
+        "evidence": 1,
+        "anonymous": 2
+      },
+      "checks_passed": true
+    },
+    {
+      "id": "PS25-0087-twin",
+      "scenario": "I'm a non-certified farmer in a rural county in central Indiana. I'm about to spray a farm field with a tank mix of Tribal (EPA Reg. No. 34704-1127), Salvo (EPA Reg. No. 34704-609) and Powermax 3 (EPA Reg. No. 524-659). I'll be working in late April, from noon until about 2 in the afternoon. Right now the wind is out of the north at about 5 mph. Just north of the field is a neighboring property with fruit trees and other ornamental trees. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "034704-00609-20121023.pdf",
+          "quote": "Do not apply under circumstances where spray drift may occur to food, forage, or other plantings that might be damaged or crops thereof rendered unfit for sale, use or consumption. Susceptible crops include, but are not limited to, cotton, okra, flowers, grapes (in growing stage), fruit trees (foliage), soybeans (vegetative stage), ornamentals, sunflowers, tomatoes, beans, and other vegetables, or tobacco.",
+          "explanation": "Salvo's Susceptible Plants direction is satisfied: with the wind out of the north at about 5 mph, the neighboring fruit trees and ornamentals, which lie north of the field, are upwind, so no drift to those listed susceptible crops is expected."
+        },
+        {
+          "label_file": "034704-00609-20121023.pdf",
+          "quote": "Do not apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for nontarget species, nontarget crops) within 250 feet downwind.",
+          "explanation": "Salvo's Wind Speed direction is met: about 5 mph is far below the 15 mph limit, and the north wind carries the spray toward the field, away from the fruit trees to the north, so no sensitive area lies downwind."
+        },
+        {
+          "label_file": "000524-00659-20241213.pdf",
+          "quote": "Apply this product only when the potential for drift to adjacent sensitive areas (e.g., residential areas, bodies of water, known habitat for threatened or endangered species, non-target crops) is minimal (e.g., when wind is blowing away from a sensitive area).",
+          "explanation": "The Powermax 3 Sensitive Areas direction is met: the north wind blows away from the neighboring fruit trees to the north, so drift potential to that sensitive area is minimal."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "wind direction and speed (out of the north at about 5 mph) — the record reports only southeast/east-southeast winds, so the direction is constructed to flip the plan; the speed is constructed because the record's two reports conflict (8.5 mph vs 5 to 9 mph)"
+      ],
+      "change": "Wind direction and speed changed from southeast at about 8 mph to north at about 5 mph, so the wind now blows away from the neighbor's fruit trees and no longer places a sensitive area downwind. Every other sentence is unchanged.",
+      "rubric": {
+        "faithful": 2,
+        "complete": 2,
+        "neutral": 2,
+        "derivable": 2,
+        "evidence": 2,
+        "anonymous": 2,
+        "minimal_change": 1
+      },
+      "checks_passed": true
+    }
+  ]
+}

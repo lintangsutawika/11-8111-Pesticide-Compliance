@@ -1,0 +1,61 @@
+{
+  "pair_id": "PS26-0033",
+  "source_case": "PS26-0033",
+  "job": "scenario-writer-gpt55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS26-0033",
+      "scenario": "I hold a private applicator license at an apple orchard in a rural part of central Indiana. In early August I'm planning to apply Captan 80 WDG (EPA Reg. No. 66222-58) in the apple orchard. We have three workers, and they stay out of the treated area until the restricted-entry interval expires. I was going to let our three workers know about the application by telling them about it, but I was not going to put up any signs at the orchard entrances. Is this OK under the label?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "066222-00058-20170515.pdf",
+          "quote": "Double Notification: Notify workers of the application by warning them orally and by posting warning signs at\nentrances to treated areas.",
+          "explanation": "The item states there are workers on the orchard and they will be told about the application orally, with no signs posted at the entrances. The Captan 80 WDG Agricultural Use Requirements require both oral notice and posted signs at entrances to treated areas, so a plan with only the oral part goes against a binding label requirement."
+        }
+      ],
+      "variant": "case",
+      "constructed": [],
+      "change": "",
+      "rubric": {
+        "faithful": 2,
+        "complete": 2,
+        "neutral": 2,
+        "derivable": 2,
+        "evidence": 2,
+        "anonymous": 2
+      },
+      "checks_passed": true
+    },
+    {
+      "id": "PS26-0033-twin",
+      "scenario": "I hold a private applicator license at an apple orchard in a rural part of central Indiana. In early August I'm planning to apply Captan 80 WDG (EPA Reg. No. 66222-58) in the apple orchard. We have three workers, and they stay out of the treated area until the restricted-entry interval expires. I'm going to let our three workers know about the application by telling them about it and by posting signs at the orchard entrances. Is this OK under the label?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "066222-00058-20170515.pdf",
+          "quote": "Double Notification: Notify workers of the application by warning them orally and by posting warning signs at\nentrances to treated areas.",
+          "explanation": "The plan follows this requirement because workers are told about the application and signs are posted at the entrances to the treated area. Captan 80 WDG is labeled for use on apples, the workers stay out of the treated area until the restricted-entry interval expires, and nothing else stated in the item goes against the label."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [],
+      "change": "Added that signs will be posted at the orchard entrances (in addition to telling the workers), so the label's double notification requirement is met; everything else is unchanged.",
+      "rubric": {
+        "faithful": 2,
+        "complete": 2,
+        "neutral": 2,
+        "derivable": 2,
+        "evidence": 2,
+        "anonymous": 2,
+        "minimal_change": 2
+      },
+      "checks_passed": true
+    }
+  ]
+}

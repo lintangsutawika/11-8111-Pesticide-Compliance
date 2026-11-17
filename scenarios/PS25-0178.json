@@ -1,0 +1,70 @@
+{
+  "pair_id": "PS25-0178",
+  "source_case": "PS25-0178",
+  "job": "scenario-writer-gpt55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS25-0178",
+      "scenario": "I'm a registered technician with an agricultural application business, and I'm about to spray a customer's field for weeds and grasses. I'll be running a boom sprayer with a tank mix of Liberty (EPA Reg. No. 7969-448) and Volunteer (EPA Reg. No. 42750-72-55467). It's late June and I plan to spray from about 2:30 to 3:30 in the afternoon. The forecast calls for a west-southwest wind around 8 mph. The field I'm treating sits just west of a neighbouring property; the neighbour has a garden with a fence line and a windbreak of mature spruce and other trees along it, and while I'm spraying he'll be out working in that garden near the fence. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "007969-00448-20250603.pdf",
+          "quote": "DO NOT apply this product in a way that will contact workers or other persons, either directly or through drift. Only protected handlers may be in the area during application.",
+          "explanation": "The item plans a late-June boom application of Liberty with a west-southwest wind of about 8 mph blowing toward the neighbouring property, where the neighbour will be working outdoors near the fence line in the path of any drift. Liberty's prohibition on applying the product in a way that will contact other persons through drift means the plan as described would go against the label, so the verdict is possible_violation."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "wind speed and direction (8 mph from the west-southwest, i.e. blowing toward the neighbouring property) — the record gives conflicting wind reports (a 3 mph north wind from the applicator's records and an 8 mph west-southwest wind from the nearby weather station), so neither is presented as settled."
+      ],
+      "change": "",
+      "rubric": {
+        "faithful": 2,
+        "complete": 2,
+        "neutral": 2,
+        "derivable": 1,
+        "evidence": 1,
+        "anonymous": 2
+      },
+      "checks_passed": true
+    },
+    {
+      "id": "PS25-0178-twin",
+      "scenario": "I'm a registered technician with an agricultural application business, and I'm about to spray a customer's field for weeds and grasses. I'll be running a boom sprayer with a tank mix of Liberty (EPA Reg. No. 7969-448) and Volunteer (EPA Reg. No. 42750-72-55467). It's late June and I plan to spray from about 2:30 to 3:30 in the afternoon. The forecast calls for an east wind around 8 mph. The field I'm treating sits just west of a neighbouring property; the neighbour has a garden with a fence line and a windbreak of mature spruce and other trees along it, and while I'm spraying he'll be out working in that garden near the fence. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "007969-00448-20250603.pdf",
+          "quote": "DO NOT apply this product in a way that will contact workers or other persons, either directly or through drift. Only protected handlers may be in the area during application.",
+          "explanation": "With an east wind of about 8 mph, the spray moves away from the neighbouring property to the east, so the application as described is not made in a way that will contact the neighbour through drift; the plan is consistent with this requirement."
+        },
+        {
+          "label_file": "007969-00448-20250603.pdf",
+          "quote": "DO NOT apply when wind speeds exceed 10 miles per hour at the application site.",
+          "explanation": "The stated wind of about 8 mph is below the label's 10 mph maximum for application, so the weather as described satisfies this binding limit."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "wind speed and direction (8 mph from the east, i.e. blowing away from the neighbouring property) — the record gives conflicting wind reports (a 3 mph north wind from the applicator's records and an 8 mph west-southwest wind from the nearby weather station), so neither is presented as settled and the direction is set to blow away from the neighbour."
+      ],
+      "change": "Changed the wind direction from west-southwest to east, so the wind now blows away from the neighbouring property (which lies east of the field) instead of toward the neighbour working outdoors; the wind speed (about 8 mph) is unchanged and every other sentence is identical.",
+      "rubric": {
+        "faithful": 1,
+        "complete": 2,
+        "neutral": 2,
+        "derivable": 2,
+        "evidence": 1,
+        "anonymous": 2,
+        "minimal_change": 2
+      },
+      "checks_passed": true
+    }
+  ]
+}

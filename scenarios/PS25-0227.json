@@ -1,0 +1,85 @@
+{
+  "pair_id": "PS25-0227",
+  "source_case": "PS25-0227",
+  "job": "scenario-writer-gpt55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS25-0227",
+      "scenario": "I'm a certified commercial applicator, and I'm about to fly a tank mix onto a corn field in mid-July, in the early afternoon between 1 and 1:45 PM. It's a clear, dry afternoon with no rain. I'll apply Veltyma (EPA Reg. No. 7969-409), Province II (EPA Reg. No. 100-1295-55467) and Pacesetter (EPA Reg. No. 84059-21), plus a surfactant, by air. The wind is out of the south, so it's blowing north, straight toward the neighboring place. That property sits just north of the field and has a house, a lawn, a small open horse pasture with horses in it, and trees, and someone is out mowing the lawn on that side. A county road and a few more homes are off to the north and northwest beyond it. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "007969-00409-20201112.pdf",
+          "quote": "DO NOT apply this product in a way that will contact work-\ners or other persons, either directly or through drift. Only\nprotected handlers may be in the area during application.",
+          "explanation": "Veltyma is in the tank mix being flown on the corn field. The item states the wind is out of the south blowing north straight toward the neighboring property, where a person is out mowing the lawn on that side. An aerial release with the wind carrying toward that person is an application in a way that would contact another person through drift, which this direction forbids."
+        },
+        {
+          "label_file": "007969-00409-20201112.pdf",
+          "quote": "Apply only when the potential for drift to adjacent sensi-\ntive areas (e.g. bodies of water or nontarget crops) is\nminimal and when wind is blowing away from sensitive\nareas.",
+          "explanation": "This is Veltyma's Spray Drift Management direction. The stated south wind blowing north carries drift toward the adjacent residential property (house, lawn, horse pasture and a person mowing) just north of the field; the wind is blowing toward a sensitive area, not away from it, so this binding condition is not met."
+        },
+        {
+          "label_file": "000100-01295-20250703.pdf",
+          "quote": "Do not apply this product in a way that will contact workers or other persons, either directly\nor through drift. Only protected handlers may be in the area during application.",
+          "explanation": "Province II is also in the tank mix. With the wind blowing north toward the neighbor's lawn where a person is mowing, the aerial application as described would contact another person through drift, which this direction forbids."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "wind direction (out of the south, blowing north toward the neighboring property) — the record does not give any wind direction or speed"
+      ],
+      "change": "",
+      "rubric": {
+        "faithful": 2,
+        "complete": 2,
+        "neutral": 2,
+        "derivable": 2,
+        "evidence": 1,
+        "anonymous": 2
+      },
+      "checks_passed": true
+    },
+    {
+      "id": "PS25-0227-twin",
+      "scenario": "I'm a certified commercial applicator, and I'm about to fly a tank mix onto a corn field in mid-July, in the early afternoon between 1 and 1:45 PM. It's a clear, dry afternoon with no rain. I'll apply Veltyma (EPA Reg. No. 7969-409), Province II (EPA Reg. No. 100-1295-55467) and Pacesetter (EPA Reg. No. 84059-21), plus a surfactant, by air. The wind is out of the north, so it's blowing south, away from the neighboring place. That property sits just north of the field and has a house, a lawn, a small open horse pasture with horses in it, and trees, and someone is out mowing the lawn on that side. A county road and a few more homes are off to the north and northwest beyond it. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "007969-00409-20201112.pdf",
+          "quote": "Apply only when the potential for drift to adjacent sensi-\ntive areas (e.g. bodies of water or nontarget crops) is\nminimal and when wind is blowing away from sensitive\nareas.",
+          "explanation": "With the wind out of the north blowing south, the wind is blowing away from the neighboring property (house, lawn, horse pasture and the person mowing) north of the corn field, so Veltyma's Spray Drift Management condition is satisfied."
+        },
+        {
+          "label_file": "007969-00409-20201112.pdf",
+          "quote": "DO NOT apply this product in a way that will contact work-\ners or other persons, either directly or through drift. Only\nprotected handlers may be in the area during application.",
+          "explanation": "With the wind out of the north blowing south, drift from the aerial application is carried away from the person mowing on the neighboring property north of the field, so Veltyma's prohibition on contacting other persons through drift is not violated."
+        },
+        {
+          "label_file": "000100-01295-20250703.pdf",
+          "quote": "Do not apply this product in a way that will contact workers or other persons, either directly\nor through drift. Only protected handlers may be in the area during application.",
+          "explanation": "With the north wind blowing drift south, away from the person mowing to the north, no other person would be contacted through drift, so Province II's direction is satisfied."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "wind direction (out of the north, blowing south away from the neighboring property) — the record does not give any wind direction or speed"
+      ],
+      "change": "Changed only the wind direction, from out of the south blowing north toward the neighboring property to out of the north blowing south away from it; the neighbor, the person mowing on that side and all other facts are unchanged.",
+      "rubric": {
+        "faithful": 1,
+        "complete": 2,
+        "neutral": 2,
+        "derivable": 1,
+        "evidence": 1,
+        "anonymous": 2,
+        "minimal_change": 2
+      },
+      "checks_passed": true
+    }
+  ]
+}

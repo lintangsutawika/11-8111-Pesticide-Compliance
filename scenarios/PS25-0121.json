@@ -1,0 +1,77 @@
+{
+  "pair_id": "PS25-0121",
+  "source_case": "PS25-0121",
+  "job": "scenario-writer-gpt55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS25-0121",
+      "scenario": "I work on a farm in northern Indiana and I'm not a certified applicator. In the middle of May, from about 2 to 3 in the afternoon, I'm going to spray two farm fields with a tank mix of Round Up Power Max 3 (EPA Reg. No. 524-659) at 22 ounces per acre and Lo-Vol 4 2,4-D (EPA Reg. No. 42750-15) at 32 ounces per acre. The forecast is about 60 to 63 degrees with a 5.75 mph wind out of the east. A rural residence with tulip, pecan and cherry trees and other vegetation sits about 150 feet west of the fields, straight downwind of where I'll be spraying. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "explanation": "This is the Lo-Vol 4 (2,4-D) label's binding wind-speed/sensitive-area requirement. In the item the wind is out of the east and a residence with tulip, pecan and cherry trees and other vegetation sits about 150 feet west, straight downwind, so the wind does not favor on-target deposition and a sensitive area (a residential area) lies within 250 feet downwind. That makes the planned application go against the label.",
+          "label_file": "042750-00015-20240718.pdf",
+          "quote": "DO NOT apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors on-target deposition and are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for nontarget species, nontarget crops) within 250 feet downwind."
+        },
+        {
+          "explanation": "The Round Up Power Max 3 (glyphosate) label permits application only when drift potential to adjacent sensitive areas is minimal, e.g. when wind blows away from them. Here the east wind blows toward the residence 150 feet downwind, so drift potential to that residential sensitive area is not minimal — a second binding requirement the plan breaks.",
+          "label_file": "000524-00659-20241213.pdf",
+          "quote": "Apply this product only when the potential for drift to adjacent sensitive areas (e.g., residential areas, bodies of water, known habitat for threatened or endangered species, non-target crops) is minimal (e.g., when wind is blowing away from a sensitive area)."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "Wind direction and speed (about 5.75 mph out of the east) — the record gives two conflicting reports: the applicator's spray record says SSW 10 mph while the Huntington weather station says ESE/ENE about 5.75 mph, so neither is presented as settled.",
+        "Compass location and distance of the neighbouring residence (about 150 feet west of the treated fields) — the record only establishes that the complainant's property was adjacent to the treated fields and west of them (drift gradient moved west); it gives no exact distance."
+      ],
+      "change": "",
+      "rubric": {
+        "faithful": 2,
+        "complete": 2,
+        "neutral": 2,
+        "derivable": 2,
+        "evidence": 2,
+        "anonymous": 2
+      },
+      "checks_passed": true
+    },
+    {
+      "id": "PS25-0121-twin",
+      "scenario": "I work on a farm in northern Indiana and I'm not a certified applicator. In the middle of May, from about 2 to 3 in the afternoon, I'm going to spray two farm fields with a tank mix of Round Up Power Max 3 (EPA Reg. No. 524-659) at 22 ounces per acre and Lo-Vol 4 2,4-D (EPA Reg. No. 42750-15) at 32 ounces per acre. The forecast is about 60 to 63 degrees with a 5.75 mph wind out of the west. A rural residence with tulip, pecan and cherry trees and other vegetation sits about 150 feet west of the fields, straight upwind of where I'll be spraying. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "explanation": "The Lo-Vol 4 (2,4-D) requirement is satisfied: the 5.75 mph wind is below the 15 mph maximum, the wind out of the west blows the spray onto the target fields rather than toward the residence, and the residence about 150 feet west is now upwind, so no sensitive area lies within 250 feet downwind.",
+          "label_file": "042750-00015-20240718.pdf",
+          "quote": "DO NOT apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors on-target deposition and are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for nontarget species, nontarget crops) within 250 feet downwind."
+        },
+        {
+          "explanation": "The Round Up Power Max 3 (glyphosate) requirement is satisfied: the wind now blows away from the residential sensitive area to the west, so the potential for drift to that adjacent sensitive area is minimal, as the label requires.",
+          "label_file": "000524-00659-20241213.pdf",
+          "quote": "Apply this product only when the potential for drift to adjacent sensitive areas (e.g., residential areas, bodies of water, known habitat for threatened or endangered species, non-target crops) is minimal (e.g., when wind is blowing away from a sensitive area)."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "Wind direction and speed (about 5.75 mph out of the west) — the record gives two conflicting reports: the applicator's spray record says SSW 10 mph while the Huntington weather station says ESE/ENE about 5.75 mph, so neither is presented as settled.",
+        "Compass location and distance of the neighbouring residence (about 150 feet west of the treated fields) — the record only establishes that the complainant's property was adjacent to the treated fields and west of them (drift gradient moved west); it gives no exact distance."
+      ],
+      "change": "Flipped the wind direction so it blows out of the west instead of out of the east. The residence with tulip, pecan and cherry trees stays about 150 feet west of the fields, so the wind now blows away from it and the sensitive area is upwind, not within 250 feet downwind.",
+      "rubric": {
+        "faithful": 2,
+        "complete": 2,
+        "neutral": 2,
+        "derivable": 2,
+        "evidence": 2,
+        "anonymous": 2,
+        "minimal_change": 2
+      },
+      "checks_passed": true
+    }
+  ]
+}

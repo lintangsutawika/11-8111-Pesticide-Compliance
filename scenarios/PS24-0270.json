@@ -1,0 +1,77 @@
+{
+  "pair_id": "PS24-0270",
+  "source_case": "PS24-0270",
+  "job": "scenario-writer-gpt55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS24-0270",
+      "scenario": "I hold a registered technician license and work for a contractor that does roadside vegetation management. In late May we're scheduled to treat the weeds along a state highway right-of-way in northern Indiana, and I'm the one who'll make the pass. The tank mix is Method 240SL (EPA Reg. No. 432-1565) at 6.4 oz, Escort XP (EPA Reg. No. 432-1549) at 0.32 oz, Elite Platinum surfactant at 6.4 oz per 25 gal, and Elite Secure Ultra drift retardant at 1 oz per 25 gal. A soybean field lies just south of the right-of-way edge. The job window runs from 6 in the morning until 8 at night. From mid-morning on, the forecast is for a steady 15 to 23 mph north wind, gusting higher, with temperatures rising from the low 80s to the mid-80s. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "000432-01565-20221028.pdf",
+          "quote": "Do not apply or otherwise permit this product or sprays containing this product to come into contact with any non-target crop or desirable vegetation.",
+          "explanation": "The soybean field south of the right-of-way is a non-target crop. The planned north wind carries spray from the treatment site southward onto that non-target crop, so applying Method 240SL as planned would permit it to come into contact with a non-target crop, which this requirement prohibits."
+        },
+        {
+          "label_file": "000432-01549-20210224.pdf",
+          "quote": "Do not apply when wind speeds exceed 10 miles per hour at the application site.",
+          "explanation": "The plan states a steady 15 to 23 mph wind at the application site, which is above the 10 mph maximum set for applications of Escort XP, so applying under those conditions would go against the label."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "compass direction of the neighboring soybean field (south of the right-of-way) — the record says the field is adjacent to the right-of-way but not which side it is on",
+        "wind direction and speed (north wind, 15 to 23 mph) — the record gives conflicting reports (applicator's PII: NW 3 mph at start, NE 13 mph at end; airport weather data: S/SSW 15 to 23 mph), so the fact is constructed rather than presented as settled"
+      ],
+      "change": "",
+      "rubric": {
+        "faithful": 2,
+        "complete": 0,
+        "neutral": 2,
+        "derivable": 0,
+        "evidence": 1,
+        "anonymous": 2
+      },
+      "checks_passed": true
+    },
+    {
+      "id": "PS24-0270-twin",
+      "scenario": "I hold a registered technician license and work for a contractor that does roadside vegetation management. In late May we're scheduled to treat the weeds along a state highway right-of-way in northern Indiana, and I'm the one who'll make the pass. The tank mix is Method 240SL (EPA Reg. No. 432-1565) at 6.4 oz, Escort XP (EPA Reg. No. 432-1549) at 0.32 oz, Elite Platinum surfactant at 6.4 oz per 25 gal, and Elite Secure Ultra drift retardant at 1 oz per 25 gal. A soybean field lies just south of the right-of-way edge. The job window runs from 6 in the morning until 8 at night. From mid-morning on, the forecast is for a steady 4 to 7 mph south wind, with temperatures rising from the low 80s to the mid-80s. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "000432-01549-20210224.pdf",
+          "quote": "Do not apply when wind speeds exceed 10 miles per hour at the application site.",
+          "explanation": "The plan's steady 4 to 7 mph wind is below the 10 mph maximum, so this Escort XP requirement is satisfied."
+        },
+        {
+          "label_file": "000432-01565-20221028.pdf",
+          "quote": "Do not apply or otherwise permit this product or sprays containing this product to come into contact with any non-target crop or desirable vegetation.",
+          "explanation": "The soybean field south of the right-of-way is a non-target crop, and the south wind blows from the soybeans toward the right-of-way, carrying spray away from the non-target crop. Because the application does not permit the spray to come into contact with the non-target crop, this binding Method 240SL restriction is satisfied."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "compass direction of the neighboring soybean field (south of the right-of-way) — the record says the field is adjacent to the right-of-way but not which side it is on",
+        "wind direction and speed (south wind, 4 to 7 mph) — the record gives conflicting reports (applicator's PII: NW 3 mph at start, NE 13 mph at end; airport weather data: S/SSW 15 to 23 mph), so the fact is constructed rather than presented as settled"
+      ],
+      "change": "Changed the wind from a north wind of 15 to 23 mph to a steady south wind of 4 to 7 mph, so the wind now blows from the soybean field toward the right-of-way (away from the non-target crop) and stays under Escort XP's 10 mph maximum.",
+      "rubric": {
+        "faithful": 2,
+        "complete": 1,
+        "neutral": 2,
+        "derivable": 2,
+        "evidence": 2,
+        "anonymous": 2,
+        "minimal_change": 2
+      },
+      "checks_passed": true
+    }
+  ]
+}

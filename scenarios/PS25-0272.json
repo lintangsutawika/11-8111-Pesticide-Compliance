@@ -1,0 +1,65 @@
+{
+  "pair_id": "PS25-0272",
+  "source_case": "PS25-0272",
+  "job": "scenario-writer-gpt55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS25-0272",
+      "scenario": "I'm a certified applicator and I farm a soybean field here in northern Indiana. In early August I'm planning to spray that field with Liberty 280 SL (EPA Reg. No. 7969-448) at 32 oz per acre to control weeds. The soybeans are LibertyLink. I'll be making the application with a drone, starting around 7 in the morning and finishing by about 11. At the start it's forecast to be calm, 0 mph, and by late morning about 5 mph out of the south. Residential properties with yard plantings border the field along its north side. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "007969-00448-20250603.pdf",
+          "quote": "• DO NOT apply when winds are gusty or when condi- thorough agitation at all times until contents of the tank are tions will favor movement of spray particles off the sprayed. If the spray mixture is allowed to settle, thorough desired spray target.",
+          "explanation": "This Application Restrictions bullet binds the applicator: an application must not be made when conditions favor movement of spray particles off the target. In the scenario the soybean field is just south of the residential properties, and the wind is out of the south — blowing from the field toward those homes — so the conditions favor off-target movement to the adjacent residential area. That makes the described application a possible violation."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "the soybeans are LibertyLink (glufosinate-resistant) — the record does not state the soybean variety, and postemergence Liberty 280 SL use is limited to LibertyLink or glufosinate-resistant soybeans"
+      ],
+      "change": "",
+      "rubric": {
+        "faithful": 1,
+        "complete": 2,
+        "neutral": 2,
+        "derivable": 2,
+        "evidence": 1,
+        "anonymous": 2
+      },
+      "checks_passed": true
+    },
+    {
+      "id": "PS25-0272-twin",
+      "scenario": "I'm a certified applicator and I farm a soybean field here in northern Indiana. In early August I'm planning to spray that field with Liberty 280 SL (EPA Reg. No. 7969-448) at 32 oz per acre to control weeds. The soybeans are LibertyLink. I'll be making the application with a drone, starting around 7 in the morning and finishing by about 11. It's forecast to stay around 5 to 6 mph out of the north through the morning. Residential properties with yard plantings border the field along its north side. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "007969-00448-20250603.pdf",
+          "quote": "• DO NOT apply when winds are gusty or when condi- thorough agitation at all times until contents of the tank are tions will favor movement of spray particles off the sprayed. If the spray mixture is allowed to settle, thorough desired spray target.",
+          "explanation": "With the wind now out of the north, it carries spray away from the residential properties that sit north of the field, and it is a light steady wind rather than a gusty one, so conditions no longer favor movement of spray particles off the desired spray target. The application satisfies this Application Restrictions bullet; the rate of 32 oz per acre is within the 29 to 43 fl ozs/A in-crop range for LibertyLink soybean, so the described plan is allowed."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "the soybeans are LibertyLink (glufosinate-resistant) — the record does not state the soybean variety, and postemergence Liberty 280 SL use is limited to LibertyLink or glufosinate-resistant soybeans"
+      ],
+      "change": "Wind direction flipped: the case item has the wind out of the south (blowing toward the residential properties north of the field), and the twin has it out of the north (blowing away from those homes). The calm 0 mph start reading was also replaced with a light, steady north wind so that no windless start remains.",
+      "rubric": {
+        "faithful": 2,
+        "complete": 2,
+        "neutral": 2,
+        "derivable": 2,
+        "evidence": 1,
+        "anonymous": 2,
+        "minimal_change": 1
+      },
+      "checks_passed": true
+    }
+  ]
+}

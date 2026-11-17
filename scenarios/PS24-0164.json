@@ -1,0 +1,67 @@
+{
+  "pair_id": "PS24-0164",
+  "source_case": "PS24-0164",
+  "job": "scenario-writer-gpt55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS24-0164",
+      "scenario": "I farm a couple of fields and hold a private applicator license. Late this month, in late May, I'm planning to spray a farm field that sits just south of a neighboring property, starting around 10 in the morning. I'll pull a tank mix of Resicore (EPA Reg. No. 62719-693), Atrazine 4L (EPA Reg. No. 66222-36) and Buccaneer 5 (EPA Reg. No. 55467-15) with a pull-behind sprayer. The forecast is for a 6 to 8 mph wind out of the southeast, and that neighboring place — a house with a garden and an apple tree about 25 to 30 feet from the field edge — sits north of the field right in the path of that wind. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "055467-00015-20180920.pdf",
+          "quote": "The pesticide must only be applied when the potential for drift to adjacent sensitive areas (e.g. residential areas, bodies of water, known habitat for threatened or endangered species, non-target crops) is minimal (e.g. when wind is blowing away from the sensitive areas).",
+          "explanation": "This is the Buccaneer 5 (EPA Reg. No. 55467-15) 'SENSITIVE AREAS' requirement and it is binding ('must only be applied'). The item states a neighbouring residence with a garden and apple tree 25 to 30 feet from the field edge, and a 6 to 8 mph wind out of the southeast that carries spray toward that home. Because the drift potential toward the adjacent residential sensitive area is not minimal — the wind is blowing toward it, not away — the planned application does not meet this requirement, giving possible_violation."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "Neighboring home/garden compass position (north of the field) — the record only says the field lies south of the property, so the neighbour is placed directly across the field edge to the north of the treated field.",
+        "Wind direction relationship to the neighbour (southeast wind blowing the spray toward the home) — the record reports the wind as from the southeast toward the property; the compass arrangement of field and home is set here so the item is decidable."
+      ],
+      "change": "",
+      "rubric": {
+        "faithful": 1,
+        "complete": 1,
+        "neutral": 2,
+        "derivable": 2,
+        "evidence": 2,
+        "anonymous": 2
+      },
+      "checks_passed": true
+    },
+    {
+      "id": "PS24-0164-twin",
+      "scenario": "I farm a couple of fields and hold a private applicator license. Late this month, in late May, I'm planning to spray a farm field that sits just south of a neighboring property, starting around 10 in the morning. I'll pull a tank mix of Resicore (EPA Reg. No. 62719-693), Atrazine 4L (EPA Reg. No. 66222-36) and Buccaneer 5 (EPA Reg. No. 55467-15) with a pull-behind sprayer. The forecast is for a 6 to 8 mph wind out of the north, blowing down toward the south, so it carries away from that neighboring place — a house with a garden and an apple tree about 25 to 30 feet from the field edge — which sits north of the field. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "055467-00015-20180920.pdf",
+          "quote": "The pesticide must only be applied when the potential for drift to adjacent sensitive areas (e.g. residential areas, bodies of water, known habitat for threatened or endangered species, non-target crops) is minimal (e.g. when wind is blowing away from the sensitive areas).",
+          "explanation": "This binding Buccaneer 5 (EPA Reg. No. 55467-15) 'SENSITIVE AREAS' requirement is now satisfied: the item states a 6 to 8 mph wind out of the north blowing south, away from the neighbouring residence/garden to the north, so drift potential toward the adjacent sensitive area is minimal. The stated 6 to 8 mph wind is also within every binding wind limit on the products (Atrazine 4L ground boom: do not apply when wind speeds exceed 10 mph; Resicore: do not apply when wind velocity exceeds 15 mph), and no other stated fact breaks a label requirement, so the plan is allowed."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "Neighboring home/garden compass position (north of the field) — the record only says the field lies south of the property, so the neighbour is placed directly across the field edge to the north of the treated field.",
+        "Wind direction relationship to the neighbour (north wind blowing the spray away from the home) — the record reports the wind as from the southeast toward the property; the compass arrangement of field and home is set here so the item is decidable."
+      ],
+      "change": "Wind direction flipped from out of the southeast (blowing toward the neighbouring home/garden to the north) to out of the north at the same 6 to 8 mph, so the wind now blows away from the sensitive residential area. Everything else in the message is unchanged.",
+      "rubric": {
+        "faithful": 2,
+        "complete": 1,
+        "neutral": 2,
+        "derivable": 2,
+        "evidence": 2,
+        "anonymous": 2,
+        "minimal_change": 2
+      },
+      "checks_passed": true
+    }
+  ]
+}

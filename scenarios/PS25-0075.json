@@ -1,0 +1,66 @@
+{
+  "pair_id": "PS25-0075",
+  "source_case": "PS25-0075",
+  "job": "scenario-writer-gpt55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS25-0075",
+      "scenario": "I'm an applicator on a farm in southern Indiana, and I work under a supervisor. I'm about to spray a field with Fierce MTZ (EPA Reg. No. 59639-236). Just north of the field sits a residential property with trees and other broadleaf plants. I'll be spraying this evening, around 9 p.m. in late March, and the wind is out of the south at about 8 to 11 mph, blowing toward that property. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "059639-00236-20250521.pdf",
+          "quote": "Do not apply when weather conditions favor spray drift from treated areas.",
+          "explanation": "This is a binding restriction on the Fierce MTZ (EPA Reg. No. 59639-236) label. The wind out of the south at about 8 to 11 mph blows toward the residential property with trees and broadleaf plants north of the field, so weather conditions favor spray drift toward a sensitive area. As described, the application goes against this label restriction."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "direction of the neighbouring residential property relative to the field (north) — the record does not say which side of the field the property lies on, only that the south wind was blowing toward it",
+        "wind speed stated as a single value of about 8 to 11 mph out of the south — three nearby stations reported 8.05, 10.35 and 11.50 mph, all from the south, so the record does not settle one figure"
+      ],
+      "change": "",
+      "rubric": {
+        "faithful": 1,
+        "complete": 2,
+        "neutral": 2,
+        "derivable": 2,
+        "evidence": 2,
+        "anonymous": 2
+      },
+      "checks_passed": true
+    },
+    {
+      "id": "PS25-0075-twin",
+      "scenario": "I'm an applicator on a farm in southern Indiana, and I work under a supervisor. I'm about to spray a field with Fierce MTZ (EPA Reg. No. 59639-236). Just north of the field sits a residential property with trees and other broadleaf plants. I'll be spraying this evening, around 9 p.m. in late March, and the wind is out of the north at about 8 to 11 mph, blowing away from that property. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "059639-00236-20250521.pdf",
+          "quote": "Do not apply when weather conditions favor spray drift from treated areas.",
+          "explanation": "This binding restriction is satisfied in the twin: with the wind out of the north, it blows away from the residential property with trees and broadleaf plants to the north of the field, so weather conditions do not favor spray drift toward that sensitive area. No other stated fact goes against a binding requirement on this label."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "direction of the neighbouring residential property relative to the field (north) — the record does not say which side of the field the property lies on, only that the south wind was blowing toward it"
+      ],
+      "change": "Changed the wind direction from out of the south (blowing toward the residential property) to out of the north (blowing away from it), so the potential for drift to the sensitive area is minimal. Everything else is the same.",
+      "rubric": {
+        "faithful": 1,
+        "complete": 2,
+        "neutral": 2,
+        "derivable": 2,
+        "evidence": 2,
+        "anonymous": 2,
+        "minimal_change": 2
+      },
+      "checks_passed": true
+    }
+  ]
+}

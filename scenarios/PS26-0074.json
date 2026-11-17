@@ -1,0 +1,66 @@
+{
+  "pair_id": "PS26-0074",
+  "source_case": "PS26-0074",
+  "job": "scenario-writer-gpt55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS26-0074",
+      "scenario": "I'm a registered technician with a pest control company. I'm about to treat the exterior perimeter of a house and garage for ants using DeltaDust (EPA Reg. No. 432-772), a deltamethrin dust, applied with a bulb duster as an exterior crack-and-crevice perimeter treatment. It's early February in northern Indiana and there are several inches of snow and ice on the ground next to the foundation. Is this OK under the label?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "000432-00772-20160805.pdf",
+          "quote": "PERIMETER TREATMENT: Use K-Othrine Dust Insecticide as a residual treatment for control of ants, bees, centipedes, cockroaches, crickets, firebrats, fleas, ground beetles, millipedes, scorpions, silverfish, slugs, sowbugs, spiders, ticks, and wasps. Make a residual treatment around windows and doors, porches, screens, eaves, patios, garages, under stairways, in crawl spaces, and other areas where pests hide. To help prevent the invasion of buildings and structures by these pests, apply thoroughly and uniformly to the foundation and crawl spaces where pests are active and may find entrance.",
+          "explanation": "DeltaDust is labeled for outdoor perimeter treatment of ants, and it lists garages and foundation treatment among the permitted exterior sites, with application by hand or power duster. The scenario's exterior crack-and-crevice perimeter treatment of a house and garage for ants therefore matches the label's outdoor use directions. The label's only weather restriction is on rain and runoff (Application Restrictions), and it contains no prohibition on applications when snow or ice is present, so the planned early-February application with snow on the ground follows the label."
+        },
+        {
+          "label_file": "000432-00772-20160805.pdf",
+          "quote": "Do not make applications during rain.",
+          "explanation": "This Application Restriction limits the product to applications when it is not raining. Because the record's application was made over frozen, snow-covered ground rather than during rain, this binding restriction is not triggered, confirming the winter perimeter application is allowed."
+        }
+      ],
+      "variant": "case",
+      "constructed": [],
+      "change": "",
+      "rubric": {
+        "faithful": 2,
+        "complete": 2,
+        "neutral": 2,
+        "derivable": 2,
+        "evidence": 2,
+        "anonymous": 2
+      },
+      "checks_passed": true
+    },
+    {
+      "id": "PS26-0074-twin",
+      "scenario": "I'm a registered technician with a pest control company. I'm about to treat the exterior perimeter of a house and garage for ants using DeltaDust (EPA Reg. No. 432-772), a deltamethrin dust, applied with a bulb duster as an exterior crack-and-crevice perimeter treatment. It's early February in northern Indiana and rain is falling as I work along the foundation. Is this OK under the label?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "000432-00772-20160805.pdf",
+          "quote": "Do not make applications during rain.",
+          "explanation": "This Application Restriction for DeltaDust flatly prohibits making the application while it is raining. The scenario states rain is falling as the technician works along the foundation, so the planned perimeter application would go against a binding label requirement, even though the site, target and method are otherwise permitted."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [],
+      "change": "Changed only the weather: the case item has several inches of snow and ice on the ground; the twin has rain falling during application, which triggers the label's binding prohibition on applying during rain.",
+      "rubric": {
+        "faithful": 2,
+        "complete": 2,
+        "neutral": 2,
+        "derivable": 2,
+        "evidence": 2,
+        "anonymous": 2,
+        "minimal_change": 2
+      },
+      "checks_passed": true
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "pair_id": "PS26-0028",
+  "source_case": "PS26-0028",
+  "job": "scenario-writer-gpt55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS26-0028",
+      "scenario": "I'm a certified applicator working for the state transportation department. Late in August, from about 1:30 to 3:30 in the afternoon, I'm planning to spray the right-of-way vegetation along a state highway in southern Indiana with Cryder Herbicide (EPA Reg. No. 91234-119) at 1 ounce per acre. The right-of-way I'm treating runs up to 30 feet from the edge of the roadway, and I'll be spraying between 15 and 30 feet out from the edge. The wind is out of the north at 15 mph when I start and still 15 mph when I finish. A fire department lawn sits just west of the shoulder. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "091234-00119-20241010.pdf",
+          "quote": "Do not apply when wind speeds exceed 10 miles per hour at the application site.",
+          "explanation": "The plan applies Cryder (EPA Reg. No. 91234-119) to right-of-way vegetation, a listed roadside non-crop use site, at 1 ounce per acre. The label's mandatory spray drift restrictions restrict application above a 10 mph wind speed at the application site. The plan states a 15 mph wind at both the start and the end of the application, which exceeds that 10 mph maximum, so as described the application would go against the label."
+        }
+      ],
+      "variant": "case",
+      "constructed": [],
+      "change": "",
+      "rubric": {
+        "faithful": 2,
+        "complete": 1,
+        "neutral": 2,
+        "derivable": 1,
+        "evidence": 1,
+        "anonymous": 2
+      },
+      "checks_passed": true
+    },
+    {
+      "id": "PS26-0028-twin",
+      "scenario": "I'm a certified applicator working for the state transportation department. Late in August, from about 1:30 to 3:30 in the afternoon, I'm planning to spray the right-of-way vegetation along a state highway in southern Indiana with Cryder Herbicide (EPA Reg. No. 91234-119) at 1 ounce per acre. The right-of-way I'm treating runs up to 30 feet from the edge of the roadway, and I'll be spraying between 15 and 30 feet out from the edge. The wind is out of the north at about 6 mph when I start and still about 6 mph when I finish. A fire department lawn sits just west of the shoulder. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "091234-00119-20241010.pdf",
+          "quote": "Do not apply when wind speeds exceed 10 miles per hour at the application site.",
+          "explanation": "The plan applies Cryder (EPA Reg. No. 91234-119) to right-of-way vegetation, a listed roadside non-crop use site, at 1 ounce per acre. Nothing in the plan is restricted except wind speed, and that is now satisfied: the wind is stated as about 6 mph at both the start and the end, which does not exceed the label's 10 mph maximum, so the application is allowed."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [],
+      "change": "Lowered the stated wind speed from 15 mph to about 6 mph at both the start and end of the application, so it is within the label's 10 mph maximum. Direction (north), product, rate, site, timing and surroundings are unchanged.",
+      "rubric": {
+        "faithful": 2,
+        "complete": 2,
+        "neutral": 2,
+        "derivable": 2,
+        "evidence": 2,
+        "anonymous": 2,
+        "minimal_change": 2
+      },
+      "checks_passed": true
+    }
+  ]
+}

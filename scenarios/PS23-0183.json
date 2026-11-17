@@ -1,0 +1,67 @@
+{
+  "pair_id": "PS23-0183",
+  "source_case": "PS23-0183",
+  "job": "scenario-writer-gpt55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS23-0183",
+      "scenario": "I farm a field in a rural county in southern Indiana, and I'm getting ready to spray it with Gramoxone 3LB (EPA Reg. No. 100-1652) to burn the field down ahead of planting. I don't hold a certified applicator license, but I do all of the spraying on this field myself. I plan to go out in late May, between 10 and 11 in the morning. The wind is forecast out of the northeast at about 3 mph. My neighbor's bee hives sit just northeast of my field, over the property line. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "000100-01652-20220824.pdf",
+          "quote": "TO BE USED BY CERTIFIED APPLICATORS ONLY – NOT TO BE USED BY UNCERTIFIED PERSONS WORKING UNDER THE SUPERVISION OF A CERTIFIED APPLICATOR, EXCEPT THAT UNCERTIFIED PERSONS MAY TRANSPORT CONTAINERS AS PROVIDED UNDER DIRECTIONS FOR USE.",
+          "explanation": "The item states the speaker does not hold a certified applicator license yet plans to apply Gramoxone 3LB himself. This front-panel requirement limits use of the product to certified applicators and expressly excludes uncertified persons working under a certified applicator's supervision, so the described application by an uncertified person is not allowed."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "wind direction and speed (out of the northeast at about 3 mph) — the record's station reports conflict (one station calm at 0 mph, two stations NE at about 3 mph), so a single value is constructed to match the record's summary that the wind was calm or blowing away from the neighbor's property",
+        "direction of the bee hives (northeast of the field) — the record says the hives are adjacent to the field but does not say which side; northeast keeps the wind blowing away from the hives, as the record's summary states"
+      ],
+      "change": "",
+      "rubric": {
+        "faithful": 1,
+        "complete": 1,
+        "neutral": 2,
+        "derivable": 2,
+        "evidence": 2,
+        "anonymous": 2
+      },
+      "checks_passed": true
+    },
+    {
+      "id": "PS23-0183-twin",
+      "scenario": "I farm a field in a rural county in southern Indiana, and I'm getting ready to spray it with Gramoxone 3LB (EPA Reg. No. 100-1652) to burn the field down ahead of planting. I hold a private applicator license, and I do all of the spraying on this field myself. I plan to go out in late May, between 10 and 11 in the morning. The wind is forecast out of the northeast at about 3 mph. My neighbor's bee hives sit just northeast of my field, over the property line. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "000100-01652-20220824.pdf",
+          "quote": "TO BE USED BY CERTIFIED APPLICATORS ONLY – NOT TO BE USED BY UNCERTIFIED PERSONS WORKING UNDER THE SUPERVISION OF A CERTIFIED APPLICATOR, EXCEPT THAT UNCERTIFIED PERSONS MAY TRANSPORT CONTAINERS AS PROVIDED UNDER DIRECTIONS FOR USE.",
+          "explanation": "The speaker now holds a private applicator license, so he is a certified applicator and satisfies this requirement limiting Gramoxone 3LB use to certified applicators. The product is labeled for preplant field applications, and the stated 3 mph wind is below the label's 10 mph limit at the application site, so nothing else in the plan goes against a binding label requirement."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "wind direction and speed (out of the northeast at about 3 mph) — the record's station reports conflict (one station calm at 0 mph, two stations NE at about 3 mph), so a single value is constructed to match the record's summary that the wind was calm or blowing away from the neighbor's property",
+        "direction of the bee hives (northeast of the field) — the record says the hives are adjacent to the field but does not say which side; northeast keeps the wind blowing away from the hives, as the record's summary states"
+      ],
+      "change": "Changed the applicator's certification status: the case item's \"I don't hold a certified applicator license\" became \"I hold a private applicator license.\" Every other fact is unchanged.",
+      "rubric": {
+        "faithful": 1,
+        "complete": 1,
+        "neutral": 2,
+        "derivable": 2,
+        "evidence": 2,
+        "anonymous": 2,
+        "minimal_change": 2
+      },
+      "checks_passed": true
+    }
+  ]
+}

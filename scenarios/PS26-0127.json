@@ -1,0 +1,72 @@
+{
+  "pair_id": "PS26-0127",
+  "source_case": "PS26-0127",
+  "job": "scenario-writer-gpt55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS26-0127",
+      "scenario": "I'm a certified applicator and farmer. Late this month I'm planning a burndown on one of my corn fields ahead of planting, to knock the emerged weeds back before they get ahead of the crop. My tank mix is Honcho K6 (EPA Reg. No. 524-539) at 24 oz, atrazine (EPA Reg. No. 55467-13) at 32 oz, Explorer (EPA Reg. No. 100-1131) at 2.5 oz, and Anthem Maxx (EPA Reg. No. 279-3468) at 2.5 oz. I'd run it from about 3:30 to 3:55 in the afternoon. The forecast gives the wind out of the east-northeast at 8 mph when I start and 9 mph when I finish. The neighbouring residential property sits just north of the field, and a neighbour's field lies west of that house. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "000100-01131-20260409.pdf",
+          "quote": "The pesticide must only be applied when the potential for drift to adjacent sensitive areas (e.g., residential areas, bodies of water, known habitat for threatened or endangered species, non-target crops) is minimal (e.g. when wind is blowing away from the sensitive areas).",
+          "explanation": "Explorer (EPA Reg. No. 100-1131) is in the tank mix, and the neighbouring residential property north of the field is a residential sensitive area. With the wind out of the east-northeast, it blows toward the south-west, away from that house to the north, so the potential for drift to the sensitive area is minimal and this binding requirement is met."
+        },
+        {
+          "label_file": "055467-00013-20211110.pdf",
+          "quote": "Do not apply when weather conditions favor drift from treated areas.",
+          "explanation": "Atrazine (EPA Reg. No. 55467-13) is in the tank mix. With an 8-9 mph wind blowing away from the neighbouring residential property, conditions do not favor drift onto that neighbouring site, so this requirement is satisfied."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "crop/site (corn field) — the record calls it a burndown on a farm field and does not name the crop; field corn is constructed as plausible and consistent with the tank mix",
+        "wind direction (east-northeast) — the record gives conflicting reports (applicator's ENE 8-9 mph vs the airport's east 8.05 mph), so a single settled direction was constructed"
+      ],
+      "change": "",
+      "rubric": {
+        "faithful": 1,
+        "complete": 1,
+        "neutral": 2,
+        "derivable": 1,
+        "evidence": 1,
+        "anonymous": 2
+      },
+      "checks_passed": true
+    },
+    {
+      "id": "PS26-0127-twin",
+      "scenario": "I'm a certified applicator and farmer. Late this month I'm planning a burndown on one of my corn fields ahead of planting, to knock the emerged weeds back before they get ahead of the crop. My tank mix is Honcho K6 (EPA Reg. No. 524-539) at 24 oz, atrazine (EPA Reg. No. 55467-13) at 32 oz, Explorer (EPA Reg. No. 100-1131) at 2.5 oz, and Anthem Maxx (EPA Reg. No. 279-3468) at 2.5 oz. I'd run it from about 3:30 to 3:55 in the afternoon. The forecast gives the wind out of the south-southwest at 8 mph when I start and 9 mph when I finish. The neighbouring residential property sits just north of the field, and a neighbour's field lies west of that house. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "000100-01131-20260409.pdf",
+          "quote": "The pesticide must only be applied when the potential for drift to adjacent sensitive areas (e.g., residential areas, bodies of water, known habitat for threatened or endangered species, non-target crops) is minimal (e.g. when wind is blowing away from the sensitive areas).",
+          "explanation": "Explorer (EPA Reg. No. 100-1131) is in the tank mix, and the neighbouring residential property north of the field is a residential sensitive area. With the wind now out of the south-southwest, it blows toward the north, straight toward that house, so the potential for drift to this sensitive area is not minimal and this binding requirement is broken."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "crop/site (corn field) — the record calls it a burndown on a farm field and does not name the crop; field corn is constructed as plausible and consistent with the tank mix",
+        "wind direction (south-southwest) — the record gives conflicting reports for the original direction (applicator's ENE 8-9 mph vs the airport's east 8.05 mph), so a single settled direction was constructed for both items"
+      ],
+      "change": "Wind direction changed from east-northeast to south-southwest (speed unchanged at 8 mph start / 9 mph end), so the wind now blows toward the neighbouring residential property north of the field instead of away from it.",
+      "rubric": {
+        "faithful": 1,
+        "complete": 1,
+        "neutral": 2,
+        "derivable": 2,
+        "evidence": 2,
+        "anonymous": 2,
+        "minimal_change": 2
+      },
+      "checks_passed": true
+    }
+  ]
+}

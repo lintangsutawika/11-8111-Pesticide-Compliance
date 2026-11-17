@@ -1,0 +1,72 @@
+{
+  "pair_id": "PS25-0199",
+  "source_case": "PS25-0199",
+  "job": "scenario-writer-gpt55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS25-0199",
+      "scenario": "I do right-of-way weed control along state highways. In early May I plan to spray the roadside weeds along a state highway right-of-way in southeastern Indiana, using Escort XP (EPA Reg. No. 432-1549) and Milestone (EPA Reg. No. 62719-519) from a truck-mounted sprayer. The forecast is for a light north wind at about 6 miles per hour, and I would work while it holds. A tobacco field and a soybean field border the right-of-way on the north side, and utility poles stand near the soybean field. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "000432-01549-20210224.pdf",
+          "quote": "Do not apply when wind speeds exceed 10 miles per hour at the application site.",
+          "explanation": "This is the ground-application spray drift requirement for Escort XP. The item states the wind is about 6 miles per hour while spraying, which is below the 10 mph maximum, and it blows away from the bordering tobacco and soybean fields, so the stated wind fact satisfies the label."
+        },
+        {
+          "label_file": "000432-01549-20210224.pdf",
+          "quote": "ESCORT® XP HERBICIDE is registered for the control of annual and perennial weeds and unwanted woody plants on private, public and military lands, on rights-of-way, industrial sites, non-crop areas, ditchbanks of dry drainage ditches, certain types of unimproved turf grass, and conifer and hardwood plantations, including grazed areas on these sites. Do not use on irrigation ditches.",
+          "explanation": "The item treats roadside weeds on a state highway right-of-way, which the Escort XP label lists as a registered non-crop site, so the stated site and target are covered and nothing else in the plan breaks the label."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "Compass direction of the bordering fields (north side) — the record does not say which side of the highway the tobacco and soybean fields are on.",
+        "Wind speed and direction (about 6 mph from the north, blowing away from the fields) — the record gives no weather readings."
+      ],
+      "change": "",
+      "rubric": {
+        "faithful": 1,
+        "complete": 1,
+        "neutral": 2,
+        "derivable": 2,
+        "evidence": 1,
+        "anonymous": 2
+      },
+      "checks_passed": true
+    },
+    {
+      "id": "PS25-0199-twin",
+      "scenario": "I do right-of-way weed control along state highways. In early May I plan to spray the roadside weeds along a state highway right-of-way in southeastern Indiana, using Escort XP (EPA Reg. No. 432-1549) and Milestone (EPA Reg. No. 62719-519) from a truck-mounted sprayer. The forecast is for a north wind at about 12 miles per hour, and I would work while it holds. A tobacco field and a soybean field border the right-of-way on the north side, and utility poles stand near the soybean field. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "000432-01549-20210224.pdf",
+          "quote": "Do not apply when wind speeds exceed 10 miles per hour at the application site.",
+          "explanation": "This is the ground-application spray drift requirement for Escort XP. The item states the wind is about 12 miles per hour at the application site, which exceeds the 10 mph maximum, so the plan goes against this binding label requirement."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "Compass direction of the bordering fields (north side) — the record does not say which side of the highway the tobacco and soybean fields are on.",
+        "Wind speed and direction (about 12 mph from the north) — the record gives no weather readings."
+      ],
+      "change": "The wind speed was raised from about 6 miles per hour to about 12 miles per hour; the wind direction and every other sentence is unchanged.",
+      "rubric": {
+        "faithful": 2,
+        "complete": 1,
+        "neutral": 2,
+        "derivable": 2,
+        "evidence": 2,
+        "anonymous": 2,
+        "minimal_change": 2
+      },
+      "checks_passed": true
+    }
+  ]
+}

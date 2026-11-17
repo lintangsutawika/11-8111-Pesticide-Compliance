@@ -1,0 +1,77 @@
+{
+  "pair_id": "PS25-0277",
+  "source_case": "PS25-0277",
+  "job": "scenario-writer-gpt55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS25-0277",
+      "scenario": "I'm a certified applicator and I'm about to spray a soybean field with Liberty 280 SL (EPA Reg. No. 7969-448) at 32 oz/ac, in early August. I plan to start around 7 in the morning and finish by about 11, doing a postemergence application on glufosinate-resistant soybeans. The residential properties sit along the north side of the field. The wind is calm at the start, and by the end it will be blowing from the south at about 5 mph toward those homes. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "explanation": "The planned application sprays a soybean field with the residential properties on the north side while the wind is from the south, so conditions favor movement of spray particles off the desired spray target (the field) toward those homes. This binding 'DO NOT apply' restriction makes the application go against the label.",
+          "label_file": "007969-00448-20250603.pdf",
+          "quote": "• DO NOT apply when winds are gusty or when conditions will favor movement of spray particles off the desired spray target."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "glufosinate-resistant soybeans and postemergence timing — the record says only that Liberty 280 SL was applied to a soybean field and does not state the soybean trait or stage; this is needed so the crop use itself is label-compliant",
+        "residential properties direction (north of the soybean field) — the record says the soybean field is south of the residential properties, so the homes lie to the north of the field"
+      ],
+      "change": "",
+      "rubric": {
+        "faithful": 2,
+        "complete": 2,
+        "neutral": 2,
+        "derivable": 2,
+        "evidence": 2,
+        "anonymous": 2
+      },
+      "checks_passed": true
+    },
+    {
+      "id": "PS25-0277-twin",
+      "scenario": "I'm a certified applicator and I'm about to spray a soybean field with Liberty 280 SL (EPA Reg. No. 7969-448) at 32 oz/ac, in early August. I plan to start around 7 in the morning and finish by about 11, doing a postemergence application on glufosinate-resistant soybeans. The residential properties sit along the north side of the field. The wind will be from the north at about 3 mph at the start and 5 mph by the end. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "explanation": "With the wind blowing from the north at 3 to 5 mph, spray moves away from the residential properties on the north side, so conditions do not favor movement of spray particles off the desired spray target; the plan satisfies this binding drift restriction. The 5 mph wind is within the label's 10 mph maximum.",
+          "label_file": "007969-00448-20250603.pdf",
+          "quote": "• DO NOT apply when winds are gusty or when conditions will favor movement of spray particles off the desired spray target."
+        },
+        {
+          "explanation": "This confirms that the stated postemergence use on glufosinate-resistant soybean is a labeled use of the product.",
+          "label_file": "007969-00448-20250603.pdf",
+          "quote": "Apply Liberty 280 SL only to soybean designated as LibertyLink or glufosinate-resistant."
+        },
+        {
+          "explanation": "This shows the stated 32 oz/ac in-crop rate on the soybean field falls within the labeled 29 to 43 fl ozs/A range.",
+          "label_file": "007969-00448-20250603.pdf",
+          "quote": "• Apply 29 to 43 ﬂ ozs/A depending on weed species, size and density per the Weeds Controlled section."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "glufosinate-resistant soybeans and postemergence timing — the record says only that Liberty 280 SL was applied to a soybean field and does not state the soybean trait or stage; this is needed so the crop use itself is label-compliant",
+        "residential properties direction (north of the soybean field) — the record says the soybean field is south of the residential properties, so the homes lie to the north of the field"
+      ],
+      "change": "Wind direction reversed in the case item: it was blowing from the south toward the residential properties to the north; in the twin it now blows from the north, at 3 mph at the start and 5 mph by the end, away from those homes (so the wind moves spray away from the sensitive area). Nothing else changed.",
+      "rubric": {
+        "faithful": 2,
+        "complete": 2,
+        "neutral": 2,
+        "derivable": 2,
+        "evidence": 1,
+        "anonymous": 2,
+        "minimal_change": 1
+      },
+      "checks_passed": true
+    }
+  ]
+}

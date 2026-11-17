@@ -1,0 +1,72 @@
+{
+  "pair_id": "PS25-0071",
+  "source_case": "PS25-0071",
+  "job": "scenario-writer-gpt55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS25-0071",
+      "scenario": "I'm a farm employee on a farm in southern Indiana, and in late April I'll be making a pesticide application to one of our crop fields, out in the early afternoon from about 1:40 to 2:20. I'm tank-mixing three products: a 2,4-D herbicide, Lima 6 (EPA Reg. No. 83529-152), AgSaver Glyphosate (EPA Reg. No. 83772-12), and Metalica (EPA Reg. No. 83529-57). The field is the one next to our neighbour's property. Along the field's west edge, about 200 feet from the ground I'm treating, there's a vegetable garden with tomatoes, peas and other vegetables, and a wood line with pear, buckeye, oak, elm and sumac between the farm and that property. The wind today is out of the east at about 4.7 mph. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "083529-00152-20220314.pdf",
+          "quote": "DO NOT apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for non-target species, non-target crops) within 250 feet downwind.",
+          "explanation": "This is the label's Wind Speed restriction for Lima 6. The item states the wind is out of the east at 4.7 mph, and the neighbour's vegetable garden lies about 200 feet from the treated ground on the west side, i.e. directly downwind and within 250 feet. Applying with a sensitive non-target planting inside 250 feet downwind is exactly what the label forbids, so the planned application would go against a binding requirement."
+        },
+        {
+          "label_file": "083529-00152-20220314.pdf",
+          "quote": "Susceptible crops include, but are not limited to, cotton, okra, flowers, grapes (in growing stage), fruit trees (foliage), soybeans (vegetative stage), ornamentals, sunflowers, tomatoes, beans, and other vegetables, or tobacco.",
+          "explanation": "The garden downwind of the field is stated to contain tomatoes, peas and other vegetables, all expressly listed as susceptible crops. Combined with the downwind wind direction and the sub-250-foot distance, this confirms the planting downwind is a sensitive area the wind-speed restriction protects."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "distance from the field to the neighbour's vegetable garden (about 200 feet) — the record calls the properties adjacent but gives no measured distance",
+        "placement of the vegetable garden and wood line on the west side of the field (the record says the field is east of the neighbour's property, so his garden and wood line lie to the field's west)"
+      ],
+      "change": "",
+      "rubric": {
+        "faithful": 1,
+        "complete": 1,
+        "neutral": 2,
+        "derivable": 2,
+        "evidence": 2,
+        "anonymous": 2
+      },
+      "checks_passed": true
+    },
+    {
+      "id": "PS25-0071-twin",
+      "scenario": "I'm a farm employee on a farm in southern Indiana, and in late April I'll be making a pesticide application to one of our crop fields, out in the early afternoon from about 1:40 to 2:20. I'm tank-mixing three products: a 2,4-D herbicide, Lima 6 (EPA Reg. No. 83529-152), AgSaver Glyphosate (EPA Reg. No. 83772-12), and Metalica (EPA Reg. No. 83529-57). The field is the one next to our neighbour's property. Along the field's west edge, about 200 feet from the ground I'm treating, there's a vegetable garden with tomatoes, peas and other vegetables, and a wood line with pear, buckeye, oak, elm and sumac between the farm and that property. The wind today is out of the west at about 4.7 mph. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "083529-00152-20220314.pdf",
+          "quote": "DO NOT apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for non-target species, non-target crops) within 250 feet downwind.",
+          "explanation": "With the wind now out of the west at 4.7 mph, the spray is carried on-target into the field and away from the neighbour's garden and wood line, which sit west of the field and are therefore upwind; no sensitive area lies within 250 feet downwind. The 4.7 mph speed is also below the 15 mph maximum, so the stated plan meets this binding restriction and the application is allowed."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "distance from the field to the neighbour's vegetable garden (about 200 feet) — the record calls the properties adjacent but gives no measured distance",
+        "placement of the vegetable garden and wood line on the west side of the field (the record says the field is east of the neighbour's property, so his garden and wood line lie to the field's west)"
+      ],
+      "change": "Wind direction changed from out of the east to out of the west, so the wind now blows away from the neighbour's vegetable garden and wood line rather than toward them; those plantings are upwind and no sensitive area lies within 250 feet downwind. Wind speed (4.7 mph) and all other facts are unchanged.",
+      "rubric": {
+        "faithful": 1,
+        "complete": 2,
+        "neutral": 2,
+        "derivable": 2,
+        "evidence": 2,
+        "anonymous": 2,
+        "minimal_change": 2
+      },
+      "checks_passed": true
+    }
+  ]
+}
