@@ -6,9 +6,9 @@ with a reason for each rubric criterion.
 
 Configuration (environment, set through [verifier.env] in task.toml):
   JUDGE            "off" to skip (default on)
-  JUDGE_MODEL      model name on the endpoint (default us.anthropic.claude-sonnet-5)
+  JUDGE_MODEL      model name on the endpoint (default gpt-5.5)
   JUDGE_FALLBACK_MODEL  used if JUDGE_MODEL fails or its content filter blocks the
-                   reply (default gpt-5.5; "none" to disable)
+                   reply (default none; e.g. gpt-5.5)
   JUDGE_BASE_URL   OpenAI-compatible base URL (falls back to LLM_BASE_URL)
   JUDGE_API_KEY    API key (falls back to LLM_API_KEY)
 
@@ -87,8 +87,8 @@ def _config() -> dict | None:
     if os.environ.get("JUDGE", "on").strip().lower() in ("off", "0", "false", "no"):
         return None
     return {
-        "model": os.environ.get("JUDGE_MODEL") or "us.anthropic.claude-sonnet-5",
-        "fallback": os.environ.get("JUDGE_FALLBACK_MODEL") or "gpt-5.5",
+        "model": os.environ.get("JUDGE_MODEL") or "gpt-5.5",
+        "fallback": os.environ.get("JUDGE_FALLBACK_MODEL") or "none",
         "base_url": (os.environ.get("JUDGE_BASE_URL") or os.environ.get("LLM_BASE_URL") or "").rstrip("/"),
         "api_key": os.environ.get("JUDGE_API_KEY") or os.environ.get("LLM_API_KEY") or "",
     }

@@ -1,6 +1,9 @@
 """Scenario stage without containers: a model writes each case's item pair on the host,
 using tools to search the label text, then the task's own verifier (hard checks + rubric
-judge) scores it. Items that fail get one revision round with the verifier's feedback.
+judge) scores it, --samples times (the judge is stochastic): an item passes when at
+least --pass-votes of the samples pass it. Items that fail are revised with feedback from
+a failing sample, for up to --revisions rounds; the round with the most passing items
+(then the highest mean reward) is kept.
 
 Reads the tasks built by `build_tasks.py scenario` (datasets/scenario/<id>/): the
 instruction (guidelines, rubric, target verdicts), the record, the extraction, the labels
@@ -13,10 +16,11 @@ summarize.py work unchanged:
 
 Usage:
   python scripts/write_scenarios.py [--tasks datasets/scenario] [--ids ps24-0270 ...]
-         [--job-name NAME] [-n 6] [--revisions 1] [--model MODEL]
+         [--job-name NAME] [-n 6] [--revisions 2] [--samples 4] [--pass-votes 3]
+         [--model MODEL]
 
 Credentials and model come from .env (LLM_BASE_URL, LLM_API_KEY, LLM_MODEL); the judge
-uses JUDGE_* / LLM_* as in tasks/scenario/task.toml.
+uses JUDGE_* / LLM_* as in tasks/scenario/task.toml (default judge gpt-5.5).
 """
 
 from __future__ import annotations
@@ -254,6 +258,52 @@ def verify(task: Path, output: dict, workdir: Path) -> dict:
     return json.loads((workdir / "details.json").read_text())
 
 
+def verify_samples(task: Path, output: dict, workdir: Path, samples: int, votes: int) -> dict:
+    """Verify `samples` times (in parallel) and combine: an item passes with >= `votes`
+    passing samples; its score and the reward are means over the samples. Each item's
+    details (checks, judge reasons) come from a failing sample when it failed, so
+    feedback() can use them. Per-sample details stay in workdir/s<i>/."""
+    if samples <= 1:
+        d = verify(task, output, workdir)
+        for r in (d.get("items") or {}).values():
+            if "skip_reason" not in r:
+                r["pass_votes"] = f"{int(bool(r.get('passed')))}/1"
+        return d
+    with cf.ThreadPoolExecutor(samples) as pool:
+        ds = list(pool.map(lambda i: verify(task, output, workdir / f"s{i}"), range(samples)))
+    ok = [d for d in ds if "error" not in d or d.get("items") or d.get("skip_reason")]
+    if not ok:
+        return ds[0]
+    out = json.loads(json.dumps(ok[0]))
+    out["samples"] = len(ok)
+    out["sample_rewards"] = [d.get("reward", 0.0) for d in ok]
+    out["reward"] = sum(out["sample_rewards"]) / len(ok)
+    for v, r in (out.get("items") or {}).items():
+        if "skip_reason" in r:
+            continue
+        rs = [d["items"][v] for d in ok if v in (d.get("items") or {})]
+        n = sum(bool(x.get("passed")) for x in rs)
+        passed = n >= min(votes, len(rs))
+        fail = next((x for x in rs if not x.get("passed")), None)
+        r = json.loads(json.dumps(fail)) if (not passed and fail) else r
+        r["passed"] = passed
+        r["pass_votes"] = f"{n}/{len(rs)}"
+        r["score"] = sum(float(x.get("score", 0.0)) for x in rs) / len(rs)
+        crit = {}
+        for x in rs:
+            for c, sc in (x.get("rubric") or {}).items():
+                crit.setdefault(c, []).append(sc)
+        if crit:
+            r["rubric_mean"] = {c: sum(v_) / len(v_) for c, v_ in crit.items()}
+        out["items"][v] = r
+    out["passed"] = any(r.get("passed") for r in out["items"].values())
+    return out
+
+
+def n_passed(details: dict) -> int:
+    return sum(bool(r.get("passed")) for r in (details.get("items") or {}).values())
+
+
 def feedback(details: dict) -> str | None:
     """Revision request from the verifier details, or None if every item passed."""
     if details.get("skip_reason"):
@@ -291,7 +341,8 @@ def feedback(details: dict) -> str | None:
               "change of the case item. If an item cannot be fixed, give it a skip_reason.")
 
 
-def run_case(task: Path, job: Path, model: str, revisions: int, max_steps: int) -> dict:
+def run_case(task: Path, job: Path, model: str, revisions: int, max_steps: int,
+             samples: int = 1, votes: int = 1) -> dict:
     case = task.name
     trial = job / f"{case}__final"
     started = datetime.now().isoformat()
@@ -313,10 +364,11 @@ def run_case(task: Path, job: Path, model: str, revisions: int, max_steps: int) 
     try:
         for rev in range(revisions + 1):
             output = agent_loop(model, messages, labels, max_steps, usage)
-            details = verify(task, output, job / ".attempts" / case / f"r{rev}")
+            details = verify_samples(task, output, job / ".attempts" / case / f"r{rev}", samples, votes)
             attempts.append({"revision": rev, "reward": details.get("reward", 0.0),
-                             "output": output, "details": details})
-            if best is None or details.get("reward", 0.0) >= best["reward"]:
+                             "n_passed": n_passed(details), "output": output, "details": details})
+            if best is None or (attempts[-1]["n_passed"], attempts[-1]["reward"]) > \
+                    (best["n_passed"], best["reward"]):
                 best = attempts[-1]
             fb = feedback(details)
             if fb is None or rev == revisions:
@@ -331,7 +383,7 @@ def run_case(task: Path, job: Path, model: str, revisions: int, max_steps: int) 
     (trial / "verifier").mkdir(parents=True, exist_ok=True)
     (trial / "agent" / "transcript.json").write_text(json.dumps(messages, indent=1, ensure_ascii=False))
     (trial / "agent" / "attempts.json").write_text(json.dumps(
-        [{k: a[k] for k in ("revision", "reward", "output")} for a in attempts], indent=1,
+        [{k: a[k] for k in ("revision", "reward", "n_passed", "output")} for a in attempts], indent=1,
         ensure_ascii=False))
     if best is not None:
         out_dir = trial / "artifacts" / "app" / "output"
@@ -356,6 +408,25 @@ def run_case(task: Path, job: Path, model: str, revisions: int, max_steps: int) 
     return {"case": case, "reward": reward, "attempts": [a["reward"] for a in attempts], "error": error}
 
 
+def rejudge_case(task: Path, job: Path, samples: int = 1, votes: int = 1) -> tuple[float, float]:
+    """Re-run the verifier on a finished case's final output; keeps the old details as
+    verifier/details.prev.json."""
+    trial = job / f"{task.name}__final"
+    out = trial / "artifacts" / "app" / "output" / "scenario.json"
+    vdir = trial / "verifier"
+    old = json.loads((vdir / "details.json").read_text())
+    if not out.is_file():
+        return old.get("reward", 0.0), old.get("reward", 0.0)
+    details = verify_samples(task, json.loads(out.read_text()), job / ".rejudge" / task.name, samples, votes)
+    for k in ("revision", "n_attempts", "usage", "writer_error"):
+        if k in old:
+            details[k] = old[k]
+    (vdir / "details.prev.json").write_text(json.dumps(old, indent=2, ensure_ascii=False))
+    (vdir / "details.json").write_text(json.dumps(details, indent=2, ensure_ascii=False))
+    (vdir / "reward.txt").write_text(f"{float(details.get('reward', 0.0)):.4f}\n")
+    return old.get("reward", 0.0), float(details.get("reward", 0.0))
+
+
 # --------------------------------------------------------------------------- CLI
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__,
@@ -366,9 +437,15 @@ def main() -> int:
     ap.add_argument("--job-name")
     ap.add_argument("--model", help="default: LLM_MODEL without the litellm_proxy/ prefix")
     ap.add_argument("-n", "--concurrency", type=int, default=6)
-    ap.add_argument("--revisions", type=int, default=1, help="revision rounds after feedback")
+    ap.add_argument("--revisions", type=int, default=2, help="revision rounds after feedback")
+    ap.add_argument("--samples", type=int, default=4, help="judge samples per attempt")
+    ap.add_argument("--pass-votes", type=int, default=3,
+                    help="passing samples needed for an item to pass")
     ap.add_argument("--max-steps", type=int, default=40, help="model calls per attempt")
     ap.add_argument("--env-file", type=Path, default=ROOT / ".env")
+    ap.add_argument("--rejudge", action="store_true",
+                    help="re-run the verifier (e.g. with a new judge) on each finished case's "
+                         "final output instead of writing; no writer calls")
     args = ap.parse_args()
 
     load_env(args.env_file)
@@ -388,11 +465,26 @@ def main() -> int:
         except Exception:
             return False
     done = {p.name.split("__")[0] for p in job.glob("*__final") if finished(p)}
+    if args.rejudge:
+        targets = [t for t in tasks if t.name in done]
+        print(f"job {job}: re-judging {len(targets)} finished cases", flush=True)
+        with cf.ThreadPoolExecutor(args.concurrency) as pool:
+            futs = {pool.submit(rejudge_case, t, job, args.samples, args.pass_votes): t for t in targets}
+            for i, f in enumerate(cf.as_completed(futs), 1):
+                try:
+                    old_r, new_r = f.result()
+                    print(f"[{i}/{len(targets)}] {futs[f].name}: {old_r:.2f} -> {new_r:.2f}", flush=True)
+                except Exception as e:
+                    print(f"[{i}/{len(targets)}] {futs[f].name}: crashed: {e}", flush=True)
+        subprocess.run([sys.executable, str(ROOT / "scripts" / "summarize.py"), str(job),
+                        "--csv", str(job / "results.csv")])
+        return 0
     todo = [t for t in tasks if t.name not in done]
     print(f"job {job}: {len(todo)} cases to write ({len(done)} already done), model {model}", flush=True)
 
     with cf.ThreadPoolExecutor(args.concurrency) as pool:
-        futs = {pool.submit(run_case, t, job, model, args.revisions, args.max_steps): t for t in todo}
+        futs = {pool.submit(run_case, t, job, model, args.revisions, args.max_steps,
+                            args.samples, args.pass_votes): t for t in todo}
         for i, f in enumerate(cf.as_completed(futs), 1):
             try:
                 r = f.result()

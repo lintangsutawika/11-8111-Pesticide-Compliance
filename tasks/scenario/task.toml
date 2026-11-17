@@ -15,8 +15,8 @@ timeout_sec = 1800.0
 # Set JUDGE=off to skip it; the reward then comes from the automatic checks only.
 [verifier.env]
 JUDGE = "${JUDGE:-on}"
-JUDGE_MODEL = "${JUDGE_MODEL:-us.anthropic.claude-sonnet-5}"
-JUDGE_FALLBACK_MODEL = "${JUDGE_FALLBACK_MODEL:-gpt-5.5}"
+JUDGE_MODEL = "${JUDGE_MODEL:-gpt-5.5}"
+JUDGE_FALLBACK_MODEL = "${JUDGE_FALLBACK_MODEL:-none}"
 # JUDGE_BASE_URL / JUDGE_API_KEY override LLM_BASE_URL / LLM_API_KEY when set.
 JUDGE_BASE_URL = "${JUDGE_BASE_URL:-}"
 JUDGE_API_KEY = "${JUDGE_API_KEY:-}"
