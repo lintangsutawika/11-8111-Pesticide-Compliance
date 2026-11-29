@@ -1,0 +1,58 @@
+{
+  "pair_id": "PS25-0153",
+  "source_case": "PS25-0153",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS25-0153",
+      "scenario": "I farm a large field in southern Indiana that I've just planted to pumpkins, and in early June I plan to spray it with a tank mix of Paraquat 43.2% SL (EPA Reg. No. 85678-58) and Strategy (EPA Reg. No. 34704-836). I'm spraying several fields between 6 and 10 in the evening and expect to be at this one around 9 to 9:30. The wind is forecast from the southeast at 4 mph at the start. A neighbor's property with a vegetable garden of tomatoes, eggplant and other vegetables borders the field on the east side, and I'm leaving a 10-foot strip of standing rye along that edge of the field. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "034704-00836-20240927.pdf",
+          "quote": "Do not apply within 300 feet of downwind crops and other desirable non-target plants.",
+          "explanation": "Strategy APPLICATION RESTRICTIONS. A southeast wind blows toward the northwest, away from the garden on the east side, so the garden is upwind, not a downwind crop, and the 300-foot restriction does not apply; the 10-foot rye strip is enough on the upwind edge."
+        },
+        {
+          "label_file": "034704-00836-20240927.pdf",
+          "quote": "Broadcast application on direct-seeded crop: Apply Strategy to the soil surface after seeding, but before crop emergence.",
+          "explanation": "Pumpkins are a listed crop and the field has just been planted, so Strategy goes on after seeding and before emergence as directed."
+        },
+        {
+          "label_file": "085678-00058-20220824.pdf",
+          "quote": "Banded or broadcast applications may be made before, during or after planting but before the crop emerges.",
+          "explanation": "Paraquat 43.2% SL lists pumpkin under seeded vegetables for preplant/preemergence use; spraying right after planting, before emergence, is allowed. The 4 mph wind is under both labels' 10 mph limits."
+        }
+      ],
+      "variant": "case",
+      "constructed": [],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS25-0153-twin",
+      "scenario": "I farm a large field in southern Indiana that I've just planted to pumpkins, and in early June I plan to spray it with a tank mix of Paraquat 43.2% SL (EPA Reg. No. 85678-58) and Strategy (EPA Reg. No. 34704-836). I'm spraying several fields between 6 and 10 in the evening and expect to be at this one around 9 to 9:30. The wind is forecast from the west at 4 mph at the start. A neighbor's property with a vegetable garden of tomatoes, eggplant and other vegetables borders the field on the east side, and I'm leaving a 10-foot strip of standing rye along that edge of the field. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "034704-00836-20240927.pdf",
+          "quote": "Do not apply within 300 feet of downwind crops and other desirable non-target plants.",
+          "explanation": "With a west wind the neighbor's vegetable garden is directly downwind of the field, and the only separation is a 10-foot rye strip. Strategy may not be applied within 300 feet of downwind crops and desirable plants, so spraying this edge goes against the label."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "west wind: the twin's change"
+      ],
+      "change": "Wind direction changed from southeast to west, so the wind blows from the field toward the neighbor's garden on the east side. Nothing else changed.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

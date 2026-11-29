@@ -1,0 +1,61 @@
+{
+  "pair_id": "PS25-0059",
+  "source_case": "PS25-0059",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS25-0059",
+      "scenario": "I'm a certified applicator making a commercial application on a farmer's soybean field in a rural part of eastern Indiana. The field has not been planted yet. The tank mix is Roundup PowerMAX 3 (EPA Reg. No. 524-659), Salvo (EPA Reg. No. 34704-609), Fortitri (EPA Reg. No. 7969-457-34704) and Zidua SC (EPA Reg. No. 7969-374), with 8 oz of Choice Weather Master water conditioner and 4 oz of LI 700 surfactant. I plan to spray in late April from 1:00 in the afternoon until about 6:00 PM. It should be about 62°F at the start and 59°F by the end, with a northwest wind of about 5 mph. A home whose yard has maple, apple and walnut trees sits right next to the field on its southeast side. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "034704-00609-20121023.pdf",
+          "quote": "Do not apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for nontarget species, nontarget crops) within 250 feet downwind.",
+          "explanation": "Salvo is in the tank mix. A northwest wind carries spray to the southeast, where a home and its yard trees sit right next to the field, so a residential area is within 250 feet downwind. The Salvo label allows application only when no sensitive area is within 250 feet downwind, so this application would break the label."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "Wind direction and speed (northwest, about 5 mph) — the applicator's report (north, 2-4 mph) and the nearby weather stations (calm to WSW 13 mph, variable directions) conflict, so the wind is constructed; the record says winds blew toward the complainant's property during parts of the application to this field.",
+        "Temperatures (62°F at the start, 59°F at the end) are the applicator's reported readings; nearby station readings differ, so they are presented as a forecast rather than a settled record fact.",
+        "Field not yet planted — the record calls it the north soybean field and the tank mix is a burndown/preplant mix, but it does not state the crop stage.",
+        "Home on the southeast side of the field — the investigator calls the field the northwest target field relative to the complainant's property (so the home is southeast of it); the applicator's form lists it as the north soybean field."
+      ],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS25-0059-twin",
+      "scenario": "I'm a certified applicator making a commercial application on a farmer's soybean field in a rural part of eastern Indiana. The field has not been planted yet. The tank mix is Roundup PowerMAX 3 (EPA Reg. No. 524-659), Salvo (EPA Reg. No. 34704-609), Fortitri (EPA Reg. No. 7969-457-34704) and Zidua SC (EPA Reg. No. 7969-374), with 8 oz of Choice Weather Master water conditioner and 4 oz of LI 700 surfactant. I plan to spray in late April from 1:00 in the afternoon until about 6:00 PM. It should be about 62°F at the start and 59°F by the end, with a southeast wind of about 5 mph. A home whose yard has maple, apple and walnut trees sits right next to the field on its southeast side. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "034704-00609-20121023.pdf",
+          "quote": "Do not apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for nontarget species, nontarget crops) within 250 feet downwind.",
+          "explanation": "With a southeast wind of about 5 mph, the home on the southeast side is upwind and the spray moves northwest into and past the field, where no sensitive area is described. The wind is well under Salvo's 15 mph limit, so the Salvo wind condition is met."
+        },
+        {
+          "label_file": "007969-00374-20240423.pdf",
+          "quote": "DO NOT apply when wind speeds exceed 10 miles per hour at the application site.",
+          "explanation": "Zidua SC (and Fortitri, whose label carries the same limit) may not be applied above 10 mph; the planned wind of about 5 mph is within that limit, so the wind speed is allowed for all products in the mix."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "Wind speed (about 5 mph) — the applicator's report (2-4 mph) and nearby weather stations (calm to 13 mph) conflict, so the speed is constructed; the southeast direction is the declared change.",
+        "Temperatures (62°F at the start, 59°F at the end) are the applicator's reported readings; nearby station readings differ, so they are presented as a forecast rather than a settled record fact.",
+        "Field not yet planted — the record calls it the north soybean field and the tank mix is a burndown/preplant mix, but it does not state the crop stage.",
+        "Home on the southeast side of the field — the investigator calls the field the northwest target field relative to the complainant's property (so the home is southeast of it); the applicator's form lists it as the north soybean field."
+      ],
+      "change": "Wind direction changed from northwest to southeast, so the wind blows from the home toward the field and away from it; everything else is unchanged.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

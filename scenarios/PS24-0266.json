@@ -1,0 +1,66 @@
+{
+  "pair_id": "PS24-0266",
+  "source_case": "PS24-0266",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS24-0266",
+      "scenario": "I'm about to spray a field of Enlist soybeans in a rural area of northwestern Indiana with a tank mix of Enlist One (EPA Reg. No. 62719-695), Liberty and Section 3 (EPA Reg. No. 66330-414). The application is planned for mid-July. The wind is from 12 degrees, north-northeast, at 8.8 mph at the start and 8.3 mph by the end. A home with a garden, fruit trees and ornamental trees borders the field on the south-southwest side. I'll leave a two-row buffer along the property line. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "062719-00695-20240125.pdf",
+          "quote": "Applicator must maintain a 30-foot downwind buffer (in the direction in which the wind is blowing) from any area except: 1. Roads, paved or gravel surfaces. 2. Planted agricultural fields. (Except those crops listed in the “Susceptible Plants” section.) 3. Agricultural fields that have been prepared for planting. 4. Areas covered by the footprint of a building, shade house, silo, feed crib, or other man-made structure with walls and/or a roof.",
+          "explanation": "A north-northeast wind blows from the field toward the home, garden and trees on its south-southwest side, so that side is downwind. A home yard with a garden and trees is not one of the four exceptions. A two-row buffer is far short of the required 30 feet."
+        },
+        {
+          "label_file": "062719-00695-20240125.pdf",
+          "quote": "No application swath can be initiated in, or into an area that is within 30 feet of a sensitive area if the wind direction is towards the sensitive area.",
+          "explanation": "Spraying up to two rows from the property line means starting swaths within 30 feet of the garden and trees while the wind blows toward them, which this sentence forbids."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "home direction (south-southwest of the field) - the record does not say which side of the field the property is on; it states the wind blew toward it, and a 12-degree wind blows toward the south-southwest",
+        "soybeans carry the Enlist trait - the record says only 'target beans'; Enlist One's in-crop soybean directions are for Enlist soybeans",
+        "wind speeds (8.8 mph start, 8.3 mph end) - the applicator's own readings; nearby weather stations reported north winds of 3 to 13 mph",
+        "Section 3 paired with EPA Reg. No. 66330-414 - the record lists Section 3 in the tank mix and attaches the 66330-414 clethodim label, but does not pair them in one line"
+      ],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS24-0266-twin",
+      "scenario": "I'm about to spray a field of Enlist soybeans in a rural area of northwestern Indiana with a tank mix of Enlist One (EPA Reg. No. 62719-695), Liberty and Section 3 (EPA Reg. No. 66330-414). The application is planned for mid-July. The wind is from 12 degrees, north-northeast, at 8.8 mph at the start and 8.3 mph by the end. A home with a garden, fruit trees and ornamental trees borders the field on the north-northeast side. I'll leave a two-row buffer along the property line. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "062719-00695-20240125.pdf",
+          "quote": "Applicator must maintain a 30-foot downwind buffer (in the direction in which the wind is blowing) from any area except: 1. Roads, paved or gravel surfaces. 2. Planted agricultural fields. (Except those crops listed in the “Susceptible Plants” section.) 3. Agricultural fields that have been prepared for planting. 4. Areas covered by the footprint of a building, shade house, silo, feed crib, or other man-made structure with walls and/or a roof.",
+          "explanation": "The 30-foot buffer applies only downwind, in the direction the wind is blowing. With the wind from 12 degrees and the home on the north-northeast side, the home is upwind, so the two-row buffer along its property line meets the label."
+        },
+        {
+          "label_file": "062719-00695-20240125.pdf",
+          "quote": "Do not apply at wind speeds greater than 15 mph.",
+          "explanation": "The stated wind speeds of 8.8 and 8.3 mph are under Enlist One's 15 mph maximum. No other stated fact (Enlist soybeans, mid-July, tank mix with glufosinate and clethodim) breaks a binding requirement of the Enlist One or clethodim label."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "home direction (north-northeast of the field) - the declared change; the record does not say which side the property is on",
+        "soybeans carry the Enlist trait - the record says only 'target beans'; Enlist One's in-crop soybean directions are for Enlist soybeans",
+        "wind speeds (8.8 mph start, 8.3 mph end) - the applicator's own readings; nearby weather stations reported north winds of 3 to 13 mph",
+        "Section 3 paired with EPA Reg. No. 66330-414 - the record lists Section 3 in the tank mix and attaches the 66330-414 clethodim label, but does not pair them in one line"
+      ],
+      "change": "The home with the garden and trees moved from the south-southwest side of the field to the north-northeast side, so it is upwind of the 12-degree wind rather than downwind. Nothing else changed.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

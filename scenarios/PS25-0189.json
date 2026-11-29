@@ -1,0 +1,53 @@
+{
+  "pair_id": "PS25-0189",
+  "source_case": "PS25-0189",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS25-0189",
+      "scenario": "I'm a certified applicator and I'm spraying a corn field in a rural part of northwest Indiana in mid-June. The tank mix is Mesotrione 4SC (EPA Reg. No. 42750-315) at 3 oz per acre and Buccaneer 5 (EPA Reg. No. 55467-15) at 24 oz per acre. I plan to start at 9:45 in the morning and finish around 12:20 in the afternoon. The forecast is wind from the southwest at about 6 mph at the start, picking up to about 10 mph by the end. A neighbor's hay and clover field borders the corn on the northeast side. A drainage ditch runs along the west side of the field and a county road along the east side. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "042750-00315-20180226.pdf",
+          "quote": "The pesticide must only be applied when the potential for drift to adjacent sensitive areas, (e.g., residential areas, bodies of water, known habitat for threatened or endangered species, nontarget crops) is minimal (e.g. when wind is blowing away from the sensitive areas).",
+          "explanation": "Mesotrione 4SC label, 'Sensitive Areas' under Spray Drift Directions. The neighbor's hay and clover field is an adjacent nontarget crop on the northeast side, and a southwest wind blows from the corn straight toward it for the whole job, so the mesotrione would be applied with the wind blowing toward the sensitive area, not away from it."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "wind direction (from the southwest) — the record conflicts: the applicator's inquiry lists the wind as E at the start and ESE at the end with the hay/clover to the NE, which would put the hay upwind, while the investigator found the wind was blowing toward the hay/clover; the direction is constructed so the item follows the investigator's finding. Speeds (6 and 10 mph) are as recorded."
+      ],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS25-0189-twin",
+      "scenario": "I'm a certified applicator and I'm spraying a corn field in a rural part of northwest Indiana in mid-June. The tank mix is Mesotrione 4SC (EPA Reg. No. 42750-315) at 3 oz per acre and Buccaneer 5 (EPA Reg. No. 55467-15) at 24 oz per acre. I plan to start at 9:45 in the morning and finish around 12:20 in the afternoon. The forecast is wind from the north at about 6 mph at the start, picking up to about 10 mph by the end. A neighbor's hay and clover field borders the corn on the northeast side. A drainage ditch runs along the west side of the field and a county road along the east side. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "042750-00315-20180226.pdf",
+          "quote": "The pesticide must only be applied when the potential for drift to adjacent sensitive areas, (e.g., residential areas, bodies of water, known habitat for threatened or endangered species, nontarget crops) is minimal (e.g. when wind is blowing away from the sensitive areas).",
+          "explanation": "A north wind carries spray south, away from the hay and clover field to the northeast, which is the case the label gives as minimal drift potential. Nothing else adjacent is downwind."
+        },
+        {
+          "label_file": "042750-00315-20180226.pdf",
+          "quote": "Do not exceed 3.0 fl. oz. (0.094 lb. a.i./A) in a single postemergence application.",
+          "explanation": "The planned 3 oz per acre of Mesotrione 4SC in the corn is at, not over, the single postemergence maximum, and the wind tops out at about 10 mph, which is not greater than the label's 10 mph limit."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [],
+      "change": "Wind direction changed from 'from the southwest' to 'from the north', so the wind blows south, away from the hay and clover field on the northeast side and along (not toward) the ditch on the west side. Speeds and every other sentence unchanged.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

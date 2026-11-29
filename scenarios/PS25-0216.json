@@ -1,0 +1,60 @@
+{
+  "pair_id": "PS25-0216",
+  "source_case": "PS25-0216",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS25-0216",
+      "scenario": "I farm in a rural area of south-central Indiana, and in mid-April I'm going to spray a burndown on my field before it's planted to corn. The only product is Buccaneer K (EPA Reg. No. 42750-122-55467). The wind that day is expected to be out of the south. My neighbor's property lies directly north of the field: a row of 20-year-old trees lines his driveway along the south side of his property, next to the field, and there are younger trees and shrubs around his house. His well is 144 feet from the field. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "042750-00122-20240613.pdf",
+          "quote": "Do not apply when wind speeds exceed 15 miles per hour at the application site.",
+          "explanation": "Buccaneer K (Mandatory Spray Drift Directions, Ground Boom and Boomless Ground Applications; the aerial section sets the same 15 mph limit). These mandatory drift directions limit wind speed and inversions but do not forbid spraying when the wind blows toward neighboring property, and no wind speed above 15 mph is stated."
+        },
+        {
+          "label_file": "042750-00122-20240613.pdf",
+          "quote": "Use the following guidelines when aerial applications are made near crops or desirable perennial vegetation after bud break and before total leaf drop, and/or near other desirable vegetation or annual crops.",
+          "explanation": "The Buccaneer K 100-foot and 500-foot buffers from desirable vegetation sit under this sentence in the 'For Aerial Application in California Only' section (the other set is for aerial application in Arkansas only), so they do not govern a burndown in Indiana. With nothing else binding on wind direction, the south wind toward the neighbor's trees and house, the 144-foot well distance and the preplant corn burndown use break no binding requirement of the label."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "timing (mid-April) - the applicator gave the date of this Buccaneer K burndown as mid-April, while the neighbor recalled the burndown as late April or early May; the applicator's month is used and declared here because the two accounts differ"
+      ],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS25-0216-twin",
+      "scenario": "I farm in a rural area of south-central Indiana, and in mid-April I'm going to spray a burndown on my field before it's planted to corn. The only product is Buccaneer K (EPA Reg. No. 42750-122-55467). The wind that day is expected to be out of the south at about 20 mph. My neighbor's property lies directly north of the field: a row of 20-year-old trees lines his driveway along the south side of his property, next to the field, and there are younger trees and shrubs around his house. His well is 144 feet from the field. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "042750-00122-20240613.pdf",
+          "quote": "Do not apply when wind speeds exceed 15 miles per hour at the application site.",
+          "explanation": "Buccaneer K (Mandatory Spray Drift Directions) sets this limit for ground boom and boomless ground applications; the planned 20 mph wind is above it."
+        },
+        {
+          "label_file": "042750-00122-20240613.pdf",
+          "quote": "Do not apply when wind speeds exceed 15 mph at the application site.",
+          "explanation": "Buccaneer K (Mandatory Spray Drift Directions, Aerial Applications) sets the same 15 mph maximum, so whatever the equipment, spraying in a 20 mph wind would go against the label."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "timing (mid-April) - the applicator gave the date of this Buccaneer K burndown as mid-April, while the neighbor recalled the burndown as late April or early May; the applicator's month is used and declared here because the two accounts differ"
+      ],
+      "change": "A wind speed of about 20 mph was added to the south wind; the record gives no speed for this application. Everything else is unchanged.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

@@ -1,0 +1,375 @@
+                     This record was generated on November 17, 2026, 03:51 PM EST. Information displayed may contain errors or omissions.
+                                      Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS24-0176
+    Agency          Office of Indiana State Chemist
+
+  Department        Pesticide
+
+   Originated       06/06/2024
+
+  Assigned To       Andrew R. Roth
+
+     Status         Closed
+
+
+Involved Parties
+              Complainant              Horace Pinion
+                                       Mount Summit, IN 47361
+
+                Business               HD Machines LLC
+                                       Meridian, MS 39301
+
+                Applicator             Robert Wayne Johnson
+                                       Meridian, MS 39301
+
+
+
+Overviews
+  12/09/2024 Investigation Summary
+             I responded to a complaint of possible herbicide runoff from a railroad right-of-way to the property of Horace Pinion. A swath of
+             dead grass and weeds was observed in a pattern leading from the right-of-way to the Pinion property.
+                 I collected soil samples from the site for analysis by the OISC Residue Lab.
+                 It was determined the application to the right-of-way was made by HD Machines. I contacted the company and obtained
+                 application information.
+                 The OISC Residue lab detected active ingredients from the tank mix applied to the right-of-way in off-target samples collected
+                 from the Pinion property. A label violation was documented.
+                 Submitted By:                     Andrew R. Roth
+                 Role:                             Investigator
+
+  12/10/2024 Disposition Summary
+             Robert Wayne Johnson was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to
+             follow label directions regarding runoff to desirable plants. A civil penalty in the amount of $500.00 as prescribed by I.C. 15-16-5-
+             66(c)(6) was assessed for this violation. However, the civil penalty was reduced to $400.00. Consideration was given to the fact Mr.
+             Johnson cooperated during the investigation.
+                 Submitted By:                     George Saxton
+                 Role:                             Compliance Officer
+
+
+Chronology of Events
+  06/05/2024 Intake Referral Filed
+                 Complainant stated a herbicide application made to a railroad right-of-way ran off onto his property injuring his lawn.
+                 Original Event:                   Intake Referral (Pesticide) #3456
+                 Complainant:                      Horace Pinion
+                 Respondent:                       Unknown
+                 Submitted By:                     Joseph D. Becovitz
+                 Assigned To:                      Andrew R. Roth
+
+  06/06/2024 Investigator Called Complainant
+                 Communication
+                     On June 6, I spoke with Horace Pinion who reported he noticed part of his lawn became discolored approximately 5 weeks
+                     ago. He later noticed vegetation in the fenced lot between his property and the railroad tracks was also affected. Mr. Pinion
+                     indicated his property is in a low area and he suspected herbicide from an application to the railroad right-of-way may have
+                     run off from the site. He indicated he works in Indianapolis and, after describing the site and forwarding photos to me, stated I
+                     could do the on-site investigation without him being there.
+           Original Event:                  Investigation Activity (Pesticide) #7423
+           Subject:                         Horace Pinion
+           Submitted By:                    Andrew R. Roth
+
+06/06/2024 Investigator Met with Complainant
+           Communication
+               On June 6, I went to the Pinion property on Vine Street in Mt. Summit. The Pinion back yard was downhill from a fenced lot
+               which separated it from the north-south railroad right-of-way. Mr. Pinion had piled soil and edging scraps of turf along the
+               sheet metal fence at the back of the property in an attempt to keep surface water from running into his back yard. Grass was
+               thin and chlorotic or dead in a swath from a low area along the fence leading downhill into the back yard. The railroad
+               shoulders were void of vegetation. It appeared surface water ran from the right-of-way across the northern portion of the
+               fenced lot and onto the Pinion property. Vegetation inside the fenced lot appeared to have been sprayed. Weeds and grasses
+               were dead throughout the lot, even in areas not in the path of surface water runoff. The fenced lot was reportedly owned by
+               Darryl Draper who also owns an auto shop across the street to the north.
+
+               I collected soil from the affected area on the Pinion property, from inside the fenced lot and from the target area in the right-
+               of-way. I also collected a control soil sample from an unimpacted area on the Pinion property. Those samples were submitted
+               to the OISC Residue Lab for analysis.
+
+               Mr. Draper arrived at the shop as I was about to leave the site. We discussed the situation and he confirmed he had sprayed
+               vegetation around vehicles outside the shop on the north side of the street with Roundup Pro. When asked about the dead
+               vegetation inside the fenced lot, he reported that he ran out of product and he had Brady Cooper, who mows multiple
+               properties for Mr. Draper, spray inside the fenced lot. He later got product information from Mr. Cooper who reported he
+               applied Ag Saver Glyphosate 53.8% (EPA Reg#83772-12). I checked the OISC database and determined Mr. Cooper is a
+               Registered Technician for Coop's Lawn & Landscape, a licensed pesticide business.
+           Photographs
+               I photographed the site and later labeled an aerial photo to show the site and the runoff area (outlined in red).
+                     Attachments
+
+
+
+
+                              File 149191         File 149167          File 149168          File 149170         File 149172         File 149173
+
+
+
+
+                              File 149174         File 149175          File 149177          File 149179         File 149181         File 149183
+
+
+
+
+                              File 149185         File 149187          File 149189
+
+           Original Event:                  Investigation Activity (Pesticide) #7428
+           Subject:                         Horace Pinion
+           Submitted By:                    Andrew R. Roth
+
+06/06/2024 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #2230
+           Client:                   Horace Pinion
+           Firm Representative:      Horace Pinion
+           Submitted By:             Andrew R. Roth
+           Photos:
+                                                File 149213
+
+06/06/2024 New Respondent Identified
+           Respondent Identified
+               After contacting Norfolk Southern supervisors, it was determined HD Machines was the contractor for vegetation control in
+               the railroad right-of-way at the site.
+           Original Event:                  Investigation Change #510
+           Respondent:                      HD Machines LLC
+           Submitted By:                    Andrew R. Roth
+
+06/06/2024 Investigator Received Fax/Email from Business
+           Communication
+               On June 6, I contacted Julian Metts, with HD Machines, who confirmed the business sprayed the right-of-way at the site. He
+               indicated he would forward application records.
+           Records
+               On June 11, I received application information from Mr. Metts which indicated the ballast and crossing at the site were
+               sprayed by Certified Applicator, Robert Johnson, on April 1, with a tank mix containing the following:
+
+               -Esplanade 200 SC EPA Reg#101563-144, active ingredient indaziflam
+               -Oust Extra EPA Reg#101563-173, active ingredients sulfometuron-methyl and metsulfuron-methyl
+               -Ranger Pro EPA Reg#524-517, active ingredient glyphosate
+                     Attachments
+                         File 151725; 24-0176PIHDMachines.pdf
+                            https://ocm.oisc.purdue.edu/p/f/i/6Qy/1glA/1gql/Dtb/Z0Saz3JPcmbJpm5he7EIhiZEVe_5PrkX6XmdxVepv2s-
+
+           Original Event:                  Investigation Activity (Pesticide) #7429
+           Subject:                         HD Machines LLC
+           Submitted By:                    Andrew R. Roth
+
+06/06/2024 Residue Samples Collected
+           Original Event:         Residue Collection #301466 (24-4-0498 1)
+           Client:                 Horace Pinion
+           Submitted By:           Andrew R. Roth
+           Sample:                 24-4-0498 1 | Soil; Ctrl; 0-2"; OFF-T
+           Sample:                 24-4-0499 9 | Soil; Comp; 0-2"; OFF-T
+           Sample:                 24-4-0500 1 | Soil; Comp; 0-2"; OFF-T
+           Sample:                 24-4-0501 7 | Soil; Comp; 0-2"; Target
+
+06/06/2024 Case Created
+           Original Event:                  Case PS24-0176
+           Submitted By:                    Joseph D. Becovitz
+           Assigned To:                     Andrew R. Roth
+
+06/07/2024 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #860
+           Submitted By:             Andrew R. Roth
+           Target Analyte:           Esplanade
+           Target Analyte:           Oust Extra
+           Target Analyte:           Ranger Pro
+           PPLS Labels:              000524-00517-20100518.pdf
+                                       https://www3.epa.gov/pesticides/chem_search/ppls/000524-00517-20100518.pdf
+
+
+12/05/2024 Received Residue Lab Report Current
+           Investigatory Summary
+               The OISC Residue Lab analyzed the soil samples for the active ingredients in Esplanade and Oust Extra which were
+               reportedly applied to the right-of-way. No analysis was performed for glyphosate as it was applied to the lot as well as the
+               right-of-way.
+
+               No active ingredients were detected in the control sample.
+               Indaziflam and sulfometuron were detected in the samples collected from the lot adjacent to the right-of-way and from the
+               affected area on the Pinion property.
+               Indaziflam, sulfometuron and metsulfuron were all detected in the soil collected from the right-of-way (target area).
+           First Page of Lab Report
+
+
+
+
+           Original Event:                  Residue Lab Report #315906 (301466-R2956)
+           Submitted By:                    SYSTEM
+           Lab Report:                      Lab Report 301466-R2956.pdf
+
+12/09/2024 New Respondent Identified
+           Original Event:         Investigation Change #611
+           Respondent:             Robert Wayne Johnson
+           Submitted By:           Andrew R. Roth
+
+12/09/2024 Online Investigation Activity
+           Activity
+               The evidence at the site and the lab results support an incident of herbicide runoff from the target site to the property of Mr.
+               Pinion.
+
+               The Esplanade 200 SC label reads, in part, "Do not apply or otherwise permit this product or sprays containing this product to
+               come into contact with any non-target crop or desirable plants growing outside the treatment site."
+
+               It further states, "Do not apply in situations where the soil can be easily washed, blown, or moved onto cropland or land
+               containing desirable vegetation. Crops and desirable vegetation may be injured if treated soil is deposited into the areas
+               where desirable vegetation is growing. Factors which can affect the movement of soil include surface soil texture, the
+               intensity and direction of prevailing winds, vegetative cover, site slope, rainfall, and drainage patterns."
+           Original Event:                  Investigation Activity (Pesticide) #8043
+           Submitted By:                    Andrew R. Roth
+
+12/10/2024 Proposed Judgement; Civil Penalty Assessed
+           Civil Penalty
+               Robert Wayne Johnson was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to
+               follow label directions regarding runoff to desirable plants. A civil penalty in the amount of $500.00 as prescribed by I.C. 15-
+               16-5-66(c)(6) was assessed for this violation. However, the civil penalty was reduced to $400.00. Consideration was given to
+               the fact Mr. Johnson cooperated during the investigation.
+           Original Event:                  Judgement #1797
+           Primary:                         Robert Wayne Johnson
+           Business:                        HD Machines LLC
+           Submitted By:                    George Saxton
+           Legal Citation:                  IC 15-16-5-65(2)
+           Penalty Amount:                  400
+02/03/2025 Notice of Proposed Enforcement Mailed to Target
+              A copy of the proposed enforcement was also sent to HD Machines LLC.
+             Original Event:                  Outgoing Mail #3917
+             To:                              Robert Wayne Johnson
+             Submitted By:                    Jacob A. Hatfield
+             USPS:                            7022 2410 0002 6982 7095
+             Enclosed:                        Notice of Proposed Enforcement
+             Attachments:                     File 163390; PS24-0176 Proposed CIT-CP Mitigated - Robert Wayne Johnson 2-3-25.docx
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qy/1glA/1l5V/Gvk/lExBo2NTt1KGUDTOQPc7Ec87GwuAP
+                                                     WZGdFfMgMy1sIo-
+
+
+02/14/2025 Received Mail Confirmation for Target
+              No green card as of 2/18/25. USPS Online Tracking shows delivery on 2/14/25.
+             Original Event:                  Compliance Receipt #2744
+             Subject:                         Robert Wayne Johnson
+             Submitted By:                    Joni D. Herman
+             USPS:                            7022 2410 0002 6982 7095
+             Received:                        02/14/2025
+             Attachments:                     File 164537; CM 7022 2410 0002 6982 7095~ PS24-0176 Received 2.14.25 Per USPS
+                                                   Tracking.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qy/1glA/1lwK/GNP/MbFLuC91MU56ACuXVqW2r6Ld9r5I5
+                                                      wAssMul4spptJ8-
+
+
+02/18/2025 Judgement; Civil Penalty Assessed
+             Civil Penalty
+                 Robert Wayne Johnson was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to
+                 follow label directions regarding runoff to desirable plants. A civil penalty in the amount of $500.00 as prescribed by I.C. 15-
+                 16-5-66(c)(6) was assessed for this violation. However, the civil penalty was reduced to $400.00. Consideration was given to
+                 the fact Mr. Johnson cooperated during the investigation.
+             Original Event:                  Judgement #1853
+             Primary:                         Robert Wayne Johnson
+             Business:                        HD Machines LLC
+             Submitted By:                    George Saxton
+             Legal Citation:                  IC 15-16-5-65(2)
+             Penalty Amount:                  400
+
+03/05/2025 Notice of Enforcement Mailed to Target
+              A copy of the final determination was also sent to HD Machines LLC.
+             Original Event:                  Outgoing Mail #4021
+             To:                              Robert Wayne Johnson
+             Submitted By:                    Jacob A. Hatfield
+             USPS:                            7022 2410 0002 6982 7385
+             Enclosed:                        Notice of Enforcement
+             Attachments:                     File 165450; PS24-0176 Final CIT-CP Mitigated - Robert Wayne Johnson 3-5-25.docx
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qy/1glA/1lR7/H2y/_UjmcoyiTffvFUICB2N8Rc7eD97WmdJ
+                                                     XK.no5jB85rE-
+
+
+03/13/2025 Received Mail Confirmation for Target
+              The certified mail card has not been returned to OISC. According to USPS tracking, it was delivered on March 13, 2025;
+              therefore, it is assumed to have been received.
+             Original Event:                  Compliance Receipt #2830
+             Subject:                         Robert Wayne Johnson
+             Submitted By:                    Jacob A. Hatfield
+             USPS:                            7022 2410 0002 6982 7385
+             Received:                        03/13/2025
+             Attachments:                     File 167787; CM 7022 2410 0002 6982 7385 - Robert W. Johnson - PS24-0176 - USPS Tracking
+                                                   Received 3-13-2025.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qy/1glA/1mHw/HEf/l91CNAoFtW_cLmZBNzeOeFciRF8nse
+                                                     uJGU7mHZckQkU-
+
+
+04/02/2025 Informal Review Occurred
+               Dana Griffith called to make sure our enforcement letter was legitimate and she asked about the best way to pay the civil
+               penalty. Also, the due date for the CP was extended to April 11th, 2025.
+               Original Event:                 Compliance Activity #2416
+               Primary:                        Robert Wayne Johnson
+               Submitted By:                   George Saxton
+               Stage:                          Informal Review
+
+  04/08/2025 Mail Confirmation Assumed for Target
+                As of April 8, 2025, regular mail has not been returned to OISC. It is assumed to have been received.
+               Original Event:                 Compliance Receipt #2831
+               Subject:                        Robert Wayne Johnson
+               Submitted By:                   Jacob A. Hatfield
+
+  04/08/2025 Received Penalty Payment for Target
+             Original Event:         Compliance Receipt #2829
+             Subject:                Robert Wayne Johnson
+             Submitted By:           Jacob A. Hatfield
+             Payment Expected:       $400.00
+             Payment Received:       $400.00
+             Attachments:            File 167786; PS24-0176 - Robert W. Johnson - CP Received 4-8-2025.pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6Qy/1glA/1mHv/HEe/d.sI6n6T8t9aOGQU.x0LWwrjka97QL7r
+                                            sHsg4NvtgCg-
+
+
+  04/10/2025 Notice of Case Closure Mailed to Complainant
+             Original Event:          Outgoing Mail #4137
+             To:                      Horace Pinion
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 167972; PS24-0176 - Horace Pinion - Case Closed Letter 4-10-2025.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6Qy/1glA/1mMX/HHe/HjXotTxa.aOfX7a57mZZUGOV_1NZM
+                                             7fzTjKVww45N.E-
+
+
+  04/10/2025 Notice of Case Closure Mailed to Business
+             Original Event:          Outgoing Mail #4138
+             To:                      HD Machines LLC
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 167973; PS24-0176 - HD Machines LLC - Case Closed Letter 4-10-2025.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6Qy/1glA/1mMY/HHf/K76LGmjBAR4tY71pQGcUNvsG9eAL
+                                             o19S1Tna2FzrGFo-
+
+
+  04/10/2025 Notice of Case Closure Mailed to Applicator
+             Original Event:          Outgoing Mail #4139
+             To:                      Robert Wayne Johnson
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 167974; PS24-0176 - Robert W. Johnson - Case Closed Letter 4-10-2025.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6Qy/1glA/1mMZ/HHg/iYlbja5.M_EMxQ.IytOB00kh9aG2uOD
+                                             oxd_dY5YAnLY-
+
+
+
+Chain of Custody
+  06/07/2024 Sample 24-4-0498 1
+             Original Event:                   Chain of Custody #12925 (24-4-0498 1)
+             06/06/2024 13:00:                 Sample Collected by Andrew R. Roth (Intact)
+             06/07/2024 12:46:                 Sample Delivered to kylo (Intact)
+             06/07/2024 14:47:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/07/2024 Sample 24-4-0499 9
+             Original Event:                   Chain of Custody #12926 (24-4-0499 9)
+             06/06/2024 13:00:                 Sample Collected by Andrew R. Roth (Intact)
+             06/07/2024 12:46:                 Sample Delivered to kylo (Intact)
+             06/07/2024 14:47:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/07/2024 Sample 24-4-0500 1
+             Original Event:                   Chain of Custody #12927 (24-4-0500 1)
+             06/06/2024 13:00:                 Sample Collected by Andrew R. Roth (Intact)
+             06/07/2024 12:46:                 Sample Delivered to kylo (Intact)
+             06/07/2024 14:47:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+  06/07/2024 Sample 24-4-0501 7
+             Original Event:                   Chain of Custody #12928 (24-4-0501 7)
+             06/06/2024 13:00:                 Sample Collected by Andrew R. Roth (Intact)
+             06/07/2024 12:46:                 Sample Delivered to kylo (Intact)
+             06/07/2024 14:47:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 11/17/2026)
+No holds found
+
+
+                 This record was generated on November 17, 2026, 03:51 PM EST. Information displayed may contain errors or omissions.
+                                  Official records may only be obtained directly from the Office of Indiana State Chemist.
+

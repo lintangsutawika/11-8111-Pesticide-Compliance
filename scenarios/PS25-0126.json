@@ -1,0 +1,63 @@
+{
+  "pair_id": "PS25-0126",
+  "source_case": "PS25-0126",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS25-0126",
+      "scenario": "I'm a technician with a pest control company, and in late May I'm treating a resident's room at an assisted living facility in west central Indiana for bed bugs. I plan to spray Phantom Termiticide-Insecticide (EPA Reg. No. 241-392) along the baseboards of the room. The facility's service manager is removing the baseboards before I start, and he will take the resident out of her room before I spray. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "000241-00392-20240823.pdf",
+          "quote": "DO NOT apply in patient rooms while occupied.",
+          "explanation": "The resident will be taken out of her room by the service manager before the technician sprays, so the room is not occupied during the application."
+        },
+        {
+          "label_file": "000241-00392-20240823.pdf",
+          "quote": "Remove patients before treating rooms in hospitals and nursing homes. Allow treated areas to dry before returning patients to treated rooms.",
+          "explanation": "The plan removes the resident before treatment, which meets this requirement for a care facility room; nothing in the plan returns her before the spray dries."
+        },
+        {
+          "label_file": "000241-00392-20240823.pdf",
+          "quote": "These may include openings around pipes and sinks, under and behind refrigerators, baseboards, washing machines, stoves, cabinets, meter boxes, storage areas, empty clothes closets, lockers, shelves, doors and windows, box springs, bed frames, inside empty drawers, nightstands, and other furniture in the room, carpet edges, wall moldings, wall voids, behind wall hangings, wallpaper edges, and popcorn ceilings.",
+          "explanation": "Baseboards are a listed treatment area, and bed bugs are a listed pest under General Pest Control, so spraying along the baseboards of the room for bed bugs is an allowed use."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "Resident taken out of the room before spraying: the record has conflicting statements (the resident's affidavit says she sat in her chair while he sprayed; the technician and the facility's service manager say she was removed first). The case item follows the technician's and service manager's account, which is the account the no-violation outcome rests on."
+      ],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS25-0126-twin",
+      "scenario": "I'm a technician with a pest control company, and in late May I'm treating a resident's room at an assisted living facility in west central Indiana for bed bugs. I plan to spray Phantom Termiticide-Insecticide (EPA Reg. No. 241-392) along the baseboards of the room. The facility's service manager is removing the baseboards before I start, and the resident will stay in her room, sitting in her chair, while I spray. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "000241-00392-20240823.pdf",
+          "quote": "DO NOT apply in patient rooms while occupied.",
+          "explanation": "The resident will be sitting in her chair in the room while the technician sprays Phantom, so the room is occupied during the application."
+        },
+        {
+          "label_file": "000241-00392-20240823.pdf",
+          "quote": "Remove patients before treating rooms in hospitals and nursing homes. Allow treated areas to dry before returning patients to treated rooms.",
+          "explanation": "In a care facility the occupant must be removed before the room is treated; the plan leaves the resident in the room during treatment, which goes against this requirement."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [],
+      "change": "The resident stays in her room, sitting in her chair, during the spraying instead of being taken out by the service manager before the technician sprays (this follows the resident's own account in the record).",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

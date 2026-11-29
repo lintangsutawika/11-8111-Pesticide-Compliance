@@ -1,0 +1,53 @@
+{
+  "pair_id": "PS24-0103",
+  "source_case": "PS24-0103",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS24-0103",
+      "scenario": "In late April I plan to make a ground application to a farm field in a rural area of central Indiana, around midday. The tank mix is Verdict Powered by Kixor Herbicide (EPA Reg. No. 7969-279) and Roundup PowerMax 3 Herbicide (EPA Reg. No. 524-659). Several homes sit next to the field on its north side, and one of them has ornamental plantings in the yard. The wind for the time I'll be spraying is forecast from the south at 20 mph. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "007969-00279-20180504.pdf",
+          "quote": "2. Apply this product only when the potential for drift to adjacent nontarget areas is minimal (e.g. when the wind is 10 MPH or less and is blowing away from nontarget areas). DO NOT apply during periods of temperature inversions or stable atmospheric conditions.",
+          "explanation": "This is item 2 of the Verdict requirements that applicators must follow for ground applications. The planned ground application would be made in a 20 mph south wind, which is twice the 10 MPH given and blows toward the homes and ornamental plantings on the north side of the field, so drift potential to adjacent nontarget areas is not minimal and the Verdict in the tank mix cannot be applied under these conditions."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "ground application — the record does not name the equipment; the investigator judged the job under the Verdict label's ground-application drift requirements",
+        "around midday — the record gives no start time; the wind data researched for the application are station readings from 11:45 to 11:53",
+        "wind speed 20 mph, given as a forecast — this is the applicator's own reported speed; three distant weather stations read 11.5 to 14.9 mph from the south at about the same time, all of them also above 10 mph"
+      ],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS24-0103-twin",
+      "scenario": "In late April I plan to make a ground application to a farm field in a rural area of central Indiana, around midday. The tank mix is Verdict Powered by Kixor Herbicide (EPA Reg. No. 7969-279) and Roundup PowerMax 3 Herbicide (EPA Reg. No. 524-659). Several homes sit next to the field on its north side, and one of them has ornamental plantings in the yard. The wind for the time I'll be spraying is forecast from the north at 8 mph. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "007969-00279-20180504.pdf",
+          "quote": "2. Apply this product only when the potential for drift to adjacent nontarget areas is minimal (e.g. when the wind is 10 MPH or less and is blowing away from nontarget areas). DO NOT apply during periods of temperature inversions or stable atmospheric conditions.",
+          "explanation": "Verdict ground-application drift requirement. An 8 mph north wind is under 10 MPH and blows toward the south, away from the homes and ornamental plantings on the north side, which is the label's own example of minimal drift potential. The Roundup PowerMax 3 ground-application directions set no wind speed limit, and the item states no crop, rate or other fact that conflicts with either label."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "ground application — the record does not name the equipment; the investigator judged the job under the Verdict label's ground-application drift requirements",
+        "around midday — the record gives no start time; the wind data researched for the application are station readings from 11:45 to 11:53"
+      ],
+      "change": "Forecast wind changed from the south at 20 mph to the north at 8 mph, so it is under 10 mph and blows away from the homes on the north side. Nothing else changed.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

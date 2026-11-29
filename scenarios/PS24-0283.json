@@ -1,0 +1,60 @@
+{
+  "pair_id": "PS24-0283",
+  "source_case": "PS24-0283",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS24-0283",
+      "scenario": "I'm a certified commercial applicator flying for an aerial application business. In early August, from 9:30 to 10:30 in the morning, I'm going to spray a corn field in a rural area of northern Indiana by airplane with a tank mix of Lambda Cy EC (EPA Reg. No. 70506-121) and Veltyma (EPA Reg. No. 7969-409). The forecast is a 5 mph wind from the southwest. A neighbor's home sits on the south side of the field, with the corn on its north, east and west sides, and the neighbor's quarter-acre farm pond is about 15 feet from the edge of the field, on the field's southwest side. I plan to spray the whole field out to its edges, including the edge next to the pond. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "070506-00121-20220214.pdf",
+          "quote": "Do not apply within 150 feet of aquatic habitats (such as, but not limited to, lakes, reservoirs, rivers, permanent streams, marshes, natural ponds, estuaries, and commercial fish ponds).",
+          "explanation": "This is the Lambda Cy EC Buffer Zone for Non-ULV Aerial Application. The farm pond is about 15 feet from the field edge and the plan is to fly the whole field including the edge next to the pond, so Lambda Cy EC would be applied by air well within 150 feet of an aquatic habitat."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "pond direction (southwest side of the field) - the record gives the pond's 15-foot distance from the field edge but not which side of the field it is on; it is placed on the upwind side so that the wind does not blow toward it"
+      ],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS24-0283-twin",
+      "scenario": "I'm a certified commercial applicator flying for an aerial application business. In early August, from 9:30 to 10:30 in the morning, I'm going to spray a corn field in a rural area of northern Indiana by airplane with a tank mix of Lambda Cy EC (EPA Reg. No. 70506-121) and Veltyma (EPA Reg. No. 7969-409). The forecast is a 5 mph wind from the southwest. A neighbor's home sits on the south side of the field, with the corn on its north, east and west sides, and the neighbor's quarter-acre farm pond is about 15 feet from the edge of the field, on the field's southwest side. I plan to spray the whole field except the corn within 200 feet of the pond, which I'll leave unsprayed. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "070506-00121-20220214.pdf",
+          "quote": "Do not apply within 150 feet of aquatic habitats (such as, but not limited to, lakes, reservoirs, rivers, permanent streams, marshes, natural ponds, estuaries, and commercial fish ponds).",
+          "explanation": "Lambda Cy EC Buffer Zone for Non-ULV Aerial Application. With the corn within 200 feet of the pond left unsprayed, the nearest aerial application is more than 150 feet from the pond (the pond is 15 feet beyond the field edge), which meets the buffer."
+        },
+        {
+          "label_file": "070506-00121-20220214.pdf",
+          "quote": "Only apply this product if the wind direction favors on-target deposition. Do not apply when the wind velocity exceeds 15 mph.",
+          "explanation": "The 5 mph wind is under the 15 mph limit, and it blows from the southwest, from the pond side toward the field, so it favors on-target deposition."
+        },
+        {
+          "label_file": "007969-00409-20201112.pdf",
+          "quote": "Apply only when the potential for drift to adjacent sensitive areas (e.g. bodies of water or nontarget crops) is minimal and when wind is blowing away from sensitive areas.",
+          "explanation": "Veltyma spray drift management. The southwest wind blows away from the pond on the field's southwest side, the wind is under Veltyma's 15 mph limit, and the 200-foot unsprayed strip keeps the spray far from the water. Corn is a listed Veltyma crop and aerial application is allowed."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "pond direction (southwest side of the field) - the record gives the pond's 15-foot distance from the field edge but not which side of the field it is on; it is placed on the upwind side so that the wind does not blow toward it"
+      ],
+      "change": "Instead of spraying out to the field edge next to the pond, the applicator leaves all corn within 200 feet of the pond unsprayed, so no aerial spray is released within 150 feet of the pond. Nothing else changed.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

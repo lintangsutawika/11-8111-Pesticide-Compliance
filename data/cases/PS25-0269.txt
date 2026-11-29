@@ -1,0 +1,215 @@
+                     This record was generated on November 17, 2026, 07:36 PM EST. Information displayed may contain errors or omissions.
+                                      Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS25-0269
+    Agency          Office of Indiana State Chemist
+
+  Department        Pesticide
+
+   Originated       08/13/2025
+
+  Assigned To       Andrew R. Roth
+
+     Status         Closed
+
+
+Involved Parties
+               Complainant             Joe Fields
+              Respondent               Montpelier, IN 47359
+
+               Respondent              David Lee Needler
+                                       Montpelier, IN 47359
+
+
+
+Overviews
+  08/26/2025 Investigation Summary
+             I responded to a complaint of possible herbicide drift from a farm field to fruit trees on the property of Joe Fields.
+                 Fruit trees had spotted and brown leaves but there was no pattern of herbicide symptoms across the property. Mr. Fields agreed
+                 to a documentary-only investigation.
+                 I photographed the site and collected plant samples for assessment by the Plant and Pest Diagnostic Lab (PPDL) at Purdue.
+                 The PPDL report cited environmental factors including insect-feeding and disease organisms as causes for the declining trees. No
+                 symptoms consistent with exposure to herbicides were identified.
+                 This was a documentary-only investigation. No application information or residue samples were collected.
+                 Submitted By:                     Andrew R. Roth
+                 Role:                             Investigator
+
+  09/02/2025 Disposition Summary
+             This was a documentary pesticide exposure investigation only. No evidence was collected to assess the potential source of the
+             exposure or whether pesticides were used consistent with state or federal pesticide laws and regulations.
+                 Submitted By:                     George Saxton
+                 Role:                             Compliance Officer
+
+
+Chronology of Events
+  08/13/2025 Intake Referral Filed
+                 On August 13, 2025 Joe Fields contacted OISC to state that he believes Dave Needler has applied herbicides to a soybean
+                 field that have drifted onto Mr. Fields property, causing damage to his fruit trees and other vegetation. Mr. Field stated that he
+                 observed the application take place approximately a month before contacting OISC.
+                 Original Event:                   Intake Referral (Pesticide) #3879
+                 Complainant:                      Joe Fields
+                 Respondent:                       David Lee Needler
+                 Submitted By:                     Garret A. Creason
+                 Assigned To:                      Andrew R. Roth
+
+  08/13/2025 Case Created
+             Original Event:                       Case PS25-0269
+             Submitted By:                         Garret A. Creason
+             Assigned To:                          Andrew R. Roth
+
+  08/14/2025 Investigator Met with Complainant
+           Interaction
+               On August 14, I spoke with Joe Fields who reported he has had drift issues from herbicide applications made to the adjacent
+               farm field over the past several years. He indicated leaves on his fruit trees turned brown and dropped after an application
+               was made around July 1. Fruit on his peach and apple trees reportedly dried up after the application. He indicated he was not
+               sure if he wanted a full investigation or a documentary-only investigation. Mr. Fields stated he did not want to waste my time
+               but he would like the drift to stop.
+
+               I later met with Mr. Fields at his property on the west side of CR500 East in Blackford County. He indicated Dave Needler
+               farms the field which borders his property on the north and west sides. He admitted the two have a history and stated he
+               believes the field is intentionally sprayed when winds are blowing toward his property. He indicated he has lost many trees
+               over the years due to herbicide drift from the field. The back portion of the Fields property is used to grow hay, which Mr.
+               Fields said was affected by an earlier application to the field. He showed me apple and peach trees near the hay planting
+               which were reportedly healthy prior to the most recent application to the field. Leaves on the trees were browning and there
+               was evidence of insect feeding. Some leaves had dropped from the trees and some dried fruit was still on the trees. A pear
+               tree in the northern portion of the back yard exhibited minor stem distortion, likely from volatility of a growth regulator
+               herbicide, and leaves and fruit were spotted. There were no other herbicide exposure symptoms visible on the trees and there
+               was no pattern of specific symptoms across other vegetation on the property. The fruit trees were approximately 100-feet
+               from the field edge. Mr. Fields then showed me a large lilac in the front of the property near the road and driveway which
+               appeared to be dying. He indicated he believed herbicide from the applications to the field drifted across the property and
+               affected the lilac.
+
+               After discussing the situation, Mr. Fields decided a documentary-only investigation would suffice in this case. He indicated he
+               will call the OISC sooner if drift happens in the future. He stated he did not know who to call until he talked to a neighbor who
+               filed a complaint earlier in the summer. I photographed the site and collected plant samples for assessment by the Plant and
+               Pest Diagnostic Lab (PPDL) at Purdue.
+           Photographs
+               Photos from the site and and aerial photo of the property and surrounding area.
+                     Attachments
+
+
+
+
+                              File 180298         File 180280          File 180281         File 180282          File 180283         File 180284
+
+
+
+
+                              File 180286         File 180287          File 180288         File 180289          File 180290         File 180291
+
+
+
+
+                              File 180292         File 180293          File 180294         File 180295          File 180296         File 180297
+
+           Original Event:                  Investigation Activity (Pesticide) #9088
+           Subject:                         Joe Fields
+           Submitted By:                    Andrew R. Roth
+
+08/14/2025 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #3292
+           Client:                   Joe Fields
+           Firm Representative:      John Fields
+           Submitted By:             Andrew R. Roth
+           Photos:
+                                                  File 180267
+
+08/14/2025 Scope of Investigation Changed
+             Documentary Case
+                 Mr. Fields decided to switch the scope of the investigation from full to documentary-only.
+             Original Event:                  Investigation Change #725
+             Submitted By:                    Andrew R. Roth
+
+08/14/2025 External Lab Sample Collected
+           Original Event:          External Lab Sample Collection #338520 (X25-A42BDA)
+           Client:                  Joe Fields
+           Submitted By:            Andrew R. Roth
+           Lab:                     Purdue Plant and Pest Diagnostic Laboratory
+           Sample:                  X25-A42BDA | Plant samples were collected for the PPDL.
+           Attachments:             File 180279; 25-0269PPDLform.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qy/1q2h/1q40/KTJ/igXIRtmkxwKX3pubAAgRbwNAO0GxF
+                                           0bvLrecPPg.vy0-
+
+
+08/20/2025 Received External Lab Report
+              I did not see symptoms that specifically pointed to herbicide injury on either the physical samples or in the photos.
+              Comments on each host plant are below:
+
+                 Lilac: the leaves have spots caused by the fungus Septoria. This is an annual problem in late summer. The photos show the
+                 shrub has a lot of dieback and dead wood. This is probably caused by bacterial blight or other disease problems over the last
+                 few years. Pruning out dead wood and managing spring disease problems may help the plant recover.
+
+                 Mulberry (photos only): the leaf spot is caused by a fungus, probably Mycosphaerella or a related fungus.
+
+                 Apple, Peach and Pear: these trees have not been pruned, fertilized or cared for so are in bad shape overall.Old fruit from last
+                 year (diseases mummies) are in the trees, which increases fruit rot problems.
+
+                 Apple: Much of the leaf damage is caused by insect feeding, probably Japanese beetle. The leaves also have frogeye leaf
+                 spot.
+
+                 Peach: Old mummies of brown rot in the tree. The yellowing is probably nutritional but could be due to a problem in the main
+                 trunk, such as borers.
+
+                 Pear: the symptoms are non-specific but suggest some type of injury. The fruit rot is probably due to insect damage, such as
+                 plum curculio.
+
+                 The attached publication can help with recommendations for pruning and spraying the fruit trees.
+
+                 Tom Creswell
+             Original Event:                  External Lab Report #338909 (X25-A42BDA)
+             Submitted By:                    Andrew R. Roth
+             Sample:                          X25-A42BDA
+             Attachments:                     File 180641; 25-0269PPDLFinalReport.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qy/1q2h/1qah/KZz/kNuQTmp1ZrJolCLphM.ssD0.2CxNekg
+                                                     .Mcxfyx5FG4k-
+
+                                              File 180650; PurdueExtensionID-146-W.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qy/1q2h/1qah/KZI/3v9IAX0xkEFZW8Ub3RhuUbmKIlBOgn
+                                                     h68ZikXL.7Ucc-
+
+
+09/02/2025 Case Closed; Documentary Only
+              This was a documentary pesticide exposure investigation only. No evidence was collected to assess the potential source of
+              the exposure or whether pesticides were used consistent with state or federal pesticide laws and regulations.
+             Original Event:                  Compliance Activity #2567
+             Primary:                         Joe Fields
+             Secondary:                       David Lee Needler
+             Submitted By:                    George Saxton
+  09/02/2025 Notice of Case Closure Mailed to Complainant
+                A copy of the case closed letter was emailed to freetracy@yahoo.com.
+              Original Event:                   Outgoing Mail #4535
+              To:                               Joe Fields
+              Submitted By:                     Jacob A. Hatfield
+              Enclosed:                         Notice of Case Closure
+              Attachments:                      File 181187; PS25-0269 - Case Closed Notification Email 9-2-2025.pdf
+                                                   https://ocm.oisc.purdue.edu/p/f/i/6Qy/1q2h/1qDa/L8n/MpwzXNM4tojZJXzmSNGSr2dHbEhMf
+                                                       KSYKK_f0Ml_xTE-
+
+                                                File 181185; PS25-0269 - Joe Fields - Case Closed Letter 9-2-2025.docx
+                                                   https://ocm.oisc.purdue.edu/p/f/i/6Qy/1q2h/1qDa/L8l/SEou_TUmazdpyEevseGZL7bBAu_E5iY
+                                                       xc4PsM3cgLLw-
+
+
+  09/02/2025 Notice of Case Closure Mailed to Applicator
+             Original Event:          Outgoing Mail #4536
+             To:                      David Lee Needler
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 181186; PS25-0269 - David L. Needler - Case Closed Letter 9-2-2025.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6Qy/1q2h/1qDb/L8m/_TU2EFBdA5lmCP.R5gmsAfPH2vn2B
+                                             E5RI9Tft3ZKa_s-
+
+
+
+Chain of Custody
+No electronic chain of custody (CoC) found. Refer to paper CoC in instances where samples were collected.
+
+
+Outstanding Holds (as of 11/17/2026)
+No holds found
+
+
+                  This record was generated on November 17, 2026, 07:36 PM EST. Information displayed may contain errors or omissions.
+                                   Official records may only be obtained directly from the Office of Indiana State Chemist.
+

@@ -1,0 +1,67 @@
+{
+  "pair_id": "PS25-0098",
+  "source_case": "PS25-0098",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS25-0098",
+      "scenario": "I farm and I'm a certified applicator. In mid-April I plan to burn down the cover crop on a corn field in a rural part of southwestern Indiana, before the corn is planted, from about 10:30 to 11 in the morning. The tank mix per acre is 1 pint of 2,4-D LV6 (EPA Reg. No. 81927-39), 2.5 oz of Anthem Maxx (EPA Reg. No. 279-3468), 6 oz of Metribuzin 75 (EPA Reg. No. 91234-57) and 4 pints of Slam 5 Extra glyphosate. The forecast is a 5.6 mph wind from the northwest for the whole job, blowing toward my neighbor's place. Her house and yard, with oak, sassafras, redbud and maple trees, border the field on the east side. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "081927-00039-20210625.pdf",
+          "quote": "Do not apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for nontarget species, nontarget crops) within 250 feet downwind.",
+          "explanation": "The 5.6 mph northwest wind blows from the field toward the neighbor's house and yard, which border the field on the east side, so a residential area lies within 250 feet downwind. The 2,4-D LV6 label allows application only when there is no sensitive area within 250 feet downwind, so this tank mix cannot be applied under the stated wind."
+        },
+        {
+          "label_file": "091234-00057-20200526.pdf",
+          "quote": "Do not apply more than 5.3 ounces of A342.01 (0.25 pound active ingredient) per acre per growing season.",
+          "explanation": "Under 'Restrictions (Field Corn)' of the metribuzin 75 label (EPA Reg. No. 91234-57, product name A342.01), the planned 6 oz of Metribuzin 75 per acre on a field going to corn is above the 5.3 oz per acre per season maximum."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "corn not yet planted at the time of the burndown - the record calls it the corn field and says the April application was a burndown of the cover crop, but does not say whether the corn had been planted",
+        "the neighbouring property described as a house and yard - the record calls it her property, with a gravel driveway and windows that were swabbed, and does not use the word home"
+      ],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS25-0098-twin",
+      "scenario": "I farm and I'm a certified applicator. In mid-April I plan to burn down the cover crop on a corn field in a rural part of southwestern Indiana, before the corn is planted, from about 10:30 to 11 in the morning. The tank mix per acre is 1 pint of 2,4-D LV6 (EPA Reg. No. 81927-39), 2.5 oz of Anthem Maxx (EPA Reg. No. 279-3468), 4 oz of Metribuzin 75 (EPA Reg. No. 91234-57) and 4 pints of Slam 5 Extra glyphosate. The forecast is a 5.6 mph wind from the east for the whole job, blowing away from my neighbor's place. Her house and yard, with oak, sassafras, redbud and maple trees, border the field on the east side. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "081927-00039-20210625.pdf",
+          "quote": "Do not apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for nontarget species, nontarget crops) within 250 feet downwind.",
+          "explanation": "The wind is 5.6 mph (under 15 mph) and now blows from the east, away from the neighbor's house and yard; no sensitive area is stated downwind (west) of the field, so the 2,4-D LV6 wind condition is met."
+        },
+        {
+          "label_file": "091234-00057-20200526.pdf",
+          "quote": "Do not apply more than 4.0 ounces of A342.01 per acre on soils with less than 2% organic matter.",
+          "explanation": "4 oz of Metribuzin 75 per acre is within the field corn restrictions whatever the soil organic matter: it meets this 4.0 oz cap for low organic matter soils and is under the 5.3 oz per acre per season maximum, and it is inside the Indiana preplant burndown range of 2.0 to 4.0 or 2.0 to 5.3 oz/A."
+        },
+        {
+          "label_file": "081927-00039-20210625.pdf",
+          "quote": "Maximum of 1.45 pints of product/acre per application.",
+          "explanation": "Under 'Use Precautions for Corn, field and pop' (Preplant or preemergence), 1 pint of 2,4-D LV6 per acre before planting is within the 1.45 pint maximum. Anthem Maxx at 2.5 oz per acre is at or below every corn rate maximum, and the 5.6 mph wind is under its 10 mph ground limit."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "corn not yet planted at the time of the burndown - the record calls it the corn field and says the April application was a burndown of the cover crop, but does not say whether the corn had been planted",
+        "the neighbouring property described as a house and yard - the record calls it her property, with a gravel driveway and windows that were swabbed, and does not use the word home"
+      ],
+      "change": "Wind direction changed from northwest (blowing toward the neighbor's place on the east side) to east (blowing away from it). Metribuzin 75 rate lowered from 6 oz to 4 oz per acre so that it is within the field corn maximum. Nothing else changed.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

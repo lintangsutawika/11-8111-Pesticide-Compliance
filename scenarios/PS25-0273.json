@@ -1,0 +1,65 @@
+{
+  "pair_id": "PS25-0273",
+  "source_case": "PS25-0273",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS25-0273",
+      "scenario": "I'm a farmer and a certified applicator in northern Indiana. I'm going to spot spray brush around the perimeter of my field with a hand wand. The mix is Envy Six Max (EPA Reg. No. 89167-47-89391) at 32 oz per 15 gallons of water and Liberty Ultra (EPA Reg. No. 7969-500) at 24 oz per 15 gallons of water. I plan to do it in early August from 1:00 to 1:15 in the afternoon, with a west wind at 5 mph at the start and at the end. On the east side, the field edge runs along a neighbor's yard with lilac trees and lawn, and a concrete post near the road marks the property line. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "007969-00500-20241206.pdf",
+          "quote": "BASF L-Glufosinate-Ammonium 211 herbicide is a nonselective herbicide that provides control of a broad spectrum of broadleaf and grassy weeds in LibertyLink or glufosinate-resistant crops.",
+          "explanation": "Liberty Ultra is an alternate brand name on this registration (7969-500). Its directions cover only glufosinate-resistant and listed crops (in-crop, burndown before planting, fallow and postharvest), applied by ground or aerial equipment at per-acre rates; spot spraying brush on a field perimeter with a hand wand is not a listed site or use, so using Liberty Ultra for this job goes against its label."
+        },
+        {
+          "label_file": "089167-00047-20240111.pdf",
+          "quote": "The product must only be applied when the potential for drift to adjacent sensitive areas (e.g., residential areas, bodies of water, known habitat for threatened or endangered species, non-target crops) is minimal (e.g., when wind is blowing away from the sensitive areas).",
+          "explanation": "Envy Six Max is sold under this registration (89167-47). The west wind would blow from the field edge straight toward the neighbor's yard, a residential area right at the property line, so the wind is not blowing away from the sensitive area."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "Neighbor's yard on the east side of the field — the record does not name the compass side, but it records a west wind blowing toward the complainant's property, which places the yard east of the sprayed edge."
+      ],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS25-0273-twin",
+      "scenario": "I'm a farmer and a certified applicator in northern Indiana. I'm going to spot spray brush around the perimeter of my field with a hand wand. The mix is Envy Six Max (EPA Reg. No. 89167-47-89391) at 32 oz per 15 gallons of water. I plan to do it in early August from 1:00 to 1:15 in the afternoon, with an east wind at 5 mph at the start and at the end. On the east side, the field edge runs along a neighbor's yard with lilac trees and lawn, and a concrete post near the road marks the property line. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "089167-00047-20240111.pdf",
+          "quote": "This product may be used to control weeds, woody brush, trees and vines on maintained landscapes, on improved and unimproved land, on lawns and turf and around ornamentals on industrial, commercial and residential sites, including airports, apartment complexes, chaparrals, ditch banks, driveways, dry ditches, dry canals, farmsteads, fencerows, forestry sites, golf courses, greenhouses, lumber yards, manufacturing sites, municipal sites, natural areas, nurseries, office complexes, ornamental beds, parks, parking areas, pastures, petroleum tank farms, pumping installations, railroads, rangeland, recreational areas, residential areas, roadsides, schools, shadehouses, sod and turfgrass seed farms, sports complexes, storage areas, substations, utility rights-of-way, utility sites, warehouse areas, wildlife food plots and wildlife management areas.",
+          "explanation": "Envy Six Max (89167-47) may be used on brush on improved and unimproved non-crop land, which covers the brush on the field perimeter."
+        },
+        {
+          "label_file": "089167-00047-20240111.pdf",
+          "quote": "When using a handheld sprayer, apply spray solutions of this product uniformly and completely to the foliage of target weeds using a coarse droplet spectrum and a spray-to-wet technique; DO NOT spray to the point of runoff.",
+          "explanation": "Hand wand spot spraying is a handheld use the label provides for; 32 oz in 15 gallons is about a 1.7 percent solution, in line with the label's handheld concentrations for brush and perennials."
+        },
+        {
+          "label_file": "089167-00047-20240111.pdf",
+          "quote": "The product must only be applied when the potential for drift to adjacent sensitive areas (e.g., residential areas, bodies of water, known habitat for threatened or endangered species, non-target crops) is minimal (e.g., when wind is blowing away from the sensitive areas).",
+          "explanation": "With an east wind at 5 mph, the neighbor's yard on the east side is upwind and spray moves back into the field, so the wind is blowing away from the residential area. With Liberty Ultra removed, no product in the mix is used outside its listed sites."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "Neighbor's yard on the east side of the field — the record does not name the compass side, but it records a west wind blowing toward the complainant's property, which places the yard east of the sprayed edge."
+      ],
+      "change": "Removed Liberty Ultra from the mix (only Envy Six Max is used), and changed the wind from west to east so it blows from the neighbor's yard into the field instead of toward the yard.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

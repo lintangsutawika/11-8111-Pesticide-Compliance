@@ -1,0 +1,67 @@
+{
+  "pair_id": "PS25-0238",
+  "source_case": "PS25-0238",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS25-0238",
+      "scenario": "I farm in a rural part of east-central Indiana and I'm about to make my post application to a field planted in Enlist soybeans. It's early July and I'll spray from about 4 to 5:30 in the afternoon. The tank mix is Enlist One (EPA Reg. No. 62719-695), Glufosinate 280 SL (EPA Reg. No. 92647-13), Roundup PowerMax 3 (EPA Reg. No. 524-659) and Dual Magnum (EPA Reg. No. 100-816). I haven't checked any websites before this application. The wind is from the south at about 3 mph. Across the road on the east side of the field is a neighbor's home, with oak, dogwood, redbud, pear and maple trees and ornamentals across the front of the property. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "062719-00695-20240125.pdf",
+          "quote": "DO NOT TANK-MIX ANY PRODUCT WITH GF-3335 unless: 1. You check the list of tested products found not to adversely affect the spray drift properties of GF3335 at Enlist.com/TankMix no more than 7 days before applying GF-3335; and 2. The product you tank-mix with GF-3335 is identified on that list of tested products.",
+          "explanation": "GF-3335 is Enlist One (EPA Reg. No. 62719-695). The plan tank-mixes Enlist One with Glufosinate 280 SL, Roundup PowerMax 3 and Dual Magnum, but the farmer has not checked any websites, so he has not checked the Enlist.com/TankMix list within 7 days before applying. Tank-mixing without that check is prohibited."
+        },
+        {
+          "label_file": "062719-00695-20240125.pdf",
+          "quote": "All users must check Bulletins Live! Two prior to application as described in Endangered Species Advisory/Protection Requirements.",
+          "explanation": "Having checked no websites, the farmer has also not checked Bulletins Live! Two before the Enlist One application, which the label requires of all users."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "wind from the south at about 3 mph — the record's wind reports for this application conflict (the applicator first reported a south wind at 3 mph, later said there was no wind, and the nearest airports recorded westerly to north-northwesterly winds of 3.45 to 5.75 mph later that afternoon)",
+        "spray window of about 4 to 5:30 in the afternoon — the applicator gave three different times for this application; this is his final answer, which matches the deputy's visit at 4:28 pm"
+      ],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS25-0238-twin",
+      "scenario": "I farm in a rural part of east-central Indiana and I'm about to make my post application to a field planted in Enlist soybeans. It's early July and I'll spray from about 4 to 5:30 in the afternoon. The tank mix is Enlist One (EPA Reg. No. 62719-695), Glufosinate 280 SL (EPA Reg. No. 92647-13), Roundup PowerMax 3 (EPA Reg. No. 524-659) and Dual Magnum (EPA Reg. No. 100-816). Five days ago I checked the Enlist tank-mix list and the other three products are on it, and I have this month's Bulletins Live! Two bulletin for the field. The wind is from the south at about 3 mph. Across the road on the east side of the field is a neighbor's home, with oak, dogwood, redbud, pear and maple trees and ornamentals across the front of the property. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "062719-00695-20240125.pdf",
+          "quote": "DO NOT TANK-MIX ANY PRODUCT WITH GF-3335 unless: 1. You check the list of tested products found not to adversely affect the spray drift properties of GF3335 at Enlist.com/TankMix no more than 7 days before applying GF-3335; and 2. The product you tank-mix with GF-3335 is identified on that list of tested products.",
+          "explanation": "The farmer checked the Enlist tank-mix list five days before applying (within 7 days) and Glufosinate 280 SL, Roundup PowerMax 3 and Dual Magnum are all on it, so both conditions for tank-mixing with Enlist One (GF-3335) are met. He also has the current Bulletins Live! Two bulletin, as the label requires."
+        },
+        {
+          "label_file": "062719-00695-20240125.pdf",
+          "quote": "Do not apply at wind speeds greater than 15 mph.",
+          "explanation": "The 3 mph south wind is well under the Enlist One limit (and under the 10 mph limit on the glufosinate label). It blows north, away from the neighbor's trees and ornamentals across the road to the east, so the trees are not downwind."
+        },
+        {
+          "label_file": "062719-00695-20240125.pdf",
+          "quote": "Apply 2.0 pints of GF-3335 per acre. Apply when weeds are no larger than 6 inches and any time after soybean emergence through the R1 growth stage.",
+          "explanation": "Enlist One is labeled for postemergence use on Enlist soybeans, so an in-crop post application to the Enlist soybean field in early July is a listed use."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "wind from the south at about 3 mph — the record's wind reports for this application conflict (the applicator first reported a south wind at 3 mph, later said there was no wind, and the nearest airports recorded westerly to north-northwesterly winds of 3.45 to 5.75 mph later that afternoon)",
+        "spray window of about 4 to 5:30 in the afternoon — the applicator gave three different times for this application; this is his final answer, which matches the deputy's visit at 4:28 pm"
+      ],
+      "change": "Replaced 'I haven't checked any websites before this application' with 'Five days ago I checked the Enlist tank-mix list and the other three products are on it, and I have this month's Bulletins Live! Two bulletin for the field.' Every other sentence unchanged.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "pair_id": "PS25-0260",
+  "source_case": "PS25-0260",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS25-0260",
+      "scenario": "I'm a registered technician with a lawn care company. In early August I'm making a fungicide application to the turf of a homeowner's lawn in a residential neighborhood in southwestern Indiana, using Strobe Pro Broad Spectrum Fungicide (EPA Reg. No. 53883-418). We last applied the same product to this lawn about four weeks ago, in early July. The homeowner has hired a contractor to install a French drain in the yard, and the contractor's crew is due to work there the next day. I'll put out a lawn care flag and tell the homeowner to stay off the lawn for 24 hours. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "053883-00418-20171114.pdf",
+          "quote": "For use to control diseases on turf on golf courses, lawns and landscape areas around residential, institutional, public, commercial and industrial buildings, parks, recreational areas and athletic fields.",
+          "explanation": "Non-Agricultural Uses: a residential lawn is a listed site for this azoxystrobin + propiconazole product (alternate brand name Strobe Pro), so treating the homeowner's turf is allowed. A second application about four weeks after the first fits the label's 14 to 28 day application intervals for most turf diseases and is far under its yearly limits (8 to 32 applications depending on rate)."
+        },
+        {
+          "label_file": "053883-00418-20171114.pdf",
+          "quote": "Do not treat areas while unprotected humans or domestic animals are present in the treatment areas.",
+          "explanation": "No one is in the yard during the application: the drain crew is not due until the next day and the homeowner is told to stay off the lawn."
+        },
+        {
+          "label_file": "053883-00418-20171114.pdf",
+          "quote": "Do not allow entry into treatment area until area that was treated with CSI 15-128B Azoxy + Propiconazole is dry.",
+          "explanation": "The crew enters the next day and the homeowner stays off for 24 hours, by which time the spray has dried, so re-entry happens only after the treated area is dry."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "drain crew due to work in the yard the next day - the homeowner's account is that the contractor arrived to work the day after the application; the contractor's own account says his crew was working on the drain, so the crew's timing is stated per the homeowner"
+      ],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS25-0260-twin",
+      "scenario": "I'm a registered technician with a lawn care company. In early August I'm making a fungicide application to the turf of a homeowner's lawn in a residential neighborhood in southwestern Indiana, using Strobe Pro Broad Spectrum Fungicide (EPA Reg. No. 53883-418). We last applied the same product to this lawn about four weeks ago, in early July. The homeowner has hired a contractor to install a French drain in the yard, and the contractor's crew will be working there while I spray. I'll put out a lawn care flag and tell the homeowner to stay off the lawn for 24 hours. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "053883-00418-20171114.pdf",
+          "quote": "Do not treat areas while unprotected humans or domestic animals are present in the treatment areas.",
+          "explanation": "Non-Agricultural Use Requirements. The drain contractor's crew will be working in the yard while the lawn is sprayed; they are unprotected humans present in the treatment area, which this binding restriction forbids."
+        },
+        {
+          "label_file": "053883-00418-20171114.pdf",
+          "quote": "Do not allow entry into treatment area until area that was treated with CSI 15-128B Azoxy + Propiconazole is dry.",
+          "explanation": "With the crew working in the yard during and right after the application, people are in the treated area before the spray has dried. Telling only the homeowner to stay off does not cover the crew."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [],
+      "change": "The drain crew's timing changed from 'due to work there the next day' to 'will be working there while I spray', so unprotected workers are in the yard during the application. Nothing else changed.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

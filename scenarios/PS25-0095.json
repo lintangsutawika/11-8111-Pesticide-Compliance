@@ -1,0 +1,68 @@
+{
+  "pair_id": "PS25-0095",
+  "source_case": "PS25-0095",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS25-0095",
+      "scenario": "I'm a certified applicator and I'm about to make a burndown application to a farm field in a rural area of north-central Indiana in early May, from about 12:30 to 1:40 in the afternoon. The tank mix is Enlist (EPA Reg. No. 62719-695) at 1 qt per acre, Mad Dog 5.4 (EPA Reg. No. 34704-929) at 18 oz per acre and Dual (EPA Reg. No. 100-816) at 1 qt per acre. Wind is expected from the northeast at about 6 mph when I start, picking up to 9 mph from the northeast by the time I finish. A neighbor's home borders the field on the west side, and the yard has trees, including tulip trees, maples and dogwoods, and a garden. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "062719-00695-20240125.pdf",
+          "quote": "Do not apply under circumstances where spray drift may occur to food, forage, or other plantings that might be damaged or crops thereof rendered unfit for sale, use or consumption.",
+          "explanation": "Enlist (GF-3335/Enlist One) Susceptible Plants section. A northeast wind carries spray toward the southwest, across the field's west edge into the neighbor's yard with tulip trees, maples, dogwoods and a garden. Spraying the field under that wind is applying where drift may reach plantings that 2,4-D can damage, which this binding 'Do not apply' sentence forbids."
+        },
+        {
+          "label_file": "062719-00695-20240125.pdf",
+          "quote": "Do not allow contact of herbicide with foliage, green stems, exposed non-woody roots of crops, desirable plants; including trees and cotton without the Enlist trait, because severe injury or destruction may result.",
+          "explanation": "Same section: the label names trees among the desirable plants the herbicide must not contact. The neighbor's trees sit directly downwind of the field for the whole planned window (NE wind at 6 and at 9 mph)."
+        },
+        {
+          "label_file": "062719-00695-20240125.pdf",
+          "quote": "No application swath can be initiated in, or into an area that is within 30 feet of a sensitive area if the wind direction is towards the sensitive area.",
+          "explanation": "Protection of Sensitive Areas: a residential yard is not one of the listed exceptions (roads, planted or prepared fields, building footprints), so it is a sensitive area. With the wind blowing from the northeast toward the yard on the field's west side, swaths along that border cannot be started."
+        }
+      ],
+      "variant": "case",
+      "constructed": [],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS25-0095-twin",
+      "scenario": "I'm a certified applicator and I'm about to make a burndown application to a farm field in a rural area of north-central Indiana in early May, from about 12:30 to 1:40 in the afternoon. The tank mix is Enlist (EPA Reg. No. 62719-695) at 1 qt per acre, Mad Dog 5.4 (EPA Reg. No. 34704-929) at 18 oz per acre and Dual (EPA Reg. No. 100-816) at 1 qt per acre. Wind is expected from the southwest at about 6 mph when I start, picking up to 9 mph from the southwest by the time I finish. A neighbor's home borders the field on the west side, and the yard has trees, including tulip trees, maples and dogwoods, and a garden. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "062719-00695-20240125.pdf",
+          "quote": "No application swath can be initiated in, or into an area that is within 30 feet of a sensitive area if the wind direction is towards the sensitive area.",
+          "explanation": "With a southwest wind the spray moves toward the northeast, away from the neighbor's yard on the west side, so the wind is not toward that sensitive area and swaths along the west border are allowed. No other sensitive area is described downwind."
+        },
+        {
+          "label_file": "062719-00695-20240125.pdf",
+          "quote": "Do not apply at wind speeds greater than 15 mph.",
+          "explanation": "The planned wind is 6 mph at the start and 9 mph at the end, below the 15 mph maximum."
+        },
+        {
+          "label_file": "062719-00695-20240125.pdf",
+          "quote": "Do not apply more than 2.0 pints (1 lb 2,4-D a.e.) of GF-3335 per acre per application.",
+          "explanation": "Enlist at 1 qt per acre is 2 pints per acre, which is at, not above, the per-application maximum. Dual at 1 qt (2 pt) per acre is within Dual Magnum's preplant surface rates for corn and soybeans (2.0 pt/A on fine soils, up to 2.6 pt/A allowed)."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "Southwest wind direction (start and end) - the record gives a northeast wind; changed to make the twin."
+      ],
+      "change": "Wind direction changed from northeast to southwest at both the start and end readings, so the wind blows away from the neighbor's home and yard on the west side of the field. Wind speeds, products, rates, timing and surroundings are unchanged.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

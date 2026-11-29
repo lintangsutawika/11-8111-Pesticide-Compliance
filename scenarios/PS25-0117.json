@@ -1,0 +1,60 @@
+{
+  "pair_id": "PS25-0117",
+  "source_case": "PS25-0117",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS25-0117",
+      "scenario": "I'm not a certified applicator. In mid-May I'm spraying a farm field from about 12:14 to 12:43 in the afternoon with a tank mix of Salvan (EPA Reg. No. 11773-16), Flurimuron (EPA Reg. No. 85678-48) and Buccaneer (EPA Reg. No. 55467-9) at rates of 11.5 oz, 3 oz and 1 qt. The wind is out of the west at 5.4 mph at the start. My neighbor's property, with oak, sassafras and honey locust trees, is next to the field on the west side. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "011773-00016-20090128.pdf",
+          "quote": "Do not apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for nontarget species, nontarget crops) within 250 feet downwind.",
+          "explanation": "The west wind at 5.4 mph is under Salvan's 15 mph limit, and the neighbor's property with its trees is on the west (upwind) side, so the wind favors on-target deposition and no sensitive area is stated within 250 feet downwind (east)."
+        },
+        {
+          "label_file": "085678-00048-20171101.pdf",
+          "quote": "Do not apply when wind speeds exceed 10 miles per hour at the application site.",
+          "explanation": "5.4 mph is under the flumioxazin + chlorimuron product's 10 mph maximum. The stated rates (11.5 oz Salvan, 3 oz Flurimuron, 1 qt Buccaneer) are within each label's per-acre maximums (Salvan 0.8 pt postemergence and 1.6 pt preplant; Flurimuron 5 oz per acre; Buccaneer label rates), so no stated fact breaks a label."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "neighbor's property on the west side of the field: the record does not give its direction, only that the wind at the time was not blowing toward it; west is consistent with a west wind"
+      ],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS25-0117-twin",
+      "scenario": "I'm not a certified applicator. In mid-May I'm spraying a farm field from about 12:14 to 12:43 in the afternoon with a tank mix of Salvan (EPA Reg. No. 11773-16), Flurimuron (EPA Reg. No. 85678-48) and Buccaneer (EPA Reg. No. 55467-9) at rates of 11.5 oz, 3 oz and 1 qt. The wind is out of the west at 5.4 mph at the start. My neighbor's property, with oak, sassafras and honey locust trees, is next to the field on the east side. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "011773-00016-20090128.pdf",
+          "quote": "Do not apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for nontarget species, nontarget crops) within 250 feet downwind.",
+          "explanation": "With a west wind, the neighbor's property with oak, sassafras and honey locust trees lies next to the field on the east side, i.e. a nontarget sensitive area well within 250 feet downwind. Salvan (2,4-D) may only be applied when no such area is within 250 feet downwind, so spraying now goes against this requirement."
+        },
+        {
+          "label_file": "011773-00016-20090128.pdf",
+          "quote": "Do not apply under circumstances where spray drift may occur to food, forage, or other plantings that might be damaged or crops therof rendered unfit for sale ,use or consumption.",
+          "explanation": "The wind blows from the field toward the adjacent trees, so drift can reach plantings that 2,4-D can damage; the label forbids applying under these circumstances."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "neighbor's property on the east side of the field: the record does not give its direction; east is set so it lies downwind"
+      ],
+      "change": "The neighbor's property moved from the west side of the field to the east side, so it is next to the field directly downwind of the west wind. Nothing else changed.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "pair_id": "PS25-0241",
+  "source_case": "PS25-0241",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS25-0241",
+      "scenario": "I'm a pilot with an aerial application company. In late July I'm going to spray a corn field in a rural area of southern Indiana with Delaro Complete (EPA Reg. No. 264-1207) and Tundra EC (EPA Reg. No. 1381-196), making east-west passes over the field. The wind is out of the south-southwest. A house sits just west of the field, with a pump house in its yard about 26 yards from the field, and the homeowner is out in the yard. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "000264-01207-20231214.pdf",
+          "quote": "Do not apply this product in a way that will contact workers or other persons, either directly or through drift.",
+          "explanation": "A south-southwest wind carries spray toward the north-northeast, away from the house, yard and homeowner on the west side of the field, so the application as planned does not put Delaro Complete onto the person in the yard by drift. Corn is a listed crop and aerial application is allowed on this label."
+        },
+        {
+          "label_file": "001381-00196-20150630.pdf",
+          "quote": "Only apply this product if the wind direction favors on-target deposition.",
+          "explanation": "With the wind blowing away from the only neighboring site described, the wind direction favors deposition on the corn field for the Tundra EC in the mix. The item gives no wind speed, so the 15 mph limits on both labels are not engaged."
+        }
+      ],
+      "variant": "case",
+      "constructed": [],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS25-0241-twin",
+      "scenario": "I'm a pilot with an aerial application company. In late July I'm going to spray a corn field in a rural area of southern Indiana with Delaro Complete (EPA Reg. No. 264-1207) and Tundra EC (EPA Reg. No. 1381-196), making east-west passes over the field. The wind is out of the east. A house sits just west of the field, with a pump house in its yard about 26 yards from the field, and the homeowner is out in the yard. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "000264-01207-20231214.pdf",
+          "quote": "Do not apply this product in a way that will contact workers or other persons, either directly or through drift.",
+          "explanation": "An east wind carries the aerial spray west from the field toward the neighboring yard, which reaches to within about 26 yards of the field and where the homeowner is standing, so the application would contact another person through drift, which the Delaro Complete label prohibits."
+        },
+        {
+          "label_file": "001381-00196-20150630.pdf",
+          "quote": "Do not apply this product in a way that will contact workers or other persons, either directly or through drift.",
+          "explanation": "The Tundra EC label carries the same binding restriction, and an east wind blowing the spray toward the occupied yard also fails its requirement to apply only when the wind direction favors on-target deposition."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [],
+      "change": "Wind direction changed from south-southwest (blowing away from the house west of the field) to east (blowing from the field straight toward the house, yard and homeowner). Nothing else changed.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

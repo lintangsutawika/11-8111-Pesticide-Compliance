@@ -1,0 +1,71 @@
+{
+  "pair_id": "PS25-0084",
+  "source_case": "PS25-0084",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS25-0084",
+      "scenario": "I farm in a rural part of northern Indiana and I'm a certified private applicator. In early May I plan to make a burndown application on my soybean field from noon until about 1:20 in the afternoon. The tank mix is PowerMax 3 (EPA Reg. No. 524-659) at 1 quart per acre, 2,4-D LV6 (EPA Reg. No. 1381-250) at 1 quart per acre, Rancor 75 DF (EPA Reg. No. 91234-57) at 2 oz per acre, and Flumi 51% WDG (EPA Reg. No. 95055-14). The forecast is a 10 mph wind from the west-northwest when I start, picking up to 12 mph from the west-northwest by the time I finish. A neighbor's home is next to the field on the east side, with maple trees, strawberry plants and rhubarb in the yard. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "001381-00250-20171213.pdf",
+          "quote": "Do not apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for non-target species, non-target crops) within 250 feet downwind.",
+          "explanation": "2,4-D LV6, Spray Drift Management, Wind Speed. A west-northwest wind blows from the field toward the east, so the neighbor's home and yard (a residential area with maple trees, strawberries and rhubarb) right next to the east side of the field are downwind within 250 feet. The label allows application only when no such area is downwind, so the planned spray goes against the 2,4-D LV6 label."
+        },
+        {
+          "label_file": "091234-00057-20200526.pdf",
+          "quote": "Do not apply tank mixtures containing 2,4-D EHE if wind is blowing toward desired susceptible plants (i.e., cotton, tobacco, tomato, etc.) or when wind speeds exceed 6 mph.",
+          "explanation": "Rancor 75 DF, Burndown Weed Control – Field Corn and Soybeans, Restrictions (Soybeans). 2,4-D LV6 is a 2-ethylhexyl ester (2,4-D EHE) formulation, so this soybean burndown is a Rancor tank mix containing 2,4-D EHE. The forecast wind of 10 to 12 mph exceeds 6 mph, and it blows toward the neighbor's garden plants and trees on the east side. Either fact breaks this restriction. (The Flumi 51% WDG label also says not to apply by ground when wind exceeds 10 mph, which the 12 mph wind at the end breaks.)"
+        },
+        {
+          "label_file": "001381-00250-20171213.pdf",
+          "quote": "The maximum rate per crop cycle is 1.43 pints (1 lbs. ae) per acre.",
+          "explanation": "2,4-D LV6, Soybeans, Use Restrictions and Limitations. The planned 2,4-D LV6 rate of 1 quart per acre is 2 pints per acre, above the 1.43 pints per acre allowed for soybeans, so the rate also goes against the label."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "wind given as a forecast of 10 mph from the west-northwest at the start and 12 mph from the west-northwest at the end — the record's wind reports conflict (the applicator told the investigator 11 mph from the north-northwest; his written inquiry lists west-northwest at 10 mph at the start and 12 mph at the end; airport stations differ); the inquiry values were used",
+        "neighbor's home directly next to the east side of the field — the record places the complainant's property east of the target field ('the field west of his property') and calls the field neighboring, but gives no distance"
+      ],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS25-0084-twin",
+      "scenario": "I farm in a rural part of northern Indiana and I'm a certified private applicator. In early May I plan to make a burndown application on my soybean field from noon until about 1:20 in the afternoon. The tank mix is PowerMax 3 (EPA Reg. No. 524-659) at 1 quart per acre, 2,4-D LV6 (EPA Reg. No. 1381-250) at 1 pint per acre, Rancor 75 DF (EPA Reg. No. 91234-57) at 2 oz per acre, and Flumi 51% WDG (EPA Reg. No. 95055-14). The forecast is a 4 mph wind from the east-southeast when I start, picking up to 5 mph from the east-southeast by the time I finish. A neighbor's home is next to the field on the east side, with maple trees, strawberry plants and rhubarb in the yard. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "001381-00250-20171213.pdf",
+          "quote": "Do not apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for non-target species, non-target crops) within 250 feet downwind.",
+          "explanation": "2,4-D LV6, Wind Speed. An east-southeast wind of 4 to 5 mph blows from the neighbor's home toward and across the field, so the home on the east side is upwind and no residential area named in the item is downwind; the speed is also under 15 mph."
+        },
+        {
+          "label_file": "091234-00057-20200526.pdf",
+          "quote": "Do not apply tank mixtures containing 2,4-D EHE if wind is blowing toward desired susceptible plants (i.e., cotton, tobacco, tomato, etc.) or when wind speeds exceed 6 mph.",
+          "explanation": "Rancor 75 DF, Restrictions (Soybeans) for burndown tank mixes. The 4 to 5 mph wind is under 6 mph and blows away from the neighbor's garden plants and trees, so the Rancor + 2,4-D LV6 (2,4-D EHE) mix meets this restriction. The 2 oz per acre Rancor rate is within the 2.0 to 5.3 oz/A soybean burndown rate, and the wind is under the Flumi 51% WDG 10 mph ground limit."
+        },
+        {
+          "label_file": "001381-00250-20171213.pdf",
+          "quote": "The maximum rate per crop cycle is 1.43 pints (1 lbs. ae) per acre.",
+          "explanation": "2,4-D LV6, Soybeans. The planned 1 pint per acre is within the 1.43 pints per acre maximum and within the 2/3 to 1-1/3 pints per acre preplant rate in the soybean table. PowerMax 3 at 1 quart (32 fl oz) per acre is under that label's 40 fl oz per acre maximum single application rate."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "neighbor's home directly next to the east side of the field — the record places the complainant's property east of the target field ('the field west of his property') and calls the field neighboring, but gives no distance"
+      ],
+      "change": "Wind changed from 10 mph west-northwest at the start and 12 mph west-northwest at the end to 4 mph east-southeast at the start and 5 mph east-southeast at the end, so it blows away from the neighbor's home and stays under the 6 mph limit for Rancor tank mixes with 2,4-D EHE and the 10 mph Flumi limit. The 2,4-D LV6 rate was lowered from 1 quart per acre to 1 pint per acre, under the 1.43 pints per acre soybean maximum.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

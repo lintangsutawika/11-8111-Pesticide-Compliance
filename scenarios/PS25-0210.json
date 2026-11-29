@@ -1,0 +1,61 @@
+{
+  "pair_id": "PS25-0210",
+  "source_case": "PS25-0210",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS25-0210",
+      "scenario": "I farm a soybean field in a rural county in eastern Indiana and plan to spray it in late June, from 3 to 4 in the afternoon. The tank mix is Buccaneer 5 Extra (EPA Reg. No. 55467-15), Zidua SC (EPA Reg. No. 7969-374) and Enlist One (EPA Reg. No. 62719-695). The field wraps around a neighbor's home on the home's west and north sides. Mature willows line the yard along the field edge, there are river birch and pear trees in the west side yard, and the neighbor has a garden. I plan to spray the whole field, all the way to the property line. The wind is expected from the southwest at 7 mph at both the start and the end of the job, blowing toward the home. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "062719-00695-20240125.pdf",
+          "quote": "Applicator must maintain a 30-foot downwind buffer (in the direction in which the wind is blowing) from any area except:",
+          "explanation": "Under 'Protection of Sensitive Areas' the Enlist One label requires a 30-foot downwind buffer from any area except roads, planted agricultural fields, fields prepared for planting and building footprints. The neighbor's yard with trees and a garden is none of these exceptions, the 7 mph southwest wind blows toward it, and the plan is to spray all the way to the property line, so no 30-foot downwind buffer is kept."
+        },
+        {
+          "label_file": "062719-00695-20240125.pdf",
+          "quote": "No application swath can be initiated in, or into an area that is within 30 feet of a sensitive area if the wind direction is towards the sensitive area.",
+          "explanation": "Spraying to the property line means swaths within 30 feet of the neighbor's yard while the wind is blowing toward the home, which this binding direction prohibits."
+        }
+      ],
+      "variant": "case",
+      "constructed": [],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS25-0210-twin",
+      "scenario": "I farm a soybean field in a rural county in eastern Indiana and plan to spray it in late June, from 3 to 4 in the afternoon. The tank mix is Buccaneer 5 Extra (EPA Reg. No. 55467-15), Zidua SC (EPA Reg. No. 7969-374) and Enlist One (EPA Reg. No. 62719-695). The field wraps around a neighbor's home on the home's west and north sides. Mature willows line the yard along the field edge, there are river birch and pear trees in the west side yard, and the neighbor has a garden. I plan to spray the whole field, all the way to the property line. The wind is expected from the southeast at 7 mph at both the start and the end of the job, blowing away from the home. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "062719-00695-20240125.pdf",
+          "quote": "No application swath can be initiated in, or into an area that is within 30 feet of a sensitive area if the wind direction is towards the sensitive area.",
+          "explanation": "The 30-foot downwind buffer in 'Protection of Sensitive Areas' applies only in the direction the wind is blowing. With a southeast wind blowing away from the home, the yard is upwind of the field, so swaths up to the property line are not toward the sensitive area and no buffer is needed on that side."
+        },
+        {
+          "label_file": "062719-00695-20240125.pdf",
+          "quote": "Do not apply at wind speeds greater than 15 mph.",
+          "explanation": "The 7 mph wind is within the Enlist One maximum (Wind Speed section for ground application)."
+        },
+        {
+          "label_file": "007969-00374-20250318.pdf",
+          "quote": "DO NOT apply when wind speeds exceed 10 miles per hour at the application site.",
+          "explanation": "Under Zidua SC 'Ground Applications' in Mandatory Spray Drift Management, the wind must not exceed 10 mph; 7 mph is within that limit. Soybean is a listed Zidua SC crop."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [],
+      "change": "Wind direction changed from southwest (blowing toward the home) to southeast (blowing away from the home). Because the field lies west and north of the home, a southeast wind carries spray from every part of the field away from the yard. Wind speed (7 mph) and every other sentence are unchanged.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

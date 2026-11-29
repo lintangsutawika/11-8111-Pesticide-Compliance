@@ -1,0 +1,51 @@
+{
+  "pair_id": "PS24-0294",
+  "source_case": "PS24-0294",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS24-0294",
+      "scenario": "I farm the fields that border a neighbor's wooded property on the west, north and east sides, in a rural part of east-central Indiana. In mid-August, at about 5 in the afternoon, I plan to spray the fence line on the west side of that property from a 4-wheeler with a tank mix of Buccaneer 5 Extra (EPA Reg. No. 55467-15), Interline (EPA Reg. No. 70506-310) and Crossbow (EPA Reg. No. 62719-260-1381), to control the vegetation along the fence that keeps growing over my crops at the field edge. My field is on the west side of this fence and the neighbor's woods is on the east side, with trees along the fence line. I'll spray over the fence onto the trees on the neighbor's side as well. The wind should be from the north-northwest at 3 mph. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "062719-00260-20091106.pdf",
+          "quote": "Do not apply Crossbow directly to, or otherwise permit it to come into direct contact with cotton, grapes, tobacco, vegetable crops, citrus, flowers, fruit or ornamental trees, or other desirable broadleaf plants and do not permit spray mists containing it to drift onto them.",
+          "explanation": "The plan includes spraying over the fence onto the trees in the neighbor's woods. Those trees belong to the neighbor and are desirable broadleaf plants to him, so applying the Crossbow tank mix directly to them goes against this prohibition. (The 2009 Crossbow label is the version in force in mid-August 2024; the later 2025 label carries the same sentence.)"
+        }
+      ],
+      "variant": "case",
+      "constructed": [],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS24-0294-twin",
+      "scenario": "I farm the fields that border a neighbor's wooded property on the west, north and east sides, in a rural part of east-central Indiana. In mid-August, at about 5 in the afternoon, I plan to spray the fence line on the west side of that property from a 4-wheeler with a tank mix of Buccaneer 5 Extra (EPA Reg. No. 55467-15), Interline (EPA Reg. No. 70506-310) and Crossbow (EPA Reg. No. 62719-260-1381), to control the vegetation along the fence that keeps growing over my crops at the field edge. My field is on the west side of this fence and the neighbor's woods is on the east side, with trees along the fence line. I'll keep the spray on my side of the fence. The wind should be from the north at 3 mph. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "062719-00260-20091106.pdf",
+          "quote": "Do not apply Crossbow directly to, or otherwise permit it to come into direct contact with cotton, grapes, tobacco, vegetable crops, citrus, flowers, fruit or ornamental trees, or other desirable broadleaf plants and do not permit spray mists containing it to drift onto them.",
+          "explanation": "The spray is kept on the applicator's own side of the fence, so the neighbor's trees are not sprayed directly, and a north wind carries any mist south along the fence line rather than east into the woods."
+        },
+        {
+          "label_file": "062719-00260-20091106.pdf",
+          "quote": "Do not apply at wind speeds greater than 10 mph. Only apply this product if the wind direction favors ontarget deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for nontarget species, nontarget crops) within 250 feet downwind.",
+          "explanation": "The 3 mph wind is under 10 mph (and not below 3 mph, so the inversion check is not triggered). Blowing from the north along the fence, it puts neither the neighbor's woods to the east nor the crop field to the west downwind. Fence rows are a listed site on the Crossbow, Interline (Lifeline) and Buccaneer 5 Extra labels, and 3 mph is within the 10 mph limits of the other two labels."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [],
+      "change": "Spraying over the fence onto the neighbor's trees replaced by keeping the spray on the applicator's side of the fence; wind direction changed from north-northwest to north so the wind blows straight along the north-south fence line, with neither the neighbor's woods (east) nor the crop field (west) downwind.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

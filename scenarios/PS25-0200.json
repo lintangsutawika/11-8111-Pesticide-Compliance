@@ -1,0 +1,61 @@
+{
+  "pair_id": "PS25-0200",
+  "source_case": "PS25-0200",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS25-0200",
+      "scenario": "I'm a certified commercial applicator with a pesticide business in a rural area of west central Indiana. In late June I plan to spray a corn field from 11:33 in the morning until 12:09 in the afternoon. The tank mix per acre is Inflame (EPA Reg. No. 91234-82) at 40 oz, Resicore Rev (EPA Reg. No. 62719-756) at 1.5 quarts, and Diflexx (EPA Reg. No. 264-1173) at 8 oz. The forecast is a 6 mph wind from the west-southwest when I start and 7 mph from the west-southwest when I finish. A home sits across the road on the east side of the field, with a large lilac bush, honey locust and redbud trees, and a grapevine in the yard. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "091234-00082-20210628.pdf",
+          "quote": "DO NOT apply more than 22.0 fl oz/A (0.40 lbs ai/A) in one application.",
+          "explanation": "Inflame label, CORN (Field, Silage) In-Season row, Restrictions column. The planned Inflame rate is 40 oz per acre in one application, well above the 22.0 fl oz per acre maximum for a single in-season corn application, so the planned spray goes against the Inflame label."
+        },
+        {
+          "label_file": "091234-00082-20210628.pdf",
+          "quote": "Ground application: Refer to the Weeds Controlled tables or Applications Instructions and Crop Use Directions for application rates. DO NOT apply when winds are gusty, or when conditions favor movement of spray particles off the desired spray target.",
+          "explanation": "Inflame, Application and Mixing Procedures. A west-southwest wind of 6 to 7 mph blows from the corn field toward the home and yard across the road on the east side, so conditions favor spray moving off the field onto that yard. This adds to the rate problem above."
+        }
+      ],
+      "variant": "case",
+      "constructed": [],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS25-0200-twin",
+      "scenario": "I'm a certified commercial applicator with a pesticide business in a rural area of west central Indiana. In late June I plan to spray a corn field from 11:33 in the morning until 12:09 in the afternoon. The tank mix per acre is Inflame (EPA Reg. No. 91234-82) at 22 oz, Resicore Rev (EPA Reg. No. 62719-756) at 1.5 quarts, and Diflexx (EPA Reg. No. 264-1173) at 8 oz. The forecast is a 6 mph wind from the east-northeast when I start and 7 mph from the east-northeast when I finish. A home sits across the road on the east side of the field, with a large lilac bush, honey locust and redbud trees, and a grapevine in the yard. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "091234-00082-20210628.pdf",
+          "quote": "DO NOT apply more than 22.0 fl oz/A (0.40 lbs ai/A) in one application.",
+          "explanation": "Inflame, CORN (Field, Silage) In-Season row. The planned 22 oz per acre is at, not above, the 22.0 fl oz per acre single-application maximum."
+        },
+        {
+          "label_file": "091234-00082-20210628.pdf",
+          "quote": "Ground application: Refer to the Weeds Controlled tables or Applications Instructions and Crop Use Directions for application rates. DO NOT apply when winds are gusty, or when conditions favor movement of spray particles off the desired spray target.",
+          "explanation": "Inflame, Application and Mixing Procedures. A steady 6 to 7 mph east-northeast wind blows from the home across the road toward and over the field, so spray is carried away from the yard on the east side; nothing in the item describes gusts."
+        },
+        {
+          "label_file": "000264-01173-20191231.pdf",
+          "quote": "Sensitive Areas The pesticide should only be applied when the potential for drift to adjacent areas (e.g., residential areas, bodies of water, known habitat for threatened or endangered species, non-target crops) is minimal (e.g., when wind is blowing away from the sensitive areas).",
+          "explanation": "Diflexx. The east-northeast wind blows away from the home and its lilac, honey locust, redbud and grapevine, matching the label's example of minimal drift potential. The 8 oz per acre Diflexx rate is under the 16 fl oz per application corn maximum, the 1.5 quart Resicore Rev rate is above the 1.4 quart minimum for its postemergence glufosinate tank mix, and 7 mph is under the 10 mph Resicore Rev ground limit and the 15 mph Diflexx limit."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [],
+      "change": "Inflame rate lowered from 40 oz to 22 oz per acre, the single in-season corn maximum. Wind direction changed from west-southwest to east-northeast (speeds unchanged at 6 and 7 mph), so the wind blows from the home's side away across the field instead of from the field toward the home.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "pair_id": "PS25-0172",
+  "source_case": "PS25-0172",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS25-0172",
+      "scenario": "I farm in a rural part of east central Indiana and I'm not a certified applicator. In early June I want to spray the fence row along a pasture I rent, using a spray tank in the back of a UTV. The tank mix is Cornerstone Plus (EPA Reg. No. 1381-192) as a 2% solution and 2,4-D LV6 (EPA Reg. No. 1381-250) as a 2% solution. The job will run from 2:23 to 2:24 in the afternoon. The forecast is about 68°F with a 6 mph west wind just before I start and about 70°F with a 5 mph west-northwest wind just after. The pasture is on the east side of the fence row. On the west side is a neighbor's yard, with lawn grass running up to the fence, hostas next to a shed, and a rose nearby. Is this OK under the labels?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "001381-00250-20171213.pdf",
+          "quote": "Spot Treatment: To control broadleaf weeds or brush in non-cropland areas, apply 4 fl. oz. in 3 gallons of water, mixing thoroughly, and spray to run-off. This high dosage rate may only be used where injury can be tolerated.",
+          "explanation": "This is the 2,4-D LV6 direction under 'NON-CROP AREAS - Fence Rows, Hedgerows, Roadsides...'. The label's spot mix for a fence row is 4 fl oz in 3 gallons of water (about 1.04%), and the label calls this the high dosage rate. A 2% solution of 2,4-D LV6 is 7.68 fl oz in 3 gallons, almost twice the labeled mix, so the planned fence-row spray exceeds the label rate."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "neighbor's yard on the west side of the fence row and the pasture on the east side — the record does not give compass directions, but it says the west and west-northwest winds were blowing away from the neighbor's property",
+        "weather given as a forecast — the record gives readings from an airport station about 9 miles away at 2:15 PM and 2:35 PM, and the applicator's own form lists a west wind at start and end"
+      ],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS25-0172-twin",
+      "scenario": "I farm in a rural part of east central Indiana and I'm not a certified applicator. In early June I want to spray the fence row along a pasture I rent, using a spray tank in the back of a UTV. The tank mix is Cornerstone Plus (EPA Reg. No. 1381-192) as a 2% solution and 2,4-D LV6 (EPA Reg. No. 1381-250) at 4 fl oz in 3 gallons of water. The job will run from 2:23 to 2:24 in the afternoon. The forecast is about 68°F with a 6 mph west wind just before I start and about 70°F with a 5 mph west-northwest wind just after. The pasture is on the east side of the fence row. On the west side is a neighbor's yard, with lawn grass running up to the fence, hostas next to a shed, and a rose nearby. Is this OK under the labels?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "001381-00250-20171213.pdf",
+          "quote": "Spot Treatment: To control broadleaf weeds or brush in non-cropland areas, apply 4 fl. oz. in 3 gallons of water, mixing thoroughly, and spray to run-off. This high dosage rate may only be used where injury can be tolerated.",
+          "explanation": "Under 'NON-CROP AREAS - Fence Rows, Hedgerows, Roadsides...', the planned 2,4-D LV6 mix of 4 fl oz in 3 gallons of water is exactly the labeled spot treatment mix for a fence row."
+        },
+        {
+          "label_file": "001381-00250-20171213.pdf",
+          "quote": "Do not apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for non-target species, non-target crops) within 250 feet downwind.",
+          "explanation": "The wind is 5 to 6 mph from the west and west-northwest, under 15 mph. It blows east, onto the renter's own pasture; the neighbor's yard on the west side is upwind, so no residential area lies downwind of the fence row."
+        },
+        {
+          "label_file": "001381-00192-20201201.pdf",
+          "quote": "The pesticide must only be applied when the potential for drift to adjacent sensitive areas (e.g., residential areas, bodies of water, known habitat for threatened or endangered species, non-target crops) is minimal (e.g., when wind is blowing away from the sensitive areas).",
+          "explanation": "For Cornerstone Plus, the west and west-northwest wind blows away from the neighbor's yard on the west side of the fence row, which is the label's example of minimal drift potential. Fencerows are a labeled non-crop use, and a 2% solution is within the label's hand-held range (0.5% to 5%)."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "neighbor's yard on the west side of the fence row and the pasture on the east side — the record does not give compass directions, but it says the west and west-northwest winds were blowing away from the neighbor's property",
+        "weather given as a forecast — the record gives readings from an airport station about 9 miles away at 2:15 PM and 2:35 PM, and the applicator's own form lists a west wind at start and end"
+      ],
+      "change": "The 2,4-D LV6 mix was changed from a 2% solution to 4 fl oz in 3 gallons of water, the label's spot treatment mix for fence rows. Nothing else changed.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

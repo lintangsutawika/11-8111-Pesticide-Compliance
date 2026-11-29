@@ -1,0 +1,66 @@
+{
+  "pair_id": "PS25-0258",
+  "source_case": "PS25-0258",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS25-0258",
+      "scenario": "I fly for an aerial application service and am treating a farmer's corn fields in southern Indiana in late July, sometime between 9 in the morning and 5 in the afternoon. The load is Ridgeback (EPA Reg. No. 62719-749) and Trivapro (EPA Reg. No. 100-1613). The wind is forecast out of the south-southwest at 6 mph. A farm pond in a cattle pasture lies a little under half a mile north-northeast of the corn fields. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "062719-00749-20210204.pdf",
+          "quote": "Do not apply within 150 feet of aquatic habitats (such as, but not limited to, lakes, reservoirs, rivers, streams, marshes, ponds, estuaries, and commercial fish ponds).",
+          "explanation": "Ridgeback, Non-ULV Aerial Application buffer. The pond is a little under half a mile (well over 150 feet) from the corn fields, so the aerial buffer is met even though the wind blows toward it."
+        },
+        {
+          "label_file": "000100-01613-20241030.pdf",
+          "quote": "DO NOT apply by air within 150 ft of lakes, reservoirs, rivers, permanent streams, marshes or natural ponds, estuaries and commercial fish ponds.",
+          "explanation": "Trivapro Aerial Spray Restrictions: the same 150-foot distance is met. Its advice to avoid wind toward aquatic areas is only a risk-reduction note, not a prohibition."
+        },
+        {
+          "label_file": "000100-01613-20241030.pdf",
+          "quote": "DO NOT apply when wind speeds exceed 15 mph at the application site.",
+          "explanation": "Aerial Applications: the 6 mph forecast wind is under the 15 mph limit (Ridgeback's aerial limit is also 15 mph), so no stated fact breaks a binding requirement."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "pond direction north-northeast: the record says the south-southwest wind was blowing toward the pond but gives no compass bearing"
+      ],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS25-0258-twin",
+      "scenario": "I fly for an aerial application service and am treating a farmer's corn fields in southern Indiana in late July, sometime between 9 in the morning and 5 in the afternoon. The load is Ridgeback (EPA Reg. No. 62719-749) and Trivapro (EPA Reg. No. 100-1613). The wind is forecast out of the south-southwest at 6 mph. A farm pond in a cattle pasture lies about 100 feet north-northeast of the corn fields. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "062719-00749-20210204.pdf",
+          "quote": "Do not apply within 150 feet of aquatic habitats (such as, but not limited to, lakes, reservoirs, rivers, streams, marshes, ponds, estuaries, and commercial fish ponds).",
+          "explanation": "Ridgeback, Non-ULV Aerial Application: a pond is an aquatic habitat, and with the pond only about 100 feet from the corn fields, flying the field edge puts the application within 150 feet of it, which the label prohibits."
+        },
+        {
+          "label_file": "000100-01613-20241030.pdf",
+          "quote": "DO NOT apply by air within 150 ft of lakes, reservoirs, rivers, permanent streams, marshes or natural ponds, estuaries and commercial fish ponds.",
+          "explanation": "Trivapro also bars aerial application within 150 feet of ponds; 100 feet is inside that distance."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "pond direction north-northeast: the record says the south-southwest wind was blowing toward the pond but gives no compass bearing",
+        "pond about 100 feet from the corn fields: the twin's change"
+      ],
+      "change": "Distance from the corn fields to the pond changed from a little under half a mile to about 100 feet. Nothing else changed.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

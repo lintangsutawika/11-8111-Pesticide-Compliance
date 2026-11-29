@@ -1,0 +1,531 @@
+                     This record was generated on November 17, 2026, 03:51 PM EST. Information displayed may contain errors or omissions.
+                                      Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS24-0274
+    Agency          Office of Indiana State Chemist
+
+  Department        Pesticide
+
+   Originated       07/31/2024
+
+  Assigned To       Melissa D. Rosch
+
+     Status         Closed
+
+
+Involved Parties
+              Complainant              Willie Bushong
+                                       Hamlet, IN 46532
+
+                 Farmer                Edward A Bowmar
+                                       Union Mills, IN 46382
+
+                Business               Agri Flite SVCS Inc
+              Respondent               Wakarusa, IN 46573
+
+                Applicator             Wesley Mark Redden
+                                       Walnut Ridge, AR 72476
+
+
+
+Overviews
+  12/05/2024 Investigation Summary
+             On July 31, 2024, the complainant Willie Bushong contacted the Office of Indiana State Chemist (OISC) to report a possible
+             pesticide drift. Mr. Bushong stated on July 29, 2024 he was working in his yard when he was drifted on by an aerial application of
+             unknown substance.
+                 I identified the aerial applicator Wesley Redden and confirmed he was the aerial applicator on the date and time the complainant
+                 stated. Mr. Redden was applying two pesticides: Baythroid (RESTRICTED USE) EPA Reg#264-840 Active Ingredient Cyfluthrin
+                 12.7%; Delaro (GENERAL USE) EPA Reg# 264-1055 Active Ingredients Prothioconazole 16%, Trifloxystrobin 13.7%.
+                 The OISC pesticide residue analysis confirmed the active ingredients in Mr. Redden's tank mix had drifted onto Mr. Bushong and
+                 his property.
+                 Submitted By:                     Melissa D. Rosch
+                 Role:                             Investigator
+
+  12/06/2024 Disposition Summary
+             Wesley Mark Redden was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow
+             label language regarding drift to people. A civil penalty in the amount of $1,000.00 was assessed for this violation as prescribed by
+             I.C. 15-16-5-66(d)(10). Consideration was given to the fact a restricted use pesticide was involved.
+                 Submitted By:                     George Saxton
+                 Role:                             Compliance Officer
+
+
+Chronology of Events
+  07/31/2024 Intake Referral Filed
+                 Complainant stated an aerial application to an adjacent farm field on July 29, 2024, between 7:30 and 8:00pm drifted onto
+                 him while he was outside working on his property.
+                 Original Event:                   Intake Referral (Pesticide) #3555
+                 Complainant:                      Willie Bushong
+                 Respondent:                       Unknown
+                 Submitted By:                     Joseph D. Becovitz
+                 Assigned To:                      Melissa D. Rosch
+
+  07/31/2024 Residue Samples Collected
+           Original Event:                 Residue Collection #306766 (24-4-0422 1)
+           Client:                         Willie Bushong
+           Submitted By:                   Melissa D. Rosch
+           Sample:                         24-4-0422 1 | Swab (Acetone); Ctrl; OFF-T
+           Sample:                         24-4-0426 6 | Swab (Acetone); Trip Blank
+           Sample:                         24-4-0423 2 | Swab (Acetone); Grab; 1 fence; OFF-T
+           Sample:                         24-4-0424 5 | Swab (Acetone); Grab; 2 location; OFF-T
+           Sample:                         24-4-0425 0 | Swab (Acetone); Grab; 3 location; OFF-T
+           Sample:                         24-4-0427 8 | Veg; Grab; tree by swab 1; OFF-T
+           Sample:                         24-4-0429 7 | Clothing; Grab; complainant shirt
+           Sample:                         24-4-0430 7 | Clothing; Grab; complainant hat
+
+07/31/2024 Investigator Met with Complainant
+           Interaction
+               On July 31, 2024 I met with the complainant Willie Bushong. Mr. Bushong stated he believed he was drifted on by an adjacent
+               aerial pesticide application. Mr. Bushong stated he was working in his yard when he heard an airplane in the area and felt a
+               mist hit his body. Mr. Bushong placed his shirt and hat in a bag for evidence. I took photographs and samples for the OISC
+               Pesticide Residue Laboratory for analysis.
+                      Attachments
+                          File 154692; 20240731_141643649_iOS.jpg
+                          File 154693; 20240731_141648011_iOS.jpg
+                          File 154694; 20240731_141651029_iOS.jpg
+                          File 154695; 20240731_141817827_iOS.jpg
+                          File 154696; 20240731_141822518_iOS.jpg
+                          File 154697; 20240731_142038083_iOS.jpg
+                          File 154698; 20240731_142039168_iOS.jpg
+                          File 154699; 20240731_142505686_iOS.jpg
+                          File 154700; 20240731_142508465_iOS.jpg
+                          File 154701; 20240731_142509332_iOS.jpg
+                          File 154702; 20240731_142922044_iOS.jpg
+                          File 154703; 20240731_142925191_iOS.jpg
+                          File 154704; 20240731_142927337_iOS.jpg
+                          File 154705; 20240731_143403832_iOS.jpg
+                          File 154706; 20240731_143410349_iOS.jpg
+                          File 154707; 20240731_143757194_iOS.jpg
+                          File 154708; 20240731_143911506_iOS.jpg
+                          File 154709; 20240731_143913240_iOS.jpg
+                          File 154710; 20240731_143915014_iOS.jpg
+                          File 154711; 20240731_143921962_iOS.jpg
+           Original Event:                 Investigation Activity (Pesticide) #7718
+           Subject:                        Willie Bushong
+           Submitted By:                   Melissa D. Rosch
+
+07/31/2024 Residue Samples Collected
+           Original Event:         Residue Collection #306870 (24-4-0428 4)
+           Client:                 Willie Bushong
+           Submitted By:           Melissa D. Rosch
+           Sample:                 24-4-0428 4 | Veg; Grab; Grass W Side; OFF-T
+
+07/31/2024 Case Created
+           Original Event:                 Case PS24-0274
+           Submitted By:                   Joseph D. Becovitz
+           Assigned To:                    Melissa D. Rosch
+
+08/01/2024 Investigator Called Farmer
+           Activity
+               I spoke to the property owner Ed Bowmar and he stated Bayer Seed does the farming on the property adjacent to the
+               complainant. Mr. Bowmar gave me a few phone numbers to call to get records.
+           Original Event:                 Investigation Activity (Pesticide) #7731
+           Subject:                        Edward A Bowmar
+           Submitted By:                   Melissa D. Rosch
+
+08/01/2024 Investigator Called Unknown Subject
+           Activity
+               I spoke with Terry at Bayer Seed and he stated they do farm the area adjacent to the complainant's property. Terry advised
+               Agri Flite is the company they contract to do the spraying and they used Delaro EPA Reg# 264-1055 and Baythroid EPA Reg#
+               264-840 in their tank mix.
+           Original Event:                 Investigation Activity (Pesticide) #7732
+           Submitted By:                   Melissa D. Rosch
+08/02/2024 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #915
+           Submitted By:             Melissa D. Rosch
+           Target Analyte:           Delaro
+           Target Analyte:           Baythroid
+           PPLS Labels:              000264-01055-20221027.pdf
+                                       https://www3.epa.gov/pesticides/chem_search/ppls/000264-01055-20221027.pdf
+
+                                               000264-00840-20191007.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/000264-00840-20191007.pdf
+
+
+08/03/2024 Investigator Sent Fax/Email to Business
+           Activity
+               I emailed Agri Flite Svcs. for spray records.
+           Original Event:                     Investigation Activity (Pesticide) #7727
+           Subject:                            Agri Flite SVCS Inc
+           Submitted By:                       Melissa D. Rosch
+
+08/03/2024 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #2369
+           Client:                   Agri Flite SVCS Inc
+           Firm Representative:      Agriflite SVCS.
+           Submitted By:             Melissa D. Rosch
+
+08/05/2024 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #917
+           Submitted By:             Melissa D. Rosch
+           Target Analyte:           Delaro
+           Target Analyte:           Baythroid
+           PPLS Labels:              000264-01055-20221027.pdf
+                                       https://www3.epa.gov/pesticides/chem_search/ppls/000264-01055-20221027.pdf
+
+                                               000264-00840-20191007.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/000264-00840-20191007.pdf
+
+
+08/15/2024 Received Residue Lab Report Superseded (v1 of 2)
+           Original Event:         Residue Lab Report #308054 (306766-R2669)
+           Submitted By:           SYSTEM
+           Lab Report:             Lab Report 306766-R2669.pdf
+
+08/16/2024 Online Investigation Activity
+           Activity
+               I received a delivery status failure for the email sent to denise@agriflite.com/deniseagriflite@gmail.com that my email
+               requesting records was not delivered.
+           Original Event:                     Investigation Activity (Pesticide) #7795
+           Submitted By:                       Melissa D. Rosch
+
+08/20/2024 Investigator Called Unknown Subject
+           Activity
+               I called number listed in licensing for company and spoke with receptionist at Agriflite. I advised my initial email was returned
+               and received a different contact email address to request records.
+           Original Event:                     Investigation Activity (Pesticide) #7796
+           Submitted By:                       Melissa D. Rosch
+
+08/22/2024 Investigator Received Fax/Email from Target
+           Investigation Inquiry
+               Applicator records state wind was blowing from the S at 5mph during time of application.
+                      Attachments
+                          File 160471; State Chemist Investigation Case 24-0274.pdf
+                Inquiry Overview
+                      Certified Applicator Wesley Redden
+                      Company            AgriFlite Services Inc.
+                      Application Type   Commercial
+                Tank Mix
+                     Product      EPA
+                     Baythroid XL 264-840
+                     Delaro 325SC 264-1055
+
+                Application Date
+                     Date       Start     End
+                     07/29/2024 18:34 est 19:18 est
+           Original Event:                Investigation Activity (Pesticide) #7981
+           Subject:                       Agri Flite SVCS Inc
+           Submitted By:                  Melissa D. Rosch
+           PPLS Labels:                   000264-01055-20221027.pdf
+                                             https://www3.epa.gov/pesticides/chem_search/ppls/000264-01055-20221027.pdf
+
+                                          000264-00840-20191007.pdf
+                                            https://www3.epa.gov/pesticides/chem_search/ppls/000264-00840-20191007.pdf
+
+
+09/17/2024 Received Residue Lab Report Current (v2 of 2)
+           First Page of Lab Report
+
+
+
+
+           Original Event:                Residue Lab Report #310307 (306766-R2699)
+           Submitted By:                  SYSTEM
+           Lab Report:                    Lab Report 306766-R2699.pdf
+
+09/20/2024 Received Residue Lab Report Current
+           First Page of Lab Report
+
+
+
+
+           Original Event:                Residue Lab Report #310470 (306870-R2702)
+           Submitted By:                  SYSTEM
+           Lab Report:                    Lab Report 306870-R2702.pdf
+11/12/2024 Wind Data Researched
+              I triangulated the weather/wind during the time of the aerial herbicide application at the three closest AWOS/ASOS certified
+              weather stations. I was unable to get the La Porte Municipal Airport weather to load on Weather Underground, but was able
+              to retrieve it from the National Weather Service website. None of the weather stations wind direction reports are consistent
+              with each other during the time of the aerial herbicide application. The applicator records stated there was a S wind at 5mph.
+             South Bend International Airport (EST)
+                 South Bend, Indiana (28 miles NE of site)
+                 Time Direction Speed (mph)
+                  18:54 NW        9
+
+             La Porte Municipal Airport (CST)
+                 La Porte, Indiana (16 miles NW of site)
+                  Time Direction Speed (mph)
+                  17:55 SW        12
+
+             Starke County Station (CST)
+                 Knox, Indiana (11 miles SW of site)
+                  Time Direction Speed (mph)
+                  17:35 CALM      0
+                  17:55 CALM      0
+                  18:15 S         5
+
+             Attachments
+                  File 160479; La Porte Weather.pdf
+                  File 161523; map.png
+                  File 160478; South Bend Weather.pdf
+                  File 160480; Starke County Airport Weather.pdf
+             Original Event:                  Wind Data #229
+             Submitted By:                    Melissa D. Rosch
+             Date of Weather:                 07/29/2024
+
+12/05/2024 New Respondent Identified
+           Original Event:         Investigation Change #609
+           Respondent:             Wesley Mark Redden
+           Submitted By:           Melissa D. Rosch
+
+12/05/2024 Online Investigation Activity
+             Baythroid
+                 Page 5 of the master label reads, "DO NOT apply this product in a way that will contact workers or other persons, either
+                 directly or through drift." The OISC pesticide laboratory reports shows residue of the active ingredient Cyfluthrin on the
+                 complainant's clothing.
+                       Attachments
+                           File 161520; US EPA, Pesticide Product Label, BAYTHROID XL,10_07_2019.pdf
+             Delaro
+                 Page 5 of the master label reads, "DO NOT apply this product in a way that will contact workers or other persons, either
+                 directly or through drift."
+                       Attachments
+                           File 161521; US EPA, Pesticide Product Label, USF 0728 325 SC FUNGICIDE,10_27_2022.pdf
+             Original Event:                  Investigation Activity (Pesticide) #8040
+             Submitted By:                    Melissa D. Rosch
+             PPLS Labels:                     000264-01055-20221027.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/000264-01055-20221027.pdf
+
+                                              000264-00840-20191007.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/000264-00840-20191007.pdf
+
+
+12/06/2024 Proposed Judgement; Civil Penalty Assessed
+             Civil Penalty
+                 Wesley Mark Redden was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to
+                 follow label language regarding drift to people. A civil penalty in the amount of $1,000.00 was assessed for this violation as
+                 prescribed by I.C. 15-16-5-66(d)(10). Consideration was given to the fact a restricted use pesticide was involved.
+            Original Event:                   Judgement #1793
+            Primary:                          Wesley Mark Redden
+            Business:                         Agri Flite SVCS Inc
+            Submitted By:                     George Saxton
+            Legal Citation:                   IC 15-16-5-65(2)
+            Penalty Amount:                   1000
+
+02/03/2025 Notice of Proposed Enforcement Mailed to Target
+              A copy of the proposed enforcement was also sent to Agri Flite Services business address:
+
+                 30688 County Rd. 36
+                 Wakarusa, IN 46573
+            Original Event:                   Outgoing Mail #3913
+            To:                               Wesley Mark Redden
+            Submitted By:                     Jacob A. Hatfield
+            USPS:                             7022 2410 0002 6982 7088
+            Enclosed:                         Notice of Proposed Enforcement
+            Attachments:                      File 163385; PS24-0274 Proposed CIT-CP - Wesley Mark Redden 2-3-25.docx
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qy/1hJ0/1l5R/Gvf/fqawqFVK0JM8OXzLqEb6qfQUVJ5JKtP
+                                                     OIZmfDV7uXoU-
+
+
+02/12/2025 Received Mail Confirmation for Target
+              No green card as of 2/18/25. USPS Online Tracking shows delivery on 2/12/25.
+            Original Event:                   Compliance Receipt #2742
+            Subject:                          Wesley Mark Redden
+            Submitted By:                     Joni D. Herman
+            USPS:                             7022 2410 0002 6982 7088
+            Received:                         02/12/2025
+            Attachments:                      File 164814; CM 7022 2410 0002 6982 7088 - Wesley M. Redden - PS24-0274 - Received 2-12-
+                                                   2025.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qy/1hJ0/1lwI/GSi/R6uQrDzWO6m.VQMu3fUB52s4jgR3fcx
+                                                     ZGSCMUH47B9k-
+
+                                              File 164535; CM 7022 2410 0002 6982 7088~ PS24-0274 Recd 2.12.25 Per USPS Tracking.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qy/1hJ0/1lwI/GNN/ECElnYBWZ_vYQ6G7eXwftxPFc00DjX
+                                                     x5FHwYM9VYcGg-
+
+
+02/18/2025 Judgement; Civil Penalty Assessed
+            Civil Penalty
+                 Wesley Mark Redden was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to
+                 follow label language regarding drift to people. A civil penalty in the amount of $1,000.00 was assessed for this violation as
+                 prescribed by I.C. 15-16-5-66(d)(10). Consideration was given to the fact a restricted use pesticide was involved.
+            Original Event:                   Judgement #1850
+            Primary:                          Wesley Mark Redden
+            Business:                         Agri Flite SVCS Inc
+            Submitted By:                     George Saxton
+            Legal Citation:                   IC 15-16-5-65(2)
+            Penalty Amount:                   1000
+
+02/19/2025 Event Occurred
+              Wesley Redden called asking how this worked and what he needed to do now. I explained the process to him and informed
+              him he would receive a Final Determination letter which would include the date that the civil penalty should be paid. I also
+              explained there would be information regarding how to appeal to the IPRB, if he intended to do so. I suggested that he might
+              want to contact Agri Flite to see what their intent was on this case. As we were ending our conversation he received an
+              incoming call from David Eby.
+            Original Event:                   Compliance Activity #2391
+            Primary:                          Wesley Mark Redden
+            Submitted By:                     Joni D. Herman
+            Stage:                            Disposition
+
+02/20/2025 Event Requested
+              David Eby left a voice message requesting a return call to discuss this case & the proposed enforcement letter to Wesley
+              Redden. I forwarded the voice message to George.
+            Original Event:                   Compliance Activity #2392
+            Primary:                          Agri Flite SVCS Inc
+            Submitted By:                     Joni D. Herman
+            Stage:                            Disposition
+            Attachments:
+                                               File 165022; PS24-0274 - VM from David Eby 2-20-2025.mp3
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qy/1hJ0/1lGx/GVE/jRF8aFUo0xthcKbLE8AjKrTWjUaFQWB
+                                                      EIWbepYLcHt4-
+
+
+02/26/2025 Compliance Activity
+             I spoke to Kyle Tom, CEO of Agri Flite Svcs Inc. He said he has reviewed the case report and it all seemed 'cut and dry'. He
+             said the applicator, Wesley Mark Redden would be responsible for payment of the civil penalty and he would call Mr. Redden
+             today.
+             Original Event:                   Compliance Activity #2389
+             Primary:                          Agri Flite SVCS Inc
+             Submitted By:                     George Saxton
+
+03/05/2025 Informal Review Occurred
+               I returned a call to Denise and David Eby, owners of Agri Flite Svcs Inc. I explained to them that the pilot was responsible for
+               payment of the civil penalty and not the company.
+             Original Event:                   Compliance Activity #2396
+             Primary:                          Agri Flite SVCS Inc
+             Submitted By:                     George Saxton
+             Stage:                            Informal Review
+
+03/05/2025 Notice of Enforcement Mailed to Target
+              A copy of the proposed enforcement was also sent to Agri Flite Services business address:
+
+                  30688 County Rd. 36
+                  Wakarusa, IN 46573
+             Original Event:                   Outgoing Mail #4024
+             To:                               Wesley Mark Redden
+             Submitted By:                     Jacob A. Hatfield
+             USPS:                             7022 2410 0002 6982 7354
+             Enclosed:                         Notice of Enforcement
+             Attachments:                      File 165513; PS24-0274 CIT-CP - Wesley Mark Redden 3-5-25.docx
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qy/1hJ0/1lSh/H3z/feIymCfVjADh0ZXi39wRCwHBgv6VqHd
+                                                      dCHeIlkygja4-
+
+
+03/12/2025 Received Mail Confirmation for Target
+           Original Event:          Compliance Receipt #2802
+           Subject:                 Wesley Mark Redden
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7022 2410 0002 6982 7354
+           Received:                03/12/2025
+           Attachments:             File 166902; CM 7022 2410 0002 6982 7354 - Wesley M. Redden - PS24-0274 - Received 3-12-
+                                         2025.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qy/1hJ0/1mlw/HpY/jy0F8ThFDthAn1tdaNPELJTTQ9Cy5s
+                                           WH7bBgW38nQlI-
+
+
+04/11/2025 Received Penalty Payment for Target
+           Original Event:         Compliance Receipt #2846
+           Subject:                Wesley Mark Redden
+           Submitted By:           Jacob A. Hatfield
+           Payment Expected:       $1,000.00
+           Payment Received:       $1,000.00
+           Attachments:            File 168116; PS24-0274 - Wesley M. Redden - CP Received 4-11-2025.pdf
+                                      https://ocm.oisc.purdue.edu/p/f/i/6Qy/1hJ0/1mPS/HJy/ifOc_uXzQcOyjYx9EKCKnYkoyLxgdFJ
+                                          grH4KULUIqcg-
+
+
+04/14/2025 Notice of Case Closure Mailed to Complainant
+           Original Event:          Outgoing Mail #4165
+           To:                      Willie Bushong
+           Submitted By:            Jacob A. Hatfield
+           Enclosed:                Notice of Case Closure
+           Attachments:             File 168165; PS24-0274 - Willie Bushong - Case Closed Letter 4-14-2025.docx
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qy/1hJ0/1mRn/HKl/2RPkZIcJCWkSZBm66WRjR7Ov7Asf1
+                                            B3TRohwMUFmD04-
+
+
+04/14/2025 Notice of Case Closure Mailed to Farmer
+             Original Event:             Outgoing Mail #4166
+             To:                         Edward A Bowmar
+             Submitted By:               Jacob A. Hatfield
+             Enclosed:                   Notice of Case Closure
+             Attachments:                File 168166; PS24-0274 - Edward A. Bowmar - Case Closed Letter 4-14-2025.docx
+                                            https://ocm.oisc.purdue.edu/p/f/i/6Qy/1hJ0/1mRo/HKm/TJ24__tFHyUmmnrf8AJ.ANAPd1cVL
+                                                Xw3nnN_uFRyrYU-
+
+
+  04/14/2025 Notice of Case Closure Mailed to Business
+             Original Event:          Outgoing Mail #4167
+             To:                      Agri Flite SVCS Inc
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 168167; PS24-0274 - Agri Flite SVCS, Inc. - Case Closed Letter 4-14-2025.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6Qy/1hJ0/1mRp/HKn/mZ532nanGio7KIyU5O_4onRgxlBQa
+                                              OxWN6OA8lOMsbc-
+
+
+  04/14/2025 Notice of Case Closure Mailed to Applicator
+             Original Event:          Outgoing Mail #4168
+             To:                      Wesley Mark Redden
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 168168; PS24-0274 - Wesley M. Redden - Case Closed Letter 4-14-2025.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6Qy/1hJ0/1mRq/HKo/_CShNAXf6.M6GqhD_ZbC6xYp5Rmh
+                                             oZXECn8SdvUkBb8-
+
+
+
+Chain of Custody
+  08/02/2024 Sample 24-4-0422 1
+             Original Event:             Chain of Custody #13959 (24-4-0422 1)
+             07/31/2024 09:00:           Sample Collected by Melissa D. Rosch (Intact)
+             08/02/2024 14:12:           Sample Delivered to kylo (Intact)
+             08/05/2024 09:58:           Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  08/02/2024 Sample 24-4-0423 2
+             Original Event:             Chain of Custody #13960 (24-4-0423 2)
+             07/31/2024 09:00:           Sample Collected by Melissa D. Rosch (Intact)
+             08/02/2024 14:12:           Sample Delivered to kylo (Intact)
+             08/05/2024 09:58:           Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  08/02/2024 Sample 24-4-0424 5
+             Original Event:             Chain of Custody #13961 (24-4-0424 5)
+             07/31/2024 09:00:           Sample Collected by Melissa D. Rosch (Intact)
+             08/02/2024 14:12:           Sample Delivered to kylo (Intact)
+             08/05/2024 09:58:           Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  08/02/2024 Sample 24-4-0425 0
+             Original Event:             Chain of Custody #13962 (24-4-0425 0)
+             07/31/2024 09:00:           Sample Collected by Melissa D. Rosch (Intact)
+             08/02/2024 14:12:           Sample Delivered to kylo (Intact)
+             08/05/2024 09:58:           Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  08/02/2024 Sample 24-4-0426 6
+             Original Event:             Chain of Custody #13963 (24-4-0426 6)
+             07/31/2024 09:00:           Sample Collected by Melissa D. Rosch (Intact)
+             08/02/2024 14:12:           Sample Delivered to kylo (Intact)
+             08/05/2024 09:58:           Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  08/02/2024 Sample 24-4-0427 8
+             Original Event:             Chain of Custody #13964 (24-4-0427 8)
+             07/31/2024 09:00:           Sample Collected by Melissa D. Rosch (Intact)
+             08/02/2024 14:12:           Sample Delivered to kylo (Intact)
+             08/05/2024 09:58:           Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  08/05/2024 Sample 24-4-0428 4
+             Original Event:                   Chain of Custody #13985 (24-4-0428 4)
+             07/31/2024 08:00:                 Sample Collected by Melissa D. Rosch (Intact)
+             08/05/2024 09:37:                 Sample Relinquished to Vicki L. Vauters (Intact)
+             08/05/2024 09:37:                 Receipt Affirmed by Vicki L. Vauters (Intact)
+             08/05/2024 10:43:                 Sample Delivered to Vicki L. Vauters (Intact)
+             08/05/2024 10:43:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  08/02/2024 Sample 24-4-0429 7
+             Original Event:                   Chain of Custody #13965 (24-4-0429 7)
+             07/31/2024 09:00:                 Sample Collected by Melissa D. Rosch (Intact)
+             08/02/2024 14:12:                 Sample Delivered to kylo (Intact)
+             08/05/2024 09:58:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  08/02/2024 Sample 24-4-0430 7
+             Original Event:                   Chain of Custody #13966 (24-4-0430 7)
+             07/31/2024 09:00:                 Sample Collected by Melissa D. Rosch (Intact)
+             08/02/2024 14:12:                 Sample Delivered to kylo (Intact)
+             08/05/2024 09:58:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 11/17/2026)
+No holds found
+
+
+                 This record was generated on November 17, 2026, 03:51 PM EST. Information displayed may contain errors or omissions.
+                                  Official records may only be obtained directly from the Office of Indiana State Chemist.
+

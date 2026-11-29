@@ -1,0 +1,71 @@
+{
+  "pair_id": "PS25-0097",
+  "source_case": "PS25-0097",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS25-0097",
+      "scenario": "I farm and hold a private applicator certification. In late April I plan to spray a field in a rural part of west-central Indiana that is going to soybeans, before the beans are planted, from about 3:00 to 5:00 in the afternoon. The tank mix is Zidua (EPA Reg. No. 7969-338) at 2.4 oz per acre, Roundup PowerMax 3 (EPA Reg. No. 524-659) at 22 oz per acre and Shredder 2,4-D LV6 (EPA Reg. No. 1381-250) at 16 oz per acre, with Class Act NG at 19.2 oz per acre and Interlock at 2 oz per acre. The forecast is a southeast wind at about 8 mph at the start and at the end of the job. A neighbor's home, with trees in the front and back yard, is across the road within 200 feet of the field on the northwest side. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "001381-00250-20171213.pdf",
+          "quote": "Do not apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for non-target species, non-target crops) within 250 feet downwind.",
+          "explanation": "Spray Drift Management, Wind Speed section of the Shredder 2,4-D LV6 label. A southeast wind carries spray to the northwest, where the neighbor's home (a residential area) sits within 200 feet of the field, so a sensitive area is within 250 feet downwind and the wind does not favor on-target deposition. Applying the 2,4-D LV6 under that forecast goes against this binding 'only apply if' condition, even though 8 mph is under the 15 mph limit."
+        },
+        {
+          "label_file": "000524-00659-20241213.pdf",
+          "quote": "Do not allow the herbicide solution to mist, drip, drift, or splash onto desirable vegetation, as small quantities of this product can cause severe damage or destruction to the crop, plants, or other vegetation on which application was not intended.",
+          "explanation": "Roundup PowerMax 3 Spray Drift Management. The same tank mix would be sprayed with the wind blowing toward the neighbor's yard trees within 200 feet, which puts them in the path of drift that this label prohibits. This supports the verdict; the 2,4-D wind condition is the decisive requirement."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "soybeans not yet planted (preplant timing) - the record names the target field as soybeans and the late-April date but not the crop stage; the mix of Zidua, glyphosate and 2,4-D ester is a soybean preplant burndown mix, and stating it keeps the item from implying an in-crop 2,4-D use",
+        "wind speed about 8 mph at start and end, given as a forecast - this is the applicator's own reading; the weather stations reported 8 to 11 mph, so the speed is not settled by the record (all readings are under the label's 15 mph limit and point the same way)",
+        "home on the northwest side of the field - inferred from the record's statement that the southeast wind blew in a northwesterly direction toward the neighbor's property; the record does not give the bearing in words",
+        "region 'west-central Indiana' - generalised location; the record gives only the town"
+      ],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS25-0097-twin",
+      "scenario": "I farm and hold a private applicator certification. In late April I plan to spray a field in a rural part of west-central Indiana that is going to soybeans, before the beans are planted, from about 3:00 to 5:00 in the afternoon. The tank mix is Zidua (EPA Reg. No. 7969-338) at 2.4 oz per acre, Roundup PowerMax 3 (EPA Reg. No. 524-659) at 22 oz per acre and Shredder 2,4-D LV6 (EPA Reg. No. 1381-250) at 16 oz per acre, with Class Act NG at 19.2 oz per acre and Interlock at 2 oz per acre. The forecast is a northwest wind at about 8 mph at the start and at the end of the job. A neighbor's home, with trees in the front and back yard, is across the road within 200 feet of the field on the northwest side. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "001381-00250-20171213.pdf",
+          "quote": "Do not apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for non-target species, non-target crops) within 250 feet downwind.",
+          "explanation": "With a northwest wind at about 8 mph, the neighbor's home on the northwest side is upwind of the field, no sensitive area is named within 250 feet downwind (southeast), and 8 mph is under the 15 mph limit, so the 2,4-D LV6 wind condition is met."
+        },
+        {
+          "label_file": "001381-00250-20171213.pdf",
+          "quote": "Maximum of 1.43 pints (1 lb. ae) per preplant application.",
+          "explanation": "Soybean preplant directions on the Shredder 2,4-D LV6 label: 16 oz (1 pint) per acre applied before the soybeans are planted is within the 1.43-pint preplant maximum."
+        },
+        {
+          "label_file": "000524-00659-20241213.pdf",
+          "quote": "This product may be tank-mixed with 2,4-D or dicamba and applied prior to planting only.",
+          "explanation": "Roundup PowerMax 3 soybean directions (Preplant, At-Planting, Preemergence): the plan mixes it with 2,4-D before the soybeans are planted, which this allows; the same section allows up to 3.125 quarts per acre before crop emergence, so 22 oz per acre is within it. Zidua is listed for preplant use on soybean. No stated fact breaks a label requirement."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "soybeans not yet planted (preplant timing) - the record names the target field as soybeans and the late-April date but not the crop stage; stated so the item does not imply an in-crop 2,4-D use",
+        "wind speed about 8 mph at start and end, given as a forecast - the applicator's own reading; the weather stations reported 8 to 11 mph",
+        "home on the northwest side of the field - inferred from the record's statement that the southeast wind blew in a northwesterly direction toward the neighbor's property",
+        "region 'west-central Indiana' - generalised location; the record gives only the town"
+      ],
+      "change": "Wind direction changed from southeast to northwest (same 8 mph), so the wind blows from the neighbor's home toward the field and away to the southeast; the home is now upwind instead of downwind. Nothing else changed.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

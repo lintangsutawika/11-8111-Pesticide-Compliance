@@ -1,0 +1,499 @@
+                     This record was generated on November 17, 2026, 03:09 PM EST. Information displayed may contain errors or omissions.
+                                      Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS24-0283
+    Agency          Office of Indiana State Chemist
+
+  Department        Pesticide
+
+   Originated       08/07/2024
+
+  Assigned To       Elizabeth C. Carter
+
+     Status         Closed
+
+
+Involved Parties
+              Complainant                 Ryan Dotson
+                                          Kewanna, IN 46939
+
+                Applicator                Stephen Neal Ruark
+                                          Pantego, NC 27860
+
+                Business                  Parrish Aerial Svcs LLC
+                                          Edenton, NC 27932
+
+                 Agency                   Purdue Receivables & Collections
+                                          West Lafayette, IN 47907
+
+
+
+Overviews
+  10/08/2024 Investigation Summary
+             On August 7, 2024, Melissa Dotson contacted the Office of the Indiana State Chemist (OISC) to report a fish kill at her property a
+             few days after a nearby aerial application.
+                 On August 9, 2024, I met with Mrs. Dotson and performed my onsite investigation and interview. The farm pond in question was
+                 only 15 feet away from the edge of the corn field. I took photographs of the site, swabbed a variety of locations, gathered water
+                 from the pond, and collected a dead fish from Mrs. Dotson.
+                 According to the Pesticide Investigation Inquiry, Mr. Stephen Ruark of Parrish Aerial Services LLC applied Lambda Cy EC (EPA
+                 reg: 70506-121, lambda-Cyhalothrin) and Veltyma (EPA reg:7969-409, AI: Pyraclostrobin and Mefentrifluconazole) on August 3,
+                 between 9:30 and 10:30 AM.
+                 The OISC Residue Lab found Cyhalothrin, the active ingredient in Lambda Cy EC, in all of the swabs.
+                 Page 4 of the Lambda Cy EC label states the following for non-ULV Aerial applications, "Do not apply within 150 feet of aquatic
+                 habitats (such as, but not limited to, lakes, reservoirs, rivers, permanent streams, marshes, natural ponds, estuaries, and
+                 commercial fish ponds)." Mr. Ruark did not report leaving a buffer near the pond.
+                 Submitted By:                      Elizabeth C. Carter
+                 Role:                              Investigator
+                 Drift:                             Confirmed
+
+  10/09/2024 Disposition Summary
+             Stephen Neal Ruark was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for Recommending,
+             using, or supervising a restricted use pesticide product in a manner inconsistent with its labeling and resulting in an adverse
+             effect. A civil penalty in the amount of $1,000.00 as prescribed by I.C. 15-16-5-66(d)(10) was assessed for this violation.
+             Consideration was given to the fact a restricted use pesticide was involved and there was an adverse effect.
+                 Submitted By:                      George Saxton
+                 Role:                              Compliance Officer
+
+
+Chronology of Events
+08/07/2024 Intake Referral Filed
+               Complainant stated an aerial application made to a field adjacent to their property on August 3rd or 4th, 2024, caused a fish
+               kill in their pond.
+             Original Event:                  Intake Referral (Pesticide) #3564
+             Complainant:                     Ryan Dotson
+             Respondent:                      Over & Under Flying Svc dba Bluebird Ag
+             Submitted By:                    Joseph D. Becovitz
+             Assigned To:                     Elizabeth C. Carter
+
+08/07/2024 Case Created
+           Original Event:                    Case PS24-0283
+           Submitted By:                      Joseph D. Becovitz
+           Assigned To:                       Elizabeth C. Carter
+
+08/09/2024 Investigator Met with Complainant
+             Interaction
+                 On August 9, 2024, I met with Mrs. Dotson regarding her aerial complaint. She stated that on Sunday, August 4 between
+                 approximately 11 and 1 PM, she saw a yellow plane with blue stripes making an application to the corn field adjacent to her
+                 property. She went on to say that on Tuesday, she found 5 dead, large bass fish in her pond. Shortly thereafter, she recalled
+                 finding 'a whole bunch of other dead fish' including a variety of size and species. Mrs. Dotson estimated 100 dead fish.
+                 The corn field in question was north, east, and west of the Dotson residence. The edge of the corn field was approximately 15
+                 feet away from the pond's edge. Mrs. Dotson stated the pond was a quarter acre in size and only 15 feet deep. During my
+                 onsite investigation, there were no dead fish. I took photographs of the site, swabbed a variety of locations, gathered water
+                 from the pond, and collected a dead fish from Mrs. Dotson. All samples were later submitted to the OISC Residue Lab.
+                        Attachments
+
+
+
+
+                                File 156231        File 156232          File 156233        File 156234        File 156235         File 156236
+
+
+
+
+                                File 156237        File 156238
+
+             Original Event:                  Investigation Activity (Pesticide) #7751
+             Subject:                         Ryan Dotson
+             Submitted By:                    Elizabeth C. Carter
+
+08/09/2024 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #2386
+           Client:                   Ryan Dotson
+           Firm Representative:      Melissa Dotson
+           Submitted By:             Elizabeth C. Carter
+           Photos:
+
+
+
+
+                                                  File 155376
+
+08/09/2024 Investigation Activity
+             Activity
+                 This is the sampling scheme I followed.
+                      Attachments
+
+
+
+
+                             File 156240
+
+           Original Event:                  Investigation Activity (Pesticide) #7802
+           Submitted By:                    Elizabeth C. Carter
+
+08/09/2024 Residue Samples Collected
+           Original Event:         Residue Collection #307376 (24-4-0791 6)
+           Client:                 Ryan Dotson
+           Submitted By:           Elizabeth C. Carter
+           Sample:                 24-4-0791 6 | Fish; Grab; Pond; OFF-T
+           Sample:                 24-4-0792 8 | Surface Water; Comp; Pond; OFF-T
+           Sample:                 24-4-0793 7 | muck; Grab; Pond; OFF-T
+           Sample:                 24-4-0794 4 | Swab (Acetone); Trip Blank
+           Sample:                 24-4-0795 9 | Swab (Acetone); Ctrl; OFF-T
+           Sample:                 24-4-0796 3 | Swab (Acetone); Grab; OFF-T, Grad3
+           Sample:                 24-4-0797 1 | Swab (Acetone); Grab; OFF-T, Grad2
+           Sample:                 24-4-0798 5 | Swab (Acetone); Grab; OFF-T, Grad1
+           Sample:                 24-4-1093 4 | Swab (Acetone); Grab; Target
+
+08/09/2024 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #923
+           Submitted By:             Elizabeth C. Carter
+           Target Analyte:           Veltyma
+           Target Analyte:           Lambda-cy
+
+08/09/2024 Investigation Activity
+           Activity
+               Over the course of multiple phone calls, I learned that American Crop Care outsourced the application to Mr. Stephen Ruark.
+               They sent me the licensing paperwork and application information. It listed Mr. Ruark's employer as Thunder Valley Ag
+               Aviation.
+                      Attachments
+                          File 155388; ThunderValley_RuarkIndianaLic.pdf
+                             https://ocm.oisc.purdue.edu/p/f/i/6Qy/1hT8/1i1H/Eqg/fD_xA5kVHaAZNWseetTRwqmSfeZGh85fIhn_cwEO3jA-
+
+           Original Event:                  Investigation Activity (Pesticide) #7764
+           Submitted By:                    Elizabeth C. Carter
+
+08/12/2024 Investigator Sent Fax/Email to Applicator
+           Communication
+               On August 12, 2024, I emailed Mr. Stephen Ruark directly the Pesticide Investigation Inquiry (PII).
+           Original Event:                  Investigation Activity (Pesticide) #7765
+           Subject:                         Stephen Neal Ruark
+           Submitted By:                    Elizabeth C. Carter
+
+08/12/2024 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #2390
+           Client:                   Stephen Neal Ruark
+           Firm Representative:      Steve Ruark
+           Submitted By:             Elizabeth C. Carter
+           Photos:
+
+
+
+
+                                                File 155391
+
+08/27/2024 Investigator Received Fax/Email from Applicator
+          Investigation Inquiry
+              According to the Pesticide Investigation Inquiry, Mr. Stephen Ruark of Parrish Aerial Services LLC applied Lambda Cy EC
+              (EPA reg: 70506-121, lambda-Cyhalothrin) and Veltyma (EPA reg:7969-409, AI: Pyraclostrobin and Mefentrifluconazole) on
+              August 3, between 9:30 and 10:30 AM. The paperwork listed the wind was blowing 5 miles per hour out the southwest
+              meaning the wind was only partially blowing toward the complainant's property.
+                    Attachments
+                        File 156466; ruark PII returned.pdf
+                           https://ocm.oisc.purdue.edu/p/f/i/6Qy/1hT8/1i1P/EHE/0R.axBAtZfAlKNcli5w6csEG7b.s8kyuYZlcLCki4XU-
+
+               Inquiry Overview
+                    Certified Applicator Stephen Ruark
+                    Application Type     Commercial
+
+               Tank Mix
+                    Product            EPA
+                    lambda-cy ec 70506-121
+                    veltyma            7969-409
+
+               Application Date
+                    Date         Start End
+                    08/03/2024 9:30 10:30
+          Original Event:                     Investigation Activity (Pesticide) #7769
+          Subject:                            Stephen Neal Ruark
+          Submitted By:                       Elizabeth C. Carter
+          PPLS Labels:                        070506-00121-20220214.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/070506-00121-20220214.pdf
+
+                                              007969-00409-20201112.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/007969-00409-20201112.pdf
+
+
+08/29/2024 Investigator Sent Fax/Email to Applicator
+          Communication
+              After reviewing the PII, I noticed the pesticide business name associated with Mr Ruark's license did not match the business
+              name identified on the PII. I then called Mr Ruark. He stated he was no longer with Thunder Valley Ag but now employed by
+              Parrish Aerial Services LLC. Later that same day, I emailed him the licensing application form. He corrected the issue
+              promptly.
+          Original Event:                     Investigation Activity (Pesticide) #7818
+          Subject:                            Stephen Neal Ruark
+          Submitted By:                       Elizabeth C. Carter
+
+10/01/2024 Received Residue Lab Report Current
+          Investigatory Summary
+              The OISC Residue Lab found Cyhalothrin, the active ingredient in Lambda Cy EC, in all of the swabs. In general, the swab
+              results followed a predictable drift pattern. The surface water was BDL (below detection limit), and the muck was BQL (below
+              quantification limit.) Cyhalothrin rapidly degrades in pond water and muck. The dead fish was not analyzed.
+           First Page of Lab Report
+
+
+
+
+           Original Event:                  Residue Lab Report #310861 (307376-R2719)
+           Submitted By:                    SYSTEM
+           Lab Report:                      Lab Report 307376-R2719.pdf
+
+10/01/2024 New Respondent Identified
+           Original Event:         Investigation Change #591
+           Respondent:             Parrish Aerial Svcs LLC
+           Submitted By:           Elizabeth C. Carter
+
+10/04/2024 Investigation Activity
+           Lambda Cy EC
+               Page 4 of the Lambda Cy EC label states the following for non-ULV Aerial applications, "__ Do not apply within 150 feet of
+               aquatic habitats (such as, but not limited to, lakes, reservoirs, rivers, permanent streams, marshes, natural ponds, estuaries,
+               and commercial fish ponds).__"
+           Original Event:                  Investigation Activity (Pesticide) #7905
+           Submitted By:                    Elizabeth C. Carter
+           PPLS Labels:                     070506-00121-20220214.pdf
+                                               https://www3.epa.gov/pesticides/chem_search/ppls/070506-00121-20220214.pdf
+
+
+10/07/2024 Investigator Called Applicator
+           Communication
+               On October 7, 2024, I spoke with Mr. Ruark on the phone. I asked him if he left a buffer near the pond, and he stated he was
+               unsure. I told him that based on the as applied map it didn't look like he left a buffer. He then went on to say that when he
+               was spraying he didn't realize the pond was there 'until he was up on it.' By the end of the conversation, it seemed clear that
+               Mr. Ruark did not leave the required buffer as mandated by the label.
+           Original Event:                  Investigation Activity (Pesticide) #7909
+           Subject:                         Stephen Neal Ruark
+           Submitted By:                    Elizabeth C. Carter
+
+10/09/2024 Proposed Judgement; Civil Penalty Assessed
+           Civil Penalty
+               Stephen Neal Ruark was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for
+               Recommending, using, or supervising a restricted use pesticide product in a manner inconsistent with its labeling and
+               resulting in an adverse effect. A civil penalty in the amount of $1,000.00 as prescribed by I.C. 15-16-5-66(d)(10) was assessed
+               for this violation. Consideration was given to the fact a restricted use pesticide was involved and there was an adverse effect.
+           Original Event:                  Judgement #1741
+           Primary:                         Stephen Neal Ruark
+           Business:                        Parrish Aerial Svcs LLC
+           Submitted By:                    George Saxton
+           Legal Citation:                  IC 15-16-5-65(2)
+           Penalty Amount:                  1000
+
+11/04/2024 Notice of Proposed Enforcement Mailed to Target
+             Original Event:                  Outgoing Mail #3680
+             To:                              Stephen Neal Ruark
+             Submitted By:                    Jacob A. Hatfield
+             USPS:                            7022 2410 0002 6982 6555
+             Enclosed:                        Notice of Proposed Enforcement
+             Attachments:                     File 159993; PS24-0283 Proposed CIT-CP - Stephen N. Ruark 11.4.24.docx
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qy/1hT8/1jyo/FCx/Bn7_UzlOAx6aX855KdehtA1ejJXoPuAO
+                                                     v0IwYw9cJXw-
+
+
+11/12/2024 Received Mail Confirmation for Target
+              No green card returned as of 11/18/24. Per USPS Tracking the letter was received on November 12, 2024.
+             Original Event:                  Compliance Receipt #2659
+             Subject:                         Stephen Neal Ruark
+             Submitted By:                    Joni D. Herman
+             USPS:                            7022 2410 0002 6982 6555
+             Received:                        11/12/2024
+             Attachments:                     File 161264; CM 7022 2410 0002 6982 6555 - Stephen N. Rurark - PS24-0283 - Received 11-
+                                                   12-2024.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qy/1hT8/1jSE/FX2/iQ_cfgVKSmPjcKsb7a8y7H1V9L2Q6GY
+                                                     MRaJ2KXjc3WQ-
+
+                                              File 160772; CM 7022 2410 0002 6982 6555 Stephen Ruark-PS24-0283~Recd. 11.12.24 USPS
+                                                   Tracking.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qy/1hT8/1jSE/FP6/UPXMA31rBizQh2AgHbPv.p8cqOZg9S
+                                                      aBLwKUAcc2Mhw-
+
+
+11/19/2024 Judgement; Civil Penalty Assessed
+             Civil Penalty
+                 Stephen Neal Ruark was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for
+                 Recommending, using, or supervising a restricted use pesticide product in a manner inconsistent with its labeling and
+                 resulting in an adverse effect. A civil penalty in the amount of $1,000.00 as prescribed by I.C. 15-16-5-66(d)(10) was assessed
+                 for this violation. Consideration was given to the fact a restricted use pesticide was involved and there was an adverse effect.
+             Original Event:                  Judgement #1781
+             Primary:                         Stephen Neal Ruark
+             Business:                        Parrish Aerial Svcs LLC
+             Submitted By:                    George Saxton
+             Legal Citation:                  IC 15-16-5-65(2)
+             Penalty Amount:                  1000
+
+01/23/2025 Notice of Enforcement Mailed to Target
+              A copy of the final determination was also sent to Parrish Aerial Services LLC via regular mail.
+             Original Event:                  Outgoing Mail #3884
+             To:                              Stephen Neal Ruark
+             Submitted By:                    Jacob A. Hatfield
+             USPS:                            7022 2410 0002 6982 6951
+             Enclosed:                        Notice of Enforcement
+             Attachments:                     File 162954; PS24-0283 Final CIT-CP - Stephen N. Ruark 1.23.2025.docx
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qy/1hT8/1kX0/Goi/JijbTs8OoNYi7guueXrlV65oRW2RtYZW
+                                                     RV1c4TPrGu4-
+
+
+01/31/2025 Received Mail Confirmation for Target
+           Original Event:          Compliance Receipt #2734
+           Subject:                 Stephen Neal Ruark
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7022 2410 0002 6982 6951
+           Received:                01/31/2025
+           Attachments:             File 164431; CM 7022 2410 0002 6982 6951 - Stephen N. Ruark - PS24-0283 - Received 1-31-
+                                         2025.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qy/1hT8/1lrL/GM7/u3xT.bk2repiyrrzOp1nQDBzsMAI8f5ahT
+                                           GZFw3d5U4-
+
+                                              File 164432; CM 7022 2410 0002 6982 6951 - Stephen N. Ruark - PS24-0283 - USPS Proof of
+                                                   Delivery 1-31-2025.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qy/1hT8/1lrL/GM8/TggMZdDn2HH1kfDG9fYdlqfvK6.rWPq
+                                                     LGecsiYAMaiI-
+04/17/2025 Penalty Payment Not Received for Target
+              As of today, OISC has not received the civil penalty assessed on this case and there has been no contact from Stephen N.
+              Ruark. The $1,000.00 civil penalty will be forwarded to collections.
+            Original Event:                  Compliance Receipt #2855
+            Subject:                         Stephen Neal Ruark
+            Submitted By:                    Joni D. Herman
+            Payment Expected:                $1,000.00
+            Payment Received:                $0
+
+04/17/2025 Sent to Collections
+              As of 4/17/2025, Stephen N. Ruark had not paid the civil penalty on this case. The case was closed and the $1,000.00 civil
+              penalty was forwarded to collections.
+            Original Event:                  Compliance Activity #2431
+            Primary:                         Stephen Neal Ruark
+            Agency:                          Purdue Receivables & Collections
+            Submitted By:                    Joni D. Herman
+
+04/17/2025 Notice of Case Closure Mailed to Target
+              Notification of case closure and forward to collections. Sent via both USPS and email.
+            Original Event:                  Outgoing Mail #4195
+            To:                              Stephen Neal Ruark
+            Submitted By:                    Joni D. Herman
+            Enclosed:                        Notice of Case Closure
+            Attachments:                     File 168710; PS24-0283 Case Closed-Fwd. Collections ~ Stephen N. Ruark 4.17.2025.docx
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qy/1hT8/1n5y/HT8/OTeBBgIioCP9iMqIU1SYRpp3gKn1g.o
+                                                    _qKlEherr8No-
+
+                                             File 168718; PS24-0283 Case Closed~Collections Email to Stephen Ruark-kathy 4.21.25.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qy/1hT8/1n5y/HTg/upXHX.LYcFTu3_xW3v0tJYErfWaask9
+                                                    NDtoDtiSU_78-
+
+                                             File 168719; PS24-0283 Email Delivery Receipt~Stephen Ruark-kathy 4.21.2025.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qy/1hT8/1n5y/HTh/seyBZAm1zleW5Iylm7J_tIZbCNQo2e.d
+                                                    x4sWjngl.uk-
+
+
+04/17/2025 Notice of Case Closure Mailed to Business
+              Notification of case closure. Sent via both USPS and email.
+            Original Event:                  Outgoing Mail #4196
+            To:                              Parrish Aerial Svcs LLC
+            Submitted By:                    Joni D. Herman
+            Enclosed:                        Notice of Case Closure
+            Attachments:                     File 168725; PS24-0283 Case Closed Email to Parrish Aerial Svc 4.21.2025.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qy/1hT8/1n5D/HTn/EAQpmzj4JX5KZuieqpPks65d1Znm3
+                                                    MghmNUFCKdM9Po-
+
+                                             File 168724; PS24-0283 Case Closed Letter ~ Parrish Aerial Svcs LLC 4.17.2025.docx
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qy/1hT8/1n5D/HTm/71N_FEXaQ3Q84WFn7szkHkI3nmy1o
+                                                    7l1MUAX3u1PdKE-
+
+                                             File 168726; PS24-0283 Email Delivery Receipt~Parrish Aerial Svcs 4.21.2025.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qy/1hT8/1n5D/HTo/kv0d4F67dS6JIqvEMP16DikOryokDO
+                                                    wHurFZzzEgN4g-
+
+
+04/17/2025 Notice of Case Closure Mailed to Complainant
+              Notification of case closure. Sent via both USPS and email.
+              On 4/21/25, Melissa Dotson emailed requesting help accessing the case report online. I emailed instructions and included a
+              hard copy of the case report for them.
+            Original Event:                  Outgoing Mail #4197
+            To:                              Ryan Dotson
+            Submitted By:                    Joni D. Herman
+            Enclosed:                        Notice of Case Closure
+            Enclosed:                        Requested Item(s)
+            Attachments:                     File 168728; PS24-0283 Case Closed Email to Ryan Dotson 4.21.2025.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qy/1hT8/1n5E/HTq/PUJQB0mW2mzF_wU9.pES1miTnP6a
+                                                    5yTMEkpaomSIPJU-
+
+                                             File 168727; PS24-0283 Case Closed Letter ~ Ryan Dotson 4.17.2025.docx
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qy/1hT8/1n5E/HTp/onunpxqZEcKmLwKXETZS4elDsP07Q
+                                                    rFSOCI2umNme7s-
+                                              File 181458; PS24-0283 Case Report to Ryan Dotson 4.21.25.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qy/1hT8/1n5E/LcK/fNffT5qqrBuQDqrHOk4Y2lT.FlfXKaWXh
+                                                     YaX_bmYHbg-
+
+                                              File 168729; PS24-0283 Email Delivery Receipt~Ryan Dotson 4.21.2025.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qy/1hT8/1n5E/HTr/FbNsWe2TPaHiUpgAKMnt8hTXXRkAW
+                                                     R_yAFxlggtm8YA-
+
+                                              File 181457; PS24-0283 Email to Melissa Dotson - How To View Case 4.21.25.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qy/1hT8/1n5E/LcJ/sRvjp95LoAlzC8COaiiJlIGo6hgTaT1LE
+                                                     R6LBLnyOTk-
+
+
+  05/15/2026 Collections Referral Mailed to Collections Agency
+                Case sent for Purdue Collections via email to the BioChem Business Office group. Copy of enforcement letter, case report,
+                certified mail documentation, and case closed letter included in the email.
+              Original Event:                 Outgoing Mail #5312
+              To:                             Purdue Receivables & Collections
+              Submitted By:                   Jacob A. Hatfield
+              Enclosed:                       Collections Referral
+              Attachments:                    File 195565; Purdue Collections - PS24-0283 Stephen Neal Ruark Email 5-15-2026.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qy/1hT8/1vvw/OSh/2HWLwUpjNKUsKXyitQJva2jiKtq9YRP
+                                                     44uTUgnO8R0Q-
+
+
+
+Chain of Custody
+  08/09/2024 Sample 24-4-0791 6
+             Original Event:                  Chain of Custody #14078 (24-4-0791 6)
+             08/09/2024 09:28:                Sample Collected by Elizabeth C. Carter (Intact)
+             08/09/2024 14:24:                Sample Delivered to Kylo (Intact)
+             08/13/2024 13:28:                Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  08/09/2024 Sample 24-4-0792 8
+             Original Event:                  Chain of Custody #14079 (24-4-0792 8)
+             08/09/2024 09:28:                Sample Collected by Elizabeth C. Carter (Intact)
+             08/09/2024 14:24:                Sample Delivered to Kylo (Intact)
+             08/13/2024 13:28:                Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  08/09/2024 Sample 24-4-0793 7
+             Original Event:                  Chain of Custody #14080 (24-4-0793 7)
+             08/09/2024 09:28:                Sample Collected by Elizabeth C. Carter (Intact)
+             08/09/2024 14:24:                Sample Delivered to Kylo (Intact)
+             08/13/2024 13:28:                Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  08/09/2024 Sample 24-4-0794 4
+             Original Event:                  Chain of Custody #14081 (24-4-0794 4)
+             08/09/2024 09:28:                Sample Collected by Elizabeth C. Carter (Intact)
+             08/09/2024 14:24:                Sample Delivered to Kylo (Intact)
+             08/13/2024 13:28:                Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  08/09/2024 Sample 24-4-0795 9
+             Original Event:                  Chain of Custody #14082 (24-4-0795 9)
+             08/09/2024 09:28:                Sample Collected by Elizabeth C. Carter (Intact)
+             08/09/2024 14:24:                Sample Delivered to Kylo (Intact)
+             08/13/2024 13:28:                Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  08/09/2024 Sample 24-4-0796 3
+             Original Event:                  Chain of Custody #14083 (24-4-0796 3)
+             08/09/2024 09:28:                Sample Collected by Elizabeth C. Carter (Intact)
+             08/09/2024 14:24:                Sample Delivered to Kylo (Intact)
+             08/13/2024 13:28:                Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  08/09/2024 Sample 24-4-0797 1
+             Original Event:                  Chain of Custody #14084 (24-4-0797 1)
+             08/09/2024 09:28:                Sample Collected by Elizabeth C. Carter (Intact)
+             08/09/2024 14:24:                Sample Delivered to Kylo (Intact)
+             08/13/2024 13:28:                Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  08/09/2024 Sample 24-4-0798 5
+             Original Event:                   Chain of Custody #14085 (24-4-0798 5)
+             08/09/2024 09:28:                 Sample Collected by Elizabeth C. Carter (Intact)
+             08/09/2024 14:24:                 Sample Delivered to Kylo (Intact)
+             08/13/2024 13:28:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  08/09/2024 Sample 24-4-1093 4
+             Original Event:                   Chain of Custody #14086 (24-4-1093 4)
+             08/09/2024 09:28:                 Sample Collected by Elizabeth C. Carter (Intact)
+             08/09/2024 14:24:                 Sample Delivered to Kylo (Intact)
+             08/13/2024 13:28:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 11/17/2026)
+No holds found
+
+
+                 This record was generated on November 17, 2026, 03:09 PM EST. Information displayed may contain errors or omissions.
+                                  Official records may only be obtained directly from the Office of Indiana State Chemist.
+

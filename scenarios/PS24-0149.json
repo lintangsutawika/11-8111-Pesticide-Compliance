@@ -1,0 +1,62 @@
+{
+  "pair_id": "PS24-0149",
+  "source_case": "PS24-0149",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS24-0149",
+      "scenario": "I do termite work for a pest control company in southwestern Indiana, and I'm about to treat a house built over a crawlspace. A wood-destroying insect report on the house found visible evidence of wood-destroying insects and recommended treatment for termites. I'll use Taurus SC (EPA Reg. No. 53883-279) mixed at the 0.06% dilution and treat the foundation on the outside and the inside, trenching along the foundation and drilling through the front porches. The exterior perimeter measures 181 linear feet, and it is 1 foot down to the footer. I plan to apply 62.4 gallons of finished dilution along the exterior. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "053883-00279-20200617.pdf",
+          "quote": "Treat crawl spaces by applying a vertical Taurus SC termiticide treatment at the rate of 4 gallons of finished dilution per 10 linear feet per foot of depth from grade to the top of the footing, or, if the footing is more than 4 feet below grade treat to a minimum depth of 4 feet.",
+          "explanation": "Post-construction 'Accessible Crawl Space Construction' directions. With 181 linear feet of exterior perimeter and 1 foot to the footer, the required volume is 181 / 10 x 4 x 1 = 72.4 gallons of finished dilution. The planned 62.4 gallons (about 3.4 gallons per 10 linear feet) is below the prescribed rate."
+        },
+        {
+          "label_file": "053883-00279-20200617.pdf",
+          "quote": "For most applications, use the 0.06% dilution and apply at a rate of 4 gallons of dilution per 10 linear feet per foot of depth.",
+          "explanation": "Application Rates for Termiticide Use. The item uses the 0.06% dilution, for which the label rate is 4 gallons per 10 linear feet per foot of depth; the reduced 2-gallon volume is allowed only with the 0.125% dilution in dense soil, which the item does not describe. 62.4 gallons for 181 linear feet at 1 foot of depth falls short of the 72.4 gallons this rate requires."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "0.06% dilution - the record does not state the dilution mixed; the applicator's own figure (62.4 gallons for 156 LF at 1 ft depth) and the investigator's calculation both use the label's 0.06% rate of 4 gallons per 10 linear feet per foot of depth",
+        "exterior perimeter of 181 linear feet stated as known to the applicator - 181 LF is the record's measured perimeter; the applicator had paced it off at 156 LF, which is why 62.4 gallons was planned"
+      ],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS24-0149-twin",
+      "scenario": "I do termite work for a pest control company in southwestern Indiana, and I'm about to treat a house built over a crawlspace. A wood-destroying insect report on the house found visible evidence of wood-destroying insects and recommended treatment for termites. I'll use Taurus SC (EPA Reg. No. 53883-279) mixed at the 0.06% dilution and treat the foundation on the outside and the inside, trenching along the foundation and drilling through the front porches. The exterior perimeter measures 181 linear feet, and it is 1 foot down to the footer. I plan to apply 72.4 gallons of finished dilution along the exterior. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "053883-00279-20200617.pdf",
+          "quote": "Treat crawl spaces by applying a vertical Taurus SC termiticide treatment at the rate of 4 gallons of finished dilution per 10 linear feet per foot of depth from grade to the top of the footing, or, if the footing is more than 4 feet below grade treat to a minimum depth of 4 feet.",
+          "explanation": "181 linear feet x 1 foot of depth at 4 gallons per 10 linear feet per foot of depth = 72.4 gallons, exactly the planned exterior volume. The footer is 1 foot down, well under 4 feet, so treating from grade to the footer is what the label asks."
+        },
+        {
+          "label_file": "053883-00279-20200617.pdf",
+          "quote": "For most applications, use the 0.06% dilution and apply at a rate of 4 gallons of dilution per 10 linear feet per foot of depth.",
+          "explanation": "The item uses the 0.06% dilution (not below the label's 0.06% minimum concentration) at the labeled 4-gallon rate, and trenching plus drilling the adjoining porches matches the label's post-construction methods, so no stated fact goes against the label."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "0.06% dilution - the record does not state the dilution mixed; the applicator's own figure (62.4 gallons for 156 LF at 1 ft depth) and the investigator's calculation both use the label's 0.06% rate of 4 gallons per 10 linear feet per foot of depth",
+        "exterior perimeter of 181 linear feet stated as known to the applicator - 181 LF is the record's measured perimeter"
+      ],
+      "change": "Planned exterior volume raised from 62.4 gallons to 72.4 gallons of finished dilution (4 gallons per 10 linear feet per foot of depth for 181 linear feet at 1 foot). Nothing else changed.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

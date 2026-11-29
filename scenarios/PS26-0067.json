@@ -1,0 +1,51 @@
+{
+  "pair_id": "PS26-0067",
+  "source_case": "PS26-0067",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS26-0067",
+      "scenario": "I own a nursery in northeastern Indiana. I have employees who do hands-on work there, like pruning, planting and staking trees, and both of our pesticide handlers are over 18. None of the products I use are restricted use. Sometime this summer, in July or August, I plan to apply Crosscheck (EPA Reg. No. 279-3206) myself in the nursery. Is it OK for me to go ahead with this under the label?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "000279-03206-20240805.pdf",
+          "quote": "Do not apply in plant nurseries.",
+          "explanation": "The plan is to apply Crosscheck in the nursery, a site the label's Directions for Use prohibit outright."
+        }
+      ],
+      "variant": "case",
+      "constructed": [],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS26-0067-twin",
+      "scenario": "I own a nursery in northeastern Indiana. I have employees who do hands-on work there, like pruning, planting and staking trees, and both of our pesticide handlers are over 18. None of the products I use are restricted use. Sometime this summer, in July or August, I plan to apply Crosscheck (EPA Reg. No. 279-3206) myself to the soil around the outside of my house. Is it OK for me to go ahead with this under the label?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "000279-03206-20240805.pdf",
+          "quote": "To control pests indoors and outdoors on residential, institutional, public, commercial, and industrial buildings, greenhouses, animal confinement facilities/livestock premises, kennels, food handling establishments, and lawns, ornamentals, parks, recreational areas and athletic fields.",
+          "explanation": "Outdoor use around a residential building is a listed use, and a house is not a plant nursery, so the nursery prohibition does not apply."
+        },
+        {
+          "label_file": "000279-03206-20240805.pdf",
+          "quote": "Perimeter Treatment: Apply to a band of soil and vegetation 6 to 10 feet wide around and adjacent to the structure.",
+          "explanation": "Treating the soil around the outside of the house matches the label's perimeter treatment directions for structures."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [],
+      "change": "The application site changed from 'in the nursery' to 'the soil around the outside of my house'. Nothing else changed.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

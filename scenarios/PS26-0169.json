@@ -1,0 +1,70 @@
+{
+  "pair_id": "PS26-0169",
+  "source_case": "PS26-0169",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS26-0169",
+      "scenario": "I'm a certified applicator with a non-profit organization that is a licensed pesticide business. A land conservancy has contracted us to work on a field it bought in a rural part of northeastern Indiana and is converting to native prairie. Two of us, both certified applicators, will spray the field over two days in early October, each on an ATV sprayer, from 10 in the morning until 3:30 in the afternoon each day. The tank mix is Aquamaster (EPA Reg. No. 524-343) at 48 oz per acre, Transline (EPA Reg. No. 62719-259) at 21 oz per acre and LV4 2,4-D (EPA Reg. No. 2217-936) at 64 oz per acre. The field borders a neighbor's property on that property's south and east sides, so the property lies to the north and west of the field. The neighbor has about two acres of grapevines, three varieties, behind their garage, and there are homes across the street to the north. There are farm fields to the south and southeast of the field. Is this OK under the labels?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "062719-00259-20160427.pdf",
+          "quote": "natural areas (open space) for example, campgrounds, parks, prairie management, trails and trailheads, recreation areas, wildlife openings and wildlife habitat and management areas;",
+          "explanation": "Transline's list of use sites includes natural areas such as prairie management, which covers the field being converted to native prairie. Glyphosate (Aquamaster) is also labeled for native and wildlife habitat management, and the 2,4-D label covers similar non-crop uses."
+        },
+        {
+          "label_file": "062719-00259-20160427.pdf",
+          "quote": "For control of broadleaf weeds, apply 1/4 to 1 1/3 pint of Transline [equivalent to 0.09 to 0.5 lb acid equivalent (ae)] per acre.",
+          "explanation": "Transline's broadcast rate tops out at 1 1/3 pint (about 21.3 fl oz) per acre in every section (non-crop areas, and 1/3 to 1 1/3 pint for range and CRP). The planned 21 oz per acre is within that maximum. Aquamaster at 48 oz (1.5 quarts) per acre is also well under its 8-quart-per-year non-crop maximum."
+        },
+        {
+          "label_file": "002217-00936-20210818.pdf",
+          "quote": "Do not apply more than 4 pints per acre per application.",
+          "explanation": "LV4 2,4-D (EH-1487, Reg. No. 2217-936), Non-Cropland Areas weed control restrictions; the rangeland/CRP section also says not to exceed 4 pt per acre per application. The planned 64 oz per acre is 4 pints, which is within this maximum, and 1.88 lb a.e. is under the 4.0 lb a.e. per acre per year cap. No wind or temperature is stated, so the label's drift conditions (wind direction toward sensitive areas, high temperatures) are not triggered by any stated fact."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "direction of the homes across the street (north) - the record says the neighbor's property is on the south side of a lake and the vines are across the street from the homes on the lake, but does not give the direction outright"
+      ],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS26-0169-twin",
+      "scenario": "I'm a certified applicator with a non-profit organization that is a licensed pesticide business. A land conservancy has contracted us to work on a field it bought in a rural part of northeastern Indiana and is converting to native prairie. Two of us, both certified applicators, will spray the field over two days in early October, each on an ATV sprayer, from 10 in the morning until 3:30 in the afternoon each day. The tank mix is Aquamaster (EPA Reg. No. 524-343) at 48 oz per acre, Transline (EPA Reg. No. 62719-259) at 32 oz per acre and LV4 2,4-D (EPA Reg. No. 2217-936) at 64 oz per acre. The field borders a neighbor's property on that property's south and east sides, so the property lies to the north and west of the field. The neighbor has about two acres of grapevines, three varieties, behind their garage, and there are homes across the street to the north. There are farm fields to the south and southeast of the field. Is this OK under the labels?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "062719-00259-20160427.pdf",
+          "quote": "For control of broadleaf weeds, apply 1/4 to 1 1/3 pint of Transline [equivalent to 0.09 to 0.5 lb acid equivalent (ae)] per acre.",
+          "explanation": "Transline, Non-Crop Areas broadcast application. The specified rate is at most 1 1/3 pint (about 21.3 fl oz) per acre. The planned 32 oz per acre is 2 pints, above that maximum."
+        },
+        {
+          "label_file": "062719-00259-20160427.pdf",
+          "quote": "Apply Transline at a rate of 1/3 to 1 1/3 pint per acre when weeds are young and actively growing.",
+          "explanation": "Transline, Range and Permanent Grass Pastures (including Conservation Reserve Program acres). The maximum is the same 1 1/3 pint per acre, so whichever section the prairie field falls under, 32 oz (2 pints) per acre is above the specified rate."
+        },
+        {
+          "label_file": "062719-00259-20160427.pdf",
+          "quote": "Do not exceed specified application rates.",
+          "explanation": "Transline, Tank Mixing Precautions. This binding restriction applies to the planned three-way tank mix; 32 oz per acre exceeds the specified 1 1/3 pint per acre rate."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "direction of the homes across the street (north) - the record says the neighbor's property is on the south side of a lake and the vines are across the street from the homes on the lake, but does not give the direction outright"
+      ],
+      "change": "Transline rate raised from 21 oz per acre to 32 oz per acre (2 pints), above the label's 1 1/3 pint (about 21.3 fl oz) per acre maximum. Nothing else changed.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

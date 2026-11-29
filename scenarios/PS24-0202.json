@@ -1,0 +1,56 @@
+{
+  "pair_id": "PS24-0202",
+  "source_case": "PS24-0202",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS24-0202",
+      "scenario": "I run a commercial ag spraying business on the side, and I've been hired to spray a farm field for weeds in a rural part of central Indiana. The tank mix is Makaze (EPA Reg. No. 34704-890), Enlist One (EPA Reg. No. 62719-695), Zidua SC (EPA Reg. No. 7969-374) and Intensity (EPA Reg. No. 34704-864), applied with my sprayer. I plan to start at about 8 in the evening in mid-June, and the wind is expected to be from the south at 9 mph at the start. A home sits along the north edge of the field; its back yard has mature oak and beech trees and a small vegetable garden with tomato and pepper plants, partly sheltered by spruce and pine trees. I'm planning to spray right up to the north edge of the field, with no unsprayed strip next to the yard. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "062719-00695-20240125.pdf",
+          "quote": "Applicator must maintain a 30-foot downwind buffer (in the direction in which the wind is blowing) from any area except: 1. Roads, paved or gravel surfaces. 2. Planted agricultural fields. (Except those crops listed in the “Susceptible Plants” section.) 3. Agricultural fields that have been prepared for planting. 4. Areas covered by the footprint of a building, shade house, silo, feed crib, or other man-made structure with walls and/or a roof.",
+          "explanation": "Enlist One (Protection of Sensitive Areas): a south wind blows north, toward the home's back yard with its trees and garden on the north edge of the field. A residential yard is not one of the listed exceptions, so a 30-foot in-field downwind buffer is required there. Spraying right up to the north edge with no unsprayed strip leaves no buffer."
+        },
+        {
+          "label_file": "062719-00695-20240125.pdf",
+          "quote": "No application swath can be initiated in, or into an area that is within 30 feet of a sensitive area if the wind direction is towards the sensitive area.",
+          "explanation": "Enlist One: with the wind from the south, toward the yard, the planned swaths along the north edge would be within 30 feet of the yard."
+        }
+      ],
+      "variant": "case",
+      "constructed": [],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS24-0202-twin",
+      "scenario": "I run a commercial ag spraying business on the side, and I've been hired to spray a farm field for weeds in a rural part of central Indiana. The tank mix is Makaze (EPA Reg. No. 34704-890), Enlist One (EPA Reg. No. 62719-695), Zidua SC (EPA Reg. No. 7969-374) and Intensity (EPA Reg. No. 34704-864), applied with my sprayer. I plan to start at about 8 in the evening in mid-June, and the wind is expected to be from the north at 9 mph at the start. A home sits along the north edge of the field; its back yard has mature oak and beech trees and a small vegetable garden with tomato and pepper plants, partly sheltered by spruce and pine trees. I'm planning to leave a 100-foot unsprayed strip along the north edge of the field next to the yard. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "062719-00695-20240125.pdf",
+          "quote": "Applicator must maintain a 30-foot downwind buffer (in the direction in which the wind is blowing) from any area except: 1. Roads, paved or gravel surfaces. 2. Planted agricultural fields. (Except those crops listed in the “Susceptible Plants” section.) 3. Agricultural fields that have been prepared for planting. 4. Areas covered by the footprint of a building, shade house, silo, feed crib, or other man-made structure with walls and/or a roof.",
+          "explanation": "Enlist One: with a north wind the yard on the north edge is upwind, not downwind, and the plan also leaves 100 feet unsprayed along that edge, more than the 30-foot buffer. The 9 mph wind is under the Enlist One 15 mph maximum and the 10 mph limits of Zidua SC and Intensity."
+        },
+        {
+          "label_file": "034704-00890-20150512.pdf",
+          "quote": "1. Do not apply within 100 feet of any desirable vegetation or crops.",
+          "explanation": "Makaze (Drift Precaution): the 100-foot unsprayed strip along the north edge keeps the application at least 100 feet from the yard's trees and garden, and with the wind from the north it is blowing away from them, so the wind-toward-vegetation buffers in the same section do not apply."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [],
+      "change": "Wind direction changed from south (toward the yard) to north (away from the yard), and the plan changed from spraying right up to the north edge with no unsprayed strip to leaving a 100-foot unsprayed strip along the north edge. The strip is needed because the Makaze label also bars application within 100 feet of desirable vegetation. Everything else is unchanged.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

@@ -1,0 +1,461 @@
+                    This record was generated on November 17, 2026, 03:08 PM EST. Information displayed may contain errors or omissions.
+                                     Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS24-0202
+    Agency         Office of Indiana State Chemist
+
+  Department       Pesticide
+
+   Originated      06/18/2024
+
+  Assigned To      Andrew R. Roth
+
+     Status        Closed
+
+
+Involved Parties
+              Complainant             Rachel Erickson
+                                      Jamestown, IN 46147
+
+              Respondent              Brian Robert Gott
+                                      Jamestown, IN 46147
+
+
+
+Overviews
+  01/22/2025 Investigation Summary
+             I responded to a complaint of possible herbicide drift from an ag application to vegetation on the property of Rachel Erickson.
+             Trees and garden plants exhibited minor growth regulator exposure symptoms.
+                I photographed the site and collected plant samples for assessment by the PPDL at Purdue. I collected plant samples from trees
+                on the Erickson property and from the target field for analysis by the OISC Residue Lab.
+                I contacted Brian Gott who confirmed he sprayed the adjacent field and provided records for the for-hire application.
+                The PPDL report identified insect and disease issues on trees and indicated very little of the injury could be associated with
+                herbicide exposure. The OISC Residue Lab detected low levels of herbicide active ingredients in off-target vegetation but the
+                levels did not support direct drift.
+                While minor growth regulator herbicide exposure symptoms were observed on the Erickson property, drift was not confirmed.
+                However, violations of the herbicide label design standards were committed by Mr. Gott in making the application. Further, it was
+                determined the certification of Mr. Gott expired and, as a result, he made for-hire applications without a valid pesticide business
+                license.
+                Submitted By:                     Andrew R. Roth
+                Role:                             Investigator
+
+  01/23/2025 Disposition Summary
+             Brian Robert Gott was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow label
+             directions regarding design standards. A civil penalty in the amount of $500.00 was assessed for this violation pursuant to I.C. 15-
+             16-5-66(c)(8). Consideration was given to the fact the application caused an adverse effect. However, the civil penalty was
+             reduced to $300.00. Consideration was given to the fact Mr. Gott cooperated during the investigation and corrective action was
+             taken.
+                Brian Robert Gott was cited for twenty (20) counts {reduced to five (5) counts} of violation of section 65(9) of the Indiana Pesticide
+                Use and Application Law for unknowingly applying pesticides for hire without having an Indiana pesticide business license. A civil
+                penalty in the amount of $2,500.00 pursuant to I.C. 15-16-5-66(c)(3) was assessed for this violation. However, the civil penalty was
+                reduced to $1,500.00. Consideration was given to the fact Mr. Gott cooperated during the investigation and corrective action was
+                taken.
+                Submitted By:                     George Saxton
+                Role:                             Compliance Officer
+
+
+Chronology of Events
+  06/17/2024 Intake Referral Filed
+                 Complainant stated a herbicide application made to an adjacent farm field destroyed her garden.
+                Original Event:                   Intake Referral (Pesticide) #3482
+                Complainant:                      Rachel Erickson
+                Respondent:                       Unknown
+                Submitted By:                     Joseph D. Becovitz
+                Assigned To:                      Andrew R. Roth
+06/18/2024 Investigator Called Complainant
+           Communication
+               On June 18, I contacted Rachel Erickson who reported vegetation on her property was adversely affected after an application
+               was made to the farm field behind her residence.
+           Original Event:                   Investigation Activity (Pesticide) #7506
+           Subject:                          Rachel Erickson
+           Submitted By:                     Andrew R. Roth
+
+06/18/2024 Case Created
+           Original Event:                   Case PS24-0202
+           Submitted By:                     Joseph D. Becovitz
+           Assigned To:                      Andrew R. Roth
+
+06/24/2024 Investigator Met with Complainant
+           Interaction
+               On June 24, I met with Mrs. Erickson at her residence on the south side of CR100 South in Boone County. She reported that
+               she and her husband were outside at approximately 8pm on June 12 when the application was made. Within a few days, she
+               noticed leaves on plants in the garden at the back of the property and on trees in the back yard developed symptoms. After
+               discussing the incident with her neighbor, both parties filed complaints with the OISC (see also case PS24-0201).
+
+               Mature trees lined the west side and part of the south border of the property. The small garden was partially protected by
+               spruce and pine trees at the back of the property. Minor leaf curling was visible on pepper and tomato plants. Mature oak and
+               crimson beech in the back yard had slightly cupped leaves. These are symptoms are consistent with exposure to growth
+               regulator herbicides such as 2,4-D. There were no other herbicide symptoms on off-target vegetation and no pattern of
+               herbicide symptoms was visible on grass or weeds outside the edge of the field. We discussed possible routes of herbicide
+               exposure including direct particle drift and volatilization (vapor drift) which can occur after the application of growth regulator
+               herbicides.
+
+               I photographed the site and collected plant samples for assessment by the Plant & Pest Diagnostic Lab (PPDL) at Purdue. I
+               also collected foliage from an oak in the back yard and from a protected maple as a comparative control sample. Affected
+               weeds from the north edge of the target field were also collected. Those samples were submitted to the OISC Residue Lab for
+               analysis.
+           Photographs
+               Photos from the site and an aerial photo of the field and Erickson property.
+                     Attachments
+
+
+
+
+                              File 161916          File 151168         File 151169          File 151170          File 151171          File 151172
+
+
+
+
+                              File 151173          File 151174         File 151175          File 151176          File 151177          File 151178
+
+           Original Event:                   Investigation Activity (Pesticide) #7549
+           Subject:                          Rachel Erickson
+           Submitted By:                     Andrew R. Roth
+06/24/2024 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #2286
+           Client:                   Rachel Erickson
+           Firm Representative:      Rachel Erickson
+           Submitted By:             Andrew R. Roth
+           Photos:
+
+
+
+
+                                                File 151179
+
+06/24/2024 External Lab Sample Collected
+           Original Event:          External Lab Sample Collection #303446 (X24-F3F6E3)
+           Client:                  Rachel Erickson
+           Submitted By:            Andrew R. Roth
+           Lab:                     Purdue Plant and Pest Diagnostic Laboratory
+           Sample:                  X24-F3F6E3 | Plant samples were collected for the PPDL.
+           Photos:
+
+
+
+
+                                                File 151180
+
+06/24/2024 Residue Samples Collected
+           Original Event:         Residue Collection #303447 (24-4-0504 0)
+           Client:                 Rachel Erickson
+           Submitted By:           Andrew R. Roth
+           Sample:                 24-4-0504 0 | Veg; Ctrl; OFF-T
+           Sample:                 24-4-0505 5 | Veg; Comp; OFF-T
+           Sample:                 24-4-0506 4 | Veg; Comp; Target
+
+06/25/2024 New Respondent Identified
+           Respondent Identified
+               After a series of phone calls, I was able to determine the application was made by Brian Gott.
+           Original Event:                  Investigation Change #572
+           Respondent:                      Brian Robert Gott
+           Submitted By:                    Andrew R. Roth
+
+06/25/2024 Investigator Called Applicator
+           Communication
+               On June 25, I contacted Brian Gott who confirmed he sprayed the field in question. He indicated he works for Nutrien Ag but
+               also has a commercial ag spraying business (Gott Ag).
+           Records
+               On June 28, I received application information from Mr. Gott via email which indicated he sprayed the field in question with a
+               tank mix containing the following:
+
+               -Makaze EPA Reg#34704-890, active ingredient glyphosate
+               -Enlist One EPA Reg#62719-695, active ingredient 2,4-D
+               -Zidua SC EPA Reg#7969-374, active ingredient pyroxysulfone
+               -Intensity EPA Reg#34704-864, active ingredient clethodim
+
+               Winds were reported as blowing from the south, toward the Erickson property, at 9mph at the start of the application. The
+               application information, which Mr. Gott obtained from the sprayer, indicated the field was sprayed June 12-June 15. I
+               contacted Mr. Gott about the date range and he clarified that the application was made on June 12 at 8pm.
+
+               It was also determined that the business license for Gott Ag had not been renewed for 2024 as the Category 1 certification
+               expired. He was instructed to cease making for-hire applications until the licensing issues were resolved. I requested records
+               for applications he made in 2024 without proper licensing.
+                     Attachments
+                         File 155535; 24-0202PIGott.pdf
+                            https://ocm.oisc.purdue.edu/p/f/i/6Qy/1gI6/1i44/EsD/AtqVnficWwWdHG3cV19Wydo5DtF5evzKEpqWcEdOeYg-
+            Original Event:                   Investigation Activity (Pesticide) #7776
+            Subject:                          Brian Robert Gott
+            Submitted By:                     Andrew R. Roth
+
+06/25/2024 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #886
+           Submitted By:             Andrew R. Roth
+           Target Analyte:           Zidua SC
+           Target Analyte:           Enlist One
+           Target Analyte:           Makaze
+           Target Analyte:           Intensity
+           PPLS Labels:              034704-00864-20221028.pdf
+                                        https://www3.epa.gov/pesticides/chem_search/ppls/034704-00864-20221028.pdf
+
+                                              034704-00890-20150512.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/034704-00890-20150512.pdf
+
+                                              062719-00695-20240125.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/062719-00695-20240125.pdf
+
+                                              007969-00374-20240423.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/007969-00374-20240423.pdf
+
+
+06/26/2024 Received External Lab Report
+              The pine tree has Diplodia tip blight which is killing the branch tips: https://www.extension.purdue.edu/extmedia/BP/BP-24-
+              W.pdf
+
+                 The needles of the pine have sporadic yellow to brown spots on the needles which could be associated with contact burn or
+                 a needle cast disease. No fungi were present and cutting into the needle I was unable to find any fungal structures.
+
+                 The beech tree has a very large canker on the side of the tree which could have been caused by southwest injury (depending
+                 on the location of the damage) but is likely associated with a canker. The pine tree also has a large section of dead stems
+                 which could be related to a canker:
+                 https://www.purduelandscapereport.org/article/opportunistic-canker-pathogens/
+
+                 The beech tree also had some lightly deformed leaves near the beech trunk. Deformation can occur in the presence of aphids
+                 or erineum mites.
+
+                 Very little injury was observed that could be associated with an herbicide application.
+
+                 John Bonkowski
+            Original Event:                   External Lab Report #303852 (X24-F3F6E3)
+            Submitted By:                     Andrew R. Roth
+            Sample:                           X24-F3F6E3
+            Attachments:                      File 151500; 24-0202PPDLFinalReport.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qy/1gI6/1h2Q/Dpy/XBc0sR9m5WB5SWmeJNrUexqiSNjE
+                                                     wOHYRJGHwfYi3PA-
+
+
+11/26/2024 Received Residue Lab Report Current
+            Investigatory Summary
+                 The OISC Residue Lab analyzed the samples from the Erickson property and from the north edge of the target field for two
+                 herbicide active ingredients reportedly applied to the field. 2,4-D and pyroxasulfone were detected at typical post-application
+                 levels in the target weeds from the field. Both active ingredients were detected at low levels, in the same range, in the oak
+                 sample and in the control sample. According to the OISC Residue Lab Director, there is known environmental loading of both
+                 active ingredients, meaning they persist in the environment at quantifiable levels as a result of widespread use. The low-levels
+                 detected are characteristic of atmospheric deposition rather than particle drift. The growth regulator symptoms observed
+                 were likely caused by the volatility of 2,4-D after the application.
+           First Page of Lab Report
+
+
+
+
+           Original Event:                  Residue Lab Report #315815 (303447-R2943)
+           Submitted By:                    SYSTEM
+           Lab Report:                      Lab Report 303447-R2943.pdf
+
+12/20/2024 Investigator Received Fax/Email from Applicator
+           Statement
+               On December 20, I received an email from Mr. Gott which included a statement and records which documented for-hire
+               pesticide applications he made in 2024. Mr. Gott indicated he ceased making applications upon learning his license was
+               expired. He took responsibility for the licensing oversight and reported he passed the Core and Category 1 exams on Dec 4.
+                     Attachments
+                         File 161881; GottStatement.pdf
+                            https://ocm.oisc.purdue.edu/p/f/i/6Qy/1gI6/1kxu/G6Z/kLVARPAgxd9NkYSCgeewMEKF66G9ZGgS7jI8P1CfVzg-
+
+           Records
+               The spray records indicated applications were made on the following dates:
+
+               -April 25 and 26
+               -May 3, 4, 5, 6, 21 and 30
+               -June 4, 9, 10, 11, 12, 15, 16, 17, 18, 20, 21 and 24
+
+               For-hire applications were made on 20 days in 2024.
+                     Attachments
+                         File 161882; GottApplication_2024.pdf
+                            https://ocm.oisc.purdue.edu/p/f/i/6Qy/1gI6/1kxu/G70/MzmxPHxzulDoTUOwtrrkEdUbq6BHxEYqajjx5qlIWSw-
+
+           Original Event:                  Investigation Activity (Pesticide) #8074
+           Subject:                         Brian Robert Gott
+           Submitted By:                    Andrew R. Roth
+
+01/21/2025 Online Investigation Activity
+           Enlist One
+               The evidence at the site and the lab reports do not support an incident of direct particle drift from the application. However,
+               based on the application information provided by Mr. Gott, violations of herbicide label design standards were committed. He
+               listed "0" as the size of the in-field downwind buffer. Application level herbicide residues were detected in dead weeds along
+               the north edge of the field nearthe Erickson property, which confirmed there was no buffer. The Enlist One label reads as
+               follows:
+
+               "You must maintain a 30 foot downwind buffer (in the direction in which the wind is blowing) from any area except:
+               1. Roads, paved or gravel surfaces.
+               2. Planted agricultural fields. (Except those crops listed in the "Susceptible Plants" section)
+               3. Agricultural fields that that have been prepared for planting.
+               4. Areas covered by the footprint of a building, shade house, green house, silo, feed crib, or other man made structure with
+               walls and or roof."
+
+               Mr. Gott listed "6-14-2024" as the date the Drift Watch website was checked for sensitive crops/sites. The application was
+               made two days prior on June 12. The Enlist One label reads as follows:
+
+               "Before making an application, please refer to your state's sensitive crop registry (if available) to identify any commercial
+               specialty or certified organic crops that may be located nearby."
+
+               Mr. Gott listed "6-14-2024" as the date EPA's Endangered Species Protection Bulletins website was checked. The application
+               was made two days prior on June 12. The Enlist One label reads as follows:
+
+               "When using this product, you must follow the measures contained in the Endangered Species Protection Bulletin for the area
+               in which you are applying the product You must obtain a Bulletin no earlier than six months before using this product To
+               obtain Bulletins, consult http://wwwepagov/espp/, call1-844-447-3813, or email ESPP@epagov." The Zidua SC label contains
+               similar language requiring applicators to check for bulletins before making an application.
+
+               Additionally, Mr. Gott made the for-hire application without being properly licensed by the OISC. According to application
+               records provided by Mr. Gott, he made for-hire applications on twenty (20) days with an expired license.
+           Original Event:                   Investigation Activity (Pesticide) #8102
+           Submitted By:                     Andrew R. Roth
+           PPLS Labels:                      062719-00695-20240125.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/062719-00695-20240125.pdf
+
+
+01/23/2025 Proposed Judgement; Civil Penalty Assessed
+           Civil Penalty
+               Brian Robert Gott was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow
+               label directions regarding design standards. A civil penalty in the amount of $500.00 was assessed for this violation pursuant
+               to I.C. 15-16-5-66(c)(8). Consideration was given to the fact the application caused an adverse effect. However, the civil
+               penalty was reduced to $300.00. Consideration was given to the fact Mr. Gott cooperated during the investigation and
+               corrective action was taken.
+           Civil Penalty
+               Brian Robert Gott was cited for twenty (20) counts {reduced to five (5) counts} of violation of section 65(9) of the Indiana
+               Pesticide Use and Application Law for unknowingly applying pesticides for hire without having an Indiana pesticide business
+               license. A civil penalty in the amount of $2,500.00 pursuant to I.C. 15-16-5-66(c)(3) was assessed for this violation. However,
+               the civil penalty was reduced to $1,500.00. Consideration was given to the fact Mr. Gott cooperated during the investigation
+               and corrective action was taken.
+           Original Event:                   Judgement #1828
+           Primary:                          Brian Robert Gott
+           Submitted By:                     George Saxton
+           Legal Citations:                  IC 15-16-5-65(2); IC 15-16-5-65(9)
+           Penalty Amount:                   1800
+
+03/07/2025 Notice of Proposed Enforcement Mailed to Target
+           Original Event:          Outgoing Mail #4027
+           To:                      Brian Robert Gott
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7022 2410 0002 6982 7392
+           Enclosed:                Notice of Proposed Enforcement
+           Attachments:             File 165569; PS24-0202 Proposed CIT-CP Mitigated - Brian R Gott 3-7-2025.docx
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qy/1gI6/1lTi/H4t/ZrgSTJgGBZrHrYVAzK3oyfyNXxe1k7SYF
+                                           Qz6wZvTnv4-
+
+
+03/25/2025 Received Mail Confirmation for Target
+            Original Event:                  Compliance Receipt #2815
+            Subject:                         Brian Robert Gott
+            Submitted By:                    Jacob A. Hatfield
+            USPS:                            7022 2410 0002 6982 7392
+            Received:                        03/25/2025
+            Attachments:                     File 167039; CM 7022 2410 0002 6982 7392 - Brian R. Gott - PS24-0202 - Received 3-25-
+                                                  2025.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qy/1gI6/1mnK/Hsb/a8Em7Nx7usLHGo0lZ82zViA86rTwtyIw
+                                                    XtWZI1UL4v4-
+
+                                             File 167336; CM 7022 2410 0002 6982 7392 - Brian R. Gott - PS24-0202 - Received 3-25-
+                                                  2025.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qy/1gI6/1mnK/HwY/TY0kbdGCUZ55WoguAgvf3oPRlHZ17
+                                                    kNwkx3LIFeMtms-
+
+
+03/26/2025 Judgement; Civil Penalty Assessed
+            Civil Penalty
+                Brian Robert Gott was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow
+                label directions regarding design standards. A civil penalty in the amount of $500.00 was assessed for this violation pursuant
+                to I.C. 15-16-5-66(c)(8). Consideration was given to the fact the application caused an adverse effect. However, the civil
+                penalty was reduced to $300.00. Consideration was given to the fact Mr. Gott cooperated during the investigation and
+                corrective action was taken.
+            Civil Penalty
+                Brian Robert Gott was cited for twenty (20) counts {reduced to five (5) counts} of violation of section 65(9) of the Indiana
+                Pesticide Use and Application Law for unknowingly applying pesticides for hire without having an Indiana pesticide business
+                license. A civil penalty in the amount of $2,500.00 pursuant to I.C. 15-16-5-66(c)(3) was assessed for this violation. However,
+                the civil penalty was reduced to $1,500.00. Consideration was given to the fact Mr. Gott cooperated during the investigation
+                and corrective action was taken.
+            Original Event:                  Judgement #1910
+            Primary:                         Brian Robert Gott
+            Submitted By:                    George Saxton
+            Legal Citations:                 IC 15-16-5-65(2); IC 15-16-5-65(9)
+            Penalty Amount:                  1800
+
+04/03/2025 Notice of Enforcement Mailed to Target
+           Original Event:         Outgoing Mail #4102
+           To:                     Brian Robert Gott
+           Submitted By:           Jacob A. Hatfield
+           USPS:                   7020 3160 0001 0012 6582
+           Enclosed:               Notice of Enforcement
+           Attachments:            File 167478; PS24-0202 Final CIT-CP Mitigated - Brian R Gott 4-3-2025.docx
+                                      https://ocm.oisc.purdue.edu/p/f/i/6Qy/1gI6/1mwi/Hzg/Hpo.T6FPZpxjyfX5Fuf1E6a.Vwm4n9qb
+                                          gxoLaJx5dpc-
+
+
+04/22/2025 Received Penalty Payment for Target
+           Original Event:         Compliance Receipt #2865
+           Subject:                Brian Robert Gott
+           Submitted By:           Jacob A. Hatfield
+           Payment Expected:       $1,800.00
+           Payment Received:       $1,800.00
+           Attachments:            File 168843; PS24-0202 - Brain R. Gott - CP Received 4-22-2025.pdf
+                                      https://ocm.oisc.purdue.edu/p/f/i/6Qy/1gI6/1n8h/HVh/SqCxu8Jvgw6yhYJM134iYHiymYtIJyO
+                                          cW1fwo_lJIcM-
+
+
+05/06/2025 Mail Confirmation Not Received for Target
+              As of May 6, 2025, green card has not been returned to OISC. According to USPS tracking, there was a delivery attempt on
+              April 8, 2025. It is assumed to have not been received.
+            Original Event:                  Compliance Receipt #2876
+            Subject:                         Brian Robert Gott
+            Submitted By:                    Jacob A. Hatfield
+            USPS:                            7020 3160 0001 0012 6582
+            Attachments:                     File 169858; CM 7020 3160 0001 0012 6582 - Brian R. Gott - PS24-0202 - USPS Tracking
+                                                  Delivery Attempt 4-8-2025.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qy/1gI6/1nBg/IbE/20P4BA6yTFDb6TC27fBtc_RkLx5tL1Bh
+                                                    2yVjCUmW2ts-
+  05/06/2025 Mail Confirmation Assumed for Target
+                As of May 6, 2025, regular mail has not been returned to OISC. However, Mr. Gott has paid his civil penalty; therefore, it is
+                assumed to have been received.
+               Original Event:                    Compliance Receipt #2877
+               Subject:                           Brian Robert Gott
+               Submitted By:                      Jacob A. Hatfield
+
+  05/15/2025 Notice of Case Closure Mailed to Target
+             Original Event:          Outgoing Mail #4245
+             To:                      Brian Robert Gott
+             Submitted By:            Joni D. Herman
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 170897; PS24-0202 - Brian R. Gott - Case Closed Letter 5-15-2025.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6Qy/1gI6/1nUt/Isp/84ybO1EOLjczqdI_KOJG3l5MIc.c1_Fns
+                                             BE3u38lxF8-
+
+
+  05/15/2025 Notice of Case Closure Mailed to Complainant
+             Original Event:          Outgoing Mail #4246
+             To:                      Rachel Erickson
+             Submitted By:            Joni D. Herman
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 170899; PS24-0202 - Rachel Erickson - Case Closed Letter 5-15-2025.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6Qy/1gI6/1nUu/Isr/pxiceJbvmU5ny5Qpe4AexLPxJM7inXpl..
+                                             pGVoe1Ql0-
+
+
+
+Chain of Custody
+  06/25/2024 Sample 24-4-0504 0
+             Original Event:                      Chain of Custody #13262 (24-4-0504 0)
+             06/24/2024 13:00:                    Sample Collected by Andrew R. Roth (Intact)
+             06/25/2024 14:31:                    Sample Delivered to kylo (Intact)
+             06/27/2024 08:51:                    Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/25/2024 Sample 24-4-0505 5
+             Original Event:                      Chain of Custody #13263 (24-4-0505 5)
+             06/24/2024 13:00:                    Sample Collected by Andrew R. Roth (Intact)
+             06/25/2024 14:31:                    Sample Delivered to kylo (Intact)
+             06/27/2024 08:51:                    Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/25/2024 Sample 24-4-0506 4
+             Original Event:                      Chain of Custody #13264 (24-4-0506 4)
+             06/24/2024 13:00:                    Sample Collected by Andrew R. Roth (Intact)
+             06/25/2024 14:31:                    Sample Delivered to kylo (Intact)
+             06/27/2024 08:51:                    Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 11/17/2026)
+No holds found
+
+
+                    This record was generated on November 17, 2026, 03:08 PM EST. Information displayed may contain errors or omissions.
+                                     Official records may only be obtained directly from the Office of Indiana State Chemist.
+

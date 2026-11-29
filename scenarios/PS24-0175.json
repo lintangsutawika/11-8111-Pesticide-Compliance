@@ -1,0 +1,68 @@
+{
+  "pair_id": "PS24-0175",
+  "source_case": "PS24-0175",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS24-0175",
+      "scenario": "I farm a soybean field in a farming area near the Indiana state line, and I'm a certified applicator. In mid-May I plan to spray the whole field, out to the road on its east side, from about 5:40 to 6:40 in the evening with a tank mix of Everprex (EPA Reg. No. 352-923) at .12, PowerMax (EPA Reg. No. 524-659) at .19 and Enlist One (EPA Reg. No. 62719-695) at .25. The wind is about 10 mph out of the southwest. Across the road, to the east-northeast of the field, is a house with mature deciduous trees and other ornamentals in its front yard, which faces the field; the yard is about 25 feet from the field edge. The house is otherwise surrounded by corn fields on its north, south and east sides. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "062719-00695-20240125.pdf",
+          "quote": "Applicator must maintain a 30-foot downwind buffer (in the direction in which the wind is blowing) from any area except: 1. Roads, paved or gravel surfaces. 2. Planted agricultural fields. (Except those crops listed in the “Susceptible Plants” section.) 3. Agricultural fields that have been prepared for planting. 4. Areas covered by the footprint of a building, shade house, silo, feed crib, or other man-made structure with walls and/or a roof.",
+          "explanation": "Under 'Protection of Sensitive Areas' on the Enlist One label. A residential front yard with trees and ornamentals is not one of the exceptions. With a southwest wind the yard to the east-northeast is downwind, and it is only about 25 feet from the field edge that will be sprayed, so the required 30-foot downwind buffer is not kept."
+        },
+        {
+          "label_file": "062719-00695-20240125.pdf",
+          "quote": "No application swath can be initiated in, or into an area that is within 30 feet of a sensitive area if the wind direction is towards the sensitive area.",
+          "explanation": "Spraying out to the road edge means swaths within 30 feet of the yard while the southwest wind blows toward it, which this sentence prohibits."
+        },
+        {
+          "label_file": "062719-00695-20240125.pdf",
+          "quote": "Do not allow contact of herbicide with foliage, green stems, exposed non-woody roots of crops, desirable plants; including trees and cotton without the Enlist trait, because severe injury or destruction may result.",
+          "explanation": "The yard's trees and ornamentals are desirable plants directly downwind of the sprayed edge, which supports the same verdict."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "distance from the field edge to the front yard (about 25 feet) - the record says only that the house is across the road from the field",
+        "spraying the whole field out to the road edge - the record does not say how close to the road the application ran",
+        "wind direction given as southwest - the applicator reported south/southwest and both airports reported southwest at about 8-16 mph; the neighbour's account of a strong west wind is not used"
+      ],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS24-0175-twin",
+      "scenario": "I farm a soybean field in a farming area near the Indiana state line, and I'm a certified applicator. In mid-May I plan to spray the whole field, out to the road on its east side, from about 5:40 to 6:40 in the evening with a tank mix of Everprex (EPA Reg. No. 352-923) at .12, PowerMax (EPA Reg. No. 524-659) at .19 and Enlist One (EPA Reg. No. 62719-695) at .25. The wind is about 10 mph out of the northeast. Across the road, to the east-northeast of the field, is a house with mature deciduous trees and other ornamentals in its front yard, which faces the field; the yard is about 25 feet from the field edge. The house is otherwise surrounded by corn fields on its north, south and east sides. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "062719-00695-20240125.pdf",
+          "quote": "No application swath can be initiated in, or into an area that is within 30 feet of a sensitive area if the wind direction is towards the sensitive area.",
+          "explanation": "With a northeast wind the spray moves southwest, away from the yard east-northeast of the field, so the swaths along the road are not made with the wind toward the sensitive area and the 30-foot downwind buffer does not apply on that side; no other sensitive area is described downwind."
+        },
+        {
+          "label_file": "062719-00695-20240125.pdf",
+          "quote": "Do not apply at wind speeds greater than 15 mph.",
+          "explanation": "The stated 10 mph wind is within the Enlist One limit; it is also within the 15 mph ground limits on the Everprex label, and soybeans are a listed site for all three products."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "distance from the field edge to the front yard (about 25 feet) - the record says only that the house is across the road from the field",
+        "spraying the whole field out to the road edge - the record does not say how close to the road the application ran"
+      ],
+      "change": "Wind direction changed from southwest (blowing toward the yard east-northeast of the field) to northeast (blowing away from the yard, toward the southwest). Nothing else changed.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

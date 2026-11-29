@@ -1,0 +1,51 @@
+{
+  "pair_id": "PS25-0285",
+  "source_case": "PS25-0285",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS25-0285",
+      "scenario": "My dad and I farm in a rural part of east central Indiana. In late July he is going to spray about 300 acres of our soybeans, spread over several fields, with our sprayer. The tank mix is a fungicide and an insecticide: AzoxyProp (EPA Reg. No. 94730-9) and Labamba (EPA Reg. No. 83529-138). One of the fields sits at the southeast corner of a highway intersection, so roads run along its north and west sides. Another field lies on the east side of a county road, with a barn next to it. Is this OK under the labels?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "094730-00009-20220930.pdf",
+          "quote": "AzoxyProp may be applied as a foliar spray in alternating spray programs or in tank mixes with other crop protection products.",
+          "explanation": "AzoxyProp, Product Information. The label allows AzoxyProp in a tank mix with other crop protection products such as the Labamba insecticide, and it has a SOYBEANS section (ground, air or chemigation; up to stage R6; 0-day PHI), so a late-July foliar spray of soybeans is a labeled use. No rate, weather or nearby water, apple trees or other sensitive site is stated that would go against the label."
+        },
+        {
+          "label_file": "083529-00138-20230821.pdf",
+          "quote": "Sharda Lambda-Cyhalothrin 120 EC can be used for the control of the listed insects on: Alfalfa, Alfalfa grown for seed, Beans and Peas, Broccoli, Brussels Sprouts, Canola, Cabbage, Cavalo Broccoli, Cauliflower, Cereal Grains, Chinese Broccoli (gai lon), Chinese Cabbage (napa), Chinese Mustard Cabbage (gai choy), Corn (Field, Seed, Sweet, Popcorn), Cotton, Cucurbits, Eggplant, Garlic, Grass Forage, Fodder and Hay, Ground Cherry, Kohlrabi, Lettuce (Head and Leaf), Onions (Bulb), Peanuts, Peppers (Bell and Non-Bell), Pepinos, Pome Fruits (Apples, Crabapple, Loquat, Mayhaw, Pears, Quince), Rice and Wild Rice, Sorghum (grain), Soybeans, Stone Fruits (Apricot, Plums, Nectarine, Peach, Prune, Cherries), Sugarcane, Sunflowers, Tobacco, Tomato and Tomatillo, Tree Nuts, Tuberous and Corm Vegetables, Wheat (Wheat Hay and Triticale), Turf and Ornamentals, and Non-Agricultural Uses (Conifer and Deciduous Trees).",
+          "explanation": "Labamba label (EPA Reg. No. 83529-138, printed as Sharda Lambda-Cyhalothrin 120 EC), Product Information. Soybeans are a listed crop, with their own rate table and restrictions. The item's soybean fields bordered by roads and a barn raise none of the label's aquatic-area buffers, and nothing stated breaks a Labamba restriction."
+        }
+      ],
+      "variant": "case",
+      "constructed": [],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS25-0285-twin",
+      "scenario": "My dad and I farm in a rural part of east central Indiana. In late July he is going to spray about 300 acres of our soybeans, spread over several fields, with our sprayer. The tank mix is a fungicide and an insecticide: AzoxyProp (EPA Reg. No. 94730-9) at 28 fl oz per acre and Labamba (EPA Reg. No. 83529-138). One of the fields sits at the southeast corner of a highway intersection, so roads run along its north and west sides. Another field lies on the east side of a county road, with a barn next to it. Is this OK under the labels?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "094730-00009-20220930.pdf",
+          "quote": "DO NOT apply more than 21 fl. oz./A (0.19 lb. a.i. azoxystrobin + 0.17 lb. a.i. propiconazole)of AzoxyProp per application.",
+          "explanation": "AzoxyProp, SOYBEANS, Use Restrictions. The planned 28 fl oz of AzoxyProp per acre on the soybeans is above the 21 fl oz per acre allowed in one application, so the spray goes against the AzoxyProp label."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [],
+      "change": "Added an AzoxyProp rate of 28 fl oz per acre, above the label's 21 fl oz per acre per-application maximum for soybeans. Nothing else changed.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

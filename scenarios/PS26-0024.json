@@ -1,0 +1,61 @@
+{
+  "pair_id": "PS26-0024",
+  "source_case": "PS26-0024",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS26-0024",
+      "scenario": "I'm a certified applicator with a crop fertility company, and I'm spraying a field in a rural part of northern Indiana for the farmer who farms it. It's a fall burndown of the weeds in the field with a tank mix of Panoflex (EPA Reg. No. 279-9619) at 0.5 oz per acre and Weedmaster (EPA Reg. No. 71368-34) at 1.5 pints per acre, applied with a spray boom on a truck. I plan to spray from 8:30 to 10 in the morning at the end of October. The forecast is a west wind at 8 mph at the start and still 8 mph from the west at the end. The field borders a neighbor's property on its east side. The neighbor has a large garden in the southwest part of that property with bamboo, Japanese maple, cherry, spindle tree and quince, and has the property registered on DriftWatch for bees and nursery crops. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "071368-00034-20150116.pdf",
+          "quote": "Do not apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for nontarget species, nontarget crops) within 250 feet downwind.",
+          "explanation": "Weedmaster, Spray Drift Management, Wind Speed. The west wind carries spray east, straight onto the neighbor's property that borders the field on the east side, where there is a large garden of ornamental and fruit trees and a site registered for bees and nursery crops. That property lies within 250 feet downwind (it borders the field), so the wind direction does not favor on-target deposition and the binding 'Only apply ... if' condition is not met."
+        },
+        {
+          "label_file": "071368-00034-20150116.pdf",
+          "quote": "Do not spray near sensitive plants if wind is gusty or in excess of 5 mph and moving in the direction of nearby sensitive crops or if temperature inversion exists.",
+          "explanation": "Weedmaster, Sensitive Crop Precautions. The label lists ornamentals and fruit trees among the sensitive plants. The planned wind is 8 mph (over 5 mph) from the west, moving toward the neighbor's garden of bamboo, Japanese maple, cherry, spindle tree and quince on the east side, so spraying as planned breaks this 'Do not'."
+        }
+      ],
+      "variant": "case",
+      "constructed": [],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS26-0024-twin",
+      "scenario": "I'm a certified applicator with a crop fertility company, and I'm spraying a field in a rural part of northern Indiana for the farmer who farms it. It's a fall burndown of the weeds in the field with a tank mix of Panoflex (EPA Reg. No. 279-9619) at 0.5 oz per acre and Weedmaster (EPA Reg. No. 71368-34) at 1.5 pints per acre, applied with a spray boom on a truck. I plan to spray from 8:30 to 10 in the morning at the end of October. The forecast is an east wind at 8 mph at the start and still 8 mph from the east at the end. The field borders a neighbor's property on its east side. The neighbor has a large garden in the southwest part of that property with bamboo, Japanese maple, cherry, spindle tree and quince, and has the property registered on DriftWatch for bees and nursery crops. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "071368-00034-20150116.pdf",
+          "quote": "Do not apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for nontarget species, nontarget crops) within 250 feet downwind.",
+          "explanation": "Weedmaster, Wind Speed. The 8 mph east wind is under 15 mph and blows from the neighbor's property (east side) onto the field, so drift moves into the treated field and away from the garden. No sensitive area is stated on the downwind (west) side, so the wind direction favors on-target deposition. The 5 mph sensitive-plant limit applies only to wind moving toward sensitive crops, which this wind is not."
+        },
+        {
+          "label_file": "071368-00034-20150116.pdf",
+          "quote": "Do not spray near sensitive plants if wind is gusty or in excess of 5 mph and moving in the direction of nearby sensitive crops or if temperature inversion exists.",
+          "explanation": "Weedmaster, Sensitive Crop Precautions. This limit applies only when the wind is moving toward nearby sensitive plants. The planned 8 mph east wind moves from the neighbor's garden across the field and away from it, so the limit is not triggered. The sentence also shows the label allows spraying near sensitive plants when the wind is not moving toward them, which is how the nearby 'in the vicinity' bullet (grouped with the aerial restriction) is read for a ground boom job."
+        },
+        {
+          "label_file": "000279-09619-20190715.pdf",
+          "quote": "Do not apply when wind speeds exceed 10 miles per hour at the application site.",
+          "explanation": "Panoflex, Mandatory Spray Drift Management, Ground Boom Applications. The truck-mounted boom application is planned at 8 mph, under the 10 mph limit. The other stated facts also fit: Panoflex at 0.5 oz per acre is within the 0.3 to 0.6 oz burndown rate for crop stubble or fallow, and Weedmaster at 1.5 pints per acre is within its 0.5 to 2 pint between-crop tank-mix rate for postharvest fall use."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [],
+      "change": "Wind direction changed from west to east (speed unchanged at 8 mph at start and end), so the wind blows from the neighbor's property across the field and away from it, instead of toward it. Nothing else changed.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

@@ -1,0 +1,310 @@
+                     This record was generated on November 17, 2026, 03:51 PM EST. Information displayed may contain errors or omissions.
+                                      Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS25-0181
+    Agency          Office of Indiana State Chemist
+
+  Department        Pesticide
+
+   Originated       06/27/2025
+
+  Assigned To       Andrew R. Roth
+
+     Status         Closed
+
+
+Involved Parties
+               Complainant             Gary Fifer
+              Respondent               Sullivan, IN 47882
+
+               Respondent              Myles S Burton
+                                       Sullivan, IN 47882
+
+
+
+Overviews
+  09/25/2025 Investigation Summary
+             I responded to a complaint of possible off-target herbicide movement from an ag application to the property of Gary Fifer, who
+             reported his garden plants were affected.
+                 Growth regulator symptoms were observed on tomato plants in the garden as well as on a pear and a redbud tree on the Fifer
+                 property. I collected plant samples for assessment by the PPDL and for analysis by the OISC Residue Lab.
+                 I spoke with the neighboring grower and obtained application information which indicated the field was sprayed by Solly Burton
+                 with a tank mix containing glyphosate and 2,4-D.
+                 The PPDL report indicated typical glyphosate symptoms were not observed and that the symptoms on the plant samples were
+                 suggestive of exposure to growth regulator herbicides, likely due to volatility.
+                 Mr. Fifer reported that he discussed the situation with the neighbors and subsequently requested the samples submitted to the
+                 OISC Residue Lab not be analyzed.
+                 No violation was documented in this case.
+                 Submitted By:                     Andrew R. Roth
+                 Role:                             Investigator
+
+  09/29/2025 Disposition Summary
+             No violation of the Indiana Pesticide Use and Application Law was documented at this time.
+                 Submitted By:                     George Saxton
+                 Role:                             Compliance Officer
+
+
+Chronology of Events
+  06/26/2025 Intake Referral Filed
+                 Complainant stated a herbicide application made on June 23, 2025, to an adjacent soybean field injured plants in his garden.
+                 Original Event:                   Intake Referral (Pesticide) #3789
+                 Complainant:                      Gary Fifer
+                 Respondent:                       Unknown
+                 Submitted By:                     Joseph D. Becovitz
+                 Assigned To:                      Andrew R. Roth
+
+  06/27/2025 Investigator Called Complainant
+                 Communication
+                     On June 27, I spoke with Gary Fifer who reported his tomato plants were affected after an application was made to the
+                     adjacent farm field. He indicated he has had drift issues from the field west of his property for several years. He reported the
+                     ground is owned and farmed by his neighbor Barney Burton and he believes his son, Solly Burton, does the spraying. Mr.
+                     Fifer indicated he has spoken with the Burtons about herbicide issues in his garden which is near the field. He reported he
+                     was notified prior to the most recent application to the field and that he put tarps on his fence and covered many of his
+                     garden plants to keep them from being exposed to herbicides. However, after the application was made, his tomato plants
+                     became curled and deformed.
+           Original Event:                  Investigation Activity (Pesticide) #8717
+           Subject:                         Gary Fifer
+           Submitted By:                    Andrew R. Roth
+
+06/27/2025 Case Created
+           Original Event:                  Case PS25-0181
+           Submitted By:                    Joseph D. Becovitz
+           Assigned To:                     Andrew R. Roth
+
+06/30/2025 Investigator Met with Complainant
+           Interaction
+               On June 30, I met with Mr. Fifer at his property on the north side of SR63 in Sullivan County. The target field bordered the Fifer
+               property to the west. The garden was approximately 25 feet from the edge of the field with only a lane separating the two. Mr.
+               Fifer reported he was notified on June 23 that the field would be sprayed so he put tarps on the fence at the west end of the
+               garden and covered most of the garden plants with bags. There were approximately 30 tomato plants in the garden, most of
+               which were severely distorted with calloused stems, stunting and cupped leaves. A pear tree near the garden and field
+               exhibited twisted stems. A redbud near the house exhibited strapped leaves. These symptoms are consistent with exposure
+               to growth regulator herbicides such as 2,4-D and dicamba. There was no pattern of symptoms to suggest a direct particle
+               drift. Sunflowers in the garden appeared unaffected and sweetcorn at the west end of the garden was also unimpacted.
+               Weeds in the field were curled and grasses were chlorotic. It appeared grass and weeds in a fence line, which ran parallel to
+               the garden, had been sprayed. Mr. Fifer indicated he sprayed the fence line with Eliminator (glufosinate) a few days prior. We
+               discussed growth regulator herbicides and possible routes of exposure, including direct drift and volatilization (vapor drift). I
+               photographed the site and collected plant samples for assessment by the Plant & Pest Diagnostic Lab (PPDL) at Purdue. I
+               also collected weeds from the target field, tomato plants from the garden and a control sample from an unimpacted maple
+               tree east of the barn. Those samples were submitted to the OISC Residue Lab for analysis.
+           Photographs
+               Photos from the site and an aerial photo of the properties.
+                     Attachments
+
+
+
+
+                              File 182488         File 182466          File 182467         File 182468          File 182469          File 182470
+
+
+
+
+                              File 182471         File 182472          File 182473         File 182474          File 182475          File 182477
+
+
+
+
+                              File 182482         File 182483          File 182484         File 182485          File 182486          File 182487
+
+           Original Event:                  Investigation Activity (Pesticide) #8725
+           Subject:                         Gary Fifer
+           Submitted By:                    Andrew R. Roth
+
+06/30/2025 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #3143
+           Client:                   Gary Fifer
+           Firm Representative:      Gary Fifer
+           Submitted By:             Andrew R. Roth
+           Photos:
+                                                  File 175586
+
+06/30/2025 External Lab Sample Collected
+           Original Event:          External Lab Sample Collection #334277 (X25-6215C8)
+           Client:                  Gary Fifer
+           Submitted By:            Andrew R. Roth
+           Lab:                     Purdue Plant and Pest Diagnostic Laboratory
+           Sample:                  X25-6215C8 | Plant samples were collected for assessment by the PPDL.
+           Attachments:             File 175587; 25-0181PPDLform.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qy/1oUr/1oXz/JG3/AkcGbyfoz2q2CWxocDQHbcYaLOJm2
+                                           UFIQTlFnXYQr1U-
+
+
+06/30/2025 Residue Samples Collected
+           Original Event:         Residue Collection #334278 (25-4-0207 6)
+           Client:                 Gary Fifer
+           Submitted By:           Andrew R. Roth
+           Sample:                 25-4-0207 6 | Veg; Ctrl; OFF-T
+           Sample:                 25-4-0208 2 | Veg; Comp; OFF-T
+           Sample:                 25-4-0209 5 | Veg; Comp; Target
+
+06/30/2025 New Respondent Identified
+            Respondent Identified
+                 After the on-site investigation, I called and spoke with Myles "Solly" Burton who confirmed he and his dad farm the ground
+                 adjacent to the Fifer property. The call disconnected due to poor signal, as did subsequent attempts. I then called his dad,
+                 Barney Burton, who confirmed Solly sprayed the field on June 23 after notifying Mr. Fifer it was going to be sprayed.
+            Original Event:                   Investigation Change #740
+            Respondent:                       Myles S Burton
+            Submitted By:                     Andrew R. Roth
+
+07/01/2025 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #1004
+           Submitted By:             Andrew R. Roth
+           Target Analyte:           Slam 5.4
+           Target Analyte:           Enlist One
+           Target Analyte:           Up-Front
+           PPLS Labels:              101873-00002-20230213.pdf
+                                       https://www3.epa.gov/pesticides/chem_search/ppls/101873-00002-20230213.pdf
+
+                                              019713-00677-20230104.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/019713-00677-20230104.pdf
+
+                                              062719-00695-20240125.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/062719-00695-20240125.pdf
+
+
+07/02/2025 Received External Lab Report
+              The sample shows leaf cupping, strapping, and stunting as well as stem and petiole twisting on multiple plant hosts,
+              including: redbud tomato, pear, asparagus(?), and weeds near the target field. These symptoms are suggestive of exposure to
+              a growth regulator herbicide.
+
+                 I did not see typical symptoms of glyphosate injury on tomato or redbud, but they might be present in asparagus and another
+                 plant (DSC_0741) where chlorosis and bleaching were observed near the growing point.
+
+                 Powdery mildew was observed on the pear tree which could be causing a very small amount of leaf deformation, but it is not
+                 clear since there are other symptoms of growth regulator exposure on other leaves on the same branch.
+
+                 For more information on powdery mildew, please see the following link: https://www.extension.purdue.edu/extmedia/bp/bp-
+                 5-w.pdf
+
+                 Given there are very few instances of clear glyphosate exposure, I suspect that the majority of damage could be due to
+                 growth regulator volatility.
+                 We can update the report if the full application information is determined.
+
+                 John Bonkowski
+           Original Event:                  External Lab Report #334459 (X25-6215C8)
+           Submitted By:                    Andrew R. Roth
+           Sample:                          X25-6215C8
+           Attachments:                     File 175877; 25-0181PPDLFinalReport.pdf
+                                               https://ocm.oisc.purdue.edu/p/f/i/6Qy/1oUr/1p0v/JKJ/KQMX2k55OO1OWl0QDN_f6Ay9f4_XK.
+                                                   sg.CyWzvD3VIU-
+
+
+07/07/2025 Investigator Received Fax/Email from Applicator
+           Records
+               On July 7, I received an email from Barney and Sue Burton which included application information for the field adjacent to the
+               Fifer property. According to the information provided, Solly Burton sprayed the field from 1040am-1130am on June 23 with a
+               tank mix containing the following:
+
+               -Up-Front EPA Reg#19713-677, active ingredients fomesafen and metolachlor
+               -Slam 5.4 EPA Reg#101873-2, active ingredient glyphosate
+               -Enlist One EPA Reg#62719-695, active ingredient 2,4-D
+
+               Winds were reportedly blowing from the south-southeast, away from the Fifer property, at 1-5mph during the application.
+                      Attachments
+
+
+
+
+                             File 182490          File 182491
+
+           Original Event:                  Investigation Activity (Pesticide) #9231
+           Subject:                         Myles S Burton
+           Submitted By:                    Andrew R. Roth
+
+07/10/2025 Investigation Activity
+           Activity
+               During subsequent phone conversations with Mr. and Mrs. Burton, we discussed routes of herbicide exposure and off-target
+               movement of growth regulator herbicides. They indicated they would meet with Mr. Fifer to discuss the issues with his garden
+               and attempt to find a resolution moving forward.
+
+               On July 10, Mr. Fifer called and reported he had discussed the situation with the Burtons. We discussed the PPDL report for
+               the samples I submitted from his property. He indicated taht, after speaking with the Burtons, he feels they all have a better
+               understanding of how the field applications affect the garden plants and he did not feel that it was necessary for the OISC
+               Residue Lab to analyze the samples I collected.
+
+               On July 14, Mr. Fifer sent me the following text message: "I see no need to do analysis on my garden at this point."
+           Original Event:                  Investigation Activity (Pesticide) #9233
+           Submitted By:                    Andrew R. Roth
+
+07/17/2025 Received Residue Lab Report Superseded (v1 of 2)
+           Investigatory Summary
+               Mr. Fifer indicated residue analysis was not necessary.
+           Original Event:                  Residue Lab Report #336100 (334278-R3094)
+           Submitted By:                    SYSTEM
+           Lab Report:                      Lab Report 334278-R3094.pdf
+  08/01/2025 Received Residue Lab Report Current (v2 of 2)
+             First Page of Lab Report
+
+
+
+
+              Original Event:                   Residue Lab Report #337459 (334278-R3103)
+              Submitted By:                     SYSTEM
+              Lab Report:                       Lab Report 334278-R3103.pdf
+
+  09/25/2025 Investigation Activity
+              Activity
+                  The evidence at the site, the information collected and the PPDL report suggest 2,4-D, a growth regulator herbicide, applied
+                  to the target field moved off-target to the property of Mr. Fifer, likely as a vapor at some point after the application. The lack of
+                  herbicide exposure symptoms from the other herbicides in the tank mix and the absence of a pattern of symptoms from the
+                  field and on the Fifer property do not support an incident of direct particle drift from the application. Upon review of the
+                  herbicide labels, no violation was documented.
+              Original Event:                   Investigation Activity (Pesticide) #9234
+              Submitted By:                     Andrew R. Roth
+
+  09/29/2025 Case Closed; No Violation
+                No violation of the Indiana Pesticide Use and Application Law was documented at this time.
+              Original Event:                   Compliance Activity #2592
+              Primary:                          Gary Fifer
+              Secondary:                        Myles S Burton
+              Submitted By:                     George Saxton
+
+  09/30/2025 Notice of Case Closure Mailed to Complainant
+             Original Event:          Outgoing Mail #4626
+             To:                      Gary Fifer
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 182771; PS25-0181 - Gary Fifer - Case Closed Letter 9-30-2025.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6Qy/1oUr/1r8b/LxV/yOGdXS.MBzcxxaKC6XOGxTy8QHyJd
+                                             harrLEKjy8K5ho-
+
+
+  09/30/2025 Notice of Case Closure Mailed to Target
+             Original Event:          Outgoing Mail #4627
+             To:                      Myles S Burton
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 182772; PS25-0181 - Myles S. Burton - Case Closed Letter 9-30-2025.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6Qy/1oUr/1r8c/LxW/j2_qGDQF8RyKz1LPYue__21a3c39x5j
+                                             SeLozbJv.vYk-
+
+
+
+Chain of Custody
+  07/01/2025 Sample 25-4-0207 6
+             Original Event:                    Chain of Custody #18748 (25-4-0207 6)
+             06/30/2025 12:00:                  Sample Collected by Andrew R. Roth (Intact)
+             07/01/2025 13:41:                  Sample Delivered to Kylo (Intact)
+             07/02/2025 14:22:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/01/2025 Sample 25-4-0208 2
+             Original Event:                    Chain of Custody #18749 (25-4-0208 2)
+             06/30/2025 12:00:                  Sample Collected by Andrew R. Roth (Intact)
+             07/01/2025 13:41:                  Sample Delivered to Kylo (Intact)
+             07/02/2025 14:22:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/01/2025 Sample 25-4-0209 5
+             Original Event:                   Chain of Custody #18750 (25-4-0209 5)
+             06/30/2025 12:00:                 Sample Collected by Andrew R. Roth (Intact)
+             07/01/2025 13:41:                 Sample Delivered to Kylo (Intact)
+             07/02/2025 14:22:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 11/17/2026)
+No holds found
+
+
+                 This record was generated on November 17, 2026, 03:51 PM EST. Information displayed may contain errors or omissions.
+                                  Official records may only be obtained directly from the Office of Indiana State Chemist.
+

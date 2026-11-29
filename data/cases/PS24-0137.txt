@@ -1,0 +1,384 @@
+                     This record was generated on November 17, 2026, 03:51 PM EST. Information displayed may contain errors or omissions.
+                                      Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS24-0137
+    Agency          Office of Indiana State Chemist
+
+  Department        Pesticide
+
+   Originated       05/24/2024
+
+  Assigned To       Nathan J. Davis
+
+     Status         Closed
+
+
+Involved Parties
+               Complainant             Daniel Woolston
+              Respondent               Poseyville, IN 47633
+
+               Respondent              Matthew Jared Schenk                                                                                 Private Applicator
+                                       Wadesville, IN 47638
+
+
+
+Overviews
+  04/07/2025 Investigation Summary
+             The complainant advised she had injury to native plantings and trees at her nursey. The target field is located to the west of the
+             complainant's property. I observed and photographed slight cupping and burnt leaf edges on native plantings. The PPDL report
+             indicated herbicide injury, nutrient deficiency, and disease could have caused the plant injury. The OISC Residue Laboratory
+             detected the active ingredient 2,4-D in the off-target sample, 2,4-D was not included in the target tank mix. The application record
+             and wind data indicate at the time of application the wind was not blowing toward the complainant's property.
+                 Submitted By:                     Nathan J. Davis
+                 Role:                             Investigator
+
+  04/07/2025 Disposition Summary
+             No violation of the Indiana Pesticide Use and Application Law was documented at this time.
+                 Submitted By:                     George Saxton
+                 Role:                             Compliance Officer
+
+
+Chronology of Events
+  05/23/2024 Intake Referral Filed
+                 Complainant stated a herbicide application made to a neighboring farm field injured numerous plants at her nursery.
+                 Original Event:                   Intake Referral (Pesticide) #3417
+                 Complainant:                      Daniel Woolston
+                 Respondent:                       Matthew Jared Schenk
+                 Submitted By:                     Joseph D. Becovitz
+                 Assigned To:                      Nathan J. Davis
+
+  05/24/2024 Case Created
+             Original Event:                       Case PS24-0137
+             Submitted By:                         Joseph D. Becovitz
+             Assigned To:                          Nathan J. Davis
+
+  06/04/2024 Notice of Inspection Issued
+             Original Event:           Notice of Inspection #2220
+             Client:                   Daniel Woolston
+             Firm Representative:      Daniel Woolston
+             Submitted By:             Nathan J. Davis
+             Attachments:              File 148596; NOI-Complainant 6-4-24.pdf
+                                          https://ocm.oisc.purdue.edu/p/f/i/6Qy/1fSG/1giX/CEI/0c.nkJA3ao5EJSeD3Xgbq2pHeaOVtoa
+                                              RJxut4fQ2gwA-
+
+
+  06/04/2024 Investigator Met with Complainant
+          Interaction
+              On June 4, 2024, I met with the complainant at her nursey. The complainant advised she had injury to native plantings and
+              trees at her nursey. The complainant advised she noticed the injury to her plantings and seedlings on or around May 22, 2024.
+
+              During my on-site investigation I did the following:
+
+              a. Looked for and found one potential source of pesticide application in the area. The target field is located to the west of the
+              complainant's property.
+
+              b. Observed and photographed slight cupping and burnt leaf edges on native plantings within the the complainant's property.
+
+              c. Collected a sample of the native plants from the complainant's nursey for assessment by the Purdue Plant & Pest
+              Diagnostic Laboratory (PPPDL)
+
+              d. Collected composite soil sample from the target field. Collected composite vegetation sample from the complainant's
+              property. The residue samples were submitted to the OISC Residue Laboratory for analysis.
+          Original Event:                  Investigation Activity (Pesticide) #7405
+          Subject:                         Daniel Woolston
+          Submitted By:                    Nathan J. Davis
+
+06/04/2024 Investigator Met with Complainant
+          Photographs
+              Photographs taken during the on-site investigation.
+20240604_183244993_iOS.jpg (File 148743)
+20240604_183247621_iOS.jpg (File 148744)
+20240604_183649615_iOS.jpg (File 148756)
+20240604_183955339_iOS.jpg (File 148736)
+20240604_184548134_iOS.jpg (File 148741)
+                     Attachments
+
+
+
+
+                             File 148745        File 148746          File 148747      File 148748   File 148749   File 148750
+
+
+
+
+                             File 148751        File 148752          File 148753      File 148754   File 148755   File 148757
+
+
+
+
+                             File 148758        File 148759          File 148737      File 148738   File 148739   File 148740
+
+
+
+
+                             File 148742
+
+           Original Event:                 Investigation Activity (Pesticide) #7410
+           Subject:                        Daniel Woolston
+           Submitted By:                   Nathan J. Davis
+
+06/04/2024 External Lab Sample Collected
+           Original Event:          External Lab Sample Collection #301040 (X24-334831)
+           Client:                  Daniel Woolston
+           Submitted By:            Nathan J. Davis
+           Lab:                     Purdue Plant and Pest Diagnostic Laboratory
+           Sample:                  X24-334831 | Assortment of Native Plantings
+
+06/04/2024 Residue Samples Collected
+           Original Event:         Residue Collection #301101 (24-4-0069 5)
+           Client:                 Daniel Woolston
+           Submitted By:           Nathan J. Davis
+           Sample:                 24-4-0069 5 | Soil; Comp; 2-4"; Target, W
+           Sample:                 24-4-0070 3 | Veg; Comp; OFF-T
+           Sample:                 24-4-0071 9 | Veg; Ctrl; OFF-T
+06/05/2024 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #857
+           Submitted By:             Nathan J. Davis
+           Target Analyte:           Lexar EZ
+           Target Analyte:           ROUNDUP POWERMAX 3
+           PPLS Labels:              000100-01414-20211110.pdf
+                                       https://www3.epa.gov/pesticides/chem_search/ppls/000100-01414-20211110.pdf
+
+                                             000524-00659-20200317.pdf
+                                               https://www3.epa.gov/pesticides/chem_search/ppls/000524-00659-20200317.pdf
+
+           Attachments:                      File 151535; 000100-01414-20211110.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qy/1fSG/1gkx/Dq7/Ws5fg1lf707wKgEoDc5B6Rd7W0D_zy
+                                                    qBwHBeWPkRUhg-
+
+                                             File 151534; ROUNDUP POWERMAX 3 HERBICIDE.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qy/1fSG/1gkx/Dq6/n40HVWd00QLbZ0c257m3yS9zol0nI4
+                                                    wCO26LE_iO.ts-
+
+
+06/10/2024 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #2273
+           Client:                   Matthew Jared Schenk
+           Firm Representative:      Matthew Schenk
+           Submitted By:             Nathan J. Davis
+
+06/10/2024 Investigator Called Farmer
+           Communication
+               On June 10, 2024, I contacted private applicator Matthew Schenk. I advised Mr. Schenk I was pesticide investigator with
+               OISC and of the compliant I was investigating. Mr. Schenk advised he had made an application to a field to the west of the
+               complainant's property. I advised Mr. Schenk I would be sending him via email a pesticide investigation inquiry to complete
+               for the application.
+           Original Event:                   Investigation Activity (Pesticide) #7533
+           Subject:                          Matthew Jared Schenk
+           Submitted By:                     Nathan J. Davis
+
+06/11/2024 Received External Lab Report
+              Final Report
+
+               Diagnosis and Recommendations
+               Host/Habitat Mixed Plant material (unspecified)
+               List of Diagnosis/ID(s)
+               Suspected for Undetermined injury (Unidentified agent)
+               Suspected for Nutritional deficiency (Abiotic disorder)
+               Suspected for Anthracnose (Apiognomonia sp./spp.)
+               Suspected for Herbicide injury (Abiotic disorder)
+
+               Redbud and oak samples showed some leaf cupping and distortion consistent with exposure to a synthetic
+               auxin herbicide such as 2,4-D or Dicamba. Much of the cupping of the oak may, however, be due to the
+               anthracnose disease found along the margins of the leaves. If leaves remained wet from frequent sprinkler
+               irrigation or recent rains the disease would be more significant. Puckering of the oak leaves may be more
+               closely linked to herbicide injury, but insect damage may be contributing to puckering.
+               The younger hydrangea leaves showed some yellowing that may be due to nutrient deficiency. Yellowing was
+               also noted on dogwood leaves, older birch leaves and was seen in several of the photos. Symptoms were
+               unclear. I can't rule out exposure to glyphosate but my overall impression is that the plants are nutrient deficient,
+               crowded together and suffering from weed competition.
+               The attached photo of the oak shows yellowing tips that seems most likely to have glyphosate damage but also
+               shows possible nutrient deficiency and edge necrosis due to anthracnose, so there are likely multiple factors
+               affecting the plants.
+           Original Event:                   External Lab Report #301789 (X24-334831)
+           Submitted By:                     Nathan J. Davis
+           Sample:                           X24-334831
+           Attachments:                      File 149573; FinalReport_Nathan Davis.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qy/1fSG/1gvz/CUt/6L0GvrHUUPnOtvWkeanVkrE7r37ZpS
+                                                    QskFvtIGuJ_pA-
+
+
+06/18/2024 Investigator Received Fax/Email from Farmer
+           Investigation Inquiry
+               On June 18, 2024, I received a completed pesticide investigation inquiry from Mr. Schenk for the application which indicated
+               the following:
+                    Attachments
+                        File 150859; Schenk-Completed PII 6-18-24.pdf
+                           https://ocm.oisc.purdue.edu/p/f/i/6Qy/1fSG/1gU1/Dfd/ip9NkBvO6vxKVhD8O3y_cYA3117oTtMNOzM9utljX9U-
+
+               Inquiry Overview
+                    Certified Applicator Matthew Schenk
+                    Company            Schenk Farms
+                    Application Type   Farmer
+                    Target Field       S of 66 & Hunter Rd
+
+               Tank Mix
+                    Product                 EPA       Rate
+                    Lexar EZ                100-1414 2qt/acre
+                    Roundup Powermax 3 524-659 32oz/acre
+
+               Application Date
+                    Date           Start   End
+                    05/13/2024 4:10pm 5:05pm
+
+               Air Conditions
+                    Time Temp Direction Speed
+                    Start 77°F N            11mph
+                    End 75°F N              12mph
+          Original Event:                   Investigation Activity (Pesticide) #7534
+          Subject:                          Matthew Jared Schenk
+          Submitted By:                     Nathan J. Davis
+          PPLS Labels:                      000100-01414-20211110.pdf
+                                               https://www3.epa.gov/pesticides/chem_search/ppls/000100-01414-20211110.pdf
+
+                                            000524-00659-20200317.pdf
+                                              https://www3.epa.gov/pesticides/chem_search/ppls/000524-00659-20200317.pdf
+
+
+01/08/2025 Received Residue Lab Report Current
+          Investigatory Summary
+              The OISC Residue Laboratory analyzed the off target composite vegetation samples collected for the active ingredients 2,4-
+              D, dicamba, metribuzin, and pyroxasulfone, and reported the following laboratory report. The OISC Residue Laboratory
+              analysis detected the active ingredients 2,4-D and metribuzin in the off target composite vegetation sample.
+          First Page of Lab Report
+
+
+
+
+          Original Event:                   Residue Lab Report #317464 (301101-R2975)
+          Submitted By:                     SYSTEM
+          Lab Report:                       Lab Report 301101-R2975.pdf
+04/07/2025 Wind Data Researched
+              The wind data from the Lawrenceville-Vincennes International Airport (KLWV)- ASOS, Evansville Regional Airport (KEVV)
+              ASOS, and Williamson County Regional Airport (KMWA) - ASOS indicate the wind speed during the application was between
+              12 and 18 mph with gusts up to 26 mph out of the south.
+            Evansville Regional Airport - ASOS
+                Evansville , Indiana (16 miles E of site)
+                 Time    Temp (°F) Direction Speed (mph) Gust (mph)
+                 3:54pm 76           S           13            22
+                 4:54pm 76           S           14            20
+
+            Lawrenceville-Vincennes International Airport - ASOS
+                Lawrenceville, Illinois (45 miles N of site)
+                 Time    Temp (°F) Direction Speed (mph) Gust (mph)
+                 3:53pm 82           S           18            26
+                 4:53pm 79           S           16            0
+
+            Williamson County Regional Airport - ASOS
+                Marion, Illinois (70 miles SW of site)
+                Time Temp (°F) Direction Speed (mph) Gust (mph)
+                 3:47pm 72           S           12            0
+                 4:47pm 66           S           12            0
+            Original Event:                    Wind Data #264
+            Submitted By:                      Nathan J. Davis
+            Date of Weather:                   05/13/2024
+
+04/07/2025 Investigation Activity
+            Activity
+                An aerial diagram including property lines, wind direction and where vegetation and soil samples were collected from.
+                        PS24-0137.png (File 167665)
+
+
+
+
+            Original Event:                    Investigation Activity (Pesticide) #8268
+            Submitted By:                      Nathan J. Davis
+
+04/07/2025 Investigation Activity
+               Activity
+                    The application record and wind data indicate at the time of application the wind was not blowing toward the complainant's
+                    property. The OISC Residue Laboratory detected the active ingredient 2,4-D in the off-target sample, 2,4-D was not included
+                    in the target field tank mix. OISC was not able to determine whether the 2,4-D moved off-target from a different application,
+                    as the result of drift, application into an inversion, or volatilization at some point after the application, and was not able to
+                    clearly identify the source of the off-target movement. No violation of the Indiana pesticide laws or regulations were
+                    documented at this time.
+               Original Event:                   Investigation Activity (Pesticide) #8269
+               Submitted By:                     Nathan J. Davis
+
+  04/07/2025 Case Closed; No Violation
+                No violation of the Indiana Pesticide Use and Application Law was documented at this time.
+               Original Event:                   Compliance Activity #2417
+               Primary:                          Daniel Woolston
+               Secondary:                        Matthew Jared Schenk
+               Submitted By:                     George Saxton
+
+  04/07/2025 Notice of Case Closure Mailed to Complainant
+             Original Event:          Outgoing Mail #4117
+             To:                      Daniel Woolston
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 167736; PS24-0137 - Daniel Woolston - Case Closed Letter 4-7-2025.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6Qy/1fSG/1mFX/HDq/f.W11pD_qIPSL5FexKHwjDUGUe9O
+                                             GCYS0jOX9IyVHio-
+
+
+  04/07/2025 Notice of Case Closure Mailed to Farmer
+             Original Event:          Outgoing Mail #4118
+             To:                      Matthew Jared Schenk
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 167737; PS24-0137 - Matthew J. Schenk - Case Closed Letter 4-7-2025.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6Qy/1fSG/1mFY/HDr/6A64DygA2qRDlZxCHbEry34zWYUins
+                                             pt4j626B08lok-
+
+
+  06/06/2025 Informal Review Occurred
+                 At his request, I called the complainant, Daniel Woolston regarding the findings on this case. He stated that he felt OISC was
+                 biased in favor of farmers. I assured him that was not the case since we also take enforcement action against farmers. He
+                 stated there was a well within 50 feet of the application that we did not consider. In fact, he stated the farmer's boom hit his
+                 trees while making the application so no buffer was left. I explained to Mr. Woolston that his original complaint was drift so the
+                 location of his well was not an initial issue. Mr. Woolston was also concerned why no enforcement was taken when on the PII,
+                 the farmer admitted the wind was one or two miles per hour over the maximum label. I explained to Mr. Woolston our policy of
+                 allowing five miles per hour over the label limit since wind changes direction and speed frequently. He stated that agent Davis
+                 told him the same thing. Mr. Woolston stated that we should have also sampled the field north of his property and we should
+                 have analyzed for glyphosate since it was in the tank mix. Mr. Woolston indicated that the investigation lacked completeness
+                 and was not a full investigation.
+               Original Event:                   Compliance Activity #2476
+               Primary:                          Daniel Woolston
+               Submitted By:                     George Saxton
+               Stage:                            Informal Review
+               Attachments:                      File 172979; PS24-0137.pdf
+                                                    https://ocm.oisc.purdue.edu/p/f/i/6Qy/1fSG/1orK/IZZ/SA.OQ9ZsRM5zhQZgNqfQ0s_JUdw2z
+                                                        Nit0OZUgWzSsEI-
+
+
+  06/09/2025 Compliance Activity
+               An email was sent to Mr. Woolston regarding a possible new complaint involving the proximity of his well and the location of
+               the pesticide application.
+               Original Event:                   Compliance Activity #2477
+               Primary:                          Daniel Woolston
+               Submitted By:                     George Saxton
+               Attachments:                      File 173206; Woolston email.pdf
+                                                    https://ocm.oisc.purdue.edu/p/f/i/6Qy/1fSG/1oxe/J3E/5PMrBdD0JWueGfWH_rjlk075HS95uj7
+                                                        5IH5UQsu29k8-
+
+
+
+Chain of Custody
+  06/05/2024 Sample 24-4-0069 5
+             Original Event:                   Chain of Custody #12873 (24-4-0069 5)
+             06/04/2024 14:00:                 Sample Collected by Nathan J. Davis (Intact)
+             06/06/2024 11:26:                 Sample Delivered to Vicki L. Vauters (Intact)
+             06/06/2024 11:26:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/05/2024 Sample 24-4-0070 3
+             Original Event:                   Chain of Custody #12874 (24-4-0070 3)
+             06/04/2024 14:00:                 Sample Collected by Nathan J. Davis (Intact)
+             06/06/2024 11:26:                 Sample Delivered to Vicki L. Vauters (Intact)
+             06/06/2024 11:26:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/05/2024 Sample 24-4-0071 9
+             Original Event:                   Chain of Custody #12875 (24-4-0071 9)
+             06/04/2024 14:00:                 Sample Collected by Nathan J. Davis (Intact)
+             06/06/2024 11:26:                 Sample Delivered to Vicki L. Vauters (Intact)
+             06/06/2024 11:26:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 11/17/2026)
+No holds found
+
+
+                 This record was generated on November 17, 2026, 03:51 PM EST. Information displayed may contain errors or omissions.
+                                  Official records may only be obtained directly from the Office of Indiana State Chemist.
+

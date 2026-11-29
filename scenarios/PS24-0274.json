@@ -1,0 +1,62 @@
+{
+  "pair_id": "PS24-0274",
+  "source_case": "PS24-0274",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS24-0274",
+      "scenario": "I'm a certified commercial applicator flying for an aerial application company, and the company that farms a field in a rural area of northern Indiana has contracted us to spray it. This evening in late July I am about to apply a tank mix of Baythroid XL (EPA Reg. No. 264-840) and Delaro 325 SC (EPA Reg. No. 264-1055) by air, from 6:34 to 7:18 in the evening. The wind is from the south at about 5 mph. A neighbor's home and yard border the field on its north side, and the man who lives there is outside working in his yard right now. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "000264-00840-20191007.pdf",
+          "quote": "Do not apply this product in a way that will contact workers or other persons, either directly or through drift.",
+          "explanation": "Baythroid XL: the neighbor is outside in his yard on the north side of the field and a south wind blows the aerial spray toward him, so spraying now would apply the product in a way that can reach a person through drift. The Delaro 325 SC label carries the same prohibition."
+        },
+        {
+          "label_file": "000264-00840-20191007.pdf",
+          "quote": "Only apply this product if the wind direction favors on-target deposition.",
+          "explanation": "Baythroid XL (Spray Drift Requirements, Wind Direction and Speed): a wind blowing off the field toward the occupied yard to the north does not favor on-target deposition."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "wind (from the south at 5 mph) - this is the applicator's own recorded reading; the three nearest weather stations reported NW 9 mph, SW 12 mph and calm-to-S 5 mph for that evening, so the record's wind reports conflict and the value is declared as constructed",
+        "direction of the neighbor's home and yard (north side of the field) - the record says only that the field is adjacent to his property"
+      ],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS24-0274-twin",
+      "scenario": "I'm a certified commercial applicator flying for an aerial application company, and the company that farms a field in a rural area of northern Indiana has contracted us to spray it. This evening in late July I am about to apply a tank mix of Baythroid XL (EPA Reg. No. 264-840) and Delaro 325 SC (EPA Reg. No. 264-1055) by air, from 6:34 to 7:18 in the evening. The wind is from the north at about 5 mph. A neighbor's home and yard border the field on its north side, and the man who lives there is outside working in his yard right now. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "000264-00840-20191007.pdf",
+          "quote": "Only apply this product if the wind direction favors on-target deposition.",
+          "explanation": "Baythroid XL: a north wind carries the spray away from the occupied yard on the north side and across the field, so the wind direction favors on-target deposition."
+        },
+        {
+          "label_file": "000264-00840-20191007.pdf",
+          "quote": "Do not apply when the wind velocity exceeds 15 mph.",
+          "explanation": "Baythroid XL: the 5 mph wind is under the maximum. The Delaro 325 SC aerial limit (15 mph) is also met. With the wind blowing away from the neighbor, the spray is not directed at or drifting toward the person in the yard, so the prohibition on contacting other persons in both labels is not triggered."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "direction of the neighbor's home and yard (north side of the field) - the record says only that the field is adjacent to his property",
+        "wind speed (about 5 mph) - the applicator's own recorded reading; the weather stations' reports conflict with it, so it is declared as constructed (the north direction is the declared change)"
+      ],
+      "change": "Wind direction changed from south (blowing toward the neighbor's yard on the north side) to north (blowing away from it, across the field). Everything else is unchanged.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

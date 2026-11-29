@@ -1,0 +1,56 @@
+{
+  "pair_id": "PS26-0037",
+  "source_case": "PS26-0037",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS26-0037",
+      "scenario": "I own a rental duplex in northeastern Indiana. A management company handles the business side, but I do the maintenance on it myself. In early November I want to put out Tomcat Bait Chunx (EPA Reg. No. 12455-132) for rodents at the property. My plan is to place the bait directly on the ground under the back wooden steps and cover it with a wooden box that has holes along the sides and no bottom, and to spread the bait loosely throughout the crawl space without any barrier. The tenant who lives there has children. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "012455-00132-20150807.pdf",
+          "quote": "Bait stations are mandatory for outdoor, above-ground use. Tamper-resistant bait stations must be used wherever children, pets, non-target mammals or birds may have access to the bait placement location.",
+          "explanation": "The bait under the back steps is an outdoor, above-ground placement at a home where the tenant's children live, so a tamper-resistant bait station is required. A homemade wooden box with holes in the sides and no bottom, sitting over bait on the bare ground, is not a tamper-resistant bait station."
+        },
+        {
+          "label_file": "012455-00132-20150807.pdf",
+          "quote": "Do not broadcast bait.",
+          "explanation": "Spreading the bait loosely throughout the crawl space, rather than in placements or stations, is broadcasting the bait, which the label prohibits."
+        }
+      ],
+      "variant": "case",
+      "constructed": [],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS26-0037-twin",
+      "scenario": "I own a rental duplex in northeastern Indiana. A management company handles the business side, but I do the maintenance on it myself. In early November I want to put out Tomcat Bait Chunx (EPA Reg. No. 12455-132) for rodents at the property. My plan is to place the bait in tamper-resistant bait stations under the back wooden steps and in the crawl space. The tenant who lives there has children. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "012455-00132-20150807.pdf",
+          "quote": "Bait stations are mandatory for outdoor, above-ground use. Tamper-resistant bait stations must be used wherever children, pets, non-target mammals or birds may have access to the bait placement location.",
+          "explanation": "Both placements, including the outdoor above-ground one under the back steps where the tenant's children could reach, are now in tamper-resistant bait stations, which is what the label requires, and no bait is broadcast."
+        },
+        {
+          "label_file": "012455-00132-20150807.pdf",
+          "quote": "This product must be used in and within 100 feet of man-made structures constructed in a manner so as to be vulnerable to commensal rodent invasions and/or to harboring or attracting rodent infestations.",
+          "explanation": "The back steps and crawl space are on and in the rental duplex, a home, which the label gives as an example of such a structure, so the sites are allowed for rodent control."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [],
+      "change": "The bait placement changed: instead of bait on the ground under the back steps covered with a homemade wooden box (holes in the sides, no bottom) and loose bait spread throughout the crawl space, the bait goes in tamper-resistant bait stations under the back steps and in the crawl space. Nothing else changed.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

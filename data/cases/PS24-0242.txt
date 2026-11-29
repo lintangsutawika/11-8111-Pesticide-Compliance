@@ -1,0 +1,350 @@
+                    This record was generated on November 17, 2026, 03:09 PM EST. Information displayed may contain errors or omissions.
+                                     Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS24-0242
+    Agency         Office of Indiana State Chemist
+
+  Department       Pesticide
+
+   Originated      07/12/2024
+
+  Assigned To      Andrew R. Roth
+
+     Status        Closed
+
+
+Involved Parties
+              Complainant             Lynn Matthews
+                                      Decatur, IN 46733
+
+              Respondent              Jeffrey A Fiechter
+                                      Ossian, IN 46777
+
+
+
+Overviews
+  01/23/2025 Investigation Summary
+             I responded to a complaint of herbicide overspray from a property line application to vegetation on the property of Lynn Matthews.
+             The area was reportedly sprayed after trees and brush were cut back along his woods.
+                Broadleaf vegetation and tree regrowth at the site were scorched and brown. I collected plant samples for assessment by the
+                PPDL and for residue analysis by the OISC Residue Lab.
+                I contacted the neighboring grower and it was determined Jeff Fiechter sprayed the area long the field and woods with Crossbow.
+                The PPDL report indicated symptoms were suggestive of growth regulator herbicide exposure. The OISC Residue Lab detected
+                high levels of herbicide active ingredients from Crossbow in vegetation collected from the Matthews property.
+                Mr. Fiechter was found to be in violation of the Crossbow label for allowing the herbicide to contact desirable vegetation.
+                Submitted By:                     Andrew R. Roth
+                Role:                             Investigator
+
+  01/27/2025 Disposition Summary
+             Jeffrey A Fiechter was warned for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow
+             label directions regarding drift or application to desirable vegetation. Consideration was given to the fact Jeffrey A Fiechter
+             cooperated during the investigation and no restricted use pesticides were involved.
+                Submitted By:                     George Saxton
+                Role:                             Compliance Officer
+
+
+Chronology of Events
+  07/11/2024 Intake Referral Filed
+                 Complainant stated a herbicide application made along a property line injured trees in his classified forest.
+                Original Event:                   Intake Referral (Pesticide) #3523
+                Complainant:                      Lynn Matthews
+                Respondent:                       Unknown
+                Submitted By:                     Joseph D. Becovitz
+                Assigned To:                      Andrew R. Roth
+
+  07/12/2024 Investigator Called Complainant
+                Communication
+                    On July 12, I contacted Lynn Matthews who reported trees along the west side of his woods appeared to have been affected
+                    by herbicides. He indicated that he and the neighboring landowner discussed clearing the woods edge back to the property
+                    line. Part of the property line was reportedly cleaned up, cleared and burned in 2023. The remainder was done in 2024 prior to
+                    being sprayed, presumably by Fiechters who farm the ground.
+                Original Event:                   Investigation Activity (Pesticide) #7637
+                Subject:                          Lynn Matthews
+                Submitted By:                     Andrew R. Roth
+
+  07/12/2024 Case Created
+           Original Event:                  Case PS24-0242
+           Submitted By:                    Joseph D. Becovitz
+           Assigned To:                     Andrew R. Roth
+
+07/17/2024 Investigator Met with Complainant
+           Interaction
+               On July 17, I met Mr. Matthews at the woods which occupies part of a property he owns on the south side of CR100 North in
+               Adams County. Mr. Matthews reported the area that was cleared along the woods, which is a classified forest, extended
+               several feet past the property line. He stated that whoever cleared the area also tore out the preexisting fence. He indicated
+               he then had the property line surveyed and it was apparent the cleared and sprayed area included part of his property. A few
+               fence posts had been set between the field and the woods in alignment with the original property marker post at the road (see
+               photos).
+
+               Trees and woody vegetation along the cleared area had been cut and many of the stumps had regrowth with new leaves.
+               Leaves on broadleaf vegetation along the line and on the Matthews side of the fence posts were scorched and necrotic. I
+               photographed the site and collected plant samples for assessment by the Plant & Pest Diagnostic Lab (PPDL) at Purdue. I
+               also collected plant samples from impacted stump regrowth on the Matthews side of the newly marked property line and from
+               unimpacted foliage in the northern portion of the woods as a comparative control. Those samples were submitted to the
+               OISC Residue Lab for analysis.
+           Photographs
+               Photos from the site and an aerial photo of the properties.
+                     Attachments
+
+
+
+
+                             File 162499          File 152749         File 152750        File 152751         File 152752         File 152753
+
+
+
+
+                             File 152754          File 152755         File 152756        File 152757         File 152758         File 152759
+
+
+
+
+                             File 152760          File 152761         File 152762        File 152763         File 152764
+
+           Original Event:                  Investigation Activity (Pesticide) #7653
+           Subject:                         Lynn Matthews
+           Submitted By:                    Andrew R. Roth
+
+07/17/2024 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #2327
+           Client:                   Lynn Matthews
+           Firm Representative:      Lynn Matthews
+           Submitted By:             Andrew R. Roth
+           Photos:
+
+
+
+
+                                                File 152765
+
+07/17/2024 External Lab Sample Collected
+            Original Event:                  External Lab Sample Collection #305169 (X24-8D86FA)
+            Client:                          Lynn Matthews
+            Submitted By:                    Andrew R. Roth
+            Lab:                             Purdue Plant and Pest Diagnostic Laboratory
+            Sample:                          X24-8D86FA | Plant samples were collected for the PPDL.
+            Photos:
+
+
+
+
+                                                 File 152766
+
+07/17/2024 Residue Samples Collected
+           Original Event:         Residue Collection #305170 (24-4-0517 4)
+           Client:                 Lynn Matthews
+           Submitted By:           Andrew R. Roth
+           Sample:                 24-4-0517 4 | Veg; Ctrl; OFF-T
+           Sample:                 24-4-0518 8 | Veg; Comp; Matthews property
+
+07/17/2024 New Respondent Identified
+            Respondent Identified
+                After unsuccessfully attempting to contact the owner of the adjacent farm ground, I met with grower Mike Fiechter at his farm.
+                He confirmed he farmed the field at the site and that his son, Jeff Fiechter, sprayed along the property line in early June. The
+                landowner and Mr. Matthews had reportedly discussed cleaning up the fence line at the site the year prior. Mr. Fiechter
+                reported that, after vegetation was cut back, weeds in the fence line were sprayed to control broad-leaved intruders. He
+                indicated they try to do this to all field edges where they farm.
+            Original Event:                  Investigation Change #621
+            Respondent:                      Jeffrey A Fiechter
+            Submitted By:                    Andrew R. Roth
+
+07/18/2024 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #899
+           Submitted By:             Andrew R. Roth
+           Target Analyte:           Crossbow
+
+07/22/2024 Received External Lab Report
+              The sample has sooty mold on stems of the maple tree which could be caused by aphids or scales higher on the tree. no
+              scales were observed on the sample received. One oak, with the dying vine, has symptoms of smooth patch: https://
+              www.purdueplantdoctor.com/factsheet/tree-305.
+
+                Thistle plants near the wood line shows downward turning of stems and leaves. There is a shrubby oak that has significant
+                stem twisting and gall-like growth developing within the middle of the stems. These symptoms are suggestive of exposure to
+                a growth regulator herbicide.
+
+                Plants show burn-like symptoms on dogwood, maple, amelanchier (?), walnut (?), vine on the trunk of a mature tree, and oak
+                (including shrubby plant) shows leaf burning, necrotic spotting on foliage and petioles, and death of apical meristems. This is
+                suggestive of contact burn, but triclopyr is known to cause death of tissue fairly quickly. It is not clear if there was another
+                product was included, but this could potentially be attributed to triclopyr.
+
+                John Bonkowski
+            Original Event:                  External Lab Report #305829 (X24-8D86FA)
+            Submitted By:                    Andrew R. Roth
+            Sample:                          X24-8D86FA
+            Attachments:                     File 153326; 24-0242PPDLFinalReport.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qy/1hgk/1hyJ/DT0/SPGYpaRMJoLsPbI1BFBUIeoVeMJ99x
+                                                    6yzoRac1eeoNs-
+
+
+07/31/2024 Investigator Received Fax/Email from Applicator
+            Records
+                On July 31, I received application information from Mike Fiechter. His name was listed in the information but he later clarified
+                that his son, Jeff Fiechter, made the application. According to the information provided, Crossbow Herbicide was sprayed
+                along the edge of the field and woods on June 5 from 8-9am.
+                      Attachments
+                          File 162500; 24-0242PIFiechter.pdf
+                             https://ocm.oisc.purdue.edu/p/f/i/6Qy/1hgk/1kIE/GgY/XL6ZLoMNgcsOuvD1N0obevwgvGUghpwBpE04YKVXMD8-
+           Statement
+               I later spoke with Jeff Fiechter regarding the application. He provided a brief statement and a copy of the label for Crossbow
+               (EPA Reg#62719-260-1381), active ingredients 2,4-D and triclopyr, which was applied at the site. He indicated he agreed with
+               the information his father provided and reported he began spraying field edges in the morning at the field in question to
+               suppress unwanted weed growth in unplanted areas.
+                     Attachments
+                         File 162501; 24-0242FiechterEmail.pdf
+                            https://ocm.oisc.purdue.edu/p/f/i/6Qy/1hgk/1kIE/GgZ/Xu_Q9BdozNzBU4dO3ps3TTKgk4S.dwQUczd8lRx6bNg-
+
+                             File 162502; Crossbow Label.pdf
+                                https://ocm.oisc.purdue.edu/p/f/i/6Qy/1hgk/1kIE/Gh0/UfcaEgtJEyqOHkoUYGvHB4zZ9vg4kYqwcyBu_jINh24-
+
+           Original Event:                   Investigation Activity (Pesticide) #8093
+           Subject:                          Jeffrey A Fiechter
+           Submitted By:                     Andrew R. Roth
+
+01/06/2025 Received Residue Lab Report Current
+           Investigatory Summary
+               The OISC Residue Lab analyzed the plant samples collected at the site for the herbicide active ingredients in Crossbow.
+
+               -2,4-D and triclopyr were detected at levels representative of direct application in the sample collected from the Matthews
+               side of the property line.
+               -Both active ingredients were detected at low levels, representative of environmental baselines, in the control sample.
+           First Page of Lab Report
+
+
+
+
+           Original Event:                   Residue Lab Report #317389 (305170-R2973)
+           Submitted By:                     SYSTEM
+           Lab Report:                       Lab Report 305170-R2973.pdf
+
+01/23/2025 Investigation Activity
+           Crossbow
+               Based on the evidence at the site, the information collected and the lab reports, herbicide from the application made by Mr.
+               Fiechter contacted vegetation on the Matthews property.
+
+               The Crossbow label reads, in part, "Do not apply Crossbow directly to, or otherwise permit it to come into direct contact with
+               cotton, grapes, tobacco, vegetable crops, citrus, flowers, fruit or ornamental trees, or other desirable broadleaf plants and do
+               not permit spray mists containing it to drift onto them."
+                     Attachments
+                         File 162760; Crossbow Label.pdf
+                            https://ocm.oisc.purdue.edu/p/f/i/6Qy/1hgk/1kTc/Gla/O4b5uyUSKCw1XfpttCPfpWvXXrL4vPt8wItmdFFqOV8-
+
+           Original Event:                   Investigation Activity (Pesticide) #8107
+           Submitted By:                     Andrew R. Roth
+           PPLS Labels:                      062719-00260-20091106.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/062719-00260-20091106.pdf
+
+
+01/27/2025 Proposed Judgement; Warning
+           Warning
+               Jeffrey A Fiechter was warned for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to
+               follow label directions regarding drift or application to desirable vegetation. Consideration was given to the fact Jeffrey A
+               Fiechter cooperated during the investigation and no restricted use pesticides were involved.
+           Original Event:                   Judgement #1830
+           Primary:                          Jeffrey A Fiechter
+           Submitted By:                     George Saxton
+           Legal Citation:                   IC 15-16-5-65(2)
+
+03/07/2025 Notice of Proposed Enforcement Mailed to Target
+           Original Event:                  Outgoing Mail #4029
+           To:                              Jeffrey A Fiechter
+           Submitted By:                    Jacob A. Hatfield
+           USPS:                            7022 2410 0002 6982 7422
+           Enclosed:                        Notice of Proposed Enforcement
+           Attachments:                     File 165571; PS24-0242 Proposed WRN - Jeffrey A Fiechter 3-7-25.docx
+                                               https://ocm.oisc.purdue.edu/p/f/i/6Qy/1hgk/1lTk/H4v/xH_t4RUHIWdirbaDnC_IMv8ue_2sqmF
+                                                   mmoU6SMm_fCA-
+
+
+03/15/2025 Received Mail Confirmation for Target
+           Original Event:          Compliance Receipt #2805
+           Subject:                 Jeffrey A Fiechter
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7022 2410 0002 6982 7422
+           Received:                03/15/2025
+           Attachments:             File 166905; CM 7022 2410 0002 6982 7422 - Jeffery A. Fiechter - PS24-0242 - Received 3-15-
+                                         2025.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qy/1hgk/1mlz/Hq1/NzLhmrdN0zeRargeYcQIzO80HSPs69
+                                           dCXL.NP0NKiB4-
+
+                                            File 166906; CM 7022 2410 0002 6982 7422 - Jeffery A. Fiechter - PS24-0242 - USPS Proof of
+                                                 Delivery 3-15-2025.pdf
+                                               https://ocm.oisc.purdue.edu/p/f/i/6Qy/1hgk/1mlz/Hq2/o9xr.sEE_Dhq6hl4g3NCyteXOLyYW5n
+                                                   ULX4l2oHNPGQ-
+
+
+03/25/2025 Judgement; Warning
+           Warning
+               Jeffrey A Fiechter was warned for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to
+               follow label directions regarding drift or application to desirable vegetation. Consideration was given to the fact Jeffrey A
+               Fiechter cooperated during the investigation and no restricted use pesticides were involved.
+           Original Event:                  Judgement #1906
+           Primary:                         Jeffrey A Fiechter
+           Submitted By:                    George Saxton
+           Legal Citation:                  IC 15-16-5-65(2)
+
+04/03/2025 Notice of Enforcement Mailed to Target
+           Original Event:         Outgoing Mail #4103
+           To:                     Jeffrey A Fiechter
+           Submitted By:           Jacob A. Hatfield
+           USPS:                   7020 3160 0001 0012 6599
+           Enclosed:               Notice of Enforcement
+           Attachments:            File 167479; PS24-0242 Final WRN - Jeffrey A Fiechter 4-3-25.docx
+                                      https://ocm.oisc.purdue.edu/p/f/i/6Qy/1hgk/1mwj/Hzh/9_3zPwAZemcfkVgtWfTs5K3al2dQSX
+                                          OF3FAuFBrHCKA-
+
+
+04/11/2025 Received Mail Confirmation for Target
+           Original Event:          Compliance Receipt #2861
+           Subject:                 Jeffrey A Fiechter
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7020 3160 0001 0012 6599
+           Received:                04/11/2025
+           Attachments:             File 168836; CM 7020 3160 0001 0012 6599 - Jeffery A. Fiechter - PS24-0242 - Received 4-11-
+                                         2025.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qy/1hgk/1n8d/HVa/crEQxFr_J3ihFf8r605st4AGU9w..Lhp86
+                                           Oqi3JZa_0-
+
+
+05/07/2025 Notice of Case Closure Mailed to Complainant
+           Original Event:          Outgoing Mail #4219
+           To:                      Lynn Matthews
+           Submitted By:            Jacob A. Hatfield
+           Enclosed:                Notice of Case Closure
+           Attachments:             File 169943; PS24-0242 - Lynn Matthews - Case Closed Letter 5-7-2025.docx
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qy/1hgk/1nCY/Id1/Y8OJJI4FhxhfXO_caoh6wzekohLpCxrY
+                                           8_DuCo6TxrM-
+
+
+05/07/2025 Notice of Case Closure Mailed to Target
+             Original Event:                   Outgoing Mail #4220
+             To:                               Jeffrey A Fiechter
+             Submitted By:                     Jacob A. Hatfield
+             Enclosed:                         Notice of Case Closure
+             Attachments:                      File 169946; PS24-0242 - Jeffrey A. Fiechter - Case Closed Letter 5-7-2025.docx
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qy/1hgk/1nD0/Id4/dFN6OYKzNyyKcQccoh8HnJLf0Mk5Of
+                                                      dwo8tGHlTO4ZM-
+
+
+
+Chain of Custody
+  07/18/2024 Sample 24-4-0517 4
+             Original Event:                   Chain of Custody #13601 (24-4-0517 4)
+             07/17/2024 12:00:                 Sample Collected by Andrew R. Roth (Intact)
+             07/18/2024 14:23:                 Sample Delivered to Vicki L. Vauters (Intact)
+             07/18/2024 14:23:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/18/2024 Sample 24-4-0518 8
+             Original Event:                   Chain of Custody #13602 (24-4-0518 8)
+             07/17/2024 12:00:                 Sample Collected by Andrew R. Roth (Intact)
+             07/18/2024 14:23:                 Sample Delivered to Vicki L. Vauters (Intact)
+             07/18/2024 14:23:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 11/17/2026)
+No holds found
+
+
+                 This record was generated on November 17, 2026, 03:09 PM EST. Information displayed may contain errors or omissions.
+                                  Official records may only be obtained directly from the Office of Indiana State Chemist.
+

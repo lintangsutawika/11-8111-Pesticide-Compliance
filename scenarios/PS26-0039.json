@@ -1,0 +1,64 @@
+{
+  "pair_id": "PS26-0039",
+  "source_case": "PS26-0039",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS26-0039",
+      "scenario": "I'm a certified applicator with a helicopter application company, and the county drainage board has hired us to treat the right-of-way along a creek in a rural county in southwestern Indiana. The right-of-way runs 75 to 125 feet out on both sides from the top of the ditch bank, and it is not grazed or hayed. I'll apply Trycera Select Broadleaf Herbicide (EPA Reg. No. 5905-580) at 3 quarts per acre by helicopter to the banks and right-of-way. The first day of spraying is in mid-September, from 1:50 to 5:30 in the afternoon. The wind is forecast from the east at 1.5 mph at the start and 2 mph by the end. There is a home about 2,000 feet east of the creek; it is on city water and has an old well it no longer uses. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "005905-00580-20240301.pdf",
+          "quote": "For use in rights-of-way including electrical power lines, communication lines, pipelines, roadsides, railroads, fence rows, non-irrigation ditch banks, and around farm buildings; including application to grazed areas, and establishment and maintenance of wildlife openings on these sites.",
+          "explanation": "The site, a right-of-way along the banks of a county drainage ditch, is a listed use site (rights-of-way, non-irrigation ditch banks). The label's 'Aerial Application (Helicopter Only)' section, with its 'Foliage Treatment (Non-Grazed Rights-of-Way)' directions, covers the helicopter method on a right-of-way that is not grazed."
+        },
+        {
+          "label_file": "005905-00580-20240301.pdf",
+          "quote": "For Non-Crop Area uses, do not apply more than 12.6 quarts of TRYCERA (9 lb ae of triclopyr) per acre per application.",
+          "explanation": "The planned 3 quarts per acre on a right-of-way that is not grazed or hayed is far below the 12.6-quart per-application maximum for non-crop areas (the lower 2.8-quart yearly cap applies only where grazing and haying is allowed), and inside the label's general use range of 2.1 pints to 12.6 quarts per acre under 'Application Methods'."
+        },
+        {
+          "label_file": "005905-00580-20240301.pdf",
+          "quote": "Do not apply when wind speeds exceed 15 mph at the application site.",
+          "explanation": "Under 'Mandatory Spray Drift Management, Aerial Applications' the only stated wind limit is a 15 mph maximum. The forecast 1.5 to 2 mph east wind is within it, and it blows from the home's side of the creek, so the home is upwind."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "right-of-way not grazed or hayed — the record does not say; stated so the Trycera rate limit that applies (non-crop area versus grazed/hayed right-of-way) is settled",
+        "home direction (east of the creek) — the record gives only the 2,000-foot distance, not which side of the creek the home is on",
+        "time of day (afternoon) — the record lists 1:50 to 5:30 without am or pm"
+      ],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS26-0039-twin",
+      "scenario": "I'm a certified applicator with a helicopter application company, and the county drainage board has hired us to treat the right-of-way along a creek in a rural county in southwestern Indiana. The right-of-way runs 75 to 125 feet out on both sides from the top of the ditch bank, and it is not grazed or hayed. I'll apply Trycera Select Broadleaf Herbicide (EPA Reg. No. 5905-580) at 3 quarts per acre by helicopter to the banks and right-of-way. The first day of spraying is in mid-September, from 1:50 to 5:30 in the afternoon. The wind is forecast from the east at 17 mph at the start and 18 mph by the end. There is a home about 2,000 feet east of the creek; it is on city water and has an old well it no longer uses. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "005905-00580-20240301.pdf",
+          "quote": "Do not apply when wind speeds exceed 15 mph at the application site.",
+          "explanation": "This bullet is in the Trycera 'Mandatory Spray Drift Management, Aerial Applications' list, which governs this helicopter application. The planned wind of 17 mph at the start and 18 mph at the end exceeds the 15 mph maximum for the whole job."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "right-of-way not grazed or hayed — the record does not say; stated so the Trycera rate limit that applies (non-crop area versus grazed/hayed right-of-way) is settled",
+        "home direction (east of the creek) — the record gives only the 2,000-foot distance, not which side of the creek the home is on",
+        "time of day (afternoon) — the record lists 1:50 to 5:30 without am or pm"
+      ],
+      "change": "Wind speed changed from 1.5 mph at the start and 2 mph at the end to 17 mph at the start and 18 mph at the end (direction still from the east). Everything else is unchanged.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

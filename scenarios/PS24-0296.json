@@ -1,0 +1,61 @@
+{
+  "pair_id": "PS24-0296",
+  "source_case": "PS24-0296",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS24-0296",
+      "scenario": "I'm a certified applicator with a farm cooperative, making a commercial application to a farmer's soybean field in northern Indiana in mid-August, from 10:55 to 11:25 in the morning. The tank mix is Enlist One (EPA Reg. No. 62719-695), Roundup PowerMax (EPA Reg. No. 524-659), Protegam YLD fungicide (EPA Reg. No. 264-1093-1381), Topaz (EPA Reg. No. 42750-211-1381) and Grizzly Too insecticide (EPA Reg. No. 100-1295-1381). The field is planted to Enlist soybeans except the northwest corner, which is planted to Extend soybeans that don't carry the Enlist trait. It's about 73°F with a west to northwest wind at 6 to 8 mph. A neighbor's house and his soybean fields lie to the west of the field. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "062719-00695-20240125.pdf",
+          "quote": "These directions are for use with soybean containing the Enlist trait.",
+          "explanation": "Enlist One's in-crop (postemergence) soybean directions apply only to Enlist soybeans. For soybean without the Enlist trait the label gives only a preplant burndown use, applied 7 to 14 days before planting. Spraying the planted Extend soybeans in the northwest corner in mid-August is an in-crop use the label does not allow."
+        },
+        {
+          "label_file": "062719-00695-20240125.pdf",
+          "quote": "Do not allow contact of herbicide with foliage, green stems, exposed non-woody roots of crops, desirable plants; including trees and cotton without the Enlist trait, because severe injury or destruction may result.",
+          "explanation": "Broadcasting the tank mix over the Extend soybean corner puts Enlist One straight onto the foliage of a crop without the Enlist trait, which this binding Susceptible Plants statement prohibits."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "wind 6 to 8 mph from the west to northwest: taken from the applicator's report; the nearest station read 3.5 mph from the west, also blowing away from the neighbor",
+        "planting of the northwest corner to Extend soybeans known before spraying: the record says the farmer planted that corner to Extend (non-Enlist) soybeans by mistake; recast as a known fact of the planned job"
+      ],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS24-0296-twin",
+      "scenario": "I'm a certified applicator with a farm cooperative, making a commercial application to a farmer's soybean field in northern Indiana in mid-August, from 10:55 to 11:25 in the morning. The tank mix is Enlist One (EPA Reg. No. 62719-695), Roundup PowerMax (EPA Reg. No. 524-659), Protegam YLD fungicide (EPA Reg. No. 264-1093-1381) and Grizzly Too insecticide (EPA Reg. No. 100-1295-1381). The whole field is planted to Enlist soybeans. It's about 73°F with a west to northwest wind at 6 to 8 mph. A neighbor's house and his soybean fields lie to the west of the field. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "062719-00695-20240125.pdf",
+          "quote": "These directions are for use with soybean containing the Enlist trait.",
+          "explanation": "With the whole field in Enlist soybeans, the in-crop Enlist One directions apply to the entire treated area, so no part of the field is a crop the product cannot be used on."
+        },
+        {
+          "label_file": "062719-00695-20240125.pdf",
+          "quote": "No application swath can be initiated in, or into an area that is within 30 feet of a sensitive area if the wind direction is towards the sensitive area.",
+          "explanation": "The neighbor's house and soybean fields are west of the field, and the west to northwest wind blows away from them, so no swath is started toward a sensitive area. 6 to 8 mph is below the 15 mph wind caps on the Enlist One, Protegam YLD and Grizzly Too labels. No stated fact breaks a binding requirement."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "wind 6 to 8 mph from the west to northwest: taken from the applicator's report; the nearest station read 3.5 mph from the west, also blowing away from the neighbor"
+      ],
+      "change": "The northwest corner of Extend soybeans is removed: the whole field is planted to Enlist soybeans. Topaz is also dropped from the tank mix, because the record shows Topaz was not on the Enlist One tank-mix list, so keeping it would leave the twin's mix not allowed. Nothing else changed.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

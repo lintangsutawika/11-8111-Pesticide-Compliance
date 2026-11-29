@@ -1,0 +1,73 @@
+{
+  "pair_id": "PS24-0251",
+  "source_case": "PS24-0251",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS24-0251",
+      "scenario": "I'm a certified applicator for my family's farm. In late May I'm spraying one of our soybean fields in southwestern Indiana from 6:36 to 8:17 in the evening with a tank mix of Roundup PowerMAX 3 (EPA Reg. No. 524-659) at 24 oz/A, Enlist One (EPA Reg. No. 62719-695) at 32 oz/A, Warrant (EPA Reg. No. 524-591) at 32 oz/A and Intensity (EPA Reg. No. 34704-864) at 8 oz/A, plus InterLock adjuvant. The forecast is about 73°F with a 5 mph west wind at the start and 69°F with a 3 mph west-northwest wind by the end. A neighbor's home, with a vegetable garden and ornamental plants, borders the field on the west side. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "062719-00695-20240125.pdf",
+          "quote": "No application swath can be initiated in, or into an area that is within 30 feet of a sensitive area if the wind direction is towards the sensitive area.",
+          "explanation": "Protection of Sensitive Areas, Enlist One. The neighbor's home, garden and plants lie west of the field; a west to west-northwest wind blows east, away from them, so no swath is started near them with the wind toward them and the 30-foot downwind buffer is not triggered."
+        },
+        {
+          "label_file": "062719-00695-20240125.pdf",
+          "quote": "Do not apply more than 2.0 pints (1 lb a.e. 2,4-D) of GF-3335 per acre per application.",
+          "explanation": "Enlist Soybeans restrictions: 32 oz/A of Enlist One is 2.0 pints per acre, exactly the per-application maximum, so the rate is allowed."
+        },
+        {
+          "label_file": "034704-00864-20221028.pdf",
+          "quote": "DO NOT apply when wind speeds exceed 10 miles per hour at the application site.",
+          "explanation": "Intensity Ground Boom Applications (the tightest wind cap in the mix). Winds of 5 and 3 mph are under 10 mph, and under the 15 mph caps of Enlist One and Warrant. Rates of Intensity (8 oz/A, soybean range 6-16) and Warrant (32 oz/A) are within their labels, so no stated fact breaks a binding requirement."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "crop stated as soybeans: the record lists the target field as 'Beans'",
+        "wind 5 mph from the west at the start and 3 mph from the west-northwest at the end: taken from the applicator's report, which station data confirm; the neighbor said the wind was from the north"
+      ],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS24-0251-twin",
+      "scenario": "I'm a certified applicator for my family's farm. In late May I'm spraying one of our soybean fields in southwestern Indiana from 6:36 to 8:17 in the evening with a tank mix of Roundup PowerMAX 3 (EPA Reg. No. 524-659) at 24 oz/A, Enlist One (EPA Reg. No. 62719-695) at 32 oz/A, Warrant (EPA Reg. No. 524-591) at 32 oz/A and Intensity (EPA Reg. No. 34704-864) at 8 oz/A, plus InterLock adjuvant. The forecast is about 73°F with a 5 mph east wind at the start and 69°F with a 3 mph east-southeast wind by the end. A neighbor's home, with a vegetable garden and ornamental plants, borders the field on the west side. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "062719-00695-20240125.pdf",
+          "quote": "Applicator must maintain a 30-foot downwind buffer (in the direction in which the wind is blowing) from any area except:",
+          "explanation": "The exceptions listed under this sentence are roads and paved surfaces, planted or prepared agricultural fields and building footprints; a home's yard, vegetable garden and ornamental plants are not excepted, so they are sensitive areas."
+        },
+        {
+          "label_file": "062719-00695-20240125.pdf",
+          "quote": "No application swath can be initiated in, or into an area that is within 30 feet of a sensitive area if the wind direction is towards the sensitive area.",
+          "explanation": "With an east to east-southeast wind, every swath along the west edge of the field, which borders the neighbor's home and garden, is within 30 feet of a sensitive area with the wind blowing toward it. The item states no buffer, so the plan goes against this binding requirement."
+        },
+        {
+          "label_file": "062719-00695-20240125.pdf",
+          "quote": "Do not apply under circumstances where spray drift may occur to food, forage, or other plantings that might be damaged or crops thereof rendered unfit for sale, use or consumption.",
+          "explanation": "Susceptible Plants: the wind carries the 2,4-D spray toward the neighbor's vegetable garden and ornamentals, which this binding statement prohibits."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "crop stated as soybeans: the record lists the target field as 'Beans'",
+        "wind 5 mph from the west at the start and 3 mph from the west-northwest at the end: taken from the applicator's report, which station data confirm; the neighbor said the wind was from the north",
+        "east and east-southeast wind: the twin's change"
+      ],
+      "change": "Wind direction flipped from west / west-northwest to east / east-southeast, so the wind blows from the field toward the neighbor's home and garden on the west side. Speeds, temperatures and everything else unchanged.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

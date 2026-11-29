@@ -1,0 +1,53 @@
+{
+  "pair_id": "PS24-0142",
+  "source_case": "PS24-0142",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS24-0142",
+      "scenario": "I use a building on a storage-unit property in a city in central Indiana, and I take care of the spraying there myself; I'm not an employee of the company that owns it. In mid-May I plan to spray Spectracide Weed & Grass Killer Concentrate (EPA Reg. No. 9688-265) along the fence line that separates the storage-unit property from a neighbor's back yard. Her lawn runs right up to the other side of the fence. Is this OK under the labels?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "009688-00265-20240117.pdf",
+          "quote": "WEED CONTROL: Use along fences, paths, patios, sidewalks, curbs and driveways, around ornamental trees, shrubs, flower beds and plantings, around buildings.",
+          "explanation": "WHERE TO USE section of the label for EPA Reg. No. 9688-265 (the label the record links to Spectracide Weed & Grass Killer Concentrate). Spraying along a fence line is a listed use. The spray stays on the storage-unit side of the fence, so it is not a spot treatment in a lawn, and the label's advice to avoid drift onto lawn grasses is not a binding restriction. No stated fact breaks a label requirement."
+        }
+      ],
+      "variant": "case",
+      "constructed": [],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS24-0142-twin",
+      "scenario": "I use a building on a storage-unit property in a city in central Indiana, and I take care of the spraying there myself; I'm not an employee of the company that owns it. In mid-May I plan to spray Spectracide Weed & Grass Killer Concentrate (EPA Reg. No. 9688-265) along the fence line that separates the storage-unit property from a neighbor's back yard. Her lawn runs right up to the other side of the fence. This will be my third application along that fence line this year. Is this OK under the labels?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "009688-00265-20240117.pdf",
+          "quote": "DO NOT make more than 2 applications per year to any given area.",
+          "explanation": "APPLICATION RESTRICTIONS: the label allows at most 2 applications per year to any given area. A third application to the same fence line in the same year goes against this binding limit."
+        },
+        {
+          "label_file": "009688-00265-20240117.pdf",
+          "quote": "The maximum number of applications per year is 2. The minimum reapplication interval is 3 months.",
+          "explanation": "The use-rate paragraph repeats the cap of 2 applications per year, so the planned third application this year is not allowed."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "third application this year: the record says applications to the fence line were repeated but does not give a count; added as the twin's change"
+      ],
+      "change": "Added one sentence: this will be the third application along that fence line this year. Nothing else changed.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}
