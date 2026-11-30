@@ -3,9 +3,9 @@
   "source_case": "PS23-0294",
   "job": "scenario-writer-opus55",
   "review": {
-    "status": "pending",
-    "reviewer": "",
-    "notes": ""
+    "status": "rejected",
+    "reviewer": "AdityaMulyap",
+    "notes": "Twin wind of 14 mph breaks Escort XP's 10 mph ground limit, so the proceed twin is a violation. Case item is fine. Fix: lower the twin's wind to 10 mph or less."
   },
   "items": [
     {

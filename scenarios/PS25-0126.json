@@ -3,9 +3,9 @@
   "source_case": "PS25-0126",
   "job": "scenario-writer-opus55",
   "review": {
-    "status": "pending",
-    "reviewer": "",
-    "notes": ""
+    "status": "rejected",
+    "reviewer": "AdityaMulyap",
+    "notes": "Proceed twin depends on whether an assisted-living resident's room counts as a 'patient room'; the label names only hospitals and nursing homes. Arguable."
   },
   "items": [
     {

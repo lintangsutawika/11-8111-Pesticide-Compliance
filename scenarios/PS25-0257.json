@@ -3,9 +3,9 @@
   "source_case": "PS25-0257",
   "job": "scenario-writer-gpt55",
   "review": {
-    "status": "pending",
-    "reviewer": "",
-    "notes": ""
+    "status": "rejected",
+    "reviewer": "AdityaMulyap",
+    "notes": "Proceed twin (north wind, person on the porch, 100-foot offset) matches the real application, which the state cited as a violation."
   },
   "items": [
     {

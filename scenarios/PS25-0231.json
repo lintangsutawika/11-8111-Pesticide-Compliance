@@ -3,9 +3,9 @@
   "source_case": "PS25-0231",
   "job": "scenario-writer-gpt55",
   "review": {
-    "status": "pending",
-    "reviewer": "",
-    "notes": ""
+    "status": "rejected",
+    "reviewer": "AdityaMulyap",
+    "notes": "Proceed twin sprays Roundup over soybeans described only as LibertyLink; Roundup in-crop use needs glyphosate-tolerant beans. Case item is fine. Fix: describe the beans as glyphosate- and glufosinate-tolerant."
   },
   "items": [
     {

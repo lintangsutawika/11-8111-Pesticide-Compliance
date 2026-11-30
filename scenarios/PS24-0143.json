@@ -3,9 +3,9 @@
   "source_case": "PS24-0143",
   "job": "scenario-writer-opus55",
   "review": {
-    "status": "pending",
-    "reviewer": "",
-    "notes": ""
+    "status": "rejected",
+    "reviewer": "AdityaMulyap",
+    "notes": "Not clear-cut: the possible_violation verdict rests on wind direction toward sensitive plants or a home, with no stated speed or distance that breaks a binding label rule; the wind-direction lines on these labels are advice ('should')."
   },
   "items": [
     {

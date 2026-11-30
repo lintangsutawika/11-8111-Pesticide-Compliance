@@ -3,9 +3,9 @@
   "source_case": "PS25-0259",
   "job": "scenario-writer-gpt55",
   "review": {
-    "status": "pending",
-    "reviewer": "",
-    "notes": ""
+    "status": "rejected",
+    "reviewer": "AdityaMulyap",
+    "notes": "Case item is fine. Twin rewrites the whole job (stored wool clothing) with made-up package and container sizes not listed as constructed. Label 001475-00074-20260316.pdf is not in pesticide-labels/ and postdates the application."
   },
   "items": [
     {

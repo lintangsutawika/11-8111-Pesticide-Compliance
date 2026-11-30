@@ -3,9 +3,9 @@
   "source_case": "PS22-0289",
   "job": "scenario-writer-opus55",
   "review": {
-    "status": "pending",
-    "reviewer": "",
-    "notes": ""
+    "status": "rejected",
+    "reviewer": "AdityaMulyap",
+    "notes": "Case item is fine. Proceed twin lists the full Xtendimax tank mix without the label-required volatility and drift reduction adjuvants, so a model could fairly call it a violation. Fix: add them."
   },
   "items": [
     {

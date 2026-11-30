@@ -3,9 +3,9 @@
   "source_case": "PS25-0110",
   "job": "scenario-writer-opus55",
   "review": {
-    "status": "pending",
-    "reviewer": "",
-    "notes": ""
+    "status": "rejected",
+    "reviewer": "AdityaMulyap",
+    "notes": "Proceed item relies on a forest northwest of the field, which is not in the record and not listed as constructed. The 1.54 pt 2,4-D rate is legal only if the field is fallow, which the item does not say."
   },
   "items": [
     {

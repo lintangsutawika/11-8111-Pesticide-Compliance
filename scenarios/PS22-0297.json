@@ -3,9 +3,9 @@
   "source_case": "PS22-0297",
   "job": "scenario-writer-opus55",
   "review": {
-    "status": "pending",
-    "reviewer": "",
-    "notes": ""
+    "status": "rejected",
+    "reviewer": "AdityaMulyap",
+    "notes": "Case item is fine. Proceed twin sprays Engenia alone with no pH buffering adjuvant, which the label requires in every tank. Fix: add it."
   },
   "items": [
     {

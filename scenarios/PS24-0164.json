@@ -3,9 +3,9 @@
   "source_case": "PS24-0164",
   "job": "scenario-writer-gpt55",
   "review": {
-    "status": "pending",
-    "reviewer": "",
-    "notes": ""
+    "status": "rejected",
+    "reviewer": "AdityaMulyap",
+    "notes": "Verdicts are right, but the wording gives the answer away ('right in the path of that wind' / 'carries away from'). Fix: state only the compass directions."
   },
   "items": [
     {

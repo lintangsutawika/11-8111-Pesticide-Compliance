@@ -3,9 +3,9 @@
   "source_case": "PS24-0270",
   "job": "scenario-writer-gpt55",
   "review": {
-    "status": "pending",
-    "reviewer": "",
-    "notes": ""
+    "status": "rejected",
+    "reviewer": "AdityaMulyap",
+    "notes": "Case item needs two fixes. (1) The wind is only given from mid-morning on, but the job window starts at 6 AM. Spraying early, before the wind picks up, makes proceed defensible. State the wind for the whole window. (2) The Escort XP 10 mph limit applies to aerial, ground boom and boomless ground applications. For handheld applications the label only says 'Take precautions to minimize spray drift.' The item does not say how the spray is applied. Add the equipment (for example a truck-mounted boomless nozzle) and list it in constructed, since the record does not name it. Twin item is fine: both quotes are verbatim in the labels, and a 4 to 7 mph south wind meets both labels."
   },
   "items": [
     {

@@ -3,9 +3,9 @@
   "source_case": "PS25-0274",
   "job": "scenario-writer-gpt55",
   "review": {
-    "status": "pending",
-    "reviewer": "",
-    "notes": ""
+    "status": "rejected",
+    "reviewer": "AdityaMulyap",
+    "notes": "Near-duplicate of PS25-0272 (same applicator, field, date, rate and wind). Kept PS25-0272 only."
   },
   "items": [
     {

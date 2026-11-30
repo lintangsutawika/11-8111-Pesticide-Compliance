@@ -3,9 +3,9 @@
   "source_case": "PS25-0285",
   "job": "scenario-writer-opus55",
   "review": {
-    "status": "pending",
-    "reviewer": "",
-    "notes": ""
+    "status": "rejected",
+    "reviewer": "AdityaMulyap",
+    "notes": "Product-contamination case, which the guidelines say to skip; the twin's rate breach is invented."
   },
   "items": [
     {
