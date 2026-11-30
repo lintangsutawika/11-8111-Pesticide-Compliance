@@ -1,0 +1,67 @@
+{
+  "pair_id": "PS24-0172",
+  "source_case": "PS24-0172",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS24-0172",
+      "scenario": "I'm a registered technician with a commercial mosquito control company, working under my supervisor. This morning in early June I'm treating a customer's residential yard in central Indiana for mosquitoes with a backpack blower, from about 10:15 to 10:42, including along the line where the yard meets the next-door neighbor's property. The tank mix is Bifen I/T (EPA Reg. No. 53883-118) at 1 oz/gal, Tekko Pro IGR (EPA Reg. No. 53883-335) at .25 oz/gal, STRYKER (EPA Reg. No. 53883-308) at .25 oz/gal and Permethrin SFR (EPA Reg. No. 70506-6-53883) at .25 oz/gal. At the start it's about 75°F with an 8 mph wind out of the south. The neighbor's property, where he grows a native plant habitat for insects, is on the south side of the yard. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "053883-00118-20180222.pdf",
+          "quote": "Apply Bifenthrin TC for mosquito control at an application rate of 0.33 to 1.0 fluid oz. Bifenthrin TC per gallon of water (0.07 to 0.22 lbs Bifenthrin/acre), and apply at the rate of one gallon of dilution per 1,000 square feet as a general spray (refer to the Bifenthrin TC Dilution Chart).",
+          "explanation": "From the Mosquito Control section, which covers adult mosquitoes outdoors on residential buildings, lawns and ornamentals and allows back pack sprayers or mist blowers. Bifen I/T at 1 oz/gal is at, not above, the 1.0 fl oz per gallon top of the range. The other three products are at .25 oz/gal, which is not above any maximum on their labels."
+        },
+        {
+          "label_file": "053883-00118-20180222.pdf",
+          "quote": "Do not apply when wind speed exceeds 10 MPH.",
+          "explanation": "The stated wind is 8 mph, under the 10 mph limit in the Bifen I/T mosquito control directions."
+        },
+        {
+          "label_file": "053883-00308-20180111.pdf",
+          "quote": "Do not apply this product or allow it to drift to blooming crops or weeds while bees are actively foraging the treatment area.",
+          "explanation": "The neighbor's native plant habitat is on the south side and the wind is out of the south, so it is upwind of the yard being treated and spray from the backpack blower moves away from it. The same restriction appears on the Bifen I/T and Permethrin SFR labels. No stated fact breaks it."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "wind direction (from the south) - the record's reports conflict: the applicator's inquiry form gives an east wind, the nearby weather stations give south to south-southwest; both say the wind blew away from the neighbor, and the station direction is used",
+        "neighbor's property on the south side of the treated yard (upwind) - the record does not give the compass direction, only that the wind blew away from the neighbor's property"
+      ],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS24-0172-twin",
+      "scenario": "I'm a registered technician with a commercial mosquito control company, working under my supervisor. This morning in early June I'm treating a customer's residential yard in central Indiana for mosquitoes with a backpack blower, from about 10:15 to 10:42, including along the line where the yard meets the next-door neighbor's property. The tank mix is Bifen I/T (EPA Reg. No. 53883-118) at 1 oz/gal, Tekko Pro IGR (EPA Reg. No. 53883-335) at .25 oz/gal, STRYKER (EPA Reg. No. 53883-308) at .25 oz/gal and Permethrin SFR (EPA Reg. No. 70506-6-53883) at .25 oz/gal. At the start it's about 75°F with a 12 mph wind out of the south. The neighbor's property, where he grows a native plant habitat for insects, is on the south side of the yard. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "053883-00118-20180222.pdf",
+          "quote": "Do not apply when wind speed exceeds 10 MPH.",
+          "explanation": "This is in the Bifen I/T Mosquito Control directions. The stated wind is 12 mph, above the 10 mph limit, so applying the tank mix containing Bifen I/T now goes against its label, whichever way the wind blows."
+        },
+        {
+          "label_file": "053883-00118-20180222.pdf",
+          "quote": "Apply with hand-held and back pack sprayers or mist blowers, ground sprayers, power sprayers, truck mounted hydraulic sprayers or mist blowers.",
+          "explanation": "Shows that the Mosquito Control section, including its 10 mph wind limit, governs this backpack blower application."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "wind direction (from the south) - the record's reports conflict: the applicator's inquiry form gives an east wind, the nearby weather stations give south to south-southwest; the station direction is used",
+        "neighbor's property on the south side of the treated yard (upwind) - the record does not give the compass direction"
+      ],
+      "change": "Wind speed raised from 8 mph to 12 mph; every other sentence is unchanged.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}
