@@ -1,0 +1,341 @@
+                    This record was generated on November 30, 2026, 10:14 AM EST. Information displayed may contain errors or omissions.
+                                     Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS25-0134
+    Agency         Office of Indiana State Chemist
+
+  Department       Pesticide
+
+   Originated      06/03/2025
+
+  Assigned To      Adam Brockman
+
+     Status        Closed
+
+
+Involved Parties
+              Complainant             Bruce Rieger
+                                      Sellersburg, IN 47172
+
+              Respondent              Lance R Relyea
+                                      New Haven, IN 46774
+
+              Respondent              G & T SVCS Inc
+              Business                New Haven, IN 46774
+
+
+
+Overviews
+  07/07/2026 Investigation Summary
+             On June 3, 2025 Bruce Rieger contacted OISC to state that he believes herbicide is running off site from a Duke Energy
+             Substation, onto his property. Mr. Rieger stated that it appears the herbicide is running off the Duke property and is injuring his
+             grass and his neighbors grass. A site visit was conducted on June 4, 2025 where photos and residue samples were collected. The
+             OISC Residue Lab analyzed the residue samples for Esplanande 200 SC(Active Ingredient Indaziflam), Plateau (Active Ingredient
+             Imazapic), and RoundUp Pro Concentrate (Active Ingredient Glyphosate). Active ingredients from Mr. Relyea's application were
+             detected in both Off-Target residue samples.
+                Submitted By:                     Garret A. Creason
+                Role:                             Investigator
+
+  09/01/2026 Disposition Summary
+             Lance R. Relyea was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow label
+             directions regarding runoff. A warning was assessed per IC 15-16-5-66(b). Consideration was given to the fact Lance R. Relyea
+             cooperated during the investigation and this was their first violation of this nature.
+                Submitted By:                     Aaron P. Kreider
+                Role:                             Compliance Officer
+
+
+Chronology of Events
+  06/03/2025 Intake Referral Filed
+                 On June 3, 2025 Bruce Rieger contacted OISC to state that he believes herbicide is running off site from a Duke Energy
+                 Substation, onto his property. Mr. Rieger stated that it appears the herbicide is running off the Duke property and is injuring
+                 his grass and his neighbors grass.
+                Original Event:                   Intake Referral (Pesticide) #3740
+                Complainant:                      Bruce Rieger
+                Respondent:                       Unknown
+                Submitted By:                     Garret A. Creason
+                Assigned To:                      Adam Brockman
+
+  06/03/2025 Investigator Called Complainant
+                Communication
+                    I spoke with Rieger and set up a time to come out to his property.
+                Original Event:                   Investigation Activity (Pesticide) #8537
+                Subject:                          Bruce Rieger
+                Submitted By:                     Adam Brockman
+
+  06/03/2025 Case Created
+           Original Event:                 Case PS25-0134
+           Submitted By:                   Garret A. Creason
+           Assigned To:                    Adam Brockman
+
+06/04/2025 Residue Samples Collected
+           Original Event:         Residue Collection #332151 (25-4-0136 7)
+           Client:                 Bruce Rieger
+           Submitted By:           Adam Brockman
+           Sample:                 25-4-0136 7 | Soil; Comp; 2-4"; Target
+           Sample:                 25-4-0137 9 | Veg; Comp; Target
+           Sample:                 25-4-0138 0 | Soil; Comp; 2-4"; OFF-T
+           Sample:                 25-4-0139 8 | Veg; Comp; OFF-T
+
+06/04/2025 Investigator Met with Complainant
+           Photographs
+               Photos taken from complainants property.
+                     Attachments
+
+
+
+
+                             File 172818        File 172833          File 172839      File 172845   File 172846   File 172847
+
+
+
+
+                             File 172848        File 172849          File 172850      File 172851   File 172852   File 172853
+
+
+
+
+                             File 172854        File 172855          File 172856      File 172857   File 172858   File 172859
+
+
+
+
+                             File 172860        File 172862          File 172863      File 172864   File 172865   File 172866
+
+           Original Event:                 Investigation Activity (Pesticide) #8542
+           Subject:                        Bruce Rieger
+           Submitted By:                   Adam Brockman
+
+06/04/2025 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #3050
+           Client:                   Bruce Rieger
+           Firm Representative:      Bruce Rieger
+           Submitted By:             Adam Brockman
+           Attachments:              File 172867; 0134.pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6QL/1olS/1oqo/IYb/gzCZGkbDSxjNVhUuk5G4kD99jBlOipoc
+                                            qtmrjES19J8-
+
+
+06/04/2025 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #981
+           Submitted By:             Adam Brockman
+           Target Analyte:           Esplande
+           Target Analyte:           Plateau
+           Target Analyte:           Round Up
+          PPLS Labels:                    000241-00365-20231130.pdf
+                                            https://www3.epa.gov/pesticides/chem_search/ppls/000241-00365-20231130.pdf
+
+                                          000432-01516-20220921.pdf
+                                            https://www3.epa.gov/pesticides/chem_search/ppls/000432-01516-20220921.pdf
+
+                                          000524-00529-20241120.pdf
+                                            https://www3.epa.gov/pesticides/chem_search/ppls/000524-00529-20241120.pdf
+
+          Attachments:                    File 192155; DukeEnergyChemicalReport_2026-02-17_14-02-38.xlsx
+                                             https://ocm.oisc.purdue.edu/p/f/i/6QL/1olS/1opm/NZh/rvSVUPFBBVVLj2b.b9K_CCok0WWSc
+                                                 76vLl5W6ietC6w-
+
+
+02/10/2026 Investigator Called Unknown Subject
+          Communication
+              I spoke with the Beverly at Duke Energy who is in the new construction team. She advised that they are working on my
+              requests to locate who conducted any applications in questions. It should be noted that I have reached out to Duke as well as
+              Wabash Valley Power Association multiple times in regards to this issue and have not to date been provided any additional
+              information in this matter.
+          Original Event:                 Investigation Activity (Pesticide) #9520
+          Submitted By:                   Adam Brockman
+
+02/10/2026 New Respondent Identified
+           Original Event:         Investigation Change #797
+           Respondent:             Duke Energy
+           Submitted By:           Adam Brockman
+
+02/17/2026 Investigator Received Fax/Email from Business
+          Records
+              Application information provided by G&T Services for work done at the Duke Energy site.
+                    Attachments
+                        File 199891; G&T Application.pdf
+                           https://ocm.oisc.purdue.edu/p/f/i/6QL/1olS/1wYa/Q03/piQuq0je28ISE8cG41axwE4KJasPkuZWjCpMLiWvSno-
+
+          Original Event:                 Investigation Activity (Pesticide) #10145
+          Subject:                        Lance R Relyea
+          Submitted By:                   Garret A. Creason
+
+06/11/2026 Received Residue Lab Report Current
+          Investigatory Summary
+              The OISC Residue Lab analyzed the residue samples for Esplanande 200 SC(Active Ingredient Indaziflam), Plateau (Active
+              Ingredient Imazapic), and RoundUp Pro Concentrate (Active Ingredient Glyphosate). Active ingredients from Mr. Relyea's
+              application were detected in both Off-Target samples.
+           First Page of Lab Report
+
+
+
+
+           Original Event:                   Residue Lab Report #362074 (332151-R3831)
+           Submitted By:                     SYSTEM
+           Lab Report:                       Lab Report 332151-R3831.pdf
+
+07/07/2026 Investigation Activity
+           Label Use
+               A Label review of Esplanande 200 SC(Active Ingredient Indaziflam), Plateau (Active Ingredient Imazapic), and RoundUp Pro
+               Concentrate (Active Ingredient Glyphosate) was conducted.
+
+               Esplanade was detected in samples collected from the complainant's off-target field. This finding constitutes a potential
+               violation of the Esplanade use restriction, which states:
+
+               "Do not apply or otherwise permit this product or sprays containing this product to come into contact with any non-target
+               crop or desirable plants growing outside the treatment site."
+                     Attachments
+                         File 199888; Esplanade.pdf
+                            https://ocm.oisc.purdue.edu/p/f/i/6QL/1olS/1wY7/Q00/GvN5DIDa55XDvu3x23Ib8t25ZOu.acF82wzM8.8mc20-
+
+                             File 199889; Plataeu.pdf
+                                https://ocm.oisc.purdue.edu/p/f/i/6QL/1olS/1wY7/Q01/JMZ2TD43.Y.NRlG.joEfbbXydufblHOfaBl5UbbgzHU-
+
+                             File 199890; Round Up Pro Concentrate.pdf
+                                https://ocm.oisc.purdue.edu/p/f/i/6QL/1olS/1wY7/Q02/vE4qYhuQtSVb.BIsY.9iZ7pjr6vjHr8q_uvpPWuoEIA-
+
+           Original Event:                   Investigation Activity (Pesticide) #10144
+           Subject:                          G & T SVCS Inc
+           Submitted By:                     Garret A. Creason
+           PPLS Labels:                      000241-00365-20231130.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/000241-00365-20231130.pdf
+
+                                             000524-00529-20250722.pdf
+                                               https://www3.epa.gov/pesticides/chem_search/ppls/000524-00529-20250722.pdf
+
+
+07/07/2026 New Respondent Identified
+           Original Event:         Investigation Change #886
+           Respondent:             G & T SVCS Inc
+           Submitted By:           Garret A. Creason
+
+07/07/2026 New Respondent Identified
+           Original Event:         Investigation Change #887
+           Respondent:             Lance R Relyea
+           Submitted By:           Garret A. Creason
+09/01/2026 Proposed Judgement; Warning
+            Warning
+                 Lance R. Relyea was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow
+                 label directions regarding runoff. A warning was assessed per IC 15-16-5-66(b). Consideration was given to the fact Lance R.
+                 Relyea cooperated during the investigation and this was their first violation of this nature.
+            Original Event:                   Judgement #2256
+            Primary:                          Lance R Relyea
+            Business:                         G & T SVCS Inc
+            Submitted By:                     Aaron P. Kreider
+            Legal Citation:                   IC 15-16-5-65(2)
+
+09/10/2026 Notice of Proposed Enforcement Mailed to Target
+              Disclosure Notice sent via regular mail and email to Lance Relyea. A copy was emailed to G & T Services also.
+            Original Event:                   Outgoing Mail #5657
+            To:                               Lance R Relyea
+            Submitted By:                     Joni D. Herman
+            Enclosed:                         Notice of Proposed Enforcement
+            Attachments:                      File 205256; PS25-0134 Disclosure Notice to Lance R. Relyea 9-10-26 - Warning.docx
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6QJ/1olS/1yzj/RoA/V5M9TmahaPWUgxqK8BRu9INCs8Oh8
+                                                     RB3qZN8ZYHCjOI-
+
+                                              File 205257; PS25-0134 EMAIL Disclosure Notice to Lance R. Relyea 9-10-26.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6QJ/1olS/1yzj/RoB/FJ4RQjr6_s_Qy0rUsgo21XWTm4_YSD
+                                                     Wp2Zf2ebeMQ00-
+
+
+09/25/2026 Judgement; Warning
+            Warning
+                 Lance R. Relyea was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow
+                 label directions regarding runoff. A warning was assessed per IC 15-16-5-66(b). Consideration was given to the fact Lance R.
+                 Relyea cooperated during the investigation and this was their first violation of this nature.
+            Original Event:                   Judgement #2288
+            Primary:                          Lance R Relyea
+            Business:                         G & T SVCS Inc
+            Submitted By:                     Aaron P. Kreider
+            Legal Citation:                   IC 15-16-5-65(2)
+
+09/28/2026 Notice of Enforcement Mailed to Target
+              Final Determination Notice was sent to Lance Relyea via certified mail. A copy was also emailed to G & T Services.
+            Original Event:                   Outgoing Mail #5715
+            To:                               Lance R Relyea
+            Submitted By:                     Jacob A. Hatfield
+            USPS:                             7016 3010 0000 7443 5119
+            Enclosed:                         Notice of Enforcement
+            Attachments:                      File 206331; PS25-0134 Final Enf to Lance R. Relyea 9-28-26 - Warning Email.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6QJ/1olS/1yVx/RFV/m1fAGzyHjEZUgDlu1kr6kq8YXOppxqlY
+                                                     lRi7pOhNi9U-
+
+                                              File 206318; PS25-0134 Final Enf to Lance R. Relyea 9-28-26 - Warning.docx
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6QJ/1olS/1yVx/RFI/nVW7fZB7jdHwzyYKIA88SwI7BKX0o4h
+                                                     3JlwN4xrtHwY-
+
+
+10/06/2026 Received Mail Confirmation for Target
+           Original Event:          Compliance Receipt #3429
+           Subject:                 Lance R Relyea
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7016 3010 0000 7443 5119
+           Received:                10/06/2026
+           Attachments:             File 207099; CM 7016 3010 0000 7443 5119 - Lance R. Relyea - PS25-0134 - Received 10-6-
+                                         2026.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6QJ/1olS/1zdq/RSj/yPGLZUoTpSXniFIKg_0aDMcf_2dKN37l
+                                           85D9hQh5RI4-
+
+                                              File 207100; CM 7016 3010 0000 7443 5119 - Lance R. Relyea - PS25-0134 - USPS Tracking
+                                                   Received 10-6-2026.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6QJ/1olS/1zdq/RSk/q0cdOWgErtT7KmQLTCKOo83FUNeqt
+                                                     kAeKTAQYoyKCDU-
+
+
+10/28/2026 Notice of Case Closure Mailed to Complainant
+              Original Event:                    Outgoing Mail #5806
+              To:                                Bruce Rieger
+              Submitted By:                      Jacob A. Hatfield
+              Enclosed:                          Notice of Case Closure
+              Attachments:                       File 207796; PS25-0134 - Bruce Rieger - Case Closed Letter 10-28-2026.docx
+                                                    https://ocm.oisc.purdue.edu/p/f/i/6QJ/1olS/1zwF/S3y/xKztRBZfY22EGW.Fp7Ke7AWbRHDPj6
+                                                        NOs1Mvz5vvPeU-
+
+
+  10/28/2026 Notice of Case Closure Mailed to Target
+                A case-closed notification was also sent via email to Mr. Relyea.
+              Original Event:                    Outgoing Mail #5807
+              To:                                Lance R Relyea
+              Submitted By:                      Jacob A. Hatfield
+              Enclosed:                          Notice of Case Closure
+              Attachments:                       File 207797; PS25-0134 - Lance R. Relyea - Case Closed Letter 10-28-2026.docx
+                                                    https://ocm.oisc.purdue.edu/p/f/i/6QJ/1olS/1zwG/S3z/UvuHXp09EWFBzx96J7zxeic8Y.fTFvW
+                                                        O1u7ylUDnQTY-
+
+
+
+Chain of Custody
+  06/04/2025 Sample 25-4-0136 7
+             Original Event:                     Chain of Custody #18485 (25-4-0136 7)
+             06/04/2025 11:00:                   Sample Collected by Adam Brockman (Intact)
+             06/06/2025 11:09:                   Sample Delivered to Kylo (Intact)
+             06/09/2025 10:14:                   Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/04/2025 Sample 25-4-0137 9
+             Original Event:                     Chain of Custody #18486 (25-4-0137 9)
+             06/04/2025 11:00:                   Sample Collected by Adam Brockman (Intact)
+             06/06/2025 11:09:                   Sample Delivered to Kylo (Intact)
+             06/09/2025 10:14:                   Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/04/2025 Sample 25-4-0138 0
+             Original Event:                     Chain of Custody #18487 (25-4-0138 0)
+             06/04/2025 11:00:                   Sample Collected by Adam Brockman (Intact)
+             06/06/2025 11:09:                   Sample Delivered to Kylo (Intact)
+             06/09/2025 10:14:                   Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/04/2025 Sample 25-4-0139 8
+             Original Event:                     Chain of Custody #18488 (25-4-0139 8)
+             06/04/2025 11:00:                   Sample Collected by Adam Brockman (Intact)
+             06/06/2025 11:09:                   Sample Delivered to Kylo (Intact)
+             06/09/2025 10:14:                   Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 11/30/2026)
+No holds found
+
+
+                   This record was generated on November 30, 2026, 10:14 AM EST. Information displayed may contain errors or omissions.
+                                    Official records may only be obtained directly from the Office of Indiana State Chemist.
+

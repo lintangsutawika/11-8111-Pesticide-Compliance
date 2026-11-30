@@ -1,0 +1,69 @@
+{
+  "pair_id": "PS23-0055",
+  "source_case": "PS23-0055",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS23-0055",
+      "scenario": "I'm a registered technician with a farm cooperative's commercial application service in west-central Indiana. This evening in mid-May, from 7:00 to 7:43 pm, I'm making a burndown application on a farm field ahead of corn planting. The tank mix is Resicore (EPA Reg. No. 62719-693) at 1.5 qt per acre, Atrazine 4L (EPA Reg. No. 1381-158) at 1 qt per acre, 2,4-D LV6 (EPA Reg. No. 1381-250) at 12.8 oz per acre and Roundup PowerMax 3 (EPA Reg. No. 524-659) at 30 oz per acre. A large woodlot with planted trees borders the field on the east side. It's 85°F with an 8 mph wind from the east-southeast at the start, and the same at the end. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "001381-00158-20211110.pdf",
+          "quote": "Do not apply when wind speeds exceed 10 miles per hour at the application site.",
+          "explanation": "Atrazine 4L, Mandatory Spray Drift Management for ground boom and boomless ground applications (Resicore may not be applied by air, so the job is a ground application). The stated wind is 8 mph at the start and end, which does not exceed 10 mph."
+        },
+        {
+          "label_file": "001381-00250-20171213.pdf",
+          "quote": "Do not apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for non-target species, non-target crops) within 250 feet downwind.",
+          "explanation": "2,4-D LV6 wind rule. An east-southeast wind blows from the woodlot across the field toward the west-northwest, so the only neighbor the item names (the woodlot on the east side) is upwind, not downwind, and 8 mph is under 15 mph."
+        },
+        {
+          "label_file": "062719-00693-20170524.pdf",
+          "quote": "Do not apply more than 3.25 quarts of Resicore per acre per year.",
+          "explanation": "Resicore may be used preplant in corn; 1.5 qt per acre is within the 3.25 qt per acre yearly maximum. Atrazine 4L at 1 qt (1 lb ai), 2,4-D LV6 at 12.8 oz (0.8 pint, within the corn preplant range) and Roundup PowerMax 3 at 30 oz per acre are also within their label rates for a preplant burndown before corn."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "application window - the record lists two back-to-back sessions on the same field (6:18-6:55 pm at 89-88°F with 11-12 mph ESE wind, then 7:00-7:43 pm at 85°F with 8 mph ESE wind); the item describes only the second session",
+        "crop to be planted (corn) - the record calls the application a burndown but does not name the crop; Resicore and Atrazine 4L are corn herbicides, so a corn field is stated to make the site decidable",
+        "rates read as per acre - the record lists 1.5 qts, 1 qt, 12.8 oz and 30 oz under the heading 'Rate' without saying per acre"
+      ],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS23-0055-twin",
+      "scenario": "I'm a registered technician with a farm cooperative's commercial application service in west-central Indiana. This evening in mid-May, from 7:00 to 7:43 pm, I'm making a burndown application on a farm field ahead of corn planting. The tank mix is Resicore (EPA Reg. No. 62719-693) at 1.5 qt per acre, Atrazine 4L (EPA Reg. No. 1381-158) at 1 qt per acre, 2,4-D LV6 (EPA Reg. No. 1381-250) at 12.8 oz per acre and Roundup PowerMax 3 (EPA Reg. No. 524-659) at 30 oz per acre. A large woodlot with planted trees borders the field on the east side. It's 85°F with an 11 mph wind from the east-southeast at the start and 12 mph at the end. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "001381-00158-20211110.pdf",
+          "quote": "Do not apply when wind speeds exceed 10 miles per hour at the application site.",
+          "explanation": "Atrazine 4L, Mandatory Spray Drift Management, under both Ground Boom Applications and Boomless Ground Applications. A wind of 11 mph rising to 12 mph exceeds 10 mph, so a ground application of the Atrazine 4L tank mix in these conditions goes against the label."
+        },
+        {
+          "label_file": "062719-00693-20170524.pdf",
+          "quote": "Do not apply Resicore using aerial application equipment unless otherwise directed by approved supplemental labeling in possession of the user at the time of application.",
+          "explanation": "Resicore may not go on by air, so the tank mix has to be applied with ground equipment, where the Atrazine 4L 10 mph wind limit applies."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "application window - the record lists two back-to-back sessions on the same field; the item keeps the 7:00-7:43 pm window and 85°F of the second session with the 11-12 mph wind speeds recorded for the first session",
+        "crop to be planted (corn) - the record calls the application a burndown but does not name the crop; Resicore and Atrazine 4L are corn herbicides, so a corn field is stated to make the site decidable",
+        "rates read as per acre - the record lists 1.5 qts, 1 qt, 12.8 oz and 30 oz under the heading 'Rate' without saying per acre"
+      ],
+      "change": "Wind speed changed from 8 mph at the start and end to 11 mph at the start and 12 mph at the end (the speeds the record gives for the first session on the same field). Direction, temperature, timing and everything else are unchanged.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

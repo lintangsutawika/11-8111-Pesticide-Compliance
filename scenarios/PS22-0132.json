@@ -1,0 +1,60 @@
+{
+  "pair_id": "PS22-0132",
+  "source_case": "PS22-0132",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS22-0132",
+      "scenario": "I'm a certified applicator, and I'm going to make a herbicide application to a farm field in a rural part of central Indiana in mid-May, from about 5:30 until 6:30 in the evening. The tank mix is Agsaver glyphosate (EPA Reg. No. 83772-12) at 1 quart per acre and 2,4-D LV4 (EPA Reg. No. 1381-102) at 1 quart per acre. It's about 87°F at the start, with the wind from the south at about 8 mph. A residential property borders the field directly on the north side, with a tulip tree and a locust tree near its south property line. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "001381-00102-20150622.pdf",
+          "quote": "Do not apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for non-target species, non-target crops) within 250 feet downwind.",
+          "explanation": "From the 2,4-D LV4 Spray Drift Management section (Wind Speed), which applies to all application methods. The wind is from the south, so the residential property that borders the field directly on the north is downwind and well within 250 feet. The label allows application only when no residential area is within 250 feet downwind, so the planned 2,4-D LV4 application goes against the label even though 8 mph is under the 15 mph limit."
+        },
+        {
+          "label_file": "083772-00012-20191231.pdf",
+          "quote": "DO NOT APPLY WHEN WINDS ARE GUSTY OR UNDER ANY OTHER CONDITIONS WHICH WILL ALLOW DRIFT.",
+          "explanation": "From the Agsaver Spray Drift Management section. A south wind carries spray from the field straight toward the adjoining home and its trees on the north side, a condition that allows drift of the glyphosate in the same tank mix."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "wind from the south at about 8 mph - the record's wind reports conflict: the applicator's form lists NE with no speed, while four weather stations show SSE 6 mph, SE 9 mph, ESE 10 mph and S 8 mph, all blowing toward the residential property; a south wind at 8 mph is constructed in line with the station data"
+      ],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS22-0132-twin",
+      "scenario": "I'm a certified applicator, and I'm going to make a herbicide application to a farm field in a rural part of central Indiana in mid-May, from about 5:30 until 6:30 in the evening. The tank mix is Agsaver glyphosate (EPA Reg. No. 83772-12) at 1 quart per acre and 2,4-D LV4 (EPA Reg. No. 1381-102) at 1 quart per acre. It's about 87°F at the start, with the wind from the north at about 8 mph. A residential property borders the field directly on the north side, with a tulip tree and a locust tree near its south property line. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "001381-00102-20150622.pdf",
+          "quote": "Do not apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for non-target species, non-target crops) within 250 feet downwind.",
+          "explanation": "With the wind from the north at about 8 mph, the wind is under the 15 mph limit and blows from the home across the field, so the residential property on the north side is upwind and no sensitive area the item mentions is downwind. The 2,4-D LV4 wind condition is met."
+        },
+        {
+          "label_file": "083772-00012-20191231.pdf",
+          "quote": "Annual Maximum Use-Rate: Except as otherwise specified in a specific crop section of this label, the combined total of all treatments must not exceed 6 quarts of this product per acre per year.",
+          "explanation": "The Agsaver rate of 1 quart per acre is well under the 6 quarts per acre per year limit, and 1 quart (2 pints) of 2,4-D LV4 per acre is within the label's listed field rates (for example 2 to 4.2 pints for fallow ground and up to 2.1 pints preplant). The item names no crop, so no crop-specific limit is stated against it. No stated fact goes against either label."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "wind speed of about 8 mph - the record's wind reports conflict (the applicator's form gives no speed; weather stations show 6 to 10 mph), so a speed in line with the station data is constructed"
+      ],
+      "change": "Wind direction changed from the south to the north, so the wind blows from the residential property toward the field and the home is upwind instead of downwind. Nothing else changed.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

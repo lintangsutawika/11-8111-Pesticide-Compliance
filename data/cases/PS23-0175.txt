@@ -1,0 +1,489 @@
+                     This record was generated on November 30, 2026, 10:25 AM EST. Information displayed may contain errors or omissions.
+                                      Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS23-0175
+    Agency          Office of Indiana State Chemist
+
+  Department        Pesticide
+
+   Originated       05/27/2023
+
+  Assigned To       Elizabeth C. Carter
+
+     Status         Closed
+
+
+Involved Parties
+              Complainant                 Joshua J Freed
+                                          West Point, IN 47992
+
+                Applicator                Andrew F Rosenbaum
+                                          Meridian, MS 39301
+
+              Respondent                  HD Machines LLC
+                                          Meridian, MS 39301
+
+
+
+Overviews
+  09/25/2023 Investigation Summary
+             On May 26, 2023, Mr. Joshua Freed contacted the Office of the Indiana State Chemist (OISC) to report a herbicide application
+             made to the railroad right-of-way (ROW) had yellowed, stunted and killed his adjacent soybeans.
+                 On May 31, 2023, I met with Mr. Freed at the soybean field in question. During previous research, I learned that the ROW near the
+                 Freed soybean field was 44 foot from center of the railroad. (This information was provided by the Track Supervisor for Norfolk
+                 Southern, Mr. Daniel Huber.) Upon inspecting the field, I observed soybeans planted near the railroad tracks. Using the 44 foot
+                 right of way value, I estimated that approximately half of the perimeter pass (roughly 12-13 rows) was planted in the railroad's
+                 ROW. In this perimeter pass, I observed yellowing and stunting of the soybeans. Symptoms seemed to diminish in the field as you
+                 moved away from the tracks. I took photos of the site and collected multiple soybeans for submission to Purdue Plant and Pest
+                 Diagnostic Lab (PPDL). I also collected soil and soybean samples for the OISC Residue Lab. Since my measurements were
+                 approximate, I was especially careful when sampling to be clearly out the railroad's ROW.
+                 The PPDL report stated in part, "Soybean plants are stunted and show chlorosis of the newer leaves. Some of the soybean leaves
+                 in the affected area also have reddish veins on the underside of leaves. These symptoms are characteristic of exposure to ALS
+                 herbicides such as Oust Extra (sulfometuron +metsulfuron)..."
+                 According to the PII supplied by Matt Griffith, Andrew Rosenbaum applied Oust Extra (EPA reg: 352-622, AI: sulfometuron-methyl,
+                 Esplanade (EPA reg: 432-1516, AI: Indaziflam), and Credit 41 Extra (EPA reg: 71368-20, AI: glyphosate) on May 16, 2023 to the
+                 railroad ROW.
+                 The OISC Residue Lab found the active ingredient in Esplanade (Indaziflam) and Oust Extra (sulfometuron-methyl) in the off target
+                 samples near the edge of the Freed soybean field. Credit 41 Extra (glyphosate) was not analyzed for because Freed had applied
+                 glyphosate to his field earlier in the year.
+                 The Esplanade label stated the following in part, "Do not apply or otherwise permit this product or sprays containing this product
+                 to come into contact with any non-target crop or desirable plants growing outside the treatment site."
+                 Submitted By:                      Elizabeth C. Carter
+                 Role:                              Investigator
+                 Drift:                             Confirmed
+
+  09/27/2023 Disposition Summary
+             HD Machines was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow label
+             directions regarding drift to non-target areas. Consideration was given to the fact a general use pesticide caused an adverse
+             effect.
+                 Andrew Rosenbaum was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow
+                 label directions regarding drift to non-target areas. A civil penalty in the amount of $500.00 was assessed for this violation.
+                 However, the civil penalty was reduced to $400.00. Consideration was given to the fact Mr. Rosenbaum cooperated during the
+                 investigation and this was his first violation of similar nature. Consideration was also given to the fact a general use pesticide
+                 caused an adverse effect.
+                 Submitted By:                      George Saxton
+                 Role:                              Compliance Officer
+Chronology of Events
+  05/26/2023 Intake Referral Filed
+                 Complainant stated a herbicide application made to the railroad right-of-way has yellowed, stunted and killed his adjacent
+                 soybeans.
+               Original Event:                  Intake Referral (Pesticide) #3052
+               Complainant:                     Joshua J Freed
+               Respondent:                      Unknown
+               Submitted By:                    Joseph D. Becovitz
+               Assigned To:                     Elizabeth C. Carter
+
+  05/27/2023 Case Created
+             Original Event:                    Case PS23-0175
+             Submitted By:                      Joseph D. Becovitz
+             Assigned To:                       Elizabeth C. Carter
+
+  05/30/2023 Investigator Sent Fax/Email to Business
+               Communication
+                   In the email below, Mr. Daniel Huber, the Track Supervisor for Norfolk Southern, reported that the ROW near the Freed
+                   soybean field was 44 foot from center of the railroad. Mr. Huber also supplied application information/ pesticide product
+                   information.
+                         Attachments
+
+
+
+
+                                 File 125661
+
+               Original Event:                  Investigation Activity (Pesticide) #6302
+               Subject:                         Daniel Huber
+               Submitted By:                    Elizabeth C. Carter
+05/31/2023 Investigator Met with Farmer
+           Interaction
+               On May 31, 2023, I met with Mr. Josh Freed at the soybean field in question. The field was located immediately adjacent
+               (northeast) of the railroad tracks just outside of West Point, Indiana. See aerial image below.
+               Mr. Freed reported that approximately a week ago, he noticed his soybeans were 'dying off' near the railroad tracks but
+               healthy in other areas. He said this was a recurring problem for him. He stated he planted his soybeans on April 18, 2023 and
+               had applied Matador, 2,4-D, and glyphosate prior to planting.
+               Upon inspecting the field, I observed soybeans planted near the railroad tracks. Using the 44 foot right of way value given to
+               me my Mr. Huber, I estimated that approximately half of the perimeter pass (roughly 12-13 rows) was planted in the railroad's
+               ROW. In the perimeter pass, I observed yellowing and stunting of the soybeans. Symptoms seemed to diminish in the field as
+               you moved away from the tracks.
+               I took photos of the site and collected multiple soybeans for submission to Purdue Plant and Pest Diagnostic Lab (PPDL). I
+               also collected soil and soybean samples for the OISC Residue Lab. Since my measurements were approximate, I was
+               especially careful when sampling to be clearly out the railroad's ROW.
+                     Attachments
+
+
+
+
+                             File 125725         File 125726         File 125727         File 125728         File 125729          File 125730
+
+
+
+
+                             File 125731         File 125660
+
+           Original Event:                 Investigation Activity (Pesticide) #6287
+           Subject:                        Joshua J Freed
+           Submitted By:                   Elizabeth C. Carter
+
+05/31/2023 Residue Samples Collected
+           Original Event:         Residue Collection #269080 (23-4-1277 9)
+           Client:                 Joshua J Freed
+           Submitted By:           Elizabeth C. Carter
+           Sample:                 23-4-1277 9 | Soil; Ctrl; 2-4"; Farm field
+           Sample:                 23-4-1278 0 | Veg; Ctrl; Farm field
+           Sample:                 23-4-1279 8 | Soil; Grab; 2-4"; OFF-T
+           Sample:                 23-4-1280 8 | Veg; Grab; OFF-T
+           Sample:                 23-4-1281 2 | Soil; Grab; 2-4"; Target
+           Sample:                 23-4-1282 0 | Veg; Grab; Target
+
+05/31/2023 External Lab Sample Collected
+           Original Event:          External Lab Sample Collection #269254 (X23-2E2E86)
+           Client:                  Joshua J Freed
+           Submitted By:            Elizabeth C. Carter
+           Lab:                     Purdue Plant and Pest Diagnostic Laboratory
+           Sample:                  X23-2E2E86 | I collected several soybean plants for submission to PPDL.
+           Attachments:             File 125659; PPDL submission- Carter OISC-Freed 23-0175.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6QL/17Xo/182O/wGL/Z89SGMhW6gv.2i93DL0aGOrXvdnXO
+                                           6hSalh.spFp8ZY-
+
+
+05/31/2023 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #1637
+           Client:                   Joshua J Freed
+           Firm Representative:      Josh Freed
+           Submitted By:             Elizabeth C. Carter
+           Photos:
+                                                  File 125732
+
+05/31/2023 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #714
+           Submitted By:             Elizabeth C. Carter
+           Target Analyte:           esplanade
+           Target Analyte:           Oust Extra
+           Target Analyte:           Credit 41 Extra
+           PPLS Labels:              000432-01516-20220921.pdf
+                                        https://www3.epa.gov/pesticides/chem_search/ppls/000432-01516-20220921.pdf
+
+                                              071368-00020-20200414.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/071368-00020-20200414.pdf
+
+
+06/01/2023 Received External Lab Report
+              The PPDL report stated in part, " Soybean plants are stunted and show chlorosis of the newer leaves. Some of the soybean
+              leaves in the affected area also have reddish veins on the underside of leaves. These symptoms are characteristic of exposure
+              to ALS herbicides such as Oust Extra (sulfometuron +metsulfuron), Alligare Ecomazapyr (imazapyr) and Alligare MSM
+              (metsulfuron)."
+             Original Event:                  External Lab Report #269562 (X23-2E2E86)
+             Submitted By:                    Elizabeth C. Carter
+             Sample:                          X23-2E2E86
+             Attachments:                     File 126032; PPDL Final Freed.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6QL/17Xo/187M/wMM/.xAXiYwW.5CGiZjtbLqbF1De8ElamD
+                                                     1M9kNGUgepuB8-
+
+
+06/01/2023 Investigator Sent Fax/Email to Business
+             Communication
+                 On June 1, 2023, I emailed Julian Metts, Logistics Coordinator for HD Machines, the Pesticide Investigation Inquiry. He
+                 forwarded on the information to Matt Griffith.
+             Original Event:                  Investigation Activity (Pesticide) #6348
+             Subject:                         Matt Griffith
+             Submitted By:                    Elizabeth C. Carter
+
+06/01/2023 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #1646
+           Client:                   Matt Griffith
+           Firm Representative:      Julian Metts/ Matt Griffith
+           Submitted By:             Elizabeth C. Carter
+           Photos:
+
+
+
+
+                                                  File 126167
+
+06/08/2023 Investigator Received Fax/Email from Subject
+             Investigation Inquiry
+                 Matt Griffith emailed me the following Pesticide Investigation Inquiry on behalf on Andrew Rosenbaum on June 8, 2023.
+                       Attachments
+                           File 126795; Pesticide Investigation Inquiry 23-1075 - signed 6.7.23.pdf
+                              https://ocm.oisc.purdue.edu/p/f/i/6QL/17Xo/18r5/wZ5/jFdCL4tc7c3OWI3VMj3VuZd7ign_lLyM2WS7n7e4ZZc-
+
+                  Inquiry Overview
+                       Certified Applicator Andrew Rosenbaum
+                       Company            HD Machines LLC
+                       Application Type   Commercial
+                Tank Mix
+                     Product         EPA
+                     Esplanade       432-1516
+                     Credit 41 Extra 71368-20
+                     Oust Extra      352-622
+
+                Application Date
+                     Date         Start End
+                     05/16/2023 7:35 12:01
+
+           Original Event:                    Investigation Activity (Pesticide) #6388
+           Subject:                           Andrew F Rosenbaum
+           Submitted By:                      Elizabeth C. Carter
+           PPLS Labels:                       000432-01516-20220921.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/000432-01516-20220921.pdf
+
+                                              071368-00020-20200414.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/071368-00020-20200414.pdf
+
+
+06/13/2023 Investigator Sent Fax/Email to Subject
+           Communication
+               On June 13, 2023, I sent an email to Matt Griffith, Dan Huber, and Julian Metts regarding the conflicting application/ product
+               issue. The original product information supplied by Mr. Huber was different than the PII supplied by Griffith.
+                     Attachments
+
+
+
+
+                               File 126799
+
+           Original Event:                    Investigation Activity (Pesticide) #6389
+           Subject:                           Matt Griffith
+           Submitted By:                      Elizabeth C. Carter
+
+06/13/2023 Investigator Received Fax/Email from Subject
+           Communication
+               Attached below is the email response from Mr. griffith. He confirmed the PII listed the correct pesticide application
+               information.
+                     Attachments
+
+
+
+
+                               File 126800
+
+           Original Event:                    Investigation Activity (Pesticide) #6390
+           Subject:                           Matt Griffith
+           Submitted By:                      Elizabeth C. Carter
+
+07/24/2023 Received Residue Lab Report Superseded (v1 of 2)
+           Lab Remarks
+               Additional analyte requested. Report will be amended.
+           Investigatory Summary
+               Further analysis requested.
+           Original Event:                    Residue Lab Report #274022 (269080-R1618)
+           Submitted By:                      SYSTEM
+           Lab Report:                        Lab Report 269080-R1618.pdf
+
+09/21/2023 Received Residue Lab Report Current (v2 of 2)
+           Lab Remarks
+               Report updated with additional analytes.
+           Investigatory Summary
+               The active ingredients in Esplanade (Indaziflam) and Oust Extra (sulfometuron-methyl) were found off target near the edge of
+               the Freed soybean field. Special care was taken in sampling due to the size of the right of way.
+           First Page of Lab Report
+
+
+
+
+           Original Event:                   Residue Lab Report #278502 (269080-R1693)
+           Submitted By:                     SYSTEM
+           Lab Report:                       Lab Report 269080-R1693.pdf
+
+09/25/2023 Investigation Activity
+           Esplanade
+               The Esplanade label (page 3) stated the following in part, "Do not apply or otherwise permit this product or sprays containing
+               this product to come into contact with any non-target crop or desirable plants growing outside the treatment site."
+           Original Event:                   Investigation Activity (Pesticide) #6764
+           Submitted By:                     Elizabeth C. Carter
+           PPLS Labels:                      000432-01516-20220921.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/000432-01516-20220921.pdf
+
+
+09/25/2023 New Respondent Identified
+           Original Event:         Investigation Change #406
+           Respondent:             HD Machines LLC
+           Submitted By:           Elizabeth C. Carter
+
+09/27/2023 Judgement; Civil Penalty Assessed
+           Citation
+               HD Machines was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow
+               label directions regarding drift to non-target areas. Consideration was given to the fact a general use pesticide caused an
+               adverse effect.
+           Civil Penalty
+               Andrew Rosenbaum was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to
+               follow label directions regarding drift to non-target areas. A civil penalty in the amount of $500.00 was assessed for this
+               violation. However, the civil penalty was reduced to $400.00. Consideration was given to the fact Mr. Rosenbaum cooperated
+               during the investigation and this was his first violation of similar nature. Consideration was also given to the fact a general use
+               pesticide caused an adverse effect.
+           Original Event:                   Judgement #1586
+           Primary:                          HD Machines LLC
+           Secondary:                        Andrew F Rosenbaum
+           Submitted By:                     George Saxton
+           Legal Citation:                   IC 15-16-5-65(2)
+           Penalty Amount:                   400
+
+09/27/2023 Notice of Enforcement Mailed to Target
+            Original Event:                 Outgoing Mail #2726
+            To:                             Andrew F Rosenbaum
+            Submitted By:                   Jacob A. Hatfield
+            USPS:                           7021 2720 0003 1615 1468
+            Enclosed:                       Notice of Enforcement
+            Attachments:                    File 135182; PS23-0175EL CIT - CP ~ Andrew Rosenbaum - HD Machines LLC.docx
+                                               https://ocm.oisc.purdue.edu/p/f/i/6QL/17Xo/1aFw/zam/fPqTkWbd9ghBmxiR.QXrjZ6IVt5G4PU
+                                                   hIKwoowFa2Jo-
+
+
+09/27/2023 Notice of Enforcement Mailed to Target
+           Original Event:         Outgoing Mail #2727
+           To:                     HD Machines LLC
+           Submitted By:           Jacob A. Hatfield
+           USPS:                   7021 2720 0003 1615 1451
+           Enclosed:               Notice of Enforcement
+           Attachments:            File 135181; PS23-0175EL CIT ~ HD Machines LLC.docx
+                                      https://ocm.oisc.purdue.edu/p/f/i/6QL/17Xo/1aFx/zal/iXphDqdZDZPxQYbBfGgGbgWoWdmS
+                                          Pg5Ik.HRH0BYuKQ-
+
+
+11/28/2023 Mail Confirmation Not Received for Target
+              As of November 28, 2023, certified mail card has not been returned to OISC. According USPS tracking it has been in transit
+              to the next facility since October 9, 2023. It is assumed to have been lost.
+            Original Event:                 Compliance Receipt #2323
+            Subject:                        Andrew F Rosenbaum
+            Submitted By:                   Jacob A. Hatfield
+            USPS:                           7021 2720 0003 1615 1468
+            Attachments:                    File 138131; CM 7021 2720 0003 1615 1468 - Andrew F. Rosenbaum - PS23-0175 - USPS
+                                                 Tracking Lost in Transit 10-9-2023.pdf
+                                               https://ocm.oisc.purdue.edu/p/f/i/6QL/17Xo/1bUy/zVV/laQgeU_HMQXgtwii4gGdg6UfZ5Y8H3
+                                                    32qfkaGA41uMc-
+
+
+11/28/2023 Mail Confirmation Not Received for Target
+              As of November 28, 2023, certified mail card has not been returned to OISC. According USPS tracking it has been in transit
+              to the next facility since October 9, 2023. It is assumed to have been lost.
+            Original Event:                 Compliance Receipt #2324
+            Subject:                        HD Machines LLC
+            Submitted By:                   Jacob A. Hatfield
+            USPS:                           7021 2720 0003 1615 1451
+            Attachments:                    File 138132; CM 7021 2720 0003 1615 1451 - HD Machines LLC - PS23-0175 - USPS Tracking
+                                                 Lost in Transit 10-9-2023.pdf
+                                               https://ocm.oisc.purdue.edu/p/f/i/6QL/17Xo/1bUz/zVW/rUt11i5NxpdJc21jXEXQ_ui6nX7AvrQv
+                                                   Ay413nuOaNo-
+
+
+11/28/2023 Mail Confirmation Assumed for Target
+              As of November 28, 2023, regular mail has not been returned to OISC. It is assumed to have been received.
+            Original Event:                 Compliance Receipt #2325
+            Subject:                        Andrew F Rosenbaum
+            Submitted By:                   Jacob A. Hatfield
+
+11/28/2023 Mail Confirmation Assumed for Target
+              As of November 28, 2023, regular mail has not been returned to OISC. It is assumed to have been received.
+            Original Event:                 Compliance Receipt #2326
+            Subject:                        HD Machines LLC
+            Submitted By:                   Jacob A. Hatfield
+
+02/23/2024 Informal Review Occurred
+               I spoke to Julian Metts of HD Machines. He stated he forgot about the civil penalty and asked for another copy of the
+               summary. He said he would mail in the payment immediately after getting a new copy of the summary. His penalty payment
+               was extended until 2/29/2024. His time to appeal expired 11/6/2023.
+            Original Event:                 Compliance Activity #2038
+            Primary:                        HD Machines LLC
+            Submitted By:                   George Saxton
+            Stage:                          Informal Review
+
+02/23/2024 Requested Documents Mailed to Target
+              As requested, a copy of the case report was emailed to Julian Metts of HD Machines. Payment for the civil penalty expected
+              by February 29, 2024.
+              Original Event:                 Outgoing Mail #3130
+              To:                             HD Machines LLC
+              Submitted By:                   Joni D. Herman
+              Enclosed:                       Requested Documents
+              Attachments:                    File 141723; PS23-0175 Email of Case Report to Julian Metts-HD Machines 2.23.2024.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6QL/17Xo/1dpU/ARR/VmAmeXEmatkhMYH2.bsxSwH4iVVv
+                                                     U27.Ka_cOfo3UK8-
+
+
+  03/06/2024 Received Penalty Payment for Target
+                On March 6, 2024, OISC received the civil penalty payment for Mr. Rosenbaum for the full unmitigated amount due to it being
+                past the appeal window that expired on November 6, 2023.
+              Original Event:                 Compliance Receipt #2449
+              Subject:                        Andrew F Rosenbaum
+              Submitted By:                   Jacob A. Hatfield
+              Payment Expected:               $500.00
+              Payment Received:               $500.00
+              Attachments:                    File 142529; PS23-0175 - Andrew F. Rosenbaum - CP Received 3-6-2024.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6QL/17Xo/1dE6/B4R/bITm75P1sDUQ4MgoLuNzjpE8m49J
+                                                     CoCncg3if3YWgHI-
+
+
+  03/08/2024 Notice of Case Closure Mailed to Complainant
+             Original Event:          Outgoing Mail #3173
+             To:                      Joshua J Freed
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 142539; PS23-0175 - Joshua J. Freed - Case Closed Letter 3-8-2024.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6QL/17Xo/1dEa/B51/hWaSWM8.gdGGbGm79J.LjVTLHTioK
+                                             0cZLNt4YNIgon0-
+
+
+  03/08/2024 Notice of Case Closure Mailed to Applicator
+             Original Event:          Outgoing Mail #3174
+             To:                      Andrew F Rosenbaum
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 142540; PS23-0175 - Andrew F. Rosenbaum - Case Closed Letter 3-8-2024.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6QL/17Xo/1dEb/B52/OEr8eEslnJZXyiNVaFsGELB5Qypu.Pd
+                                             W7_p7LUSNrmA-
+
+
+  03/08/2024 Notice of Case Closure Mailed to Business
+             Original Event:          Outgoing Mail #3175
+             To:                      HD Machines LLC
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 142541; PS23-0175 - HD Machines LLC - Case Closed Letter 3-8-2024.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6QL/17Xo/1dEc/B53/lCTPBVcCchagAC9fJf5RJwAIeg9xKNz
+                                             LuQjqxRlTw7M-
+
+
+
+Chain of Custody
+  05/31/2023 Sample 23-4-1277 9
+             Original Event:                  Chain of Custody #7140 (23-4-1277 9)
+             05/31/2023 10:00:                Sample Collected by Elizabeth C. Carter (Intact)
+             05/31/2023 12:10:                Sample Delivered to Vicki L. Vauters (Intact)
+             05/31/2023 12:14:                Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/31/2023 Sample 23-4-1278 0
+             Original Event:                  Chain of Custody #7141 (23-4-1278 0)
+             05/31/2023 10:00:                Sample Collected by Elizabeth C. Carter (Intact)
+             05/31/2023 12:10:                Sample Delivered to Vicki L. Vauters (Intact)
+             05/31/2023 12:14:                Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/31/2023 Sample 23-4-1279 8
+             Original Event:                  Chain of Custody #7142 (23-4-1279 8)
+             05/31/2023 10:00:                Sample Collected by Elizabeth C. Carter (Intact)
+             05/31/2023 12:10:                Sample Delivered to Vicki L. Vauters (Intact)
+             05/31/2023 12:14:                Delivery Affirmed by Vicki L. Vauters (Intact)
+  05/31/2023 Sample 23-4-1280 8
+             Original Event:                   Chain of Custody #7143 (23-4-1280 8)
+             05/31/2023 10:00:                 Sample Collected by Elizabeth C. Carter (Intact)
+             05/31/2023 12:10:                 Sample Delivered to Vicki L. Vauters (Intact)
+             05/31/2023 12:14:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/31/2023 Sample 23-4-1281 2
+             Original Event:                   Chain of Custody #7144 (23-4-1281 2)
+             05/31/2023 10:00:                 Sample Collected by Elizabeth C. Carter (Intact)
+             05/31/2023 12:10:                 Sample Delivered to Vicki L. Vauters (Intact)
+             05/31/2023 12:14:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/31/2023 Sample 23-4-1282 0
+             Original Event:                   Chain of Custody #7145 (23-4-1282 0)
+             05/31/2023 10:00:                 Sample Collected by Elizabeth C. Carter (Intact)
+             05/31/2023 12:10:                 Sample Delivered to Vicki L. Vauters (Intact)
+             05/31/2023 12:14:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 11/30/2026)
+No holds found
+
+
+                 This record was generated on November 30, 2026, 10:25 AM EST. Information displayed may contain errors or omissions.
+                                  Official records may only be obtained directly from the Office of Indiana State Chemist.
+

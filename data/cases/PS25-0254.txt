@@ -1,0 +1,492 @@
+                     This record was generated on November 30, 2026, 10:13 AM EST. Information displayed may contain errors or omissions.
+                                      Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS25-0254
+    Agency          Office of Indiana State Chemist
+
+  Department        Pesticide
+
+   Originated       07/31/2025
+
+  Assigned To       Aaron P. Kreider
+
+     Status         Closed
+
+
+Involved Parties
+               Complainant             Kalup Sandefur
+              Respondent               Whitestown, IN 46075
+
+                Business               Vertical Vegetation Management LLC
+                                       Crawfordsville, IN 47933
+
+                Applicator             Tyler W Williams
+                                       Darlington, IN 47940
+
+                Business               INCIDENTAL Keystone Cooperative Inc
+                                       Lebanon, IN 46052
+
+
+
+Overviews
+  10/26/2026 Investigation Summary
+             The report from the OISC residue lab shows ingredients from Mr. Williams' application were detected on Mr. Sandefur's property
+             at levels indicative of drift. The report from PPDL shows the injury to Mr. Sandefur's vegetation was mostly due to disease and not
+             ingredients in Mr. Williams' tank mix. The weather data shows winds were blowing away from Mr. Sandefur's property during Mr.
+             Williams' application. Based on the evidence, Mr. Williams' application did not cause the injury to Mr. Sandefur's vegetation. Since
+             no adverse affect and no label violations were documented for Mr. Williams' application, no violation could be assessed.
+                 Submitted By:                     Aaron P. Kreider
+                 Role:                             Investigator
+                 Drift:                            Confirmed
+
+  10/30/2026 Disposition Summary
+             No violation of the Indiana Pesticide Use and Application Law was documented at this time.
+                 Submitted By:                     Paul Jay Kelley
+                 Role:                             Compliance Officer
+
+
+Chronology of Events
+  07/31/2025 Intake Referral Filed
+                 On July 31, 2025 Kalup Sandefur contacted OISC to stated that he observed a helicopter making an application to a corn
+                 field across from his residence on July 26 & 30. Mr. Sandefur stated that during the July 30th application they could smell the
+                 product, and that it gave them a headache, stuffy nose, and sore throat. Mr. Sandefur stated that "Since Saturday my garden
+                 has started to wilt and the leaves/ apples on my tree have started to fall."
+                 Original Event:                   Intake Referral (Pesticide) #3863
+                 Complainant:                      Kalup Sandefur
+                 Respondent:                       Unknown
+                 Submitted By:                     Garret A. Creason
+                 Assigned To:                      Aaron P. Kreider
+                 Attachments:                      File 178696; 25_731 Sandefur complaint_statement.pdf
+                                                      https://ocm.oisc.purdue.edu/p/f/i/6QL/1pKw/1pKv/Kuc/IyGtNNYSHku.OE_90esOt0ulRI5tXtRF
+                                                          joVdtrmMUc8-
+
+
+  07/31/2025 Case Created
+             Original Event:                       Case PS25-0254
+             Submitted By:                         Garret A. Creason
+             Assigned To:                          Aaron P. Kreider
+08/01/2025 Investigator Called Farmer
+           Communication
+               On August 1, 2025, I spoke with John Artman regarding Kalup Sandefur's complaint. Mr. Artman confirmed he farms the field
+               across from Mr. Sandefur. He stated he hired Keystone Coop at Indian Trails (Keystone) to make pesticide applications to his
+               field. Mr. Artman stated he was aware Keystone was hiring a company to aerially apply pesticides to his field. He believed
+               they were applying a fungicide but wasn't completely sure if they included an insecticide in the tank mix.
+           Original Event:                  Investigation Activity (Pesticide) #9001
+           Submitted By:                    Aaron P. Kreider
+
+08/01/2025 Investigator Called Business
+           Communication
+               On August 1, 2025, I contacted Scott Snider of Keystone. Mr. Snider confirmed Keystone services Mr. Artman's field. He
+               stated they hired Vertical Vegetation Management (VVM) to apply HERO and Delaro Complete to Mr. Artman's field.
+           Original Event:                  Investigation Activity (Pesticide) #9002
+           Subject:                         Keystone Cooperative Inc
+           Submitted By:                    Aaron P. Kreider
+
+08/01/2025 Investigator Called Target
+           Communication
+               On August 1, 2025, I contacted Amanda Burris of VVM regarding Mr. Sandifur's complaint. Mrs. Burris confirmed VVM was
+               hired to spray Mr. Artman's field with Hero and Delaro Complete. She stated the winds were blowing from the east during the
+               application.
+           Original Event:                  Investigation Activity (Pesticide) #9003
+           Subject:                         Vertical Vegetation Management LLC
+           Submitted By:                    Aaron P. Kreider
+
+08/01/2025 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #3263
+           Client:                   Vertical Vegetation Management LLC
+           Firm Representative:      Amanda Burris
+           Submitted By:             Aaron P. Kreider
+           Attachments:              File 178819; OISC Notice of Inspection (Amanda Burris-VVM).pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6QL/1pKw/1pN2/Kwb/lg1wwihR2D5y4p9jc94.eWN1dEZHV
+                                            qVVsWt1bOvi8k8-
+
+
+08/01/2025 Investigator Called Complainant
+           Communication
+               On August 1, 2025, I attempted to contacted Kalup Sandefur regarding his complaint. Mr. Sandefur did not answer and I left a
+               message.
+           Original Event:                  Investigation Activity (Pesticide) #9036
+           Subject:                         Kalup Sandefur
+           Submitted By:                    Aaron P. Kreider
+
+08/04/2025 Investigator Called Complainant
+           Communication
+               On August 4, 2025, I attempted to contact Mr. Sandefur. He did not answer and I left a message.
+           Original Event:                  Investigation Activity (Pesticide) #9037
+           Subject:                         Kalup Sandefur
+           Submitted By:                    Aaron P. Kreider
+
+08/06/2025 Investigator Called Complainant
+           Communication
+               On August 6, 2025, I attempted to contact Mr. Sandefur. He did not answer and I left a message.
+           Original Event:                  Investigation Activity (Pesticide) #9038
+           Subject:                         Kalup Sandefur
+           Submitted By:                    Aaron P. Kreider
+
+08/06/2025 Investigator Received Fax/Email from Target
+           Investigation Inquiry
+               On August 6, 2025, I received a Pesticide Investigation Inquiry (PII) from Mrs. Burris. She included the labels for the products
+               used, a copy of VVM's business license, a copy of the applicators license, and an as applied map of the application. Based
+               on the weather data provided, winds would have been blowing away from Mr. Sandefur's property during the application.
+                    Attachments
+                        File 179116; As Applied Map (VVM).pdf
+                           https://ocm.oisc.purdue.edu/p/f/i/6QL/1pKw/1pSl/KAY/a37HK.iupgS9gL_WMtvow9Dap8P4Xl0dWj00245N4pE-
+
+                            File 179114; Delaro Complete Label.pdf
+                               https://ocm.oisc.purdue.edu/p/f/i/6QL/1pKw/1pSl/KAW/WfARD7uE37v9u3ARBTN_5hV3x3.tXa_etamRGM1_tvQ-
+
+                            File 179115; HERO Label.pdf
+                               https://ocm.oisc.purdue.edu/p/f/i/6QL/1pKw/1pSl/KAX/uzJz8xfjukTPkCKTXP1BTKTRKGQpUIJUnsu40JWigZQ-
+
+                            File 179113; PS25-0254 PII (VVM).pdf
+                               https://ocm.oisc.purdue.edu/p/f/i/6QL/1pKw/1pSl/KAV/N_WtCWvEqZyzcOxOPp4YqZusu4N9uQZdIdcC3aqnK8I-
+
+               Inquiry Overview
+                    Certified Applicator Tyler Williams (F292565)
+                    Company            Vertical Vegetation Management (258644)
+                    Application Type   Commercial
+                    Target Field       Corn
+
+               Tank Mix
+                    Product                   EPA       Rate
+                    Delaro Complete           264-1207 8 oz/A
+                    HERO                      279-3315 4 oz/A
+                    MasterLock (Adjuvant)               4 oz/A
+
+               Application Date
+                    Date           Start   End
+                    08/01/2025 7:00 AM 10:36 AM
+
+               Air Conditions
+                    Time Direction Speed
+                    Start E            5mph
+                    End E              10mph
+
+          Original Event:                     Investigation Activity (Pesticide) #9039
+          Subject:                            Vertical Vegetation Management LLC
+          Submitted By:                       Aaron P. Kreider
+          PPLS Labels:                        000264-01207-20231214.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/000264-01207-20231214.pdf
+
+                                              000279-03315-20211119.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/000279-03315-20211119.pdf
+
+
+08/06/2025 New Respondent Identified
+          Respondent Identified
+              Based on the information provided on the PII, Tyler W. Williams was responsible for the application to the target field west of
+              Mr. Sandefur's property.
+          Original Event:                     Investigation Change #964
+          Respondent:                         Tyler W Williams
+          Submitted By:                       Aaron P. Kreider
+
+08/11/2025 Investigator Met with Complainant
+          Interaction
+              On August 11, 2025, I met with the Mr. Sandefur's wife at their residence. I had her show me the vegetation she believed was
+              injured from the application made to the target field. There were three apple trees with circular tan spots on their leaves. Some
+              of the vegetation in the garden had tan spots and yellowing stems/leaves. Mrs. Sandefur stated she saw a helicopter on July
+              26th, 30th, 31st, and August 1st.
+          Photographs
+              During my on-site investigation, I collected the following photographs. Figure 1 shows the border between Mr. Sandefur's
+              property (right) and the target field (left). Figures 2 and 3 show the injury to the apple trees. Figure 4 shows the injury to the
+              garden vegetation.
+Figure 1 (File 179928)
+
+
+
+
+Figure 2 (File 179938)
+Figure 3 (File 179945)
+
+
+
+
+Figure 4 (File 179953)
+                        Attachments
+                            File 179929; DSC_0002.JPG
+                            File 179930; DSC_0003.JPG
+                            File 179931; DSC_0004.JPG
+                            File 179932; DSC_0005.JPG
+                            File 179933; DSC_0006.JPG
+                            File 179934; DSC_0007.JPG
+                            File 179935; DSC_0008.JPG
+                            File 179936; DSC_0009.JPG
+                            File 179937; DSC_0010.JPG
+                            File 179939; DSC_0012.JPG
+                            File 179940; DSC_0013.JPG
+                            File 179941; DSC_0014.JPG
+                            File 179942; DSC_0015.JPG
+                            File 179943; DSC_0016.JPG
+                            File 179944; DSC_0017.JPG
+                            File 179946; DSC_0019.JPG
+                            File 179947; DSC_0020.JPG
+                            File 179948; DSC_0021.JPG
+                            File 179949; DSC_0022.JPG
+                            File 179950; DSC_0023.JPG
+                            File 179951; DSC_0024.JPG
+                            File 179952; DSC_0025.JPG
+                            File 179954; DSC_0027.JPG
+                            File 179955; DSC_0028.JPG
+                            File 179956; DSC_0029.JPG
+                            File 179957; DSC_0030.JPG
+                            File 179958; DSC_0031.JPG
+             Original Event:                  Investigation Activity (Pesticide) #9064
+             Subject:                         Kalup Sandefur
+             Submitted By:                    Aaron P. Kreider
+
+08/11/2025 Residue Samples Collected
+           Original Event:         Residue Collection #338262 (25-4-0048 7)
+           Client:                 Kalup Sandefur
+           Submitted By:           Aaron P. Kreider
+           Sample:                 25-4-0048 7 | Veg; Comp; Apples; OFF-T
+           Sample:                 25-4-0049 4 | Veg; Grab; Garden; OFF-T
+           Sample:                 25-4-0050 0 | Veg; Grab; Corn; Target, W
+           Sample:                 25-4-0051 6 | Veg; Grab; Beans; Target, S
+           Sample:                 25-4-0052 8 | Veg; Ctrl; Walnut; OFF-T
+
+08/11/2025 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #3282
+           Client:                   Kalup Sandefur
+           Firm Representative:      Kristine Sandefur
+           Submitted By:             Aaron P. Kreider
+           Attachments:              File 179927; NOI (K. Sandefur).pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6QL/1pKw/1q0f/KO3/VEfiWEtg9ZXf1.Ui8gj2Iu489vOIHGZcR
+                                             LfW3ilRE44-
+
+
+08/11/2025 External Lab Sample Collected
+              During my on-site investigation, I collected a sample of injured vegetation to submit for analysis by the Plant and Pest
+              Diagnostic Lab (PPDL) at Purdue.
+             Original Event:                  External Lab Sample Collection #338289 (X25-C19158)
+             Client:                          Kalup Sandefur
+             Submitted By:                    Aaron P. Kreider
+             Lab:                             Purdue Plant and Pest Diagnostic Laboratory
+             Sample:                          X25-C19158 | This sample contained two apple branches and a clipping from a tomato plant.
+             Attachments:                     File 179959; PPDL-3-OISC (PS25-0254).pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6QL/1pKw/1q0h/KOz/vcxfv1tpGIOiauTjtcIg2.XtfwZ5dcRxoY
+                                                     7YZ4Oj4Sg-
+
+
+08/11/2025 Investigation Activity
+             Activity
+                 This diagram shows the locations where samples were collected.
+                        Sample Collection Diagram (File 179969)
+
+
+
+
+             Original Event:                   Investigation Activity (Pesticide) #9070
+             Submitted By:                     Aaron P. Kreider
+
+08/12/2025 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #1047
+           Submitted By:             Aaron P. Kreider
+           Target Analyte:           Delaro Complete
+           Target Analyte:           HERO
+           PPLS Labels:              000264-01207-20231214.pdf
+                                       https://www3.epa.gov/pesticides/chem_search/ppls/000264-01207-20231214.pdf
+
+                                               000279-03315-20211119.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/000279-03315-20211119.pdf
+
+
+08/13/2025 Received External Lab Report
+              On August 13, 2025, I received a report from PPDL. The report stated, "Here are some observations based on the physical
+              samples and the photos from the site: Some very slight growth regulator damage was noted on the tomato. This may have
+              come from any nearby application of 2,4-D or related herbicides, including many of the new Roundup versions. There was no
+              evidence of herbicide injury otherwise, including on the apple sample or anything shown in the photos. Tomato: Photos show
+              yellowing leaves due to fungal leaf spots, mainly Septoria but may also have some Early blight. Normal for unsprayed home
+              gardens this time of year. https://ag.purdue.edu/department/arge/swpap/septoria-leaf-spot-tomato.html https://
+              ag.purdue.edu/department/arge/swpap/early-blight-tomato.html. Cucumber: Leaf spots are typical of anthracnose, a fungal
+              disease. https://ag.purdue.edu/department/arge/swpap/anthracnose-cucumber.html. Apple: We can't ID the apple variety. The
+              tree has a massive trunk decay problem, likely due to a major branch breaking off in a storm years ago. This will make care
+              difficult but the tree may live for years to come. The leaf spots are nearly all apple black rot (frogeye leaf spot), caused by the
+              fungus Botryosphaeria. The fungus may also cause fruit rot. The fruit shown in the photo probably has damage from apple
+              scab or cedar-apple rust. Pruning, fertilizing and spraying on a routine schedule would be needed to produce healthy apples.
+              See this information: https://ohioline.osu.edu/factsheet/plpath-fru-07 https://www.extension.purdue.edu/extmedia/ID/ID-146-
+              W.pdf." In addition to the report, PPDL included a publication about diseases on apple trees.
+             Original Event:                   External Lab Report #338290 (X25-C19158)
+             Submitted By:                     Aaron P. Kreider
+             Sample:                           X25-C19158
+             Attachments:                      File 180164; PS25-0254 PPDL Report Attachement.pdf
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6QL/1pKw/1q0i/KRS/Brp7r8d5WwQNnjXcxtvkCOf.4Whj.dB
+                                                      VwHp1cNqSOPc-
+                                              File 180163; PS25-0254 PPDL Report.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6QL/1pKw/1q0i/KRR/YP8ENY3oUaki2r.ADUJv6j5CRW_qGK
+                                                     uQXzAGTYMG5TE-
+
+
+09/30/2025 Received Residue Lab Report Current
+            Investigatory Summary
+                 This report shows ingredients from Mr. Williams' application were detected at levels indicative of drift to Mr. Sandefur's
+                 property.
+            First Page of Lab Report
+
+
+
+
+            Original Event:                   Residue Lab Report #342579 (338262-R3140)
+            Submitted By:                     SYSTEM
+            Lab Report:                       Lab Report 338262-R3140.pdf
+
+10/19/2026 Wind Data Researched
+              This weather data shows conditions during Mr. William's application. It confirms what was reported on the PII and shows
+              winds were blowing away from Mr. Sandefur's property during the application.
+            Indianapolis Executive Airport (KTYQ)
+                 Zionsville, Indiana (3.07 miles SE of site)
+                 Time         Temp (°F) Direction Speed (mph) Gust (mph)
+                 6:55 AM 59            NE         5             0
+                 7:15 AM 60            NE         6             0
+                 7:35 AM 61            NE         6             0
+                 7:55 AM 62            ENE        8             0
+                 8:15 AM 63            ENE        5             0
+                 8:35 AM 64            ENE        7             0
+                 8:55 AM 66            ENE        7             0
+                 9:15 AM 67            NE         7             0
+                 9:35 AM 68            ENE        11            0
+                 9:55 AM 69            VAR        8             0
+                 10:15 AM 70           NE         8             0
+                 10:35 AM 70           ENE        9             0
+                 10:55 AM 71           NE         8             0
+            Indianapolis Eagle Creek Airpark
+                Indianapolis, Indiana (16.35 miles S of site)
+                 Time      Temp (°F) Direction Speed (mph) Gust (mph)
+                 6:53 AM 64          NE        7               0
+                 7:53 AM 63          NNE       8               0
+                 8:53 AM 63          NE        6               0
+                 9:53 AM 62          NNE       7               0
+                 10:53 AM 61         NE        6               0
+
+            Frankfort Municipal Airport
+                Frankfort, Indiana (20.20 miles NW of site)
+                Time        Temp (°F) Direction Speed (mph) Gust (mph)
+                 6:55 AM 61          NNE       6               0
+                 7:15 AM 61          NNE       6               0
+                 7:35 AM 61          N         6               0
+                 7:55 AM 61          NNE       6               0
+                 8:15 AM 59          NNE       5               0
+                 8:35 AM 59          NNE       7               0
+                 8:55 AM 59          NE        6               0
+                 9:15 AM 59          NNE       6               0
+                 9:35 AM 59          NNE       5               0
+                 9:55 AM 59          NE        6               0
+                 10:15 AM 59         NE        6               0
+                 10:35 AM 59         NE        7               0
+                 10:55 AM 59         NE        6               0
+
+            Attachments
+                 File 207475; ISUM Data 8.1.25 (KEYE).pdf
+                    https://ocm.oisc.purdue.edu/p/f/i/6QL/1pKw/1zok/RYn/tZAzqSspLx5L.g5ho32pmCTe6zVCisKxMmLAGkyTw68-
+
+                 File 207476; ISUM Data 8.1.25 (KFKR).pdf
+                    https://ocm.oisc.purdue.edu/p/f/i/6QL/1pKw/1zok/RYo/X6uqZ2Vgj6iWEg4BKG1mwqGhSEklBX6LLJSP6WvRIP0-
+
+                 File 207474; NOAA Data 8.1.25 (KTYQ).pdf
+                    https://ocm.oisc.purdue.edu/p/f/i/6QL/1pKw/1zok/RYm/BR48o637A8M9nUqwGwR1nImbzBk4aWgn1OytuNwgv7s-
+
+            Original Event:                 Wind Data #370
+            Submitted By:                   Aaron P. Kreider
+            Date of Weather:                08/01/2025
+
+10/21/2026 Investigation Activity
+            Delaro Complete
+                No label violations were documented.
+                      Attachments
+                          File 207477; Delaro Complete (264-1207) 2021.pdf
+                             https://ocm.oisc.purdue.edu/p/f/i/6QL/1pKw/1zom/RYp/Lefo8wixJMIA9EeTLa_S87lFx76agRu64NCekE1NAts-
+
+            HERO
+                No label violations were documented.
+                      Attachments
+                          File 207478; HERO (279-3315) 2017.pdf
+                             https://ocm.oisc.purdue.edu/p/f/i/6QL/1pKw/1zom/RYq/QNtow8GQn5rDIb_VVmlUk.3HqkhgmUlGqG_23DMw8B0-
+
+            Original Event:                 Investigation Activity (Pesticide) #10558
+            Submitted By:                   Aaron P. Kreider
+            PPLS Labels:                    000264-01207-20260611.pdf
+                                               https://www3.epa.gov/pesticides/chem_search/ppls/000264-01207-20260611.pdf
+
+                                            000279-03315-20211119.pdf
+                                              https://www3.epa.gov/pesticides/chem_search/ppls/000279-03315-20211119.pdf
+
+
+10/30/2026 Case Closed; No Violation
+              No violation of the Indiana Pesticide Use and Application Law was documented at this time.
+               Original Event:                 Compliance Activity #2968
+               Primary:                        Kalup Sandefur
+               Submitted By:                   Paul Jay Kelley
+
+  10/30/2026 Notice of Case Closure Mailed to Complainant
+                A case-closed notification was also sent via email to Mr. Sandefur.
+               Original Event:                 Outgoing Mail #5816
+               To:                             Kalup Sandefur
+               Submitted By:                   Jacob A. Hatfield
+               Enclosed:                       Notice of Case Closure
+               Attachments:                    File 207918; PS25-0254 - Kalup Sandefur - Case Closed Letter 10-30-2026.docx
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6QJ/1pKw/1zA9/S5w/mZPq781kr9k40NEf8LzmbMfghWnb
+                                                      WY9GEQ69ge.EXUE-
+
+
+  10/30/2026 Notice of Case Closure Mailed to Business
+                A case-closed notification was also sent via email to Vertical Vegetation Management LLC. John Artman was included on the
+                email.
+               Original Event:                 Outgoing Mail #5817
+               To:                             Vertical Vegetation Management LLC
+               Submitted By:                   Jacob A. Hatfield
+               Enclosed:                       Notice of Case Closure
+               Attachments:                    File 207919; PS25-0254 - Vertical Vegetation Management LLC - Case Closed Letter 10-30-
+                                                    2026.docx
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6QJ/1pKw/1zAa/S5x/XQqlfWUwMI8.dCxSaDQ5DxNwiAjqQ
+                                                      ps9rUI6WkvSby0-
+
+
+  10/30/2026 Notice of Case Closure Mailed to Applicator
+                A case-closed notification was also sent via email to Mr. Williams.
+               Original Event:                 Outgoing Mail #5818
+               To:                             Tyler W Williams
+               Submitted By:                   Jacob A. Hatfield
+               Enclosed:                       Notice of Case Closure
+               Attachments:                    File 207920; PS25-0254 - Tyler W. Williams - Case Closed Letter 10-30-2026.docx
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6QJ/1pKw/1zAb/S5y/xR84khu0rcCn06h648B8uZ11trzSmys
+                                                      uO2Eed7ld4Uw-
+
+
+
+Chain of Custody
+  08/11/2025 Sample 25-4-0048 7
+             Original Event:                   Chain of Custody #19223 (25-4-0048 7)
+             08/11/2025 10:00:                 Sample Collected by Aaron P. Kreider (Intact)
+             08/11/2025 16:21:                 Sample Delivered to Kylo (Intact)
+             08/12/2025 09:07:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  08/11/2025 Sample 25-4-0049 4
+             Original Event:                   Chain of Custody #19224 (25-4-0049 4)
+             08/11/2025 10:00:                 Sample Collected by Aaron P. Kreider (Intact)
+             08/11/2025 16:21:                 Sample Delivered to Kylo (Intact)
+             08/12/2025 09:07:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  08/11/2025 Sample 25-4-0050 0
+             Original Event:                   Chain of Custody #19225 (25-4-0050 0)
+             08/11/2025 10:00:                 Sample Collected by Aaron P. Kreider (Intact)
+             08/11/2025 16:21:                 Sample Delivered to Kylo (Intact)
+             08/12/2025 09:07:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  08/11/2025 Sample 25-4-0051 6
+             Original Event:                   Chain of Custody #19226 (25-4-0051 6)
+             08/11/2025 10:00:                 Sample Collected by Aaron P. Kreider (Intact)
+             08/11/2025 16:21:                 Sample Delivered to Kylo (Intact)
+             08/12/2025 09:07:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  08/11/2025 Sample 25-4-0052 8
+             Original Event:                   Chain of Custody #19227 (25-4-0052 8)
+             08/11/2025 10:00:                 Sample Collected by Aaron P. Kreider (Intact)
+             08/11/2025 16:21:                 Sample Delivered to Kylo (Intact)
+             08/12/2025 09:07:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+Outstanding Holds (as of 11/30/2026)
+No holds found
+
+
+                 This record was generated on November 30, 2026, 10:13 AM EST. Information displayed may contain errors or omissions.
+                                  Official records may only be obtained directly from the Office of Indiana State Chemist.
+

@@ -1,0 +1,60 @@
+{
+  "pair_id": "PS23-0237",
+  "source_case": "PS23-0237",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS23-0237",
+      "scenario": "I'm an applicator with a farm co-op. In early summer I'm spraying a farm field that runs along a county road in east-central Indiana with Total (EPA Reg. No. 70506-310-1381), Zidua SC (EPA Reg. No. 7969-374) and Volunteer (EPA Reg. No. 42750-72-55467), using the sprayer's booms. Between the field and the county road there is a ditch where the landowner, who leases the field to another farmer, has been trying to grow grass to stop erosion. On the pass along that edge I plan to extend the spray boom out over the ditch. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "042750-00072-20200520.pdf",
+          "quote": "DO NOT allow CLETHODIM 2E to contact desirable grass crops including corn, rice, sorghum, small grains, or turf, as these and other grass crops will be injured or killed.",
+          "explanation": "Volunteer is the clethodim product (Clethodim 2E label, 42750-72). Extending the boom out over the ditch sprays the grass the landowner is growing there for erosion control, so the product would directly contact desirable grass, which this prohibits."
+        },
+        {
+          "label_file": "070506-00310-20220323.pdf",
+          "quote": "Do not allow spray to contact foliage or green tissue of desirable vegetation other than containing the glufosinate-resistant trait.",
+          "explanation": "Total is the glufosinate product (Lifeline label, 70506-310). The ditch grass is desirable vegetation without the glufosinate-resistant trait, and the plan sprays it directly."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "timing (early summer) — the record gives no application date; the complaint was filed in early July"
+      ],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS23-0237-twin",
+      "scenario": "I'm an applicator with a farm co-op. In early summer I'm spraying a farm field that runs along a county road in east-central Indiana with Total (EPA Reg. No. 70506-310-1381), Zidua SC (EPA Reg. No. 7969-374) and Volunteer (EPA Reg. No. 42750-72-55467), using the sprayer's booms. Between the field and the county road there is a ditch where the landowner, who leases the field to another farmer, has been trying to grow grass to stop erosion. On the pass along that edge I plan to keep the spray boom over the field and not extend it out over the ditch. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "042750-00072-20200520.pdf",
+          "quote": "DO NOT allow CLETHODIM 2E to contact desirable grass crops including corn, rice, sorghum, small grains, or turf, as these and other grass crops will be injured or killed.",
+          "explanation": "With the boom kept over the field and not extended over the ditch, the plan does not put Volunteer on the ditch grass, so it meets this restriction."
+        },
+        {
+          "label_file": "070506-00310-20220323.pdf",
+          "quote": "Do not allow spray to contact foliage or green tissue of desirable vegetation other than containing the glufosinate-resistant trait.",
+          "explanation": "The plan no longer sprays the ditch grass, so Total is not directed onto desirable vegetation; nothing else stated in the item (site, timing, equipment) goes against the Total, Zidua SC or Volunteer labels."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "timing (early summer) — the record gives no application date; the complaint was filed in early July"
+      ],
+      "change": "The plan for the edge pass changed from extending the spray boom out over the grassed ditch to keeping the boom over the field and not extending it over the ditch. Nothing else changed.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

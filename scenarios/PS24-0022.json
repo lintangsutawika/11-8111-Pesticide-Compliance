@@ -1,0 +1,58 @@
+{
+  "pair_id": "PS24-0022",
+  "source_case": "PS24-0022",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS24-0022",
+      "scenario": "I own a house in a suburb in central Indiana and want to put out bait for rats. I bought d-CON Ready Mixed Baitbits (EPA Reg. No. 3282-81), which comes in peel-off bait trays. I plan to set the trays inside the larger of my two backyard sheds, up on a shelf where my dogs can't reach them. The back yard has the two sheds, the larger one not locked, an inground pool, and planting beds with bushes and mulch along the side and rear of the property. My dogs have the run of the yard. Is this OK under the label?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "003282-00081-20081031.pdf",
+          "quote": "USE RESTRICTIONS: This product may be used to control House Mice, Norway Rats, and Roof Rats in and around homes, industrial, commercial, agricultural and public buildings.",
+          "explanation": "Rats in a backyard shed of a home are pests and a site the label allows: the shed is a building around the home."
+        },
+        {
+          "label_file": "003282-00081-20081031.pdf",
+          "quote": "Apply bait in locations out of reach of children, pets, domestic animals and non-target wildlife, or in tamper-resistant bait stations.",
+          "explanation": "The trays go up on a shelf inside the shed where the dogs cannot reach them, which is a location out of reach of pets, so the open peel-off trays do not need to be in tamper-resistant stations."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "tray placement up on a shelf in the shed, out of the dogs' reach - the record says the previous owner placed the peel-off trays in the exterior shed and was cautious with the bait because of his own dogs, but does not say where in the shed the trays sat"
+      ],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS24-0022-twin",
+      "scenario": "I own a house in a suburb in central Indiana and want to put out bait for rats. I bought d-CON Ready Mixed Baitbits (EPA Reg. No. 3282-81), which comes in peel-off bait trays. I plan to set the trays in the mulch under the bushes in the planting beds along the side and rear of the property. The back yard has the two sheds, the larger one not locked, an inground pool, and planting beds with bushes and mulch along the side and rear of the property. My dogs have the run of the yard. Is this OK under the label?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "003282-00081-20081031.pdf",
+          "quote": "Apply bait in locations out of reach of children, pets, domestic animals and non-target wildlife, or in tamper-resistant bait stations.",
+          "explanation": "The open peel-off trays would sit in the mulch of the planting beds in a yard where the dogs roam freely. That location is not out of reach of pets, and peel-off trays are not tamper-resistant bait stations."
+        },
+        {
+          "label_file": "003282-00081-20081031.pdf",
+          "quote": "IMPORTANT: Do not expose children, pets, or other non target animals to rodenticides.",
+          "explanation": "Putting the bait trays in the planting beds the dogs can get to would expose the dogs to the brodifacoum bait."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [],
+      "change": "Tray placement changed from up on a shelf inside the larger shed, out of the dogs' reach, to the mulch under the bushes in the planting beds along the side and rear of the property (where the record found a tray and broken pellets). Nothing else changed.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

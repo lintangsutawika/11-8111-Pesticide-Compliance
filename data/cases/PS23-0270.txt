@@ -1,0 +1,337 @@
+                    This record was generated on November 30, 2026, 10:25 AM EST. Information displayed may contain errors or omissions.
+                                     Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS23-0270
+    Agency         Office of Indiana State Chemist
+
+  Department       Pesticide
+
+   Originated      07/19/2023
+
+  Assigned To      Aaron P. Kreider
+
+    Status         Closed
+
+
+Involved Parties
+              Complainant             Tom Gentry
+             Respondent               Pittsboro, IN 46167
+
+              Respondent              Davey Resource Group Inc
+                                      Indianapolis, IN 46845
+
+
+
+Overviews
+  03/06/2024 Investigation Summary
+             The report from the OISC residue lab shows the ingredient from DRG's application was not found in samples collected from Mr.
+             Gentry's soybean field. The report from PPDL shows the ingredient from DRG's application would not likely cause the symptoms
+             on Mr. Gentry's soybeans. Based on the evidence, DRG's application did not cause the symptoms that led to Mr. Gentry's
+             complaint.
+                Submitted By:                     Aaron P. Kreider
+                Role:                             Investigator
+
+  03/07/2024 Disposition Summary
+             No violation of the Indiana Pesticide Use and Application Law was documented at this time.
+                Submitted By:                     George Saxton
+                Role:                             Compliance Officer
+
+
+Chronology of Events
+  07/18/2023 Intake Referral Filed
+                 Complainant stated his soybeans appear to be injured from a ditchbank spray.
+                Original Event:                   Intake Referral (Pesticide) #3147
+                Complainant:                      Tom Gentry
+                Respondent:                       Unknown
+                Submitted By:                     Joseph D. Becovitz
+                Assigned To:                      Aaron P. Kreider
+
+  07/19/2023 Case Created
+             Original Event:                      Case PS23-0270
+             Submitted By:                        Joseph D. Becovitz
+             Assigned To:                         Aaron P. Kreider
+
+  07/21/2023 Investigator Called Complainant
+                Communication
+                    On July 21, 2023, I contacted Tom Gentry regarding his complaint. Mr. Gentry stated the county sprayed a ditch along his
+                    Plenish soybean fields and believed the application injured his soybeans. He stated he contacted the county and was told
+                    triclopyr was the product applied. Mr. Gentry stated he noticed his beans were cupped and stunted around July 10, 2023.
+                Original Event:                   Investigation Activity (Pesticide) #6739
+                Subject:                          Tom Gentry
+                Submitted By:                     Aaron P. Kreider
+
+  07/24/2023 Investigator Called Subject
+                Communication
+                    On July 24, 2023, I contacted Tiffany Dalton of the Hendricks County Surveyor's Office regarding Mr. Gentry's complaint. Mrs.
+                    Dalton informed me the application to the ditch was contracted to Davey Resource Group (DRG). She stated the person in
+                    charge of the account was Jeremy Weber. Mrs. Dalton stated the application consisted of triclopyr.
+          Original Event:                 Investigation Activity (Pesticide) #6753
+          Submitted By:                   Aaron P. Kreider
+
+07/25/2023 Investigator Met with Complainant
+          Interaction
+              On July 25, 2023, I met with Mr. Gentry at his soybean field. I had Mr. Gentry show me the symptoms he believed were
+              caused by off-target pesticide movement. He stated he was told the right-of-way was 75 feet from the top of the ditch. The
+              soybeans had symptoms consisting of cupped/curled leaves and whitish leaf tips. The soybeans showing symptoms
+              appeared to be along the ditch where DRG made their application.
+          Photographs
+              During my on-site investigation, I collected the following photographs. Figure 1 shows the ditch where DRG's application took
+              place (center) and Mr. Gentry's soybean field (right). Figures 2 and 3 show the symptoms that caused Mr. Gentry's complaint.
+                     Figure 1 (File 134760)
+
+
+
+
+                     Figure 2 (File 134781)
+                      Figure 3 (File 134786)
+
+
+
+
+                     Attachments
+                         File 134767; DSC_0002.JPG
+                         File 134772; DSC_0003.JPG
+                         File 134778; DSC_0004.JPG
+                         File 134779; DSC_0005.JPG
+                         File 134780; DSC_0006.JPG
+                         File 134783; DSC_0008.JPG
+                         File 134784; DSC_0009.JPG
+                         File 134785; DSC_0010.JPG
+                         File 134787; DSC_0012.JPG
+                         File 134788; DSC_0013.JPG
+           Original Event:                 Investigation Activity (Pesticide) #6749
+           Subject:                        Tom Gentry
+           Submitted By:                   Aaron P. Kreider
+
+07/25/2023 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #1800
+           Client:                   Tom Gentry
+           Firm Representative:      Tom Gentry
+           Submitted By:             Aaron P. Kreider
+           Attachments:              File 134797; NOI (T. Gentry).pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6QL/191A/1asq/z49/ypgfkBPPa6T0t7iujJhao5hF_nGsCNOig
+                                            Rh9iYS5jBo-
+
+
+07/25/2023 Investigator Called Subject
+           Communication
+               On July 25, 2023, I contacted Mrs. Dalton. She confirmed the right-of-way for the ditch where DRG's application took place
+               was 75' from the top of the ditch.
+           Original Event:                 Investigation Activity (Pesticide) #6752
+           Submitted By:                   Aaron P. Kreider
+
+07/25/2023 Residue Samples Collected
+           Original Event:         Residue Collection #273517 (23-4-0442 4)
+           Client:                 Tom Gentry
+           Submitted By:           Aaron P. Kreider
+           Sample:                 23-4-0442 4 | Veg; Grab; Closest; OFF-T, Grad4, 10ft N
+           Sample:                 23-4-0443 0 | Veg; Grab; OFF-T, Grad3, 100ft
+           Sample:                 23-4-0444 8 | Veg; Grab; OFF-T, Grad2, 402ft
+           Sample:                 23-4-0445 3 | Veg; Ctrl; Farthest; OFF-T, Grad1, 627ft S
+           Sample:                 23-4-0446 9 | Veg; Grab; Ditch Weeds; Target
+07/25/2023 External Lab Sample Collected
+              During my on-site investigation, I collected a sample of Mr. Gentry's soybeans to submit for analysis by the Plant and Pest
+              Diagnostic Lab at Purdue (PPDL).
+             Original Event:                 External Lab Sample Collection #278531 (X23-3A1B81)
+             Client:                         Tom Gentry
+             Submitted By:                   Aaron P. Kreider
+             Lab:                            Purdue Plant and Pest Diagnostic Laboratory
+             Sample:                         X23-3A1B81 | This sample contained injured and uninjured Plenish soybeans.
+             Attachments:                    File 134809; PS23-0270 PPDL Submission Form.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6QL/191A/1asr/z4l/mTPcn25xn5OxmVGad5PgLpzorRhQ80
+                                                    GzzIRFXSF9fw8-
+
+
+07/25/2023 Sample Collection Diagram
+             Activity
+                 This diagram shows the locations where samples were collected.
+                        Sample Collection Diagram (File 134811)
+
+
+
+
+             Original Event:                 Investigation Activity (Pesticide) #6751
+             Submitted By:                   Aaron P. Kreider
+
+07/25/2023 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #760
+           Submitted By:             Aaron P. Kreider
+           Target Analyte:           Triclopyr 3
+           PPLS Labels:
+                                           081927-00013-20230627.pdf
+                                             https://www3.epa.gov/pesticides/chem_search/ppls/081927-00013-20230627.pdf
+
+
+07/27/2023 Investigator Received Fax/Email from Target
+          Investigation Inquiry
+             On July 27, 2023, I received a Pesticide Investigation Inquiry (PII) along with photographs from Mr. Weber. Mr. Weber recorded
+             wind speeds from start and end times as 5-10 mph.
+                   Attachments
+                       File 133681; PS23-0270 PII (Davey).pdf
+                          https://ocm.oisc.purdue.edu/p/f/i/6QL/191A/1a8l/yM9/W3inc0oddvB2GjasMJ9IjrQgXPVul3ffZTRzIum_tok-
+
+              Inquiry Overview
+                  Certified Applicator    James Rocke (F280284)
+                  Supervisor              Jeremy Weber (F203981)
+                  Non-Certified Applicator Trevor Gress
+                  Company                 Davey Resource Group
+                  Application Type        Commercial
+                  Target Field            Miller-Dillon Drain
+
+              Tank Mix
+                  Product                      EPA        Rate
+                  Triclopyr 3                  81927-13 3%
+                  Liberate (Drift Retardant)              1.5 pt/50 gal
+                  Lesco Tracker (Dye)                     23-30 oz/50 gal
+
+              Application Date
+                  Date           Start         End
+                  06/19/2023 Mid-morning Afternoon
+
+              Air Conditions
+                  Time Temp Direction Speed
+                  Start 74°F E             5mph
+                  End 77°F E               5mph
+
+          Photographs
+             Mr. Weber included the following photographs from July 14, 2023 with his email containing the PII. He also included a
+             statement regarding the photographs. The statement reads, "The photo labelled 20230714_131953.jpg shows susceptible
+             plants in the mowed lane without symptoms. I never found any susceptible plants in the lane that were damaged on either side
+             of the road, except along the edge where the field was sprayed by the farmer/co-op. One of the photos shows equipment
+             tracks in the field from a treatment."
+                   Attachments
+
+
+
+
+                            File 133662          File 133663              File 133664   File 133665        File 133666         File 133668
+
+
+
+
+                            File 133669          File 133670              File 133671   File 133672        File 133673         File 133674
+
+
+
+
+                            File 133675          File 133676              File 133678   File 133679        File 133680
+             Original Event:                   Investigation Activity (Pesticide) #6687
+             Subject:                          Davey Resource Group Inc
+             Submitted By:                     Aaron P. Kreider
+             PPLS Labels:                      081927-00013-20230627.pdf
+                                                  https://www3.epa.gov/pesticides/chem_search/ppls/081927-00013-20230627.pdf
+
+
+08/01/2023 Received External Lab Report
+              On August 1, 2023, I received a report from PPDL. The report stated, "Soybean plants show leaf cupping + strapping with
+              whitish leaf tips. These symptoms are characteristic of exposure to synthetic auxin herbicides such as dicamba, clopyralid,
+              aminopyralid, and others. With that said, I have never seen triclopyr injury on soybeans, so I can't tell for sure if triclopyr also
+              causes cupping like the other herbicides in the group." It also stated, "No diseases present that would contribute to symptoms
+              associated with leaf deformation."
+             Original Event:                   External Lab Report #278533 (X23-3A1B81)
+             Submitted By:                     Aaron P. Kreider
+             Sample:                           X23-3A1B81
+             Attachments:                      File 134810; PS23-0270 PPDL Report.pdf
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6QL/191A/1ast/z4m/OM1CafEQ4a0rOUWXEy2AwLpmy.cD
+                                                      wmkgV6ygGwCYcXw-
+
+
+08/11/2023 Investigator Received Fax/Email from Target
+             Communication
+                  On August 11, 2023, Mr. Weber sent me an email to inform me he resigned from DRG and Jake Bannister would be my
+                  contact for the rest of the investigation.
+             Original Event:                   Investigation Activity (Pesticide) #7113
+             Subject:                          Davey Resource Group Inc
+             Submitted By:                     Aaron P. Kreider
+
+12/19/2023 Received Residue Lab Report Current
+           First Page of Lab Report
+
+
+
+
+             Original Event:                   Residue Lab Report #285855 (273517-R2084)
+             Submitted By:                     SYSTEM
+             Lab Report:                       Lab Report 273517-R2084.pdf
+
+12/20/2023 Investigator Reviewed Label
+             Triclopyr 3
+                  Upon review, the application made by DRG did not violate the Triclopyr 3 label.
+                        Attachments
+                            File 142301; Triclopyr 3 Label.pdf
+                               https://ocm.oisc.purdue.edu/p/f/i/6QL/191A/1dzG/B1b/wktYtWsLuSzonztW8JGponRg9.Q88JjkDJK_dRVNB4w-
+
+             Original Event:                   Investigation Activity (Pesticide) #7115
+             Submitted By:                     Aaron P. Kreider
+             PPLS Labels:                      081927-00013-20230627.pdf
+                                                  https://www3.epa.gov/pesticides/chem_search/ppls/081927-00013-20230627.pdf
+
+
+03/07/2024 Case Closed; No Violation
+              No violation of the Indiana Pesticide Use and Application Law was documented at this time.
+             Original Event:                   Compliance Activity #2055
+             Primary:                          Tom Gentry
+             Secondary:                        Davey Resource Group Inc
+             Submitted By:                     George Saxton
+
+  03/08/2024 Notice of Case Closure Mailed to Complainant
+             Original Event:          Outgoing Mail #3176
+             To:                      Tom Gentry
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 142543; PS23-0270 - Tom Gentry - Case Closed Letter 3-8-2024.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6QL/191A/1dEf/B55/sGBXEh7JO735tTjITcDzLWZd9.ubrZ7a.
+                                             drFBUmFAqI-
+
+
+  03/08/2024 Notice of Case Closure Mailed to Business
+             Original Event:          Outgoing Mail #3177
+             To:                      Davey Resource Group Inc
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 142544; PS23-0270 - Davey Resource Group, Inc - Case Closed Letter 3-8-2024.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6QL/191A/1dEg/B56/Pk7srxoGvD1oahI3Xb1KGo2IqDeJbRl
+                                             PD2oW2SeSdU8-
+
+
+
+Chain of Custody
+  07/25/2023 Sample 23-4-0442 4
+             Original Event:                   Chain of Custody #7897 (23-4-0442 4)
+             07/25/2023 10:30:                 Sample Collected by Aaron P. Kreider (Intact)
+             07/25/2023 16:27:                 Sample Delivered to Vicki L. Vauters (Intact)
+             07/25/2023 16:27:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/25/2023 Sample 23-4-0443 0
+             Original Event:                   Chain of Custody #7898 (23-4-0443 0)
+             07/25/2023 10:30:                 Sample Collected by Aaron P. Kreider (Intact)
+             07/25/2023 16:27:                 Sample Delivered to Vicki L. Vauters (Intact)
+             07/25/2023 16:27:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/25/2023 Sample 23-4-0444 8
+             Original Event:                   Chain of Custody #7899 (23-4-0444 8)
+             07/25/2023 10:30:                 Sample Collected by Aaron P. Kreider (Intact)
+             07/25/2023 16:27:                 Sample Delivered to Vicki L. Vauters (Intact)
+             07/25/2023 16:27:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/25/2023 Sample 23-4-0445 3
+             Original Event:                   Chain of Custody #7900 (23-4-0445 3)
+             07/25/2023 10:30:                 Sample Collected by Aaron P. Kreider (Intact)
+             07/25/2023 16:27:                 Sample Delivered to Vicki L. Vauters (Intact)
+             07/25/2023 16:27:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/25/2023 Sample 23-4-0446 9
+             Original Event:                   Chain of Custody #7901 (23-4-0446 9)
+             07/25/2023 10:30:                 Sample Collected by Aaron P. Kreider (Intact)
+             07/25/2023 16:27:                 Sample Delivered to Vicki L. Vauters (Intact)
+             07/25/2023 16:27:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 11/30/2026)
+No holds found
+
+
+                 This record was generated on November 30, 2026, 10:25 AM EST. Information displayed may contain errors or omissions.
+                                  Official records may only be obtained directly from the Office of Indiana State Chemist.
+

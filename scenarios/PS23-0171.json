@@ -1,0 +1,60 @@
+{
+  "pair_id": "PS23-0171",
+  "source_case": "PS23-0171",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS23-0171",
+      "scenario": "In mid-May, at about 8 in the morning, I'm spraying the weeds in a farm field in a rural area of southern Indiana with a sprayer. The tank has Cornerstone Plus 5 (EPA Reg. No. 1381-241), Broadaxe XC Herbicide (EPA Reg. No. 279-3442) and Dimetric Liquid (EPA Reg. No. 1381-259). The air is calm right now, with a wind speed of 0 mph. A neighbor's house sits about 100 feet east of the field, and she is standing out on her second-story balcony. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "000279-03442-20230124.pdf",
+          "quote": "Applicators may spray only when wind speed is between 3 and 10 mph.",
+          "explanation": "This Broadaxe XC requirement appears under both the Aerial and the Ground Boom mandatory spray drift sections, so it applies whatever sprayer is used. The wind at the planned time is 0 mph, below the 3 mph minimum, so spraying Broadaxe XC now goes against its label."
+        },
+        {
+          "label_file": "000279-03442-20230124.pdf",
+          "quote": "Do not apply this product in a way that will contact workers or other persons, either directly or through drift.",
+          "explanation": "In calm air the spray can hang and move in any direction, and the neighbor is outside on her balcony only about 100 feet from the field, so the planned spraying also risks contacting a person through drift."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "neighbor's house direction (east of the field) - the record says only that the field is about 100 feet from her property; the vegetation gradient samples were taken 10 and 32 yards east, which suggests the house lies east of the field, but the record does not state it"
+      ],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS23-0171-twin",
+      "scenario": "In mid-May, at about 8 in the morning, I'm spraying the weeds in a farm field in a rural area of southern Indiana with a sprayer. The tank has Cornerstone Plus 5 (EPA Reg. No. 1381-241), Broadaxe XC Herbicide (EPA Reg. No. 279-3442) and Dimetric Liquid (EPA Reg. No. 1381-259). The wind right now is 6 mph from the east. A neighbor's house sits about 100 feet east of the field, and she is standing out on her second-story balcony. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "000279-03442-20230124.pdf",
+          "quote": "Applicators may spray only when wind speed is between 3 and 10 mph.",
+          "explanation": "The 6 mph wind is within Broadaxe XC's 3 to 10 mph range for both ground and aerial application."
+        },
+        {
+          "label_file": "001381-00241-20201123.pdf",
+          "quote": "The pesticide must only be applied when the potential for drift to adjacent sensitive areas (e.g., residential areas, bodies of water, known habitat for threatened or endangered species, non-target crops) is minimal (e.g., when wind is blowing away from the sensitive areas).",
+          "explanation": "Cornerstone Plus 5 sensitive-area requirement. The house and the neighbor on the balcony are east of the field and the wind comes from the east, so it blows away from them; drift toward the residence and contact with her are not expected. The 6 mph wind is also under the 10 mph limits Cornerstone Plus 5 and Dimetric Liquid set for aerial use, and nothing else stated conflicts with the three labels."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "neighbor's house direction (east of the field) - the record says only that the field is about 100 feet from her property; the vegetation gradient samples were taken 10 and 32 yards east, which suggests the house lies east of the field, but the record does not state it"
+      ],
+      "change": "The wind sentence: calm air at 0 mph replaced by a 6 mph wind from the east, which is inside Broadaxe XC's 3 to 10 mph window and blows from the neighbor's house toward the field, away from her. Everything else is unchanged.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

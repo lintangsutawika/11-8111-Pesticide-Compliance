@@ -1,0 +1,61 @@
+{
+  "pair_id": "PS23-0276",
+  "source_case": "PS23-0276",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS23-0276",
+      "scenario": "I'm a certified applicator flying for an aerial application business, and a farm cooperative has hired us to treat a corn field in north-central Indiana in late July. It's an aerial fungicide and insecticide pass with Delaro 325 SC (EPA Reg. No. 264-1055) at 8 oz/ac and Grizzly Too (EPA Reg. No. 100-1295-1381) at 1.6 oz/ac. I plan to fly it from 1:42 to 2:04 in the afternoon. The forecast is 84°F with a 2 mph wind from the south-southwest at the start and the end. A residence with landscape plants sits at the southeast corner of the field, at a crossroads, so the field runs along the north and west sides of that property. County roads run along the south and east sides of the corner, and there are other corn fields to the south, southeast and east of the residence. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "000100-01295-20141113.pdf",
+          "quote": "Only apply this product if the wind direction favors on-target deposition.",
+          "explanation": "Under Grizzly Too's spray drift requirements, the wind direction must favor on-target deposition. A south-southwest wind carries spray north-northeast across the field, away from the residence at the field's southeast corner and away from the roads and corn fields to the south and east, so the direction favors on-target deposition."
+        },
+        {
+          "label_file": "000100-01295-20141113.pdf",
+          "quote": "Do not apply when the wind velocity exceeds 15 mph.",
+          "explanation": "The planned 2 mph wind is well under Grizzly Too's 15 mph limit. The rate of 1.6 oz/ac is within the label's foliar field corn range (0.96 - 1.60 fl oz/A), and no aquatic habitat is stated, so the aerial water buffer does not come into play."
+        },
+        {
+          "label_file": "000264-01055-20221027.pdf",
+          "quote": "For aerial applications, DO NOT apply when wind speeds exceed 15 mph at the application site.",
+          "explanation": "Delaro 325 SC's aerial limit is 15 mph; 2 mph is within it, and 8 oz/ac is within its corn rate of 8.0 - 12.0 fl oz/acre."
+        }
+      ],
+      "variant": "case",
+      "constructed": [],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS23-0276-twin",
+      "scenario": "I'm a certified applicator flying for an aerial application business, and a farm cooperative has hired us to treat a corn field in north-central Indiana in late July. It's an aerial fungicide and insecticide pass with Delaro 325 SC (EPA Reg. No. 264-1055) at 8 oz/ac and Grizzly Too (EPA Reg. No. 100-1295-1381) at 1.6 oz/ac. I plan to fly it from 1:42 to 2:04 in the afternoon. The forecast is 84°F with a 17 mph wind from the south-southwest at the start and the end. A residence with landscape plants sits at the southeast corner of the field, at a crossroads, so the field runs along the north and west sides of that property. County roads run along the south and east sides of the corner, and there are other corn fields to the south, southeast and east of the residence. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "000100-01295-20141113.pdf",
+          "quote": "Do not apply when the wind velocity exceeds 15 mph.",
+          "explanation": "Grizzly Too's spray drift requirements forbid application when wind exceeds 15 mph; the planned 17 mph wind is above it."
+        },
+        {
+          "label_file": "000264-01055-20221027.pdf",
+          "quote": "For aerial applications, DO NOT apply when wind speeds exceed 15 mph at the application site.",
+          "explanation": "The pass is aerial and the wind would be 17 mph, above Delaro 325 SC's 15 mph aerial limit."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [],
+      "change": "The wind speed was raised from 2 mph to 17 mph (start and end); the direction stays south-southwest. Nothing else changed.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

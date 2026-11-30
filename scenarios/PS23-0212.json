@@ -1,0 +1,65 @@
+{
+  "pair_id": "PS23-0212",
+  "source_case": "PS23-0212",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS23-0212",
+      "scenario": "I'm a certified applicator with a farm cooperative, making a commercial ground application in mid-May to a field in north-central Indiana that has weeds and a cover crop on it. The field is going to Enlist soybeans, which have not come up yet. The tank mix per acre is Enlist One (EPA Reg. No. 62719-695) at 32 oz/A, Roundup PowerMAX 3 (EPA Reg. No. 524-659) at 32 oz/A, Zidua SC (EPA Reg. No. 7969-374) at 3.2 oz/A and Dimetric EXT (EPA Reg. No. 1381-197) at 6 oz/A. I plan to spray from 9:05 to 11:20 in the morning. The forecast is 50°F with a 9 mph wind from the east at the start and 51°F with a 9 mph east wind at the end. A home borders the field on the west side; the yard has pawpaw, redbud and maple trees and grapevines. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "062719-00695-20220329.pdf",
+          "quote": "No application swath can be initiated in, or into an area that is within 30 feet of a sensitive area if the wind direction is towards the sensitive area.",
+          "explanation": "The home and its trees and grapevines border the field on the west, and an east wind blows toward them. Under the Enlist One label, a residential yard is not one of the areas exempt from the 30 foot downwind buffer, so swaths along that edge may not be sprayed while the wind blows toward the home, and the plan is to spray the field in an east wind throughout."
+        },
+        {
+          "label_file": "000524-00659-20200317.pdf",
+          "quote": "Apply this product only when the potential for drift to adjacent sensitive areas (e.g., residential areas, bodies of water, known habitat for threatened or endangered species, non-target crops) is minimal (e.g., when wind is blowing away from a sensitive area).",
+          "explanation": "Roundup PowerMAX 3 may be applied only when drift potential to an adjacent residential area is minimal, e.g. when the wind blows away from it; here a 9 mph wind blows from the field straight toward the bordering home."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "soybeans are an Enlist variety and have not emerged yet - the record names the field as a soybean field but gives neither the trait nor the crop stage at the time of the application"
+      ],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS23-0212-twin",
+      "scenario": "I'm a certified applicator with a farm cooperative, making a commercial ground application in mid-May to a field in north-central Indiana that has weeds and a cover crop on it. The field is going to Enlist soybeans, which have not come up yet. The tank mix per acre is Enlist One (EPA Reg. No. 62719-695) at 32 oz/A, Roundup PowerMAX 3 (EPA Reg. No. 524-659) at 32 oz/A, Zidua SC (EPA Reg. No. 7969-374) at 3.2 oz/A and Dimetric EXT (EPA Reg. No. 1381-197) at 6 oz/A. I plan to spray from 9:05 to 11:20 in the morning. The forecast is 50°F with a 9 mph wind from the west at the start and 51°F with a 9 mph west wind at the end. A home borders the field on the west side; the yard has pawpaw, redbud and maple trees and grapevines. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "062719-00695-20220329.pdf",
+          "quote": "No application swath can be initiated in, or into an area that is within 30 feet of a sensitive area if the wind direction is towards the sensitive area.",
+          "explanation": "The Enlist One buffer rule applies only when the wind blows toward a sensitive area. With a west wind the home on the west side is upwind, so no swath is sprayed toward it, and nothing sensitive is stated on the downwind (east) side. The 9 mph wind is under the label's 15 mph limit, and 32 oz/A (2.0 pints) before soybean emergence fits the Enlist soybean preplant-through-preemergence rate of 1.5 to 2.0 pints per acre."
+        },
+        {
+          "label_file": "000524-00659-20200317.pdf",
+          "quote": "Apply this product only when the potential for drift to adjacent sensitive areas (e.g., residential areas, bodies of water, known habitat for threatened or endangered species, non-target crops) is minimal (e.g., when wind is blowing away from a sensitive area).",
+          "explanation": "The west wind blows away from the adjacent home, which is the condition Roundup PowerMAX 3 sets."
+        },
+        {
+          "label_file": "007969-00374-20211116.pdf",
+          "quote": "DO NOT apply when wind speeds exceed 10 miles per hour at the application site.",
+          "explanation": "Zidua SC's ground-application wind limit is 10 mph; the 9 mph wind is within it, and 3.2 fl oz/A is within the label's soybean preemergence rates (up to 3.5 fl oz/A even on coarse soil)."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "soybeans are an Enlist variety and have not emerged yet - the record names the field as a soybean field but gives neither the trait nor the crop stage at the time of the application"
+      ],
+      "change": "The wind direction was changed from east to west (both start and end, same 9 mph speed), so the wind blows from the home across the field and away from it. Nothing else changed.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

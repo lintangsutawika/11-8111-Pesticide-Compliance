@@ -1,0 +1,463 @@
+                    This record was generated on November 30, 2026, 10:49 AM EST. Information displayed may contain errors or omissions.
+                                     Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS22-0132
+    Agency         Office of Indiana State Chemist
+
+  Department       Pesticide
+
+   Originated      05/17/2022
+
+  Assigned To      Garret A. Creason
+
+     Status        Closed
+
+
+Involved Parties
+              Complainant              Robert Stalets
+                                       Fountaintown, IN 46130
+
+              Respondent               Lloyd Thomas Arthur
+                                       Greenfield, IN 46140
+
+
+
+Overviews
+  10/14/2022 Investigation Summary
+             On May 16, 2022, the Complainant stated an application made to a neighboring farm field on May 13, 2022 at approximately 5:20
+             pm drifted onto his property.
+                ON 5-26-2022 I met with Mr. Stalets at 1083 W Creek Ridge Dr. Fountaintown, IN. Mr. Stalets showed me the trees on the
+                property that he suspected to have injury from pesticide drift. Mr. Stalets believed that the drift had come from an agricultural field
+                that is adjacent, directly south of his property. A tulip tree and a locust tree that are near the south property line presented the
+                most noticeable signs of injury. Moving northward on the property was another locust tree that had much less signs of injury. I
+                collected residue samples and a sample for Purdue Plant Diagnostic lab.
+                I later collected the application record for the target field and the weather data for the application's date. The wind data from the
+                date of application, 5-13-2022, indicated that the wind was blowing toward the complainant's property at the time of the
+                application. The OISC Residue Lab results also found that the active ingredients in the tank mix of the target field application were
+                present in the residue samples collected from the complainants property.
+                Drift from the target field was confirmed along with multiple label violations.
+                Submitted By:                     Garret A. Creason
+                Role:                             Investigator
+
+  10/21/2022 Disposition Summary
+             Lloyd Thomas Arthur was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow
+             label directions regarding drift. A civil penalty in the amount of $500.00 was assessed for this violation. However, the civil penalty
+             was reduced to $400.00. Consideration was given to the fact Mr. Arthur cooperated during the investigation and there were no
+             restricted use pesticides involved.
+                Submitted By:                     George Saxton
+                Role:                             Compliance Officer
+
+
+Chronology of Events
+  05/16/2022 Intake Referral Filed
+                 Complainant stated an application made to a neighboring farm field on May 13, 2022 at approximately 5:20 pm drifted onto
+                 his property.
+                Original Event:                   Intake Referral (Pesticide) #2478
+                Complainant:                      Robert Stalets
+                Respondent:                       Lloyd Thomas Arthur
+                Submitted By:                     Joseph D. Becovitz
+                Assigned To:                      Garret A. Creason
+
+  05/17/2022 Case Created
+             Original Event:                      Case PS22-0132
+             Submitted By:                        Joseph D. Becovitz
+             Assigned To:                         Garret A. Creason
+
+  05/26/2022 Residue Samples Collected
+            Original Event:                  Residue Collection #213928 (22-4-0012 2)
+            Client:                          Robert Stalets
+            Submitted By:                    Garret A. Creason
+            Sample:                          22-4-0012 2 | Veg; Ctrl; Road
+            Sample:                          22-4-0013 3 | Veg; Comp; OFF-T
+            Sample:                          22-4-0014 6 | Veg; Comp; OFF-T
+            Sample:                          22-4-0015 1 | Veg; Comp; Target
+            Sample:                          22-4-0016 7 | Veg; Comp; Target
+            Photos:
+
+
+
+
+                                                  File 95852           File 95853          File 95854           File 95855
+
+
+
+
+                                                  File 95856           File 95838          File 95839           File 95840
+
+
+
+
+                                                  File 95841           File 95842          File 95843           File 95844
+
+
+
+
+                                                  File 95845           File 95834          File 95835           File 95836
+
+05/26/2022 Investigator Met with Complainant
+            Communication
+                ON 5-26-2022 I met with Mr. Stalets at 1083 W Creek Ridge Dr. Fountaintown, IN. Mr. Stalets showed me the trees on the
+                property that he suspected to have injury form pesticide drift. Mr. Stalets believed that the drift had come from an agricultural
+                field that is adjacent, directly south of his property. A tulip tree and a locust tree that are near the south property line
+                presented the most noticeable signs of injury. moving northward on the property was another locust tree that had much less
+                signs of injury. I collected residue samples and a sample for Purdue Plant Diagnostic lab.
+            Original Event:                  Investigation Activity (Pesticide) #4773
+            Subject:                         Robert Stalets
+            Submitted By:                    Garret A. Creason
+
+05/26/2022 External Lab Sample Collected
+              Locust tree sample collected for PPDL.
+            Original Event:                  External Lab Sample Collection #214672 (X22-D6FB04)
+            Client:                          Robert Stalets
+            Submitted By:                    Garret A. Creason
+            Lab:                             Purdue Plant and Pest Diagnostic Laboratory
+            Sample:                          X22-D6FB04 | Locust Tree sample collected for PPDL.
+            Attachments:                     File 96748; Stalets PPDL sub.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6QL/Tbh/TQs/pas/3JOSqVE..4bId.r8LL6iPD7GOxX27_sJNIa
+                                                    DtBnKEGs-
+
+
+05/26/2022 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #593
+           Submitted By:             Garret A. Creason
+           Target Analyte:           Ag Saver
+           Target Analyte:           2,4-d LV4
+           PPLS Labels:
+                                               001381-00102-20150622.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/001381-00102-20150622.pdf
+
+                                               083772-00012-20191231.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/083772-00012-20191231.pdf
+
+
+05/31/2022 Received External Lab Report
+              PPDL stated "Newer leaves and stems of locust tree show epinasty (leaf curling and stem twisting).
+              These symptoms are characteristic of exposure to synthetic auxin herbicides such as 2,4-D, dicamba, etc.
+              Leaves also have a few round necrotic spots that could be associated with exposure to contact herbicides such as
+              the PPO-inhibitors (Group #14) or paraquat (Group #22)"
+            Original Event:                    External Lab Report #214673 (X22-D6FB04)
+            Submitted By:                      Garret A. Creason
+            Sample:                            X22-D6FB04
+            Attachments:                       File 96749; PPDL FinalReport_Garret Creason 22-0132.pdf
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6QL/Tbh/TQt/pat/4RggPM6KTsI9xyLkglPK4Og96frdCtwEls0
+                                                      R9Fn7kGU-
+
+
+06/06/2022 Investigator Called Responsible Party
+            Communication
+                 On 6-6-2022 I spoke with Lloyd Arthur. I explained the complaint to Mr. Arthur and he stated he was aware of the complaint.
+                 Mr. Arthur was able to confirm that he did make a herbicide application to the field directly south of the complainants
+                 property. Mr. Arthur stated that he attempted to use an abundance of caution while making the application because of
+                 previous drift issues from 2021 with the same complainant. I advised Mr. Arthur that I would be emailing him a PII for him to
+                 complete and return.
+            Original Event:                    Investigation Activity (Pesticide) #4789
+            Subject:                           Lloyd Thomas Arthur
+            Submitted By:                      Garret A. Creason
+
+06/06/2022 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #949
+           Client:                   Lloyd Thomas Arthur
+           Firm Representative:      Lloyd Arthur
+           Submitted By:             Garret A. Creason
+           Photos:
+
+
+
+
+                                                     File 97866
+
+07/15/2022 Investigator Received Fax/Email from Applicator
+            Investigation Inquiry
+                 Lloyd Arthur PII attached.
+                       Attachments
+                           File 107557; Arthur PII.pdf
+                              https://ocm.oisc.purdue.edu/p/f/i/6QL/Tbh/10Qr/rYN/1NwFj89.JAzhahrUiZmdnrDbYfbmcYXTqkVI3pbNp04-
+
+                 Inquiry Overview
+                      Certified Applicator Lloyd Arthur
+
+                 Tank Mix
+                      Product EPA             Rate
+                      Agsaver    83772-12 1qt/ac
+                      2,4-D LV4 1381-102 1qt/ac
+
+                 Application Date
+                      Date         Start End
+                      05/13/2022 1730 1830
+
+                 Air Conditions
+                      Time Temp Direction
+                      Start 87°F NE
+             Original Event:                   Investigation Activity (Pesticide) #5286
+             Subject:                          Lloyd Thomas Arthur
+             Submitted By:                     Garret A. Creason
+             PPLS Labels:                      001381-00102-20150622.pdf
+                                                  https://www3.epa.gov/pesticides/chem_search/ppls/001381-00102-20150622.pdf
+
+                                               083772-00012-20191231.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/083772-00012-20191231.pdf
+
+
+09/15/2022 Received Residue Lab Report Current
+             Investigatory Summary
+                 On 9-15-2022 the OISC residue lab completed the analysis of the residue samples collected. The samples were analyzed for
+                 2,4-D, Glyphosate, and AMPA(a metabolite of Glyphosate) as these were the products indicated on the PII as being applied to
+                 the target field. All three samples taken from the off-target property detected 2,4-D and Glyphosate. It should be noted that
+                 sample 22-4-0015 1 is a sycamore tree on the complainants property and is an off-target sample. this sample was mistakenly
+                 listed as a target sample.
+             First Page of Lab Report
+
+
+
+
+             Original Event:                   Residue Lab Report #243255 (213928-R644)
+             Submitted By:                     SYSTEM
+             Lab Report:                       Lab Report 213928-R644.pdf
+
+10/13/2022 Wind Data Researched
+              On October 13, 2022, I reviewed the weather data from weather stations surrounding the complainants property to compare
+              to the recorded information listed on the PII. I found the wind speed and wind direction recorded on the PII is contradictory to
+              the weather station's data. The four weather stations data reviewed all listed the wind blowing towards the complainants
+              property during Mr. Arthur's application.
+             Indianapolis International Airport
+                 Indianpolis, Indiana (25 miles W of site)
+                  Time Direction Speed (mph)
+                  1754 SSE         6
+
+             Cincinatti International Airport
+                 Hebron, Kentucky (80 miles SE of site)
+                 Time Direction Speed (mph)
+                  1730 SE          9
+
+             Shelbyville Municipal Station
+                 Shelbyville, Indiana (13 miles SSE of site)
+                  Time Direction Speed (mph)
+                  1753 ESE         10
+
+             Delaware County Station
+                 Muncie, Indiana (41 miles NE of site)
+                  Time Direction Speed (mph)
+                  1753 S           8
+
+             Attachments
+                      File 111399        File 111402          File 111401
+
+                File 111400; Indy weather.png
+                   https://ocm.oisc.purdue.edu/p/f/i/6QL/Tbh/120S/sYM/nljKbSWXXvGNoOs3kfgZ3omEKOqloSOH6QnI9u4PfEs-
+
+           Original Event:                   Wind Data #136
+           Submitted By:                     Garret A. Creason
+           Date of Weather:                  05/13/2022
+
+10/13/2022 Online Investigation Activity
+           Activity
+               On October 13, 2022, I created a map of my sample collection for this investigation.
+                       Attachments
+                           File 111403; Map.png
+                              https://ocm.oisc.purdue.edu/p/f/i/6QL/Tbh/120T/sYP/Z.6ViAEdEVBsRik76LumAYxBPvZezdBf18O.zeA31yc-
+
+           Original Event:                   Investigation Activity (Pesticide) #5497
+           Submitted By:                     Garret A. Creason
+
+10/13/2022 Online Investigation Activity
+           Label Use
+               Due to the evidence collected in this investigation, which included the vegetation injury I observed on the complainants
+               property, the fact that the wind blowing towards the complainants property during Mr. Arthur's application to the target field,
+               and the active ingredients used in the target field application being found in the samples collected from the complainants off-
+               target property by the OISC Residue Lab, I determined that Mr. Arthur applied a pesticide in a manner that allowed it to drift
+               from the target field in sufficient quantity to cause harm to a non-target site (complainants residential property).
+
+               In addition to the above information, I found the following label violations:
+
+               2,4-D LV6 (EPA Reg. #1381-250, active ingredient of 2,4-D)
+               "Only apply this product if the wind direction favors on-target deposition and
+               there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for non-target
+               species, non-target crops) within 250 feet downwind."
+
+               Agsaver Glyphosate 53.8% (EPA Reg#83772-12, active ingredient Glyphosate)
+               "Do not allow the herbicide solution to mist, drip, drift, or splash onto desirable vegetation since minute quantities of this
+               product can cause
+               severe damage or destruction to the crop, plants, or other areas on which treatment was not intended"
+               and
+               "The product must only be applied when the potential for drift to adjacent sensitive areas (e.g. residential areas, bodies of
+               water, known
+               habitat for threatened or endangered species, non-target crops) is minimal (e.g. when wind is blowing away from the sensitive
+               areas)"
+                       Attachments
+                           File 111405; AGSAVER GLYPHOSATE 53.8_.pdf
+                              https://ocm.oisc.purdue.edu/p/f/i/6QL/Tbh/121e/sYR/beTj4hxp6Do6_hL6VrABNw4YuuaxhPvqFDnB25wriOY-
+
+                             File 111406; SHREDDER 2,4-D LV4.pdf
+                                https://ocm.oisc.purdue.edu/p/f/i/6QL/Tbh/121e/sYS/bdSopgUdQHgdCFYlHrMNMHP_qyAxKTdld6t_ociiVuc-
+
+           Original Event:                   Investigation Activity (Pesticide) #5498
+           Subject:                          Lloyd Thomas Arthur
+           Submitted By:                     Garret A. Creason
+           PPLS Labels:                      001381-00102-20150622.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/001381-00102-20150622.pdf
+
+                                             083772-00012-20191231.pdf
+                                               https://www3.epa.gov/pesticides/chem_search/ppls/083772-00012-20191231.pdf
+
+
+10/21/2022 Judgement; Civil Penalty Assessed
+             Civil Penalty
+                 Lloyd Thomas Arthur was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to
+                 follow label directions regarding drift. A civil penalty in the amount of $500.00 was assessed for this violation. However, the
+                 civil penalty was reduced to $400.00. Consideration was given to the fact Mr. Arthur cooperated during the investigation and
+                 there were no restricted use pesticides involved.
+             Original Event:                  Judgement #1382
+             Primary:                         Lloyd Thomas Arthur
+             Submitted By:                    George Saxton
+             Legal Citation:                  IC 15-16-5-65(2)
+             Penalty Amount:                  400
+
+11/17/2022 Notice of Enforcement Mailed to Target
+           Original Event:         Outgoing Mail #1588
+           To:                     Lloyd Thomas Arthur
+           Submitted By:           Jacob A. Hatfield
+           USPS:                   7021 0950 0000 0607 8933
+           Enclosed:               Notice of Enforcement
+           Attachments:            File 113316; PS22-0132EL_CP Mitigated_Lloyd T. Arthur.docx
+                                      https://ocm.oisc.purdue.edu/p/f/i/6QL/Tbh/12Ji/ttG/fqvLYyiWLD.5JPhxgm4lEHK5NAXSbdxn4
+                                          pMT1iyHZAI-
+
+
+11/23/2022 Received Mail Confirmation for Target
+           Original Event:          Compliance Receipt #1816
+           Subject:                 Lloyd Thomas Arthur
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7021 0950 0000 0607 8933
+           Received:                11/23/2022
+           Attachments:             File 114067; CM 7021 0950 0000 0607 8933 - Lloyd T. Arthur - PS22-0132 - Proof of Delivery
+                                         11-23-2022.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6QL/Tbh/133E/tFN/5PxGozU68Rgci2opcSCAB7RsgQx9lkZ
+                                           Hk2pPhbfsK.w-
+
+                                              File 114066; CM 7021 0950 0000 0607 8933 - Lloyd T. Arthur - PS22-0132 - Received 11-23-
+                                                   2022.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6QL/Tbh/133E/tFM/xxKagd4FHqjL5iCC9uaBwmDHSFeZNl
+                                                     QWdsu46nOrl3Y-
+
+
+02/02/2023 Compliance Activity
+             Lloyd T. Arthur has indicated he never received documentation of our enforcement action against him. As the signature on the
+             certified mail green card does not belong to Mr. Arthur, OISC will send a copy of the original enforcement letter to Mr. Arthur
+             via email as requested. Since the link in the original letter has expired, a new case report link will be generated and provided
+             in the context of the email to Mr. Arthur. The civil penalty due date and appeal window will be set for 30-days from the date
+             the email is sent to Mr. Arthur.
+             Original Event:                  Compliance Activity #1685
+             Primary:                         Lloyd Thomas Arthur
+             Submitted By:                    Joni D. Herman
+             Attachments:                     File 117592; PS22-0132 Lloyd T. Arthur ~ Email RE Enforcement Letter Resend - GAC-JDB-jdh
+                                                   2-2-2023.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6QL/Tbh/14kF/uAE/jrE4cnYnM6CIhYvrKaEQMzNzhn0MIjaO
+                                                     zQ16SRQoD8I-
+
+
+02/03/2023 Second Notice of Enforcement Mailed to Target
+              Copy of original enforcement letter dated November 17, 2022, sent via email to Mr. Arthur, per Garret's request. Civil penalty
+              due date and appeal date set for March 5, 2023, (30-days from date of email). New dates and case access code included in
+              the email to Mr. Arthur.
+             Original Event:                  Outgoing Mail #1771
+             To:                              Lloyd Thomas Arthur
+             Submitted By:                    Joni D. Herman
+             Enclosed:                        Notice of Enforcement
+             Attachments:                     File 117622; PS22-0132 Email to Lloyd T. Arthur ~ EL Resend - CP due 3-5-2023.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6QL/Tbh/14lo/uB8/RioSS2fNxZ76bhh_8Q3kGg4h0XmX6yO
+                                                     Ah5qsyM3ZMGk-
+
+
+02/03/2023 Received Mail Confirmation for Target
+           Original Event:          Compliance Receipt #1837
+           Subject:                 Lloyd Thomas Arthur
+           Submitted By:            Joni D. Herman
+           Attachments:
+                                          File 117625; PS22-0132 ~ Email Delivery Receipt for Lloyd T. Arthur 2-3-2023.pdf
+                                             https://ocm.oisc.purdue.edu/p/f/i/6QL/Tbh/14lr/uBb/C5UYSYoHHjsu7I5vwz6qNeibnGlLWy8X
+                                                 TdjaapICqpw-
+
+                                          File 117628; PS22-0132 ~ Email from Lloyd T. Arthur RE Online Payment Option - 2-3-2023.pdf
+                                             https://ocm.oisc.purdue.edu/p/f/i/6QL/Tbh/14lr/uBe/68FfjmHXEALWlnEUkfvb3q27ci2juGveItXI
+                                                 oSbwy7s-
+
+
+  02/14/2023 Received Penalty Payment for Target
+             Original Event:         Compliance Receipt #1881
+             Subject:                Lloyd Thomas Arthur
+             Submitted By:           Jacob A. Hatfield
+             Payment Expected:       $400.00
+             Payment Received:       $400.00
+             Attachments:            File 117965; PS22-0132 - Lloyd T. Arthur - CP Received 2-14-2023.pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6QL/Tbh/14xO/uGF/WCNcxnJjBP9wM9vpnSayJ93VjaHVjpd
+                                            wDbf87DsqBoU-
+
+
+  02/15/2023 Notice of Case Closure Mailed to Complainant
+             Original Event:          Outgoing Mail #1910
+             To:                      Robert Stalets
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 118030; PS22-0132 - Robert Stalets - Case Closed Letter 2-15-2023.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6QL/Tbh/14yw/uHI/9BYkAmk2KU4VjLK.hFCd0jELSxspwuQ
+                                             yhi.0hytGZiY-
+
+
+  02/15/2023 Notice of Case Closure Mailed to Target
+             Original Event:          Outgoing Mail #1911
+             To:                      Lloyd Thomas Arthur
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 118036; PS22-0132 Emailed Case Closed Letter to Lloyd T. Arthur 2-15-2023.pdf
+                                         https://ocm.oisc.purdue.edu/p/f/i/6QL/Tbh/14yC/uHO/J_zjTtr0pyJysk23xaOGZ1gJAk6tSgkuZ
+                                             gI9Y8cOO3E-
+
+                                          File 118348; PS22-0132 - Email Delivery Report for Lloyd T. Arthur.pdf
+                                             https://ocm.oisc.purdue.edu/p/f/i/6QL/Tbh/14yC/uMQ/sNMMwVGVryp1c1nCrM_.D_yuBzf36n
+                                                 .PhZjnOtqL5qs-
+
+                                          File 118032; PS22-0132 - Lloyd T. Arthur - Case Closed Letter 2-15-2023.docx
+                                             https://ocm.oisc.purdue.edu/p/f/i/6QL/Tbh/14yC/uHK/xorTe7OMaa4g7fsJQdfQjVun_JdaULj6t
+                                                 2dpCfyTfx0-
+
+
+
+Chain of Custody
+  05/26/2022 Sample 22-4-0012 2
+             Original Event:              Chain of Custody #1425 (22-4-0012 2)
+             05/26/2022 10:00:            Sample Collected by Garret A. Creason (Intact)
+             05/27/2022 07:00:            Sample Delivered to 218 (Intact)
+             05/27/2022 10:08:            Delivery Affirmed by Vicki Vauters (Intact)
+
+  05/26/2022 Sample 22-4-0013 3
+             Original Event:              Chain of Custody #1426 (22-4-0013 3)
+             05/26/2022 10:00:            Sample Collected by Garret A. Creason (Intact)
+             05/27/2022 07:00:            Sample Delivered to 218 (Intact)
+             05/27/2022 10:08:            Delivery Affirmed by Vicki Vauters (Intact)
+
+  05/26/2022 Sample 22-4-0014 6
+             Original Event:              Chain of Custody #1427 (22-4-0014 6)
+             05/26/2022 10:00:            Sample Collected by Garret A. Creason (Intact)
+             05/27/2022 07:00:            Sample Delivered to 218 (Intact)
+             05/27/2022 10:08:            Delivery Affirmed by Vicki Vauters (Intact)
+
+  05/26/2022 Sample 22-4-0015 1
+             Original Event:              Chain of Custody #1428 (22-4-0015 1)
+             05/26/2022 10:00:            Sample Collected by Garret A. Creason (Intact)
+             05/27/2022 07:00:            Sample Delivered to 218 (Intact)
+             05/27/2022 10:08:            Delivery Affirmed by Vicki Vauters (Intact)
+  05/26/2022 Sample 22-4-0016 7
+             Original Event:                   Chain of Custody #1429 (22-4-0016 7)
+             05/26/2022 10:00:                 Sample Collected by Garret A. Creason (Intact)
+             05/27/2022 07:00:                 Sample Delivered to 218 (Intact)
+             05/27/2022 10:08:                 Delivery Affirmed by Vicki Vauters (Intact)
+
+
+Outstanding Holds (as of 11/30/2026)
+No holds found
+
+
+                 This record was generated on November 30, 2026, 10:49 AM EST. Information displayed may contain errors or omissions.
+                                  Official records may only be obtained directly from the Office of Indiana State Chemist.
+

@@ -1,0 +1,60 @@
+{
+  "pair_id": "PS23-0266",
+  "source_case": "PS23-0266",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS23-0266",
+      "scenario": "I'm a licensed certified applicator with a pesticide business that has the contract to spray a railroad right-of-way in northeastern Indiana. In mid-April I'm going to treat the right-of-way along a stretch where a farm field, which the farmer plants to Enlist soybeans, borders the railway on its west side. The tank mix is Esplanade 200SC (EPA Reg. No. 432-1516), Method 240SL (EPA Reg. No. 432-1565) and Roundup Pro (EPA Reg. No. 524-529). Just north of a road crossing, a culvert under the rail bed lets surface water from the east side of the tracks move to the west side, into a low area of the right-of-way that drains southwest into the field. I'll spray the whole right-of-way, including that low area. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "000432-01516-20220921.pdf",
+          "quote": "Do not apply in situations where the soil can be easily washed, blown, or moved onto cropland or land containing desirable vegetation. Crops and desirable vegetation may be injured if treated soil is deposited into the areas where desirable vegetation is growing. Factors which can affect the movement of soil include surface soil texture, the intensity and direction of prevailing winds, vegetative cover, site slope, rainfall, and drainage patterns.",
+          "explanation": "Esplanade 200SC. The item says the low area being treated collects surface water carried through the culvert and drains into the adjoining cropland, so treated soil can be washed onto cropland through that drainage pattern. Applying Esplanade there goes against this restriction."
+        },
+        {
+          "label_file": "000432-01565-20221028.pdf",
+          "quote": "Do not make applications when circumstances favor movement from treatment site.",
+          "explanation": "Method 240SL. Spraying a low area that receives culvert water and drains into the farm field is a circumstance that favors movement of the herbicide from the right-of-way to the field."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "drainage of the low area southwest into the field - the record describes the culvert moving surface water from the east side of the railway to the west side and a swath extending southwest into the field from the low area on the west side of the right-of-way, but does not state the drainage direction in so many words; it is taken from that recorded layout"
+      ],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS23-0266-twin",
+      "scenario": "I'm a licensed certified applicator with a pesticide business that has the contract to spray a railroad right-of-way in northeastern Indiana. In mid-April I'm going to treat the right-of-way along a stretch where a farm field, which the farmer plants to Enlist soybeans, borders the railway on its west side. The tank mix is Esplanade 200SC (EPA Reg. No. 432-1516), Method 240SL (EPA Reg. No. 432-1565) and Roundup Pro (EPA Reg. No. 524-529). On this stretch there is no culvert under the rail bed, and surface water on the right-of-way drains east, away from the field. I'll spray the whole right-of-way. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "000432-01516-20220921.pdf",
+          "quote": "Do not apply in situations where the soil can be easily washed, blown, or moved onto cropland or land containing desirable vegetation. Crops and desirable vegetation may be injured if treated soil is deposited into the areas where desirable vegetation is growing. Factors which can affect the movement of soil include surface soil texture, the intensity and direction of prevailing winds, vegetative cover, site slope, rainfall, and drainage patterns.",
+          "explanation": "With the right-of-way draining east, away from the field, and no culvert bringing water across, the stated drainage pattern does not carry treated soil onto the cropland, so this restriction is not triggered."
+        },
+        {
+          "label_file": "000432-01516-20220921.pdf",
+          "quote": "Esplanade 200 SC may be used for preemergence residual control of certain weeds near railroad tracks, ballasts, and rail yards.",
+          "explanation": "A railroad right-of-way is a listed Esplanade 200SC use site, and the Method 240SL label likewise lists railroad rights-of-way among its non-crop use sites. The item states no rate, weather or soil condition that goes against the labels."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "no culvert and drainage to the east, away from the field - this is the twin's declared change; the record's site has a culvert and a low area draining toward the field"
+      ],
+      "change": "The site's drainage was changed: the culvert that carries surface water to the west side and the low area draining southwest into the field were replaced by a stretch with no culvert where surface water drains east, away from the field; 'including that low area' was dropped accordingly. Everything else is unchanged.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

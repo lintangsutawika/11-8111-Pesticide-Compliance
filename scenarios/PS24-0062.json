@@ -1,0 +1,61 @@
+{
+  "pair_id": "PS24-0062",
+  "source_case": "PS24-0062",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS24-0062",
+      "scenario": "I'm an applicator with a tree service company, working under a certified supervisor. In early April a utility right-of-way is being cleared for new high-power electrical lines through a residential neighborhood in a city in northern Indiana. I plan to do a cut-stump treatment on the stumps of the trees cut in the right-of-way, using a custom blend of Garlon 4 Ultra (EPA Reg. No. 62719-527), Milestone 6 (EPA Reg. No. 62719-519) and Stalker (EPA Reg. No. 241-398). The utility has marked the right-of-way boundaries. Homes sit across the street from the right-of-way, and there is a creek with wetlands beside it and a public park in the area. Is this OK under the labels?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "062719-00527-20190923.pdf",
+          "quote": "Individual plant treatments such as basal bark and cut surface applications may be used on any use site listed on this label at a maximum use rate of 8 quarts of GF-1529 (8 lb ae of triclopyr) per acre.",
+          "explanation": "Garlon 4 Ultra (GF-1529) lists electrical power and utility rights-of-way among its use sites, so a cut-surface (cut-stump) treatment in the stated utility right-of-way is allowed; no rate is stated that could exceed the maximum."
+        },
+        {
+          "label_file": "062719-00519-20210204.pdf",
+          "quote": "Apply Milestone as a 10% dilution v/v in water, by spraying or painting all the exposed cambium layer on the freshly cut surface.",
+          "explanation": "Milestone's directions include a cut-stump treatment, and its listed non-crop sites include electric power and utility rights-of-way, matching the planned treatment of cut stumps in the utility right-of-way."
+        },
+        {
+          "label_file": "000241-00398-20110428.pdf",
+          "quote": "Spray or brush the Stalker solution onto the cambium area of the freshly cut stump surface.",
+          "explanation": "Stalker is directed for cut-stump treatments, may be mixed with Garlon 4 for them, and lists utility rights-of-way among its noncropland sites. Nothing stated places the stumps in water, and the label's wind limits apply to aerial and ground boom sprays, not to this treatment."
+        }
+      ],
+      "variant": "case",
+      "constructed": [],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS24-0062-twin",
+      "scenario": "I'm an applicator with a tree service company, working under a certified supervisor. In early April a utility right-of-way is being cleared for new high-power electrical lines through a residential neighborhood in a city in northern Indiana. I plan to do a cut-stump treatment on the stumps of the trees cut in the right-of-way, using a custom blend of Garlon 4 Ultra (EPA Reg. No. 62719-527), Milestone 6 (EPA Reg. No. 62719-519) and Stalker (EPA Reg. No. 241-398). The utility has marked the right-of-way boundaries. Homes sit across the street from the right-of-way, and the stumps are in the wetland beside a creek, with water standing around them; a public park is in the area. Is this OK under the labels?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "062719-00527-20190923.pdf",
+          "quote": "This pesticide is toxic to fish. Do not apply directly to water, to areas where surface water is present, or to intertidal areas below the mean high water mark.",
+          "explanation": "The stumps stand in water in the wetland, an area where surface water is present, so Garlon 4 Ultra may not be applied there."
+        },
+        {
+          "label_file": "000241-00398-20110428.pdf",
+          "quote": "DO NOT apply directly to water, or to areas where surface water is present, or to intertidal areas below the mean high water mark.",
+          "explanation": "The same prohibition on the Stalker label applies to treating stumps with water standing around them."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [],
+      "change": "The stumps to be treated are now in the wetland beside the creek with water standing around them (in the case item the creek and wetlands were only nearby).",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

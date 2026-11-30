@@ -1,0 +1,64 @@
+{
+  "pair_id": "PS25-0096",
+  "source_case": "PS25-0096",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS25-0096",
+      "scenario": "I'm a certified applicator with a farm cooperative, and a farmer has hired us to spray his field in northern Indiana for weeds. The plan is early May, from about 4:08 to 5:42 in the afternoon, with a tank mix of Dimetric (EPA Reg. No. 1381-197) at 5 oz per acre, Zidua Pro (EPA Reg. No. 7969-365) at 4 oz per acre, 2,4-D LV6 (EPA Reg. No. 42750-20-55467) at 12 oz per acre and Roundup PowerMax (EPA Reg. No. 524-659) at 20 oz per acre. It should be about 64°F with a north-northwest wind at 7 mph at the start, and 66°F with a northwest wind at 2 mph by the end. A neighbor's home borders the field on the southeast side, with sycamore trees along the driveway and a creek and woods on the property. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "042750-00020-20240618.pdf",
+          "quote": "DO NOT apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors on-target deposition and are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for nontarget species, nontarget crops) within 250 feet downwind.",
+          "explanation": "2,4-D LV6 Spray Drift Management (Wind Speed), the label in force in May 2025. A north-northwest to northwest wind blows from the field toward the neighbor's home on the southeast side, so a residential area, with a creek, is directly downwind and within 250 feet. The label allows the application only when no such area is within 250 feet downwind."
+        },
+        {
+          "label_file": "007969-00365-20171228.pdf",
+          "quote": "Apply this product only when the potential for drift to adjacent nontarget areas is minimal (e.g. when the wind is 10 MPH or less and is blowing away from sensitive areas).",
+          "explanation": "Zidua Pro ground application directions. The wind is blowing toward the adjoining home, trees, creek and woods, not away from them, so the condition for applying Zidua Pro is not met."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "rates read as per acre - the spray record lists the rates as 5 oz, 4 oz, 12 oz and 20 oz without stating the basis",
+        "wind speeds of 7 mph at the start and 2 mph at the end - the record's wind reports conflict on speed (the applicator recorded NNW 7 mph and NW 2 mph; nearby stations show N 0 to 4.6 mph and NW 7 to 14 mph); all sources put the wind from the north or northwest, toward the neighbor's property, and the applicator's readings are used",
+        "the neighbor's property lies southeast of the field - the record says the property is adjacent to the field and that the wind blew toward it, but gives no compass direction; southeast is consistent with a north-northwest to northwest wind blowing toward it"
+      ],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS25-0096-twin",
+      "scenario": "I'm a certified applicator with a farm cooperative, and a farmer has hired us to spray his field in northern Indiana for weeds. The plan is early May, from about 4:08 to 5:42 in the afternoon, with a tank mix of Dimetric (EPA Reg. No. 1381-197) at 5 oz per acre, Zidua Pro (EPA Reg. No. 7969-365) at 4 oz per acre, 2,4-D LV6 (EPA Reg. No. 42750-20-55467) at 12 oz per acre and Roundup PowerMax (EPA Reg. No. 524-659) at 20 oz per acre. It should be about 64°F with a south-southeast wind at 7 mph at the start, and 66°F with a southeast wind at 2 mph by the end. A neighbor's home borders the field on the southeast side, with sycamore trees along the driveway and a creek and woods on the property. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "042750-00020-20240618.pdf",
+          "quote": "DO NOT apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors on-target deposition and are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for nontarget species, nontarget crops) within 250 feet downwind.",
+          "explanation": "With a south-southeast to southeast wind at 7 to 2 mph, the neighbor's home, creek and woods on the southeast side are upwind, and the item names no sensitive area downwind (northwest) of the field. The speed is under 15 mph."
+        },
+        {
+          "label_file": "007969-00365-20171228.pdf",
+          "quote": "Apply this product only when the potential for drift to adjacent nontarget areas is minimal (e.g. when the wind is 10 MPH or less and is blowing away from sensitive areas).",
+          "explanation": "The wind is 10 mph or less and blows away from the adjoining home, trees, creek and woods, which meets the Zidua Pro condition. No other stated fact (rates, afternoon timing, 64 to 66°F) goes against the Dimetric, Zidua Pro, 2,4-D LV6 or Roundup PowerMax labels."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "rates read as per acre - the spray record lists the rates as 5 oz, 4 oz, 12 oz and 20 oz without stating the basis",
+        "wind speeds of 7 mph at the start and 2 mph at the end - the record's wind reports conflict on speed; the applicator's readings are used",
+        "the neighbor's property lies southeast of the field - the record says the property is adjacent but gives no compass direction"
+      ],
+      "change": "Wind direction reversed: north-northwest at the start and northwest at the end became south-southeast and southeast, so the wind blows from the neighbor's property across the field instead of from the field toward the property. Speeds and everything else unchanged.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

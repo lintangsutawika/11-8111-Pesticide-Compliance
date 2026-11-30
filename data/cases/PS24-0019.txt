@@ -1,0 +1,249 @@
+                   This record was generated on November 30, 2026, 10:40 AM EST. Information displayed may contain errors or omissions.
+                                    Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS24-0019
+    Agency         Office of Indiana State Chemist
+
+  Department       Pesticide
+
+   Originated      11/09/2023
+
+  Assigned To      Garret A. Creason
+
+    Status         Closed
+
+
+Involved Parties
+              Complainant              Office Of Indiana State Chemist
+              Respondent               Decatur Ace Hardware
+              Issued To                Decatur, IN 46733
+
+               Registrant              Makkiki Electronics
+             Respondent                Hauula, HI 96717
+
+
+
+Overviews
+  11/29/2023 Product Registration Summary
+             Warn Ace about selling unregistered pesticides, provide directions as to where to look for state registration information and
+             who to contact with any questions.
+                Submitted By:                     Sarah K. Caffery
+                Role:                             Product Registration Specialist
+
+  12/07/2023 Investigation Summary
+             On November 8, 2023 I conducted a routine marketplace inspection at Decatur Ace Hardware. I met with store manager
+             Matthew Rush and explained the process of the marketplace inspection. Upon completion of the inspection I informed Mr.
+             Rush that i had located an unregistered pesticide product. The product was Term-Out aerosol spray. I found that the product
+             was unregistered but i also found that the active ingredient in the product, Resmethrin, became a restricted use pesticide in
+             2015. The Term-Out product did not bear RUP labeling information. I collected the two remaining containers of the product for
+             an evidentiary sample. I issued a Stop Sale to Ace with instructions to stop selling the product until released in writing by OISC.
+                The Label review found that the label was NOT Acceptable; Product was federally cancelled in 2006. Ace had 2 remaining
+                packages, both were collected as samples. Full label review was not completed.
+                Submitted By:                     Garret A. Creason
+                Role:                             Investigator
+
+  12/07/2023 Disposition Summary
+             Decatur Ace Hardware was warned for violation of section 57(1) of the Indiana Pesticide Registration Law for distributing a
+             pesticide product that was not registered for sale in Indiana.
+                Submitted By:                     George Saxton
+                Role:                             Compliance Officer
+
+
+Chronology of Events
+  11/08/2023 Intake Referral Filed
+                 Unregistered pesticide product located for sale at Decatur Ace Hardware.
+                Original Event:                   Intake Referral (Pesticide) #3294
+                Complainant:                      Office Of Indiana State Chemist
+                Respondent:                       Decatur Ace Hardware
+                Entered By:                       Garret A. Creason
+                Submitted By:                     Joseph D. Becovitz
+
+  11/08/2023 Formulation Samples Collected
+           Original Event:                Formulation Collection #283070 (24-3-0005 1)
+           Registrant:                    Makkiki Electronics
+           Client:                        Decatur Ace Hardware
+           Firm Representative:           Matthew Rush
+           Submitted By:                  Garret A. Creason
+           Sample:                        24-3-0005 1 | Term-Out
+           PPLS Labels:                   035054-00002-20030502.pdf
+                                            https://www3.epa.gov/pesticides/chem_search/ppls/035054-00002-20030502.pdf
+
+           Photos:
+
+
+
+
+                                              File 137620         File 137621         File 137622         File 137623
+
+
+
+
+                                              File 137624         File 137625         File 137626
+
+11/08/2023 Stop Sale Order Issued
+           Original Event:                Action Order #355
+           Issued To:                     Decatur Ace Hardware
+           Registrant:                    Makkiki Electronics
+           Firm Representative:           Matthew Rush
+           Submitted By:                  Garret A. Creason
+           Photos:
+
+
+
+
+                                              File 137628
+
+11/08/2023 Investigator Met with Distributor
+           Communication
+               On November 8, 2023 I conducted a routine marketplace inspection at Decatur Ace Hardware. I met with store manager
+               Matthew Rush and explained the process of the marketplace inspection. Upon completion of the inspection I informed Mr.
+               Rush that i had located an unregistered pesticide product. The product was Term-Out aerosol spray. I found that the
+               product was unregistered but i also found that the active ingredient in the product, Resmethrin, became a restricted use
+               pesticide in 2015. The Term-Out product did not bear RUP labeling information. I collected the two remaining containers of
+               the product for an evidentiary sample. I issued a Stop Sale to Ace with instructions to stop selling the product until
+               released in writing by OISC.
+           Original Event:                Investigation Activity (Pesticide) #6925
+           Subject:                       Decatur Ace Hardware
+           Submitted By:                  Garret A. Creason
+
+11/08/2023 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #1877
+           Client:                   Decatur Ace Hardware
+           Firm Representative:      Matthew Rush
+           Submitted By:             Garret A. Creason
+           Photos:
+
+
+
+
+                                              File 137633
+11/08/2023 Marketplace Inspection Conducted
+            Marketplace
+                Stop Sale order issued to Ace to stop the sales of Term-Out, EPA Reg# 35054-2.
+            Original Event:                 Pesticide Inspection (Product) #348
+            Client:                         Decatur Ace Hardware
+            Firm Representative:            Matthew Rush
+            Submitted By:                   Garret A. Creason
+
+11/09/2023 Case Created
+           Original Event:                  Case PS24-0019
+           Submitted By:                    Joseph D. Becovitz
+           Assigned To:                     Garret A. Creason
+
+11/13/2023 Label Review Conducted; Not Acceptable
+            Term-Out
+                NOT Acceptable; Product was federally cancelled in 2006. Ace had 2 remaining packages, both were collected as
+                samples. Full label review was not completed.
+            Original Event:                 Label Review (Pesticide) #246 (Makkiki Electroni...)
+            Registrant:                     Makkiki Electronics
+            Submitted By:                   Sarah K. Caffery
+            PPLS Labels:                    035054-00002-20030502.pdf
+                                              https://www3.epa.gov/pesticides/chem_search/ppls/035054-00002-20030502.pdf
+
+
+11/13/2023 Notice of Stop Sale Sent
+              Product was federally cancelled in 2006. Ace had 2 remaining packages, both were collected as samples. SSURO
+              notification was not sent to the registrant.
+            Original Event:                 Pesticide Products Activity #79
+            Primary:                        Makkiki Electronics
+            Submitted By:                   Sarah K. Caffery
+
+11/18/2023 Received Formulation Lab Report Current
+            Analysis of 24-3-0005 1
+                  Component                              Found
+                  No Analysis Performed
+                                                         0.000 %
+            Original Event:                 Formulation Lab Report #283795 (283070-01-R1925)
+            Submitted By:                   SYSTEM
+            Lab Report:                     Lab Report 283070-01-R1925.pdf
+
+12/07/2023 Judgement; Warning
+            Warning
+                Decatur Ace Hardware was warned for violation of section 57(1) of the Indiana Pesticide Registration Law for distributing a
+                pesticide product that was not registered for sale in Indiana.
+            Original Event:                 Judgement #1624
+            Primary:                        Decatur Ace Hardware
+            Submitted By:                   George Saxton
+            Legal Citation:                 IC 15-16-4-57(1)
+
+02/09/2024 Notice of Enforcement Mailed to Target
+           Original Event:         Outgoing Mail #3096
+           To:                     Decatur Ace Hardware
+           Submitted By:           Jacob A. Hatfield
+           USPS:                   7021 2720 0003 1614 7348
+           Enclosed:               Notice of Enforcement
+           Attachments:            File 140774; PS24-0019EL WRN ~ Decatur Ace Hardware.docx
+                                      https://ocm.oisc.purdue.edu/p/f/i/6QL/1bBH/1d49/ACy/MmZDoZbnjjlzRL8tIsmJ0MJgT3beq
+                                          224nqYT2tXSchU-
+
+
+02/14/2024 Received Mail Confirmation for Target
+           Original Event:          Compliance Receipt #2438
+           Subject:                 Decatur Ace Hardware
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7021 2720 0003 1614 7348
+           Received:                02/14/2024
+           Attachments:
+                                                File 142178; CM 7021 2720 0003 1614 7348 - Decatur Ace Hardware - PS24-0019 - Received
+                                                     2-14-2024.pdf
+                                                   https://ocm.oisc.purdue.edu/p/f/i/6QL/1bBH/1dxI/AZc/J2qZLypBX.KKxiJ8nEhKx6tPeh5dfT
+                                                       PpR5AlRmlDV94-
+
+
+  03/20/2024 Notice of Case Closure Mailed to Target
+             Original Event:         Outgoing Mail #3216
+             To:                     Decatur Ace Hardware
+             Submitted By:           Jacob A. Hatfield
+             Enclosed:               Notice of Case Closure
+             Attachments:            File 143099; PS24-0019 - Decatur Ace Hardware - Case Closed Letter 3-20-2024.docx
+                                        https://ocm.oisc.purdue.edu/p/f/i/6QL/1bBH/1dSV/Be3/lC7eBdMnVM9VKOyN1hiAyh62PcF.
+                                            8cw7VhoJQo_ev_k-
+
+
+  03/20/2024 Notice of Case Closure Mailed to Registrant
+             Original Event:         Outgoing Mail #3217
+             To:                     Makkiki Electronics
+             Submitted By:           Jacob A. Hatfield
+             Enclosed:               Notice of Case Closure
+             Attachments:            File 143100; PS24-0019 - Makkiki Electronics - Case Closed Letter 3-20-2024.docx
+                                        https://ocm.oisc.purdue.edu/p/f/i/6QL/1bBH/1dSW/Be4/skA9LNsbUdFelpv4484Uj8CIJlx.l6
+                                            NJNTXcvlCo_XQ-
+
+
+  04/05/2024 Mail Service Returned for Registrant
+                On April 5, 2024, case closed letter was returned to OISC.
+              Original Event:                   Compliance Receipt #2489
+              Subject:                          Makkiki Electronics
+              Submitted By:                     Jacob A. Hatfield
+              Returned:                         04/05/2024
+              Attachments:                      File 144208; PS24-0019 - Makkiki Electronics - Case CLosed Letter Returned 4-5-2024.pdf
+                                                   https://ocm.oisc.purdue.edu/p/f/i/6QL/1bBH/1ejZ/BvW/ua1wleZK27MuZWSIID4Zi6otEFGU
+                                                       x24i98LcrB0qNMg-
+
+
+  03/20/2025 Stop Sale Modified for Indefinite Hold
+              Term-Out
+                  Product was federally cancelled in 2006. Ace had 2 remaining packages, both were collected as samples. No other
+                  product remained for return/disposal.
+              Original Event:                   Stop Sale Release (PS) #109
+              Issued To:                        Decatur Ace Hardware
+              Registrant:                       Makkiki Electronics
+              Submitted By:                     Victoria J. Matsumura
+
+
+Chain of Custody
+  11/10/2023 Sample 24-3-0005 1
+             Original Event:                    Chain of Custody #9634 (24-3-0005 1)
+             11/08/2023 11:00:                  Sample Collected by Garret A. Creason (Intact)
+             11/10/2023 09:00:                  Sample Delivered to lily (Intact)
+             11/10/2023 16:25:                  Delivery Affirmed by Natalie C. Wilson (Intact)
+
+
+Outstanding Holds (as of 11/30/2026)
+No holds found
+
+
+                 This record was generated on November 30, 2026, 10:40 AM EST. Information displayed may contain errors or omissions.
+                                  Official records may only be obtained directly from the Office of Indiana State Chemist.
+

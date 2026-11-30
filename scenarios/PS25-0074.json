@@ -1,0 +1,62 @@
+{
+  "pair_id": "PS25-0074",
+  "source_case": "PS25-0074",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS25-0074",
+      "scenario": "My father farms a field in a rural area of south-central Indiana, and I'm going to spray it for him in late April, from about 2:45 to 4:30 in the afternoon. I hold a private applicator license. The tank mix is 2,4-D LV6 (EPA Reg. No. 42750-20) at 22 oz per acre and Buccaneer 5 Extra (EPA Reg. No. 55467-15) at 25 oz per acre, with AMS as a water conditioner at 1.5 to 2 lbs per acre. I'm not planning to leave an unsprayed buffer strip. It's about 80°F, with the wind from the south at 12 mph at the start and about 13 mph by the end. A neighbor's house sits right along the north side of the field, and the yard has apple, plum, peach and maple trees, a river birch, peonies and other flowers, and tomato plants. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "042750-00020-20240618.pdf",
+          "quote": "DO NOT apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors on-target deposition and are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for nontarget species, nontarget crops) within 250 feet downwind. If applying a Medium spray, leave one swath unsprayed at the downwind edge of the treated field.",
+          "explanation": "A south wind blows from the field toward the neighbor's house and yard on the north side, which sits right along the field edge, so a residential area is within 250 feet downwind and 2,4-D LV6 may not be applied."
+        },
+        {
+          "label_file": "055467-00015-20180920.pdf",
+          "quote": "The pesticide must only be applied when the potential for drift to adjacent sensitive areas (e.g. residential areas, bodies of water, known habitat for threatened or endangered species, non-target crops) is minimal (e.g. when wind is blowing away from the sensitive areas).",
+          "explanation": "For Buccaneer 5 Extra, the wind is blowing toward the adjacent residence with its trees, flowers and tomato plants, not away from it, so the condition for applying is not met."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "wind direction (from the south) and speed (12 mph rising to about 13 mph) - the record's reports conflict: the applicator's inquiry gives NNE 12-13.4 mph, the two nearest airport stations give S 14-17 mph with gusts, and the complainant says above 10 mph; the south direction follows the station data the record relies on, the speeds follow the applicator's figures",
+        "temperature (about 80°F) - from the two nearest airport stations (79-84°F); the applicator's inquiry gives no temperature"
+      ],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS25-0074-twin",
+      "scenario": "My father farms a field in a rural area of south-central Indiana, and I'm going to spray it for him in late April, from about 2:45 to 4:30 in the afternoon. I hold a private applicator license. The tank mix is 2,4-D LV6 (EPA Reg. No. 42750-20) at 22 oz per acre and Buccaneer 5 Extra (EPA Reg. No. 55467-15) at 25 oz per acre, with AMS as a water conditioner at 1.5 to 2 lbs per acre. I'm not planning to leave an unsprayed buffer strip. It's about 80°F, with the wind from the north-northeast at 12 mph at the start and about 13 mph by the end. A neighbor's house sits right along the north side of the field, and the yard has apple, plum, peach and maple trees, a river birch, peonies and other flowers, and tomato plants. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "042750-00020-20240618.pdf",
+          "quote": "DO NOT apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors on-target deposition and are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for nontarget species, nontarget crops) within 250 feet downwind. If applying a Medium spray, leave one swath unsprayed at the downwind edge of the treated field.",
+          "explanation": "The 12-13 mph wind is under the 15 mph maximum. With a north-northeast wind the neighbor's house on the north side is upwind, and no sensitive area is named within 250 feet downwind (south-southwest), so 2,4-D LV6 may be applied. The unsprayed-swath rule applies only to a Medium spray, which the plan does not state."
+        },
+        {
+          "label_file": "055467-00015-20180920.pdf",
+          "quote": "The pesticide must only be applied when the potential for drift to adjacent sensitive areas (e.g. residential areas, bodies of water, known habitat for threatened or endangered species, non-target crops) is minimal (e.g. when wind is blowing away from the sensitive areas).",
+          "explanation": "The north-northeast wind blows away from the adjacent residence, which is the label's own example of minimal drift potential for Buccaneer 5 Extra."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "wind speed (12 mph rising to about 13 mph) - the record's reports conflict (applicator: NNE 12-13.4 mph; nearest airport stations: S 14-17 mph with gusts; complainant: above 10 mph); the speeds follow the applicator's figures",
+        "temperature (about 80°F) - from the two nearest airport stations (79-84°F); the applicator's inquiry gives no temperature"
+      ],
+      "change": "Wind direction changed from south to north-northeast (same 12 mph rising to about 13 mph), so the wind blows from the neighbor's house across the field and away from it, toward the south-southwest. Nothing else changed.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

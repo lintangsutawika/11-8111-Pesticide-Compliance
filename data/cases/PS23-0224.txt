@@ -1,0 +1,337 @@
+                    This record was generated on November 30, 2026, 10:20 AM EST. Information displayed may contain errors or omissions.
+                                     Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS23-0224
+    Agency         Office of Indiana State Chemist
+
+  Department       Pesticide
+
+   Originated      06/27/2023
+
+  Assigned To      Andrew R. Roth
+
+     Status        Closed
+
+
+Involved Parties
+              Complainant             Eric Justin Fogle
+                                      Winchester, IN 47394
+
+              Respondent              Xcel Custom Ag LLC
+                                      Winchester, IN 47394
+
+              Respondent              Jason Dean Willeford
+                                      Winchester, IN 47394
+
+
+
+Overviews
+  11/14/2023 Investigation Summary
+             I responded to a complaint of off-target herbicide movement from an application made to a soybean field to corn in a field farmed
+             by Eric Fogle.
+                Corn near the fence which separated the fields was chlorotic in a pattern which extended into the corn field. Samples were
+                collected for visual assessment and residue analysis.
+                Jason Willeford confirmed he sprayed the soybeans with glufosinate and glyphosate after he and Mr. Fogle discussed the seed
+                types in the fields. When the application was made, both parties believed the corn was tolerant to glufosinate.
+                The OISC Residue Lab detected glufosinate and its breakdown product in samples from the target field and from the impacted
+                corn.
+                While it was determined the Fogle corn was not glufosinate tolerant after application was made, the evidence at the site and the
+                lab results support that the herbicides applied to the soybean field moved off-target to the Fogle field.
+                Submitted By:                     Andrew R. Roth
+                Role:                             Investigator
+
+  11/20/2023 Disposition Summary
+             Xcel Custom Ag and Jason Willeford were warned for violation of section 65(2) of the Indiana Pesticide Use and Application Law
+             for failure to follow label directions regarding drift to non-target vegetation.
+                Submitted By:                     George Saxton
+                Role:                             Compliance Officer
+
+
+Chronology of Events
+  06/26/2023 Intake Referral Filed
+                 Complainant stated a herbicide application made to an adjacent farm field on June 22, 2023, injured his corn.
+                Original Event:                   Intake Referral (Pesticide) #3101
+                Complainant:                      Eric Justin Fogle
+                Respondent:                       Xcel Custom Ag LLC
+                Submitted By:                     Joseph D. Becovitz
+                Assigned To:                      Andrew R. Roth
+
+  06/27/2023 Investigator Met with Complainant
+           Interaction
+               On June 26, I received a call from Eric Fogle regarding herbicide exposure to his corn from an application to an adjacent
+               soybean field. He reported he had been in contact with Jason Willeford, of Xcel Custom Ag, who made the application to the
+               soybean field. I informed him to call the OISC to provide intake information so a case could be generated.
+
+               On June 27, I spoke with Mr. Fogle who reported Mr. Willeford applied glufosinate and glyphosate and that his corn was not
+               Liberty (glufosinate) tolerant. He indicated winds were predominantly from the east on the date of the application. Mr. Fogle
+               indicated it appeared there was an issue with the application near the corner of the field which resulted in the spray solution
+               crossing the fence line into the corn field.
+
+               I then went to the site on the south side of CR150S, west of CR300W, in Randolph County. The corn field was bordered on
+               the east by the target soybean field. Not far from the road, an area of chlorotic corn extended out several rows from the fence
+               line into the field. I photographed the site and collected plant samples from the impacted area of the corn field for assessment
+               by the Plant & Pest Diagnostic lab (PPDL) at Purdue. I also collected the following plant samples for analysis by the OISC
+               Residue Lab:
+
+               -control corn sample from an unimpacted area in the field
+               -corn sample from the impacted area in the field
+               -weeds from the target soybean field
+           Photographs
+               Photos from the site and an aerial photo of the fields.
+                     Attachments
+
+
+
+
+                              File 137602         File 127678            File 127679       File 127680         File 127681          File 127682
+
+
+
+
+                              File 127683         File 127684            File 127685
+
+           Original Event:                  Investigation Activity (Pesticide) #6449
+           Subject:                         Eric Justin Fogle
+           Submitted By:                    Andrew R. Roth
+
+06/27/2023 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #1685
+           Client:                   Eric Justin Fogle
+           Firm Representative:      Eric Fogle
+           Submitted By:             Andrew R. Roth
+           Photos:
+
+
+
+
+                                                 File 127686
+
+06/27/2023 Investigator Called Applicator
+           Communication
+               On June 27, I spoke with Jason Willeford, of Xcel Custom Ag, who confirmed he sprayed the field adjacent to the Fogle field.
+               He stated that two days prior to the application he was contacted by Mr. Fogle and the two discussed controlling the weeds
+               in the fence line between the fields as well as the seed types planted in the fields and the herbicides which would be applied.
+               Mr. Willeford reportedly told Mr. Fogle the Enlist (E3) soybeans would be sprayed with glufosinate and glyphosate. He
+               explained that he hit the brakes on the sprayer when he approached the corner of the field near the corn and got some spray
+               on the corn. At the time, it was believed Mr. Fogle's corn variety was glufosinate tolerant.
+            Records
+                 On July 3, the OISC received application information from Mr. Willeford which indicated he sprayed the field from 1102am-
+                 1130am on June 22, with a tank mix containing Interline (EPA Reg#70506-310), active ingredient glufosinate, and Buccaneer
+                 Plus (EPA Reg#55467-9), active ingredient glyphosate. Winds were reportedly from the northeast, blowing toward the corn, at
+                 7mph at the beginning of the application and from the north at 9mph at the end of the application.
+
+                 Mr. Willeford also provided maps, wind data, a description of communications with Mr. Fogle beginning June 20 and a
+                 screenshot of a text from Mr. Fogle. Mr. Willeford explained again that, when the application was made, both parties believed
+                 the corn variety was glufosinate tolerant. After the two had corresponded about the corn tolerances on June 27, Mr. Willeford
+                 contacted a seed rep and it was determined the Fogle corn was not resistant to glufosinate. Mr. Willeford reportedly notified
+                 Mr. Fogle of this and later received a text message from Mr. Fogle which indicated he "relooked" at the website and the corn
+                 was not glufosinate resistant.
+                       Attachments
+                           File 134739; 23-0224XcelEmail07032023.pdf
+                              https://ocm.oisc.purdue.edu/p/f/i/6QL/18CT/18Ep/z3d/lWMCJg_L0s2qJbLrEQNhV0BNMohdm_22HYFxDeI6M5o-
+
+            Original Event:                  Investigation Activity (Pesticide) #6451
+            Subject:                         Xcel Custom Ag LLC
+            Submitted By:                    Andrew R. Roth
+
+06/27/2023 External Lab Sample Collected
+           Original Event:          External Lab Sample Collection #271586 (X23-A46096)
+           Client:                  Eric Justin Fogle
+           Submitted By:            Andrew R. Roth
+           Lab:                     Purdue Plant and Pest Diagnostic Laboratory
+           Sample:                  X23-A46096 | Plant samples from corn field were collected for assessment by PPDL.
+           Photos:
+
+
+
+
+                                                 File 127707
+
+06/27/2023 Residue Samples Collected
+           Original Event:         Residue Collection #271587 (23-4-0793 0)
+           Client:                 Eric Justin Fogle
+           Submitted By:           Andrew R. Roth
+           Sample:                 23-4-0793 0 | Veg; Ctrl; OFF-T
+           Sample:                 23-4-0794 8 | Veg; Comp; OFF-T
+           Sample:                 23-4-0795 3 | Veg; Comp; Target
+
+06/27/2023 Case Created
+           Original Event:                   Case PS23-0224
+           Submitted By:                     Joseph D. Becovitz
+           Assigned To:                      Andrew R. Roth
+
+06/27/2023 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #731
+           Submitted By:             Andrew R. Roth
+           Target Analyte:           Interline
+           Target Analyte:           Buccaneer Plus
+           PPLS Labels:              055467-00009-20200526.pdf
+                                        https://www3.epa.gov/pesticides/chem_search/ppls/055467-00009-20200526.pdf
+
+                                             070506-00310-20220323.pdf
+                                               https://www3.epa.gov/pesticides/chem_search/ppls/070506-00310-20220323.pdf
+
+
+07/03/2023 Received External Lab Report
+              Corn plants show chlorosis followed by necrosis of the affected leaves. The injury is more pronounced towards the edges and
+              tip of the leaves.
+              The symptoms and the pattern of injury are consistent with glufosinate drift to susceptible corn. Corn usually recovers from
+              low drift rates of glufosinate.
+              Marcelo Zimmer
+              Weed Science Program Specialist
+
+                 No significant disease symptoms were observed on the sample provided. The photos show what appears to be at least one
+                 area with clear drift symptoms.
+                 John Bonkowski
+           Original Event:                  External Lab Report #271881 (X23-A46096)
+           Submitted By:                    Andrew R. Roth
+           Sample:                          X23-A46096
+           Attachments:                     File 128022; 23-0224PPDLFinalReport.pdf
+                                               https://ocm.oisc.purdue.edu/p/f/i/6QL/18CT/18Jb/xiS/Z.p9QOiCHFauZ5MwbclB3.zaQoxGmh
+                                                   qqfRKkscnG6i0-
+
+
+10/04/2023 Received Residue Lab Report Current
+           Investigatory Summary
+               The OISC Residue Lab analyzed the samples for glufosinate and its breakdown product MPP. Glufosinate was detected (in
+               parts per billion) in all three samples; MPP was detected in the samples from the target field and from the impacted corn.
+           First Page of Lab Report
+
+
+
+
+           Original Event:                  Residue Lab Report #279943 (271587-R1712)
+           Submitted By:                    SYSTEM
+           Lab Report:                      Lab Report 271587-R1712.pdf
+
+11/13/2023 Online Investigation Activity
+           Interline
+               The evidence at the site and the lab reports support that the herbicide tank mix applied by Mr. Willeford moved across the
+               fence line to the corn in the Fogle field. The Interline label reads, in part, "Post emergence row crop applications of
+               INTERLINE herbicide may be made only to crops containing the LibertyLink trait." It further states, "Do not allow spray to
+               contact foliage or green tissue of desirable vegetation other than containing the LibertyLink trait." However, it was believed
+               the corn in the Fogle field was glufosinate tolerant when the application was made.
+                       Attachments
+                           File 137680; Interline2019085307.pdf
+                              https://ocm.oisc.purdue.edu/p/f/i/6QL/18CT/1bGg/zOE/q7c6gbem62PfDk.6jpIA0e0nufz6vvcX96esEF5dubs-
+
+           Original Event:                  Investigation Activity (Pesticide) #6927
+           Submitted By:                    Andrew R. Roth
+
+11/20/2023 Judgement; Warning
+           Warning
+               Xcel Custom Ag and Jason Willeford were warned for violation of section 65(2) of the Indiana Pesticide Use and Application
+               Law for failure to follow label directions regarding drift to non-target vegetation.
+           Original Event:                  Judgement #1617
+           Primary:                         Xcel Custom Ag LLC
+           Secondary:                       Jason Dean Willeford
+           Submitted By:                    George Saxton
+           Legal Citation:                  IC 15-16-5-65(2)
+
+11/21/2023 Notice of Enforcement Mailed to Target
+           Original Event:         Outgoing Mail #2879
+           To:                     Xcel Custom Ag LLC
+           Submitted By:           Jacob A. Hatfield
+           USPS:                   7021 2720 0003 1615 1901
+           Enclosed:               Notice of Enforcement
+           Enclosed:               Notice of Enforcement
+           Attachments:            File 137992; PS23-0224EL WRN ~ Jason Dean Willeford - Xcel Custom Ag - Copy.docx
+                                      https://ocm.oisc.purdue.edu/p/f/i/6QL/18CT/1bS1/zTG/fh.8ustrOXtyizYLX1kW6z3LizZHSR68
+                                          Ag4Ba6Gci1s-
+
+                                            File 137991; PS23-0224EL WRN ~ Xcel Custom Ag LLC.docx
+                                               https://ocm.oisc.purdue.edu/p/f/i/6QL/18CT/1bS1/zTF/nukHkXzF2n7Hn3d9hAJQz_SPI2nR5u
+                                                   OuY6e57Tts8xo-
+  11/21/2023 Notice of Enforcement Mailed to Target
+             Original Event:         Outgoing Mail #2880
+             To:                     Jason Dean Willeford
+             Submitted By:           Jacob A. Hatfield
+             USPS:                   7021 2720 0003 1615 1918
+             Enclosed:               Notice of Enforcement
+             Attachments:            File 137993; PS23-0224EL WRN ~ Jason Dean Willeford - Xcel Custom Ag.docx
+                                        https://ocm.oisc.purdue.edu/p/f/i/6QL/18CT/1bS2/zTH/sN1Beu2c3jkrmaUH4ggr0NJjMJRM8
+                                            UJBQVi.bJr0YG8-
+
+
+  11/27/2023 Received Mail Confirmation for Target
+             Original Event:          Compliance Receipt #2343
+             Subject:                 Xcel Custom Ag LLC
+             Submitted By:            Jacob A. Hatfield
+             USPS:                    7021 2720 0003 1615 1901
+             Received:                11/27/2023
+             Attachments:             File 138432; CM 7021 2720 0003 1615 1901 - Xcel Custom Ag LLC - PS23-0224 - Received 11-
+                                           27-2023.pdf
+                                         https://ocm.oisc.purdue.edu/p/f/i/6QL/18CT/1c1W/A0M/T6R79C4x64LS0mGNxHmDSZSTaC
+                                             ct60muTGiLtVqYnPY-
+
+
+  11/27/2023 Received Mail Confirmation for Target
+             Original Event:          Compliance Receipt #2344
+             Subject:                 Jason Dean Willeford
+             Submitted By:            Jacob A. Hatfield
+             USPS:                    7021 2720 0003 1615 1918
+             Received:                11/27/2023
+             Attachments:             File 138433; CM 7021 2720 0003 1615 1918 - Jason D. Willeford - PS23-0224 - Received 11-27-
+                                           2023.pdf
+                                         https://ocm.oisc.purdue.edu/p/f/i/6QL/18CT/1c1X/A0N/amlgQ7avaFVl6JDBgt4iSFiVZgl1k9_X
+                                             TISdf8rEqMM-
+
+
+  01/17/2024 Notice of Case Closure Mailed to Complainant
+             Original Event:          Outgoing Mail #3002
+             To:                      Eric Justin Fogle
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 139615; PS23-0224 - Eric J. Fogle - Case Closed Letter 1-17-2024.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6QL/18CT/1csM/AjR/XRuvFzRfZZTvoSYV9FXRps6faxRCplc
+                                             nySJSb9fY41c-
+
+
+  01/17/2024 Notice of Case Closure Mailed to Target
+             Original Event:          Outgoing Mail #3003
+             To:                      Xcel Custom Ag LLC
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 139616; PS23-0224 - Xcel Custom Ag LLC - Case Closed Letter 1-17-2024.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6QL/18CT/1csN/AjS/edflFasQ1URYBcpGjULElBSfbFFJ21M
+                                             bYl9BoOgNyuw-
+
+
+  01/17/2024 Notice of Case Closure Mailed to Target
+             Original Event:          Outgoing Mail #3004
+             To:                      Jason Dean Willeford
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 139617; PS23-0224 - Jason D. Willeford - Case Closed Letter 1-17-2024.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6QL/18CT/1csO/AjT/thWYOreagpz7foTHlW6R0EcqyKCtnG
+                                             blK_H060G5BOY-
+
+
+
+Chain of Custody
+  06/27/2023 Sample 23-4-0793 0
+             Original Event:               Chain of Custody #7408 (23-4-0793 0)
+             06/27/2023 14:00:             Sample Collected by Andrew R. Roth (Intact)
+             06/28/2023 13:03:             Sample Delivered to Vicki L. Vauters (Intact)
+             06/28/2023 13:03:             Delivery Affirmed by Vicki L. Vauters (Intact)
+  06/27/2023 Sample 23-4-0794 8
+             Original Event:                   Chain of Custody #7409 (23-4-0794 8)
+             06/27/2023 14:00:                 Sample Collected by Andrew R. Roth (Intact)
+             06/28/2023 13:03:                 Sample Delivered to Vicki L. Vauters (Intact)
+             06/28/2023 13:03:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/27/2023 Sample 23-4-0795 3
+             Original Event:                   Chain of Custody #7410 (23-4-0795 3)
+             06/27/2023 14:00:                 Sample Collected by Andrew R. Roth (Intact)
+             06/28/2023 13:03:                 Sample Delivered to Vicki L. Vauters (Intact)
+             06/28/2023 13:03:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 11/30/2026)
+No holds found
+
+
+                 This record was generated on November 30, 2026, 10:20 AM EST. Information displayed may contain errors or omissions.
+                                  Official records may only be obtained directly from the Office of Indiana State Chemist.
+

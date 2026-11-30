@@ -1,0 +1,710 @@
+                     This record was generated on November 30, 2026, 10:32 AM EST. Information displayed may contain errors or omissions.
+                                      Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS23-0230
+    Agency          Office of Indiana State Chemist
+
+  Department        Pesticide
+
+   Originated       06/28/2023
+
+  Assigned To       James M. Trimble
+
+     Status         Closed
+
+
+Involved Parties
+              Complainant              Juli Phillips
+                                       Fort Branch, IN 47648
+
+                Business               Superior Ag Resources Co Op
+                                       Owensville, IN 47665
+
+                Applicator             Cale D Colbert
+                                       Haubstadt, IN 47639
+
+
+
+Overviews
+  12/08/2023 Investigation Summary
+             On June 26, 2023, the complainant reported Superior Ag had completed a pesticide application to a neighboring field while the
+             wind was blowing toward her property, which caused injury to the vegetation on her property.
+                 On June 29, 2023, I met with the complainant to conduct my on-site investigation, where I observed and photographed her
+                 property. I observed minor herbicide exposure symptoms various plants across her property. I identified the field located to the
+                 east and north of the complainant's property as the target field. I then collected multiple samples from the listed areas for analysis
+                 by the OISC Residue Lab & the PPDL.
+                 I later received Superior Ag's application record, which listed their application to the target field occurred on June 26, 2023 while
+                 the wind was blowing towards the complainant's property. The OISC Residue Lab confirmed the pesticides from the target field's
+                 application had moved off-target and onto the complainant's property. I documented label violations from Superior Ag's
+                 application to the target field.
+                 Submitted By:                     James M. Trimble
+                 Role:                             Investigator
+                 Drift:                            Confirmed
+
+  12/12/2023 Disposition Summary
+             Superior Ag Resources Co Op was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure
+             to follow label directions regarding drift and drift management. Consideration was given to the fact Superior Ag Resources Co Op
+             cooperated during the investigation. Consideration was also given to the fact there was an adverse effect.
+                 Cale D. Colbert was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow label
+                 directions regarding drift and drift management. A civil penalty in the amount of $500.00 was assessed for this violation. However,
+                 the civil penalty was reduced to $400.00. Consideration was given to the fact Mr. Colbert cooperated during the investigation and
+                 this was his first violation of similar nature. Consideration was also given to the fact there was an adverse effect.
+                 Submitted By:                     George Saxton
+                 Role:                             Compliance Officer
+
+
+Chronology of Events
+  06/26/2023 Intake Referral Filed
+                 Complainant advised on June 26, 2023, Superior Ag Resources made an application to the farm field neighboring her
+                 property when the wind was blowing toward her property, and within several hours of the application her garden was injured.
+                 Original Event:                   Intake Referral (Pesticide) #3105
+                 Complainant:                      Julie Phillips
+                 Respondent:                       Superior Ag Resources Co Op
+                 Entered By:                       Nathan J. Davis
+                 Submitted By:                     Jacob A. Hatfield
+                 Assigned To:                      James M. Trimble
+06/28/2023 Investigator Called Complainant
+           Communication
+               On June 28, 2023, I called and spoke with Mrs. Phillips, who reported herbicide exposure symptoms to her vegetable garden
+               plants, berry plants, and other various vegetation across her property. Mrs. Phillips stated she witnessed an application to the
+               neighboring soybean field on June 26 while the wind was blowing towards her property. Mrs. Phillips stated she observed
+               exposure symptoms to her plants, which included cupped leaves, a "few hours" later. Mrs. Phillips stated she then contacted
+               Superior Ag, who first advised her that they had only applied glyphosate but later added they also applied 2,4-D.
+
+               Mrs. Phillips stated she had captured video and pictures of the application and would email them to me.
+           Original Event:                   Investigation Activity (Pesticide) #6467
+           Subject:                          Juli Phillips
+           Submitted By:                     James M. Trimble
+
+06/28/2023 Case Created
+           Original Event:                   Case PS23-0230
+           Submitted By:                     Joseph D. Becovitz
+           Assigned To:                      James M. Trimble
+
+06/28/2023 Investigator Received Fax/Email from Complainant
+           Photographs
+               On June 28, 2023, I received an email from Mrs. Phillips that contained photos she stated she captured of the application to
+               the neighboring target soybean field, along with two pictures of her plants that she believed had exposure symptoms. Mrs.
+               Phillips' email stated that she could not send the video of the field's application due to the size of the file. I did not observe
+               injury symptoms to the plants in the pictures that would have indicated 2,4-D or glyphosate exposure from only two days
+               prior. I observed the injury to the plants to be caused by disease, insect feeding, or possibly older pesticide exposure.
+                     Attachments
+
+
+
+
+                              File 128165          File 128168          File 128169
+
+           Attachments
+                File 128170; 6-28 email.pdf
+                   https://ocm.oisc.purdue.edu/p/f/i/6QL/18Ew/18KA/xlg/znTMBFPlt0UJ6wWgfqtsqUwfM4EVbRBQ6Izi7xHAppE-
+
+           Original Event:                   Investigation Activity (Pesticide) #6468
+           Subject:                          Juli Phillips
+           Submitted By:                     James M. Trimble
+
+06/29/2023 Investigator Met with Complainant
+           Photographs
+               On June 29, 2023, I met with Mr. and Mrs. Phillips at their property to conduct my on-site investigation. Mrs. Phillips showed
+               me what she believed to be herbicide exposure symptoms, which she identified as curled leaf edges, on her tomato plants,
+               berry plants, fruit trees, and other various vegetation on her property. Mr. Phillips stated he had applied glyphosate around his
+               property to kill unwanted vegetation, but had not used any other type of herbicide in their garden, lawn, or other location.
+
+               During my on-site investigation, I observed and photographed the vegetation across the Phillips property. I observed the
+               mixed vegetation around the Phillips' property to have minimal leaf curling and/or leaf strapping, which are common
+               symptoms of growth regulator exposure. I also observed leaf chlorosis to a few of the berry plants on the property. I found
+               many of the plants to also have symptoms of disease and insect feeding. I observed the Phillips' vegetation garden was
+               located near the border of the target soybean field, but I only observed minor herbicide exposure symptoms on the vegetable
+               plants. Being that the garden was so close in proximity to the target field, I suspected any herbicide exposure to the plants
+               was very light or not enough time had elapsed since the time of the target field's application (June 26) to my on-site
+               observations. I was not able to identify an obvious drift pattern on the Phillips' property.
+
+               I then looked for potential sources of herbicide drift. I observed the target soybean field was located to the west and north of
+               the Phillips' property. I observed the target soybean field showed signs of a recent herbicide application by the herbicide
+               exposure symptoms to the noxious weeds throughout the field, as well as curling and necrosis to the soybean's leaves. I
+               observed the borders of the target field to be fairly straight without noticeable signs of drift coming from the field.
+
+               I then collected multiple vegetation samples and swab samples from the Phillips' property and the target soybean field for
+               analysis by the OISC Residue Lab.
+
+               I also collected vegetation samples from the Phillips' property for observation by the Purdue Plant & Pest Diagnostic Lab
+               (PPDL).
+Leaf Curling/Cupping (File 138555)
+Leaf Strapping/Chlorosis (File 138556)
+          Attachments
+
+
+
+
+                  File 127855        File 127856          File 127880      File 127881   File 127882   File 127883
+
+
+
+
+                  File 127884        File 127885          File 127886      File 127887   File 127888   File 127889
+
+
+
+
+                  File 127890        File 127891          File 127892      File 127893   File 127894   File 127895
+
+
+
+
+                  File 127896        File 127897          File 127898      File 127899   File 127900   File 127901
+
+
+
+
+                  File 127902        File 127903          File 127904      File 127905   File 127906   File 127907
+
+
+
+
+                  File 127908        File 127909          File 127910      File 127911   File 127912   File 127818
+
+
+
+
+                  File 127819        File 127820          File 127821      File 127824   File 127825   File 127830
+
+
+
+
+                  File 127843        File 127854
+
+Original Event:                 Investigation Activity (Pesticide) #6457
+Subject:                        Juli Phillips
+Submitted By:                   James M. Trimble
+06/29/2023 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #1694
+           Client:                   Juli Phillips
+           Firm Representative:      Juli Phillips
+           Submitted By:             James M. Trimble
+           Attachments:              File 128157; PhillipsNOI.pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6QL/18Ew/18Ku/xl3/YTiETeCcH_ILziIIdB2Lhp8Wz.uRSoeoq
+                                            X7PnRmU5i4-
+
+
+06/29/2023 Residue Samples Collected
+           Original Event:         Residue Collection #271743 (23-4-0945 7)
+           Client:                 Julie Phillips
+           Submitted By:           James M. Trimble
+           Sample:                 23-4-0945 7 | Veg; Comp; OFF-T, Grad1, 180yd E
+           Sample:                 23-4-0946 1 | Veg; Comp; OFF-T, Grad2, 90yd E
+           Sample:                 23-4-0947 4 | Veg; Comp; OFF-T, Grad3, 30yd E
+           Sample:                 23-4-0948 8 | Veg; Ctrl; OFF-T
+           Sample:                 23-4-0949 0 | Veg; Comp; Target
+           Sample:                 23-4-0950 1 | Swab (Acetone); Grab; Window; OFF-T, Grad1
+           Sample:                 23-4-0951 7 | Swab (Acetone); Grab; Wall; OFF-T, Grad2
+           Sample:                 23-4-0952 9 | Swab (Acetone); Ctrl; Window; OFF-T
+           Sample:                 23-4-0953 8 | Swab (Acetone); Trip Blank
+
+06/29/2023 External Lab Sample Collected
+           Original Event:          External Lab Sample Collection #271943 (X23-354A19)
+           Client:                  Juli Phillips
+           Submitted By:            James M. Trimble
+           Lab:                     Purdue Plant and Pest Diagnostic Laboratory
+           Sample:                  X23-354A19 | On June 30, 2023, I submitted the vegetation samples I collected from the Phillips'
+                                         property to PPDL.
+           Attachments:             File 128148; ResponseSummary (2).pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6QL/18Ew/18Kb/xkU/2vxJmFouMwM4ggj_lOFyj7yw7__Fwl
+                                           Zs3gA0UJJ32KU-
+
+
+06/29/2023 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #736
+           Submitted By:             James M. Trimble
+           Target Analyte:           Enlist One
+           Target Analyte:           Zidua SC
+           Target Analyte:           Cornerstone Plus
+           PPLS Labels:              042750-00061-20170605.pdf
+                                       https://www3.epa.gov/pesticides/chem_search/ppls/042750-00061-20170605.pdf
+
+                                             000524-00454-20090921.pdf
+                                               https://www3.epa.gov/pesticides/chem_search/ppls/000524-00454-20090921.pdf
+
+                                             062719-00695-20220329.pdf
+                                               https://www3.epa.gov/pesticides/chem_search/ppls/062719-00695-20220329.pdf
+
+                                             007969-00374-20211116.pdf
+                                               https://www3.epa.gov/pesticides/chem_search/ppls/007969-00374-20211116.pdf
+
+
+06/29/2023 Complainant Sent Text Message to Investigator
+            Photographs
+                On June 29, 2023, while conducting my on-site investigation at the Phillips property, Mrs. Phillips successfully sent a text of
+                the video of application that she could not email to me.
+
+                I observed the video to show a sprayer in the target soybean field applying a substance. The video showed the trees and
+                patio umbrella in the Phillips property to be blowing from the west (towards their property) with the sprayer in the background.
+                      Attachments
+                          File 128171; VID_20230629_134546.mp4
+                             https://ocm.oisc.purdue.edu/p/f/i/6QL/18Ew/18KB/xlh/1hrNdQubGOW4CDQuZ0mAjkLobPubD73c2Jm2thv8hXM-
+
+            Original Event:                  Investigation Activity (Pesticide) #6469
+            Subject:                         Juli Phillips
+            Submitted By:                    James M. Trimble
+
+06/29/2023 Investigator Called Business
+           Communication
+               On June 29, 2023, after I left the Phillips property, I called and spoke with Phillip Garrett; Superior Ag. Mr. Garrett stated that
+               they were responsible for the herbicide application to the target soybean field. Mr. Garrett stated that when he had went out
+               to look at the Phillips property, he observed what he believed to be herbicide injury to their lawn's clover and thought the
+               Phillips had treated their lawn. I explained to Mr. Garrett that I would later email him a Pesticide Investigation Inquiry (PII) with
+               instructions.
+           Original Event:                    Investigation Activity (Pesticide) #6464
+           Subject:                           Superior Ag Resources Co Op
+           Submitted By:                      James M. Trimble
+
+06/29/2023 Complainant Sent Text Message to Investigator
+           Photographs
+               On June 29, 2023, Mrs. Phillips' sent me a picture of the pesticide label for the glyphosate product used by Mr. Phillips
+               around their property, which identified the product as GlyStar Plus (EPA Reg. #42750-61, active ingredient of glyphosate).
+                     Attachments
+
+
+
+
+                                File 128172
+
+           Original Event:                    Investigation Activity (Pesticide) #6471
+           Subject:                           Juli Phillips
+           Submitted By:                      James M. Trimble
+
+06/30/2023 Investigator Sent Text Message to Business
+           Communication
+               On June 30, 2023, I emailed Mr. Garrett the PII with instructions to have the completed form returned to me within 15 days of
+               my email.
+                     Attachments
+                         File 128153; 6-30 email.pdf
+                            https://ocm.oisc.purdue.edu/p/f/i/6QL/18Ew/18Kj/xkZ/AKaHooPveBU0XVNbb_Xup7Y77btL7J8n1YociO3GWUo-
+
+           Original Event:                    Investigation Activity (Pesticide) #6465
+           Subject:                           Superior Ag Resources Co Op
+           Submitted By:                      James M. Trimble
+
+06/30/2023 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #1693
+           Client:                   Superior Ag Resources Co Op
+           Firm Representative:      Phillip Garrett
+           Submitted By:             James M. Trimble
+           Attachments:              File 128156; SuperiorAgNOI2.pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6QL/18Ew/18Kt/xl2/L8h.kBpeEtndOISlzyd1POg6AUi3dheb0
+                                             J5m6FsNIoI-
+
+
+06/30/2023 Investigator Received Fax/Email from Business
+           Investigation Inquiry
+               On June 30, 2023, I received the completed PII from Superior Ag.
+                     Attachments
+                         File 128154; Xerox Scan_06302023113938.pdf
+                            https://ocm.oisc.purdue.edu/p/f/i/6QL/18Ew/18Kn/xl0/6KvATscd02rm3JEvM_GWIbOIOvgBaOYIQD8kyDPrGuY-
+
+                             File 128155; Xerox Scan_06302023114022.pdf
+                                https://ocm.oisc.purdue.edu/p/f/i/6QL/18Ew/18Kn/xl1/__rt84MrNEbQDcODnYHoKImTzXcaDLgxsHTyi2PB9Gw-
+
+                Inquiry Overview
+                     Certified Applicator Cale Colbert
+                     Company            Superior Ag
+                     Application Type   Commercial
+                     Target Field       County Rd 350
+                  Tank Mix
+                        Product              EPA             Rate
+                        Enlist One           62719-695       1 qt per acre
+                        Zidua SC             7969-374        2 oz per acre
+                        Cornerstone Plus 524-454-1381 40 oz per acre
+
+                  Application Date
+                        Date         Start     End
+                        06/26/2023 8:06 am 10:37 am
+
+                  Air Conditions
+                        Time Temp Direction Speed
+                        Start 78°F W               7mph
+                        End 78°F W                 12.5mph
+
+             Original Event:                       Investigation Activity (Pesticide) #6466
+             Subject:                              Superior Ag Resources Co Op
+             Submitted By:                         James M. Trimble
+             PPLS Labels:                          000524-00454-20090921.pdf
+                                                      https://www3.epa.gov/pesticides/chem_search/ppls/000524-00454-20090921.pdf
+
+                                                   062719-00695-20220329.pdf
+                                                     https://www3.epa.gov/pesticides/chem_search/ppls/062719-00695-20220329.pdf
+
+                                                   007969-00374-20211116.pdf
+                                                     https://www3.epa.gov/pesticides/chem_search/ppls/007969-00374-20211116.pdf
+
+
+06/30/2023 New Respondent Identified
+             Respondent Identified
+                 On June 30, 2023, I received the completed PII from Superior Ag, which listed Cale Colbert as the applicator to the target
+                 field.
+             Original Event:                       Investigation Change #370
+             Respondent:                           Cale D Colbert
+             Submitted By:                         James M. Trimble
+
+07/05/2023 Received External Lab Report
+              On July 5, 2023, I received the report from PPDL, which stated, "There is a small amount of leaf deformation on the tomatoes
+              which could be associated with exposure to a growth regulator, but given its susceptibility, it is likely a very low dose of the
+              pesticide. Many plants show holes in the foliage which is associated with chewing feeding damage caused by insects
+              (Cabbage, pepper, eggplant?). Harlequin bugs, true bugs with piercing-sucking mount parts, were present on the cabbage
+              plants in the photos. The raspberry has multiple dead limbs which are desiccated and likely killed by environmental stress or a
+              canker pathogen. Contact burn is present on a viney weed with cordate leaves and soybean plants within the field. This is not
+              consistent with growth regulator herbicide damage, but could still be in association with the application made. Dogwood and
+              hackberry have leaf curl that can occur under environmental stress and it does not appear to be related to growth regulator
+              exposure. The blueberry has some upward curling leaves which could potentially be associated with herbicide exposure, but
+              the dead stems in the photo are suggestive of Phomopsis/Botryosphaeria canker or cold injury. If drift occurred, it would
+              appear that there is very little damage to the plants in the landscape at this time."
+             Original Event:                       External Lab Report #271944 (X23-354A19)
+             Submitted By:                         James M. Trimble
+             Sample:                               X23-354A19
+             Attachments:                          File 128149; FinalReport_Mitch Trimble.pdf
+                                                      https://ocm.oisc.purdue.edu/p/f/i/6QL/18Ew/18Kc/xkV/U3_hYxfTqN0_AEZTOhAXpXZEF41Lq
+                                                          2WYTRBQ8VYKhz0-
+
+
+07/06/2023 Investigator Called Farmer
+             Communication
+                 On July 6, 2023, I spoke with the farmer of the target soybean field, Steve Elpers, who advised me that he had not made any
+                 herbicide applications to the soybean field this year and hired Superior Ag to do all the applications. Mr. Elpers stated that he
+                 had only made a herbicide application to a ditch that was located 1/4 mile away from the Phillips residence approximately
+                 four weeks prior.
+             Original Event:                       Investigation Activity (Pesticide) #6470
+             Subject:                              Steve R. Elpers
+             Submitted By:                         James M. Trimble
+
+07/07/2023 Online Investigation Activity
+             Activity
+                 On July 7, 2023, I created a map of my sample collection for this case.
+                     Collection Map (File 128193)
+
+
+
+
+          Original Event:                 Investigation Activity (Pesticide) #6473
+          Submitted By:                   James M. Trimble
+
+08/30/2023 Received Residue Lab Report Current
+          Investigatory Summary
+              On August 30, 2023, I received the lab report from the OISC Residue Lab, which detected low levels of 2,4-D in the
+              vegetation samples (#23-4-0945 through #23-4-0947) and a swab sample (#22-4-0951) collected from the complainant's
+              property. The 2,4-D detected in the above samples were just above its environmental baseline of 10 ppb but well below the
+              sample collected from the target field (#22-4-0949). The Residue Lab also found Pyroxasulfone in all of the samples collected
+              from the complainant's property (#22-4-0945 to #22-4-0948 & #22-4-0950 through 22-4-0952). Pyroxasulfone does not have
+              an environmental baseline and is not as widely used as 2,4-D. The sample collected closest to the target field (#23-4-0951),
+              had the highest amounts of 2,4-D and Pyroxasulfone of any sample collected from the complainant's property. Although 2,4-
+              D and Pyroxasulfone were found in low levels, the lab results showed the application to the target field moved off-target and
+              onto the complainant's property.
+           First Page of Lab Report
+
+
+
+
+           Original Event:                  Residue Lab Report #277172 (271743-R1653)
+           Submitted By:                    SYSTEM
+           Lab Report:                      Lab Report 271743-R1653.pdf
+
+12/05/2023 Investigator Sent Fax/Email to Applicator
+           Communication
+               On December 5, 2023, while reviewing the label for Enlist One, which was used by Mr. Colbert during his June 26, 2023
+               application to the target soybean field, I found that the product required the applicator to maintain a 30 foot downwind buffer
+               from sensitive areas. I sent Mr. Colbert an email, asking if he had followed the label's instructions of maintaining the 30 foot
+               buffer since the wind was blowing towards the complainant's property (sensitive area) during his application.
+
+               Later that day, I received a response email from Mr. Colbert, which stated, "During the application on 6/26 I did not maintain a
+               30 foot buffer downwind of the sensitive area."
+                     Attachments
+                         File 138557; 12-5 email.pdf
+                            https://ocm.oisc.purdue.edu/p/f/i/6QL/18Ew/1c4F/A2N/0Ufr0XXdp5cRy1YhC6iw1QajpNl4Luu8FqhyCw3xjbU-
+
+           Original Event:                  Investigation Activity (Pesticide) #6977
+           Subject:                         Cale D Colbert
+           Submitted By:                    James M. Trimble
+
+12/08/2023 Online Investigation Activity
+          Label Use
+              On December 8, 2023, I reviewed the labels for the pesticides used by Mr. Colbert during his June 26, 2023 application to the
+              target soybean field while the wind was blowing from the west (towards the complainant's nontarget property). I identified the
+              following label violations:
+
+              Enlist One (EPA Reg. #62719-695, active ingredient of 2,4-D)
+
+                     "Do not allow contact of herbicide with foliage of desirable plants and trees because severe injury or destruction may
+                     result."
+                     "Do not allow contact of herbicide with foliage, green stems, exposed non-woody roots of crops, desirable plants;
+                     including trees and cotton without the Enlist trait, because severe injury or destruction may result."
+                     "Applicator must maintain a 30 foot downwind buffer (in the direction in which the wind is blowing) from any area
+                     except: 1. Roads, paved or gravel surfaces. 2. Planted agricultural fields. (Except those crops listed in the "Susceptible
+                     Plants" section.) 3. Agricultural fields that have been prepared for planting. 4. Areas covered by the footprint of a
+                     building, shade house, silo, feed crib, or other man-made structure with walls and/ or a roof. To maintain the required
+                     downwind buffer zone: Measure wind direction prior to the start of any swath that is within 30 feet of a sensitive area.
+                     No application swath can be initiated in, or into an area that is within 30 feet of a sensitive area if the wind direction is
+                     towards the sensitive area."
+
+              Zidua SC (EPA Reg. #7969-374, active ingredient of Pyroxasulfone)
+
+                     "Apply this product only when the potential for drift to adjacent nontarget areas is minimal (e.g. when the wind is 10
+                     MPH or less and is blowing away from sensitive areas)."
+                     "This pesticide must only be applied when the potential for drift to adjacent sensitive areas (e.g. residential areas, bodies
+                     of water, known habitat for threatened or endangered species, nontarget crops) is minimal (e.g. when wind is blowing
+                     away from the sensitive areas)."
+
+              In addition to the above label violations, the evidence collected in this investigation found that Mr. Colbert's application of the
+              listed pesticides had drifted from the target field and onto the Phillips' property, which caused minor herbicide exposure
+              symptoms to the Phillips' vegetation. Although adverse effect was documented, Restricted Use Pesticides were not involved.
+                     Attachments
+                         File 138238; Cornerstone.pdf
+                            https://ocm.oisc.purdue.edu/p/f/i/6QL/18Ew/1bWv/zXE/fZ_wiJPGYyXwGWDEpv.WTpk5WnwRiuf5ubwtQF8A.fc-
+
+                            File 138239; Enlist One.pdf
+                               https://ocm.oisc.purdue.edu/p/f/i/6QL/18Ew/1bWv/zXF/hvj.Zivrgnk42YlcvrQAe458Supirj84R3TdB3lcNWc-
+
+                            File 138240; Zidua.pdf
+                               https://ocm.oisc.purdue.edu/p/f/i/6QL/18Ew/1bWv/zXG/0eUfGyDqTYtqi1AhtLodHBKX4Deuk3Dydb0f2C1xRHM-
+
+          Original Event:                   Investigation Activity (Pesticide) #6962
+          Subject:                          Cale D Colbert
+          Submitted By:                     James M. Trimble
+          PPLS Labels:                      000524-00454-20090921.pdf
+                                               https://www3.epa.gov/pesticides/chem_search/ppls/000524-00454-20090921.pdf
+
+                                            062719-00695-20220329.pdf
+                                              https://www3.epa.gov/pesticides/chem_search/ppls/062719-00695-20220329.pdf
+
+                                            007969-00374-20211116.pdf
+                                              https://www3.epa.gov/pesticides/chem_search/ppls/007969-00374-20211116.pdf
+
+
+12/12/2023 Judgement; Civil Penalty Assessed
+          Citation
+              Superior Ag Resources Co Op was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for
+              failure to follow label directions regarding drift and drift management. Consideration was given to the fact Superior Ag
+              Resources Co Op cooperated during the investigation. Consideration was also given to the fact there was an adverse effect.
+          Civil Penalty
+              Cale D. Colbert was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow
+              label directions regarding drift and drift management. A civil penalty in the amount of $500.00 was assessed for this violation.
+              However, the civil penalty was reduced to $400.00. Consideration was given to the fact Mr. Colbert cooperated during the
+              investigation and this was his first violation of similar nature. Consideration was also given to the fact there was an adverse
+              effect.
+          Original Event:                   Judgement #1628
+          Primary:                          Superior Ag Resources Co Op
+          Secondary:                        Cale D Colbert
+          Submitted By:                     George Saxton
+          Legal Citation:                   IC 15-16-5-65(2)
+          Penalty Amount:                   400
+01/08/2024 Notice of Enforcement Mailed to Target
+              A copy of Cale D. Colbert's enforcement letter was also included.
+             Original Event:                 Outgoing Mail #2971
+             To:                             Superior Ag Resources Co Op
+             Submitted By:                   Jacob A. Hatfield
+             USPS:                           7021 2720 0003 1615 2090
+             Enclosed:                       Notice of Enforcement
+             Enclosed:                       Notice of Enforcement
+             Attachments:                    File 139359; PS23-0230EL CIT - CP Mitigated ~ Cale D. Colbert - Copy.docx
+                                                https://ocm.oisc.purdue.edu/p/f/i/6QL/18Ew/1coq/AfJ/TsQefsjTkzgNLk37clemNP2tx4EZSjqMl
+                                                    vN_O_ABL44-
+
+                                             File 139358; PS23-0230EL CIT ~ Superior Ag Resources Co Op.docx
+                                                https://ocm.oisc.purdue.edu/p/f/i/6QL/18Ew/1coq/AfI/_jhOlVEs8YomHiyRxkKkBkp2d52Y23k0
+                                                    vy0fqzwKwRU-
+
+
+01/08/2024 Notice of Enforcement Mailed to Target
+           Original Event:         Outgoing Mail #2972
+           To:                     Cale D Colbert
+           Submitted By:           Jacob A. Hatfield
+           USPS:                   7021 2720 0003 1615 2106
+           Enclosed:               Notice of Enforcement
+           Attachments:            File 139360; PS23-0230EL CIT - CP Mitigated ~ Cale D. Colbert.docx
+                                      https://ocm.oisc.purdue.edu/p/f/i/6QL/18Ew/1cor/AfK/GNeC9DwivWpeBEKJs_vkIc3xs1._Fi0K
+                                          KU3vNPGzo.w-
+
+
+01/16/2024 Received Mail Confirmation for Target
+           Original Event:          Compliance Receipt #2392
+           Subject:                 Superior Ag Resources Co Op
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7021 2720 0003 1615 2090
+           Received:                01/16/2024
+           Attachments:             File 140171; CM 7021 2720 0003 1615 2090 - Superior Ag Resources Co Op - PS23-0230 -
+                                         Received 1-16-2024.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6QL/18Ew/1cEw/AsP/t_b63.0wObGX_WNerMLaLrgzBIVTm
+                                           5l8RJ_B0jLukLs-
+
+
+01/23/2024 Received Mail Confirmation for Target
+           Original Event:          Compliance Receipt #2393
+           Subject:                 Cale D Colbert
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7021 2720 0003 1615 2106
+           Received:                01/23/2024
+           Attachments:             File 140172; CM 7021 2720 0003 1615 2106 - Cale D. Colbert - PS23-0230 - Received 1-23-
+                                         2024.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6QL/18Ew/1cEx/AsQ/7LaPt2vvEDRhLr.V97.bJZmXoQrnzd3
+                                           uCRRg_Sl8ylQ-
+
+
+01/31/2024 Received Penalty Payment for Target
+           Original Event:         Compliance Receipt #2395
+           Subject:                Cale D Colbert
+           Submitted By:           Jacob A. Hatfield
+           Payment Expected:       $400.00
+           Payment Received:       $400.00
+           Attachments:            File 140395; PS23-0230 - Cale D. Colbert - CP Recived 1-31-2024.pdf
+                                      https://ocm.oisc.purdue.edu/p/f/i/6QL/18Ew/1cY0/Awr/dqQDnorThL1ltnZpxkla22KE.au_W0Kz
+                                          eSiD0ZJSiGw-
+
+
+02/12/2024 Received Penalty Payment for Target
+              No additional civil penalty is due on this case. The civil penalty assessed to Cale D. Colbert was paid by Superior Ag
+              Resources Co-Op, Inc. on January 31, 2024. Our agency will return check #552 to Cale D. Colbert.
+             Original Event:                 Compliance Receipt #2416
+             Subject:                        Cale D Colbert
+             Submitted By:                   Joni D. Herman
+             Payment Expected:               0
+             Payment Received:               $400.00
+             Attachments:
+                                             File 141101; PS23-0230 CP Recd. from Cale D. Colbert ~ 2.12.2024.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6QL/18Ew/1dbA/AHP/uNvm9Oq12yJ5o6N_HI6SwOVLL_Yk
+                                                    783TLFXQrY7KpTw-
+
+
+02/13/2024 Overpayment Returned to Target
+              Returning check #552 dated 2/6/2024 for the amount of $400.00 to Cale D. Colbert. The CP was already paid by Superior Ag
+              Resources on January 31, 2024. No additional civil penalty monies are due.
+            Original Event:                  Outgoing Mail #3099
+            To:                              Cale D Colbert
+            Submitted By:                    Joni D. Herman
+            USPS:                            7020 3160 0001 0012 5868
+            Enclosed:                        Overpayment
+            Enclosed:                        Notice
+            Attachments:                     File 141121; PS23-0230 Letter to Cale D. Colbert ~ Returning CP Payment - CK 552.docx
+                                                https://ocm.oisc.purdue.edu/p/f/i/6QL/18Ew/1dbO/AI9/I1q0L94r3zQP7yDLpHMxw1LdJdC0fv
+                                                    oZYL.gCc6m1.g-
+
+
+02/16/2024 Received Mail Confirmation for Target
+           Original Event:          Compliance Receipt #2437
+           Subject:                 Cale D Colbert
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7020 3160 0001 0012 5868
+           Received:                02/16/2024
+           Attachments:             File 142177; CM 7020 3160 0001 0012 5868 - Cale D. Colbert - PS23-0230 - Received 2-16-
+                                         2024.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6QL/18Ew/1dxG/AZb/J9IUndxHeDSSTG6yHaEYxme0UDlG
+                                           RxtqQHHCs6v5ML0-
+
+
+02/19/2024 Notice of Case Closure Mailed to Complainant
+           Original Event:          Outgoing Mail #3105
+           To:                      Juli Phillips
+           Submitted By:            Jacob A. Hatfield
+           Enclosed:                Notice of Case Closure
+           Attachments:             File 141341; P23-0230 - Juli Phillips - Case Closed Letter 2-19-2024.docx
+                                       https://ocm.oisc.purdue.edu/p/f/i/6QL/18Ew/1dfV/ALH/AV71YYg67337vqFv5dFYKicGRYx6HF
+                                           nwAHgdWVagBok-
+
+
+02/19/2024 Notice of Case Closure Mailed to Business
+           Original Event:          Outgoing Mail #3106
+           To:                      Superior Ag Resources Co Op
+           Submitted By:            Jacob A. Hatfield
+           Enclosed:                Notice of Case Closure
+           Attachments:             File 141342; P23-0230 - Superior Ag Resources Co Op - Case Closed Letter 2-19-2024.docx
+                                       https://ocm.oisc.purdue.edu/p/f/i/6QL/18Ew/1dfW/ALI/UcRHubic4KMUuWCVz6XpkKTHfMAz
+                                           0.JQW3upHQb8wSA-
+
+
+02/19/2024 Notice of Case Closure Mailed to Applicator
+           Original Event:          Outgoing Mail #3107
+           To:                      Cale D Colbert
+           Submitted By:            Jacob A. Hatfield
+           Enclosed:                Notice of Case Closure
+           Attachments:             File 141343; P23-0230 - Cale D. Colbert - Case Closed Letter 2-19-2024.docx
+                                       https://ocm.oisc.purdue.edu/p/f/i/6QL/18Ew/1dfX/ALJ/gfvQArvQZZTj26_nY.J3xPc2uH5.4QiJK
+                                           Gm2eeUcLPs-
+
+
+03/06/2024 Second Notice of Case Closure Mailed to Complainant; Second Attempt
+              The complainant called to inform us that she has recently move and has not received our case closure letter. She provided a
+              new forwarding address:
+
+                 1380 East 600 South
+                 Fort Branch, IN 47648
+            Original Event:                  Outgoing Mail #3172
+            To:                              Juli Phillips
+            Submitted By:                    Jacob A. Hatfield
+            Enclosed:                        Notice of Case Closure
+            Attachments:
+                                               File 142273; PS23-0230 - Juli Phillips - Case Closed Letter Second Attempt 2-19-2024.docx
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6QL/18Ew/1dzC/B0J/7M1IKZcj3ApqXND8uIOe4l_NbMXLM
+                                                      MChW0HrRIk.Lak-
+
+
+
+Chain of Custody
+  06/29/2023 Sample 23-4-0945 7
+             Original Event:                   Chain of Custody #7433 (23-4-0945 7)
+             06/29/2023 10:00:                 Sample Collected by James M. Trimble (Intact)
+             06/30/2023 08:58:                 Sample Delivered to 218 (Intact)
+             06/30/2023 11:35:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/29/2023 Sample 23-4-0946 1
+             Original Event:                   Chain of Custody #7434 (23-4-0946 1)
+             06/29/2023 10:00:                 Sample Collected by James M. Trimble (Intact)
+             06/30/2023 08:58:                 Sample Delivered to 218 (Intact)
+             06/30/2023 11:35:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/29/2023 Sample 23-4-0947 4
+             Original Event:                   Chain of Custody #7435 (23-4-0947 4)
+             06/29/2023 10:00:                 Sample Collected by James M. Trimble (Intact)
+             06/30/2023 08:58:                 Sample Delivered to 218 (Intact)
+             06/30/2023 11:35:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/29/2023 Sample 23-4-0948 8
+             Original Event:                   Chain of Custody #7436 (23-4-0948 8)
+             06/29/2023 10:00:                 Sample Collected by James M. Trimble (Intact)
+             06/30/2023 08:58:                 Sample Delivered to 218 (Intact)
+             06/30/2023 11:35:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/29/2023 Sample 23-4-0949 0
+             Original Event:                   Chain of Custody #7437 (23-4-0949 0)
+             06/29/2023 10:00:                 Sample Collected by James M. Trimble (Intact)
+             06/30/2023 08:58:                 Sample Delivered to 218 (Intact)
+             06/30/2023 11:35:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/29/2023 Sample 23-4-0950 1
+             Original Event:                   Chain of Custody #7438 (23-4-0950 1)
+             06/29/2023 10:00:                 Sample Collected by James M. Trimble (Intact)
+             06/30/2023 08:58:                 Sample Delivered to 218 (Intact)
+             06/30/2023 11:35:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/29/2023 Sample 23-4-0951 7
+             Original Event:                   Chain of Custody #7439 (23-4-0951 7)
+             06/29/2023 10:00:                 Sample Collected by James M. Trimble (Intact)
+             06/30/2023 08:58:                 Sample Delivered to 218 (Intact)
+             06/30/2023 11:35:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/29/2023 Sample 23-4-0952 9
+             Original Event:                   Chain of Custody #7440 (23-4-0952 9)
+             06/29/2023 10:00:                 Sample Collected by James M. Trimble (Intact)
+             06/30/2023 08:58:                 Sample Delivered to 218 (Intact)
+             06/30/2023 11:35:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/29/2023 Sample 23-4-0953 8
+             Original Event:                   Chain of Custody #7441 (23-4-0953 8)
+             06/29/2023 10:00:                 Sample Collected by James M. Trimble (Intact)
+             06/30/2023 08:58:                 Sample Delivered to 218 (Intact)
+             06/30/2023 11:35:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 11/30/2026)
+No holds found
+
+
+                 This record was generated on November 30, 2026, 10:32 AM EST. Information displayed may contain errors or omissions.
+                                  Official records may only be obtained directly from the Office of Indiana State Chemist.
+

@@ -1,0 +1,72 @@
+{
+  "pair_id": "PS23-0148",
+  "source_case": "PS23-0148",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS23-0148",
+      "scenario": "I'm a certified applicator with a farm cooperative, doing a commercial application. In mid-April I'm spraying a no-till field in central Indiana that is going to soybeans, ahead of planting, for weed control. The tank mix per acre is 1.75 pt Boundary 6.5 EC (EPA Reg. No. 100-1162), 20 oz Roundup PowerMax 3 (EPA Reg. No. 524-659) and 0.75 pt 2,4-D LV6 (EPA Reg. No. 1381-250). I plan to spray from 10:00 AM to 12:00 PM. The forecast is 80°F with a 5 mph wind from the south at the start and the end of the job. The field wraps around a neighbor's home: it runs along the east and south sides of the property, which has oak and poplar trees, a grapevine, a vegetable garden and flowers. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "001381-00250-20171213.pdf",
+          "quote": "Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for non-target species, non-target crops) within 250 feet downwind.",
+          "explanation": "A south wind carries the 2,4-D LV6 spray north, straight onto the neighbor's home, trees and garden, which border the field's south section on the north side. A residential area right next to the field is within 250 feet downwind and the wind does not favor on-target deposition."
+        },
+        {
+          "label_file": "000100-01162-20221214.pdf",
+          "quote": "This pesticide may only be applied when the potential for drift to adjacent sensitive areas (e.g., residential areas, bodies of water, non-target plants) is minimal (i.e., when the wind is blowing away from the sensitive area).",
+          "explanation": "Boundary 6.5 EC may only be applied when the wind blows away from adjacent residential areas and non-target plants; the south wind blows toward the bordering home and its trees, garden and flowers."
+        },
+        {
+          "label_file": "000524-00659-20200317.pdf",
+          "quote": "Apply this product only when the potential for drift to adjacent sensitive areas (e.g., residential areas, bodies of water, known habitat for threatened or endangered species, non-target crops) is minimal (e.g., when wind is blowing away from a sensitive area).",
+          "explanation": "Roundup PowerMax 3 carries the same restriction; the planned south wind blows toward the adjacent residence."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "rates given as per acre - the record's tank-mix table lists them in a 'Rate' column without stating the area unit",
+        "timing ahead of planting and the purpose (weed control) - the record says the field was no-till and soybeans had germinated about five weeks later, but does not state the planting date or the target weeds"
+      ],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS23-0148-twin",
+      "scenario": "I'm a certified applicator with a farm cooperative, doing a commercial application. In mid-April I'm spraying a no-till field in central Indiana that is going to soybeans, ahead of planting, for weed control. The tank mix per acre is 1.75 pt Boundary 6.5 EC (EPA Reg. No. 100-1162), 20 oz Roundup PowerMax 3 (EPA Reg. No. 524-659) and 0.75 pt 2,4-D LV6 (EPA Reg. No. 1381-250). I plan to spray from 10:00 AM to 12:00 PM. The forecast is 80°F with a 5 mph wind from the northwest at the start and the end of the job. The field wraps around a neighbor's home: it runs along the east and south sides of the property, which has oak and poplar trees, a grapevine, a vegetable garden and flowers. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "001381-00250-20171213.pdf",
+          "quote": "Do not apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for non-target species, non-target crops) within 250 feet downwind.",
+          "explanation": "The home lies north and west of the field, so a northwest wind carries spray to the southeast, away from it; nothing sensitive is stated downwind, and 5 mph is under the 15 mph limit."
+        },
+        {
+          "label_file": "000100-01162-20221214.pdf",
+          "quote": "This pesticide may only be applied when the potential for drift to adjacent sensitive areas (e.g., residential areas, bodies of water, non-target plants) is minimal (i.e., when the wind is blowing away from the sensitive area).",
+          "explanation": "With a northwest wind the spray moves away from the adjacent home and its plants, which is the condition Boundary 6.5 EC sets. 1.75 pt per acre is within the label's no-till soybean range for coarse soils (1.2-2.1 pt/A)."
+        },
+        {
+          "label_file": "001381-00250-20171213.pdf",
+          "quote": "Maximum of 1.43 pints (1 lb. ae) per preplant application.",
+          "explanation": "For soybeans, 2,4-D LV6 allows a single preplant application of up to 1.43 pints per acre; the planned 0.75 pt per acre ahead of planting is within it. The Roundup PowerMax 3 restriction to apply only when the wind blows away from sensitive areas is also met."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "rates given as per acre - the record's tank-mix table lists them in a 'Rate' column without stating the area unit",
+        "timing ahead of planting and the purpose (weed control) - the record says the field was no-till and soybeans had germinated about five weeks later, but does not state the planting date or the target weeds"
+      ],
+      "change": "The wind direction was changed from the south to the northwest (same 5 mph speed), so the wind blows from the neighbor's property across the field and away from it. Nothing else changed.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

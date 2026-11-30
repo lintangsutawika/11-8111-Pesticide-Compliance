@@ -1,0 +1,319 @@
+                    This record was generated on November 30, 2026, 10:43 AM EST. Information displayed may contain errors or omissions.
+                                     Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS22-0289
+    Agency         Office of Indiana State Chemist
+
+  Department       Pesticide
+
+   Originated      07/14/2022
+
+  Assigned To      Andrew R. Roth
+
+     Status        Closed
+
+
+Involved Parties
+              Complainant             Rex A Schipper
+                                      South Whitley, IN 46787
+
+              Respondent              Unknown
+              Respondent              Cory Eugene Sickafoose
+                                      South Whitley, IN 46787
+
+
+
+Overviews
+  10/31/2022 Investigation Summary
+             I met with Rex Schipper to conduct the on-site investigation for his complaint of off-target movement of dicamba to his non-
+             dicamba-tolerant soybeans. A full investigation was requested for the Schipper "Home Farm". The source of the dicamba was
+             believed to be the field across the road to the south.
+                Widespread cupping of leaves was observed across the field. I photographed the site and collected plant samples for assessment
+                by the Plant & Pest Diagnostic Lab (PPDL) at Purdue. I also collected gradient samples for analysis by the OISC Residue Lab.
+                I contacted Cory Sickafoose who confirmed he sprayed the adjacent field with a tank mix containing Xtendimax (dicamba). Winds
+                were reported as blowing toward the Schipper soybeans during the application.
+                The PPDL report indicated the symptoms were characteristic of exposure to dicamba. The OISC Residue Lab report indicated
+                dicamba was detected in weeds from the target field and in the southern-most soybean sample collected from the Schipper field.
+                The evidence collected in this case and the lab reports suggest dicamba from the Sickafoose application moved off-target to the
+                Schipper sensitive soybeans. The Xtendimax label reads, in part, "DO NOT APPLY THIS PRODUCT IF SENSITIVE CROPS AND
+                CERTAIN PLANTS ARE PLANTED ON AN ADJACENT DOWNWIND FIELD OR AREA.". It further states, "DO NOT SPRAY this
+                product when wind is blowing toward adjacent sensitive crops and certain plants,...".
+                Submitted By:                     Andrew R. Roth
+                Role:                             Investigator
+
+  10/31/2022 Disposition Summary
+             Cory Eugene Sickafoose was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to
+             follow label directions regarding drift management. A civil penalty in the amount of $1,000.00 was assessed for this violation.
+             Consideration was given to the fact a restricted use pesticide was involved and there was an adverse effect.
+                Submitted By:                     George Saxton
+                Role:                             Compliance Officer
+
+
+Chronology of Events
+  07/13/2022 Intake Referral Filed
+                 Complainant stated an application of dicamba to a neighboring farm field injured his Enlist soybeans.
+                Original Event:                   Intake Referral (Pesticide) #2635
+                Complainant:                      Rex A Schipper
+                Respondent:                       Unknown
+                Submitted By:                     Joseph D. Becovitz
+                Assigned To:                      Andrew R. Roth
+
+  07/14/2022 Case Created
+             Original Event:                      Case PS22-0289
+             Submitted By:                        Joseph D. Becovitz
+             Assigned To:                         Andrew R. Roth
+07/15/2022 Investigator Called Complainant
+           Communication
+               On July 15, I contacted Rex Schipper who reported he had several soybean fields affected by movement from suspected
+               dicamba applications to two fields which were sprayed by a neighboring grower. He indicated the applications appeared to
+               have affected the crops of several other growers in the area. Mr. Schipper indicated he had not decided whether to request a
+               documentary-only or full investigation.
+           Original Event:                  Investigation Activity (Pesticide) #5076
+           Subject:                         Rex A Schipper
+           Submitted By:                    Andrew R. Roth
+
+07/18/2022 Investigator Met with Complainant
+           Interaction
+               On July 18, I met Mr. Schipper at his farm. He showed me the fields with cupped non-dicamba-tolerant soybean plants at two
+               locations and ultimately requested a full investigation for the "Home Farm" and a Documentary-Only investigation for the
+               "West Farm" (Case PS22-0310). The Home Farm consisted one a large field around his residence and two smaller fields
+               across State Road 5 to the east. All fields had widespread cupping of leaves on soybean plants. The suspected source of the
+               dicamba exposure was a field, farmed by Steve and Cory Sickafoose, across CR 1000S to the south. I photographed the site
+               and collected plant samples for assessment by the Plant & Pest Diagnostic Lab (PPDL) at Purdue. I also collected weeds
+               from the northern edge of the target field, near the road, and gradient soybean samples across the larger Schipper field, from
+               southwest-to-northeast, for analysis by the OISC Residue Lab. Soybeans in the northern portion of the large field had similar
+               symptoms but those were believed to have been affected from a different dicamba application to the north.
+           Photographs
+               Photos from the Home Farm and an aerial photo of the site.
+                     Attachments
+
+
+
+
+                             File 102241          File 102230         File 102231         File 102232          File 102233         File 102234
+
+
+
+
+                             File 102235          File 102236         File 102237         File 102238          File 102239         File 102240
+
+           Original Event:                  Investigation Activity (Pesticide) #5081
+           Subject:                         Rex A Schipper
+           Submitted By:                    Andrew R. Roth
+
+07/18/2022 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #1057
+           Client:                   Rex A Schipper
+           Firm Representative:      Rex Schipper
+           Submitted By:             Andrew R. Roth
+           Photos:
+
+
+
+
+                                                File 102242
+
+07/18/2022 New Respondent Identified
+           Respondent Identified
+               After the on-site investigation, I went to speak with Steve Sickafoose who indicated his son, Cory, sprayed the field south of
+               the Schipper farm and has the application records. On July 19, I spoke with Cory Sickafoose who confirmed he sprayed the
+               field south of the Schipper farm with a tank mix containing Xtendimax (dicamba).
+           Original Event:                  Investigation Change #222
+           Respondent:                      Cory Eugene Sickafoose
+           Submitted By:                    Andrew R. Roth
+07/18/2022 External Lab Sample Collected
+           Original Event:          External Lab Sample Collection #219360 (X22-B8E18D)
+           Client:                  Rex A Schipper
+           Submitted By:            Andrew R. Roth
+           Lab:                     Purdue Plant and Pest Diagnostic Laboratory
+           Sample:                  X22-B8E18D | Soybean plant samples were collected for assessment by the PPDL.
+           Photos:
+
+
+
+
+                                                  File 102243
+
+07/18/2022 Residue Samples Collected
+           Original Event:         Residue Collection #219361 (22-4-0879 6)
+           Client:                 Rex A Schipper
+           Submitted By:           Andrew R. Roth
+           Sample:                 22-4-0879 6 | Veg; Comp; OFF-T, 800ft N
+           Sample:                 22-4-0880 6 | Veg; Comp; OFF-T, 400ft
+           Sample:                 22-4-0881 0 | Veg; Comp; OFF-T, S
+           Sample:                 22-4-0882 3 | Veg; Comp; Target
+
+07/19/2022 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #636
+           Submitted By:             Andrew R. Roth
+           Target Analyte:           Xtendimax
+           Target Analyte:           Roundup Powermax
+           Target Analyte:           Outlook
+           Target Analyte:           Intensity
+           PPLS Labels:              000264-01210-20220315.pdf
+                                        https://www3.epa.gov/pesticides/chem_search/ppls/000264-01210-20220315.pdf
+
+                                              034704-00864-20200207.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/034704-00864-20200207.pdf
+
+                                              000524-00549-20200225.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/000524-00549-20200225.pdf
+
+                                              007969-00156-20191129.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/007969-00156-20191129.pdf
+
+            Attachments:                      File 112373; XtendiMax With VaporGrip Technology,03_15_2022 - 000264-01210-20220315.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6QL/UXM/V4a/tet/j_XQA_vf8qFc_1RAjhDclawYQyyZjjq47o
+                                                     WF6kYy2.s-
+
+
+07/21/2022 Received External Lab Report
+              Soybean plants show cupped and/or strapped leaves with whitish/yellowish leaf tips. These symptoms are characteristic of
+              exposure to dicamba.
+              Marcelo Zimmer
+
+                 The photos show leaf deformation, including leaf cupping, leaf stunting, and white leaf tips, which is suggestive of growth
+                 regulator exposure.
+                 John Bonkowski
+            Original Event:                   External Lab Report #220256 (X22-B8E18D)
+            Submitted By:                     Andrew R. Roth
+            Sample:                           X22-B8E18D
+            Attachments:                      File 103492; 22-0289PPDL.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6QL/UXM/Viw/qVe/MU0t4NuLPe8aOFNRypebnJ4rNQs88al_
+                                                     8L6EJtoD8ds-
+
+
+07/22/2022 Investigator Received Fax/Email from Applicator
+          Records
+              I received application records from Cory Sickafoose which indicated he sprayed the field from 1030am-1230pm on June 19.
+              According to the information provided, a 240-foot buffer was left on the east, north and south sides of the field; those areas
+              were reportedly sprayed with Roundup PowerMax only. Winds were reported as being from the south-southeast, blowing
+              toward the field around the Schipper residence, at 5mph during the application. The information indicated the tank mix
+              contained the following:
+
+              Xtendimax EPA Reg#264-1210, active ingredient dicamba
+              Roundup PowerMax EPA Reg#524-549, active ingredient glyphosate
+              Outlook EPA Reg#7969-156, active ingredient dimethenamid
+              Intensity EPA Reg#34704-864, active ingredient clethodim
+                    Attachments
+                        File 107905; 22-0289extendPI.pdf
+                           https://ocm.oisc.purdue.edu/p/f/i/6QL/UXM/10WV/s4p/mTqSM43Q6Ob_GvwyJap.ifhRkG51Xwxb_m4kaHYy66U-
+
+          Original Event:                  Investigation Activity (Pesticide) #5314
+          Subject:                         Cory Eugene Sickafoose
+          Submitted By:                    Andrew R. Roth
+
+08/26/2022 Received Residue Lab Report Current
+          Investigatory Summary
+              The OISC Residue Lab analyzed the samples for the dicamba parent compound and its breakdown products DCSA and
+              5OH-Dicamba. All three analytes were detected in the weeds collected from the corner of the target field near the church and
+              road; this area was within the reported buffer where dicamba was not applied. The dicamba parent compound was also
+              detected in the southern-most sample collected from the Schipper field. It was reported as BQL, meaning it was detected but
+              at a level below the Quantification Limits.
+          First Page of Lab Report
+
+
+
+
+          Original Event:                  Residue Lab Report #241917 (219361-R625)
+          Submitted By:                    SYSTEM
+          Lab Report:                      Lab Report 219361-R625.pdf
+
+10/31/2022 Judgement; Civil Penalty Assessed
+          Civil Penalty
+              Cory Eugene Sickafoose was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to
+              follow label directions regarding drift management. A civil penalty in the amount of $1,000.00 was assessed for this violation.
+              Consideration was given to the fact a restricted use pesticide was involved and there was an adverse effect.
+          Original Event:                  Judgement #1394
+          Primary:                         Cory Eugene Sickafoose
+          Submitted By:                    George Saxton
+          Legal Citation:                  IC 15-16-5-65(2)
+          Penalty Amount:                  1000
+
+01/06/2023 Notice of Enforcement Mailed to Target
+             Original Event:              Outgoing Mail #1692
+             To:                          Cory Eugene Sickafoose
+             Submitted By:                Joni D. Herman
+             USPS:                        7021 0950 0000 0607 9480
+             Enclosed:                    Notice of Enforcement
+             Attachments:                 File 115518; PS22-0289EL CIT-CP ~ Cory Eugene Sickafoose.docx
+                                             https://ocm.oisc.purdue.edu/p/f/i/6QL/UXM/13PM/u3c/4116EsqE..kwMLcQzDuwBsrPU3iS0L
+                                                 O0.JIGuIMdUws-
+
+
+  01/20/2023 Received Mail Confirmation for Target
+             Original Event:          Compliance Receipt #1921
+             Subject:                 Cory Eugene Sickafoose
+             Submitted By:            Jacob A. Hatfield
+             USPS:                    7021 0950 0000 0607 9480
+             Received:                01/20/2023
+             Attachments:             File 118137; CM 7021 0950 0000 0607 9480 - Cory Sickafoose - Recd. 1-20-23 - PS22-0289.pdf
+                                         https://ocm.oisc.purdue.edu/p/f/i/6QL/UXM/14A0/uJr/ZrtuJ3njMZGxc9BNxRmxhBbbOGIlEG5
+                                             Ebj070aym2RM-
+
+
+  01/30/2023 Received Penalty Payment for Target
+             Original Event:         Compliance Receipt #1849
+             Subject:                Cory Eugene Sickafoose
+             Submitted By:           Jacob A. Hatfield
+             Payment Expected:       $1,000.00
+             Payment Received:       $1,000.00
+             Attachments:            File 117668; PS22-0289 - Cory E. Sickafoose - CP Received 1-30-2023.pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6QL/UXM/14oB/uBS/wjNOVWb8kc8BmY52GjusNjAhts4v57
+                                            DvsbVmlSP58pY-
+
+
+  02/17/2023 Notice of Case Closure Mailed to Complainant
+             Original Event:          Outgoing Mail #1934
+             To:                      Rex A Schipper
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 118310; PS22-0289 - Rex A. Schipper - Case Closed Letter 2-17-2023.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6QL/UXM/14Dl/uMe/ylnAXnlbba.5OiCGuzmLYRXZitQzFvma
+                                             jYwXSy_g5.k-
+
+
+  02/17/2023 Notice of Case Closure Mailed to Target
+             Original Event:          Outgoing Mail #1935
+             To:                      Cory Eugene Sickafoose
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 118311; PS22-0289 - Cory E. Sickafoose - Case Closed Letter 2-17-2023.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6QL/UXM/14Dm/uMf/2FdaXWa3.4GmrjvMOxxzC8jp86pzQy
+                                             vX7ZXM8N9HPrg-
+
+
+
+Chain of Custody
+  07/19/2022 Sample 22-4-0879 6
+             Original Event:              Chain of Custody #2184 (22-4-0879 6)
+             07/18/2022 15:00:            Sample Collected by Andrew R. Roth (Intact)
+             07/19/2022 14:06:            Sample Delivered to 218 (Intact)
+             07/20/2022 09:26:            Delivery Affirmed by Vicki Vauters (Intact)
+
+  07/19/2022 Sample 22-4-0880 6
+             Original Event:              Chain of Custody #2185 (22-4-0880 6)
+             07/18/2022 15:00:            Sample Collected by Andrew R. Roth (Intact)
+             07/19/2022 14:06:            Sample Delivered to 218 (Intact)
+             07/20/2022 09:26:            Delivery Affirmed by Vicki Vauters (Intact)
+
+  07/19/2022 Sample 22-4-0881 0
+             Original Event:              Chain of Custody #2186 (22-4-0881 0)
+             07/18/2022 15:00:            Sample Collected by Andrew R. Roth (Intact)
+             07/19/2022 14:06:            Sample Delivered to 218 (Intact)
+             07/20/2022 09:26:            Delivery Affirmed by Vicki Vauters (Intact)
+  07/19/2022 Sample 22-4-0882 3
+             Original Event:                   Chain of Custody #2187 (22-4-0882 3)
+             07/18/2022 15:00:                 Sample Collected by Andrew R. Roth (Intact)
+             07/19/2022 14:06:                 Sample Delivered to 218 (Intact)
+             07/20/2022 09:26:                 Delivery Affirmed by Vicki Vauters (Intact)
+
+
+Outstanding Holds (as of 11/30/2026)
+No holds found
+
+
+                 This record was generated on November 30, 2026, 10:43 AM EST. Information displayed may contain errors or omissions.
+                                  Official records may only be obtained directly from the Office of Indiana State Chemist.
+

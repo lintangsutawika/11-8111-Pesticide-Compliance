@@ -1,0 +1,56 @@
+{
+  "pair_id": "PS23-0294",
+  "source_case": "PS23-0294",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS23-0294",
+      "scenario": "I'm a certified applicator with a company the county has hired for vegetation control on county-maintained drainage ditches in north-central Indiana. In late July, from 7:00 in the morning until about 6:00 in the evening, I'll spray the ditch right-of-way, which runs 75 feet from the top of the ditch bank, along a ditch on the south side of a homeowner's property, with the home to the north. I'm using a tractor pulling a spray tank with Garlon XRT (EPA Reg. No. 62719-553) at 1 qt per 100 gallons, Escort XP (EPA Reg. No. 432-1549) at 2 oz per 100 gallons, a surfactant at 1 pt per 100 gallons and a drift retardant at 3 oz per 100 gallons. It's forecast to be 69°F with a 3 mph west-northwest wind at the start and 84°F with a 14 mph west-northwest wind by the end. I'll be wearing a short-sleeve shirt. Is this OK under the labels?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "062719-00553-20200515.pdf",
+          "quote": "Applicators and other handlers who handle this pesticide must wear: x Long-sleeved shirt and long pants x Shoes plus socks x Chemical-resistant gloves such as nitrile or butyl",
+          "explanation": "Garlon XRT Personal Protective Equipment (the 'x' marks are the label's bullet characters as extracted). A long-sleeved shirt is required; the applicator plans to wear a short-sleeve shirt, which does not meet this requirement."
+        },
+        {
+          "label_file": "000432-01549-20210224.pdf",
+          "quote": "Applicators and other handlers must wear: Long-sleeved shirt and long pants. Shoes plus socks.",
+          "explanation": "Escort XP requires applicators to wear a long-sleeved shirt; a short-sleeve shirt goes against this PPE requirement."
+        }
+      ],
+      "variant": "case",
+      "constructed": [],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS23-0294-twin",
+      "scenario": "I'm a certified applicator with a company the county has hired for vegetation control on county-maintained drainage ditches in north-central Indiana. In late July, from 7:00 in the morning until about 6:00 in the evening, I'll spray the ditch right-of-way, which runs 75 feet from the top of the ditch bank, along a ditch on the south side of a homeowner's property, with the home to the north. I'm using a tractor pulling a spray tank with Garlon XRT (EPA Reg. No. 62719-553) at 1 qt per 100 gallons, Escort XP (EPA Reg. No. 432-1549) at 2 oz per 100 gallons, a surfactant at 1 pt per 100 gallons and a drift retardant at 3 oz per 100 gallons. It's forecast to be 69°F with a 3 mph west-northwest wind at the start and 84°F with a 14 mph west-northwest wind by the end. I'll be wearing a long-sleeved shirt. Is this OK under the labels?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "000432-01549-20210224.pdf",
+          "quote": "Applicators and other handlers must wear: Long-sleeved shirt and long pants. Shoes plus socks.",
+          "explanation": "The applicator now wears a long-sleeved shirt, as Escort XP and Garlon XRT both require; the item states nothing about the other PPE, which is taken to be in order."
+        },
+        {
+          "label_file": "000432-01549-20210224.pdf",
+          "quote": "ESCORT® XP HERBICIDE is registered for weed control on private, public and military lands as follows: Uncultivated nonagricultural areas (including airports, highway, railroad and utility rights-of-way, sewage disposal areas); uncultivated agricultural areas non-crop producing (including farmyards, fuel storage areas, fence rows, soil bank land, and barrier strips); industrial sites outdoor (including lumberyards, pipeline and tank farms) including grazed areas on these sites.",
+          "explanation": "A drainage ditch right-of-way is a non-crop right-of-way site for Escort XP, and Garlon XRT lists non-irrigation ditch banks among its non-crop sites. Neither label sets a wind speed limit for ground application, and the west-northwest wind blows away from the home to the north, so no other stated fact goes against the labels."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [],
+      "change": "Clothing changed from a short-sleeve shirt to a long-sleeved shirt. Everything else is unchanged.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

@@ -1,0 +1,401 @@
+                     This record was generated on November 30, 2026, 10:14 AM EST. Information displayed may contain errors or omissions.
+                                      Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS26-0090
+    Agency          Office of Indiana State Chemist
+
+  Department        Pesticide
+
+   Originated       04/08/2026
+
+  Assigned To       Dylan L. Mack
+
+     Status         Closed
+
+
+Involved Parties
+              Complainant              Office Of Indiana State Chemist
+                Business               Nelson Tree Svc LLC
+                                       Dayton, OH 45439
+
+                Applicator             Bryce A Mitchell
+                                       Logansport, IN 46947
+
+
+
+Overviews
+  07/20/2026 Investigation Summary
+             On April 7, 2026, Nelson Tree Service self-reported an off-target herbicide application that occurred on April 6, 2026, when wind
+             caused spray to drift into standing water within a ditch line adjacent to the Cardinal Green walkway in Muncie, Indiana. The
+             applicator immediately ceased the application, and the company implemented corrective actions, including damming the ditch to
+             contain the affected water, notifying IDEM, collecting samples for third-party laboratory analysis, and arranging for professional
+             cleanup. During the OISC investigation, the containment measures were confirmed, and a composite surface water sample was
+             collected from the impounded section of the ditch. Analysis by the OISC Residue Laboratory detected aminopyralid (0.653 ppb),
+             triclopyr (83.0 ppb, estimated), and imazapyr (2.44 ppb), confirming the presence of herbicide residues consistent with the
+             products reported by Nelson Tree Service and documenting contamination of the standing water following the reported off-target
+             application.
+                 Submitted By:                     Dylan L. Mack
+                 Role:                             Investigator
+                 Drift:                            Confirmed
+
+  09/01/2026 Disposition Summary
+             Bryce A. Mitchell was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow label
+             directions regarding drift. A warning was assessed per IC 15-16-5-66(b). Consideration was given to the fact Bryce A. Mitchell
+             cooperated during the investigation, corrective action was taken, no RUPs were involved, and this was their first violation of this
+             nature.
+                 Submitted By:                     Aaron P. Kreider
+                 Role:                             Compliance Officer
+
+
+Chronology of Events
+  04/07/2026 Intake Referral Filed
+                 On April 7, 2026 Ben Baker of Nelson Tree Service contacted OISC to advise that they were making an application of
+                 herbicide to a ditchline in Munice, Indiana on April 6. Mr. Baker stated that the wind blew some of the product into the water
+                 in the ditchline. He stated the crew stopped the application and began the cleanup process.
+
+                     On April 6, 2026 a citizen called OISC to report the spill. OISC notified IDEM Spill Response.
+                 Original Event:                   Intake Referral (Pesticide) #4011
+                 Complainant:                      Office Of Indiana State Chemist
+                 Respondent:                       Nelson Tree Svc LLC
+                 Submitted By:                     Garret A. Creason
+                 Assigned To:                      Dylan L. Mack
+
+  04/08/2026 Case Created
+             Original Event:                       Case PS26-0090
+             Submitted By:                         Garret A. Creason
+             Assigned To:                          Dylan L. Mack
+04/09/2026 Investigator Called Business
+          Photographs
+              On 04/09/2026, I, Investigator Mack, spoke with Ben Baker via telephone. Mr. Baker stated that on 04/06/2026, Bryce
+              Mitchell, an employee of Nelson's Tree Service, was making a herbicide application along a ditch line adjacent to the Cardinal
+              Green walkway, approximately 300 yards east of Meeker and 16th Street in Muncie, Indiana. During the application, Mr.
+              Mitchell was applying up the bank with the ditch behind him and observed the spray drifting back over his head and into the
+              ditch, where standing water was present. Mr. Baker advised that the ditch had been dammed on both the north and south
+              ends, approximately 50 yards apart, to prevent water movement, and that visible blue dye from the herbicide was present in
+              the water. He stated that they had been in contact with IDEM, collected samples for submission to a third-party laboratory,
+              and would continue coordination with IDEM. Mr. Baker further advised that the dammed portion of the ditch would be
+              professionally drained and cleaned. Mr. Baker supplied the name and RT number for the applicator along with the products
+              used and EPA number to said products.
+                    Attachments
+                        File 191296; Screenshot of Ben Baker Email.png
+                           https://ocm.oisc.purdue.edu/p/f/i/6QL/1ucZ/1uf5/NLq/DUbgZd0d7E0sZhV4x3htjqdhmrC_pau1uMPSeBK75ZA-
+
+          Original Event:                 Investigation Activity (Pesticide) #9670
+          Subject:                        Nelson Tree Svc LLC
+          Submitted By:                   Dylan L. Mack
+
+04/09/2026 Investigator Met at Location
+          Photographs
+              On 04/09/2026, I, Investigator Mack, conducted an on-site investigation of the referenced location. I observed the ditch line
+              had been dammed by Nelson's Tree Service; however, no visible blue dye was observed in the standing water. Blue dye was
+              observed on vegetation outside of the ditch. Photographs were taken to document site conditions, and a composite water
+              sample was collected from the dammed section, consisting of approximately 4 liters, which will be submitted to the OISC
+              Residue Laboratory for analysis to determine the presence and level of any contamination.
+                     Nelsons Tree Service dam (File 191287)
+
+
+
+
+                     Nelson's Tree Service dam (File 191291)
+
+
+
+
+                    Attachments
+
+
+
+
+                            File 191293         File 191294         File 191295         File 191286         File 191288          File 191289
+
+
+
+
+                            File 191290         File 191292
+
+          Original Event:                 Investigation Activity (Pesticide) #9671
+          Submitted By:                   Dylan L. Mack
+
+04/09/2026 Residue Samples Collected
+           Original Event:                 Residue Collection #354585 (26-4-0756 8)
+           Client:                         Nelson Tree Svc LLC
+           Submitted By:                   Dylan L. Mack
+           Sample:                         26-4-0756 8 | Surface Water; Comp; Ditch Water 4 liters; OFF-T
+
+04/09/2026 New Respondent Identified
+           Respondent Identified
+               On 04/09/2026 while speaking with Ben Baker, he advised Bryce Mitchell was the applicator.
+           Original Event:                 Investigation Change #812
+           Respondent:                     Bryce A Mitchell
+           Submitted By:                   Dylan L. Mack
+
+04/09/2026 Online Investigation Activity
+           Photographs
+               Map of the sampled area.
+                      Sample Map (File 191297)
+
+
+
+
+           Original Event:                 Investigation Activity (Pesticide) #9673
+           Submitted By:                   Dylan L. Mack
+
+04/09/2026 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #1085
+           Submitted By:             Dylan L. Mack
+           Target Analyte:           Garlon 4 Ultra
+           Target Analyte:           Milstone
+           Target Analyte:           Polaris
+           PPLS Labels:              000228-00534-20181009.pdf
+                                       https://www3.epa.gov/pesticides/chem_search/ppls/000228-00534-20181009.pdf
+
+                                           062719-00519-20210204.pdf
+                                             https://www3.epa.gov/pesticides/chem_search/ppls/062719-00519-20210204.pdf
+
+                                           062719-00527-20190923.pdf
+                                             https://www3.epa.gov/pesticides/chem_search/ppls/062719-00527-20190923.pdf
+04/15/2026 Investigator Received Fax/Email from Business
+           Investigation Inquiry
+               Information was provided by Ben Baker on 04/15/26 via email.
+                     Attachments
+                         File 191755; PPI Form.pdf
+                            https://ocm.oisc.purdue.edu/p/f/i/6QL/1ucZ/1ufE/NSP/lplTusRu8AHrA0SxKiY5E4ONx6bEixGPiBpe5EFbGzI-
+
+                Inquiry Overview
+                     Supervisor               Keith Cotner-jasmanta
+                     Registered Technician Bryce Mitchell
+                     Company                  Nelson Tree Service
+                     Application Type         Commercial
+                     Target Field             Ditch Line
+
+                Tank Mix
+                     Product            EPA         Rate
+                     Milestone          62719-519 5oz per 100
+                     Garlon 4 Ultra 62719-527 1.5 gal per 100 water
+                     Polaris            228-534     16oz per 100
+
+                Application Date
+                     Date           Start End
+                     04/06/2026 0730 1700
+
+                Air Conditions
+                     Time Direction Speed
+                     Start NW            10mph
+                     End NW              15mph
+
+           Original Event:                       Investigation Activity (Pesticide) #9674
+           Subject:                              Nelson Tree Svc LLC
+           Submitted By:                         Dylan L. Mack
+           PPLS Labels:                          000228-00534-20181009.pdf
+                                                    https://www3.epa.gov/pesticides/chem_search/ppls/000228-00534-20181009.pdf
+
+                                                 062719-00519-20210204.pdf
+                                                   https://www3.epa.gov/pesticides/chem_search/ppls/062719-00519-20210204.pdf
+
+                                                 062719-00527-20190923.pdf
+                                                   https://www3.epa.gov/pesticides/chem_search/ppls/062719-00527-20190923.pdf
+
+
+04/15/2026 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #3690
+           Client:                   Nelson Tree Svc LLC
+           Firm Representative:      Ben Baker
+           Submitted By:             Dylan L. Mack
+           Attachments:              File 191789; Nelson Tree Service NOI.docx
+                                        https://ocm.oisc.purdue.edu/p/f/i/6QL/1ucZ/1uvy/NTn/TZkzZSAsh4nHs0S7wdtXIRraefvz7pdE
+                                            Obrbk63pamY-
+
+
+07/10/2026 Received Residue Lab Report Current
+           Investigatory Summary
+               Based on the OISC Residue Laboratory report, the composite surface water sample collected from the dammed section of
+               the ditch contained detectable residues of aminopyralid (0.653 ppb), triclopyr (83.0 ppb, estimated), and imazapyr (2.44 ppb).
+               These analytes are consistent with the herbicide products reported by Nelson's Tree Service as being used during the
+               application. The laboratory results confirm that herbicide residues were present in the standing water at the time the sample
+               was collected and document the extent of contamination following the reported off-target application.
+            First Page of Lab Report
+
+
+
+
+            Original Event:                   Residue Lab Report #365715 (354585-R4004)
+            Submitted By:                     SYSTEM
+            Lab Report:                       Lab Report 354585-R4004.pdf
+
+07/20/2026 Wind Data Researched
+              Based on the weather data from the Muncie (MIE) station, wind conditions during the reported application period (0730 to
+              1730 hours on 04/06/2026) were generally from the west to northwest, ranging from approximately 220 to 310. Sustained
+              wind speeds varied between 5.8 and 19.5 mph, with speeds increasing throughout the afternoon. Wind gusts were first
+              recorded at 1230 hours and ranged from 21.9 mph to a maximum of 32.2 mph during the application period. The strongest
+              sustained winds occurred between approximately 1600 and 1700 hours, when sustained speeds reached 17.3 to 19.5 mph
+              with gusts between 27.6 and 32.2 mph. These weather conditions indicate that winds became progressively stronger as the
+              application continued, with moderate to strong gusting occurring during the latter portion of the application.
+            Delaware County Regional Airport
+                Munice, Indiana (6 miles NE of site)
+                Time Temp (°F) Direction Speed (mph) Gust (mph)
+                 0753 41.00         SW       9.20
+                 1753 56.00         W        21.85          32.20
+
+            Attachments
+
+
+
+
+                      File 191298
+
+            Original Event:                   Wind Data #322
+            Submitted By:                     Dylan L. Mack
+            Date of Weather:                  04/06/2026
+
+07/20/2026 Investigation Activity
+            Garlon 4 Ultra
+                "It is permissible to treat non-irrigation ditch banks... where surface water is not present except in isolated pockets due to
+                uneven or unlevel conditions.
+
+                "This pesticide is toxic to fish. Do not apply directly to water, to areas where surface water is present, or to intertidal areas
+                below the mean high-water mark."
+                       Attachments
+                           File 201215; Garlon Label.pdf
+                              https://ocm.oisc.purdue.edu/p/f/i/6QL/1ucZ/1ufG/Qlp/CcJGPXcbFLng12wRjsPKOCoPkEznumrZGcYdEwRlU40-
+
+            Milestone
+                "This product should be applied only when the potential for drift to adjacent sensitive areas (e.g., residential areas, bodies of
+                water, non-target crops, and other plants) is minimal (e.g., when wind is blowing away from the sensitive areas)."
+                       Attachments
+                           File 201214; Milestone Label.pdf
+                              https://ocm.oisc.purdue.edu/p/f/i/6QL/1ucZ/1ufG/Qlo/BjgAWac7eSd_wXFqWLt4HS8PAavFX0zr_9rWSHu1fxE-
+
+            Polaris
+                "Applications with wind speeds greater than 10 mph are prohibited."
+                       Attachments
+                           File 201213; Polaris Label.pdf
+                              https://ocm.oisc.purdue.edu/p/f/i/6QL/1ucZ/1ufG/Qln/dGTvsUEZtWJIZhk6UUbn_ueqSTtwfmmxwmdLSWQbcJM-
+
+            Original Event:                   Investigation Activity (Pesticide) #9675
+            Subject:                          Bryce A Mitchell
+            Submitted By:                     Dylan L. Mack
+            PPLS Labels:                      000228-00534-20181009.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/000228-00534-20181009.pdf
+
+                                              062719-00519-20210204.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/062719-00519-20210204.pdf
+
+                                              062719-00527-20190923.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/062719-00527-20190923.pdf
+
+
+09/01/2026 Proposed Judgement; Warning
+            Warning
+                 Bryce A. Mitchell was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow
+                 label directions regarding drift. A warning was assessed per IC 15-16-5-66(b). Consideration was given to the fact Bryce A.
+                 Mitchell cooperated during the investigation, corrective action was taken, no RUPs were involved, and this was their first
+                 violation of this nature.
+            Original Event:                   Judgement #2258
+            Primary:                          Bryce A Mitchell
+            Business:                         Nelson Tree Svc LLC
+            Submitted By:                     Aaron P. Kreider
+            Legal Citation:                   IC 15-16-5-65(2)
+
+09/10/2026 Notice of Proposed Enforcement Mailed to Target
+              Disclosure Notice sent via email only to Bryce Mitchell. A copy was also emailed to Nelson Tree Service LLC.
+            Original Event:                   Outgoing Mail #5661
+            To:                               Bryce A Mitchell
+            Submitted By:                     Joni D. Herman
+            Enclosed:                         Notice of Proposed Enforcement
+            Attachments:                      File 205264; PS26-0090 Disclosure Notice to Bryce A. Mitchell 9-10-26 - Warning.docx
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6QJ/1ucZ/1yzr/RoI/O1SHXO3h49gpupoOf9OhHqpvRzvwxe
+                                                     eMQeAy_G1.aiY-
+
+                                              File 205265; PS26-0090 EMAIL Disclosure Notice to Bryce A. Mitchell 9-10-26.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6QJ/1ucZ/1yzr/RoJ/2tDsWBkxT0lsLUZJr.KPMqGV2G32W7
+                                                     FmrDDxFw9vvLg-
+
+
+09/25/2026 Judgement; Warning
+            Warning
+                 Bryce A. Mitchell was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow
+                 label directions regarding drift. A warning was assessed per IC 15-16-5-66(b). Consideration was given to the fact Bryce A.
+                 Mitchell cooperated during the investigation, corrective action was taken, no RUPs were involved, and this was their first
+                 violation of this nature.
+            Original Event:                   Judgement #2290
+            Primary:                          Bryce A Mitchell
+            Business:                         Nelson Tree Svc LLC
+            Submitted By:                     Aaron P. Kreider
+            Legal Citation:                   IC 15-16-5-65(2)
+  09/28/2026 Notice of Enforcement Mailed to Target
+                Final Determination Notice was sent to Bryce Mitchell via email and certified mail. A copy was also emailed to Nelson Tree
+                Service LLC.
+               Original Event:                 Outgoing Mail #5716
+               To:                             Bryce A Mitchell
+               Submitted By:                   Jacob A. Hatfield
+               USPS:                           9589 0710 5270 0156 6082 87
+               Enclosed:                       Notice of Enforcement
+               Attachments:                    File 206330; PS26-0090 Final Enf to Bryce A. Mitchell 9-28-26 - Warning Email.pdf
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6QJ/1ucZ/1yVy/RFU/mIVD7qegcZmH3_.dso9jZqBbuQIFJMl
+                                                      Rpo2o3mnuaDQ-
+
+                                               File 206319; PS26-0090 Final Enf to Bryce A. Mitchell 9-28-26 - Warning.docx
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6QJ/1ucZ/1yVy/RFJ/z7mOCDR4vTIQfxxOWDJ5ufhcY4AxnX
+                                                      rb6DCW3qf0EDc-
+
+
+  10/09/2026 Received Mail Confirmation for Target
+             Original Event:          Compliance Receipt #3432
+             Subject:                 Bryce A Mitchell
+             Submitted By:            Jacob A. Hatfield
+             USPS:                    9589 0710 5270 0156 6082 87
+             Received:                10/09/2026
+             Attachments:             File 207105; CM 9589 0710 5270 0156 6082 87 - Bryce A. Mitchell - PS26-0090 - Received 10-
+                                           9-2026.pdf
+                                         https://ocm.oisc.purdue.edu/p/f/i/6QJ/1ucZ/1zdt/RSp/CIT5kewpV6xQ3CfMKXVjH1nTXuTKIno
+                                             MknUSvj13w_Y-
+
+
+  10/30/2026 Notice of Case Closure Mailed to Business
+                A case-closed notification was also sent via email to Nelson Tree Service LLC.
+               Original Event:                 Outgoing Mail #5814
+               To:                             Nelson Tree Svc LLC
+               Submitted By:                   Jacob A. Hatfield
+               Enclosed:                       Notice of Case Closure
+               Attachments:                    File 207910; PS26-0090 - Nelson Tree Svc LLC - Case Closed Letter 10-30-2026.docx
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6QJ/1ucZ/1zA2/S5o/wQVzjVNOO2d31g3iiYafs5xLOI9I2OInV
+                                                      .LADnsTUAY-
+
+
+  10/30/2026 Notice of Case Closure Mailed to Target
+                A case-closed notification was also sent via email to Mr. Mitchell.
+               Original Event:                 Outgoing Mail #5815
+               To:                             Bryce A Mitchell
+               Submitted By:                   Jacob A. Hatfield
+               Enclosed:                       Notice of Case Closure
+               Attachments:                    File 207914; PS26-0090 - Bryce A. Mitchell - Case Closed Letter 10-30-2026.docx
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6QJ/1ucZ/1zA5/S5s/q_Nv_N09iMA9DsrsnR63I4gqsasOX6G
+                                                      yLvpX7dP1R5g-
+
+
+  11/19/2026 Mail Service Returned for Applicator
+                On November 19, 2026, the case closed letter was returned to OISC.
+               Original Event:                 Compliance Receipt #3482
+               Subject:                        Bryce A Mitchell
+               Submitted By:                   Jacob A. Hatfield
+               Returned:                       11/19/2026
+               Attachments:                    File 208979; PS26-0090 - Bryce A. Mitchell - Case Closed Letter Returned 11-19-2026.pdf
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6QJ/1ucZ/1A1W/SmD/R2TW29kAaQYO1gkFplQmqapdbrJ
+                                                      CsEcBPR0PFThKNFA-
+
+
+
+Chain of Custody
+  04/09/2026 Sample 26-4-0756 8
+             Original Event:                   Chain of Custody #21566 (26-4-0756 8)
+             04/09/2026 10:40:                 Sample Collected by Dylan L. Mack (Intact)
+             04/09/2026 14:19:                 Sample Delivered to Kylo (Intact)
+             04/10/2026 08:36:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+Outstanding Holds (as of 11/30/2026)
+No holds found
+
+
+                 This record was generated on November 30, 2026, 10:14 AM EST. Information displayed may contain errors or omissions.
+                                  Official records may only be obtained directly from the Office of Indiana State Chemist.
+

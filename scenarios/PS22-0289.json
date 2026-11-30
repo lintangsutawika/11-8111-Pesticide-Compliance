@@ -1,0 +1,72 @@
+{
+  "pair_id": "PS22-0289",
+  "source_case": "PS22-0289",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS22-0289",
+      "scenario": "My father and I farm a field in a rural area of northeastern Indiana, and I'm planning to spray it in mid-June from about 10:30 in the morning until 12:30 in the afternoon. The field is planted to Roundup Ready 2 Xtend soybeans. The tank mix is Xtendimax (EPA Reg. No. 264-1210), Roundup PowerMax (EPA Reg. No. 524-549), Outlook (EPA Reg. No. 7969-156) and Intensity (EPA Reg. No. 34704-864). I'll leave a 240-foot strip along the east, north and south sides of the field that gets Roundup PowerMax only. The wind is forecast at 5 mph from the south-southeast. A county road runs along the north side of my field, and directly across that road to the north is a neighbor's soybean field with his house in it. His soybeans are Enlist soybeans, not dicamba-tolerant. There is also a church by the road at the north edge of my field. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "000264-01210-20220315.pdf",
+          "quote": "DO NOT SPRAY this product when wind is blowing toward adjacent sensitive crops and certain plants, as defined immediately below.",
+          "explanation": "A 5 mph wind from the south-southeast blows across the road toward the neighbor's soybean field directly north of the treated field, so the planned Xtendimax application would be made with the wind blowing toward an adjacent sensitive crop."
+        },
+        {
+          "label_file": "000264-01210-20220315.pdf",
+          "quote": "Dicamba-sensitive crops and/or certain plants include, but are not limited to, non-dicamba-tolerant soybeans and cotton, tomatoes and other fruiting vegetables (EPA crop group 8), fruit trees, cucurbits (EPA crop group 9), grapes, beans, flowers, ornamentals, peas, potatoes, sunflower, tobacco, and other broadleaf plants, including if these plants are in a greenhouse.",
+          "explanation": "The neighbor's Enlist soybeans are not dicamba-tolerant, so they are a dicamba-sensitive crop under the label's definition."
+        },
+        {
+          "label_file": "000264-01210-20220315.pdf",
+          "quote": "DO NOT APPLY THIS PRODUCT IF SENSITIVE CROPS AND CERTAIN PLANTS ARE PLANTED ON AN ADJACENT DOWNWIND FIELD OR AREA.",
+          "explanation": "With a south-southeast wind, the neighbor's non-dicamba-tolerant soybean field across the road to the north is the adjacent downwind field. The 240-foot strip sprayed with Roundup PowerMax only does not lift this prohibition; the buffer applies only after no sensitive crops are downwind."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "crop in the treated field (Roundup Ready 2 Xtend soybeans) - the record does not name the crop in the sprayed field; a dicamba- and glyphosate-tolerant soybean crop is the labeled in-crop site for this Xtendimax + Roundup PowerMax + Outlook + Intensity mix",
+        "church position (by the road at the north edge of the field) - the record places the church at a corner of the target field near the road, and the road is on the field's north side, but it does not give the corner"
+      ],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS22-0289-twin",
+      "scenario": "My father and I farm a field in a rural area of northeastern Indiana, and I'm planning to spray it in mid-June from about 10:30 in the morning until 12:30 in the afternoon. The field is planted to Roundup Ready 2 Xtend soybeans. The tank mix is Xtendimax (EPA Reg. No. 264-1210), Roundup PowerMax (EPA Reg. No. 524-549), Outlook (EPA Reg. No. 7969-156) and Intensity (EPA Reg. No. 34704-864). I'll leave a 240-foot strip along the east, north and south sides of the field that gets Roundup PowerMax only. The wind is forecast at 5 mph from the north-northwest. A county road runs along the north side of my field, and directly across that road to the north is a neighbor's soybean field with his house in it. His soybeans are Enlist soybeans, not dicamba-tolerant. There is also a church by the road at the north edge of my field. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "000264-01210-20220315.pdf",
+          "quote": "DO NOT SPRAY this product when wind is blowing toward adjacent sensitive crops and certain plants, as defined immediately below.",
+          "explanation": "A north-northwest wind blows from the neighbor's Enlist soybeans toward the treated field, not toward them, so the sensitive crop to the north is upwind and the application is not made with wind blowing toward it. No sensitive crop is named on the downwind (south) side."
+        },
+        {
+          "label_file": "000264-01210-20220315.pdf",
+          "quote": "After determining no adjacent sensitive crops and/or certain plants are downwind, the applicator must always maintain a 240-foot downwind buffer between the last treated row and the nearest downwind field edge when applying using broadcast open-boom equipment.",
+          "explanation": "With the wind from the north-northwest, the downwind edges are the south and east sides, and the plan leaves a 240-foot strip there that gets no Xtendimax, meeting the 240-foot downwind buffer."
+        },
+        {
+          "label_file": "000264-01210-20220315.pdf",
+          "quote": "Postemergence (in-crop): This product may only be applied in-crop up to and including June 30.",
+          "explanation": "The site is Roundup Ready 2 Xtend soybeans, a listed crop, and the mid-June application is before the June 30 cutoff. The 5 mph wind is within the label's 3-10 mph range, and 10:30 a.m. to 12:30 p.m. is within one hour after sunrise to two hours before sunset."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "crop in the treated field (Roundup Ready 2 Xtend soybeans) - the record does not name the crop in the sprayed field; a dicamba- and glyphosate-tolerant soybean crop is the labeled in-crop site for this Xtendimax + Roundup PowerMax + Outlook + Intensity mix",
+        "church position (by the road at the north edge of the field) - the record places the church at a corner of the target field near the road, and the road is on the field's north side, but it does not give the corner"
+      ],
+      "change": "Wind direction changed from south-southeast to north-northwest (same 5 mph), so the wind now blows away from the neighbor's non-dicamba-tolerant soybeans and the church to the north, toward the south side of the field where the 240-foot strip is left. Nothing else changed.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

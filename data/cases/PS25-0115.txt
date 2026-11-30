@@ -1,0 +1,574 @@
+                    This record was generated on November 30, 2026, 10:16 AM EST. Information displayed may contain errors or omissions.
+                                     Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS25-0115
+    Agency         Office of Indiana State Chemist
+
+  Department       Pesticide
+
+   Originated      05/27/2025
+
+  Assigned To      Adam Brockman
+
+     Status        Closed
+
+
+Involved Parties
+              Complainant             Ryan Baxter
+                                      Sellersburg, IN 47172
+
+              Respondent              Richard Leroy Graf
+                                      Memphis, IN 47143
+
+                Agency                Purdue Receivables & Collections
+
+
+Overviews
+  05/28/2025 Investigation Summary
+             Mr. Baxter chose to withdraw his complaint. no further action is needed from our office.
+                Submitted By:                     Adam Brockman
+                Role:                             Investigator
+
+  06/02/2025 Disposition Summary
+             No violation of the Indiana Pesticide Use and Application Law was documented. This case was withdrawn.
+                Submitted By:                     George Saxton
+                Role:                             Compliance Officer
+
+  05/07/2026 Investigation Summary
+             The report from the OISC residue lab shows ingredients from Mr. Graf's application were found in the vegetation samples
+             collected from Mr. Baxters's property. The weather data collected shows winds were blowing towards Mr. Baxter's property while
+             Mr. Graf applied to the target field. Based on the evidence, Mr. Graf's application drifted onto Mr. Baxter's property and was likely
+             the cause of the injury.
+                Submitted By:                     Garret A. Creason
+                Role:                             Investigator
+
+  05/12/2026 Disposition Summary
+             Richard L. Graf was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow label
+             directions regarding drift management. A civil penalty in the amount of $500.00 was assessed per IC 15-16-5-66(c)6. However, the
+             civil penalty was reduced to $400.00. Consideration was given to the fact Mr. Graf cooperated during the investigation, no RUPs
+             were involved, and an adverse effect was documented.
+                Submitted By:                     Aaron P. Kreider
+                Role:                             Compliance Officer
+
+
+Chronology of Events
+  05/27/2025 Intake Referral Filed
+                 Complainant stated herbicide drift from an adjacent farm field injured sweet bay and oak trees on his property.
+                Original Event:                   Intake Referral (Pesticide) #3720
+                Complainant:                      Ryan Baxter
+                Respondent:                       Unknown
+                Submitted By:                     Joseph D. Becovitz
+                Assigned To:                      Adam Brockman
+
+  05/27/2025 Case Created
+             Original Event:                      Case PS25-0115
+             Submitted By:                        Joseph D. Becovitz
+             Assigned To:                         Adam Brockman
+05/28/2025 Online Investigation Activity
+             Screenshots
+                 Mr. Baxter has chosen to withdraw his case.
+                       Attachments
+                           File 172009; Screenshot 2025-05-28 220052.png
+                              https://ocm.oisc.purdue.edu/p/f/i/6QL/1o6V/1ocq/IKl/cTEOYI2h7h3a.7ovhuVVEshcoQGKzcjmSi4okSmmZos-
+
+             Original Event:                  Investigation Activity (Pesticide) #8482
+             Subject:                         Ryan Baxter
+             Submitted By:                    Adam Brockman
+
+06/02/2025 Case Withdrawn
+              No violation of the Indiana Pesticide Use and Application Law was documented. This case was withdrawn.
+             Original Event:                  Compliance Activity #2468
+             Primary:                         Ryan Baxter
+             Submitted By:                    George Saxton
+
+06/03/2025 Reopened Case
+              The complainant called indicating that they wanted to reopen this case for a full investigation.
+             Original Event:                  Compliance Activity #2470
+             Primary:                         Ryan Baxter
+             Submitted By:                    George Saxton
+
+06/04/2025 Residue Samples Collected
+           Original Event:         Residue Collection #332126 (25-4-0129 5)
+           Client:                 Ryan Baxter
+           Submitted By:           Adam Brockman
+           Sample:                 25-4-0129 5 | Soil; Comp; 2-4"; Target
+           Sample:                 25-4-0130 5 | Veg; Comp; Target
+           Sample:                 25-4-0132 2 | Veg; Comp; OFF-T, Grad1, 5yd E
+           Sample:                 25-4-0133 3 | Veg; Comp; OFF-T, Grad2, 25yd E
+           Sample:                 25-4-0131 4 | Soil; Comp; 2-4"; OFF-T, Grad1, 5yd E
+           Sample:                 25-4-0134 6 | Veg; Comp; OFF-T, Grad3, 75yd E
+           Sample:                 25-4-0135 1 | Veg; Ctrl; OFF-T
+
+06/04/2025 Investigator Met with Complainant
+             Photographs
+                 Photos from complainants property.
+                       Attachments
+
+
+
+
+                                File 172800        File 172801          File 172802        File 172803           File 172804   File 172805
+
+
+
+
+                                File 172806        File 172807          File 172808        File 172809           File 172810   File 172811
+
+
+
+
+                                File 172812        File 172813          File 172814        File 172815
+
+             Original Event:                  Investigation Activity (Pesticide) #8540
+             Subject:                         Ryan Baxter
+             Submitted By:                    Adam Brockman
+06/04/2025 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #3048
+           Client:                   Ryan Baxter
+           Firm Representative:      Ryan Baxter
+           Submitted By:             Adam Brockman
+           Attachments:              File 172817; 0115.pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6QL/1o6V/1opY/IXn/qbKUzL27RAZgDBsx16rAx6qBhpggu
+                                            MOMKztL12JbBWE-
+
+
+06/04/2025 New Respondent Identified
+           Original Event:         Investigation Change #825
+           Respondent:             Richard Leroy Graf
+           Submitted By:           Adam Brockman
+
+06/04/2025 External Lab Sample Collected
+              On June 4, 2025, Agent Brockman collected a sample of Mr. Baxter's injured vegetation to submit for analysis by the Plant
+              and Pest Diagnostic Lab (PPDL) at Purdue.
+            Original Event:                  External Lab Sample Collection #366034 (X26-D9EFA7)
+            Client:                          Ryan Baxter
+            Submitted By:                    Aaron P. Kreider
+            Lab:                             Purdue Plant and Pest Diagnostic Laboratory
+            Sample:                          X26-D9EFA7 | This sample contained magnolia, Japanese maple, and oak.
+            Attachments:                     File 200927; PS25-0115 PPDL Submission Form.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6QL/1o6V/1xdM/QgL/iKrAfdpPOExrMGUD1tg0ZqtRd9jRNM
+                                                    .A13.1TMBcYlE-
+
+
+06/04/2025 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #980
+           Submitted By:             Adam Brockman
+           Target Analyte:           LIMA 6 SELECTIVE WEED KILLER HERBICIDE
+           Target Analyte:           PARALLEL PCS
+           Target Analyte:           AGRI STAR SURMISE 5 HERBICIDE
+           PPLS Labels:              042750-00401-20241218.pdf
+                                       https://www3.epa.gov/pesticides/chem_search/ppls/042750-00401-20241218.pdf
+
+                                             066222-00086-20240206.pdf
+                                               https://www3.epa.gov/pesticides/chem_search/ppls/066222-00086-20240206.pdf
+
+                                             083529-00152-20220314.pdf
+                                               https://www3.epa.gov/pesticides/chem_search/ppls/083529-00152-20220314.pdf
+
+            Attachments:                     File 182375; PII filled.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6QL/1o6V/1op1/Lrx/VqBWBiO4iRn8nMfq9T4BecQ.9aC7BJ
+                                                    g5qTFIVwUzMHs-
+
+
+06/09/2025 Received External Lab Report
+              On June 9, 2025, Agent Brockman received a report from PPDL. The report stated, "The sample and photos show leaf curling,
+              cupping, and twisting, which is consistent with exposure to a growth regulator. Some plant species, including rhododendron
+              and oak, show significant leaf deformation and are located in the backyard of the property, which appears closer to a farm
+              field."
+            Original Event:                  External Lab Report #366037 (X26-D9EFA7)
+            Submitted By:                    Aaron P. Kreider
+            Sample:                          X26-D9EFA7
+            Attachments:                     File 200928; PS25-0115 PPDL Report.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6QL/1o6V/1xdP/QgM/tSEjpt7e9.PVXbKXBomiRq2ZYXuYlvg
+                                                    w64z0SuNx6bU-
+
+
+09/17/2025 Investigator Received Fax/Email from Applicator
+            Investigation Inquiry
+                 On September 17, 2025 OISC received the completed PII from Mr. Graf which indicated his application occurred on April 30,
+                 2025 while the wind was blowing from the North West, towards the residential property during the application.
+                       Attachments
+                           File 194112; Graf PII.pdf
+                              https://ocm.oisc.purdue.edu/p/f/i/6QL/1o6V/1v9N/OuQ/iwl95ERKGlDJZa57EgSO34OnOPvkdN_xNaWw3O1fGpc-
+               Inquiry Overview
+                    Certified Applicator Richard L Graf
+                    Application Type   Farmer
+                    Target Field       Field 2
+
+               Tank Mix
+                    Product        EPA           Rate
+                    Lima 6         83529-152 0.184 GPA
+                    Parallel PCS 66222-86 0.501 GPA
+                    Surmise 5      42750-401 0.251 GPA
+
+               Application Date
+                    Date           Start   End
+                    04/30/2025 5:29 PM 5:42PM
+
+               Air Conditions
+                    Time Direction Speed
+                    Start NW           9mph
+          Original Event:                     Investigation Activity (Pesticide) #9827
+          Subject:                            Richard Leroy Graf
+          Submitted By:                       Garret A. Creason
+          PPLS Labels:                        042750-00401-20241218.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/042750-00401-20241218.pdf
+
+                                              066222-00086-20240206.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/066222-00086-20240206.pdf
+
+                                              083529-00152-20220314.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/083529-00152-20220314.pdf
+
+
+10/30/2025 Received Residue Lab Report Current
+          Investigatory Summary
+              The OISC Residue Laboratory analyzed the off target composite vegetation samples collected for the active ingredients 2,4-D
+              and Metolachlor, and reported the following laboratory report. The OISC Residue Laboratory analysis detected the active
+              ingredients 2,4-D and Metolachlor in the off target composite vegetation sample collected from the complainant property.
+            First Page of Lab Report
+
+
+
+
+            Original Event:                   Residue Lab Report #345356 (332126-R3360)
+            Submitted By:                     SYSTEM
+            Lab Report:                       Lab Report 332126-R3360.pdf
+
+05/07/2026 Investigation Activity
+            Lima 6
+                 On May 7, 2026 I reviewed the label for the pesticide product Mr. Graf applied on April 30, 2025 to the target field while the
+                 wind was blowing from the south/southwest toward the residential areas. After reviewing the label for Lima 6 (EPA Reg#
+                 83529-152, active ingredient of 2,4-D) I found the following violation(s):
+
+                 "Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not
+                 limited to, residential areas, bodies of water, known habitat for non-target species, non-target crops) within 250 feet
+                 downwind."
+
+                 "DO NOT apply under circumstances where spray drift may occur to food, forage, or other plantings that might be damaged
+                 or crops thereof rendered unfit for
+                 sale, use or consumption. Susceptible crops include, but are not limited to, cotton, okra, flowers, grapes (in growing stage),
+                 fruit trees (foliage), soybeans (veg-
+                 etative stage), ornamentals, sunflowers, tomatoes, beans, and other vegetables, or tobacco"
+
+                 Based on the evidence collected in this investigation it was found that Mr. Graf applied a pesticide in a manner that allowed it
+                 to drift from the target site in a sufficient quantity to cause an adverse effect to nontarget sites.
+                       Attachments
+                           File 194126; Lima 6.pdf
+                              https://ocm.oisc.purdue.edu/p/f/i/6QL/1o6V/1vap/Ov4/B0OtkLFs3kbAAF8Y6dC7h1rtzTLo7i.DsuM7fjXqQR8-
+
+            Original Event:                   Investigation Activity (Pesticide) #9830
+            Subject:                          Richard Leroy Graf
+            Submitted By:                     Garret A. Creason
+            PPLS Labels:                      083529-00152-20220314.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/083529-00152-20220314.pdf
+
+
+05/07/2026 Wind Data Researched
+              The following weather data shows conditions before and after Mr. Graf's application. It does not confirm what was reported
+              on the PII. It shows winds were blowing towards the complainants property.
+            Clark Regional Airport
+                Sellersburg, Indiana (5.75 miles SSE of site)
+                Time Direction Speed (mph)
+                 4:53pm VAR           5
+                 5:50pm SSW           7
+
+            Louisville International Airport
+                Louisville, Kentucky (18 miles S of site)
+                Time Direction Speed (mph)
+                 4:56pm S             7
+                 5:44pm SW            9
+
+            French Lick Airport
+                French Lick, Indiana (46 miles W of site)
+                 Time     Direction Speed (mph)
+                 4:56pm S             10
+                 5:56pm SSW           13
+
+            Attachments
+                 File 194128; Frenck Lick Airport weather.png
+                    https://ocm.oisc.purdue.edu/p/f/i/6QL/1o6V/1vas/Ov6/RCtMltuCD5ngInJfe1SF2zyPeiDTcLF9Lnkb0cOv1Cg-
+
+                 File 194127; Jeffersonville Airport weather.png
+                    https://ocm.oisc.purdue.edu/p/f/i/6QL/1o6V/1vas/Ov5/A9jzxROs3GpmenNVwkxTHpDWs4wR7zK5WNWploeIF4A-
+
+                 File 194129; Louisville Airport Weather.png
+                    https://ocm.oisc.purdue.edu/p/f/i/6QL/1o6V/1vas/Ov7/WCVVQ4ZnLm_O_6rn_7TtQEre6GKqtCltP32domHTOvU-
+
+            Original Event:                   Wind Data #324
+            Submitted By:                     Garret A. Creason
+            Date of Weather:                  04/30/2025
+
+05/07/2026 Online Investigation Activity
+            Photographs
+                Map of the target field with the wind direction.
+                        Attachments
+
+
+
+
+                               File 194134
+
+            Original Event:                   Investigation Activity (Pesticide) #9834
+            Submitted By:                     Garret A. Creason
+
+05/12/2026 Proposed Judgement; Civil Penalty Assessed
+            Civil Penalty
+                Richard L. Graf was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow
+                label directions regarding drift management. A civil penalty in the amount of $500.00 was assessed per IC 15-16-5-66(c)6.
+                However, the civil penalty was reduced to $400.00 for cooperation during the investigation. Consideration was given to the
+                fact no RUPs were involved and an adverse effect was documented.
+            Original Event:                   Judgement #2219
+            Primary:                          Richard Leroy Graf
+            Submitted By:                     Aaron P. Kreider
+            Legal Citation:                   IC 15-16-5-65(2)
+            Penalty Amount:                   400
+
+06/23/2026 Notice of Proposed Enforcement Mailed to Target
+              Disclosure Notice sent to Richard L. Graf via email only.
+            Original Event:                   Outgoing Mail #5487
+            To:                               Richard Leroy Graf
+            Submitted By:                     Joni D. Herman
+            Enclosed:                         Notice of Proposed Enforcement
+            Attachments:
+                                              File 198935; PS25-0115 Disclosure Notice to Richard L. Graf 6-23-26 - Mitigated CP.docx
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6QL/1o6V/1wEY/PKD/NGv0G4ZnrGIUCFrqNGpM9Kmx14B
+                                                     KdXXPxaP8siRgO_s-
+
+                                              File 198936; PS25-0115 Email Disclosure Notice to Richard L. Graf 6-23-26.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6QL/1o6V/1wEY/PKE/3b0hjkh9b33ylmcxW9C2ZF32GCU7V
+                                                     rPBpujkhSPPRR0-
+
+
+06/29/2026 Informal Review Requested
+               On June 29, 2026, OISC received an email from Mr. Graf requesting the case be reviewed.
+             Original Event:                  Compliance Activity #2877
+             Primary:                         Richard Leroy Graf
+             Submitted By:                    Aaron P. Kreider
+             Stage:                           Informal Review
+             Attachments:                     File 200067; Graf Case NO. PS25-0115 OISC Response.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6QL/1o6V/1wZD/Q2T/NIPWchIccC6Y.MC1YkKhEJ.ckOAyz
+                                                     NC77FejK47la5s-
+
+
+07/13/2026 Meeting Occurred
+             On July 13, 2026, I spoke with Mr. Baxter regarding questions Mr. Graf asked in his Informal Review document. Mr. Baxter
+             informed me from April 30, 2025 to June 4, 2025, he may have used EarthWorks products (non-pesticidal), a bifenthrin
+             product for mosquitos, and Roundup For Lawns (EPA Reg. #2217-917-71995).
+
+                 Based on the information provided by Mr. Baxter, no products applied to his lawn contained 2,4-D or metolachlor.
+             Original Event:                  Compliance Activity #2878
+             Primary:                         Ryan Baxter
+             Submitted By:                    Aaron P. Kreider
+             Stage:                           Informal Review
+
+07/14/2026 Informal Review Occurred
+               On July 14, 2026, I spoke with Mr. Graf regarding his request for an Informal Review. I discussed the document Mr. Graf
+               submitted. He requested OISC contact the golf course adjacent to Mr. Baxter's property to determine their pesticide use. Mr.
+               Graf stated he used natural elements, such as trees, to determine wind direction during the application.
+             Original Event:                  Compliance Activity #2879
+             Primary:                         Richard Leroy Graf
+             Submitted By:                    Aaron P. Kreider
+             Stage:                           Informal Review
+
+07/16/2026 Meeting Occurred
+             On July 16, 2026, I spoke with Chris Rosio, the Superintendent for Covered Bridge Golf Club (CBGC). Mr. Rosio stated CBGC
+             does not maintain the areas next to Mr. Baxter's neighbors. He stated those areas are managed by the Covered Bridge HOA.
+             Mr. Rosio stated he does not believe CBGC uses products containing metolachlor.
+             Original Event:                  Compliance Activity #2889
+             Submitted By:                    Aaron P. Kreider
+             Stage:                           Informal Review
+
+08/05/2026 Informal Review Occurred
+               On August 5, 2026, I contacted Mr. Graf. I informed him about the conversation I had with Mr. Rosio of CBGC. Mr. Graf stated
+               he understood and requested I continue with the process.
+             Original Event:                  Compliance Activity #2902
+             Primary:                         Richard Leroy Graf
+             Submitted By:                    Aaron P. Kreider
+             Stage:                           Informal Review
+
+08/05/2026 Judgement; Civil Penalty Assessed
+             Civil Penalty
+                 Richard L. Graf was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow
+                 label directions regarding drift management. A civil penalty in the amount of $500.00 was assessed per IC 15-16-5-66(c)6.
+                 However, the civil penalty was reduced to $400.00 for cooperation during the investigation. Consideration was given to the
+                 fact no RUPs were involved and an adverse effect was documented.
+             Original Event:                  Judgement #2251
+             Primary:                         Richard Leroy Graf
+             Submitted By:                    Aaron P. Kreider
+             Legal Citation:                  IC 15-16-5-65(2)
+             Penalty Amount:                  400
+
+08/26/2026 Notice of Enforcement Mailed to Target
+              Final Determination Notice was also sent to Richard L. Graf via email.
+             Original Event:                 Outgoing Mail #5617
+             To:                             Richard Leroy Graf
+             Submitted By:                   Jacob A. Hatfield
+             USPS:                           7015 1660 0000 4200 1731
+             Enclosed:                       Notice of Enforcement
+             Attachments:                    File 204096; PS25-0115 Final Enf to Richard L. Graf 8-26-26 - Mitigated CP.docx
+                                                https://ocm.oisc.purdue.edu/p/f/i/6QL/1o6V/1yaw/R5S/rZadGJIOL_636FgKQpskSXzUcodJhg
+                                                    8nVYcv234Am1E-
+
+
+09/01/2026 Received Mail Confirmation for Target
+           Original Event:          Compliance Receipt #3410
+           Subject:                 Richard Leroy Graf
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7015 1660 0000 4200 1731
+           Received:                09/01/2026
+           Attachments:             File 205752; CM 7015 1660 0000 4200 1731 - Richard L. Graf - PS25-0115 - Received 9-1-
+                                         2026.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6QJ/1o6V/1yJk/RwA/OARcOX.8oAyIOoLykoZni4iXAOCK3_
+                                           XpN6XXdAb7esk-
+
+
+10/12/2026 Penalty Payment Not Received for Target
+              As of October 12, 2026, Richard Leroy Graf has not paid the $400.00 civil penalty. The case will be forwarded to collections.
+             Original Event:                 Compliance Receipt #3426
+             Subject:                        Richard Leroy Graf
+             Submitted By:                   Jacob A. Hatfield
+             Payment Expected:               $400.00
+             Payment Received:               0
+
+10/12/2026 Sent to Collections
+              As of October 12, 2026, Richard Leroy Graf had not paid the $400.00 civil penalty. The case was closed and forwarded to
+              collections.
+             Original Event:                 Compliance Activity #2956
+             Primary:                        Richard Leroy Graf
+             Agency:                         Purdue Receivables & Collections
+             Submitted By:                   Jacob A. Hatfield
+
+10/12/2026 Notice of Case Closure Mailed to Target
+              A copy of the notification of collection proceedings was sent to Mr. Graf via email and regular mail. The email was returned as
+              "rejected".
+             Original Event:                 Outgoing Mail #5769
+             To:                             Richard Leroy Graf
+             Submitted By:                   Jacob A. Hatfield
+             Enclosed:                       Notice of Case Closure
+             Attachments:                    File 206938; PS25-0115 - Notice of Case Closure FWD to Collections - 10-12-2026 Email
+                                                  Rejected.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6QJ/1o6V/1zb0/RPI/s3DqpN.w2XATPtCh6PwczvnjEVxjczU
+                                                    MqL_S3KFGlfc-
+
+                                             File 206936; PS25-0115 - Richard Leroy Graf - Case Closed CP Fwd to Collections - 10-12-
+                                                  2026.docx
+                                                https://ocm.oisc.purdue.edu/p/f/i/6QJ/1o6V/1zb0/RPG/HOtkasr4imMoKQxNt40brNg__o.rsq5
+                                                    KodLHzZh667I-
+
+
+10/12/2026 Notice of Case Closure Mailed to Complainant
+              A case-closed notification was also sent via email to Mr. Baxter.
+             Original Event:                 Outgoing Mail #5770
+             To:                             Ryan Baxter
+             Submitted By:                   Jacob A. Hatfield
+             Enclosed:                       Notice of Case Closure
+             Attachments:                    File 206937; PS25-0115 - Ryan Baxter - Case Closed Letter 10-12-2026.docx
+                                                https://ocm.oisc.purdue.edu/p/f/i/6QJ/1o6V/1zb2/RPH/SYaOY8jWcTkFVHM6RiwMxZW3i0gc
+                                                    8CDWwvae8R6V2Xc-
+
+
+10/23/2026 Compliance Activity
+             I received an email from Richard Graf his civil penalty check was mailed out today, October 23, 2026. I replied that the
+             collection proceedings would be placed on hold for two (2) weeks to allow time for the payment to be received. If OISC does
+             not receive the payment by November 6, 2026, collection proceedings will continue.
+               Original Event:                  Compliance Activity #2965
+               Primary:                         Richard Leroy Graf
+               Submitted By:                    Jacob A. Hatfield
+               Attachments:                     File 207583; PS25-0115 - Richard Graf Email - 10-23-2026.pdf
+                                                   https://ocm.oisc.purdue.edu/p/f/i/6QJ/1o6V/1zrs/S07/c4j.qby5_NvCfTdKuUzTyctUwzjYMdZP
+                                                       WD3O.rAwIQk-
+
+
+  10/28/2026 Received Penalty Payment for Target
+                The unmitigated civil penalty payment received from client prior to documentation for the case being sent to collections.
+                Collection proceedings terminated.
+               Original Event:                  Compliance Receipt #3457
+               Subject:                         Richard Leroy Graf
+               Submitted By:                    Jacob A. Hatfield
+               Payment Expected:                $500.00
+               Payment Received:                $500.00
+               Attachments:                     File 207819; PS25-0115 - Richard L. Graf - CP Recieved 10-28-2026.pdf
+                                                   https://ocm.oisc.purdue.edu/p/f/i/6QJ/1o6V/1zxa/S3V/Fx0MBGBRAWNvb6KOxKLVIA1LlE5kJ
+                                                       3RXfpjWFfcmhbc-
+
+
+  10/29/2026 Notice Mailed to Target
+                Mr. Graf was sent a confirmation letter via email and regular mail confirming that OISC received the unmitigated civil penalty
+                payment and that the collection process was terminated.
+               Original Event:                  Outgoing Mail #5812
+               To:                              Richard Leroy Graf
+               Submitted By:                    Jacob A. Hatfield
+               Enclosed:                        Notice
+               Attachments:                     File 207820; PS25-0115 - Richard L. Graf - Case Updated-Collections Terminated Letter 10-29-
+                                                     2026.docx
+                                                   https://ocm.oisc.purdue.edu/p/f/i/6QJ/1o6V/1zxb/S3W/LYC1i024.xe.wAXAt.E91Nf4DnEVsK24
+                                                       vpb.Eco_PVM-
+
+
+  10/29/2026 Notice Mailed to Complainant
+                Mr. Baxter was sent a confirmation email and a letter via regular mail confirming that OISC received the unmitigated civil
+                penalty payment from Richard Graf and that the collection process was terminated.
+               Original Event:                  Outgoing Mail #5813
+               To:                              Ryan Baxter
+               Submitted By:                    Jacob A. Hatfield
+               Enclosed:                        Notice
+               Attachments:                     File 207821; PS25-0115 - Ryan Baxter - Case Updated-Collections Terminated Letter 10-29-
+                                                     2026.docx
+                                                   https://ocm.oisc.purdue.edu/p/f/i/6QJ/1o6V/1zxe/S3X/kG.QQSKZ3KSkiKqignJlD8XSYXOk4fs
+                                                       9O_eZFk.bEkI-
+
+
+
+Chain of Custody
+  06/04/2025 Sample 25-4-0129 5
+             Original Event:                    Chain of Custody #18478 (25-4-0129 5)
+             06/04/2025 10:00:                  Sample Collected by Adam Brockman (Intact)
+             06/06/2025 11:08:                  Sample Delivered to Kylo (Intact)
+             06/09/2025 13:26:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/04/2025 Sample 25-4-0130 5
+             Original Event:                    Chain of Custody #18479 (25-4-0130 5)
+             06/04/2025 10:00:                  Sample Collected by Adam Brockman (Intact)
+             06/06/2025 11:08:                  Sample Delivered to Kylo (Intact)
+             06/09/2025 13:26:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/04/2025 Sample 25-4-0131 4
+             Original Event:                    Chain of Custody #18480 (25-4-0131 4)
+             06/04/2025 10:00:                  Sample Collected by Adam Brockman (Intact)
+             06/06/2025 11:08:                  Sample Delivered to Kylo (Intact)
+             06/09/2025 13:26:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/04/2025 Sample 25-4-0132 2
+             Original Event:                   Chain of Custody #18481 (25-4-0132 2)
+             06/04/2025 10:00:                 Sample Collected by Adam Brockman (Intact)
+             06/06/2025 11:08:                 Sample Delivered to Kylo (Intact)
+             06/09/2025 13:26:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/04/2025 Sample 25-4-0133 3
+             Original Event:                   Chain of Custody #18482 (25-4-0133 3)
+             06/04/2025 10:00:                 Sample Collected by Adam Brockman (Intact)
+             06/06/2025 11:08:                 Sample Delivered to Kylo (Intact)
+             06/09/2025 13:26:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/04/2025 Sample 25-4-0134 6
+             Original Event:                   Chain of Custody #18483 (25-4-0134 6)
+             06/04/2025 10:00:                 Sample Collected by Adam Brockman (Intact)
+             06/06/2025 11:08:                 Sample Delivered to Kylo (Intact)
+             06/09/2025 13:26:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/04/2025 Sample 25-4-0135 1
+             Original Event:                   Chain of Custody #18484 (25-4-0135 1)
+             06/04/2025 10:00:                 Sample Collected by Adam Brockman (Intact)
+             06/06/2025 11:08:                 Sample Delivered to Kylo (Intact)
+             06/09/2025 13:26:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 11/30/2026)
+No holds found
+
+
+                 This record was generated on November 30, 2026, 10:16 AM EST. Information displayed may contain errors or omissions.
+                                  Official records may only be obtained directly from the Office of Indiana State Chemist.
+

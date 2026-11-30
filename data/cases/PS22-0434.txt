@@ -1,0 +1,576 @@
+                    This record was generated on November 30, 2026, 10:43 AM EST. Information displayed may contain errors or omissions.
+                                     Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS22-0434
+    Agency         Office of Indiana State Chemist
+
+  Department       Pesticide
+
+   Originated      09/27/2022
+
+  Assigned To      James M. Trimble
+
+     Status        Closed
+
+
+Involved Parties
+              Complainant             Gary Wessling
+                                      Boggstown, IN 46110
+
+                Farmer                Jonathan Ross Everhart
+                                      Morristown, IN 46161
+
+
+
+Overviews
+  10/17/2022 Investigation Summary
+             On May 16, 2022, the complainant reported he had injury to his trees and shrubs after a pesticide application to the farm field
+             behind his property.
+                On June 1, 2022, I completed my on-site investigation, where I observed injury to the complainant's trees and tomato plants. I
+                identified three neighboring fields where herbicides were recently used. I collected multiple samples from the above locations for
+                analysis by the OISC Residue Lab.
+                I later collected the application records for Field #1 & #3. I found the wind blowing towards the complainant's property during the
+                application to Field #3. The OISC Residue Lab results found low levels of 2,4-D on the complainant's property but it was used on
+                all three fields and I could not clearly identify its source. A label violation was found for the application to Field #3.
+                Submitted By:                     James M. Trimble
+                Role:                             Investigator
+
+  10/27/2022 Disposition Summary
+             Jonathan Ross Everhart was warned for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to
+             follow label directions regarding drift management. Based on the evidence collected in this investigation, although it has been
+             determined that Jonathan Ross Everhart failed to comply with the drift management restrictions on the label for the herbicide
+             Weedone LV6 EC, it should be noted that OISC was not able to determine whether the herbicide moved off-target as the result of
+             drift, application into an inversion, or volatilization at some point after the application, and was not able to clearly identify the
+             source of the off-target movement.
+                Submitted By:                     George Saxton
+                Role:                             Compliance Officer
+
+
+Chronology of Events
+  05/16/2022 Intake Referral Filed
+                 Complainant stated the farm field behind his property was sprayed 10 to 12 days ago by the Shelby County Coop when a
+                 strong wind was blowing toward his property. The complainant stated he now has injury to trees and shrubs on his property.
+
+                    Additional case to PS22-0126.
+                Original Event:                   Intake Referral (Pesticide) #2788
+                Complainant:                      Gary Wessling
+                Respondent:                       Jonathan Ross Everhart
+                Entered By:                       James M. Trimble
+                Submitted By:                     Joseph D. Becovitz
+
+  05/17/2022 Case Created
+             Original Event:                      Case PS22-0126
+             Submitted By:                        Joseph D. Becovitz
+             Assigned To:                         James M. Trimble
+
+  06/01/2022 Investigator Met with Complainant
+Photographs
+   On June 1, 2022, I met with Mr. Wessling at his property to conduct my on-site investigation. Mr. Wessling reported that he
+   had witnessed a herbicide application to the field located to the east of his property (Field #2) on approximately May 2, 2022
+   by Premier Ag. Mr. Wessling recalled that it was "windy" on the day of the application. Mr. Wessling stated that he observed
+   herbicide injury to his property's trees a few days after. Mr. Wessling believed that chronic herbicide exposure had caused a
+   health decline in his large, mature trees and believes it will eventually kill them. I observed Mr. Wessling's property to also
+   have agricultural fields located to the north (Field #1) and to the west (Field #3) of his property.
+
+   During my on-site investigation, I observed and photographed what I believed to by growth regulator exposure symptoms to
+   Mr. Wessling's trees and other vegetation throughout his property, which included oak trees, tulip-poplar trees, walnut trees,
+   maple trees, and his tomato plants. I observed the injury symptoms to the plants to be mostly cupped and/or curled leaves. I
+   observed the injury to the plants to be consistent throughout his property and I did not observe an obvious pattern of
+   herbicide drift.
+
+   I then looked for potential sources of herbicide drift. I observed signs of a herbicide application (burndown) to Field #1, Field
+   #2, and Field #3 by the dead and/or dying vegetation throughout the fields. I observed the borders of three fields to show
+   even spray lines without obvious signs of drift coming from any of the fields.
+
+   I then collected multiple gradient vegetation samples and a control vegetation sample from Mr. Wessling's property, along
+   with soil samples from Fields #1, #2, and #3 for analysis by the OISC Residue Lab.
+
+   I also collected vegetation samples that exhibited symptoms of herbicide injury from Mr. Wessling's property for observation
+   by the Purdue Plant & Pest Diagnostic Lab (PPDL).
+         Herbicide injury on Tomato plant (File 96618)
+Herbicide injury on Tulip-Poplar (File 96624)
+                     Attachments
+
+
+
+
+                             File 96600         File 96601           File 96602      File 96603   File 96604     File 96605
+
+
+
+
+                             File 96606         File 96607           File 96608      File 96609   File 96610     File 96611
+
+
+
+
+                             File 96612         File 96613           File 96614      File 96615   File 96616     File 96617
+
+
+
+
+                             File 96619         File 96620           File 96621      File 96622   File 96623     File 96625
+
+
+
+
+                             File 96626         File 96627           File 96628      File 96629   File 96630
+
+           Original Event:                Investigation Activity (Pesticide) #4765
+           Subject:                       Gary Wessling
+           Submitted By:                  James M. Trimble
+
+06/01/2022 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #931
+           Client:                   Gary Wessling
+           Firm Representative:      Gary Wessling
+           Submitted By:             James M. Trimble
+           Attachments:              File 96975; Wessling NOI.pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6QL/11Ed/TSO/pe7/Yzjk0ZrCES9XMs55HtK_DEBPq2j9fN0v
+                                            ihm9TvNzGGs-
+
+
+06/01/2022 Residue Samples Collected
+           Original Event:                  Residue Collection #214551 (22-4-1078 1)
+           Client:                          Gary Wessling
+           Submitted By:                    James M. Trimble
+           Sample:                          22-4-1078 1 | Veg; Comp; OFF-T, Grad1, SW
+           Sample:                          22-4-1079 9 | Veg; Comp; OFF-T, Grad2
+           Sample:                          22-4-1080 9 | Veg; Comp; OFF-T, Grad3, NE
+           Sample:                          22-4-1081 3 | Veg; Comp; OFF-T, Grad1, SE
+           Sample:                          22-4-1082 1 | Veg; Comp; OFF-T, Grad2
+           Sample:                          22-4-1083 2 | Veg; Comp; OFF-T, Grad3, NW
+           Sample:                          22-4-1084 5 | Veg; Ctrl; OFF-T
+           Sample:                          22-4-1085 0 | Soil; Comp; 2-4"; Target, N, Field 1
+           Sample:                          22-4-1086 6 | Soil; Comp; 2-4"; Target, SE, Field 2
+           Sample:                          22-4-1087 8 | Soil; Comp; 2-4"; Target, W, Field 3
+           Sample:                          22-4-1088 4 | Swab (Acetone); Grab; Window; OFF-T, W
+           Sample:                          22-4-1089 7 | Swab (Acetone); Grab; Window; OFF-T, N
+           Sample:                          22-4-1090 7 | Swab (Acetone); Grab; Window; OFF-T, E
+           Sample:                          22-4-1091 1 | Swab (Acetone); Grab; Window; OFF-T, S
+           Sample:                          22-4-1092 4 | Swab (Acetone); Ctrl; Window; OFF-T, shed
+           Sample:                          22-4-1093 0 | Swab (Acetone); Trip Blank
+
+06/01/2022 External Lab Sample Collected
+           Original Event:          External Lab Sample Collection #214863 (X22-6674B6)
+           Client:                  Gary Wessling
+           Submitted By:            James M. Trimble
+           Lab:                     Purdue Plant and Pest Diagnostic Laboratory
+           Sample:                  X22-6674B6 | On June 1, 2022, I submitted the vegetation samples I collected from Mr.
+                                         Wessling's property.
+           Attachments:             File 96997; PPDL submission.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6QL/11Ed/TTx/pet/6AvSwN.2gUopaOKwQxkTztJpx.Xnh98r
+                                           Dc3kh8KVc_U-
+
+
+06/01/2022 Investigator Called Applicator
+           Interaction
+               On June 1, 2022, I called Jonathan Everhart and confirmed he was responsible for the pesticide applications to Fields #1 &
+               #3. I later emailed him a Pesticide Investigation Inquiry (PII) with instructions to have it completed and returned to me within
+               15 days.
+                     Attachments
+                         File 96992; everhart email.pdf
+                            https://ocm.oisc.purdue.edu/p/f/i/6QL/11Ed/TTt/peo/ZFf4fH52wdYX88TREocJQKfaJrFaJVwNYF8NnRS0zsg-
+
+           Original Event:                  Investigation Activity (Pesticide) #4785
+           Subject:                         Jonathan Ross Everhart
+           Submitted By:                    James M. Trimble
+
+06/01/2022 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #933
+           Client:                   Jonathan Ross Everhart
+           Firm Representative:      Jonathan Everhart
+           Submitted By:             James M. Trimble
+           Attachments:              File 96994; Everhart NOI.pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6QL/11Ed/TTw/peq/u0ObaVt8_h05aoKpu7RAlX3BjSEKFGS
+                                            Rnm.1SWbfD50-
+
+
+06/01/2022 New Respondent Identified
+           Respondent Identified
+               On June 1, 2022, I called and confirmed Jonathan Everhart was responsible for the pesticide application to Field #1 & #3.
+           Original Event:                  Investigation Change #182
+           Respondent:                      Jonathan Ross Everhart
+           Submitted By:                    James M. Trimble
+
+06/01/2022 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #601
+           Submitted By:             James M. Trimble
+           Target Analyte:           Roundup Powermax
+           Target Analyte:           Weedone LV6 EC
+           Target Analyte:           Fultime NXT
+           Target Analyte:           Roundup Powermax 3
+           Target Analyte:           2,4-D LV6
+           Target Analyte:           Delta Gold
+             PPLS Labels:                      001381-00250-20171213.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/001381-00250-20171213.pdf
+
+                                               000264-01199-20220404.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/000264-01199-20220404.pdf
+
+                                               000524-00549-20200225.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/000524-00549-20200225.pdf
+
+                                               000524-00659-20200317.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/000524-00659-20200317.pdf
+
+                                               062719-00668-20211110.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/062719-00668-20211110.pdf
+
+                                               071368-00011-20171128.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/071368-00011-20171128.pdf
+
+
+06/02/2022 Received External Lab Report
+              On June 2, 2022, I received the report from PPDL, which stated, "Oaks, Tulips, Walnut, and tomato leaves all show leaf
+              distortions that are characteristic of exposure to synthetic auxin herbicides such as 2,4-D." It further stated, "Aphids are
+              causing much of the leaf distortion and curl on the birch sample. The other samples have little or no damage from disease and
+              insects."
+             Original Event:                   External Lab Report #214864 (X22-6674B6)
+             Submitted By:                     James M. Trimble
+             Sample:                           X22-6674B6
+             Attachments:                      File 96998; FinalReport_Mitch Trimble.pdf
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6QL/11Ed/TTy/peu/.Rx.3IHf6C.BXCIyH5WDyFaAzB_cDcIyF
+                                                      gYLwE1DDmQ-
+
+
+06/15/2022 Investigator Sent Fax/Email to Applicator
+             Investigation Inquiry
+                 On June 15, 2022, I received the completed PII from Jonathan Everhart. I observed that Brandon Everhart had been listed as
+                 the Certified Applicator/supervisor name on the PII. I advised Jonathan that due to the his use of general use pesticides, he
+                 did not need to have a license for his application. On June 20, 2022, Jonathan gave me permission to remove Brandon from
+                 the PII.
+
+                 Jonathan advised in his email, __"I have completed the form to the best of my abillity. look over it and let me know if i missed
+                 anything. the only issue is i couldnt figure out how to sign it electroniclly."__ On June 20, 2022, Jonathan stated that he would
+                 sign a physical copy of the PII and send me a picture of it.
+
+                 On June 22, 2022, I received a text from Mr. Everhart that contained the last page of the PII, which showed his signature on
+                 the form.
+                       Attachments
+                           File 98796; Everhart PII-edited.pdf
+                              https://ocm.oisc.purdue.edu/p/f/i/6QL/11Ed/UgZ/pHu/3pSHy5K9P4MgfSg6tc5mcKTB8agQBFaxwQxfRAXDxIY-
+
+                               File 98795; Everhart PII.pdf
+                                  https://ocm.oisc.purdue.edu/p/f/i/6QL/11Ed/UgZ/pHt/bcScpkmLiruSR3BURTideD9_qUl02yUr2Dv3kF7P7PQ-
+
+                  Inquiry Overview
+                       Non-Certified Applicator Jonathan Everhart
+                       Company               Everhart Farms
+                       Application Type      Farmer
+                       Target Field #1       650 W and 150 N
+                       Target Field #3       650 W and 150 N
+
+                  Tank Mix #1
+                       Product               EPA        Rate
+                       Roundup Powermax 524-549 24 oz
+                       Weeddone LV6 EC       71368-11 20 oz
+
+                  Tank Mix #3
+                       Product               EPA        Rate
+                       Roundup Powermax 524-549 24 oz
+                       Weeddone LV6 EC       71368-11 20 oz
+               Application #1
+                    Mix Field Date          Start End
+                    TM1 F1       05/10/2022 16:53 17:09
+
+               Application #3
+                    Mix Field Date          Start End
+                    TM3 F3       05/10/2022 16:53 17:09
+
+               Air Conditions During Application #1
+                    Time Temp Direction Speed
+                    Start 65°F SW          6mph
+                    End 65°F SW            6mph
+
+               Air Conditions During Application #3
+                    Time Temp Direction Speed
+                    Start 65°F SW          6mph
+                    End 65°F SW            6mph
+
+          Attachments
+
+
+
+
+                    File 99175
+
+               File 98797; 6-15 Everhart email.pdf
+                  https://ocm.oisc.purdue.edu/p/f/i/6QL/11Ed/UgZ/pHv/uZZZr3AGQUtdcyl0T7Hg1Jl2IFgdIZTELd1wbd1azf0-
+
+          Original Event:                  Investigation Activity (Pesticide) #4897
+          Subject:                         Jonathan Ross Everhart
+          Submitted By:                    James M. Trimble
+          PPLS Labels:                     000524-00549-20200225.pdf
+                                              https://www3.epa.gov/pesticides/chem_search/ppls/000524-00549-20200225.pdf
+
+                                           071368-00011-20171128.pdf
+                                             https://www3.epa.gov/pesticides/chem_search/ppls/071368-00011-20171128.pdf
+
+
+08/23/2022 Received Residue Lab Report Current
+          Investigatory Summary
+              On August 23, 2022, I received the OISC Residue Lab report, which found varying amounts of 2,4-D, Acetochlor, Atrazine, &
+              Deltamethrin in the samples collected from Mr. Wessling's property. The low amounts of 2,4-D detected in the samples
+              collected from the Wessling property were found to be close to its environmental baseline of 10 parts per billion (ppb). The
+              sample with the highest result of 2,4-D was found in sample #22-4-1083 (52.9 ppb), but all of the target fields had used 2,4-D
+              and there was no gradient of 2,4-D found to show its origin.
+
+              The positive amounts of Acetochlor and Atrazine showed evidence of off-target movement that came from Field #2. Samples
+              #22-4-1078 (8.04 ppb), #22-4-1079 (37.1 ppb), #22-4-1080 (182 ppb) showed a east to west gradient of Acetochlor. Samples
+              #22-4-1081 (223 ppb), #22-4-1082 (148 ppb) to #22-4-1083 (57.8 ppb) showed a southwest to northeast gradient of Atrazine.
+              The amounts of Atrazine found in the samples were well above its environmental baseline of 20 pbb and there is no
+              environmental baseline for Acetochlor. Based on the gradients of Acetochlor and Atrazine found in the samples collected from
+              Mr. Wessling's property, the lab results showed that Premier Ag's application to Field #2 had moved off-target and onto Mr.
+              Wessling's property.
+             First Page of Lab Report
+
+
+
+
+             Original Event:                   Residue Lab Report #241247 (214551-R618)
+             Submitted By:                     SYSTEM
+             Lab Report:                       Lab Report 214551-R618.pdf
+
+09/27/2022 Case Created
+           Original Event:                     Case PS22-0434
+           Submitted By:                       Joseph D. Becovitz
+           Assigned To:                        James M. Trimble
+
+09/27/2022 Wind Data Researched
+              On September 27, 2022, I collected and reviewed the weather data for the date and time of Mr. Everhart's applications to
+              Field #1 & Field #3. I found the wind direction and speed collected from the weather stations above to be consistent with
+              what Mr. Everhart recorded on the PII, which was blowing from the southwest at 6 MPH.
+             Indianapolis International Airport
+                 Indianapolis, Indiana (24 miles NW of site)
+                  Time    Direction Speed (mph)
+                  4:54 PM S           14
+
+             Cincinnati International Airport
+                 Erlanger, Kentucky (75 miles SE of site)
+                  Time     Direction Speed (mph)
+                  4:52 PM SSW         10
+
+             Dayton International Airport
+                 Vadalia, Ohio (90 miles NE of site)
+                  Time     Direction Speed (mph)
+                  4:56 PM S           10
+
+             Attachments
+
+
+
+
+                      File 110302          File 110303         File 110301
+
+             Original Event:                   Wind Data #129
+             Submitted By:                     James M. Trimble
+             Date of Weather:                  05/10/2022
+
+10/17/2022 Online Investigation Activity
+           Label Use
+               After reviewing the evidence in this case, I found that Mr. Everhart's application to Field #1 & Field #3 was completed while
+               the wind was blowing from the southwest, which would of been towards Mr. Wessling's property during his application to
+               Field #3 (located west of the Wessling property). Although 2,4-D was used by Mr. Everhart on Field #1 & Field #3 and it was
+               found in the samples collected from the Wessling property, the amounts found were near its environmental baseline and was
+               also used on Field #2 (see case #PS22-0126) while the winds were also blowing towards the Wessling property. The positive
+               amounts of 2,4-D found on the Wessling property showed possible off-target movement but I was not able to clearly identify
+               the source of the off-target movement.
+
+               In addition to the above information, I found the following label violations:
+
+               Weedone LV6 EC (EPA Reg. #71368-11, active ingredient of 2,4-D)
+
+                      "Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but
+                      not limited to, residential areas, bodies of water, known habitat for non-target species, non-target crops) within 250 feet
+                      downwind."
+                     Attachments
+                         File 111678; powermax.pdf
+                            https://ocm.oisc.purdue.edu/p/f/i/6QL/11Ed/124R/t3g/SoTZZZhuXxfk8F92CSKwUtRixhfqUy_lg3u1dsNsxMk-
+
+                             File 111679; WEEDONE.pdf
+                                https://ocm.oisc.purdue.edu/p/f/i/6QL/11Ed/124R/t3h/jCfMlQA8J6qoApDu0wLX09vA7hOdxPGj9TrpGQk44UE-
+
+           Original Event:                   Investigation Activity (Pesticide) #5502
+           Subject:                          Jonathan Ross Everhart
+           Submitted By:                     James M. Trimble
+           PPLS Labels:                      000524-00549-20200225.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/000524-00549-20200225.pdf
+
+                                             071368-00011-20171128.pdf
+                                               https://www3.epa.gov/pesticides/chem_search/ppls/071368-00011-20171128.pdf
+
+
+10/27/2022 Judgement; Warning
+           Warning
+               Jonathan Ross Everhart was warned for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure
+               to follow label directions regarding drift management. Based on the evidence collected in this investigation, although it has
+               been determined that Jonathan Ross Everhart failed to comply with the drift management restrictions on the label for the
+               herbicide Weedone LV6 EC, it should be noted that OISC was not able to determine whether the herbicide moved off-target
+               as the result of drift, application into an inversion, or volatilization at some point after the application, and was not able to
+               clearly identify the source of the off-target movement.
+           Original Event:                   Judgement #1392
+           Primary:                          Jonathan Ross Everhart
+           Submitted By:                     George Saxton
+           Legal Citation:                   IC 15-16-5-65(2)
+
+01/06/2023 Notice of Enforcement Mailed to Target
+           Original Event:         Outgoing Mail #1691
+           To:                     Jonathan Ross Everhart
+           Submitted By:           Joni D. Herman
+           USPS:                   7021 0950 0000 0607 9497
+           Enclosed:               Notice of Enforcement
+           Attachments:            File 115517; PS22-0434EL WRN ~ Jonathan Ross Everhart.docx
+                                      https://ocm.oisc.purdue.edu/p/f/i/6QL/11Ed/13PJ/u3b/uETijCezhO8hP4fTOo0wTLf4Dq77GSp
+                                          Hyb4AKDPtYS0-
+
+
+01/17/2023 Received Mail Confirmation for Target
+              New address noted on the CM green card.
+           Original Event:                   Compliance Receipt #1868
+           Subject:                          Jonathan Ross Everhart
+           Submitted By:                     Joni D. Herman
+           USPS:                             7021 0950 0000 0607 9497
+           Received:                         01/17/2023
+           Attachments:                      File 117824; CM 7021 0950 0000 0607 9497 - Jonathan R. Everhart - Recd. 1-17-23 - PS22-
+                                                  0434.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6QL/11Ed/14uD/uEo/jS0lBcYctKuDGNZggI3zVLCqss1tcsJP
+                                                    _PkEaozrXFE-
+  01/27/2023 Compliance Activity
+               New mailing address for Mr. Everhart per USPS notification. Address corrections made to his PLANTS account.
+              Original Event:                Compliance Activity #1690
+              Primary:                       Jonathan Ross Everhart
+              Submitted By:                  Joni D. Herman
+              Attachments:                   File 117825; PS22-0434 - Jonathan R. Everhart - USPS NOTICE OF NEW ADDRESS - Recd. 1-
+                                                  27-2023.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6QL/11Ed/14uE/uEp/JIVpVItQRe9y0wMG_2lD1pHWqeeYEn
+                                                    zZbfQwGMCjykQ-
+
+
+  02/17/2023 Notice of Case Closure Mailed to Complainant
+             Original Event:          Outgoing Mail #1944
+             To:                      Gary Wessling
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 118324; PS22-0434 - Gary Wessling - Case Closed Letter 2-17-2023.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6QL/11Ed/14DD/uMs/tcwdH7y952_djrEGzEU1dAZi6E1O1q
+                                             b9M8MEyROPba4-
+
+
+  02/17/2023 Notice of Case Closure Mailed to Target
+             Original Event:          Outgoing Mail #1945
+             To:                      Jonathan Ross Everhart
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 118325; PS22-0434 - Jonathan R. Everhart - Case Closed Letter 2-17-2023.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6QL/11Ed/14DE/uMt/3BR78F8hlgprIybAd9IoyydpxN25hvT0
+                                             oc3gPmOsQ3I-
+
+
+
+Chain of Custody
+  06/01/2022 Sample 22-4-1078 1
+             Original Event:                 Chain of Custody #1540 (22-4-1078 1)
+             06/01/2022 10:00:               Sample Collected by James M. Trimble (Intact)
+             06/01/2022 15:06:               Sample Delivered to Kylo (Intact)
+             06/02/2022 11:03:               Delivery Affirmed by Vicki Vauters (Intact)
+
+  06/01/2022 Sample 22-4-1079 9
+             Original Event:                 Chain of Custody #1541 (22-4-1079 9)
+             06/01/2022 10:00:               Sample Collected by James M. Trimble (Intact)
+             06/01/2022 15:06:               Sample Delivered to Kylo (Intact)
+             06/02/2022 11:03:               Delivery Affirmed by Vicki Vauters (Intact)
+
+  06/01/2022 Sample 22-4-1080 9
+             Original Event:                 Chain of Custody #1542 (22-4-1080 9)
+             06/01/2022 10:00:               Sample Collected by James M. Trimble (Intact)
+             06/01/2022 15:06:               Sample Delivered to Kylo (Intact)
+             06/02/2022 11:03:               Delivery Affirmed by Vicki Vauters (Intact)
+
+  06/01/2022 Sample 22-4-1081 3
+             Original Event:                 Chain of Custody #1543 (22-4-1081 3)
+             06/01/2022 10:00:               Sample Collected by James M. Trimble (Intact)
+             06/01/2022 15:06:               Sample Delivered to Kylo (Intact)
+             06/02/2022 11:03:               Delivery Affirmed by Vicki Vauters (Intact)
+
+  06/01/2022 Sample 22-4-1082 1
+             Original Event:                 Chain of Custody #1544 (22-4-1082 1)
+             06/01/2022 10:00:               Sample Collected by James M. Trimble (Intact)
+             06/01/2022 15:06:               Sample Delivered to Kylo (Intact)
+             06/02/2022 11:03:               Delivery Affirmed by Vicki Vauters (Intact)
+
+  06/01/2022 Sample 22-4-1083 2
+             Original Event:                 Chain of Custody #1545 (22-4-1083 2)
+             06/01/2022 10:00:               Sample Collected by James M. Trimble (Intact)
+             06/01/2022 15:06:               Sample Delivered to Kylo (Intact)
+             06/02/2022 11:03:               Delivery Affirmed by Vicki Vauters (Intact)
+
+  06/01/2022 Sample 22-4-1084 5
+             Original Event:                   Chain of Custody #1546 (22-4-1084 5)
+             06/01/2022 10:00:                 Sample Collected by James M. Trimble (Intact)
+             06/01/2022 15:06:                 Sample Delivered to Kylo (Intact)
+             06/02/2022 11:03:                 Delivery Affirmed by Vicki Vauters (Intact)
+
+  06/01/2022 Sample 22-4-1085 0
+             Original Event:                   Chain of Custody #1547 (22-4-1085 0)
+             06/01/2022 10:00:                 Sample Collected by James M. Trimble (Intact)
+             06/01/2022 15:06:                 Sample Delivered to Kylo (Intact)
+             06/02/2022 11:03:                 Delivery Affirmed by Vicki Vauters (Intact)
+
+  06/01/2022 Sample 22-4-1086 6
+             Original Event:                   Chain of Custody #1548 (22-4-1086 6)
+             06/01/2022 10:00:                 Sample Collected by James M. Trimble (Intact)
+             06/01/2022 15:06:                 Sample Delivered to Kylo (Intact)
+             06/02/2022 11:03:                 Delivery Affirmed by Vicki Vauters (Intact)
+
+  06/01/2022 Sample 22-4-1087 8
+             Original Event:                   Chain of Custody #1549 (22-4-1087 8)
+             06/01/2022 10:00:                 Sample Collected by James M. Trimble (Intact)
+             06/01/2022 15:06:                 Sample Delivered to Kylo (Intact)
+             06/02/2022 11:03:                 Delivery Affirmed by Vicki Vauters (Intact)
+
+  06/01/2022 Sample 22-4-1088 4
+             Original Event:                   Chain of Custody #1550 (22-4-1088 4)
+             06/01/2022 10:00:                 Sample Collected by James M. Trimble (Intact)
+             06/01/2022 15:06:                 Sample Delivered to Kylo (Intact)
+             06/02/2022 11:03:                 Delivery Affirmed by Vicki Vauters (Intact)
+
+  06/01/2022 Sample 22-4-1089 7
+             Original Event:                   Chain of Custody #1551 (22-4-1089 7)
+             06/01/2022 10:00:                 Sample Collected by James M. Trimble (Intact)
+             06/01/2022 15:06:                 Sample Delivered to Kylo (Intact)
+             06/02/2022 11:03:                 Delivery Affirmed by Vicki Vauters (Intact)
+
+  06/02/2022 Sample 22-4-1090 7
+             Original Event:                   Chain of Custody #1561 (22-4-1090 7)
+             06/01/2022 10:00:                 Sample Collected by James M. Trimble (Intact)
+             06/01/2022 15:06:                 Sample Delivered to Kylo (Intact)
+             06/02/2022 12:39:                 Delivery Affirmed by Vicki Vauters (Intact)
+
+  06/01/2022 Sample 22-4-1091 1
+             Original Event:                   Chain of Custody #1552 (22-4-1091 1)
+             06/01/2022 10:00:                 Sample Collected by James M. Trimble (Intact)
+             06/01/2022 15:06:                 Sample Delivered to Kylo (Intact)
+             06/02/2022 11:03:                 Delivery Affirmed by Vicki Vauters (Intact)
+
+  06/01/2022 Sample 22-4-1092 4
+             Original Event:                   Chain of Custody #1553 (22-4-1092 4)
+             06/01/2022 10:00:                 Sample Collected by James M. Trimble (Intact)
+             06/01/2022 15:06:                 Sample Delivered to Kylo (Intact)
+             06/02/2022 11:03:                 Delivery Affirmed by Vicki Vauters (Intact)
+
+  06/01/2022 Sample 22-4-1093 0
+             Original Event:                   Chain of Custody #1554 (22-4-1093 0)
+             06/01/2022 10:00:                 Sample Collected by James M. Trimble (Intact)
+             06/01/2022 15:06:                 Sample Delivered to Kylo (Intact)
+             06/02/2022 11:03:                 Delivery Affirmed by Vicki Vauters (Intact)
+
+
+Outstanding Holds (as of 11/30/2026)
+No holds found
+
+
+                 This record was generated on November 30, 2026, 10:43 AM EST. Information displayed may contain errors or omissions.
+                                  Official records may only be obtained directly from the Office of Indiana State Chemist.
+

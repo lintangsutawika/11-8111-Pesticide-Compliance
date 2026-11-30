@@ -1,0 +1,69 @@
+{
+  "pair_id": "PS23-0203",
+  "source_case": "PS23-0203",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS23-0203",
+      "scenario": "I do for-hire spraying for a farm supply business in a rural part of central Indiana. I've taken the applicator exam but I'm not certified yet. In early June I'm going to spray a corn field with Kyro (EPA Reg. No. 62719-766) and Atrazine 4L (EPA Reg. No. 55467-13). The forecast is a northwest wind of 6 to 12 mph. On the south side, the field borders a neighbor's home. Their small vegetable garden, with cucumbers, peppers and tomatoes, is about 4 yards from the edge of the field, and they have trees on the property as well. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "055467-00013-20211110.pdf",
+          "quote": "Do not apply when wind speeds exceed 10 mph at the application site.",
+          "explanation": "This sentence appears under both 'Ground Boom Applications' and 'Boomless Ground Applications' in the Atrazine 4L Mandatory Spray Drift Management section. The forecast wind reaches 12 mph, above the 10 mph maximum for ground application of Atrazine 4L."
+        },
+        {
+          "label_file": "062719-00766-20221101.pdf",
+          "quote": "Do not apply when wind conditions favor drift to non-target sites.",
+          "explanation": "Kyro (GF-5040) may not be applied when the wind favors drift to non-target sites. A northwest wind blows from the corn field toward the neighbor's home to the south, where the vegetable garden is only about 4 yards from the field edge, so the planned wind favors drift onto a non-target site whatever the application method."
+        },
+        {
+          "label_file": "055467-00013-20211110.pdf",
+          "quote": "FOR RETAIL SALE TO AND USE ONLY BY CERTIFIED APPLICATORS OR PERSONS UNDER THEIR DIRECT SUPERVISION, AND ONLY FOR THOSE USES COVERED BY THE CERTIFIED APPLICATOR’S CERTIFICATION.",
+          "explanation": "Atrazine 4L is a restricted use pesticide. The person says they are not certified yet and mentions no certified applicator supervising them, so applying it as described also goes against the restricted use statement."
+        }
+      ],
+      "variant": "case",
+      "constructed": [],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS23-0203-twin",
+      "scenario": "I do for-hire spraying for a farm supply business in a rural part of central Indiana. I'm a certified applicator. In early June I'm going to spray a corn field with Kyro (EPA Reg. No. 62719-766) and Atrazine 4L (EPA Reg. No. 55467-13). The forecast is a south wind of 6 to 9 mph. On the south side, the field borders a neighbor's home. Their small vegetable garden, with cucumbers, peppers and tomatoes, is about 4 yards from the edge of the field, and they have trees on the property as well. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "055467-00013-20211110.pdf",
+          "quote": "Do not apply when wind speeds exceed 10 mph at the application site.",
+          "explanation": "The forecast wind tops out at 9 mph, within the Atrazine 4L 10 mph maximum for ground applications (the aerial maximum is higher, 15 mph)."
+        },
+        {
+          "label_file": "062719-00766-20221101.pdf",
+          "quote": "Do not apply when wind conditions favor drift to non-target sites.",
+          "explanation": "With a south wind, the neighbor's home and vegetable garden on the south side are upwind of the corn field, so the wind carries spray away from them and does not favor drift to a non-target site. At 6 to 9 mph the wind is also under the Kyro 10 mph ground boom limit and its 15 mph overall limit."
+        },
+        {
+          "label_file": "055467-00013-20211110.pdf",
+          "quote": "FOR RETAIL SALE TO AND USE ONLY BY CERTIFIED APPLICATORS OR PERSONS UNDER THEIR DIRECT SUPERVISION, AND ONLY FOR THOSE USES COVERED BY THE CERTIFIED APPLICATOR’S CERTIFICATION.",
+          "explanation": "The person applying the restricted use Atrazine 4L is now a certified applicator, so the restricted use requirement is met."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "south wind of 6 to 9 mph — the record gives a northwest wind of 6 to 12 mph; this is the twin's declared change",
+        "certified applicator — the record lists the applicator as an exam taker; this is the twin's declared change"
+      ],
+      "change": "Wind changed from a northwest wind of 6 to 12 mph to a south wind of 6 to 9 mph, so it stays under the Atrazine 4L 10 mph limit and blows from the neighbor's garden toward the field instead of toward the garden. The applicator's status changed from 'I've taken the applicator exam but I'm not certified yet' to 'I'm a certified applicator', because Atrazine 4L is a restricted use pesticide. Nothing else changed.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

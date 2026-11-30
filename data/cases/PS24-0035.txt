@@ -1,0 +1,380 @@
+                     This record was generated on November 30, 2026, 10:20 AM EST. Information displayed may contain errors or omissions.
+                                      Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS24-0035
+    Agency          Office of Indiana State Chemist
+
+  Department        Pesticide
+
+   Originated       01/02/2024
+
+  Assigned To       Nathan J. Davis
+
+     Status         Closed
+
+
+Involved Parties
+               Complainant             Fred Weber
+              Respondent               Brownsburg, IN 46112
+
+               Respondent              Seth Michael Bernhardt                                                                               Private Applicator
+                                       Pittsboro, IN 46167
+
+
+
+Overviews
+  01/08/2024 Investigation Summary
+             The complainant advised a pesticide application to a neighboring farm field on or around May 25, 2023, injured tomatoes, beets,
+             and strawberries in his commercial garden. The target field for this case is located to the north of the complainant's property. I
+             collected physical samples from the complainant's commercial garden for assessment by the Purdue Plant & Pest Diagnostic
+             Laboratory (PPPDL). I collected a sample from the target field and samples from the complainant's commercial garden. The
+             residue samples were submitted to the OISC Residue Laboratory for analysis. The OISC Residue Laboratory report indicated the
+             active ingredient metolachlor was detected in the off-target soil and vegetation sample.
+                 The evidence in this case of the wind data and application record indicate at the time of the application the wind was blowing
+                 away from the complainant's property. Further, the levels detected by the OISC Residue Laboratory of the active ingredient's
+                 metolachlor in the off-target vegetation sample are considered below environmental baseline levels and do not indicate off target
+                 movement. No violations of the Indiana pesticide laws or regulations were documented at this time.
+                 Submitted By:                     Nathan J. Davis
+                 Role:                             Investigator
+
+  01/09/2024 Disposition Summary
+             No violation of the Indiana Pesticide Use and Application Law was documented at this time.
+                 Submitted By:                     George Saxton
+                 Role:                             Compliance Officer
+
+
+Chronology of Events
+  05/23/2023 Intake Referral Filed
+                 Complainant stated his tomatoes and beets were injured by drift from an application of growth regulator.
+                 Original Event:                   Intake Referral (Pesticide) #3310
+                 Complainant:                      Fred Weber
+                 Respondent:                       Seth Michael Bernhardt
+                 Entered By:                       Nathan J. Davis
+                 Submitted By:                     Joseph D. Becovitz
+
+  06/01/2023 Notice of Inspection Issued
+             Original Event:           Notice of Inspection #1635
+             Client:                   Fred Weber
+             Firm Representative:      Fred Weber
+             Submitted By:             Nathan J. Davis
+             Attachments:              File 125621; NOI-Complainant 6-1-23.pdf
+                                          https://ocm.oisc.purdue.edu/p/f/i/6QL/1ciw/182y/wG9/jbpF7e2lHoYWLkZTZb95k2xx1RDt9a2
+                                              wcmTAO9y0XzU-
+
+
+  06/01/2023 Investigator Met with Complainant
+          Interaction
+              On June 1, 2023, I met with the complainant at his property. The complainant advised a pesticide application to a neighboring
+              farm field on or around May 25, 2023, injured tomatoes, beets, and strawberries in his commercial garden.
+
+              During my on-site investigation I did the following:
+
+              a. Looked for and found two potential sources of pesticide application in the area. The target fields are located to the north
+              and south of the complainant's commercial garden. The target field for this case is located to north of the complainants
+              property. For the south target field reference case PS23-0178.
+
+              b. Observed and photographed bleached and curled leaves on strawberry and beet plants.
+
+              c. Collected samples of tomatoes, beets, and strawberries from the complainant's commercial garden for assessment by the
+              Purdue Plant & Pest Diagnostic Laboratory (PPPDL).
+
+              d. Collected a composite soil sample from each target field. Collected a composite vegetation and soil sample from the
+              complainant's commercial garden. The residue samples were submitted to the OISC Residue Laboratory for
+               analysis.
+          Original Event:                  Investigation Activity (Pesticide) #7012
+          Subject:                         Fred Weber
+          Submitted By:                    Nathan J. Davis
+
+06/01/2023 Investigator Met with Complainant
+          Photographs
+              Photographs taken during the on-site investigation.
+20230601_123846695_iOS.jpg (File 125631)
+20230601_123942096_iOS.jpg (File 125635)
+20230601_123953859_iOS.jpg (File 125636)
+20230601_130535031_iOS.jpg (File 125624)
+20230601_132138487_iOS.jpg (File 125629)
+                     Attachments
+
+
+
+
+                             File 125632        File 125633          File 125634      File 125637    File 125638          File 125639
+
+
+
+
+                             File 125640        File 125641          File 125642      File 125643    File 125645          File 125646
+
+
+
+
+                             File 125647        File 125648          File 125649      File 125650    File 125651          File 125652
+
+
+
+
+                             File 125653        File 125654          File 125630
+
+           Original Event:                 Investigation Activity (Pesticide) #6300
+           Subject:                        Fred Weber
+           Submitted By:                   Nathan J. Davis
+
+06/01/2023 External Lab Sample Collected
+           Original Event:          External Lab Sample Collection #269242 (X23-8C7413)
+           Client:                  Fred Weber
+           Submitted By:            Nathan J. Davis
+           Lab:                     Purdue Plant and Pest Diagnostic Laboratory
+           Sample:                  X23-8C7413 | Tomato Plant, Beet Plant, and Strawberry Plant.
+
+06/01/2023 Residue Samples Collected
+           Original Event:         Residue Collection #269244 (23-4-0060 0)
+           Client:                 Fred Weber
+           Submitted By:           Nathan J. Davis
+           Sample:                 23-4-0060 0 | Soil; Comp; 2-4"; Target, N
+           Sample:                 23-4-0061 6 | Soil; Comp; 2-4"; Target, S
+           Sample:                 23-4-0062 8 | Soil; Comp; 2-4"; OFF-T
+           Sample:                 23-4-0063 7 | Veg; Comp; OFF-T
+           Sample:                 23-4-0064 4 | Soil; Ctrl; 2-4"; OFF-T, E
+           Sample:                 23-4-0065 9 | Veg; Ctrl; OFF-T, E
+
+06/01/2023 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #717
+           Submitted By:             Nathan J. Davis
+           Target Analyte:           Helmet Maxx
+           Target Analyte:           Credit 5.4
+           Target Analyte:           Resicore XL
+           Target Analyte:           Atrazine 4L
+           Target Analyte:           Roundup Powermax 3
+           PPLS Labels:              001381-00158-20211110.pdf
+                                       https://www3.epa.gov/pesticides/chem_search/ppls/001381-00158-20211110.pdf
+
+                                           000524-00659-20200317.pdf
+                                             https://www3.epa.gov/pesticides/chem_search/ppls/000524-00659-20200317.pdf
+                                               062719-00756-20220725.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/062719-00756-20220725.pdf
+
+                                               071368-00126-20181219.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/071368-00126-20181219.pdf
+
+                                               074530-00099-20230126.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/074530-00099-20230126.pdf
+
+
+06/05/2023 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #1921
+           Client:                   Dustin Bernhardt
+           Firm Representative:      Dustin Bernhardt
+           Submitted By:             Nathan J. Davis
+
+06/06/2023 Investigator Called Farmer
+           Communication
+               On June 5, 2023, I contacted farmer Dustin Bernhardt. I advised Mr. Bernhardt I was a pesticide investigator for OISC and of
+               the complaint I was investigating. Mr. Bernhardt advised his brother private applicator Seth Bernhardt made a pesticide
+               application to the field to the north of the complainant's property. I advised Mr. Bernhardt I would send him via email a
+               pesticide investigation inquiry to be completed for the applications.
+           Original Event:                     Investigation Activity (Pesticide) #7013
+           Subject:                            Dustin Bernhardt
+           Submitted By:                       Nathan J. Davis
+
+06/07/2023 Investigator Received Fax/Email from Applicator
+           Investigation Inquiry
+               On June 7, 2023 I received a completed pesticide investigation inquiry from Mr. Bernhardt for the application which indicated
+               the following:
+                     Attachments
+                         File 139097; CREDIT 5.4 EXTRA NON-SELECTIVE HERBICIDE.pdf
+                            https://ocm.oisc.purdue.edu/p/f/i/6QL/1ciw/1cjn/Abv/Es3tEuiaCwq1rQ4s1zHHqYqkUbtq67s5JOpsf90ub48-
+
+                             File 139096; HELMET MAXX.pdf
+                                https://ocm.oisc.purdue.edu/p/f/i/6QL/1ciw/1cjn/Abu/4b.Yr69CH_xM8iVc6iLzovyCUUtabOdyvnINoetWl2s-
+
+                             File 139095; PII-Bernhardt Completed 6-6-23.pdf
+                                https://ocm.oisc.purdue.edu/p/f/i/6QL/1ciw/1cjn/Abt/Ik1ox5Gspfs5cJIJAb.i.us.wwGjtejZpzyFkXkOnkg-
+
+                Inquiry Overview
+                     Certified Applicator Seth Bernhardt
+                     Company             Bernhardt Farms
+                     Application Type    Farmer
+                     Target Field        19-17N-2E Hendricks
+
+                Tank Mix
+                     Product            EPA         Rate
+                     Helmet Max         74530-99 2qts/acre
+                     Credit 4.5         71368-126 32oz/acre
+                     3 Pointer                      1qt/100gl
+                     In the Trenches                8oz/acre
+
+                Application Date
+                     Date           Start     End
+                     05/23/2023 5:30pm 7:00pm
+
+                Air Conditions
+                     Time Temp Direction Speed
+                     Start 80°F E              5mph
+                     End 80°F E                5mph
+
+           Original Event:                     Investigation Activity (Pesticide) #7014
+           Subject:                            Seth Michael Bernhardt
+           Submitted By:                       Nathan J. Davis
+           PPLS Labels:                        071368-00126-20181219.pdf
+                                                  https://www3.epa.gov/pesticides/chem_search/ppls/071368-00126-20181219.pdf
+                                           074530-00099-20230126.pdf
+                                             https://www3.epa.gov/pesticides/chem_search/ppls/074530-00099-20230126.pdf
+
+
+06/07/2023 New Respondent Identified
+           Original Event:         Investigation Change #428
+           Respondent:             Seth Michael Bernhardt
+           Submitted By:           Nathan J. Davis
+
+06/13/2023 Received External Lab Report
+              Final Report
+
+              Diagnosis and Recommendations
+              Host/Habitat Mixed Plant material (unspecified)
+              List of Diagnosis/ID(s) Suspected for Herbicide injury; Exposure (Abiotic disorder)
+
+              If the injury was noticed on 5-24-23, any symptoms resulting from off-target herbicide movement are likely
+              from the 5-11-23 application. Under average growing conditions, glyphosate symptoms can take about a week
+              to show up- sometimes longer in unfavorable growing conditions. Many of these products are absorbed
+              quickly and can stop plant growth in a matter of a day or so, but the diagnostic injury is a result of the
+              systemic nature of the herbicides and takes time to appear.
+
+              Given the time lapsed between now and then, the symptomology may have changed as well. For example, the
+              photos of greenhouse tomatoes were somewhat subtle, but if they were exposed to clopyralid on 5-11, they
+              should have developed epinastic growth at the shoot tips and, depending upon the amount of exposure, may
+              have started to grow out of the injury (or not).
+
+              I'll add that the marginal chlorosis/necrosis on the strawberry and beets could be from atrazine or mesotrione.
+              PSII inhibitors, such as atrazine, usually result in symptoms on the margins of older leaves of sensitive plants.
+              This could explain why the strawberry chlorosis did not look like typical glyphosate injury.
+          Original Event:                  External Lab Report #271124 (X23-8C7413)
+          Submitted By:                    Nathan J. Davis
+          Sample:                          X23-8C7413
+          Attachments:                     File 127259; FinalReport_Nathan Davis.pdf
+                                              https://ocm.oisc.purdue.edu/p/f/i/6QL/1ciw/18wY/x6z/JNnpZrvoHU5Jff1QcaZw.KJRmz3Cnfk
+                                                  E5BCP_6ai2M4-
+
+
+09/05/2023 Received Residue Lab Report Current
+          Investigatory Summary
+              The OISC Residue Laboratory analyzed the off target soil and vegetation samples collected for the active ingredients
+              clopyralid, acetochlor, and metolachlor and reported the following laboratory report. The OISC Residue Laboratory report
+              indicated the active ingredient metolachlor was detected in the off target soil and vegetation sample.
+          First Page of Lab Report
+            Original Event:                  Residue Lab Report #277269 (269244-R1661)
+            Submitted By:                    SYSTEM
+            Lab Report:                      Lab Report 269244-R1661.pdf
+
+01/02/2024 Case Created
+           Original Event:                   Case PS24-0035
+           Submitted By:                     Joseph D. Becovitz
+           Assigned To:                      Nathan J. Davis
+
+01/04/2024 Wind Data Researched
+              The wind data from the Indianapolis International Airport (KIND) - ASOS indicate the wind speed during the application was
+              between 5 and 9 mph with no gusts out of the east. The application record indicated the wind speed was 5 mph with no gust
+              out of the east.
+            Indianapolis International Airport (KIND) - ASOS
+                 Indianapolis , Indiana (13 miles S of site)
+                  Time Temp (°F) Direction Speed (mph) Gust (mph)
+                 4:54pm 81          E          9             0
+                 5:54pm 81          E          7             0
+                 6:54pm 78          E          5             0
+            Original Event:                  Wind Data #204
+            Submitted By:                    Nathan J. Davis
+            Date of Weather:                 05/23/2023
+
+01/04/2024 Online Investigation Activity
+            Activity
+                 An aerial diagram including property lines, wind direction and where soil and vegetation samples were collected from.
+                       PS24-0035.png (File 139104)
+
+
+
+
+            Original Event:                 Investigation Activity (Pesticide) #7016
+            Submitted By:                   Nathan J. Davis
+
+01/04/2024 Investigation Activity
+            Activity
+                The evidence in this case of the wind data and application record indicate at the time of the application the wind was blowing
+                away from the complainant's property. Further, the levels detected by the OISC Residue Laboratory of the active ingredient's
+                metolachlor in the off-target vegetation sample are considered below environmental baseline levels and do not indicate off
+                target movement. No violations of the Indiana pesticide laws or regulations were documented at this time.
+            Original Event:                 Investigation Activity (Pesticide) #7017
+            Submitted By:                   Nathan J. Davis
+
+01/09/2024 Case Closed; No Violation
+              No violation of the Indiana Pesticide Use and Application Law was documented at this time.
+            Original Event:                 Compliance Activity #2012
+            Primary:                        Dustin Bernhardt
+            Secondary:                      Fred Weber
+            Submitted By:                   George Saxton
+
+01/17/2024 Notice of Case Closure Mailed to Complainant
+           Original Event:          Outgoing Mail #3023
+           To:                      Fred Weber
+           Submitted By:            Jacob A. Hatfield
+           Enclosed:                Notice of Case Closure
+             Attachments:                      File 139649; PS24-0035 - Fred Weber - Case Closed Letter 1-17-2024.docx
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6QL/1ciw/1cta/Akp/8LPIOEiYfXwxFVYDJu.lheAiBoCOUlbGc
+                                                      JPVvTJGtXM-
+
+
+  01/17/2024 Notice of Case Closure Mailed to Target
+             Original Event:          Outgoing Mail #3024
+             To:                      Seth Michael Bernhardt
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 139650; PS24-0035 - Seth M. Bernhardt - Case Closed Letter 1-17-2024.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6QL/1ciw/1ctb/Akq/0q62ZNbGC5c28ic.cW_cTqgdsgWCV8
+                                             EnJ_Qv758K.m4-
+
+
+
+Chain of Custody
+  06/01/2023 Sample 23-4-0060 0
+             Original Event:                   Chain of Custody #7167 (23-4-0060 0)
+             06/01/2023 09:00:                 Sample Collected by Nathan J. Davis (Intact)
+             06/01/2023 12:06:                 Sample Delivered to Vicki L. Vauters (Intact)
+             06/01/2023 12:36:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/01/2023 Sample 23-4-0061 6
+             Original Event:                   Chain of Custody #7168 (23-4-0061 6)
+             06/01/2023 09:00:                 Sample Collected by Nathan J. Davis (Intact)
+             06/01/2023 12:06:                 Sample Delivered to Vicki L. Vauters (Intact)
+             06/01/2023 12:36:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/01/2023 Sample 23-4-0062 8
+             Original Event:                   Chain of Custody #7169 (23-4-0062 8)
+             06/01/2023 09:00:                 Sample Collected by Nathan J. Davis (Intact)
+             06/01/2023 12:06:                 Sample Delivered to Vicki L. Vauters (Intact)
+             06/01/2023 12:36:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/01/2023 Sample 23-4-0063 7
+             Original Event:                   Chain of Custody #7170 (23-4-0063 7)
+             06/01/2023 09:00:                 Sample Collected by Nathan J. Davis (Intact)
+             06/01/2023 12:06:                 Sample Delivered to Vicki L. Vauters (Intact)
+             06/01/2023 12:36:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/01/2023 Sample 23-4-0064 4
+             Original Event:                   Chain of Custody #7171 (23-4-0064 4)
+             06/01/2023 09:00:                 Sample Collected by Nathan J. Davis (Intact)
+             06/01/2023 12:06:                 Sample Delivered to Vicki L. Vauters (Intact)
+             06/01/2023 12:36:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/01/2023 Sample 23-4-0065 9
+             Original Event:                   Chain of Custody #7172 (23-4-0065 9)
+             06/01/2023 09:00:                 Sample Collected by Nathan J. Davis (Intact)
+             06/01/2023 12:06:                 Sample Delivered to Vicki L. Vauters (Intact)
+             06/01/2023 12:36:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 11/30/2026)
+No holds found
+
+
+                 This record was generated on November 30, 2026, 10:20 AM EST. Information displayed may contain errors or omissions.
+                                  Official records may only be obtained directly from the Office of Indiana State Chemist.
+

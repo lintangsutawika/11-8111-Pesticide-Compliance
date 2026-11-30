@@ -1,0 +1,62 @@
+{
+  "pair_id": "PS23-0224",
+  "source_case": "PS23-0224",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS23-0224",
+      "scenario": "I spray for a custom ag application business in east-central Indiana. In late June, from about 11:00 to 11:30 in the morning, I'm going to spray an Enlist E3 soybean field for weeds, including the weeds in the fence line on its west side, with a tank mix of Interline (EPA Reg. No. 70506-310) and Buccaneer Plus (EPA Reg. No. 55467-9). The wind is from the northeast at about 7 mph at the start and from the north at about 9 mph by the end. A neighbor's corn field borders the soybeans on the west side across that fence, and the corn is not a glufosinate-tolerant variety. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "070506-00310-20220323.pdf",
+          "quote": "Crops not containing this glufosinate-resistant gene will be sensitive to LIFELINE herbicide and severe crop injury and/or death may occur. Do not allow spray to contact foliage or green tissue of desirable vegetation other than containing the glufosinate-resistant trait.",
+          "explanation": "Interline is sold under this registration (70506-310, label text names it LIFELINE). The plan sprays the fence-line weeds directly between the soybeans and the neighbor's corn, with a northeast wind blowing across the fence toward the corn, and the corn does not carry the glufosinate-resistant trait. Spraying the fence line in that wind puts the spray onto the corn foliage, which the label forbids."
+        },
+        {
+          "label_file": "070506-00310-20220323.pdf",
+          "quote": "Post emergence row crop applications of LIFELINE herbicide may be made only to crops resistant to glufosinate.",
+          "explanation": "The corn is growing (late June) and is not glufosinate-resistant, so the label does not allow any post-emergence application of this product to reach it; only the Enlist E3 soybeans are a crop it may be applied over."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "wind from the northeast at about 7 mph at the start and from the north at about 9 mph at the end - the record's wind reports differ (the applicator reported NE 7 mph then N 9 mph; the neighbor said winds were predominantly from the east); the applicator's readings are used, and both reports have the wind blowing toward the corn",
+        "fence-line weeds included in the spraying - the record says the applicator and the neighbor discussed controlling the weeds in the fence line between the fields before the job and that spray crossed the fence line into the corn, but does not state outright that the fence line was sprayed"
+      ],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS23-0224-twin",
+      "scenario": "I spray for a custom ag application business in east-central Indiana. In late June, from about 11:00 to 11:30 in the morning, I'm going to spray an Enlist E3 soybean field for weeds, including the weeds in the fence line on its west side, with a tank mix of Interline (EPA Reg. No. 70506-310) and Buccaneer Plus (EPA Reg. No. 55467-9). The wind is from the northeast at about 7 mph at the start and from the north at about 9 mph by the end. A neighbor's corn field borders the soybeans on the west side across that fence, and the corn is a glufosinate-tolerant variety that is also glyphosate-tolerant. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "070506-00310-20220323.pdf",
+          "quote": "Crops not containing this glufosinate-resistant gene will be sensitive to LIFELINE herbicide and severe crop injury and/or death may occur. Do not allow spray to contact foliage or green tissue of desirable vegetation other than containing the glufosinate-resistant trait.",
+          "explanation": "The only desirable vegetation the item names next to the fence line is the neighbor's corn, which now carries the glufosinate-resistant trait, so spray reaching it is not barred by this restriction. The Enlist E3 soybeans are glufosinate-resistant, and fencerows are a listed noncrop use site on this label."
+        },
+        {
+          "label_file": "070506-00310-20220323.pdf",
+          "quote": "DO NOT apply when wind speeds exceed 10 miles per hour at the application site.",
+          "explanation": "Mandatory Spray Drift Mitigation for ground boom applications: the 7 mph and 9 mph winds are under the 10 mph limit. No stated fact goes against the Interline label."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "wind from the northeast at about 7 mph at the start and from the north at about 9 mph at the end - the record's wind reports differ (the applicator reported NE 7 mph then N 9 mph; the neighbor said winds were predominantly from the east); the applicator's readings are used",
+        "fence-line weeds included in the spraying - the record says the applicator and the neighbor discussed controlling the weeds in the fence line between the fields before the job and that spray crossed the fence line into the corn, but does not state outright that the fence line was sprayed"
+      ],
+      "change": "The neighbor's corn changed from 'not a glufosinate-tolerant variety' to 'a glufosinate-tolerant variety that is also glyphosate-tolerant' (the record says both parties believed the corn was glufosinate tolerant when the application was planned; glyphosate tolerance is added so the glyphosate in the mix is also safe on it). Nothing else changed.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "pair_id": "PS23-0327",
+  "source_case": "PS23-0327",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  },
+  "items": [
+    {
+      "id": "PS23-0327",
+      "scenario": "I'm one of two certified applicators with an aquatic vegetation control company that holds a state contract for this work, and we're treating a lake in northeastern Indiana. The state's aquatic invasive species coordinator sends us the treatment plan. In mid-September we're treating three designated areas of the lake, including the open water along the south side, to control invasive algae; the lake has starry stonewort. The tank mix is Cutrine Ultra (EPA Reg. No. 67690-98) at 0.8 parts per million copper and Hydrothol 191 (EPA Reg. No. 70506-175) at 0.045 parts per million endothall. Homes with seawalls and piers line the south shore, and bass, bluegill and minnows are swimming in the shallow water around the piers. Is this OK under the labels?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "008959-00053-20170223.pdf",
+          "quote": "Benthic           0.4      0.7       1.0",
+          "explanation": "Row of Table 1 (Copper Concentration) of the Cutrine-Ultra label (the label file used for Cutrine Ultra in this case): bottom-growing algae such as Chara and Nitella, the group starry stonewort belongs to, are treated at 0.4 to 1.0 ppm copper depending on density. The planned 0.8 ppm copper is within that range."
+        },
+        {
+          "label_file": "008959-00053-20170223.pdf",
+          "quote": "Application rates must not result in excess of 1.0 ppm copper concentration within treated water.",
+          "explanation": "This limit closes the label's rate chart for aquatic plant control; the algaecide Table 1 also stops at 1.0 ppm. The plan's 0.8 ppm copper stays under the 1.0 ppm ceiling."
+        },
+        {
+          "label_file": "070506-00175-20221018.pdf",
+          "quote": "Do not treat more than 10% of the area at one time with doses in excess of 1 ppm in slow moving or quiescent waters.",
+          "explanation": "Hydrothol 191 is planned at 0.045 ppm endothall, far below the 1 ppm level that triggers the 10% area limit and below the 0.3 ppm level the label flags for fish. Algae, including branched forms such as Chara, are a listed target for lakes and other quiescent water."
+        }
+      ],
+      "variant": "case",
+      "constructed": [],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS23-0327-twin",
+      "scenario": "I'm one of two certified applicators with an aquatic vegetation control company that holds a state contract for this work, and we're treating a lake in northeastern Indiana. The state's aquatic invasive species coordinator sends us the treatment plan. In mid-September we're treating three designated areas of the lake, including the open water along the south side, to control invasive algae; the lake has starry stonewort. The tank mix is Cutrine Ultra (EPA Reg. No. 67690-98) at 1.2 parts per million copper and Hydrothol 191 (EPA Reg. No. 70506-175) at 0.045 parts per million endothall. Homes with seawalls and piers line the south shore, and bass, bluegill and minnows are swimming in the shallow water around the piers. Is this OK under the labels?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "008959-00053-20170223.pdf",
+          "quote": "Application rates must not result in excess of 1.0 ppm copper concentration within treated water.",
+          "explanation": "The plan calls for Cutrine Ultra at 1.2 ppm copper in the treated water. This binding limit closes the label's rate chart for aquatic plant control, and the algaecide directions (Table 1) also stop at 1.0 ppm, so no use on the label allows 1.2 ppm copper."
+        },
+        {
+          "label_file": "008959-00053-20170223.pdf",
+          "quote": "Benthic           0.4      0.7       1.0",
+          "explanation": "Table 1 (Copper Concentration) tops out at 1.0 ppm copper even for high-density bottom-growing algae such as Chara and Nitella; no algae form or density on the label calls for 1.2 ppm."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [],
+      "change": "Cutrine Ultra rate raised from 0.8 to 1.2 parts per million copper, above the label's 1.0 ppm maximum copper concentration. Nothing else changed.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

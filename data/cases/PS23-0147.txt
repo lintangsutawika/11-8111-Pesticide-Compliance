@@ -1,0 +1,286 @@
+                     This record was generated on November 30, 2026, 10:32 AM EST. Information displayed may contain errors or omissions.
+                                      Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS23-0147
+    Agency          Office of Indiana State Chemist
+
+  Department        Pesticide
+
+   Originated       05/17/2023
+
+  Assigned To       Adam Brockman
+
+     Status         Closed
+
+
+Involved Parties
+               Complainant             Scott Chambers
+              Respondent               Shelbyville, IN 46176
+
+               Respondent              Douglas Theobald
+                                       Shelbyville, IN 46176
+
+
+
+Overviews
+  12/06/2023 Investigation Summary
+             Lab results reveal that that there was 2, 4-D found on the complainant's hives however the other active ingredients from the
+             application made to the adjacent field were not found. Weather data also revealed that the wind direction was calm or was
+             blowing away from the complainants property at the time of the application. Due to these factors I cannot prove that the active
+             ingredient that was found on the complainant's property came from the adjacent field application on 05/24/2023.
+                 Submitted By:                     Adam Brockman
+                 Role:                             Investigator
+
+  02/02/2024 Disposition Summary
+             No violation of the Indiana Pesticide Use and Application Law was documented at this time.
+                 Submitted By:                     George Saxton
+                 Role:                             Compliance Officer
+
+
+Chronology of Events
+  05/16/2023 Intake Referral Filed
+                 Complainant stated a farm field adjacent to his twelve bee hives was sprayed May 11, 2023. Complainant stated bees in eight
+                 of the twelve hives began to die the next day.
+                 Original Event:                   Intake Referral (Pesticide) #3023
+                 Complainant:                      Scott Chambers
+                 Respondent:                       Douglas Theobald
+                 Submitted By:                     Joseph D. Becovitz
+                 Assigned To:                      Adam Brockman
+
+  05/17/2023 Case Created
+             Original Event:                       Case PS23-0147
+             Submitted By:                         Joseph D. Becovitz
+             Assigned To:                          Adam Brockman
+
+  05/23/2023 Investigator Met with Complainant
+                 Interaction
+                     I met with Scott Chambers today to collect samples and begin my investigation in this case.
+                 Original Event:                   Investigation Activity (Pesticide) #6253
+                 Subject:                          Scott Chambers
+                 Submitted By:                     Adam Brockman
+
+  05/23/2023 Notice of Inspection Issued
+             Original Event:           Notice of Inspection #1615
+             Client:                   Scott Chambers
+             Firm Representative:      Scott Chambers
+             Submitted By:             Adam Brockman
+             Attachments:
+                                         File 124838; 0147.pdf
+                                            https://ocm.oisc.purdue.edu/p/f/i/6QL/17qS/17GM/wtw/M4RPLgE8.DB8DA07CIjlynbKnwoh6
+                                                _GzWfyctJa38d4-
+
+
+05/23/2023 Residue Samples Collected
+           Original Event:         Residue Collection #267911 (23-4-1410 3)
+           Client:                 Scott Chambers
+           Submitted By:           Adam Brockman
+           Sample:                 23-4-1410 3 | Soil; Grab; 2-4"; Target
+           Sample:                 23-4-1411 9 | Veg; Comp; Target
+           Sample:                 23-4-1412 6 | Swab (Acetone); Trip Blank
+           Sample:                 23-4-1415 7 | Swab (Acetone); Ctrl; OFF-T, W
+           Sample:                 23-4-1413 5 | Swab (Acetone); Grab; OFF-T, S
+           Sample:                 23-4-1414 2 | Swab (Acetone); Grab; OFF-T
+           Sample:                 23-4-1416 1 | Swab (Acetone); Grab; OFF-T, S
+           Sample:                 23-4-1417 4 | Swab (Acetone); Grab; OFF-T, S
+           Sample:                 23-4-1418 8 | Swab (Acetone); Grab; OFF-T, E
+           Sample:                 23-4-1419 0 | Swab (Acetone); Grab; OFF-T, E
+           Sample:                 23-4-1420 8 | Pollinator; Comp; Back Yard
+
+05/23/2023 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #708
+           Submitted By:             Adam Brockman
+           Target Analyte:           Power Max III
+           Target Analyte:           2,4-D LV4
+           PPLS Labels:              001381-00102-20150622.pdf
+                                       https://www3.epa.gov/pesticides/chem_search/ppls/001381-00102-20150622.pdf
+
+                                         000524-00659-20200317.pdf
+                                           https://www3.epa.gov/pesticides/chem_search/ppls/000524-00659-20200317.pdf
+
+           Attachments:                  File 129413; PII 147.pdf
+                                            https://ocm.oisc.purdue.edu/p/f/i/6QL/17qS/17Ht/xFj/8QTkOu3yDrOwxCd1xISumQR1vsz0xA
+                                                BOzZzAPSLDO1k-
+
+
+06/23/2023 Investigator Met with Complainant
+           Photographs
+               Photographs taken at Chambers' property.
+                    Attachments
+
+
+
+
+                            File 125662        File 125663          File 125664      File 125665   File 125666   File 125667
+
+
+
+
+                            File 125668        File 125669          File 125670      File 125671   File 125672   File 125673
+
+
+
+
+                            File 125674        File 125675          File 125676      File 125677   File 125678   File 125679
+
+
+
+
+                            File 125680        File 125681          File 125682      File 125683   File 125684   File 125685
+
+
+
+
+                            File 125686        File 125687          File 125688      File 125689   File 125690   File 125691
+
+
+
+
+                            File 125692        File 125693
+
+          Original Event:                 Investigation Activity (Pesticide) #6303
+          Subject:                        Scott Chambers
+          Submitted By:                   Adam Brockman
+
+11/06/2023 Received Residue Lab Report Current
+            First Page of Lab Report
+
+
+
+
+            Original Event:                     Residue Lab Report #282680 (267911-R1848)
+            Submitted By:                       SYSTEM
+            Lab Report:                         Lab Report 267911-R1848.pdf
+
+11/17/2023 Investigation Activity
+            Records
+                 Diagram of the complainants property showing where samples were taken.
+                       Attachments
+                           File 137869; diagram final.png
+                              https://ocm.oisc.purdue.edu/p/f/i/6QL/17qS/1bN9/zRH/glemxVm__54T.kRk3OcLWJgNYheDzVNmf.WtbizUVuE-
+
+            Original Event:                     Investigation Activity (Pesticide) #6932
+            Submitted By:                       Adam Brockman
+
+12/06/2023 Wind Data Researched
+              Wind data collected from three stations. All data shows that the wind was calm or blowing away from complainants property.
+            Shelbyville Municipal Airport
+                 Shelbyville, Indiana (2 miles N of site)
+                 Time Direction Speed (mph) Gust (mph)
+                 11:53 W           4               5
+
+            Attachments
+                 File 138453; asos columbus.txt
+                    https://ocm.oisc.purdue.edu/p/f/i/6QL/17qS/1c2b/A17/0DpTX68BcgWyTzxvLQQeOOm94iY0dQLp6GmohGUK6Kk-
+
+                 File 138454; asos greenwood.txt
+                    https://ocm.oisc.purdue.edu/p/f/i/6QL/17qS/1c2b/A18/vQ06gEOJvrSuDWe0_FasWTSxrFmAJjQtIfaJLUjTFoA-
+
+                 File 138455; asos shelbyville.txt
+                    https://ocm.oisc.purdue.edu/p/f/i/6QL/17qS/1c2b/A19/KeR57z09_OPVTw1DWw.Nik52g2wqhxY6xXMwnAgiC0w-
+
+            Original Event:                     Wind Data #197
+            Submitted By:                       Adam Brockman
+            Date of Weather:                    04/24/2023
+  02/02/2024 Case Closed; No Violation
+                No violation of the Indiana Pesticide Use and Application Law was documented at this time.
+              Original Event:                 Compliance Activity #2025
+              Primary:                        Scott Chambers
+              Secondary:                      Douglas Theobald
+              Submitted By:                   George Saxton
+
+  02/05/2024 Notice of Case Closure Mailed to Complainant
+             Original Event:          Outgoing Mail #3075
+             To:                      Scott Chambers
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 140453; PS23-0147 - Scott Chambers - Case Closed Letter 2-5-2024.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6QL/17qS/1cZ6/Axn/60pui4cF7pQvGvgyLLYcvkrX29thFI1W
+                                             UTStTxGjhpo-
+
+
+  02/05/2024 Notice of Case Closure Mailed to Target
+             Original Event:          Outgoing Mail #3076
+             To:                      Douglas Theobald
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 140454; PS23-0147 - Douglas Theobald - Case Closed Letter 2-5-2024.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6QL/17qS/1cZ7/Axo/_IUqB.F2yb350Sewcg2WFMnxAsFaa
+                                             Gw9mfkb1c6Sx4Q-
+
+
+
+Chain of Custody
+  05/23/2023 Sample 23-4-1410 3
+             Original Event:                  Chain of Custody #6955 (23-4-1410 3)
+             05/23/2023 09:00:                Sample Collected by Adam Brockman (Intact)
+             05/24/2023 09:09:                Sample Delivered to Kylo (Intact)
+             05/24/2023 11:26:                Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/23/2023 Sample 23-4-1411 9
+             Original Event:                  Chain of Custody #6956 (23-4-1411 9)
+             05/23/2023 09:00:                Sample Collected by Adam Brockman (Intact)
+             05/24/2023 09:09:                Sample Delivered to Kylo (Intact)
+             05/24/2023 11:26:                Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/23/2023 Sample 23-4-1412 6
+             Original Event:                  Chain of Custody #6957 (23-4-1412 6)
+             05/23/2023 09:00:                Sample Collected by Adam Brockman (Intact)
+             05/24/2023 09:09:                Sample Delivered to Kylo (Intact)
+             05/24/2023 11:26:                Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/23/2023 Sample 23-4-1413 5
+             Original Event:                  Chain of Custody #6958 (23-4-1413 5)
+             05/23/2023 09:00:                Sample Collected by Adam Brockman (Intact)
+             05/24/2023 09:09:                Sample Delivered to Kylo (Intact)
+             05/24/2023 11:26:                Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/23/2023 Sample 23-4-1414 2
+             Original Event:                  Chain of Custody #6959 (23-4-1414 2)
+             05/23/2023 09:00:                Sample Collected by Adam Brockman (Intact)
+             05/24/2023 09:09:                Sample Delivered to Kylo (Intact)
+             05/24/2023 11:26:                Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/23/2023 Sample 23-4-1415 7
+             Original Event:                  Chain of Custody #6960 (23-4-1415 7)
+             05/23/2023 09:00:                Sample Collected by Adam Brockman (Intact)
+             05/24/2023 09:09:                Sample Delivered to Kylo (Intact)
+             05/24/2023 11:26:                Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/23/2023 Sample 23-4-1416 1
+             Original Event:                  Chain of Custody #6961 (23-4-1416 1)
+             05/23/2023 09:00:                Sample Collected by Adam Brockman (Intact)
+             05/24/2023 09:09:                Sample Delivered to Kylo (Intact)
+             05/24/2023 11:26:                Delivery Affirmed by Vicki L. Vauters (Intact)
+  05/23/2023 Sample 23-4-1417 4
+             Original Event:                   Chain of Custody #6962 (23-4-1417 4)
+             05/23/2023 09:00:                 Sample Collected by Adam Brockman (Intact)
+             05/24/2023 09:09:                 Sample Delivered to Kylo (Intact)
+             05/24/2023 11:26:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/23/2023 Sample 23-4-1418 8
+             Original Event:                   Chain of Custody #6963 (23-4-1418 8)
+             05/23/2023 09:00:                 Sample Collected by Adam Brockman (Intact)
+             05/24/2023 09:09:                 Sample Delivered to Kylo (Intact)
+             05/24/2023 11:26:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/23/2023 Sample 23-4-1419 0
+             Original Event:                   Chain of Custody #6964 (23-4-1419 0)
+             05/23/2023 09:00:                 Sample Collected by Adam Brockman (Intact)
+             05/24/2023 09:09:                 Sample Delivered to Kylo (Intact)
+             05/24/2023 11:26:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/23/2023 Sample 23-4-1420 8
+             Original Event:                   Chain of Custody #6965 (23-4-1420 8)
+             05/23/2023 09:00:                 Sample Collected by Adam Brockman (Intact)
+             05/24/2023 09:09:                 Sample Delivered to Kylo (Intact)
+             05/24/2023 11:26:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 11/30/2026)
+No holds found
+
+
+                 This record was generated on November 30, 2026, 10:32 AM EST. Information displayed may contain errors or omissions.
+                                  Official records may only be obtained directly from the Office of Indiana State Chemist.
+
