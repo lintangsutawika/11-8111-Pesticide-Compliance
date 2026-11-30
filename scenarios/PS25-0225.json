@@ -1,0 +1,63 @@
+{
+  "pair_id": "PS25-0225",
+  "source_case": "PS25-0225",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "approved",
+    "reviewer": "AdityaMulyap",
+    "notes": "Approved after Opus pre-review."
+  },
+  "items": [
+    {
+      "id": "PS25-0225",
+      "scenario": "I'm a certified applicator making a commercial aerial application to a corn field in mid-July, from about 4:58 in the afternoon until about 6:40 in the evening. The tank mix is Grizzly Too (EPA Reg. No. 100-1295-1381) and Veltyma (EPA Reg. No. 7969-409). The wind is 3 mph out of the northeast. A home sits to the northeast of the field, and its backyard swimming pool is about 100 feet north and 100 feet east of the corn. My spray passes will take the plane directly over the pool, and someone is floating in it. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "000100-01295-20250703.pdf",
+          "quote": "Do not apply this product in a way that will contact workers or other persons, either directly or through drift. Only protected handlers may be in the area during application.",
+          "explanation": "The plan flies spray passes directly over a backyard pool with a person floating in it, so Grizzly Too would contact that person directly, which this sentence prohibits."
+        },
+        {
+          "label_file": "007969-00409-20201112.pdf",
+          "quote": "DO NOT apply this product in a way that will contact workers or other persons, either directly or through drift. Only protected handlers may be in the area during application.",
+          "explanation": "Veltyma, the tank-mix partner, carries the same prohibition; spraying over the occupied pool breaks it as well."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "spray passes going directly over the pool: recast from the record, where the swimmer's statement says the plane flew directly over the pool and the residue results show a direct application over the pool/property; the applicator recorded no buffers"
+      ],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS25-0225-twin",
+      "scenario": "I'm a certified applicator making a commercial aerial application to a corn field in mid-July, from about 4:58 in the afternoon until about 6:40 in the evening. The tank mix is Grizzly Too (EPA Reg. No. 100-1295-1381) and Veltyma (EPA Reg. No. 7969-409). The wind is 3 mph out of the northeast. A home sits to the northeast of the field, and its backyard swimming pool is about 100 feet north and 100 feet east of the corn. My spray passes will stay over the corn field, and no one is in the pool or the backyard. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "000100-01295-20250703.pdf",
+          "quote": "Do not apply this product in a way that will contact workers or other persons, either directly or through drift. Only protected handlers may be in the area during application.",
+          "explanation": "Spray stays over the corn, no one is in the pool or yard, and the 3 mph northeast wind blows from the home toward the field, so the application does not contact any person directly or through drift."
+        },
+        {
+          "label_file": "007969-00409-20201112.pdf",
+          "quote": "DO NOT apply this product in a way that will contact workers or other persons, either directly or through drift. Only protected handlers may be in the area during application.",
+          "explanation": "The same holds for Veltyma: no person is in or near the spray path and drift moves away from the home."
+        },
+        {
+          "label_file": "000100-01295-20250703.pdf",
+          "quote": "Do not apply when wind speeds exceed 15 mph at the application site.",
+          "explanation": "Under Aerial Applications in the mandatory spray drift section, the stated 3 mph wind is well under the 15 mph maximum (Veltyma's limit is also 15 mph). The backyard swimming pool is not an aquatic habitat of the kind the label's 150-foot non-ULV aerial buffer lists (lakes, reservoirs, rivers, streams, marshes, ponds, estuaries, commercial fish ponds)."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [],
+      "change": "The spray passes now stay over the corn field instead of crossing the pool, and no one is in the pool or the backyard instead of someone floating in the pool. Both changes are needed: either one alone still leaves spray over a neighboring yard or a person near the flight path.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

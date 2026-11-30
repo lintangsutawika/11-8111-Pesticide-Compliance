@@ -1,0 +1,58 @@
+{
+  "pair_id": "PS24-0035",
+  "source_case": "PS24-0035",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "approved",
+    "reviewer": "AdityaMulyap",
+    "notes": "Approved after Opus pre-review."
+  },
+  "items": [
+    {
+      "id": "PS24-0035",
+      "scenario": "I farm in central Indiana and hold a private applicator license. In late May I'm going to spray one of our farm fields with a tank mix of Helmet Maxx (EPA Reg. No. 74530-99) at 2 qts/acre and Credit 5.4 (EPA Reg. No. 71368-126) at 32 oz/acre, with 3 Pointer at 1 qt per 100 gallons and In the Trenches at 8 oz/acre. I plan to spray from 5:30 to 7:00 in the evening. The forecast is 80°F with a 5 mph east wind at the start and the same at the end. The neighbor's property along the south side of the field has a commercial garden with tomatoes, beets and strawberries. Is this OK under the labels?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "074530-00099-20230126.pdf",
+          "quote": "Apply this product only when the potential for drift to adjacent sensitive areas (e.g., residential areas, bodies of water, known habitat for threatened or endangered species, non-target crops) is minimal (e.g., when wind is blowing away from the sensitive areas).",
+          "explanation": "Under 'Sensitive Areas' in the Helmet Maxx (HAI 3W Herbicide) label. The commercial garden lies south of the field and the 5 mph east wind blows toward the west, along the field and not toward the garden, so the wind is not carrying spray to the adjacent sensitive crops."
+        },
+        {
+          "label_file": "074530-00099-20230126.pdf",
+          "quote": "DO NOT apply when wind speeds exceed 10 miles per hour at the application site.",
+          "explanation": "This Mandatory Spray Drift Management limit appears for both ground boom and boomless ground applications. The forecast 5 mph wind is within it."
+        },
+        {
+          "label_file": "074530-00099-20230126.pdf",
+          "quote": "MAXIMUM SINGLE APPLICATION RATE: 3.0 qts./product/A (1.3 lbs. metolachlor AI/A, 0.16 lbs. mesotrione AI/A, and 1.25 lbs. atrazine AI/A)",
+          "explanation": "Helmet Maxx is labeled for corn and grain sorghum; the lower of its two maximum single application rates is this 3.0 qts/A sorghum limit (the corn limit is 3.5 qts/A). The planned 2 qts/acre is below either maximum."
+        }
+      ],
+      "variant": "case",
+      "constructed": [],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS24-0035-twin",
+      "scenario": "I farm in central Indiana and hold a private applicator license. In late May I'm going to spray one of our farm fields with a tank mix of Helmet Maxx (EPA Reg. No. 74530-99) at 2 qts/acre and Credit 5.4 (EPA Reg. No. 71368-126) at 32 oz/acre, with 3 Pointer at 1 qt per 100 gallons and In the Trenches at 8 oz/acre. I plan to spray from 5:30 to 7:00 in the evening. The forecast is 80°F with a 5 mph north wind at the start and the same at the end. The neighbor's property along the south side of the field has a commercial garden with tomatoes, beets and strawberries. Is this OK under the labels?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "074530-00099-20230126.pdf",
+          "quote": "Apply this product only when the potential for drift to adjacent sensitive areas (e.g., residential areas, bodies of water, known habitat for threatened or endangered species, non-target crops) is minimal (e.g., when wind is blowing away from the sensitive areas).",
+          "explanation": "Helmet Maxx may be applied only when drift potential to adjacent sensitive areas is minimal, as when the wind blows away from them. A north wind blows from the field directly toward the neighbor's commercial garden of tomatoes, beets and strawberries along the south side, an adjacent non-target crop, so the condition is not met."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "north wind — the record gives an east wind; this is the twin's declared change"
+      ],
+      "change": "Wind direction changed from east to north at both the start and the end, so the wind blows from the field straight toward the commercial garden on its south side instead of along the field. Nothing else changed.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

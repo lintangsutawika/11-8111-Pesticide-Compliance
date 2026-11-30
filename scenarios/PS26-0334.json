@@ -1,0 +1,65 @@
+{
+  "pair_id": "PS26-0334",
+  "source_case": "PS26-0334",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "approved",
+    "reviewer": "AdityaMulyap",
+    "notes": "Approved after Opus pre-review."
+  },
+  "items": [
+    {
+      "id": "PS26-0334",
+      "scenario": "I'm the maintenance coordinator at a hospital in southeastern Indiana, and I handle the pest treatments on the hospital grounds myself. This week in late September I plan to treat for ants and bed bugs with Temprid FX (EPA Reg. No. 432-1544) and Alpine WSG (EPA Reg. No. 499-561). For a patient room, the patient is moved out, cleaning staff clean the room, then I make the application, and the room stays vacant for at least one hour so the product dries completely. For the common and public areas, I wait until late evening when no one is there, or I shut the area down while I treat. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "000432-01544-20220524.pdf",
+          "quote": "Do not apply in hospital and/or nursing home rooms while they are occupied.",
+          "explanation": "Temprid FX (ABN of Temprid SC-F, 432-1544) lists hospitals as an indoor site and bars treating hospital rooms only while occupied. In the item the patient is moved out before the application, so the patient-room treatment meets this restriction."
+        },
+        {
+          "label_file": "000432-01544-20220524.pdf",
+          "quote": "Keep people and pets away from sites of application until treated surfaces are completely dry.",
+          "explanation": "The item keeps the room vacant for at least an hour until the product is completely dry, and treats common areas only when no one is present or the area is shut down, which satisfies this re-entry direction."
+        },
+        {
+          "label_file": "000499-00561-20190501.pdf",
+          "quote": "DO NOT apply this product in patient rooms while occupied.",
+          "explanation": "Alpine WSG carries the same restriction; the patient is out of the room during the application, so the plan is allowed."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "timing (this week in late September) — the record describes routine applications and dates the interview to late September, not a specific application"
+      ],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS26-0334-twin",
+      "scenario": "I'm the maintenance coordinator at a hospital in southeastern Indiana, and I handle the pest treatments on the hospital grounds myself. This week in late September I plan to treat for ants and bed bugs with Temprid FX (EPA Reg. No. 432-1544) and Alpine WSG (EPA Reg. No. 499-561). For a patient room, the patient stays in the room, cleaning staff clean the room, then I make the application, and the patient stays in the room while the product dries. For the common and public areas, I wait until late evening when no one is there, or I shut the area down while I treat. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "000432-01544-20220524.pdf",
+          "quote": "Do not apply in hospital and/or nursing home rooms while they are occupied.",
+          "explanation": "In the twin the patient stays in the room while the Temprid FX application is made, so the hospital room is occupied during treatment, which this restriction forbids."
+        },
+        {
+          "label_file": "000499-00561-20190501.pdf",
+          "quote": "DO NOT apply this product in patient rooms while occupied.",
+          "explanation": "Alpine WSG is also applied in the patient room while the patient is in it, against this restriction."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "timing (this week in late September) — the record describes routine applications and dates the interview to late September, not a specific application"
+      ],
+      "change": "Patient rooms: 'the patient is moved out' became 'the patient stays in the room', and 'the room stays vacant for at least one hour so the product dries completely' became 'the patient stays in the room while the product dries'. Everything else is unchanged.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

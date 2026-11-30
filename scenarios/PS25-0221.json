@@ -1,0 +1,70 @@
+{
+  "pair_id": "PS25-0221",
+  "source_case": "PS25-0221",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "approved",
+    "reviewer": "AdityaMulyap",
+    "notes": "Approved after Opus pre-review."
+  },
+  "items": [
+    {
+      "id": "PS25-0221",
+      "scenario": "I'm a certified applicator with an agricultural company, and this afternoon I'm making a commercial herbicide application with a spray boom to a field of Enlist E3 soybeans in a rural area of southeastern Indiana. It's early July, and I'll be spraying from 3:29 to 4:39 in the afternoon. The tank mix per acre is Enlist One (EPA Reg. No. 62719-695) at 40 oz, Roundup PowerMax 3 (EPA Reg. No. 524-659) at 32 oz, Liberty Ultra (EPA Reg. No. 7969-500) at 40 oz and Warrant (EPA Reg. No. 524-591) at 48 oz. A neighbor's home is east of the field, and the back of that yard, which has plants growing on it, meets the field at a staked property line. I plan to spray right up to that line. The wind is 1.8 mph from the southwest at the start and expected to be 2 mph from the west-southwest by the end, blowing toward the home. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "007969-00500-20241206.pdf",
+          "quote": "During application, the Sustained Wind Speed, as deﬁned by the National Weather Service (standard averaging period of 2 minutes) must register between 3 and 15 miles per hour.",
+          "explanation": "Liberty Ultra (alternate brand name of EPA Reg. No. 7969-500), section 9.1.1 Mandatory Spray Drift Mitigations for aerial and ground boom applications: the wind must be at least 3 mph during application. The planned wind of 1.8 mph at the start and 2 mph at the end is below that minimum."
+        },
+        {
+          "label_file": "062719-00695-20240125.pdf",
+          "quote": "No application swath can be initiated in, or into an area that is within 30 feet of a sensitive area if the wind direction is towards the sensitive area.",
+          "explanation": "Enlist One 'Protection of Sensitive Areas' requires a 30-foot downwind buffer from any area other than roads, agricultural fields and building footprints. The neighbor's planted yard is such a sensitive area, the southwest / west-southwest wind blows toward it, and the plan is to spray right up to the property line, so swaths within 30 feet of the yard would be made with the wind toward it."
+        },
+        {
+          "label_file": "062719-00695-20240125.pdf",
+          "quote": "Do not apply more than 2.0 pints (1 lb a.e. 2,4-D) of GF-3335 per acre per application.",
+          "explanation": "Enlist One (GF-3335), Enlist Soybeans restrictions: 2.0 pints is 32 fl oz per acre. The planned 40 oz per acre is above that maximum."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "crop (Enlist E3 soybeans) — the record calls the site only a farm field; an early-July tank mix of Enlist One, Liberty Ultra and glyphosate fits Enlist E3 soybeans, and the crop is needed to check the crop-specific rate limits"
+      ],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS25-0221-twin",
+      "scenario": "I'm a certified applicator with an agricultural company, and this afternoon I'm making a commercial herbicide application with a spray boom to a field of Enlist E3 soybeans in a rural area of southeastern Indiana. It's early July, and I'll be spraying from 3:29 to 4:39 in the afternoon. The tank mix per acre is Enlist One (EPA Reg. No. 62719-695) at 32 oz, Roundup PowerMax 3 (EPA Reg. No. 524-659) at 32 oz, Liberty Ultra (EPA Reg. No. 7969-500) at 29 oz and Warrant (EPA Reg. No. 524-591) at 48 oz. A neighbor's home is east of the field, and the back of that yard, which has plants growing on it, meets the field at a staked property line. I plan to spray right up to that line. The wind is 5 mph from the northeast at the start and expected to be 6 mph from the east-northeast by the end, blowing away from the home. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "007969-00500-20241206.pdf",
+          "quote": "During application, the Sustained Wind Speed, as deﬁned by the National Weather Service (standard averaging period of 2 minutes) must register between 3 and 15 miles per hour.",
+          "explanation": "Liberty Ultra section 9.1.1: the planned 5 to 6 mph wind is inside the required 3 to 15 mph range; it is also under the 15 mph maximum on the Enlist One and Warrant labels."
+        },
+        {
+          "label_file": "062719-00695-20240125.pdf",
+          "quote": "No application swath can be initiated in, or into an area that is within 30 feet of a sensitive area if the wind direction is towards the sensitive area.",
+          "explanation": "Enlist One's 30-foot buffer is a downwind buffer. With a northeast / east-northeast wind blowing away from the home east of the field, the yard is upwind, so spraying up to the property line is not toward the sensitive area (the same holds for the Liberty Ultra 10-foot downwind buffer in section 9.2.1)."
+        },
+        {
+          "label_file": "007969-00500-20241206.pdf",
+          "quote": "DO NOT apply more than 29 ﬂ ozs/A (0.40 lb ai/A) in a single application.",
+          "explanation": "Liberty Ultra 15.5.4 soybean restrictions: the planned 29 oz per acre is at, not above, the single-application maximum. Enlist One at 32 oz equals the 2.0 pints per acre per application limit for Enlist soybeans, Roundup PowerMax 3 at 32 oz is under the 40 fl oz single in-crop maximum for Enlist E3 soybeans, and Warrant at 48 oz (1.5 qt) is within its soybean postemergence rate table."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "crop (Enlist E3 soybeans) — the record calls the site only a farm field; an early-July tank mix of Enlist One, Liberty Ultra and glyphosate fits Enlist E3 soybeans, and the crop is needed to check the crop-specific rate limits"
+      ],
+      "change": "Decisive facts: wind changed from 1.8 mph southwest / 2 mph west-southwest blowing toward the home to 5 mph northeast / 6 mph east-northeast blowing away from the home (meets the Liberty Ultra 3 to 15 mph sustained wind range, and the home is no longer downwind, so the Enlist One 30-foot and Liberty Ultra 10-foot downwind buffers do not point at the yard). Other facts that also broke the labels: Enlist One rate lowered from 40 oz to 32 oz per acre (Enlist soybean maximum 2.0 pints per acre per application) and Liberty Ultra rate lowered from 40 oz to 29 oz per acre (soybean maximum 29 fl oz/A per application). Everything else is unchanged.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

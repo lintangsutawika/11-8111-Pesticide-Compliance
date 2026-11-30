@@ -1,0 +1,58 @@
+{
+  "pair_id": "PS24-0214",
+  "source_case": "PS24-0214",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "approved",
+    "reviewer": "AdityaMulyap",
+    "notes": "Approved after Opus pre-review."
+  },
+  "items": [
+    {
+      "id": "PS24-0214",
+      "scenario": "I help on my dad's cattle farm in a rural area of east-central Indiana. In mid-June I'm going to spray the fence line along the east side of a neighbor's home property; our farm surrounds his property on three sides, with a road along its north side. The fence is ours and sits about 8 inches on our side of the property line. I'm using Crossbow (EPA Reg. No. 62719-260-55467) on the brush and broadleaf vegetation growing thick in the fence line, and I plan to spray along both sides of the fence, including the strip on my neighbor's side, where his Rose-of-Sharon and other ornamental plants are planted near the fence. There's a light breeze of about 5 mph out of the west. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "062719-00260-20091106.pdf",
+          "quote": "Do not apply Crossbow directly to, or otherwise permit it to come into direct contact with cotton, grapes, tobacco, vegetable crops, citrus, flowers, fruit or ornamental trees, or other desirable broadleaf plants and do not permit spray mists containing it to drift onto them.",
+          "explanation": "The plan is to spray the strip on the neighbor's side of the fence, where his Rose-of-Sharon and other ornamentals are planted near the fence. Spraying that strip puts Crossbow directly onto or into contact with ornamental and other desirable broadleaf plants, which this binding restriction prohibits."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "spraying both sides of the fence - the neighbor reported being told both sides were sprayed, while the applicator said he did not intend to spray across the property line; the record does not settle it",
+        "the job limited to the east fence line - the record says fence lines on three sides of the property were sprayed; the east line is the one with the ornamentals the record describes",
+        "wind of about 5 mph out of the west - the record gives no weather"
+      ],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS24-0214-twin",
+      "scenario": "I help on my dad's cattle farm in a rural area of east-central Indiana. In mid-June I'm going to spray the fence line along the east side of a neighbor's home property; our farm surrounds his property on three sides, with a road along its north side. The fence is ours and sits about 8 inches on our side of the property line. I'm using Crossbow (EPA Reg. No. 62719-260-55467) on the brush and broadleaf vegetation growing thick in the fence line, and I plan to spray only the vegetation on our side of the fence, not the strip on my neighbor's side, where his Rose-of-Sharon and other ornamental plants are planted near the fence. There's a light breeze of about 5 mph out of the west. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "062719-00260-20091106.pdf",
+          "quote": "Do not apply Crossbow directly to, or otherwise permit it to come into direct contact with cotton, grapes, tobacco, vegetable crops, citrus, flowers, fruit or ornamental trees, or other desirable broadleaf plants and do not permit spray mists containing it to drift onto them.",
+          "explanation": "Only the vegetation on the farm's side of the fence is sprayed, so the spray is not put on the ornamentals on the neighbor's side, and with a west wind any mist moves east onto the farm, away from them."
+        },
+        {
+          "label_file": "062719-00260-20091106.pdf",
+          "quote": "Do not apply at wind speeds greater than 10 mph. Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for nontarget species, nontarget crops) within 250 feet downwind.",
+          "explanation": "The 5 mph wind is under the 10 mph limit. A west wind at the east fence line blows east onto the family farm, so the neighbor's home property is upwind and no sensitive area is described downwind. Fence rows are a listed use site on this label."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "the job limited to the east fence line - the record says fence lines on three sides of the property were sprayed; the east line is the one with the ornamentals the record describes",
+        "wind of about 5 mph out of the west - the record gives no weather"
+      ],
+      "change": "The spray plan changed from both sides of the fence, including the neighbor's strip where the ornamentals grow, to only the vegetation on the farm's side of the fence. Nothing else changed.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

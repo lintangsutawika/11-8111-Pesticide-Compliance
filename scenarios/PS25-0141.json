@@ -1,0 +1,60 @@
+{
+  "pair_id": "PS25-0141",
+  "source_case": "PS25-0141",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "approved",
+    "reviewer": "AdityaMulyap",
+    "notes": "Approved after Opus pre-review."
+  },
+  "items": [
+    {
+      "id": "PS25-0141",
+      "scenario": "I farm a narrow, roughly 2-acre field in a rural area of southern Indiana that is going to soybeans. In late April we're spraying it ahead of planting, as part of a run from about 11:55 a.m. to 12:58 p.m. that also covers some of our other fields nearby. The tank mix is Roundup PowerMax (EPA Reg. No. 524-659), 2,4-D LV6 (EPA Reg. No. 42750-20) and Boundary 6.5EC (EPA Reg. No. 100-1162). The wind is 6 mph from the north-northwest. The field sits between a state highway on its east side and a dead-end lane on its west side. Across the lane to the west is a neighbor's field that has nothing planted in it yet. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "042750-00020-20240618.pdf",
+          "quote": "DO NOT apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors on-target deposition and are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for nontarget species, nontarget crops) within 250 feet downwind.",
+          "explanation": "The 6 mph wind is under the 15 mph limit. A north-northwest wind carries spray to the south-southeast, away from the neighbor's field to the west, and that field has no crop in it, so no nontarget crop or other sensitive area is described within 250 feet downwind."
+        },
+        {
+          "label_file": "042750-00020-20240618.pdf",
+          "quote": "DO NOT apply under circumstances where spray drift may occur to food, forage, or other plantings that might be damaged or crops thereof rendered unfit for sale, use or consumption.",
+          "explanation": "No plantings are described next to the field: the neighbor's field across the lane has nothing planted in it, and the wind carries spray away from it. The 2,4-D LV6 label also allows preplant burndown on soybean ground, and the 6 mph wind is within the 15 mph ground limits on the Boundary 6.5EC label."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "the spraying is ahead of planting soybeans - the record calls it a small field of soybeans sprayed in late April but does not say whether the soybeans were planted yet"
+      ],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS25-0141-twin",
+      "scenario": "I farm a narrow, roughly 2-acre field in a rural area of southern Indiana that is going to soybeans. In late April we're spraying it ahead of planting, as part of a run from about 11:55 a.m. to 12:58 p.m. that also covers some of our other fields nearby. The tank mix is Roundup PowerMax (EPA Reg. No. 524-659), 2,4-D LV6 (EPA Reg. No. 42750-20) and Boundary 6.5EC (EPA Reg. No. 100-1162). The wind is 6 mph from the east. The field sits between a state highway on its east side and a dead-end lane on its west side. Across the lane to the west is a neighbor's field where cantaloupe plants have just been set out. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "042750-00020-20240618.pdf",
+          "quote": "DO NOT apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors on-target deposition and are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for nontarget species, nontarget crops) within 250 feet downwind.",
+          "explanation": "An east wind blows from the sprayed field straight across the narrow lane into the neighbor's newly set cantaloupes, a nontarget crop directly downwind and well within 250 feet, so this condition for applying 2,4-D LV6 is not met."
+        },
+        {
+          "label_file": "042750-00020-20240618.pdf",
+          "quote": "DO NOT apply under circumstances where spray drift may occur to food, forage, or other plantings that might be damaged or crops thereof rendered unfit for sale, use or consumption. Susceptible crops include, but are not limited to cotton, okra, flowers, grapes (in growing stage), fruit trees (foliage), soybeans (vegetative stage), ornamentals, sunflowers, tomatoes, beans, and other vegetables, or tobacco.",
+          "explanation": "Cantaloupe is a vegetable food crop, and with the wind blowing toward it from the sprayed field, spray drift may occur to it, which this sentence prohibits."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "the spraying is ahead of planting soybeans - the record calls it a small field of soybeans sprayed in late April but does not say whether the soybeans were planted yet"
+      ],
+      "change": "Two decisive facts changed: the wind direction from north-northwest (away from the neighbor's field) to east (toward it), and the neighbor's field from unplanted to having cantaloupe plants just set out. Nothing else changed.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

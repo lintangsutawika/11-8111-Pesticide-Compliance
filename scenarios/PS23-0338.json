@@ -1,0 +1,61 @@
+{
+  "pair_id": "PS23-0338",
+  "source_case": "PS23-0338",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "approved",
+    "reviewer": "AdityaMulyap",
+    "notes": "Approved after Opus pre-review."
+  },
+  "items": [
+    {
+      "id": "PS23-0338",
+      "scenario": "I'm a registered technician with a right-of-way vegetation management company in northern Indiana, working under our company's certified applicator. The county has contracted us to control small brush in a vegetated drainage ditch that runs east to west down the center of a 130-foot-wide county easement. The tank mix is Milestone (EPA Reg. No. 62719-519) and Platoon (EPA Reg. No. 228-145). We'll start at 1:20 in the afternoon in late August. The forecast is 88°F with a 10 mph wind from the southwest. A county road runs along the south side of the easement. On the north side is a home whose yard is open to the ditch, with a vegetable garden (tomatoes, peppers, beans and kale) about 40 feet from the brush on the ditch bank, a raspberry patch and some asparagus near the property line, a fig planting, and a couple of mature mulberry trees along the property line. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "000228-00145-20150730.pdf",
+          "quote": "Do not apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for nontarget species, nontarget crops) within 250 feet downwind.",
+          "explanation": "This is the Wind Speed requirement in the Spray Drift Management section of the Platoon label (filed as Weedestroy AM-40). A southwest wind blows from the ditch toward the home and its vegetable garden on the north side, and the garden is only about 40 feet from the brush being sprayed, so a residential area with nontarget crops is within 250 feet downwind. The 10 mph speed is under 15 mph, but the direction condition is not met, so Platoon may not be applied."
+        },
+        {
+          "label_file": "062719-00519-20210204.pdf",
+          "quote": "Avoiding Injury to Non-Target Plants: Do not aerially apply Milestone within 50 feet of a border downwind (in the direction of wind movement), or allow spray drift to come in contact with any broadleaf crop or other desirable broadleaf plants, including, but not limited to, alfalfa, cotton, dry beans, flowers, grapes, lettuce, potatoes, radishes, soybeans, sugar beets, sunflowers, tobacco, tomatoes or other broadleaf or vegetable crop, fruit trees, ornamental plants, or soil where sensitive crops are growing or will be planted.",
+          "explanation": "Milestone may not be applied in a way that allows drift to reach desirable broadleaf plants such as tomatoes, beans and other vegetable crops or fruit trees. Spraying with the wind blowing from the ditch toward a vegetable garden about 40 feet away, raspberries, a fig planting and mulberry trees would allow that drift."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "wind speed of 10 mph — taken from the applicator's own report; the nearest official station, 12 miles away, recorded 8 to 15 mph, also from the southwest"
+      ],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS23-0338-twin",
+      "scenario": "I'm a registered technician with a right-of-way vegetation management company in northern Indiana, working under our company's certified applicator. The county has contracted us to control small brush in a vegetated drainage ditch that runs east to west down the center of a 130-foot-wide county easement. The tank mix is Milestone (EPA Reg. No. 62719-519) and Platoon (EPA Reg. No. 228-145). We'll start at 1:20 in the afternoon in late August. The forecast is 88°F with a 10 mph wind from the northeast. A county road runs along the south side of the easement. On the north side is a home whose yard is open to the ditch, with a vegetable garden (tomatoes, peppers, beans and kale) about 40 feet from the brush on the ditch bank, a raspberry patch and some asparagus near the property line, a fig planting, and a couple of mature mulberry trees along the property line. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "000228-00145-20150730.pdf",
+          "quote": "Do not apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for nontarget species, nontarget crops) within 250 feet downwind.",
+          "explanation": "With a 10 mph northeast wind, the speed is under the Platoon 15 mph limit and the home and garden on the north side are upwind of the ditch. Downwind (southwest) the item names only the rest of the easement and a county road, which are not sensitive areas, so the Platoon wind requirement is met."
+        },
+        {
+          "label_file": "062719-00519-20210204.pdf",
+          "quote": "Avoiding Injury to Non-Target Plants: Do not aerially apply Milestone within 50 feet of a border downwind (in the direction of wind movement), or allow spray drift to come in contact with any broadleaf crop or other desirable broadleaf plants, including, but not limited to, alfalfa, cotton, dry beans, flowers, grapes, lettuce, potatoes, radishes, soybeans, sugar beets, sunflowers, tobacco, tomatoes or other broadleaf or vegetable crop, fruit trees, ornamental plants, or soil where sensitive crops are growing or will be planted.",
+          "explanation": "The item describes no aerial application, and with the wind blowing away from the garden, raspberries, fig and mulberry trees toward the road, the plan does not let Milestone drift onto desirable broadleaf plants."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "wind speed of 10 mph — taken from the applicator's own report; the nearest official station, 12 miles away, recorded 8 to 15 mph",
+        "wind from the northeast — the record gives a southwest wind; this is the twin's declared change"
+      ],
+      "change": "Wind direction changed from southwest to northeast, so the wind blows from the home and garden across the ditch toward the county road instead of toward the home. Nothing else changed.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

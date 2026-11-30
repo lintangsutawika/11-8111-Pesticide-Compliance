@@ -3,9 +3,9 @@
   "source_case": "PS24-0248",
   "job": "scenario-writer-gpt55",
   "review": {
-    "status": "pending",
-    "reviewer": "",
-    "notes": ""
+    "status": "rejected",
+    "reviewer": "AdityaMulyap",
+    "notes": "Case is fine. Proceed twin's east wind blows onto the farm field next door, whose crop is not stated; if it counts as a nontarget crop within 250 ft, proceed fails."
   },
   "items": [
     {

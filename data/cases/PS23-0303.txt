@@ -1,0 +1,152 @@
+                    This record was generated on November 30, 2026, 10:26 AM EST. Information displayed may contain errors or omissions.
+                                     Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS23-0303
+    Agency         Office of Indiana State Chemist
+
+  Department       Pesticide
+
+   Originated      08/11/2023
+
+  Assigned To      Melissa D. Rosch
+
+    Status         Closed
+
+
+Involved Parties
+              Complainant             Keith Loudenber
+             Respondent               Valparaiso, IN 46385
+
+              Respondent              Ryan E Wisler
+                                      Laporte, IN 46350
+
+
+
+Overviews
+  02/24/2024 Investigation Summary
+             On August 9, 2023, the complainant Keith Loundenber contacted the Office of Indiana State Chemist (OISC) to make a report of a
+             possible beehive contamination. Mr. Loundenber stated there was a herbicide application nearby and was concerned about his
+             beehive being contaminated. I sampled a portion of the beehive and the OISC Pesticide Residue Laboratory Report confirmed
+             there was no contamination.
+                Submitted By:                     Melissa D. Rosch
+                Role:                             Investigator
+
+  02/26/2024 Disposition Summary
+             No violation of the Indiana Pesticide Use and Application Law was documented at this time. The case was documentary only.
+                Submitted By:                     George Saxton
+                Role:                             Compliance Officer
+
+
+Chronology of Events
+  08/09/2023 Investigator Called Complainant
+                Activity
+                    I spoke to the complainant and scheduled a site visit.
+                Original Event:                   Investigation Activity (Pesticide) #6867
+                Subject:                          Keith Loudenber
+                Submitted By:                     Melissa D. Rosch
+
+  08/10/2023 Intake Referral Filed
+                 Complainant stated he believes his bee hives may have been drifted on by an adjacent herbicide application, possibly Nipsco
+                 subcontractor Asplundh. Complainant stated he is listed on Driftwatch.
+                Original Event:                   Intake Referral (Pesticide) #3181
+                Complainant:                      Keith Loudenber
+                Respondent:                       Unknown
+                Entered By:                       Melissa D. Rosch
+                Submitted By:                     Joseph D. Becovitz
+
+  08/11/2023 Case Created
+             Original Event:                      Case PS23-0303
+             Submitted By:                        Joseph D. Becovitz
+             Assigned To:                         Melissa D. Rosch
+
+  08/21/2023 Investigator Called Applicator
+            Activity
+                I spoke with Ryan Wisler regarding a possible drift onto the complainant's beehive. Mr. Wisler stated he does not believe they
+                were close enough for the spot-spray application to be drifting onto the complainant's property. After I reviewed the map of
+                the area, I believe that to be a true statement. There appears to be a significant amount of trees between the spray area and
+                beehives. Mr. Wisler stated they were spraying Garlon 3A EPA Reg# 62719-37 Active Ingredient Triclopyr and Milestone EPA
+                Reg# 62719-619 Active Ingredient Aminopyralid. I did speak with the Office of Indiana State Chemist (OISC) lab manager
+                regarding the complainant's concern for the honey contamination and we decided to submit a sample for residue testing.
+                       Attachments
+
+
+
+
+                              File 141799
+
+            Original Event:                 Investigation Activity (Pesticide) #7095
+            Subject:                        Ryan E Wisler
+            Submitted By:                   Melissa D. Rosch
+
+08/23/2023 Residue Samples Collected
+           Original Event:         Residue Collection #276542 (23-4-0686 4)
+           Client:                 Keith Loudenber
+           Submitted By:           Melissa D. Rosch
+           Sample:                 23-4-0686 4 | Honey; Comp; OFF-T
+
+08/24/2023 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #782
+           Submitted By:             Melissa D. Rosch
+           Target Analyte:           Garlon 3A
+           Target Analyte:           Milestone
+           PPLS Labels:              062719-00037-20160225.pdf
+                                       https://www3.epa.gov/pesticides/chem_search/ppls/062719-00037-20160225.pdf
+
+                                            062719-00619-20090713.pdf
+                                              https://www3.epa.gov/pesticides/chem_search/ppls/062719-00619-20090713.pdf
+
+
+02/02/2024 Received Residue Lab Report Current
+           First Page of Lab Report
+
+
+
+
+            Original Event:                 Residue Lab Report #288204 (276542-R2094)
+            Submitted By:                   SYSTEM
+            Lab Report:                     Lab Report 276542-R2094.pdf
+
+02/26/2024 Case Closed; No Violation
+              No violation of the Indiana Pesticide Use and Application Law was documented at this time.
+            Original Event:                 Compliance Activity #2043
+            Primary:                        Keith Loudenber
+            Secondary:                      Ryan E Wisler
+            Submitted By:                   George Saxton
+
+02/27/2024 Notice of Case Closure Mailed to Complainant
+           Original Event:          Outgoing Mail #3138
+           To:                      Keith Loudenber
+           Submitted By:            Jacob A. Hatfield
+           Enclosed:                Notice of Case Closure
+           Attachments:             File 141957; PS23-0303 - Keith Loudenber - Case Closed Letter 2-27-2024.docx
+                                       https://ocm.oisc.purdue.edu/p/f/i/6QL/19yJ/1dsK/AVD/TppoLQgyTjbW3urdiPwqN37B6UFbC
+                                           m4LI0WDsLGdod4-
+
+
+02/27/2024 Notice of Case Closure Mailed to Applicator
+             Original Event:                   Outgoing Mail #3139
+             To:                               Ryan E Wisler
+             Submitted By:                     Jacob A. Hatfield
+             Enclosed:                         Notice of Case Closure
+             Attachments:                      File 141958; PS23-0303 - Ryan E. Wisler - Case Closed Letter 2-27-2024.docx
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6QL/19yJ/1dsL/AVE/Gn24JBqQEvrhpQEs.ihETpPRfwjfxObX
+                                                      ThTNx5u8OxQ-
+
+
+
+Chain of Custody
+  08/24/2023 Sample 23-4-0686 4
+             Original Event:                   Chain of Custody #8417 (23-4-0686 4)
+             08/23/2023 08:28:                 Sample Collected by Melissa D. Rosch (Intact)
+             08/24/2023 10:29:                 Sample Delivered to Vicki L. Vauters (Intact)
+             08/24/2023 10:29:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 11/30/2026)
+No holds found
+
+
+                 This record was generated on November 30, 2026, 10:26 AM EST. Information displayed may contain errors or omissions.
+                                  Official records may only be obtained directly from the Office of Indiana State Chemist.
+

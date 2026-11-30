@@ -1,0 +1,353 @@
+                    This record was generated on November 30, 2026, 10:32 AM EST. Information displayed may contain errors or omissions.
+                                     Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS23-0292
+    Agency         Office of Indiana State Chemist
+
+  Department       Pesticide
+
+   Originated      08/01/2023
+
+  Assigned To      Andrew R. Roth
+
+     Status        Closed
+
+
+Involved Parties
+              Complainant             Alisha Bailey
+                                      Portland, IN 47371
+
+              Respondent              Aero Ag LLC DBA Prairie Flying SVC
+                                      Portland, IN 47371
+
+              Respondent              John W Lewellen
+                                      Portland, IN 47371
+
+
+
+Overviews
+  12/01/2023 Investigation Summary
+             I responded to a complaint of off-target pesticide movement from an aerial application to people and objects at the property of
+             Alisha Bailey. The plane reportedly flew over the Bailey pasture while spraying two adjacent corn fields.
+                I collected a shirt and swab samples from several hard surfaces in the pasture and near the house where Mrs. Bailey and her
+                daughter were during the application.
+                I contacted Wade Lewellen, of Aero Ag, who confirmed he sprayed the fields with Trivapro Fungicide.
+                The OISC Residue Lab detected the three fungicide active ingredients from the application in all of the samples collected.
+                Submitted By:                     Andrew R. Roth
+                Role:                             Investigator
+
+  12/04/2023 Disposition Summary
+             Aero Ag LLC DBA Prairie Flying SVC and John W. Lewellen were warned for violation of section 65(2) of the Indiana Pesticide Use
+             and Application Law for failure to follow label directions regarding drift to people. Consideration was given to the fact this was
+             their first violation of similar nature.
+                Submitted By:                     George Saxton
+                Role:                             Compliance Officer
+
+
+Chronology of Events
+  08/01/2023 Intake Referral Filed
+                 Complainant stated an aerial application made adjacent to her property drifted onto her property and person(s) on her
+                 property.
+                Original Event:                   Intake Referral (Pesticide) #3170
+                Complainant:                      Alisha Bailey
+                Respondent:                       Aero Ag LLC DBA Prairie Flying SVC
+                Submitted By:                     Joseph D. Becovitz
+                Assigned To:                      Andrew R. Roth
+
+  08/01/2023 Case Created
+             Original Event:                      Case PS23-0292
+             Submitted By:                        Joseph D. Becovitz
+             Assigned To:                         Andrew R. Roth
+
+  08/02/2023 Investigator Met with Complainant
+           Interaction
+               On August 1, I spoke with Alisha Bailey who reported a plane sprayed her pasture while making an aerial application to corn
+               fields to the northeast and southeast of her property. She indicated she did not know why the plane was flying over the
+               pasture between her house and a wooded area to the east but it spooked her horses. She indicated she was outside at the
+               time and felt the spray while standing between the garage and the house.
+
+               On August 2, I met Mrs. Bailey at her property on the north side of CR650S in Jay County. She showed me where she was
+               standing, near a flag pole by the garage, on July 31 when she observed the plane spraying a field northeast of her property. It
+               flew over the pasture and, after being hit by the spray, Mrs. Bailey reportedly went to notify her neighbor on the other side of
+               the woods to the east (See Case PS23-0293). Concerned for the various animals on her property and not knowing what was
+               being applied, she reportedly called the Sheriff's Department to report the incident. Mrs. Bailey stated she could not provide
+               the work shirt she was wearing during the application but her daughter was outside for a short time while the plane was
+               spraying and may also have been contacted by the spray. She provided the shirt her daughter was wearing when the
+               application was made.
+
+               We walked the pasture and identified several hard surfaces from which to collect swab samples. I photographed the site and
+               collected the following samples for analysis by the OISC Residue Lab:
+
+               -trip blank
+               -control swab
+               -swab from flag pole near garage where Mrs. Bailey and her daughter were standing
+               -swab from truck windshield which was parked in front of garage
+               -swab from small hut in pasture
+               -swab from plastic jug in pasture
+               -swab from vegetation in pasture
+               -swab from corn in target field
+               -shirt worn by daughter
+                     Attachments
+
+
+
+
+                             File 138267
+
+           Photographs
+               Photos of the site and an aerial photo.
+                     Attachments
+
+
+
+
+                             File 138236          File 130824         File 130825          File 130826         File 130827         File 130828
+
+
+
+
+                             File 130829          File 130830
+
+           Original Event:                  Investigation Activity (Pesticide) #6591
+           Subject:                         Alisha Bailey
+           Submitted By:                    Andrew R. Roth
+
+08/02/2023 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #1740
+           Client:                   Alisha Bailey
+           Firm Representative:      Alisha Bailey
+           Submitted By:             Andrew R. Roth
+           Photos:
+                                                File 130831
+
+08/02/2023 Residue Samples Collected
+           Original Event:         Residue Collection #274405 (23-4-0809 6)
+           Client:                 Alisha Bailey
+           Submitted By:           Andrew R. Roth
+           Sample:                 23-4-0809 6 | Swab (Acetone); Trip Blank
+           Sample:                 23-4-0810 6 | Swab (Acetone); Ctrl; OFF-T
+           Sample:                 23-4-0811 0 | Swab (Acetone); Grab; OFF-T, flag pole
+           Sample:                 23-4-0812 3 | Swab (Acetone); Grab; OFF-T, truck windshield
+           Sample:                 23-4-0813 4 | Swab (Acetone); Grab; OFF-T, pasture hut
+           Sample:                 23-4-0814 7 | Swab (Acetone); Grab; OFF-T, pasture jug
+           Sample:                 23-4-0815 2 | Swab (Acetone); Grab; OFF-T, pasture vegetation
+           Sample:                 23-4-0816 8 | Swab (Acetone); Grab; Target
+           Sample:                 23-4-0817 5 | Clothing; Grab; OFF-T
+
+08/03/2023 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #769
+           Submitted By:             Andrew R. Roth
+           Target Analyte:           Trivapro
+           PPLS Labels:              000100-01613-20211215.pdf
+                                        https://www3.epa.gov/pesticides/chem_search/ppls/000100-01613-20211215.pdf
+
+
+08/14/2023 Investigator Received Fax/Email from Applicator
+           Communication
+               On August 2, after the on-site investigation, I contacted Wade Lewellen, of Aero Ag, and informed him of the complaint. He
+               confirmed he sprayed the split field near the Bailey property on July 31. Mr. Lewellen reported the farm consisted of two
+               fields, a large field on the north side of the county road and a smaller field on the south side of the road. He indicated the
+               larger field northeast of the Bailey property was sprayed primarily in north-south swaths.
+           Records
+               On August 14, I received application information from Mr. Lewellen which indicated he sprayed the 88-acres of corn with
+               Trivapro Fungicide (EPA Reg#100-1613), active ingredients benzovindiflupyr, azoxystrobin and propiconazole, from 420pm-
+               515pm on July 31. Winds were reported as blowing from the north-northeast (30 degrees) at 5mph at the start of the
+               application and 6mph at the end of the application. Winds from the northeast would be blowing toward the Bailey pasture
+               from the adjacent field.
+                     Attachments
+                         File 138237; 23-0292PI.pdf
+                            https://ocm.oisc.purdue.edu/p/f/i/6QL/19kB/1bUq/zXD/Yz8wMbfEy_Ss9cjANN6PwkOn1Z_0uG9PNJ88nnEuix4-
+
+           Original Event:                  Investigation Activity (Pesticide) #6953
+           Subject:                         Aero Ag LLC DBA Prairie Flying SVC
+           Submitted By:                    Andrew R. Roth
+
+08/18/2023 Received Residue Lab Report Current
+           Investigatory Summary
+               The OISC Residue Lab analyzed the swab samples for the three fungicide active ingredients in Trivapro which was reportedly
+               applied to the corn fields at the site. All three active ingredients, benzovindiflupyr, azoxystrobin and propiconazole, were
+               detected in all samples collected from the Bailey property, including the shirt Mrs. Bailey's daughter was wearing during the
+               application.
+           First Page of Lab Report
+
+
+
+
+           Original Event:                  Residue Lab Report #276327 (274405-R1641)
+           Submitted By:                    SYSTEM
+           Lab Report:                      Lab Report 274405-R1641.pdf
+
+11/30/2023 Online Investigation Activity
+           Trivapro
+               The evidence at the site and the lab results support that the fungicide active ingredients applied by Mr. Lewellen moved off-
+               target to people and objects on the Bailey property. The Trivapro label reads, in part, "Do not apply this product in a way that
+               will contact workers or other persons, either directly or through drift." It further states, "Do not apply when conditions favor
+               drift beyond the target area."
+                      Attachments
+                          File 138270; Trivapro.pdf
+                             https://ocm.oisc.purdue.edu/p/f/i/6QL/19kB/1bXO/zYa/Dk1nmZP2cCEzbIVlAPee2oUwGWS.i5YkLam_EafxMRY-
+
+           Original Event:                  Investigation Activity (Pesticide) #6963
+           Submitted By:                    Andrew R. Roth
+
+12/04/2023 Judgement; Warning
+           Warning
+               Aero Ag LLC DBA Prairie Flying SVC and John W. Lewellen were warned for violation of section 65(2) of the Indiana Pesticide
+               Use and Application Law for failure to follow label directions regarding drift to people. Consideration was given to the fact this
+               was their first violation of similar nature.
+           Original Event:                  Judgement #1622
+           Primary:                         Aero Ag LLC DBA Prairie Flying SVC
+           Secondary:                       John W Lewellen
+           Submitted By:                    George Saxton
+           Legal Citation:                  IC 15-16-5-65(2)
+
+01/08/2024 Notice of Enforcement Mailed to Target
+           Original Event:         Outgoing Mail #2965
+           To:                     Aero Ag LLC DBA Prairie Flying SVC
+           Submitted By:           Jacob A. Hatfield
+           USPS:                   7021 2720 0003 1615 2038
+           Enclosed:               Notice of Enforcement
+           Attachments:                  File 139344; PS23-0292EL WRN ~ Aero Ag LLC dba Prairie Flying Svc.docx
+                                            https://ocm.oisc.purdue.edu/p/f/i/6QL/19kB/1coi/Afu/nW4PNl_XYg2gXoiMb4xi09zk2hZRDDSl
+                                                DKYUmqXBkco-
+
+
+01/08/2024 Notice of Enforcement Mailed to Target
+           Original Event:         Outgoing Mail #2966
+           To:                     John W Lewellen
+           Submitted By:           Jacob A. Hatfield
+           USPS:                   7021 2720 0003 1615 2045
+           Enclosed:               Notice of Enforcement
+           Attachments:            File 139345; PS23-0292EL WRN ~ John W. Lewellen.docx
+                                      https://ocm.oisc.purdue.edu/p/f/i/6QL/19kB/1coj/Afv/lSIqaPMvTtc1LR3yU8YMeN8.JIaTzqT21
+                                          q2XYMJPpUY-
+
+
+01/16/2024 Received Mail Confirmation for Target
+           Original Event:          Compliance Receipt #2386
+           Subject:                 Aero Ag LLC DBA Prairie Flying SVC
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7021 2720 0003 1615 2038
+           Received:                01/16/2024
+           Attachments:             File 139832; CM 7021 2720 0003 1615 2038 - Aero Ag LLC dba Prairie Flying Svc. - PS23-0292
+                                         - Received 1-16-2024.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6QL/19kB/1cxN/Anm/RjYs6VSJh2.tcB_stGDAMBj1y8QhREl
+                                            hXTA6BL4j.98-
+
+                                         File 139833; CM 7021 2720 0003 1615 2038 - Aero Ag LLC dba Prairie Flying Svc. - PS23-0292
+                                              - USPS Tracking Proof of Delivery 1-16-2024.pdf
+                                            https://ocm.oisc.purdue.edu/p/f/i/6QL/19kB/1cxN/Ann/n7OqVqVNpMbBOk6XBkhkyFtn5Ixmc.
+                                                 4BigmHQ9BcW60-
+
+
+01/16/2024 Received Mail Confirmation for Target
+           Original Event:          Compliance Receipt #2387
+           Subject:                 John W Lewellen
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7021 2720 0003 1615 2045
+           Received:                01/16/2024
+           Attachments:             File 139830; CM 7021 2720 0003 1615 2045 - John W. Lewellen - PS23-0292 - Received 1-16-
+                                         2024.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6QL/19kB/1cxO/Ank/Q11aorTvMC5c.S2xbmQBR1scPW30
+                                           VLlUaXgvdaKpNhk-
+
+                                         File 139831; CM 7021 2720 0003 1615 2045 - John W. Lewellen - PS23-0292 - USPS Tracking
+                                              Proof of Delivery 1-16-2024.pdf
+                                            https://ocm.oisc.purdue.edu/p/f/i/6QL/19kB/1cxO/Anl/8tsoLmOCNkXJkw.RRmyC9WEKpbCor
+                                                1bTzazxD3tVmrI-
+
+
+02/19/2024 Notice of Case Closure Mailed to Complainant
+           Original Event:          Outgoing Mail #3115
+           To:                      Alisha Bailey
+           Submitted By:            Jacob A. Hatfield
+           Enclosed:                Notice of Case Closure
+           Attachments:             File 141369; P23-0292 - Alisha Bailey - Case Closed Letter 2-19-2024.docx
+                                       https://ocm.oisc.purdue.edu/p/f/i/6QL/19kB/1dgc/AM9/jFWNPEEyT.SBUF7nqXBzAixBQs0kCt
+                                           STPM96_0maO3g-
+
+
+02/19/2024 Notice of Case Closure Mailed to Business
+           Original Event:          Outgoing Mail #3116
+           To:                      Aero Ag LLC DBA Prairie Flying SVC
+           Submitted By:            Jacob A. Hatfield
+           Enclosed:                Notice of Case Closure
+           Attachments:             File 141370; P23-0292 - Aero Ag LLC dba Prairie Flying Svc. - Case Closed Letter 2-19-
+                                         2024.docx
+                                       https://ocm.oisc.purdue.edu/p/f/i/6QL/19kB/1dgd/AMa/rb5QV2PA3PKqd8X.f1KTzT9pzz4LFd
+                                           YbFzb87bQNqS0-
+
+
+02/19/2024 Notice of Case Closure Mailed to Applicator
+             Original Event:           Outgoing Mail #3117
+             To:                       John W Lewellen
+             Submitted By:             Jacob A. Hatfield
+             Enclosed:                 Notice of Case Closure
+             Attachments:              File 141371; P23-0292 - John W. Lewellen - Case Closed Letter 2-19-2024.docx
+                                          https://ocm.oisc.purdue.edu/p/f/i/6QL/19kB/1dge/AMb/7SweOvW3J3MYzQyV6E6SVQ3pbBk
+                                              PkQrP.EQrgBTilYw-
+
+
+
+Chain of Custody
+  08/03/2023 Sample 23-4-0809 6
+             Original Event:           Chain of Custody #8084 (23-4-0809 6)
+             08/02/2023 12:00:         Sample Collected by Andrew R. Roth (Intact)
+             08/03/2023 13:44:         Sample Delivered to kylo (Intact)
+             08/03/2023 14:36:         Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  08/03/2023 Sample 23-4-0810 6
+             Original Event:           Chain of Custody #8085 (23-4-0810 6)
+             08/02/2023 12:00:         Sample Collected by Andrew R. Roth (Intact)
+             08/03/2023 13:44:         Sample Delivered to kylo (Intact)
+             08/03/2023 14:36:         Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  08/03/2023 Sample 23-4-0811 0
+             Original Event:           Chain of Custody #8086 (23-4-0811 0)
+             08/02/2023 12:00:         Sample Collected by Andrew R. Roth (Intact)
+             08/03/2023 13:44:         Sample Delivered to kylo (Intact)
+             08/03/2023 14:36:         Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  08/03/2023 Sample 23-4-0812 3
+             Original Event:           Chain of Custody #8087 (23-4-0812 3)
+             08/02/2023 12:00:         Sample Collected by Andrew R. Roth (Intact)
+             08/03/2023 13:44:         Sample Delivered to kylo (Intact)
+             08/03/2023 14:36:         Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  08/03/2023 Sample 23-4-0813 4
+             Original Event:           Chain of Custody #8088 (23-4-0813 4)
+             08/02/2023 12:00:         Sample Collected by Andrew R. Roth (Intact)
+             08/03/2023 13:44:         Sample Delivered to kylo (Intact)
+             08/03/2023 14:36:         Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  08/03/2023 Sample 23-4-0814 7
+             Original Event:           Chain of Custody #8089 (23-4-0814 7)
+             08/02/2023 12:00:         Sample Collected by Andrew R. Roth (Intact)
+             08/03/2023 13:44:         Sample Delivered to kylo (Intact)
+             08/03/2023 14:36:         Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  08/03/2023 Sample 23-4-0815 2
+             Original Event:           Chain of Custody #8090 (23-4-0815 2)
+             08/02/2023 12:00:         Sample Collected by Andrew R. Roth (Intact)
+             08/03/2023 13:44:         Sample Delivered to kylo (Intact)
+             08/03/2023 14:36:         Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  08/03/2023 Sample 23-4-0816 8
+             Original Event:           Chain of Custody #8091 (23-4-0816 8)
+             08/02/2023 12:00:         Sample Collected by Andrew R. Roth (Intact)
+             08/03/2023 13:44:         Sample Delivered to kylo (Intact)
+             08/03/2023 14:36:         Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  08/03/2023 Sample 23-4-0817 5
+             Original Event:           Chain of Custody #8092 (23-4-0817 5)
+             08/02/2023 12:00:         Sample Collected by Andrew R. Roth (Intact)
+             08/03/2023 13:44:         Sample Delivered to kylo (Intact)
+             08/03/2023 14:36:         Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 11/30/2026)
+No holds found
+This record was generated on November 30, 2026, 10:32 AM EST. Information displayed may contain errors or omissions.
+                 Official records may only be obtained directly from the Office of Indiana State Chemist.
+

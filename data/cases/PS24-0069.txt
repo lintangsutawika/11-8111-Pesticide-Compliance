@@ -1,0 +1,408 @@
+                    This record was generated on November 17, 2026, 03:51 PM EST. Information displayed may contain errors or omissions.
+                                     Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS24-0069
+    Agency         Office of Indiana State Chemist
+
+  Department       Pesticide
+
+   Originated      04/11/2024
+
+  Assigned To      Adam Brockman
+
+     Status        Closed
+
+
+Involved Parties
+              Complainant             David A Settles
+                                      Shelbyville, IN 46176
+
+              Respondent              James E Douglas JR
+                                      Flat Rock, IN 47234
+
+
+
+Overviews
+  12/16/2024 Investigation Summary
+             Wind data as well as Douglas' PII confirm that the wind was blowing over 10 mph toward the complainants property from the
+             SSW, which is a violation of the 2-4D label. The label states: Only apply this product if the wind direction favors on-target
+             deposition and are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for nontarget
+             species, nontarget crops) within 250 feet downwind. The gradient from the samples collected also demonstrate that drift occurred
+             from this application. My observation as well as PPDL report also confirm that there was adverse effect on the complainant's
+             property.
+                Submitted By:                     Adam Brockman
+                Role:                             Investigator
+                Drift:                            Confirmed
+
+  12/16/2024 Disposition Summary
+             James E. Douglas Jr. was cited for violation of 65(2) of the Indiana Pesticide Use and Application Law for failure to follow label
+             directions regarding application when wind is blowing towards sensitive areas. A civil penalty in the amount of $500.00 was
+             assessed for this violation pursuant to I.C. 15-16-5-66(c)(6). However, the civil penalty was reduced to $400.00. Consideration was
+             given to the fact Mr. Douglas cooperated during the investigation. Consideration was also given to the fact there was an adverse
+             effect and no restricted use pesticides were involved.
+                Submitted By:                     George Saxton
+                Role:                             Compliance Officer
+
+
+Chronology of Events
+  04/10/2024 Intake Referral Filed
+                 Complainant stated Jim Douglas made a herbicide application to an adjacent field on a windy day. The complainant stated
+                 the application drifted onto his property.
+                Original Event:                   Intake Referral (Pesticide) #3348
+                Complainant:                      David A Settles
+                Respondent:                       James E Douglas JR
+                Submitted By:                     Joseph D. Becovitz
+                Assigned To:                      Adam Brockman
+
+  04/11/2024 Case Created
+             Original Event:                      Case PS24-0069
+             Submitted By:                        Joseph D. Becovitz
+             Assigned To:                         Adam Brockman
+
+  04/16/2024 Investigator Met with Complainant
+                Interaction
+                    I met with the complainant.
+                Original Event:                   Investigation Activity (Pesticide) #7178
+                Subject:                          David A Settles
+                Submitted By:                     Adam Brockman
+04/16/2024 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #2085
+           Client:                   David A Settles
+           Firm Representative:      David Settles
+           Submitted By:             Adam Brockman
+           Attachments:              File 144704; 0069.pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6Qy/1enB/1ezM/BDW/yH5tNC5J4l0Piuea8FsuisJEu9CR.zu
+                                            4CLXIMf_o99I-
+
+
+04/16/2024 Residue Samples Collected
+           Original Event:         Residue Collection #294363 (24-4-0799 2)
+           Client:                 David A Settles
+           Submitted By:           Adam Brockman
+           Sample:                 24-4-0799 2 | Soil; Comp; 2-4"; Target
+           Sample:                 24-4-0800 4 | Veg; Comp; Target
+           Sample:                 24-4-0801 5 | Soil; Grab; 2-4"; OFF-T, Grad1, 15yd N
+           Sample:                 24-4-0802 7 | Veg; Grab; OFF-T, Grad1, 15yd N
+           Sample:                 24-4-0803 6 | Veg; Grab; OFF-T, Grad2, 60yd N
+           Sample:                 24-4-0804 3 | Veg; Grab; OFF-T, Grad3, 100yd N
+           Sample:                 24-4-0805 8 | Swab (Acetone); Trip Blank
+           Sample:                 24-4-0806 2 | Swab (Acetone); Grab; OFF-T, S
+           Sample:                 24-4-0807 0 | Swab (Acetone); Grab; OFF-T, W
+           Sample:                 24-4-0808 9 | Swab (Acetone); Grab; OFF-T, E
+           Sample:                 24-4-0809 1 | Swab (Acetone); Ctrl; OFF-T, N
+           Sample:                 24-4-0810 1 | Veg; Ctrl; OFF-T
+
+04/16/2024 Investigator Met at Location
+           Photographs
+               Photos taken from complainants property.
+                     Attachments
+
+
+
+
+                             File 144706        File 144707          File 144708      File 144709   File 144710   File 144711
+
+
+
+
+                             File 144712        File 144713          File 144714      File 144715   File 144716   File 144717
+
+
+
+
+                             File 144718        File 144719          File 144720      File 144721   File 144722
+
+           Original Event:                 Investigation Activity (Pesticide) #7181
+           Submitted By:                   Adam Brockman
+
+04/16/2024 External Lab Sample Collected
+           Original Event:          External Lab Sample Collection #294400 (X24-559EEB)
+           Client:                  David A Settles
+           Submitted By:            Adam Brockman
+           Lab:                     Purdue Plant and Pest Diagnostic Laboratory
+           Sample:                  X24-559EEB | Samples collected from complainant's property
+           Attachments:             File 144723; PPDL.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qy/1enB/1eAo/BEf/ofdfv1O9Vc1hFPMDi0oO_gEdUDJneKl
+                                           kdp9dQ1phogA-
+04/17/2024 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #807
+           Submitted By:             Adam Brockman
+           Target Analyte:           2,4-D LV 6
+           Target Analyte:           ROUNDUP POWER MAX HERBICIDE
+           PPLS Labels:              042750-00020-20111006.pdf
+                                       https://www3.epa.gov/pesticides/chem_search/ppls/042750-00020-20111006.pdf
+
+                                          000524-00659-20200317.pdf
+                                            https://www3.epa.gov/pesticides/chem_search/ppls/000524-00659-20200317.pdf
+
+           Attachments:                   File 152445; PII douglas.pdf
+                                             https://ocm.oisc.purdue.edu/p/f/i/6Qy/1enB/1ezS/DEN/7K5OZ4Nm0Tma4pr4HJTtx1WcndV3_
+                                                 Ipt9Br_o7vWAug-
+
+
+05/13/2024 Received External Lab Report
+           Original Event:          External Lab Report #297531 (X24-559EEB)
+           Submitted By:            Adam Brockman
+           Sample:                  X24-559EEB
+           Attachments:             File 146398; 24-00234 Final report.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qy/1enB/1foT/C5g/pfMmMd.mFacox_tR.MQU1YHCemdi
+                                           WAu8DoWouAi9ClI-
+
+
+10/14/2024 Received Residue Lab Report Current
+           First Page of Lab Report
+
+
+
+
+           Original Event:                Residue Lab Report #311702 (294363-R2749)
+           Submitted By:                  SYSTEM
+           Lab Report:                    Lab Report 294363-R2749.pdf
+
+11/25/2024 Investigation Activity
+           Records
+               Final diagram showing where samples were collected.
+                      Attachments
+
+
+
+
+                               File 161272
+
+            Original Event:                    Investigation Activity (Pesticide) #8019
+            Submitted By:                      Adam Brockman
+
+11/25/2024 Wind Data Researched
+              Wind data confirms what the applicator reported wind was blowing directly towards the complainants property.
+            Shelbyville Municipal
+                Shelbyville, Indiana (13 miles NNE of site)
+                 Time Temp (°F) Direction Speed (mph)
+                 8:13 60          SSW          13
+
+            Columbus Municipal
+                Columbus, Indiana (16 miles SSW of site)
+                Time Temp (°F) Direction Speed (mph)
+                 7:45 68          SSW          14
+
+            Batesville Municipal
+                Batesville, Indiana (33 miles SSE of site)
+                Time Temp (°F) Direction Speed (mph)
+                 7:55 68          SSW          8
+
+            Attachments
+                 File 161273; asos batesville.txt
+                    https://ocm.oisc.purdue.edu/p/f/i/6Qy/1enB/1k49/FXb/V5NKJgZkXVLW2YJAFFjU6UJWmDUa7u7v5VBrhSb9ayo-
+
+                 File 161274; asos columbus.txt
+                    https://ocm.oisc.purdue.edu/p/f/i/6Qy/1enB/1k49/FXc/83ZQboUUL3Zw08Vm0MnkJViu0yBUZA0gNeeuRHOiIfw-
+
+                 File 161275; asos shelbyville.txt
+                    https://ocm.oisc.purdue.edu/p/f/i/6Qy/1enB/1k49/FXd/CS6iatkYLnuauBp9pyl124308.UiV9q.zZyMxnoqUEg-
+
+            Original Event:                    Wind Data #233
+            Submitted By:                      Adam Brockman
+            Date of Weather:                   04/09/2024
+
+12/16/2024 Investigation Activity
+            Records
+                Attached is the 2,4-D label.
+                      Attachments
+                          File 161747; 042750-00020-20111006.pdf
+                             https://ocm.oisc.purdue.edu/p/f/i/6Qy/1enB/1kuJ/G4P/2NqS_8upCeZ_uTudR78.qjcIgpq1H6hlNZUnh5qEUzY-
+
+            Original Event:                    Investigation Activity (Pesticide) #8056
+            Submitted By:                      Adam Brockman
+
+12/16/2024 Proposed Judgement; Civil Penalty Assessed
+            Civil Penalty
+                James E. Douglas Jr. was cited for violation of 65(2) of the Indiana Pesticide Use and Application Law for failure to follow label
+                directions regarding application when wind is blowing towards sensitive areas. A civil penalty in the amount of $500.00 was
+                assessed for this violation pursuant to I.C. 15-16-5-66(c)(6). However, the civil penalty was reduced to $400.00. Consideration
+                was given to the fact Mr. Douglas cooperated during the investigation. Consideration was also given to the fact there was an
+                adverse effect and no restricted use pesticides were involved.
+            Original Event:                    Judgement #1800
+            Primary:                           James E Douglas JR
+            Submitted By:                      George Saxton
+            Legal Citation:                    IC 15-16-5-65(2)
+            Penalty Amount:                    400
+
+02/03/2025 Notice of Proposed Enforcement Mailed to Target
+            Original Event:                  Outgoing Mail #3919
+            To:                              James E Douglas JR
+            Submitted By:                    Jacob A. Hatfield
+            USPS:                            7022 2410 0002 6982 7064
+            Enclosed:                        Notice of Proposed Enforcement
+            Attachments:                     File 163392; PS24-0069 Proposed CIT-CP Mitigated - James E. Douglas Jr. 2-3-25.docx
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qy/1enB/1l5X/Gvm/sC5jP9qc3JJYl2mzVtE7ysvSnIMClwRz
+                                                    RLIeI7WCwZY-
+
+
+02/13/2025 Received Mail Confirmation for Target
+              No green card as of 2/18/25. USPS Online Tracking shows delivery on 2/13/25.
+            Original Event:                  Compliance Receipt #2746
+            Subject:                         James E Douglas JR
+            Submitted By:                    Joni D. Herman
+            USPS:                            7022 2410 0002 6982 7064
+            Received:                        02/13/2025
+            Attachments:                     File 164812; CM 7022 2410 0002 6982 7064 - James E. Douglas Jr. - PS24-0069 - Received 2-
+                                                  13-2025.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qy/1enB/1lwM/GSg/usOkHlzjJTg5ct2BLeeEx.t2wpMVKYJ
+                                                    DTj9RxU9amZo-
+
+                                             File 164539; CM 7022 2410 0002 6982 7064~ PS24-0069 Received 2.13.25 Per USPS
+                                                  Tracking.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qy/1enB/1lwM/GNR/WqK4yvYcF9Rdcv.IEEBzd.JmMEDXO
+                                                     2mnWz0rgnypROY-
+
+
+02/18/2025 Judgement; Civil Penalty Assessed
+            Civil Penalty
+                James E. Douglas Jr. was cited for violation of 65(2) of the Indiana Pesticide Use and Application Law for failure to follow label
+                directions regarding application when wind is blowing towards sensitive areas. A civil penalty in the amount of $500.00 was
+                assessed for this violation pursuant to I.C. 15-16-5-66(c)(6). However, the civil penalty was reduced to $400.00. Consideration
+                was given to the fact Mr. Douglas cooperated during the investigation. Consideration was also given to the fact there was an
+                adverse effect and no restricted use pesticides were involved.
+            Original Event:                  Judgement #1852
+            Primary:                         James E Douglas JR
+            Submitted By:                    George Saxton
+            Legal Citation:                  IC 15-16-5-65(2)
+            Penalty Amount:                  400
+
+03/05/2025 Notice of Enforcement Mailed to Target
+           Original Event:         Outgoing Mail #4022
+           To:                     James E Douglas JR
+           Submitted By:           Jacob A. Hatfield
+           USPS:                   7022 2410 0002 6982 7378
+           Enclosed:               Notice of Enforcement
+           Attachments:            File 165451; PS24-0069 Final CIT-CP Mitigated - James E. Douglas Jr. 3-5-25.docx
+                                      https://ocm.oisc.purdue.edu/p/f/i/6Qy/1enB/1lR8/H2z/Gg33Yc5gQ4aSHTtfTUuXk0e1CIKNNN
+                                          zGvYaKJ_TvkvY-
+
+
+03/12/2025 Received Mail Confirmation for Target
+           Original Event:          Compliance Receipt #2803
+           Subject:                 James E Douglas JR
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7022 2410 0002 6982 7378
+           Received:                03/12/2025
+           Attachments:             File 166903; CM 7022 2410 0002 6982 7378 - James E. Douglas Jr. - PS24-0069 - Received 3-
+                                         12-2025.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qy/1enB/1mlx/HpZ/3R.7aZdw9VAr8uWTROBjfhb1NlTp8ep
+                                           m7zCR934s3P4-
+
+
+04/03/2025 Received Penalty Payment for Target
+           Original Event:         Compliance Receipt #2827
+           Subject:                James E Douglas JR
+           Submitted By:           Jacob A. Hatfield
+           Payment Expected:       $400.00
+           Payment Received:       $400.00
+           Attachments:
+                                        File 167475; PS24-0069 - James E. Douglas - CP Received 4-3-2025.pdf
+                                           https://ocm.oisc.purdue.edu/p/f/i/6Qy/1enB/1mwc/Hzd/NCaagScjnbuNmuJIsYFVcVRUAxnG9
+                                               0e6jih4oLp5Mbk-
+
+
+  04/07/2025 Notice of Case Closure Mailed to Complainant
+             Original Event:          Outgoing Mail #4111
+             To:                      David A Settles
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 167663; PS24-0069 - David A. Settles - Case Closed Letter 4-7-2025.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6Qy/1enB/1mEp/HCf/mD1_zX4cqVMdHHMgED6IhmW0_a6
+                                             tjk8biThUgRtvlwY-
+
+
+  04/07/2025 Notice of Case Closure Mailed to Target
+             Original Event:          Outgoing Mail #4112
+             To:                      James E Douglas JR
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 167664; PS24-0069 - James E. Douglas Jr. - Case Closed Letter 4-7-2025.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6Qy/1enB/1mEq/HCg/8MLBfa.S4VPAB_jmM6vgxZwoQNA
+                                             WB4Hw5O9wQjcW_AM-
+
+
+
+Chain of Custody
+  04/17/2024 Sample 24-4-0799 2
+             Original Event:            Chain of Custody #11631 (24-4-0799 2)
+             04/16/2024 09:00:          Sample Collected by Adam Brockman (Intact)
+             04/18/2024 09:01:          Sample Delivered to Kylo (Intact)
+             04/18/2024 11:20:          Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  04/17/2024 Sample 24-4-0800 4
+             Original Event:            Chain of Custody #11632 (24-4-0800 4)
+             04/16/2024 09:00:          Sample Collected by Adam Brockman (Intact)
+             04/18/2024 09:01:          Sample Delivered to Kylo (Intact)
+             04/18/2024 11:20:          Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  04/17/2024 Sample 24-4-0801 5
+             Original Event:            Chain of Custody #11633 (24-4-0801 5)
+             04/16/2024 09:00:          Sample Collected by Adam Brockman (Intact)
+             04/18/2024 09:01:          Sample Delivered to Kylo (Intact)
+             04/18/2024 11:20:          Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  04/17/2024 Sample 24-4-0802 7
+             Original Event:            Chain of Custody #11634 (24-4-0802 7)
+             04/16/2024 09:00:          Sample Collected by Adam Brockman (Intact)
+             04/18/2024 09:01:          Sample Delivered to Kylo (Intact)
+             04/18/2024 11:20:          Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  04/17/2024 Sample 24-4-0803 6
+             Original Event:            Chain of Custody #11635 (24-4-0803 6)
+             04/16/2024 09:00:          Sample Collected by Adam Brockman (Intact)
+             04/18/2024 09:01:          Sample Delivered to Kylo (Intact)
+             04/18/2024 11:20:          Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  04/17/2024 Sample 24-4-0804 3
+             Original Event:            Chain of Custody #11636 (24-4-0804 3)
+             04/16/2024 09:00:          Sample Collected by Adam Brockman (Intact)
+             04/18/2024 09:01:          Sample Delivered to Kylo (Intact)
+             04/18/2024 11:20:          Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  04/17/2024 Sample 24-4-0805 8
+             Original Event:            Chain of Custody #11637 (24-4-0805 8)
+             04/16/2024 09:00:          Sample Collected by Adam Brockman (Intact)
+             04/18/2024 09:01:          Sample Delivered to Kylo (Intact)
+             04/18/2024 11:20:          Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  04/17/2024 Sample 24-4-0806 2
+             Original Event:                   Chain of Custody #11638 (24-4-0806 2)
+             04/16/2024 09:00:                 Sample Collected by Adam Brockman (Intact)
+             04/18/2024 09:01:                 Sample Delivered to Kylo (Intact)
+             04/18/2024 11:20:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  04/17/2024 Sample 24-4-0807 0
+             Original Event:                   Chain of Custody #11639 (24-4-0807 0)
+             04/16/2024 09:00:                 Sample Collected by Adam Brockman (Intact)
+             04/18/2024 09:01:                 Sample Delivered to Kylo (Intact)
+             04/18/2024 11:20:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  04/17/2024 Sample 24-4-0808 9
+             Original Event:                   Chain of Custody #11640 (24-4-0808 9)
+             04/16/2024 09:00:                 Sample Collected by Adam Brockman (Intact)
+             04/18/2024 09:01:                 Sample Delivered to Kylo (Intact)
+             04/18/2024 11:20:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  04/17/2024 Sample 24-4-0809 1
+             Original Event:                   Chain of Custody #11641 (24-4-0809 1)
+             04/16/2024 09:00:                 Sample Collected by Adam Brockman (Intact)
+             04/18/2024 09:01:                 Sample Delivered to Kylo (Intact)
+             04/18/2024 11:20:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  04/18/2024 Sample 24-4-0810 1
+             Original Event:                   Chain of Custody #11689 (24-4-0810 1)
+             04/16/2024 09:00:                 Sample Collected by Adam Brockman (Intact)
+             04/18/2024 10:49:                 Sample Delivered to Kylo (Intact)
+             04/18/2024 11:22:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 11/17/2026)
+No holds found
+
+
+                 This record was generated on November 17, 2026, 03:51 PM EST. Information displayed may contain errors or omissions.
+                                  Official records may only be obtained directly from the Office of Indiana State Chemist.
+

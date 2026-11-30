@@ -1,0 +1,356 @@
+                    This record was generated on November 30, 2026, 10:43 AM EST. Information displayed may contain errors or omissions.
+                                     Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS22-0297
+    Agency         Office of Indiana State Chemist
+
+  Department       Pesticide
+
+   Originated      07/14/2022
+
+  Assigned To      Andrew R. Roth
+
+     Status        Closed
+
+
+Involved Parties
+              Complainant             David A Bulmahn
+                                      Fort Wayne, IN 46816
+
+              Respondent              Victor G Fox
+                                      Fort Wayne, IN 46816
+
+
+
+Overviews
+  12/05/2022 Investigation Summary
+             I met with Dave Bulmahn for the on-site investigation into his complaint of suspected dicamba drift to his soybeans from a
+             neighboring farm field.
+                Widespread leaf-cupping was observed on non-dicamba-tolerant soybeans across the Bulmahn field. I collected plant samples
+                for assessment by the Plant & Pest Diagnostic Lab (PPDL) at Purdue. Plant samples were also submitted to the OISC Residue Lab
+                for analysis.
+                I contacted Victor Fox who confirmed he sprayed the adjacent field with Engenia (dicamba) and glyphosate in June. He later
+                provided application information.
+                The PPDL report indicated the symptoms were characteristic of exposure to dicamba in sensitive soybeans. The OISC Residue
+                Lab detected dicamba in the Bulmahn soybeans which supports an incident of off-target movement of dicamba from the target
+                field.
+                Based on the evidence collected in this case, it was determined Mr. Fox violated the Engenia label.
+                Submitted By:                     Andrew R. Roth
+                Role:                             Investigator
+
+  12/05/2022 Disposition Summary
+             Based on the evidence collected in this investigation, it has been determined that Mr. Fox failed to comply with both the off-target
+             drift restrictions and the drift management restrictions on the label for the herbicide Engenia by failure to attend mandatory
+             training; failure to use label-mandated adjuvants; failure to include label-approve buffering agent and applying when winds were
+             blowing towards a sensitive area. A civil penalty in the amount of $1,000.00 was assessed for these violations of the Indiana
+             Pesticide Use and Application Law. Consideration was given to the fact a restricted use pesticide was involved and there was an
+             adverse effect.
+                In addition, Mr. Fox's Private Applicator permit will be suspended from April 1, 2023, through September 30, 2023. (This six-month
+                suspension period is based on a projected estimate that the effective date of this enforcement action notice will occur on or about
+                April 1, 2023.)
+                Submitted By:                     George Saxton
+                Role:                             Compliance Officer
+
+
+Chronology of Events
+  07/14/2022 Intake Referral Filed
+                 Complainant stated an application of dicamba to a neighboring farm field injured his Enlist soybeans.
+                Original Event:                   Intake Referral (Pesticide) #2643
+                Complainant:                      David A Bulmahn
+                Respondent:                       Victor G Fox
+                Submitted By:                     Joseph D. Becovitz
+                Assigned To:                      Andrew R. Roth
+
+  07/14/2022 Investigator Met with Complainant
+           Interaction
+               I spoke with Dave Bulmahn who reported soybean plants in one of his fields became stunted and cupped after an application
+               was made to an adjacent field. I met Mr. Bulmahn and went to his field of non-dicamba-tolerant soybeans on the south side
+               of E. Tillman Road in Allen County. The suspected source of the off-target movement was a field, farmed by Victor Fox, which
+               bordered his field to the west. A narrow grass lane separated the two fields. Mr. Bulmahn reported he has had drift issues
+               from fields farmed by Mr. Fox in the past and, although he was not sure of the spray date, he believed dicamba may have
+               been applied to the field after the June 20 cutoff date. A field planted to corn, south of the Enlist soybeans, was also farmed
+               by Mr. Bulmahn.
+
+               Soybean plants across the western and southern portions of the Bulmahn field were stunted with cupped leaves and white
+               leaf tips. Weeds in the adjacent (target) field, including the eastern edge of the field near the Bulmahn field, were curled and
+               necrotic but many were not totally dead. I photographed the site and collected plant samples for assessment by the Plant &
+               Pest Diagnostic Lab (PPDL) at Purdue. I also collected weeds from the target field and three gradient soybean samples from
+               west-to-east across the Bulmahn soybean field. Those samples were submitted to the OISC Residue Lab for analysis.
+           Photographs
+               Photos of the site and an aerial photo.
+                     Attachments
+
+
+
+
+                              File 113006         File 102050          File 102051         File 102052          File 102053          File 102054
+
+
+
+
+                              File 102055         File 102056          File 102057
+
+           Original Event:                  Investigation Activity (Pesticide) #5075
+           Subject:                         David A Bulmahn
+           Submitted By:                    Andrew R. Roth
+
+07/14/2022 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #1052
+           Client:                   David A Bulmahn
+           Firm Representative:      Dave Bulmahn
+           Submitted By:             Andrew R. Roth
+           Photos:
+
+
+
+
+                                                File 102058
+
+07/14/2022 Residue Samples Collected
+           Original Event:         Residue Collection #219137 (22-4-0871 2)
+           Client:                 David A Bulmahn
+           Submitted By:           Andrew R. Roth
+           Sample:                 22-4-0871 2 | Veg; Comp; OFF-T, 600ft E
+           Sample:                 22-4-0872 0 | Veg; Comp; OFF-T, 300ft
+           Sample:                 22-4-0873 1 | Veg; Comp; OFF-T, W
+           Sample:                 22-4-0874 9 | Veg; Comp; Target
+
+07/14/2022 Case Created
+           Original Event:                  Case PS22-0297
+           Submitted By:                    Joseph D. Becovitz
+           Assigned To:                     Andrew R. Roth
+
+07/15/2022 External Lab Sample Collected
+            Original Event:                    External Lab Sample Collection #219134 (X22-E4F146)
+            Client:                            David A Bulmahn
+            Submitted By:                      Andrew R. Roth
+            Lab:                               Purdue Plant and Pest Diagnostic Laboratory
+            Sample:                            X22-E4F146 | I collected plant samples for assessment by the PPDL.
+            Photos:
+
+
+
+
+                                                   File 102046
+
+07/15/2022 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #634
+           Submitted By:             Andrew R. Roth
+           Target Analyte:           Engenia
+           Target Analyte:           Farm General 41% Glyphosate
+           PPLS Labels:              007969-00472-20220315.pdf
+                                       https://www3.epa.gov/pesticides/chem_search/ppls/007969-00472-20220315.pdf
+
+                                               084009-00012-20151028.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/084009-00012-20151028.pdf
+
+
+07/19/2022 Received External Lab Report
+              Soybean plants have cupped or strapped leaves with whitish leaf tips. These symptoms are characteristic of exposure to
+              dicamba in sensitive soybeans.
+              Marcelo Zimmer
+
+                 Plants show mild to severe leaf deformation with symptoms including leaf cupping, stunting, and white leaf tips which are
+                 suggestive of exposure to a growth regulator. Weed species also show stem and leaf deformation. No significant disease
+                 present that could cause the symptoms observed.
+                 John Bonkowski
+            Original Event:                    External Lab Report #219565 (X22-E4F146)
+            Submitted By:                      Andrew R. Roth
+            Sample:                            X22-E4F146
+            Attachments:                       File 102362; 22-0297PPDL.pdf
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6QL/UZv/V7n/qD0/eS8vu6ZkIojwkoZ24301EbNK6QPieSrPf
+                                                      QfV3wYi3x4-
+
+
+08/03/2022 Investigator Received Fax/Email from Applicator
+            Communication
+                 On July 14, after the on-site investigation, I left a business card at the home of Mr. Fox. I then sent him a Pesticide
+                 Investigation Inquiry via email.
+            Records
+                 On August 3, I received application information from Mr. Fox which indicated he sprayed the field adjacent to the Bulmahn
+                 soybeans with a tank mix containing Engenia EPA Reg#7969-345, active ingredient dicamba, and glyphosate. The EPA
+                 registration numbers provided by Mr. Fox were incorrect. He later provided EPA Reg#7969-472 for Engenia and EPA
+                 Reg#84009-12 for Farm General 41% Glyphosate Grass & Weed Killer. Mr. Fox reportedly sprayed the field from 505pm-
+                 550pm on June 14 while winds were from the northwest (blowing toward the Bulmahn soybeans) at 6mph.
+                       Attachments
+                           File 113495; 22-0297PI.pdf
+                              https://ocm.oisc.purdue.edu/p/f/i/6QL/UZv/12E3/twz/xgTauYyJO78FZX9XO.wzGT0BtF4H1xCeyFv8c2akO2g-
+
+            Original Event:                    Investigation Activity (Pesticide) #5606
+            Subject:                           Victor G Fox
+            Submitted By:                      Andrew R. Roth
+
+08/23/2022 Received Residue Lab Report Current
+            Investigatory Summary
+                 The OISC Residue Lab analyzed the samples for dicamba and its breakdown products DCSA and 5OH-dicamba. Dicamba
+                 and DCSA were detected in the weeds from the east side of the target field near the Bulmahn field. Dicamba and DCSA were
+                 also detected at quantifiable levels in the westernmost sample from the Bulmahn field. Dicamba was detected in the mid-field
+                 sample from the Bulmahn field and was reported as BQL (Below Quantification Limits). The diminishing levels of dicamba
+                 from west-to-east established a gradient pattern of off-target movement from the target field.
+           First Page of Lab Report
+
+
+
+
+           Original Event:                   Residue Lab Report #241243 (219137-R618)
+           Submitted By:                     SYSTEM
+           Lab Report:                       Lab Report 219137-R618.pdf
+
+11/14/2022 Investigator Received Fax/Email from Applicator
+           Communication
+               I emailed Mr. Fox a list of questions to clarify some of the information he provided regarding the application. Specifically, I
+               asked for clarity regarding label mandated adjuvants, mandatory dicamba training, incomplete records and the buffer he
+               identified.
+
+               On November 14, I received an email from Mr. Fox in which he indicated the following:
+
+               -He did not add label mandated adjuvants.
+               -He did not attend annual dicamba-specific training.
+               -The application records he provided, which lacked required items, were all that he had.
+               -He originally claimed the wind was from the northwest, blowing toward the Bulmahn field, and the grass lane between the
+               fields was the downwind buffer. In the email, he indicated that the wind was actually from the east and the adjacent ditch and
+               road was the downwind buffer.
+
+               The field across the road to the west was also planted to non-dicamba-tolerant soybeans, which were also cupped. Whether
+               the wind was from the northwest or the east, sensitive crops were planted downwind from the target field.
+
+               Official recorded wind data from the Fort Wayne International Airport (seven miles from the site) indicated winds were from the
+               west, blowing toward the Bulmahn soybeans, at 6mph at 454pm and 9mph at 554pm on the reported date of the application.
+                     Attachments
+                         File 113691; Fox-clarifications.pdf
+                            https://ocm.oisc.purdue.edu/p/f/i/6QL/UZv/12QX/tzJ/aPj8iuNS0teU4qUgSK0HG7ltoydDM_7ll1OZOTZGpK0-
+
+           Original Event:                   Investigation Activity (Pesticide) #5653
+           Subject:                          Victor G Fox
+           Submitted By:                     Andrew R. Roth
+
+11/29/2022 Online Investigation Activity
+           Engenia
+               The evidence collected in this investigation suggests dicamba from the application made to the Fox field moved off-target to
+               the sensitive non-dicamba-tolerant soybeans in the Bulmahn field. It was determined Mr. Fox did not attend mandatory
+               dicamba training, failed to use a required pH buffering adjuvant, applied Engenia with an unapproved glyphosate product and
+               made the application with sensitive crops downwind (making the in-field downwind buffer requirement moot). The Engenia
+               label reads:
+
+               "Prior to applying this product, all applicators must complete dicamba-specific training on an annual basis."
+
+               "For EVERY application of Engenia an approved pH Buffering Adjuvant must be included in the spray mixture."
+
+               "Tank mixing: Use only approved tank-mix products found at www.engeniatankmix.com."
+
+               "DO NOT apply when wind is blowing in the direction of adjacent sensitive crops or residential areas."
+                     Attachments
+                         File 113824; ENGENIA HERBICIDE.pdf
+                            https://ocm.oisc.purdue.edu/p/f/i/6QL/UZv/12Tu/tBS/VH2ZARaAAcLx9qYigcz3dWyWgtREtvBOxxRXoPQZVmM-
+
+           Original Event:                  Investigation Activity (Pesticide) #5662
+           Subject:                         Victor G Fox
+           Submitted By:                    Andrew R. Roth
+           PPLS Labels:                     007969-00472-20220315.pdf
+                                               https://www3.epa.gov/pesticides/chem_search/ppls/007969-00472-20220315.pdf
+
+
+12/05/2022 Judgement; License Suspension
+           Civil Penalty
+               Based on the evidence collected in this investigation, it has been determined that Mr. Fox failed to comply with both the off-
+               target drift restrictions and the drift management restrictions on the label for the herbicide Engenia by failure to attend
+               mandatory training; failure to use label-mandated adjuvants; failure to include label-approve buffering agent and applying
+               when winds were blowing towards a sensitive area. A civil penalty in the amount of $1,000.00 was assessed for these
+               violations of the Indiana Pesticide Use and Application Law. Consideration was given to the fact a restricted use pesticide
+               was involved and there was an adverse effect.
+           License Suspension
+               In addition, Mr. Fox's Private Applicator permit will be suspended from April 1, 2023, through September 30, 2023. (This six-
+               month suspension period is based on a projected estimate that the effective date of this enforcement action notice will occur
+               on or about April 1, 2023.)
+           Original Event:                  Judgement #1418
+           Primary:                         Victor G Fox
+           Submitted By:                    George Saxton
+           Legal Citation:                  IC 15-16-5-65(2)
+           Penalty Amount:                  1000
+
+12/07/2022 Notice of Enforcement Mailed to Target
+           Original Event:         Outgoing Mail #1652
+           To:                     Victor G Fox
+           Submitted By:           Jacob A. Hatfield
+           USPS:                   7021 0950 0000 0607 9053
+           Enclosed:               Notice of Enforcement
+           Attachments:            File 114033; PS22-0297EL ~ CP-License Suspension - Victor G. Fox.docx
+                                      https://ocm.oisc.purdue.edu/p/f/i/6QL/UZv/133y/tFf/7gfmGbdSg376efVAOS8AIhFLiTSLy7zB1
+                                          e3TSPf7BT0-
+
+
+12/28/2022 Received Mail Confirmation for Target
+           Original Event:          Compliance Receipt #1873
+           Subject:                 Victor G Fox
+           Submitted By:            Joni D. Herman
+           USPS:                    7021 0950 0000 0607 9053
+           Received:                12/28/2022
+           Attachments:             File 117830; CM 7021 0950 0000 0607 9053 - Victor Fox - Recd. 12-28-22 - PS22-0297.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6QL/UZv/14uN/uEu/vkBLBf8iIkApdyPWIP3rYs3T4fIy8S9PV
+                                           Yu3vx_4Uxo-
+
+
+01/13/2023 Received Penalty Payment for Target
+           Original Event:         Compliance Receipt #1857
+           Subject:                Victor G Fox
+           Submitted By:           Joni D. Herman
+           Payment Expected:       $1,000.00
+           Payment Received:       $1,000.00
+           Attachments:            File 117685; PS22-0297 Victor G. Fox ~ CP Received 1-13-2023.pdf
+                                      https://ocm.oisc.purdue.edu/p/f/i/6QL/UZv/14p4/uC9/.ciFT2y9TJ.r_KN.cQdWdxvopLSNhugA
+                                          V9noQMKJ3F8-
+
+
+02/17/2023 Notice of Case Closure Mailed to Complainant
+           Original Event:          Outgoing Mail #1938
+           To:                      David A Bulmahn
+           Submitted By:            Jacob A. Hatfield
+           Enclosed:                Notice of Case Closure
+           Attachments:             File 118314; PS22-0297 - David A. Bulmahn - Case Closed Letter 2-17-2023.docx
+                                       https://ocm.oisc.purdue.edu/p/f/i/6QL/UZv/14Dp/uMi/VrynMt3E3kGrAk08bdKNTVniVM.1KLt4
+                                           cXni.ZiKY_k-
+  02/17/2023 Notice of Case Closure Mailed to Target
+             Original Event:          Outgoing Mail #1939
+             To:                      Victor G Fox
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 118315; PS22-0297 - Victor G. Fox - Case Closed Letter 2-17-2023.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6QL/UZv/14Dq/uMj/Zjvpr.fStLQMKYrkLQFLYMSA8YFZc35A
+                                             FgFIbjGN9D4-
+
+
+
+Chain of Custody
+  07/15/2022 Sample 22-4-0871 2
+             Original Event:                   Chain of Custody #2158 (22-4-0871 2)
+             07/14/2022 15:00:                 Sample Collected by Andrew R. Roth (Intact)
+             07/15/2022 13:11:                 Sample Delivered to Vicki Vauters (Intact)
+             07/15/2022 14:51:                 Delivery Affirmed by Vicki Vauters (Intact)
+
+  07/15/2022 Sample 22-4-0872 0
+             Original Event:                   Chain of Custody #2159 (22-4-0872 0)
+             07/14/2022 15:00:                 Sample Collected by Andrew R. Roth (Intact)
+             07/15/2022 13:11:                 Sample Delivered to Vicki Vauters (Intact)
+             07/15/2022 14:51:                 Delivery Affirmed by Vicki Vauters (Intact)
+
+  07/15/2022 Sample 22-4-0873 1
+             Original Event:                   Chain of Custody #2160 (22-4-0873 1)
+             07/14/2022 15:00:                 Sample Collected by Andrew R. Roth (Intact)
+             07/15/2022 13:11:                 Sample Delivered to Vicki Vauters (Intact)
+             07/15/2022 14:51:                 Delivery Affirmed by Vicki Vauters (Intact)
+
+  07/15/2022 Sample 22-4-0874 9
+             Original Event:                   Chain of Custody #2161 (22-4-0874 9)
+             07/14/2022 15:00:                 Sample Collected by Andrew R. Roth (Intact)
+             07/15/2022 13:11:                 Sample Delivered to Vicki Vauters (Intact)
+             07/15/2022 14:51:                 Delivery Affirmed by Vicki Vauters (Intact)
+
+
+Outstanding Holds (as of 11/30/2026)
+No holds found
+
+
+                 This record was generated on November 30, 2026, 10:43 AM EST. Information displayed may contain errors or omissions.
+                                  Official records may only be obtained directly from the Office of Indiana State Chemist.
+

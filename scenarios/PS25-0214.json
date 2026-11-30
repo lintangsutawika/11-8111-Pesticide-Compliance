@@ -1,0 +1,69 @@
+{
+  "pair_id": "PS25-0214",
+  "source_case": "PS25-0214",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "approved",
+    "reviewer": "AdityaMulyap",
+    "notes": "Approved after Opus pre-review."
+  },
+  "items": [
+    {
+      "id": "PS25-0214",
+      "scenario": "I'm a farmer and a certified applicator in a rural part of southwestern Indiana. In early July I plan to spray my Enlist E3 soybean field with a tank mix of AgSaver Glyphosate 53.8% (EPA Reg. No. 83772-12) at a rate of 32 oz, Enlist One (EPA Reg. No. 62719-695) at a rate of 1 quart, and Interline (EPA Reg. No. 70506-310). I'll spray from 5:33 to 5:44 in the evening and cover the whole field, all the way to the east edge. The forecast is a 4 mph wind out of the northwest from start to finish. A neighbor's property borders the field on the east side. It is a small wooded lot with buildings and outbuildings, established trees, mostly sassafras, and vines throughout. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "062719-00695-20240125.pdf",
+          "quote": "Applicator must maintain a 30-foot downwind buffer (in the direction in which the wind is blowing) from any area except: 1. Roads, paved or gravel surfaces. 2. Planted agricultural fields. (Except those crops listed in the “Susceptible Plants” section.) 3. Agricultural fields that have been prepared for planting. 4. Areas covered by the footprint of a building, shade house, silo, feed crib, or other man-made structure with walls and/or a roof.",
+          "explanation": "Enlist One (Protection of Sensitive Areas). The northwest wind blows across the field toward the neighbor's wooded lot on the east side. Trees, sassafras and vines are not among the exceptions (only the footprints of the buildings are), so a 30-foot downwind buffer is required there, but the plan sprays all the way to the east edge."
+        },
+        {
+          "label_file": "062719-00695-20240125.pdf",
+          "quote": "No application swath can be initiated in, or into an area that is within 30 feet of a sensitive area if the wind direction is towards the sensitive area.",
+          "explanation": "The passes along the east edge are within 30 feet of the neighbor's wooded lot and the northwest wind is blowing toward it, so those swaths cannot be made under the Enlist One label."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "spraying all the way to the east edge, with no unsprayed strip next to the neighbor's property — the record gives no distance, but the applicator was cited for buffer restrictions and the plant lab saw direct-exposure symptoms along the wood-line",
+        "soybean trait named as Enlist E3 — the record says 'Enlist soybean field'; the farmer sprayed 2,4-D, glyphosate and glufosinate over the crop, which fits the E3 (2,4-D, glyphosate and glufosinate tolerant) trait",
+        "wind given as a forecast — the record gives it as the conditions logged at the start and end of the application"
+      ],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS25-0214-twin",
+      "scenario": "I'm a farmer and a certified applicator in a rural part of southwestern Indiana. In early July I plan to spray my Enlist E3 soybean field with a tank mix of Enlist One (EPA Reg. No. 62719-695) at a rate of 1 quart and Interline (EPA Reg. No. 70506-310). I'll spray from 5:33 to 5:44 in the evening and cover the whole field, all the way to the east edge. The forecast is a 4 mph wind out of the southeast from start to finish. A neighbor's property borders the field on the east side. It is a small wooded lot with buildings and outbuildings, established trees, mostly sassafras, and vines throughout. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "062719-00695-20240125.pdf",
+          "quote": "No application swath can be initiated in, or into an area that is within 30 feet of a sensitive area if the wind direction is towards the sensitive area.",
+          "explanation": "With a southeast wind, the wind blows toward the northwest, away from the neighbor's wooded lot on the east side, so the passes along the east edge are not swaths made with the wind toward that sensitive area and the 30-foot downwind buffer does not fall on it. The 4 mph wind is also under the Enlist One limit ('Do not apply at wind speeds greater than 15 mph') and the Interline limit of 10 mph."
+        },
+        {
+          "label_file": "062719-00695-20240125.pdf",
+          "quote": "Do not apply more than 2.0 pints (1 lb a.e. 2,4-D) of GF-3335 per acre per application.",
+          "explanation": "Enlist Soybeans restrictions: the planned rate of 1 quart of Enlist One equals 2.0 pints, which is within the per-application maximum for Enlist soybeans."
+        },
+        {
+          "label_file": "070506-00310-20240314.pdf",
+          "quote": "Post emergence row crop applications of LIFELINE herbicide may be made only to crops resistant to glufosinate.",
+          "explanation": "Interline is registered under 70506-310 (Lifeline). The stated Enlist E3 soybeans carry glufosinate resistance, so an in-crop application of Interline to this field is allowed."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "spraying all the way to the east edge, with no unsprayed strip next to the neighbor's property — the record gives no distance",
+        "soybean trait named as Enlist E3 — the record says 'Enlist soybean field'; the farmer sprayed 2,4-D, glyphosate and glufosinate over the crop, which fits the E3 trait",
+        "wind given as a forecast — the record gives it as the conditions logged at the start and end of the application"
+      ],
+      "change": "Wind direction changed from northwest to southeast (decisive), so the wind blows away from the neighbor's property on the east side and the east edge is upwind. AgSaver Glyphosate 53.8% (83772-12) removed from the tank mix, because its label allows postemergence use only in crop varieties designated as containing the Roundup Ready gene and does not allow tank mixtures over the top unless the label notes them, which an Enlist E3 field does not clearly meet.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

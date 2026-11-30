@@ -3,9 +3,9 @@
   "source_case": "PS25-0272",
   "job": "scenario-writer-gpt55",
   "review": {
-    "status": "pending",
-    "reviewer": "",
-    "notes": ""
+    "status": "approved",
+    "reviewer": "AdityaMulyap",
+    "notes": "Approved. Kept as the one pair for this Liberty application (PS25-0274/0276/0277/0279 rejected as near-duplicates). Fix before use: the quote is garbled two-column text; swap in 'DO NOT apply when winds are gusty or when conditions will favor movement of spray particles off the desired spray target.'"
   },
   "items": [
     {

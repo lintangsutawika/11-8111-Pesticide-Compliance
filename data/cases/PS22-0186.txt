@@ -1,0 +1,508 @@
+                        This record was generated on November 30, 2026, 10:43 AM EST. Information displayed may contain errors or omissions.
+                                         Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS22-0186
+    Agency          Office of Indiana State Chemist
+
+  Department        Pesticide
+
+   Originated       06/05/2022
+
+  Assigned To       James M. Trimble
+
+     Status         Closed
+
+
+Involved Parties
+              Complainant                 William Stuart Mager
+                                          Rockville, IN 47872
+
+                Business                  Co Alliance Cooperative Inc
+                                          Bainbridge, IN 46105
+
+                Applicator                Michael Wade Mcguire
+                                          Bainbridge, IN 46105
+
+                Supervisor                Dylon Andrew Miller
+                                          Bainbridge, IN 46105
+
+                    -                     Co-Alliance Cooperative, Inc.
+                                          Indianapolis, IN 46214
+
+
+
+Overviews
+  11/01/2022 Investigation Summary
+             On June 3, 2022, the complainant reported that Co-Alliance had mistakenly applied a herbicide to his soybean field while they
+             completed an application to the neighboring corn field.
+                 During my on-site investigation, I observed herbicide exposure symptoms along with a pattern of injury consistent with a site error
+                 on the complainant's non-target soybean field.
+                 The evidence collected in this investigation found that Co-Alliance had unintentionally applied herbicides to the complainant's
+                 non-target field.
+                 Submitted By:                        James M. Trimble
+                 Role:                                Investigator
+
+  11/02/2022 Disposition Summary
+             Michael Wade Mcguire was cited for violation of section 65(5) of the Indiana Pesticide Use and Application Law for applying a
+             restricted use pesticide to the wrong field. A civil penalty in the amount of $1,000.00 was assessed for this violation. Consideration
+             was given to the fact a restricted use pesticide was involved and there was an adverse effect.
+                 Submitted By:                        George Saxton
+                 Role:                                Compliance Officer
+
+
+Chronology of Events
+  06/03/2022 Intake Referral Filed
+                 Complainant stated Co Alliance sprayed his soybean field by mistake with Corvis and atrazine causing severe injury to the
+                 soybeans.
+                 Original Event:                      Intake Referral (Pesticide) #2532
+                 Complainant:                         William Stuart Mager
+                 Respondent:                          Co Alliance Cooperative Inc
+                 Submitted By:                        Joseph D. Becovitz
+                 Assigned To:                         James M. Trimble
+
+  06/05/2022 Case Created
+             Original Event:                          Case PS22-0186
+             Submitted By:                            Joseph D. Becovitz
+             Assigned To:                             James M. Trimble
+06/06/2022 Investigator Called Complainant
+          Communication
+              On June 6, 2022, I called and spoke with Mr. Mager, who reported Co-Alliance; Bainbridge, had unintentionally applied a
+              herbicide to his soybean field while they were completing an application to the neighboring target corn field. Mr. Mager stated
+              Co-Alliance had began their application on the correct target corn field, but crossed into his soybean field and sprayed three
+              sides of his field before re-entering the corn field. Mr. Mager stated Co-Alliance's application to his soybean field caused a
+              large amount of injury to his soybean plants.
+
+              Mr. Mager stated that he had contacted Co-Alliance, which they advised him they had sprayed the target corn field on May
+              13, 2022. Mr. Mager stated he first observed the injury to his soybean field on approximately May 30, 2022.
+          Original Event:                  Investigation Activity (Pesticide) #4820
+          Subject:                         William Stuart Mager
+          Submitted By:                    James M. Trimble
+
+06/07/2022 Investigator Met with Complainant
+          Photographs
+              On June 7, 2022, I met Mr. Mager at his farm, where I then followed Mr. Mager to his soybean field that was affected by the
+              site error by Co-Alliance. I arrived at the soybean field, located at the southwest corner of IN-59 and E. 900 S., to conduct my
+              on-site investigation. Mr. Mager stated that he had not made a pesticide application to his field since last year, which was
+              planted in corn.
+
+              While on-site, I observed and photographed Co-Alliance's target corn field in relation to Mr. Mager's non-target soybean field
+              and the herbicide exposure symptoms I observed to the soybean field. I observed the target corn field was located to the east
+              of Mr. Mager's non-target soybean field without a physical boundary that separated the two fields. I observed tire track
+              impressions in the soil of both fields that looked to have started in the northeast corner of the target corn field that led into
+              and around the soybean field before re-entering the corn field at its southwest corner. I observed the north, west, and south
+              ends of Mr. Mager's soybean field to show herbicide exposure symptoms which included stunted growth, yellow & brown
+              leaves, and necrotic leaf spots. I also observed the soybean field edges to have a distinct and even line that separated the
+              healthy soybeans to the exposed soybeans with a width consistent with a crop sprayer.
+
+              I then collected multiple soil samples from Mr. Mager's non-target soybean field and a sample from the target corn field for
+              analysis by the OISC Residue Lab.
+
+              I also collected soybean samples that exhibited symptoms of herbicide injury from Mr. Mager's field for observation by the
+              Purdue Plant & Pest Diagnostic Lab (PPDL).
+                     Distinct separation of healthy to exposed soybeans (File 97425)
+Soybean injury (File 97428)
+Looking west from corn field onto soybean field (File 97435)
+                     Attachments
+
+
+
+
+                             File 97412         File 97413           File 97414      File 97415   File 97426     File 97427
+
+
+
+
+                             File 97429         File 97430           File 97431      File 97432   File 97433     File 97434
+
+
+
+
+                             File 97436         File 97437           File 97438      File 97439   File 97440     File 97441
+
+
+
+
+                             File 97442         File 97443           File 97444      File 97445   File 97446     File 97447
+
+
+
+
+                             File 97448
+
+           Original Event:                Investigation Activity (Pesticide) #4799
+           Subject:                       William Stuart Mager
+           Submitted By:                  James M. Trimble
+
+06/07/2022 Residue Samples Collected
+           Original Event:         Residue Collection #215040 (22-4-1094 8)
+           Client:                 William Stuart Mager
+           Submitted By:           James M. Trimble
+           Sample:                 22-4-1094 8 | Soil; Comp; 2-4"; OFF-T, N
+           Sample:                 22-4-1095 3 | Soil; Comp; 2-4"; OFF-T, W
+           Sample:                 22-4-1096 9 | Soil; Comp; 2-4"; OFF-T, S
+           Sample:                 22-4-1097 6 | Soil; Ctrl; 2-4"; OFF-T
+           Sample:                 22-4-1098 2 | Soil; Comp; 2-4"; Target
+
+06/07/2022 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #941
+           Client:                   William Stuart Mager
+           Firm Representative:      W. Stuart Mager
+           Submitted By:             James M. Trimble
+           Attachments:              File 97605; Mager NOI.pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6QL/TS0/TZ1/poh/1ZV9zzAN53RVjtKK0Luj2A99yJcHWH3zv
+                                            cHvCPXaTho-
+
+
+06/07/2022 Investigator Met with Business
+           Interaction
+               On June 7, 2022, after leaving Mr. Mager's soybean field, I arrived at Co-Alliance; Bainbridge, where I met with Branch
+               Manager, Dylon Miller. Mr. Miller advised that their application to Mr. Mager's soybean field was an accident, as the applicator
+               who was treating the target corn field had not previously treated the target field and was unfamiliar with the fields boundaries.
+               Mr. Miller stated the applicator realized his mistake after he had already made one pass around the non-target field. Mr. Miller
+               stated that the soybean field and corn field had been planted around the same time and the applicator didn't see the
+               separation of the two fields.
+
+               Later that day, I emailed Mr. Miller a Pesticide Investigation Inquiry (PII) with instructions to have the completed form returned
+               to me within 15 days of my email.
+                      Attachments
+                          File 97855; PS22-0186-Mager.pdf
+                             https://ocm.oisc.purdue.edu/p/f/i/6QL/TS0/U1m/psj/I2ewUKXnrwx_SPxnePYuuFkKQgAKlYdwXZrWcZp8Ask-
+
+           Original Event:                  Investigation Activity (Pesticide) #4821
+           Subject:                         Co Alliance Cooperative Inc
+           Submitted By:                    James M. Trimble
+
+06/07/2022 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #947
+           Client:                   Co Alliance Cooperative Inc
+           Firm Representative:      Dylon Miller
+           Submitted By:             James M. Trimble
+           Attachments:              File 97856; CoAlliance NOI.pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6QL/TS0/U1o/psk/qoEuoJYgYZcCRqZ9Rfgv6WIQqksad3jm
+                                            6GIuZcTUyp4-
+
+
+06/07/2022 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #605
+           Submitted By:             James M. Trimble
+           Target Analyte:           Corvus
+           Target Analyte:           Atrazine 4L
+           PPLS Labels:              001381-00158-20211110.pdf
+                                       https://www3.epa.gov/pesticides/chem_search/ppls/001381-00158-20211110.pdf
+
+                                            000264-01066-20201117.pdf
+                                              https://www3.epa.gov/pesticides/chem_search/ppls/000264-01066-20201117.pdf
+
+
+06/10/2022 Online Investigation Activity
+           Activity
+               On June 10, 2022, I created a map for my collection from Mr. Mager's field and the target field.
+                      Attachments
+
+
+
+
+                              File 97753
+
+           Original Event:                  Investigation Activity (Pesticide) #4819
+           Submitted By:                    James M. Trimble
+
+06/10/2022 External Lab Sample Collected
+           Original Event:          External Lab Sample Collection #216324 (X22-A188DB)
+           Client:                  William Stuart Mager
+           Submitted By:            James M. Trimble
+           Lab:                     Purdue Plant and Pest Diagnostic Laboratory
+           Sample:                  X22-A188DB | On June 10, 2022, I sent PPDL an online submission of the affected soybeans
+                                         from Mr. Mager's soybean field.
+           Attachments:             File 98865; PPDL submission.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6QL/TS0/Uh6/pIB/GU1VXa9hFKIsDUIMj9vNYgOdUw.W3P9
+                                            yze18XlNC9sw-
+
+
+06/13/2022 Investigator Received Fax/Email from Complainant
+             Photographs
+                  On June 13, 2022, Mr. Mager emailed me pictures and a video of the injury to his soybean field shortly after he first observed
+                  the injury. Mr. Mager also sent me his planting and application information to their field for 2021 when the field was planted in
+                  corn to identify any possible carryover. The information was passed on to PPDL.
+
+                  At this time, OCM will not let me upload the video.
+                        Attachments
+
+
+
+
+                                     File 98798          File 98799          File 98800        File 98801           File 98802
+
+             Attachments
+                  File 112397; 6-13 email Mager.pdf
+                     https://ocm.oisc.purdue.edu/p/f/i/6QL/TS0/Uh4/teR/1yrH7QXTdBX05BwPT8CWJ0s6r5jKcsTIiHrqBbUC7Qk-
+
+             Original Event:                      Investigation Activity (Pesticide) #4902
+             Subject:                             William Stuart Mager
+             Submitted By:                        James M. Trimble
+
+06/14/2022 Received External Lab Report
+              On June 14, 2022, I received the lab report from PPDL, which stated, "Injured soybeans show large necrotic spots on older
+              leaves, stunting, and some bleaching of younger leaves. These symptoms are consistent with exposure to atrazine + HPPD
+              herbicides such as isoxaflutole (one of the active ingredients in Corvus). The pattern of injury is also consistent with herbicide
+              overspray. The use rates and application dates of herbicides applied in 2021 suggest no concern for herbicide carryover from
+              last year's corn." It further stated, "The photos show stunted plants and necrotic spotting. Given the consistent pattern
+              associated with a sprayer application, I suspect that this is abiotic in nature, likely associated with an application made, and
+              not associated with a disease."
+             Original Event:                      External Lab Report #216363 (X22-A188DB)
+             Submitted By:                        James M. Trimble
+             Sample:                              X22-A188DB
+             Attachments:                         File 98866; FinalReport_Mitch Trimble.pdf
+                                                     https://ocm.oisc.purdue.edu/p/f/i/6QL/TS0/UhJ/pIC/P1e0QYkjrANEM7HSS15TpGcJHKENKtA
+                                                         Tf01NCw5QzLU-
+
+
+06/22/2022 Investigator Received Fax/Email from Business
+             Investigation Inquiry
+                  On June 22, 2022, I received an email from Co-Alliance that contained the completed PII and other documents pertaining to
+                  their application to the target corn field. Co-Alliance provided a "Coverage Map" that showed their application rate to the
+                  target corn field which also showed their application onto the outside of the non-target soybean field.
+                        Attachments
+                            File 112399; Application Records.pdf
+                               https://ocm.oisc.purdue.edu/p/f/i/6QL/TS0/12nG/teT/oD098aokLUfaNk2FHF89SS_p5eL.KTLs3kqa6rBOdzc-
+
+                               File 112400; Coverage Map .pdf
+                                  https://ocm.oisc.purdue.edu/p/f/i/6QL/TS0/12nG/teU/A_ibnHaohE8m3uNEtrQuGtVRX8vcNjp52VcrW3jdemE-
+
+                               File 112398; PII PS22-0186.pdf
+                                  https://ocm.oisc.purdue.edu/p/f/i/6QL/TS0/12nG/teS/SF8_wvLdXXIZznAJWsN16hfBzm.7R07absa_MvFixYs-
+
+                  Inquiry Overview
+                        Supervisor            Dylon Miller
+                        Registered Technician Michael McGuire
+                        Company               Co-Alliance
+                        Application Type      Commercial
+                        Target Field          250590
+
+                  Tank Mix
+                        Product        EPA        Rate
+                        Corvus         264-1066 3 oz
+                        Atrazine 4L 1381-158 2 qt
+               Application Date
+                    Date        Start    End
+                    05/13/2022 1:08 PM 3:18 PM
+
+               Air Conditions
+                    Time Temp Direction Speed
+                    Start 88°F SSE         9mph
+                    End 88°F SSE           9mph
+          Original Event:                  Investigation Activity (Pesticide) #5549
+          Subject:                         Co Alliance Cooperative Inc
+          Submitted By:                    James M. Trimble
+          PPLS Labels:                     001381-00158-20211110.pdf
+                                              https://www3.epa.gov/pesticides/chem_search/ppls/001381-00158-20211110.pdf
+
+                                           000264-01066-20201117.pdf
+                                             https://www3.epa.gov/pesticides/chem_search/ppls/000264-01066-20201117.pdf
+
+
+06/22/2022 New Respondent Identified
+          Respondent Identified
+              On June 22, 2022, I received the completed PII from Co-Alliance, which identified Michael McGuire as the Registered
+              Technician and Dylon Miller as his supervisor.
+          Original Event:                  Investigation Change #271
+          Respondent:                      Michael Wade Mcguire
+          Submitted By:                    James M. Trimble
+
+06/22/2022 New Respondent Identified
+          Respondent Identified
+              On June 22, 2022, I received the completed PII from Co-Alliance, which identified Michael McGuire as the Registered
+              Technician and Dylon Miller as his supervisor.
+          Original Event:                  Investigation Change #272
+          Respondent:                      Dylon Andrew Miller
+          Submitted By:                    James M. Trimble
+
+09/15/2022 Received Residue Lab Report Current
+          Investigatory Summary
+              On September 15, 2022, I received the OISC Residue Lab results which found the analytes of Atrazine and Thiencarbazone-
+              methyl in the soil samples I collected from the non-target soybean field. The results from the samples collected from the non-
+              target soybean field was consistent with the sample collected from the target corn field, which also corresponded with the
+              results for the collected control sample.
+          First Page of Lab Report
+
+
+
+
+          Original Event:                  Residue Lab Report #243257 (215040-R644)
+          Submitted By:                    SYSTEM
+          Lab Report:                      Lab Report 215040-R644.pdf
+
+11/01/2022 Investigator Called Technician
+           Interaction
+               On November 1, 2022, I called and spoke with Mr. McGuire about his application to the target corn field and site error to the
+               non-target soybean field. Mr. McGuire stated that he received the required material from Co-Alliance and Dylon Miller to make
+               his application to the correct field and took responsibility for his application to the incorrect, non-target soybean field. Mr.
+               McGuire stated that both the fields had been worked and he didn't observe the difference in the fields until he was on the
+               back (south) side of the non-target field.
+           Original Event:                  Investigation Activity (Pesticide) #5550
+           Subject:                         Michael Wade Mcguire
+           Submitted By:                    James M. Trimble
+
+11/01/2022 Online Investigation Activity
+           Activity
+               Using the evidence I collected in this investigation, which included my on-site observations, the OISC Residue Lab results,
+               the PPDL results, and the admission by Co-Alliance and Mr. McGuire of their error, I found that on May 13, 2022, Mr. McGuire
+               had unintentionally applied Corvus (RUP) (EPA Reg. #264-1066, active ingredients of Isoxaflutole & Thiencarbazone-methyl)
+               and Atrazine 4L (RUP) (EPA Reg. #1381-158, active ingredient of Atrazine) to Mr. Mager's non-target soybean field while
+               applying the above herbicides to the correct target corn field.
+                      Attachments
+                          File 112404; AGRISOLUTIONS ATRAZINE 4L.pdf
+                             https://ocm.oisc.purdue.edu/p/f/i/6QL/TS0/12nU/teY/XTUmbo2cSGWpQr9LfCADWbdnQ4YFs0ZjAjzjJkWAQW8-
+
+                             File 112405; CORVUS HERBICIDE.pdf
+                                https://ocm.oisc.purdue.edu/p/f/i/6QL/TS0/12nU/teZ/q1ulFzbwLHkUiPH53xatoIVdDiBFPPJ1BMmXDBRkYXI-
+
+           Original Event:                  Investigation Activity (Pesticide) #5551
+           Subject:                         Michael Wade Mcguire
+           Submitted By:                    James M. Trimble
+
+11/02/2022 Judgement; Civil Penalty Assessed
+           Civil Penalty
+               Michael Wade Mcguire was cited for violation of section 65(5) of the Indiana Pesticide Use and Application Law for applying a
+               restricted use pesticide to the wrong field. A civil penalty in the amount of $1,000.00 was assessed for this violation.
+               Consideration was given to the fact a restricted use pesticide was involved and there was an adverse effect.
+           Original Event:                  Judgement #1396
+           Primary:                         Michael Wade Mcguire
+           Submitted By:                    George Saxton
+           Legal Citation:                  IC 15-16-5-65(5)
+           Penalty Amount:                  1000
+
+01/06/2023 Notice of Enforcement Mailed to Target
+           Original Event:         Outgoing Mail #1690
+           To:                     Michael Wade Mcguire
+           Submitted By:           Joni D. Herman
+           USPS:                   7021 0950 0000 0607 9473
+           Enclosed:               Notice of Enforcement
+           Attachments:            File 115515; PS22-0186EL CIT-CP ~ Michael Wade McGuire.docx
+                                      https://ocm.oisc.purdue.edu/p/f/i/6QL/TS0/13PF/u39/iX20gCSop1MeiKPODjnVnTC9DH.3nS
+                                          M1wHvRr_nOTEU-
+
+
+01/17/2023 Received Mail Confirmation for Target
+           Original Event:          Compliance Receipt #1891
+           Subject:                 Michael Wade Mcguire
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7021 0950 0000 0607 9473
+           Received:                01/17/2023
+           Attachments:             File 118049; CM 7021 0950 0000 0607 9473 - Michael McGuire - Recd. 1-17-23 - PS22-
+                                         0186.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6QL/TS0/14yT/uI1/6p83qmcoeZEumsaeJPtbCZBehsvaGbG
+                                           zuN3o6GaKCvY-
+
+
+01/17/2023 Received Penalty Payment for Target
+           Original Event:         Compliance Receipt #1892
+           Subject:                Michael Wade Mcguire
+           Submitted By:           Jacob A. Hatfield
+           Payment Expected:       $1,000.00
+           Payment Received:       $1,000.00
+           Attachments:
+                                                File 118051; PS22-0186 Michael W. McGuire - Co Alliance Cooperative ~ CP Received 1-23-
+                                                     2023.pdf
+                                                   https://ocm.oisc.purdue.edu/p/f/i/6QL/TS0/14yU/uI3/jsfGx9GrIJjQEUSmZv00WSEOv7KuBWv
+                                                       UmXO4IeWJvx8-
+
+
+  02/17/2023 Notice of Case Closure Mailed to Complainant
+             Original Event:          Outgoing Mail #1929
+             To:                      William Stuart Mager
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 118303; PS22-0186 - William S. Mager - Case Closed Letter 2-17-2023.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6QL/TS0/14Dg/uM7/RTe1WKYtk_RDu_6nfq3ju6TqWkTe2qL
+                                             w8wM5T_W7mVA-
+
+
+  02/17/2023 Notice of Case Closure Mailed to Target
+             Original Event:          Outgoing Mail #1930
+             To:                      Co Alliance Cooperative Inc
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 118304; PS22-0186 - Co-Alliance Cooperative, Inc. - Case Closed Letter 2-17-2023.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6QL/TS0/14Dh/uM8/yVOoyRKJadY3iP1gdTpBJS1sEqa8em
+                                             8jVnoyi7UI7Z4-
+
+
+  02/17/2023 Notice of Case Closure Mailed to Target
+             Original Event:          Outgoing Mail #1931
+             To:                      Dylon Andrew Miller
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 118306; PS22-0186 - Dylon A. Miller - Case Closed Letter 2-17-2023.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6QL/TS0/14Di/uMa/X80blAy3KxhBBBumDcEdPbppBYPu.lG
+                                             VBHmc24pSPN8-
+
+
+  02/17/2023 Notice of Case Closure Mailed to Target
+             Original Event:          Outgoing Mail #1932
+             To:                      Michael Wade Mcguire
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 118308; PS22-0186 - Michael W. McGuire - Case Closed Letter 2-17-2023.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6QL/TS0/14Dj/uMc/EgurOeeat.3tUoojj0qjo4Yr5n_IckwGX4g
+                                             DSWHiNnA-
+
+
+  02/17/2023 Document Request Mailed to Subject
+                All complaints, regulatory or licensing enforcement actions for Co-Alliance Cooperative, Inc., or one of its employees are to be
+                cc'd and sent to Elizabeth A. South as Registered Agent, at Co-Alliance's Legal Service Address, as follows:
+
+                   Co-Alliance Cooperative, Inc.
+                   Attn: Elizabeth A. South, V.P. & General Counsel
+                   770 North High School Road
+                   Indianapolis, Indiana 46214
+               Original Event:                  Outgoing Mail #1933
+               To:                              Co-Alliance Cooperative, Inc.
+               Submitted By:                    Jacob A. Hatfield
+               Enclosed:                        Document Request
+               Attachments:                     File 118309; PS22-0186 - Co-Alliance Cooperative, Inc. - Case Closed Letter 2-17-2023.docx
+                                                   https://ocm.oisc.purdue.edu/p/f/i/6QL/TS0/14Dk/uMd/UvU4g2__wVS.b1QsGYPmBxCQdJ7K
+                                                       uoEv5rNDg7xvdBM-
+
+
+
+Chain of Custody
+  06/07/2022 Sample 22-4-1094 8
+             Original Event:                    Chain of Custody #1649 (22-4-1094 8)
+             06/07/2022 10:00:                  Sample Collected by James M. Trimble (Intact)
+             06/08/2022 15:29:                  Sample Delivered to Vicki Vauters (Intact)
+             06/08/2022 15:29:                  Delivery Affirmed by Vicki Vauters (Intact)
+
+  06/07/2022 Sample 22-4-1095 3
+             Original Event:                   Chain of Custody #1650 (22-4-1095 3)
+             06/07/2022 10:00:                 Sample Collected by James M. Trimble (Intact)
+             06/08/2022 15:29:                 Sample Delivered to Vicki Vauters (Intact)
+             06/08/2022 15:29:                 Delivery Affirmed by Vicki Vauters (Intact)
+
+  06/07/2022 Sample 22-4-1096 9
+             Original Event:                   Chain of Custody #1651 (22-4-1096 9)
+             06/07/2022 10:00:                 Sample Collected by James M. Trimble (Intact)
+             06/08/2022 15:29:                 Sample Delivered to Vicki Vauters (Intact)
+             06/08/2022 15:29:                 Delivery Affirmed by Vicki Vauters (Intact)
+
+  06/07/2022 Sample 22-4-1097 6
+             Original Event:                   Chain of Custody #1652 (22-4-1097 6)
+             06/07/2022 10:00:                 Sample Collected by James M. Trimble (Intact)
+             06/08/2022 15:29:                 Sample Delivered to Vicki Vauters (Intact)
+             06/08/2022 15:29:                 Delivery Affirmed by Vicki Vauters (Intact)
+
+  06/07/2022 Sample 22-4-1098 2
+             Original Event:                   Chain of Custody #1653 (22-4-1098 2)
+             06/07/2022 10:00:                 Sample Collected by James M. Trimble (Intact)
+             06/08/2022 15:29:                 Sample Delivered to Vicki Vauters (Intact)
+             06/08/2022 15:29:                 Delivery Affirmed by Vicki Vauters (Intact)
+
+
+Outstanding Holds (as of 11/30/2026)
+No holds found
+
+
+                 This record was generated on November 30, 2026, 10:43 AM EST. Information displayed may contain errors or omissions.
+                                  Official records may only be obtained directly from the Office of Indiana State Chemist.
+

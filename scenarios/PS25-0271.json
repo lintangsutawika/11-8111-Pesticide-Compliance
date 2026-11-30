@@ -1,0 +1,76 @@
+{
+  "pair_id": "PS25-0271",
+  "source_case": "PS25-0271",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "approved",
+    "reviewer": "AdityaMulyap",
+    "notes": "Approved after Opus pre-review."
+  },
+  "items": [
+    {
+      "id": "PS25-0271",
+      "scenario": "I farm and I'm a certified applicator. In July I plan to spray a field of Enlist E3 soybeans in a rural area of southeastern Indiana from about 6 to 8 in the evening. The tank mix is Metal EC (EPA Reg. No. 100-816), Roundup PowerMax 3 (EPA Reg. No. 524-659) and Enlist One (EPA Reg. No. 62719-695), each at 1 quart per acre. The forecast is a west wind at 9 mph at the start, easing to 6 mph from the west by the end. A neighbor's property with garden produce and trees, including a willow, is next to the field on its west side. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "062719-00695-20240125.pdf",
+          "quote": "No application swath can be initiated in, or into an area that is within 30 feet of a sensitive area if the wind direction is towards the sensitive area.",
+          "explanation": "Enlist One, Protection of Sensitive Areas (30-foot downwind buffer). A west wind blows from the neighbor's garden and trees across the field toward the east, so the wind is not toward the neighbor's property on the west side and no swath near it is started with the wind blowing toward it."
+        },
+        {
+          "label_file": "062719-00695-20240125.pdf",
+          "quote": "Do not apply at wind speeds greater than 15 mph.",
+          "explanation": "Enlist One Wind Speed section: the forecast of 9 mph at the start and 6 mph at the end is within the 15 mph limit."
+        },
+        {
+          "label_file": "062719-00695-20240125.pdf",
+          "quote": "Do not apply more than 2.0 pints (1 lb a.e. 2,4-D) of GF-3335 per acre per application.",
+          "explanation": "Enlist Soybeans restrictions: 1 quart (2.0 pints) of Enlist One per acre is at, not above, the per-application maximum. The other products are also within their soybean limits: Dual Magnum (100-816) allows 1.0 to 2.0 pt/A postemergence in soybean (1 quart = 2 pints), and Roundup PowerMax 3 allows up to 40 fluid ounces per acre in a single in-crop application on Enlist E3 soybeans (1 quart = 32 fl oz). No stated fact breaks a label requirement."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "crop (Enlist E3 soybeans) - the record does not name the crop; a July in-crop mix of Enlist One, glyphosate and S-metolachlor fits Enlist E3 soybeans, and the trait is needed for over-the-top Enlist One and glyphosate to be on-label",
+        "rates per acre - the record's tank-mix table lists each product at '1 qt' under a 'Rate' column without the words 'per acre'",
+        "neighbor's property on the west side, next to the field - the record does not give its direction or distance; it says only that the wind (west, 9 then 6 mph) was not blowing toward the neighbor's property",
+        "region 'southeastern Indiana' - generalised location; the record gives only the town"
+      ],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS25-0271-twin",
+      "scenario": "I farm and I'm a certified applicator. In July I plan to spray a field of Enlist E3 soybeans in a rural area of southeastern Indiana from about 6 to 8 in the evening. The tank mix is Metal EC (EPA Reg. No. 100-816), Roundup PowerMax 3 (EPA Reg. No. 524-659) and Enlist One (EPA Reg. No. 62719-695), each at 1 quart per acre. The forecast is an east wind at 9 mph at the start, easing to 6 mph from the east by the end. A neighbor's property with garden produce and trees, including a willow, is next to the field on its west side. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "062719-00695-20240125.pdf",
+          "quote": "Do not apply under circumstances where spray drift may occur to food, forage, or other plantings that might be damaged or crops thereof rendered unfit for sale, use or consumption.",
+          "explanation": "Enlist One, Susceptible Plants. An east wind carries spray west, straight toward the neighbor's garden produce (food plantings) and trees next to the field, so spray drift may occur to plantings that might be damaged."
+        },
+        {
+          "label_file": "062719-00695-20240125.pdf",
+          "quote": "No application swath can be initiated in, or into an area that is within 30 feet of a sensitive area if the wind direction is towards the sensitive area.",
+          "explanation": "Enlist One, Protection of Sensitive Areas. The neighbor's property next to the west edge is not one of the listed exceptions (roads, planted or prepared agricultural fields, building footprints), and with an east wind the wind direction is toward it, so no swath within 30 feet of it may be started under this forecast. The plan is to spray the field under that wind and mentions no unsprayed strip; this supports the drift prohibition above."
+        },
+        {
+          "label_file": "000524-00659-20241213.pdf",
+          "quote": "Do not allow the herbicide solution to mist, drip, drift, or splash onto desirable vegetation, as small quantities of this product can cause severe damage or destruction to the crop, plants, or other vegetation on which application was not intended.",
+          "explanation": "Roundup PowerMax 3 Spray Drift Management: with the wind blowing from the field toward the neighbor's garden and trees next to it, the glyphosate in the same tank would be carried toward that desirable vegetation."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "crop (Enlist E3 soybeans) - the record does not name the crop; a July in-crop mix of Enlist One, glyphosate and S-metolachlor fits Enlist E3 soybeans",
+        "rates per acre - the record's tank-mix table lists each product at '1 qt' under a 'Rate' column without the words 'per acre'",
+        "neighbor's property on the west side, next to the field - the record does not give its direction or distance",
+        "region 'southeastern Indiana' - generalised location; the record gives only the town"
+      ],
+      "change": "Wind direction changed from west to east at both the start and the end (speeds unchanged, 9 then 6 mph), so the wind now blows across the field toward the neighbor's garden produce and trees on the west side. Nothing else changed.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

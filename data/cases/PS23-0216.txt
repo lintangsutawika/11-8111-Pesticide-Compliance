@@ -1,0 +1,378 @@
+                    This record was generated on November 30, 2026, 10:20 AM EST. Information displayed may contain errors or omissions.
+                                     Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS23-0216
+    Agency         Office of Indiana State Chemist
+
+  Department       Pesticide
+
+   Originated      06/22/2023
+
+  Assigned To      Andrew R. Roth
+
+     Status        Closed
+
+
+Involved Parties
+              Complainant             Tim Scott Lawyer
+                                      Modoc, IN 47358
+
+              Respondent              Deangelo Contracting SVCS LLC
+                                      Perrysburg, OH 43551
+
+              Respondent              Joseph D Hicks                                                                                       Certified Applicator
+                                      South Point, OH 45680
+
+
+
+Overviews
+  10/23/2023 Investigation Summary
+             I responded to a complaint of off-target herbicide movement from a roadside right-of-way application to a soybean field farmed by
+             Tim Lawyer.
+                Herbicide symptoms were observed on soybeans in swaths from the roadside shoulders into low areas of the field.
+                Deangelo Contracting Services confirmed the roadside at the site was sprayed in early May 2023.
+                Herbicide active ingredients reportedly applied to the roadside were detected in soil and soybean samples collected from the
+                Lawyer field.
+                Submitted By:                     Andrew R. Roth
+                Role:                             Investigator
+
+  10/24/2023 Disposition Summary
+             Deangelo Contracting SVCS LLC was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for
+             failure to follow label directions regarding contact with desirable vegetation.
+                Joseph Hicks was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow label
+                directions regarding contact with desirable vegetation. A civil penalty in the amount of $500.00 was assessed for this violation.
+                However, the civil penalty was reduced to $400.00. Consideration was given to the fact Joseph Hicks cooperated during the
+                investigation.
+                Submitted By:                     George Saxton
+                Role:                             Compliance Officer
+
+
+Chronology of Events
+  06/21/2023 Intake Referral Filed
+                 Complainant stated drift and runoff from a right-of-way herbicide application injured and killed his soybeans.
+                Original Event:                   Intake Referral (Pesticide) #3093
+                Complainant:                      Tim Scott Lawyer
+                Respondent:                       Unknown
+                Submitted By:                     Joseph D. Becovitz
+                Assigned To:                      Andrew R. Roth
+
+  06/22/2023 Investigator Called Complainant
+                Communication
+                    On June 22, I called Tim Lawyer who reported soybeans in his field along SR 35 developed herbicide symptoms after an
+                    application was made to the roadside. He indicated he believed the application was made in windy conditions and then there
+                    was a rainfall event after the application which may have moved the herbicide into his field. I informed him I would do the on-
+                    site investigation after the weekend. Mr. Lawyer indicated he was out of state.
+           Original Event:                  Investigation Activity (Pesticide) #6432
+           Subject:                         Tim Scott Lawyer
+           Submitted By:                    Andrew R. Roth
+
+06/22/2023 Case Created
+           Original Event:                  Case PS23-0216
+           Submitted By:                    Joseph D. Becovitz
+           Assigned To:                     Andrew R. Roth
+
+06/26/2023 New Respondent Identified
+           Respondent Identified
+               On June 26, I contacted Terry McCance with Deangelo Contracting Services who confirmed the roadsides at the site had
+               been sprayed in early May.
+           Original Event:                  Investigation Change #365
+           Respondent:                      Deangelo Contracting SVCS LLC
+           Submitted By:                    Andrew R. Roth
+
+06/26/2023 Investigator Received Fax/Email from Business
+           Records
+               Mr. McCance provided the daily activity report for May 6, 2023, which indicated Certified Applicator Joseph Hicks sprayed
+               the roadside adjacent to the Lawyer field with a tank mix containing Method 240SL (EPA Reg#432-1565), active ingredient
+               aminocyclopyrachlor and Escort (EPA Reg#432-1549), active ingredient metsulfuron methyl.
+                     Attachments
+                         File 134738; 23-0216DCSdaily.pdf
+                            https://ocm.oisc.purdue.edu/p/f/i/6QL/18xh/1as2/z3c/N81cMi5v7f5_cOFcG4VlBc_Hyko3QOsvbz2rBSED7sA-
+
+           Original Event:                  Investigation Activity (Pesticide) #6747
+           Subject:                         Deangelo Contracting SVCS LLC
+           Submitted By:                    Andrew R. Roth
+
+06/27/2023 Investigator Met with Complainant
+           Interaction
+               On June 27, I went to the site along US Highway 35 between Hadley Road and Jacksonburg Road in northwestern Wayne
+               County. On the south side of the highway, I observed cupped, stunted and dead soybeans in several swaths leading from the
+               roadside shoulder into low areas of the Lawyer field. Two distinct swaths were visible west of the farmstead and one was
+               observed to the east. I photographed the site and collected plant samples from impacted soybeans in the field for
+               assessment by the Plant & Pest Diagnostic Lab (PPDL) at Purdue. I also collected soil and plant samples from two swaths
+               (one west and one east of the farmstead) in the soybean field for analysis by the OISC Residue Lab. A soil sample was also
+               collected from the target area along the road.
+           Photographs
+               Photos from the site and an aerial photo of the field.
+                       Attachments
+
+
+
+
+                               File 136707         File 127687          File 127688     File 127689   File 127690   File 127691
+
+
+
+
+                               File 127692         File 127693          File 127694     File 127695   File 127696   File 127697
+
+
+
+
+                               File 127698         File 127699          File 127700     File 127701   File 127702   File 127703
+
+
+
+
+                               File 127704
+
+             Original Event:                 Investigation Activity (Pesticide) #6450
+             Subject:                        Tim Scott Lawyer
+             Submitted By:                   Andrew R. Roth
+
+06/27/2023 Notice of Inspection Issued
+              After the on-site investigation, I met with Mr. Lawyer.
+             Original Event:                 Notice of Inspection #1686
+             Client:                         Tim Scott Lawyer
+             Firm Representative:            Tim Lawyer
+             Submitted By:                   Andrew R. Roth
+             Photos:
+
+
+
+
+                                                 File 127705
+
+06/27/2023 External Lab Sample Collected
+           Original Event:          External Lab Sample Collection #271570 (X23-F21E43)
+           Client:                  Tim Scott Lawyer
+           Submitted By:            Andrew R. Roth
+           Lab:                     Purdue Plant and Pest Diagnostic Laboratory
+           Sample:                  X23-F21E43 | Plant samples were collected for assessment by the PPDL.
+           Photos:
+
+
+
+
+                                                 File 127706
+
+06/27/2023 Residue Samples Collected
+            Original Event:                  Residue Collection #271571 (23-4-0788 4)
+            Client:                          Tim Scott Lawyer
+            Submitted By:                    Andrew R. Roth
+            Sample:                          23-4-0788 4 | Veg; Comp; OFF-T, E
+            Sample:                          23-4-0789 7 | Soil; Comp; 0-2"; OFF-T, E
+            Sample:                          23-4-0790 7 | Veg; Comp; OFF-T, W
+            Sample:                          23-4-0791 1 | Soil; Comp; 0-2"; OFF-T, W
+            Sample:                          23-4-0792 4 | Soil; Comp; 0-2"; Target
+
+06/27/2023 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #730
+           Submitted By:             Andrew R. Roth
+           Target Analyte:           Method 240 SL
+           Target Analyte:           Escort
+           PPLS Labels:              000432-01549-20210224.pdf
+                                       https://www3.epa.gov/pesticides/chem_search/ppls/000432-01549-20210224.pdf
+
+                                             000432-01565-20221028.pdf
+                                               https://www3.epa.gov/pesticides/chem_search/ppls/000432-01565-20221028.pdf
+
+
+07/03/2023 Received External Lab Report
+              Soybean plants show leaf cupping and whitish leaf tips. These symptoms and the pattern of injury are consistent with
+              herbicide runoff of active ingredients in the
+              growth regulator group (#4) such as aminopyralid, triclopyr, clopyralid, etc.
+              Marcelo Zimmer
+              Weed Science Program Specialist
+
+                 No significant disease was observed in the photos provided. Symptoms are suggestive of exposure to a growth regulator.
+                 John Bonkowski
+            Original Event:                  External Lab Report #271880 (X23-F21E43)
+            Submitted By:                    Andrew R. Roth
+            Sample:                          X23-F21E43
+            Attachments:                     File 128021; 23-0216PPDLFinalReport.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6QL/18xh/18Ja/xiR/iHXcHtouAbVbrMBqLeS8QcH3oVUCFb
+                                                    X_XCS9B43guGY-
+
+
+08/17/2023 Received Residue Lab Report Current
+            Investigatory Summary
+                 The OISC Residue Lab analyzed the samples for the active ingredients reportedly applied to the roadside on May 6, 2023.
+                 Aminocyclopyrachlor and metsulfuron-methyl were detected in the target soil and in the plant and soil samples collected from
+                 the two areas in the field.
+                 Based on the results, it was determined the herbicide active ingredients from the roadside application moved off-target to the
+                 Lawyer field.
+            First Page of Lab Report
+
+
+
+
+            Original Event:                  Residue Lab Report #276322 (271571-R1639)
+            Submitted By:                    SYSTEM
+            Lab Report:                      Lab Report 271571-R1639.pdf
+10/23/2023 Online Investigation Activity
+            Method 240SL
+                Based on the evidence and topography at the site, the lab reports and the application information obtained, it was
+                determined herbicides from the application to the roadside right-of-way moved off-target to the soybeans in the Lawyer field.
+
+                The Method 240SL label reads, in part, "Do not apply or otherwise permit this product or sprays containing this product to
+                come into contact with any non-target crop or desirable vegetation."
+                       Attachments
+                           File 136733; METHOD 240SL HERBICIDE.pdf
+                              https://ocm.oisc.purdue.edu/p/f/i/6QL/18xh/1be7/zzn/S8ojoYKYg6HTcYDfBaYMLgGtlhhG6_sbs4VejZHvShE-
+
+            Original Event:                  Investigation Activity (Pesticide) #6854
+            Submitted By:                    Andrew R. Roth
+
+10/24/2023 Judgement; Civil Penalty Assessed
+            Citation
+                Deangelo Contracting SVCS LLC was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for
+                failure to follow label directions regarding contact with desirable vegetation.
+            Civil Penalty
+                Joseph Hicks was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow
+                label directions regarding contact with desirable vegetation. A civil penalty in the amount of $500.00 was assessed for this
+                violation. However, the civil penalty was reduced to $400.00. Consideration was given to the fact Joseph Hicks cooperated
+                during the investigation.
+            Original Event:                  Judgement #1603
+            Primary:                         Deangelo Contracting SVCS LLC
+            Secondary:                       Joseph D Hicks
+            Submitted By:                    George Saxton
+            Legal Citation:                  IC 15-16-5-65(2)
+            Penalty Amount:                  400
+
+11/20/2023 Notice of Enforcement Mailed to Target
+              A copy of Joseph Hicks enforcement letter was also included.
+            Original Event:                  Outgoing Mail #2861
+            To:                              Deangelo Contracting SVCS LLC
+            Submitted By:                    Jacob A. Hatfield
+            USPS:                            7021 2720 0003 1615 1802
+            Enclosed:                        Notice of Enforcement
+            Enclosed:                        Notice of Enforcement
+            Attachments:                     File 137920; PS23-0216EL CIT - CP Mitigated ~ Joseph D Hicks - Copy.docx
+                                                https://ocm.oisc.purdue.edu/p/f/i/6QL/18xh/1bPw/zSw/hKeSm7eSaaT2CDwRFm3LBMrPG1v
+                                                    rkQtT.MmXITWQ_us-
+
+                                             File 137919; PS23-0216EL CIT ~ DeAngelo Contracting Svcs LLC.docx
+                                                https://ocm.oisc.purdue.edu/p/f/i/6QL/18xh/1bPw/zSv/qlfB827ih1RubeSshy7jAUQNBMdJn1C
+                                                    q1qYd2XQn4Q0-
+
+
+11/20/2023 Notice of Enforcement Mailed to Target
+           Original Event:         Outgoing Mail #2862
+           To:                     Joseph D Hicks
+           Submitted By:           Jacob A. Hatfield
+           USPS:                   7021 2720 0003 1615 1819
+           Enclosed:               Notice of Enforcement
+           Attachments:            File 137921; PS23-0216EL CIT - CP Mitigated ~ Joseph D Hicks.docx
+                                      https://ocm.oisc.purdue.edu/p/f/i/6QL/18xh/1bPx/zSx/xdQTBOoi9uFbtwCJWtIsAgmCdBNrUlr
+                                          AQ7QWpkKXWCw-
+
+
+11/29/2023 Received Mail Confirmation for Target
+           Original Event:          Compliance Receipt #2362
+           Subject:                 Joseph D Hicks
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7021 2720 0003 1615 1819
+           Received:                11/29/2023
+           Attachments:             File 138942; CM 7021 2720 0003 1615 1819 - Joseph D. Hicks - PS23-0216 - Received 11-29-
+                                         2023.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6QL/18xh/1cfa/A90/U65oowq_72F82OxUuJFlT8_.rSOwfD5
+                                           Ltejyuh2wNaY-
+  12/13/2023 Received Penalty Payment for Target
+             Original Event:         Compliance Receipt #2357
+             Subject:                Joseph D Hicks
+             Submitted By:           Jacob A. Hatfield
+             Payment Expected:       $400.00
+             Payment Received:       $400.00
+             Attachments:            File 138910; PS23-0216 - Joseph D. Hicks - CP Received - 12-13-2023.pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6QL/18xh/1ce7/A8u/DqZEi2avI8_mQ49wA_MRSbsEx6HLVv
+                                            p9Zi3noXlTYW8-
+
+
+  12/14/2023 Received Mail Confirmation for Target
+             Original Event:          Compliance Receipt #2375
+             Subject:                 Deangelo Contracting SVCS LLC
+             Submitted By:            Jacob A. Hatfield
+             USPS:                    7021 2720 0003 1615 1802
+             Received:                12/15/2023
+             Attachments:             File 139343; CM 7021 2720 0003 1615 1802 - DeAngelo Contracting Svcs, LLC - PS23-0216
+                                           USPS Proof of Delivery 12-15-2023.pdf
+                                         https://ocm.oisc.purdue.edu/p/f/i/6QL/18xh/1cob/Aft/NlXHOdRa5LeHMIUSzHUa8ySQTmXuF
+                                             vUVx_6s2p2JJBs-
+
+                                          File 139342; CM 7021 2720 0003 1615 1802 - DeAngelo Contracting Svcs, LLC - PS23-0216 -
+                                               Received 12-15-2023_0001.pdf
+                                             https://ocm.oisc.purdue.edu/p/f/i/6QL/18xh/1cob/Afs/ynOtx6nyRtV0IXn47V5n3cEeuZa04cRw
+                                                 frCLlAHhkpo-
+
+
+  01/12/2024 Notice of Case Closure Mailed to Complainant
+             Original Event:          Outgoing Mail #2999
+             To:                      Tim Scott Lawyer
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 139557; PS23-0216 - Tim S. Lawyer - Case Closed Letter 1-12-2024.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6QL/18xh/1csa/AiV/oC9xtjki2uu.RBteyjCdE5jQ4GhJChq7qZ
+                                             XGj6HB5Ik-
+
+
+  01/12/2024 Notice of Case Closure Mailed to Target
+             Original Event:          Outgoing Mail #3000
+             To:                      Deangelo Contracting SVCS LLC
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 139558; PS23-0216 - DeAngelo Contracting Svcs. LLC - Case Closed Letter 1-12-
+                                           2024.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6QL/18xh/1csb/AiW/U66Pq9XKvKNlx24H4BkvoRyN0Rqzs9
+                                             JZaL140DYl0w0-
+
+
+  01/12/2024 Notice of Case Closure Mailed to Target
+             Original Event:          Outgoing Mail #3001
+             To:                      Joseph D Hicks
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 139559; PS23-0216 - Joseph D. Hicks - Case Closed Letter 1-12-2024.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6QL/18xh/1csc/AiX/eSOqVwZ3dE8Sf.b_wNGC.GQgECQrae
+                                             mM22KkCqG7vgw-
+
+
+
+Chain of Custody
+  06/27/2023 Sample 23-4-0788 4
+             Original Event:              Chain of Custody #7398 (23-4-0788 4)
+             06/27/2023 11:00:            Sample Collected by Andrew R. Roth (Intact)
+             06/28/2023 13:00:            Sample Delivered to Vicki L. Vauters (Intact)
+             06/28/2023 13:00:            Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/27/2023 Sample 23-4-0789 7
+             Original Event:              Chain of Custody #7399 (23-4-0789 7)
+             06/27/2023 11:00:            Sample Collected by Andrew R. Roth (Intact)
+             06/28/2023 13:00:            Sample Delivered to Vicki L. Vauters (Intact)
+             06/28/2023 13:00:            Delivery Affirmed by Vicki L. Vauters (Intact)
+  06/27/2023 Sample 23-4-0790 7
+             Original Event:                   Chain of Custody #7400 (23-4-0790 7)
+             06/27/2023 11:00:                 Sample Collected by Andrew R. Roth (Intact)
+             06/28/2023 13:00:                 Sample Delivered to Vicki L. Vauters (Intact)
+             06/28/2023 13:00:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/27/2023 Sample 23-4-0791 1
+             Original Event:                   Chain of Custody #7401 (23-4-0791 1)
+             06/27/2023 11:00:                 Sample Collected by Andrew R. Roth (Intact)
+             06/28/2023 13:00:                 Sample Delivered to Vicki L. Vauters (Intact)
+             06/28/2023 13:00:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/27/2023 Sample 23-4-0792 4
+             Original Event:                   Chain of Custody #7402 (23-4-0792 4)
+             06/27/2023 11:00:                 Sample Collected by Andrew R. Roth (Intact)
+             06/28/2023 13:00:                 Sample Delivered to Vicki L. Vauters (Intact)
+             06/28/2023 13:00:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 11/30/2026)
+No holds found
+
+
+                 This record was generated on November 30, 2026, 10:20 AM EST. Information displayed may contain errors or omissions.
+                                  Official records may only be obtained directly from the Office of Indiana State Chemist.
+

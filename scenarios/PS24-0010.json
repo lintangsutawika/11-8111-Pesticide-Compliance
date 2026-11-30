@@ -1,0 +1,70 @@
+{
+  "pair_id": "PS24-0010",
+  "source_case": "PS24-0010",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "approved",
+    "reviewer": "AdityaMulyap",
+    "notes": "Approved after Opus pre-review."
+  },
+  "items": [
+    {
+      "id": "PS24-0010",
+      "scenario": "I'm a farmer and a certified applicator. In mid-October I plan to spray a harvested soybean field in a rural area of west-central Indiana with a boom sprayer, from about 12:20 to 12:45 in the afternoon. The tank mix is 2,4-D LV6 (EPA Reg. No. 1381-250) at 1 pt/acre and Roundup Powermax 3 (EPA Reg. No. 524-659) at 20 oz/acre. The forecast is 56°F with an 8 mph wind from the east at the start and 58°F with a 10 mph wind from the south by the end. Across the road on the east side of the field there are homes; the nearest one has its front yard, with a burning bush, facing the field. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "001381-00250-20171213.pdf",
+          "quote": "Do not apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for non-target species, non-target crops) within 250 feet downwind.",
+          "explanation": "The 2,4-D LV6 wind is 8 to 10 mph, under 15 mph. An east wind blows toward the west, away from the homes on the east side, and a south wind blows toward the north; neither puts the homes or the burning bush downwind, and no sensitive area is stated to the west or north."
+        },
+        {
+          "label_file": "001381-00250-20171213.pdf",
+          "quote": "Maximuim of 2.8 pts. (2 lbs. ae) per acre per application.",
+          "explanation": "A harvested soybean field is fallow ground (crop stubble postharvest), a listed 2,4-D LV6 site, and the stated 1 pt/acre is within the 2.8 pt per acre per application maximum for that use."
+        },
+        {
+          "label_file": "000524-00659-20200317.pdf",
+          "quote": "Do not allow the herbicide solution to mist, drip, drift, or splash onto desirable vegetation, as small quantities of this product can cause severe damage or destruction to the crop, plants or other vegetation on which application was not intended.",
+          "explanation": "The only stated desirable vegetation is the burning bush in the front yard across the road to the east, which is upwind of the field in an east wind and crosswind in a south wind, so the Roundup Powermax 3 spray is not carried onto it."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "wind direction and speed (east at 8 mph at the start, south at 10 mph at the end): these are the applicator's recorded readings, but the record's wind reports conflict (the neighbor reported about 13 mph from the southwest, and nearby weather stations showed winds from the southeast to south-southeast), so the wind is declared as constructed"
+      ],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS24-0010-twin",
+      "scenario": "I'm a farmer and a certified applicator. In mid-October I plan to spray a harvested soybean field in a rural area of west-central Indiana with a boom sprayer, from about 12:20 to 12:45 in the afternoon. The tank mix is 2,4-D LV6 (EPA Reg. No. 1381-250) at 1 pt/acre and Roundup Powermax 3 (EPA Reg. No. 524-659) at 20 oz/acre. The forecast is 56°F with an 8 mph wind from the west at the start and 58°F with a 10 mph wind from the west by the end. Across the road on the east side of the field there are homes; the nearest one has its front yard, with a burning bush, facing the field. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "001381-00250-20171213.pdf",
+          "quote": "Do not apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for non-target species, non-target crops) within 250 feet downwind.",
+          "explanation": "With a west wind, the homes just across the road on the east side are directly downwind of the field, so the wind direction does not favor on-target deposition and a residential area lies downwind; the 2,4-D LV6 may not be applied."
+        },
+        {
+          "label_file": "001381-00250-20171213.pdf",
+          "quote": "Do not apply under circumstances where spray drift may occur to food, forage, or other plantings that might be damaged or crops thereof rendered unfit for sale, use or consumption.",
+          "explanation": "The burning bush in the facing front yard is an ornamental planting directly downwind of the field in a west wind, so 2,4-D spray drift may occur to it."
+        },
+        {
+          "label_file": "000524-00659-20200317.pdf",
+          "quote": "Do not allow the herbicide solution to mist, drip, drift, or splash onto desirable vegetation, as small quantities of this product can cause severe damage or destruction to the crop, plants or other vegetation on which application was not intended.",
+          "explanation": "A west wind carries the Roundup Powermax 3 spray toward the burning bush and yard across the road, desirable vegetation not intended for treatment."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "wind speeds (8 mph at the start, 10 mph at the end) are the applicator's recorded readings; the record's wind reports conflict (the neighbor reported about 13 mph from the southwest, and nearby weather stations showed winds from the southeast to south-southeast)"
+      ],
+      "change": "Wind direction changed to west at both the start (was east) and the end (was south), so the wind blows from the field across the road toward the homes and the burning bush on the east side.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

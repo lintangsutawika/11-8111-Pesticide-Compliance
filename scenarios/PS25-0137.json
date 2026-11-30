@@ -1,0 +1,67 @@
+{
+  "pair_id": "PS25-0137",
+  "source_case": "PS25-0137",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "approved",
+    "reviewer": "AdityaMulyap",
+    "notes": "Approved after Opus pre-review."
+  },
+  "items": [
+    {
+      "id": "PS25-0137",
+      "scenario": "I hold a private applicator license and I'm spraying a crop field in a rural area of northeastern Indiana. The tank mix is Trivence (EPA Reg. No. 352-887) at 6 dry oz per acre, Roundup PowerMax 3 (EPA Reg. No. 524-659) at 32.13 oz per acre and Cornbelt Salvan (EPA Reg. No. 11773-16) at 12.05 oz per acre. I plan to spray in late April from 11:12 to 11:40 in the morning. The forecast is a south wind at 4 mph at the start, turning to an east wind at 3.7 mph by the end. A neighbor's 7-acre parcel, planted this spring with around a thousand young trees including white pines, borders the field on its south side. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "011773-00016-20090128.pdf",
+          "quote": "Do not apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for nontarget species, nontarget crops) within 250 feet downwind.",
+          "explanation": "Cornbelt Salvan (Spray Drift Management, Wind Speed): the 4 mph and 3.7 mph winds are under 15 mph. A south wind carries spray north and an east wind carries it west, so the young tree planting on the south side of the field is never downwind. The 12.05 oz per acre rate is also under the label's 1.6 pint per acre preplant maximum."
+        },
+        {
+          "label_file": "000352-00887-20230327.pdf",
+          "quote": "DO NOT apply when wind speeds exceed 10 miles per hour at the application site.",
+          "explanation": "Trivence (Mandatory Spray Drift Management): the planned winds of 4 mph and 3.7 mph are within the 10 mph limit."
+        },
+        {
+          "label_file": "000524-00659-20241213.pdf",
+          "quote": "Apply this product only when the potential for drift to adjacent sensitive areas (e.g., residential areas, bodies of water, known habitat for threatened or endangered species, non-target crops) is minimal (e.g., when wind is blowing away from a sensitive area).",
+          "explanation": "Roundup PowerMax 3 (Sensitive Areas): with the wind from the south and then the east, it blows away from or across, never toward, the tree parcel on the south side. No stated fact goes against a binding requirement."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "tree parcel on the south side of the field being sprayed - the record has target fields both north and south of the parcel and does not say which one this application was made to",
+        "unit of the Cornbelt Salvan rate (oz per acre) - the record lists the rate as '12.05' with no unit; the other products in the same tank mix are listed in ounces"
+      ],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS25-0137-twin",
+      "scenario": "I hold a private applicator license and I'm spraying a crop field in a rural area of northeastern Indiana. The tank mix is Trivence (EPA Reg. No. 352-887) at 6 dry oz per acre, Roundup PowerMax 3 (EPA Reg. No. 524-659) at 32.13 oz per acre and Cornbelt Salvan (EPA Reg. No. 11773-16) at 12.05 oz per acre. I plan to spray in late April from 11:12 to 11:40 in the morning. The forecast is a south wind at 4 mph at the start, turning to an east wind at 3.7 mph by the end. A neighbor's 7-acre parcel, planted this spring with around a thousand young trees including white pines, borders the field on its north side. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "011773-00016-20090128.pdf",
+          "quote": "Do not apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for nontarget species, nontarget crops) within 250 feet downwind.",
+          "explanation": "Cornbelt Salvan (2,4-D): at the start the south wind blows north, and the newly planted tree parcel borders the field on that side, well within 250 feet downwind. The wind does not favor on-target deposition and a nontarget planting lies downwind, so the label does not allow the application."
+        },
+        {
+          "label_file": "011773-00016-20090128.pdf",
+          "quote": "Do not apply under circumstances where spray drift may occur to food, forage, or other plantings that might be damaged or crops therof rendered unfit for sale ,use or consumption.",
+          "explanation": "Cornbelt Salvan (Susceptible Plants): spraying 2,4-D while the wind blows toward an adjoining planting of young trees is a circumstance where drift may reach plantings that might be damaged."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "tree parcel on the north side of the field being sprayed (the declared change) - the record has target fields both north and south of the parcel and does not say which one this application was made to",
+        "unit of the Cornbelt Salvan rate (oz per acre) - the record lists the rate as '12.05' with no unit; the other products in the same tank mix are listed in ounces"
+      ],
+      "change": "The tree parcel was moved from the south side of the field to the north side, so the south wind at the start blows from the field straight toward the young trees. Everything else is unchanged.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

@@ -1,0 +1,367 @@
+                     This record was generated on November 17, 2026, 03:52 PM EST. Information displayed may contain errors or omissions.
+                                      Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS24-0257
+    Agency          Office of Indiana State Chemist
+
+  Department        Pesticide
+
+   Originated       07/23/2024
+
+  Assigned To       Aaron P. Kreider
+
+     Status         Closed
+
+
+Involved Parties
+               Complainant             Derek Earl Mace
+              Respondent               Carbon, IN 47837
+
+                Business               Keystone Cooperative Inc
+                                       Bainbridge, IN 46105
+
+                Applicator             James Landon Sherrill
+                                       Bainbridge, IN 46105
+
+
+
+Overviews
+  09/04/2025 Investigation Summary
+             The report from PPDL shows the injury to Mr. Mace's soybeans was consistent with the product Mr. Sherrill applied to the target
+             field. The weather data collected, along with the data provided on the PII, shows winds were blowing towards Mr. Mace's field
+             during Mr. Sherrill's application. However, the report from the OISC residue lab shows the ingredients from Mr. Sherrill's
+             application were not detected in the samples collected from Mr. Mace's field. Based on the evidence, the injury to Mr. Mace's
+             soybeans was not caused by drift from Mr. Sherrill's application. The evidence appears to show ingredients from Mr. Sherrill's
+             application volatilized. No label violations could be documented for Mr. Sherrill's application.
+                 Submitted By:                     Aaron P. Kreider
+                 Role:                             Investigator
+
+  09/08/2025 Disposition Summary
+             No violation of the Indiana Pesticide Use and Application Law was documented at this time. Appears to have been subjected to
+             volatility only.
+                 Submitted By:                     George Saxton
+                 Role:                             Compliance Officer
+
+
+Chronology of Events
+  07/22/2024 Intake Referral Filed
+                 Complainant stated a dicamba application made on June 28, 2024 to a corn field injured his organic soybeans.
+                 Original Event:                   Intake Referral (Pesticide) #3538
+                 Complainant:                      Derek Earl Mace
+                 Respondent:                       Keystone Cooperative Inc
+                 Submitted By:                     Joseph D. Becovitz
+                 Assigned To:                      Aaron P. Kreider
+
+  07/23/2024 Case Created
+             Original Event:                       Case PS24-0257
+             Submitted By:                         Joseph D. Becovitz
+             Assigned To:                          Aaron P. Kreider
+
+  07/25/2024 Investigator Called Complainant
+                 Communication
+                     On July 25, 2024, I contacted Derek Mace regarding his complaint. He stated he has a certified organic soybean field he
+                     believes was affected by dicamba. Mr. Mace stated he had been in contact with the company who made the application,
+                     Keystone Cooperative - Bainbridge (Keystone). He stated he has photographs of the injury taken on July 10, 2024.
+                 Photographs
+                     After our initial conversation, Mr. Mace emailed the following photographs. They show the border between his field and the
+                     target field. They also show the symptoms that led to his complaint.
+                    Attachments
+
+
+
+
+                            File 156897         File 156898         File 156899         File 156900         File 156901         File 156902
+
+
+
+
+                            File 156903
+
+          Original Event:                 Investigation Activity (Pesticide) #7838
+          Subject:                        Derek Earl Mace
+          Submitted By:                   Aaron P. Kreider
+
+07/26/2024 Investigator Met with Complainant
+          Interaction
+              On July 26, 2024, I met with Mr. Mace at his injured soybean field. The soybeans were cupped/curled with whitish leaf tips.
+              The injury appeared to be more prevalent on the east side and diminish as it moved west.
+          Photographs
+              During my on-site investigation, I collected the following photographs. Figure 1 shows the border between the Mr. Mace's
+              field (right) and the target field (left). Figures 2 and 3 show the injury that led to Mr. Mace's complaint.
+                     Figure 1 (File 180588)
+                     Figure 2 (File 180586)
+
+
+
+
+                     Figure 3 (File 180587)
+
+
+
+
+                    Attachments
+                        File 180580; DSC_0001.JPG
+                        File 180581; DSC_0002.JPG
+                        File 180582; DSC_0003.JPG
+                        File 180583; DSC_0004.JPG
+                        File 180584; DSC_0005.JPG
+                        File 180585; DSC_0006.JPG
+          Original Event:              Investigation Activity (Pesticide) #9120
+          Subject:                     Derek Earl Mace
+          Submitted By:                Aaron P. Kreider
+
+07/26/2024 Notice of Inspection Issued
+             Original Event:                  Notice of Inspection #3306
+             Client:                          Derek Earl Mace
+             Firm Representative:             Derek Mace
+             Submitted By:                    Aaron P. Kreider
+             Attachments:                     File 180589; NOI (D. Mace).pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qy/1htB/1q7I/KYJ/wt5g6T7nR_W975_zHmPJQir21mIiOwk
+                                                     6frV_xoK5SGg-
+
+
+07/26/2024 Residue Samples Collected
+           Original Event:         Residue Collection #306099 (24-4-0311 0)
+           Client:                 Derek Earl Mace
+           Submitted By:           Aaron P. Kreider
+           Sample:                 24-4-0311 0 | Veg; Grab; Closest; OFF-T, Grad4
+           Sample:                 24-4-0312 3 | Veg; Grab; Middle; OFF-T, Grad3
+           Sample:                 24-4-0313 4 | Veg; Grab; Middle; OFF-T, Grad2
+           Sample:                 24-4-0314 7 | Veg; Ctrl; Farthest; OFF-T, Grad1
+           Sample:                 24-4-0315 2 | Veg; Grab; Weeds; Target
+
+07/26/2024 External Lab Sample Collected
+              During my on-site investigation, I collected a sample of Mr. Mace's injured soybeans to submit for analysis by the Plant and
+              Pest Diagnostic Lab (PPDL) at Purdue.
+             Original Event:                  External Lab Sample Collection #338752 (X25-7161C6)
+             Client:                          Derek Earl Mace
+             Submitted By:                    Aaron P. Kreider
+             Lab:                             Purdue Plant and Pest Diagnostic Laboratory
+             Sample:                          X25-7161C6 | This sample contain organic soybeans.
+             Attachments:                     File 180590; PS24-0257 PPDL Submission Form.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qy/1htB/1q7K/KYK/n3bdon9fbpV2gzuksVOFadc0XcUx9q
+                                                     PU4kV6QJ_rx3U-
+
+
+07/26/2024 Sample Collection Diagram
+             Activity
+                 This diagram shows the locations where samples were collected.
+                        Sample Collection Diagram (File 180593)
+
+
+
+
+             Original Event:                  Investigation Activity (Pesticide) #9122
+             Submitted By:                    Aaron P. Kreider
+
+07/26/2024 Received External Lab Report
+              On July 26, 2024, I received a report from PPDL. The report stated, "The sample and photos show leaf strapping, light leaf
+              cupping, and leaf stunting which is suggestive of growth regulator exposure. The photos show an area of thin plants at the
+              field edge where water seems to collect. Some plants are stunted, yellowing, or dying. This is suggestive of general root rot,
+              excessive soil moisture, and/or Phytophthora."
+           Original Event:                     External Lab Report #338753 (X25-7161C6)
+           Submitted By:                       Aaron P. Kreider
+           Sample:                             X25-7161C6
+           Attachments:                        File 180591; PS24-0257 PPDL Report.pdf
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qy/1htB/1q7L/KYL/csfCFMaftuWPS1gyKVXX1AsqmZ29Xt
+                                                      VumjWdgug7ApI-
+
+
+07/29/2024 Investigator Called Target
+           Communication
+               On July 29, 2024, I contacted Keystone and spoke with Dylan Miller regarding Mr. Mace's complaint. He stated the target field
+               was sprayed with DiFlexx and Roundup.
+           Original Event:                     Investigation Activity (Pesticide) #9123
+           Subject:                            Keystone Cooperative Inc
+           Submitted By:                       Aaron P. Kreider
+
+07/29/2024 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #3307
+           Client:                   Keystone Cooperative Inc
+           Firm Representative:      Dylon Miller
+           Submitted By:             Aaron P. Kreider
+           Attachments:              File 180594; NOI (D. Miller).pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6Qy/1htB/1q7S/KYO/47v6yXNQZ0gJVd3urnIG__Z9.MV0fuZ
+                                            PJQsxBawsJN8-
+
+
+08/01/2024 Investigator Received Fax/Email from Target
+           Investigation Inquiry
+               On August 1, 2024, I received a Pesticide Investigation Inquiry (PII) from Mr. Miller. The weather data provided shows winds
+               would have been blowing towards Mr. Mace's soybean field.
+                     Attachments
+                         File 180595; PS24-0257 PII (Keystone - Bainbridge).pdf
+                            https://ocm.oisc.purdue.edu/p/f/i/6Qy/1htB/1q85/KYP/kkiJzOPjn3xFRAtWpPcCMgLBKoGvpoPzcn9HgN5.k38-
+
+                Inquiry Overview
+                     Certified Applicator James Sherrill (F247727)
+                     Company            Keystone Cooperative - Bainbridge (14940)
+                     Application Type   Commercial
+                     Target Field       Corn
+
+                Tank Mix
+                     Product                         EPA       Rate
+                     Roundup PowerMAX 3              524-659 36 oz/A
+                     DiFlexx                         264-1173 1.7 pts/A
+                     OPTIFY 4X (Drift Retardant)               1 qt/A
+
+                Application Date
+                     Date           Start      End
+                     06/28/2024 10:48 AM 10:55 AM
+
+                Air Conditions
+                     Time Temp Direction Speed
+                     Start 76°F SE             8mph
+                     End 76°F SE               8mph
+           Original Event:                     Investigation Activity (Pesticide) #9124
+           Subject:                            Keystone Cooperative Inc
+           Submitted By:                       Aaron P. Kreider
+           PPLS Labels:                        000264-01173-20191231.pdf
+                                                  https://www3.epa.gov/pesticides/chem_search/ppls/000264-01173-20191231.pdf
+
+                                               000524-00659-20200317.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/000524-00659-20200317.pdf
+
+
+08/02/2024 Lab Advised of Target Analytes
+             Original Event:                  Residue Collections Follow Up #914
+             Submitted By:                    Aaron P. Kreider
+             Target Analyte:                  Roundup PowerMAX 3
+             Target Analyte:                  DiFlexx
+             PPLS Labels:                     000264-01173-20191231.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/000264-01173-20191231.pdf
+
+                                              000524-00659-20200317.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/000524-00659-20200317.pdf
+
+
+01/06/2025 Received Residue Lab Report Current
+           First Page of Lab Report
+
+
+
+
+             Original Event:                  Residue Lab Report #317390 (306099-R2973)
+             Submitted By:                    SYSTEM
+             Lab Report:                      Lab Report 306099-R2973.pdf
+
+08/19/2025 Wind Data Researched
+              This weather data shows conditions during Mr. Sherrill's application to the target field. It confirms what was reported on the
+              PII and shows winds were blowing towards Mr. Mace's field during the application.
+             Terre Haute Hulman Regional Airport (KHUF)
+                 Terre Haute, Indiana (18.52 miles SW of site)
+                  Time      Temp (°F) Direction Speed (mph) Gust (mph)
+                  9:53 AM 78            SE       10              0
+                  10:53 AM 82           SSE      10              0
+                  11:53 AM 85           S        9               0
+
+             Attachments
+                  File 180597; NOAA Data 6.28.24 (KHUF).pdf
+                     https://ocm.oisc.purdue.edu/p/f/i/6Qy/1htB/1q88/KYR/jb8Aucz.p29nxtNzl4ydCu1UMWim_qEkl.pPTvpgkSQ-
+
+             Original Event:                  Wind Data #289
+             Submitted By:                    Aaron P. Kreider
+             Date of Weather:                 06/28/2024
+
+08/19/2025 Investigator Reviewed Label
+             Label Use
+                 I reviewed the labels for the products Mr. Sherrill applied. No label violations could be documented.
+                       Attachments
+                           File 180598; DiFlexx Label.pdf
+                              https://ocm.oisc.purdue.edu/p/f/i/6Qy/1htB/1q89/KYS/hdnP4sGEMDgP49V6TS0Ahcu5cgD4wz_MVbzKptAfPos-
+
+                               File 180599; Roundup PowerMAX 3 Label.pdf
+                                  https://ocm.oisc.purdue.edu/p/f/i/6Qy/1htB/1q89/KYT/AXtwJ6TZKV916zPYKvgm7DBO1x6it3hr2P05DeY9LFg-
+
+             Original Event:                  Investigation Activity (Pesticide) #9125
+             Submitted By:                    Aaron P. Kreider
+             PPLS Labels:                     000264-01173-20191231.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/000264-01173-20191231.pdf
+
+                                              000524-00659-20241213.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/000524-00659-20241213.pdf
+  09/08/2025 Case Closed; No Violation
+                No violation of the Indiana Pesticide Use and Application Law was documented at this time. Appears to have been subjected
+                to volatility only.
+              Original Event:                  Compliance Activity #2574
+              Primary:                         Derek Earl Mace
+              Secondary:                       Keystone Cooperative Inc
+              Additional:                      James Landon Sherrill
+              Submitted By:                    George Saxton
+
+  09/08/2025 Notice of Case Closure Mailed to Complainant
+             Original Event:          Outgoing Mail #4557
+             To:                      Derek Earl Mace
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 181558; PS25-0257 - Derek E. Mace - Case Closed Letter 9-8-2025.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6Qy/1htB/1qGJ/Lem/LOmcoh3dyxp0nOle35pTEqDbWTPZy
+                                             z0xWzBYQeObO6E-
+
+
+  09/08/2025 Notice of Case Closure Mailed to Business
+                Elizabeth South & Jared Martin were notified of the case closure via email.
+              Original Event:                  Outgoing Mail #4558
+              To:                              Keystone Cooperative Inc
+              Submitted By:                    Jacob A. Hatfield
+              Enclosed:                        Notice of Case Closure
+              Attachments:                     File 181559; PS25-0257 - Keystone Cooperative, Inc. - Case Closed Letter 9-8-2025.docx
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qy/1htB/1qGK/Len/m5ycuRGaQVgy4D1URqD657WAXAtv
+                                                      EP2s0RbMZceFwkg-
+
+                                               File 181560; PS25-0257 - Notice of Case Closure Email 9-8-2025.pdf
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qy/1htB/1qGK/Leo/JYmZya7hwFYphPezIu94tgXIiwYoVrES
+                                                      bXBtw2whDLw-
+
+
+  09/08/2025 Notice of Case Closure Mailed to Applicator
+             Original Event:          Outgoing Mail #4559
+             To:                      James Landon Sherrill
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 181561; PS25-0257 - James L Sherrill - Case Closed Letter 9-8-2025.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6Qy/1htB/1qGL/Lep/gZ3.0dRu8Mc3IxpSADgIXC9_r21Xf.Lo
+                                             scqDasfx2F4-
+
+
+
+Chain of Custody
+  07/26/2024 Sample 24-4-0311 0
+             Original Event:                   Chain of Custody #13833 (24-4-0311 0)
+             07/26/2024 09:30:                 Sample Collected by Aaron P. Kreider (Intact)
+             07/26/2024 14:28:                 Sample Delivered to Kylo (Intact)
+             07/31/2024 11:28:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/26/2024 Sample 24-4-0312 3
+             Original Event:                   Chain of Custody #13834 (24-4-0312 3)
+             07/26/2024 09:30:                 Sample Collected by Aaron P. Kreider (Intact)
+             07/26/2024 14:28:                 Sample Delivered to Kylo (Intact)
+             07/31/2024 11:28:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/26/2024 Sample 24-4-0313 4
+             Original Event:                   Chain of Custody #13835 (24-4-0313 4)
+             07/26/2024 09:30:                 Sample Collected by Aaron P. Kreider (Intact)
+             07/26/2024 14:28:                 Sample Delivered to Kylo (Intact)
+             07/31/2024 11:28:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/26/2024 Sample 24-4-0314 7
+             Original Event:                   Chain of Custody #13836 (24-4-0314 7)
+             07/26/2024 09:30:                 Sample Collected by Aaron P. Kreider (Intact)
+             07/26/2024 14:28:                 Sample Delivered to Kylo (Intact)
+             07/31/2024 11:28:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/26/2024 Sample 24-4-0315 2
+             Original Event:                   Chain of Custody #13837 (24-4-0315 2)
+             07/26/2024 09:30:                 Sample Collected by Aaron P. Kreider (Intact)
+             07/26/2024 14:28:                 Sample Delivered to Kylo (Intact)
+             07/31/2024 11:28:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 11/17/2026)
+No holds found
+
+
+                 This record was generated on November 17, 2026, 03:52 PM EST. Information displayed may contain errors or omissions.
+                                  Official records may only be obtained directly from the Office of Indiana State Chemist.
+

@@ -1,0 +1,418 @@
+                    This record was generated on November 30, 2026, 10:20 AM EST. Information displayed may contain errors or omissions.
+                                     Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS23-0266
+    Agency         Office of Indiana State Chemist
+
+  Department       Pesticide
+
+   Originated      07/14/2023
+
+  Assigned To      Andrew R. Roth
+
+     Status        Closed
+
+
+Involved Parties
+              Complainant             Wade C Isnogle
+                                      Ossian, IN 46777
+
+              Respondent              G & T SVCS Inc
+                                      New Haven, IN 46774
+
+              Respondent              Robert A Lake
+                                      New Haven, IN 46774
+
+
+
+Overviews
+  11/06/2023 Investigation Summary
+             I responded to a complaint of off-target herbicide movement from a railroad right-of-way to a soybean field farmed by Wade
+             Isnogle.
+                Dead, stunted and cupped soybeans were observed in a swath extending from a low area in the right-of-way into the Isnogle field.
+                Soybean samples were collected for the Plant & Pest Diagnostic Lab (PPDL) at Purdue. Soil and soybean plants were collected for
+                analysis by the OISC Residue Lab.
+                It was determined Rob Lake of G & T Services sprayed the right-of-way with Esplanade, Method and Roundup in April.
+                The PPDL indicated the symptoms on soybeans were consistent with exposure to herbicides. The OISC Residue Lab detected
+                herbicide active ingredients applied to the right-of-way in the soil and soybean plants collected from the non-target field.
+                Submitted By:                     Andrew R. Roth
+                Role:                             Investigator
+
+  11/09/2023 Disposition Summary
+             G & T SVCS Inc was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow label
+             directions regarding contact with desirable vegetation. Consideration was given to the fact G & T SVCS Inc cooperated during the
+             investigation and no restricted use pesticides were involved. Consideration was also given to the fact there was an adverse effect
+             and this was their second violation of similar nature. See case number PS21-0131.
+                Robert A. Lake was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow label
+                directions regarding contact with desirable vegetation. A civil penalty in the amount of $500.00 was assessed for this violation.
+                However, the civil penalty was reduced to $400.00. Consideration was given to the fact Mr. Lake cooperated during the
+                investigation and no restricted use pesticides were involved. Consideration was also given to the fact there was an adverse effect
+                and this was his second violation of similar nature. See case number PS21-0131.
+                Submitted By:                     George Saxton
+                Role:                             Compliance Officer
+
+
+Chronology of Events
+  07/13/2023 Intake Referral Filed
+                 Complainant stated a herbicide application made to the railroad right-of-way injured his Enlist soybeans.
+                Original Event:                   Intake Referral (Pesticide) #3143
+                Complainant:                      Wade C Isnogle
+                Respondent:                       HD Machines LLC
+                Submitted By:                     Joseph D. Becovitz
+                Assigned To:                      Andrew R. Roth
+
+  07/14/2023 Case Created
+           Original Event:                  Case PS23-0266
+           Submitted By:                    Joseph D. Becovitz
+           Assigned To:                     Andrew R. Roth
+
+07/19/2023 Investigator Met with Complainant
+           Interaction
+               On July 11, Wade Isnogle called me to report his soybeans were again adversely affected by what he believed was runoff
+               from a herbicide application made to the railroad right-of-way adjacent to his field. The OISC investigated two previous
+               complaints at the site. I advised him to call the OISC to provide intake information.
+
+               On July 14, I contacted Mr. Isnogle to inform him a case was created and that I would conduct the on-site investigation after
+               the weekend. Because I was familiar with the site, Mr. Isnogle stated he did not need to be present for my on-site
+               investigation.
+
+               On July 19, I went to the Isnogle field on the north side of CR1050 North in Wells County. The field of Enlist soybeans was
+               bordered to the east by the railroad right-of-way. North of the crossing at the road, a culvert under the rail bed allowed
+               surface water from the east side of the railway to move to the west side of the tracks. A swath of affected soybeans extended
+               to the southwest into the field from a low area on the west side of the right-of-way. Soybean plants in that area of the field
+               were dead or were stunted and exhibited cupped leaves. I photographed the site and collected soybean plants for
+               assessment by the Plant & Pest Diagnostic Lab (PPDL) at Purdue. I also collected the following samples for analysis by the
+               OISC Residue Lab:
+
+               -control soybean plants from the west (unimpacted) side of the field
+               -soybean plants from the impacted swath in the field
+               -control soil from the west (unimpacted) side of the field
+               -soil from the impacted swath in the field
+               -soil from the target area near the culvert in the right-of-way
+           Photographs
+               Photos from the site and an aerial photo of the field.
+                     Attachments
+
+
+
+
+                              File 137400         File 129508           File 129509      File 129510          File 129511         File 129512
+
+
+
+
+                              File 129513         File 129514           File 129515      File 129516          File 129517         File 129518
+
+
+
+
+                              File 129519
+
+           Original Event:                  Investigation Activity (Pesticide) #6520
+           Subject:                         Wade C Isnogle
+           Submitted By:                    Andrew R. Roth
+
+07/19/2023 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #1719
+           Client:                   Wade C Isnogle
+           Firm Representative:      Wade Isnogle
+           Submitted By:             Andrew R. Roth
+           Photos:
+                                                  File 129522
+
+07/19/2023 External Lab Sample Collected
+           Original Event:          External Lab Sample Collection #273118 (X23-49D6E7)
+           Client:                  Wade C Isnogle
+           Submitted By:            Andrew R. Roth
+           Lab:                     Purdue Plant and Pest Diagnostic Laboratory
+           Sample:                  X23-49D6E7 | I collected Enlist soybeans from the Isnogle field for assessment by the PPDL.
+           Photos:
+
+
+
+
+                                                  File 129523
+
+07/19/2023 Residue Samples Collected
+           Original Event:         Residue Collection #273119 (23-4-0801 2)
+           Client:                 Wade C Isnogle
+           Submitted By:           Andrew R. Roth
+           Sample:                 23-4-0801 2 | Veg; Ctrl; OFF-T
+           Sample:                 23-4-0802 0 | Veg; Comp; OFF-T
+           Sample:                 23-4-0803 1 | Soil; Ctrl; 0-2"; OFF-T
+           Sample:                 23-4-0804 9 | Soil; Comp; 0-2"; OFF-T
+           Sample:                 23-4-0805 4 | Soil; Comp; 0-2"; Target
+
+07/20/2023 New Respondent Identified
+            Respondent Identified
+                I contacted HD Machines, the licensed contractor Norfolk Southern previously utilized to spray the railway. After some
+                research, a manager reported that HD Machines no longer sprays for Norfolk Southern in the northern portion of Indiana. I
+                contacted Norfolk Southern and it was determined G&T Services, a licensed pesticide business, made the application to the
+                railway adjacent to the Isnogle field.
+            Original Event:                   Investigation Change #380
+            Respondent:                       G & T SVCS Inc
+            Submitted By:                     Andrew R. Roth
+
+07/20/2023 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #756
+           Submitted By:             Andrew R. Roth
+           Target Analyte:           Method 240 SL
+           Target Analyte:           Esplanade 200SC
+           Target Analyte:           Roundup Pro
+           PPLS Labels:              000432-01516-20220921.pdf
+                                       https://www3.epa.gov/pesticides/chem_search/ppls/000432-01516-20220921.pdf
+
+                                              000432-01565-20221028.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/000432-01565-20221028.pdf
+
+                                              000524-00549-20230406.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/000524-00549-20230406.pdf
+
+
+07/21/2023 Investigator Called Business
+            Communication
+                On July 21, I spoke with Mike Voelker, with G & T Services, and informed him of the complaint. He confirmed G & T has the
+                contract for the railroad right-of-way at the site. I emailed Mr. Voelker a Pesticide Investigation Inquiry for the application.
+             Records
+                 On August 1, I received application information from Mr. Voelker which indicated the railroad right-of-way at the site was
+                 sprayed on April 13 with a tank mix containing Esplanade 200SC (EPA Reg#432-1516), active ingredient indaziflam, Method
+                 240SL (EPA Reg#432-1565), active ingredient aminocyclopyrachlor, and Roundup Pro (EPA Reg#524-529), active ingredient
+                 glyphosate. The information provided listed the applicators as Mr. Voelker and Rob Lake, both licensed certified applicators.
+                 In a subsequent correspondence, Mr. Voelker clarified that his name was was meant to be listed as supervisor and that Mr.
+                 Lake made the application.
+                       Attachments
+                           File 134740; 23-0266AppInfo.pdf
+                              https://ocm.oisc.purdue.edu/p/f/i/6QL/18WN/194Q/z3e/_92nU9tmu2F1d8Z_ihd2EKXU.j2ozz2ahCqyZJaPbis-
+
+             Original Event:                  Investigation Activity (Pesticide) #6530
+             Subject:                         G & T SVCS Inc
+             Submitted By:                    Andrew R. Roth
+
+07/27/2023 Received External Lab Report
+              The symptoms (cupped soybean leaves and whitish leaf tips) and the pattern of injury are consistent with herbicide runoff.
+              Herbicides such as aminopyralid, clopyralid, and dicamba can all cause this type of injury in soybeans.
+              Marcelo Zimmer
+
+                 The foliar symptoms are suggestive of a growth regulator exposure. The roots and crown have discoloration suggestive of
+                 root rot, which could be occurring due to water retention in low spots, but could also be exacerbated due to herbicide
+                 exposure and plant stress. These symptoms and any root rot issues would not cause leaf deformation like that seen on the
+                 sample.
+                 John Bonkowski
+             Original Event:                  External Lab Report #274047 (X23-49D6E7)
+             Submitted By:                    Andrew R. Roth
+             Sample:                          X23-49D6E7
+             Attachments:                     File 130214; 23-0266PPDLFinalReport.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6QL/18WN/19i7/xSe/WgyZbvj41LlW6ebFAojI3SnvhfFID0Lp
+                                                     eGyAbX5wUso-
+
+
+09/21/2023 Received Residue Lab Report Current
+             Investigatory Summary
+                 The OISC Residue Lab analyzed the samples for indaziflam, active ingredient in Esplanade 200SC, and aminocyclopyrachlor,
+                 active ingredient in Method 240SL.
+
+                 -Neither analyte was detected in the control samples (soil and soybeans) collected from the west side of the field.
+                 -Aminocyclopyrachlor was detected in the soybeans collected from the impacted swath in the Isnogle field.
+                 -Aminocyclopyrachlor and indaziflam were detected in the soil collected from he Isnogle field.
+                 -Both analytes were also detected in the soil collected from the target area.
+
+                 The lab results support that the herbicide active ingredients applied to the right-of-way moved off-target to the Isnogle
+                 soybean field.
+             First Page of Lab Report
+
+
+
+
+             Original Event:                  Residue Lab Report #278504 (273119-R1693)
+             Submitted By:                    SYSTEM
+             Lab Report:                      Lab Report 273119-R1693.pdf
+11/06/2023 Online Investigation Activity
+            Label Use
+                The evidence at the site, the lab results and the application information collected in this case support an incident of off-target
+                movement of herbicides from the right-of-way to the non-target Isnogle soybean field.
+
+                The Esplanade 200SC label reads, in part, "Do not apply in situations where the soil can be easily washed, blown, or moved
+                onto cropland or land containing desirable vegetation."
+
+                Method 240SL labels reads, in part, "Do not apply this product if site-specific characteristics and conditions exist that could
+                contribute to movement and unintended root zone exposure to desirable trees or vegetation, unless injury or loss can be
+                tolerated." It further states, "Do not apply or otherwise permit this product or sprays containing this product to come into
+                contact with any non- target crop or desirable vegetation."
+                       Attachments
+                           File 137402; ESPLANADE 200 SC.pdf
+                              https://ocm.oisc.purdue.edu/p/f/i/6QL/18WN/1bxq/zKa/upU23aDS4t51ka.Ee8EVcXPepLjPrAX9Y9PTrl9M9BY-
+
+                              File 137403; METHOD 240SL HERBICIDE.pdf
+                                 https://ocm.oisc.purdue.edu/p/f/i/6QL/18WN/1bxq/zKb/nV4Ze12UCo87q9RK3dUAPtXUKbpKxeBtfwaDid3dRG8-
+
+            Original Event:                  Investigation Activity (Pesticide) #6902
+            Submitted By:                    Andrew R. Roth
+
+11/09/2023 Judgement; Civil Penalty Assessed
+            Citation
+                G & T SVCS Inc was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow
+                label directions regarding contact with desirable vegetation. Consideration was given to the fact G & T SVCS Inc cooperated
+                during the investigation and no restricted use pesticides were involved. Consideration was also given to the fact there was an
+                adverse effect and this was their second violation of similar nature. See case number PS21-0131.
+            Civil Penalty
+                Robert A. Lake was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow
+                label directions regarding contact with desirable vegetation. A civil penalty in the amount of $500.00 was assessed for this
+                violation. However, the civil penalty was reduced to $400.00. Consideration was given to the fact Mr. Lake cooperated during
+                the investigation and no restricted use pesticides were involved. Consideration was also given to the fact there was an
+                adverse effect and this was his second violation of similar nature. See case number PS21-0131.
+            Original Event:                  Judgement #1613
+            Primary:                         G & T SVCS Inc
+            Secondary:                       Robert A Lake
+            Submitted By:                    George Saxton
+            Legal Citation:                  IC 15-16-5-65(2)
+            Penalty Amount:                  400
+
+11/21/2023 Notice of Enforcement Mailed to Target
+              A copy of Robert Lake's enforcement letter also was included.
+            Original Event:                  Outgoing Mail #2877
+            To:                              G & T SVCS Inc
+            Submitted By:                    Jacob A. Hatfield
+            USPS:                            7021 2720 0003 1615 1925
+            Enclosed:                        Notice of Enforcement
+            Enclosed:                        Notice of Enforcement
+            Attachments:                     File 137990; PS23-0266EL CIT - CP Mitigated ~ Robert A. Lake - G T Svcs - Copy.docx
+                                                https://ocm.oisc.purdue.edu/p/f/i/6QL/18WN/1bRZ/zTE/t3cI5cBts3onG0YrR1ZCmkK8wEV7Y
+                                                    kGE6ZvT4NH6OK0-
+
+                                             File 137988; PS23-0266EL CIT ~ G & T Services, Inc..docx
+                                                https://ocm.oisc.purdue.edu/p/f/i/6QL/18WN/1bRZ/zTC/jFPHzUep58YfeISYlV1yWwCj.ceE3G
+                                                    PFIOhAVigTtH4-
+
+
+11/21/2023 Notice of Enforcement Mailed to Target
+           Original Event:         Outgoing Mail #2878
+           To:                     Robert A Lake
+           Submitted By:           Jacob A. Hatfield
+           USPS:                   7021 2720 0003 1615 1932
+           Enclosed:               Notice of Enforcement
+           Attachments:            File 137989; PS23-0266EL CIT - CP Mitigated ~ Robert A. Lake - G & T Svcs.docx
+                                      https://ocm.oisc.purdue.edu/p/f/i/6QL/18WN/1bS0/zTD/F.c6jLyWCILmttvfZdZ93euRO4fDcm6
+                                          arW6SoDbqAiM-
+
+
+12/04/2023 Received Penalty Payment for Target
+             Original Event:                 Compliance Receipt #2335
+             Subject:                        Robert A Lake
+             Submitted By:                   Jacob A. Hatfield
+             Payment Expected:               $400.00
+             Payment Received:               $400.00
+             Attachments:                    File 138414; PS23-0266 - Robert A. Lake - CP Received 12-4-2023.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6QL/18WN/1c1f/A0u/oDPN9EZjbcDwVI7xe94uYqqlsyVXj5IE
+                                                    pR8bnRu8gYc-
+
+
+01/10/2024 Mail Confirmation Assumed for Target
+              As of January 10, 2024, certified mail card has not been returned to OISC. According USPS tracking it was delivered on
+              November 27, 2023, therefore it is assumed to have been received.
+             Original Event:                 Compliance Receipt #2379
+             Subject:                        G & T SVCS Inc
+             Submitted By:                   Jacob A. Hatfield
+             USPS:                           7021 2720 0003 1615 1925
+             Attachments:                    File 139403; CM 7021 2720 0003 1615 1925 G & T Services, Inc. - PS23-0266 - USPS Proof of
+                                                  Delivery 11-27-2023.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6QL/18WN/1cps/Agr/mspk6sGAiVriKCg4z9l6szOnCg1jjuFq
+                                                    JoRpHDR.YNk-
+
+
+01/10/2024 Mail Confirmation Assumed for Target
+              As of January 10, 2024, regular mail has not been returned to OISC. It is assumed to have been received.
+             Original Event:                 Compliance Receipt #2380
+             Subject:                        G & T SVCS Inc
+             Submitted By:                   Jacob A. Hatfield
+
+01/10/2024 Mail Confirmation Assumed for Target
+              As of January 10, 2024, certified mail card has not been returned to OISC. According USPS tracking it was delivered on
+              November 27, 2023, therefore it is assumed to have been received.
+             Original Event:                 Compliance Receipt #2381
+             Subject:                        Robert A Lake
+             Submitted By:                   Jacob A. Hatfield
+             USPS:                           7021 2720 0003 1615 1932
+             Attachments:                    File 139404; CM 7021 2720 0003 1615 1932 - Robert A. Lake - PS23-0266 - USPS Proof of
+                                                  Delivery 11-27-2023.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6QL/18WN/1cpu/Ags/edWUkPVYC7N5PXeQULeYYJYjbwfe
+                                                    MPP5Y6_NEO6fDbE-
+
+
+01/10/2024 Mail Confirmation Assumed for Target
+              As of January 10, 2024, regular mail has not been returned to OISC. However, Mr. Lake has paid his civil penalty, therefore,
+              regular mail is assumed to have been received.
+             Original Event:                 Compliance Receipt #2382
+             Subject:                        Robert A Lake
+             Submitted By:                   Jacob A. Hatfield
+
+01/17/2024 Notice of Case Closure Mailed to Complainant
+           Original Event:          Outgoing Mail #3005
+           To:                      Wade C Isnogle
+           Submitted By:            Jacob A. Hatfield
+           Enclosed:                Notice of Case Closure
+           Attachments:             File 139618; PS23-0266 - Wade C. Isnogle - Case Closed Letter 1-17-2024.docx
+                                       https://ocm.oisc.purdue.edu/p/f/i/6QL/18WN/1csP/AjU/jK9E8Xl3jRezAL4A3GFY0B31JQTyQR
+                                           8a5XsQoX7B0Qg-
+
+
+01/17/2024 Notice of Case Closure Mailed to Target
+           Original Event:          Outgoing Mail #3006
+           To:                      G & T SVCS Inc
+           Submitted By:            Jacob A. Hatfield
+           Enclosed:                Notice of Case Closure
+           Attachments:             File 139619; PS23-0266 - G & T Services, Inc. - Case Closed Letter 1-17-2024.docx
+                                       https://ocm.oisc.purdue.edu/p/f/i/6QL/18WN/1csQ/AjV/9icx.qDsxfMfVkJ3s4sHCTBnjOw0f0o6
+                                           MzQM8V0k80A-
+
+
+01/17/2024 Notice of Case Closure Mailed to Target
+             Original Event:                   Outgoing Mail #3007
+             To:                               Robert A Lake
+             Submitted By:                     Jacob A. Hatfield
+             Enclosed:                         Notice of Case Closure
+             Attachments:                      File 139620; PS23-0266 - Robert A. Lake - Case Closed Letter 1-17-2024.docx
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6QL/18WN/1csR/AjW/KBdubL63vXI0dKbhNjwqLxTglhksJB
+                                                      ofZx58nuHhG7M-
+
+
+
+Chain of Custody
+  07/20/2023 Sample 23-4-0801 2
+             Original Event:                   Chain of Custody #7798 (23-4-0801 2)
+             07/19/2023 12:00:                 Sample Collected by Andrew R. Roth (Intact)
+             07/20/2023 12:12:                 Sample Delivered to kylo (Intact)
+             07/24/2023 10:12:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/20/2023 Sample 23-4-0802 0
+             Original Event:                   Chain of Custody #7799 (23-4-0802 0)
+             07/19/2023 12:00:                 Sample Collected by Andrew R. Roth (Intact)
+             07/20/2023 12:12:                 Sample Delivered to kylo (Intact)
+             07/24/2023 10:12:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/20/2023 Sample 23-4-0803 1
+             Original Event:                   Chain of Custody #7800 (23-4-0803 1)
+             07/19/2023 12:00:                 Sample Collected by Andrew R. Roth (Intact)
+             07/20/2023 12:12:                 Sample Delivered to kylo (Intact)
+             07/24/2023 10:12:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/20/2023 Sample 23-4-0804 9
+             Original Event:                   Chain of Custody #7801 (23-4-0804 9)
+             07/19/2023 12:00:                 Sample Collected by Andrew R. Roth (Intact)
+             07/20/2023 12:12:                 Sample Delivered to kylo (Intact)
+             07/24/2023 10:12:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/20/2023 Sample 23-4-0805 4
+             Original Event:                   Chain of Custody #7802 (23-4-0805 4)
+             07/19/2023 12:00:                 Sample Collected by Andrew R. Roth (Intact)
+             07/20/2023 12:12:                 Sample Delivered to kylo (Intact)
+             07/24/2023 10:12:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 11/30/2026)
+No holds found
+
+
+                 This record was generated on November 30, 2026, 10:20 AM EST. Information displayed may contain errors or omissions.
+                                  Official records may only be obtained directly from the Office of Indiana State Chemist.
+

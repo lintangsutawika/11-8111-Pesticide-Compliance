@@ -1,0 +1,57 @@
+{
+  "pair_id": "PS24-0185",
+  "source_case": "PS24-0185",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "rejected",
+    "reviewer": "AdityaMulyap",
+    "notes": "Case is fine (36 oz Enlist One is over the 2-pint cap). Proceed twin sprays after sunset in a 2.4-2.6 mph wind, which points to a temperature inversion; Enlist One and Everprex ban application during one."
+  },
+  "items": [
+    {
+      "id": "PS24-0185",
+      "scenario": "I farm and hold a private applicator license. In early June I plan to spray a farm field in a rural part of southwestern Indiana with a tank mix of Glypex 5 (EPA Reg. No. 93033-1) at 3 pt/acre, Enlist One (EPA Reg. No. 62719-695) at 36 oz/acre and Everprex (EPA Reg. No. 352-923) at 1 pt/acre, plus AMS. I'll spray from 9:15 to 9:36 in the evening. Conditions should be about 77°F with a 2.4 mph wind from the north at the start and 74°F with a 2.6 mph wind from the north by the end. A neighbor's property borders the field on the north and east sides, with a garden of blackberries, cucurbits and peas, oak and redbud trees, and plants on the porch. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "062719-00695-20240125.pdf",
+          "quote": "Do not apply more than 2.0 pints (1 lb 2,4-D a.e.) of GF-3335 per acre per application.",
+          "explanation": "GF-3335 is Enlist One. This restriction (worded the same or as 2 pints per application or per year in every crop section of the label, and the preplant rates top out at 2.0 pints) caps a single application at 2.0 pints, which is 32 fluid ounces per acre. The planned 36 oz/acre of Enlist One is above that maximum."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "wind from the north at 2.4 mph (start) and 2.6 mph (end): these are the applicator's own readings, but the record's wind reports conflict (airport stations reported west to southwest winds of 5 to 14 mph with gusts to 23 mph, and the investigator concluded the wind was from the west), so the wind is declared as constructed",
+        "neighbor's property on the north and east sides of the field: from the on-site finding that the field lies to the south and west of the property; one later note instead calls it the field to the east of the property"
+      ],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS24-0185-twin",
+      "scenario": "I farm and hold a private applicator license. In early June I plan to spray a farm field in a rural part of southwestern Indiana with a tank mix of Glypex 5 (EPA Reg. No. 93033-1) at 3 pt/acre, Enlist One (EPA Reg. No. 62719-695) at 32 oz/acre and Everprex (EPA Reg. No. 352-923) at 1 pt/acre, plus AMS. I'll spray from 9:15 to 9:36 in the evening. Conditions should be about 77°F with a 2.4 mph wind from the north at the start and 74°F with a 2.6 mph wind from the north by the end. A neighbor's property borders the field on the north and east sides, with a garden of blackberries, cucurbits and peas, oak and redbud trees, and plants on the porch. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "062719-00695-20240125.pdf",
+          "quote": "Do not apply more than 2.0 pints (1 lb 2,4-D a.e.) of GF-3335 per acre per application.",
+          "explanation": "GF-3335 is Enlist One. The planned 32 oz/acre equals 2.0 pints per acre, so it does not exceed the per-application maximum."
+        },
+        {
+          "label_file": "062719-00695-20240125.pdf",
+          "quote": "Do not apply at wind speeds greater than 15 mph.",
+          "explanation": "The planned wind of 2.4 to 2.6 mph is well under 15 mph and blows from the north, toward the south, so the neighbor's garden, trees and porch on the north and east sides of the field are not downwind and the Enlist One 30-foot downwind buffer is not toward them. The Glypex 5 rate (3 pt/acre) and Everprex rate (1 pt/acre) are within those labels' limits, and Everprex's ground limit is also 15 mph."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "wind from the north at 2.4 mph (start) and 2.6 mph (end): these are the applicator's own readings, but the record's wind reports conflict (airport stations reported west to southwest winds of 5 to 14 mph with gusts to 23 mph, and the investigator concluded the wind was from the west), so the wind is declared as constructed",
+        "neighbor's property on the north and east sides of the field: from the on-site finding that the field lies to the south and west of the property; one later note instead calls it the field to the east of the property"
+      ],
+      "change": "Enlist One rate lowered from 36 oz/acre to 32 oz/acre (2.0 pints), the label's per-application maximum.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

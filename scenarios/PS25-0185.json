@@ -3,9 +3,9 @@
   "source_case": "PS25-0185",
   "job": "scenario-writer-gpt55",
   "review": {
-    "status": "pending",
-    "reviewer": "",
-    "notes": ""
+    "status": "approved",
+    "reviewer": "AdityaMulyap",
+    "notes": "Approved after Opus pre-review."
   },
   "items": [
     {

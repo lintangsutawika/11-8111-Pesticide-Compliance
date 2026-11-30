@@ -1,0 +1,65 @@
+{
+  "pair_id": "PS24-0195",
+  "source_case": "PS24-0195",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "approved",
+    "reviewer": "AdityaMulyap",
+    "notes": "Approved after Opus pre-review."
+  },
+  "items": [
+    {
+      "id": "PS24-0195",
+      "scenario": "I take care of the weed spraying for the company that manages a lake beach in a suburban area of central Indiana; we do it ourselves rather than hiring it out. In early June, two of us plan to spot spray the vegetation growing in the sand and along the fences, working from an ATV. We'll use Roundup Custom for Aquatic & Terrestrial Use (EPA Reg. No. 524-343), since the beach sits right on the lake. The beach has been closed to the public for the last three years, with a fence around it and signs saying the beach is closed and no trespassing. Heavy rain is expected after we finish. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "000524-00343-20161018.pdf",
+          "quote": "This product may be used for non-selective control of unwanted vegetation on any site listed on this label for trim-and-edge application around objects, including around building foundations, equipment storage areas and trees, and along and in fences, and to eliminate unwanted weeds growing in and around established shrub beds and ornamental plantings.",
+          "explanation": "Part III (Aquatic and Listed Terrestrial Sites), 9.2 Terrestrial Sites. Spot spraying unwanted vegetation along the fences and on the beach sand of a recreational area is a listed terrestrial use."
+        },
+        {
+          "label_file": "000524-00343-20161018.pdf",
+          "quote": "This product may also be used to control weeds in intertidal areas below the mean high-water mark and on terrestrial sites where bodies of water may be present and a buffer that will ensure no overspray of the water cannot be maintained.",
+          "explanation": "9.1 Aquatic Sites. The beach sits on the lake, and this aquatic-and-terrestrial product is allowed on terrestrial sites next to water even where some overspray of the water cannot be avoided."
+        },
+        {
+          "label_file": "000524-00343-20161018.pdf",
+          "quote": "Do not apply this product in a way that will contact workers or other persons, either directly or through drift. Only protected handlers may be in the area during application.",
+          "explanation": "The beach has been closed to the public for three years, fenced and posted, so only the two applicators are in the area during spraying. The rain forecast meets only advisory rainfastness text ('could wash this product off'), not a binding restriction, so nothing stated goes against the label."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "heavy rain expected after the application - the record says the herbicide was applied 'before a heavy rain'; it is recast as a forecast"
+      ],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS24-0195-twin",
+      "scenario": "I take care of the weed spraying for the company that manages a lake beach in a suburban area of central Indiana; we do it ourselves rather than hiring it out. In early June, two of us plan to spot spray the vegetation growing in the sand and along the fences, working from an ATV. We'll use Roundup Custom for Aquatic & Terrestrial Use (EPA Reg. No. 524-343), since the beach sits right on the lake. The beach is open, and people will be swimming and sitting on the sand while we spray. Heavy rain is expected after we finish. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "000524-00343-20161018.pdf",
+          "quote": "Do not apply this product in a way that will contact workers or other persons, either directly or through drift. Only protected handlers may be in the area during application.",
+          "explanation": "Part III Directions for Use. Spot spraying the sand while members of the public are sitting on it and swimming at the beach puts unprotected people in the area during application, which this binding restriction forbids."
+        },
+        {
+          "label_file": "000524-00343-20161018.pdf",
+          "quote": "Keep people and pets off treated areas until spray solution has dried.",
+          "explanation": "Non-Agricultural Use Requirements for this beach (non-WPS) use. People will be on the sand being treated during and right after spraying, so they are not kept off treated areas until the spray has dried."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "heavy rain expected after the application - the record says the herbicide was applied 'before a heavy rain'; it is recast as a forecast"
+      ],
+      "change": "The sentence saying the beach has been closed to the public for three years, fenced and posted with closed/no-trespassing signs, was replaced with: the beach is open and people will be swimming and sitting on the sand while we spray. Nothing else changed.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

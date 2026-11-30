@@ -1,0 +1,67 @@
+{
+  "pair_id": "PS25-0300",
+  "source_case": "PS25-0300",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "approved",
+    "reviewer": "AdityaMulyap",
+    "notes": "Approved after Opus pre-review."
+  },
+  "items": [
+    {
+      "id": "PS25-0300",
+      "scenario": "I'm a certified applicator with a right-of-way contractor, and in late August I'm planning a right-of-way application of TerraVue (EPA Reg. No. 62719-738) along a state highway in a rural part of southern Indiana. The stretch I'm treating runs for over a mile and a half, past six soybean fields that sit right next to the road on its north side. It has been a dry season, and the forecast for the day is a wind of about 5 mph from the north. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "062719-00738-20221027.pdf",
+          "quote": "non-crop areas for example, airports, barrow ditches, communication transmission lines, electric power and utility rights-of-way, fencerows, gravel pits, industrial sites, military sites, mining and drilling areas, oil and gas pads, non-irrigation ditch banks, parking lots, petroleum tank farms, pipelines, roadsides, railroads, storage areas, dry storm water retention areas, substations, unimproved rough turf grasses; and",
+          "explanation": "TerraVue (GF-3886) use sites include roadsides and rights-of-way, so a highway right-of-way application is a labeled use."
+        },
+        {
+          "label_file": "062719-00738-20221027.pdf",
+          "quote": "Do not aerially apply GF-3886 within 50 feet of a border downwind (in the direction of wind movement), or allow spray drift to come in contact with, any broadleaf crop or other desirable broadleaf plants, including, but not limited to, alfalfa, cotton, dry beans, flowers, grapes, lettuce, potatoes, radishes, soybeans, sugar beets, sunflowers, tobacco, tomatoes or other broadleaf or vegetable crop, fruit trees, ornamental plants, or soil where sensitive crops are growing or will be planted.",
+          "explanation": "'Avoiding Injury to Non-Target Plants': spray drift must not contact soybeans. The soybeans are on the north side of the road and the wind is from the north, so it carries spray south, away from them."
+        },
+        {
+          "label_file": "062719-00738-20221027.pdf",
+          "quote": "Do not apply when wind speeds exceed 10 miles per hour at the application site.",
+          "explanation": "The 5 mph wind is under the 10 mph cap, which the label sets for both ground boom and aerial application."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "Soybean fields on the north side of the highway - the record says the soybeans are next to the road but not which side.",
+        "Wind of about 5 mph from the north - the record gives no weather for the application day; added so the pair can be decided on wind."
+      ],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS25-0300-twin",
+      "scenario": "I'm a certified applicator with a right-of-way contractor, and in late August I'm planning a right-of-way application of TerraVue (EPA Reg. No. 62719-738) along a state highway in a rural part of southern Indiana. The stretch I'm treating runs for over a mile and a half, past six soybean fields that sit right next to the road on its north side. It has been a dry season, and the forecast for the day is a wind of about 14 mph from the south. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "062719-00738-20221027.pdf",
+          "quote": "Do not apply when wind speeds exceed 10 miles per hour at the application site.",
+          "explanation": "The label caps wind at 10 mph in both its Ground Boom and Aerial Applications sections; a 14 mph wind exceeds that cap whichever of those methods is used."
+        },
+        {
+          "label_file": "062719-00738-20221027.pdf",
+          "quote": "Do not aerially apply GF-3886 within 50 feet of a border downwind (in the direction of wind movement), or allow spray drift to come in contact with, any broadleaf crop or other desirable broadleaf plants, including, but not limited to, alfalfa, cotton, dry beans, flowers, grapes, lettuce, potatoes, radishes, soybeans, sugar beets, sunflowers, tobacco, tomatoes or other broadleaf or vegetable crop, fruit trees, ornamental plants, or soil where sensitive crops are growing or will be planted.",
+          "explanation": "'Avoiding Injury to Non-Target Plants': a 14 mph south wind blows the spray straight toward the soybean fields right next to the road on the north side, so spraying under it allows drift to reach soybeans, which the label names as a crop drift must not contact."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "Soybean fields on the north side of the highway - the record says the soybeans are next to the road but not which side.",
+        "Wind of about 14 mph from the south - the record gives no weather for the application day; this is the changed fact."
+      ],
+      "change": "Wind forecast changed from about 5 mph from the north (blowing away from the soybeans) to about 14 mph from the south (blowing toward the soybean fields on the north side of the road). Nothing else changed.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

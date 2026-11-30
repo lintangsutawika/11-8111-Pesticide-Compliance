@@ -1,0 +1,578 @@
+                     This record was generated on November 17, 2026, 03:09 PM EST. Information displayed may contain errors or omissions.
+                                      Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS24-0151
+    Agency          Office of Indiana State Chemist
+
+  Department        Pesticide
+
+   Originated       05/29/2024
+
+  Assigned To       James M. Trimble
+
+     Status         Closed
+
+
+Involved Parties
+              Complainant               Robert Servies
+                                        Crawfordsville, IN 47933
+
+                Business                WCI Family Farms
+                                        Crawfordsvillle, IN 47933
+
+                Applicator              Kegan Michael Smith
+                                        Crawfordsvillle, IN 47933
+
+
+
+Overviews
+  01/31/2025 Investigation Summary
+             On May 28, 2025, the complainant, Mr. Servies, stated a herbicide application made to an adjacent farm field injured and killed
+             tomato plants on his property.
+                 On June 4, 2024, I arrived at Mr. Servies' property to conduct my on-site investigation, where I observed growth regulator
+                 exposure symptoms on his tomato plants and small amounts of necrotic spots on the leaves of an Oak and Maple tree. I identified
+                 the target field was located to the south and east of his property. I did not observe a drift pattern of herbicide exposure on Mr.
+                 Servies' property. I then collected vegetation and swab samples from the involved properties for analysis by the OISC Residue
+                 Lab and PPDL.
+                 On June 4, 2024, the PPDL report confirmed growth regulator exposure symptoms to Mr. Servies' tomato plants, but could not
+                 confirm the cause of injury to the Oak and Maple tree. The OISC Residue Lab detected small amounts of Saflufenacil on Mr.
+                 Servies' property, which confirmed the application to the target field moved off-target at a low rate.
+                 On June 12, 2024, I received the record from the pesticide business for their application to the target field, which listed their
+                 application was completed while the wind was blowing towards Mr. Servies' property at 15 MPH, but they had not applied a
+                 growth regulator herbicide. I later identified two label violations for their application to the target field but was unable to determine
+                 that it had caused an adverse effect to Mr. Servies' property.
+                 Submitted By:                      James M. Trimble
+                 Role:                              Investigator
+                 Drift:                             Confirmed
+
+  02/03/2025 Disposition Summary
+             Kegan Michael Smith was warned as prescribed by I.C. 15-16-5-66(b), for violation of section 65(2) of the Indiana Pesticide Use
+             and Application Law for failure to follow label directions regarding drift management for applying in winds over 10 mph and
+             blowing towards a sensitive area. Consideration was given to the fact this was their first violation of similar nature and no adverse
+             effect from this application could be established.
+                 Submitted By:                      George Saxton
+                 Role:                              Compliance Officer
+
+
+Chronology of Events
+  05/28/2024 Intake Referral Filed
+                 Complainant stated a herbicide application made to an adjacent farm field injured and killed tomoato plants on his property.
+                 Original Event:                    Intake Referral (Pesticide) #3431
+                 Complainant:                       Robert Servies
+                 Respondent:                        Unknown
+                 Submitted By:                      Joseph D. Becovitz
+                 Assigned To:                       James M. Trimble
+
+  05/29/2024 Case Created
+          Original Event:                  Case PS24-0151
+          Submitted By:                    Joseph D. Becovitz
+          Assigned To:                     James M. Trimble
+
+05/30/2024 Investigator Called Complainant
+          Communication
+              On May 30, 2024, I called and spoke with Mr. Servies, who reported a pesticide application completed to neighboring
+              agricultural fields had drifted onto his property and injured multiple tomato plants in his garden. Mr. Servies stated he believed
+              John Frey was responsible for the field's application, which occurred on May 21, 2024, at approximately 3:00 PM, while the
+              winds were above 15 MPH with 30 MPH gusts.
+          Original Event:                  Investigation Activity (Pesticide) #7389
+          Subject:                         Robert Servies
+          Submitted By:                    James M. Trimble
+
+06/04/2024 Investigator Met with Complainant
+          Photographs
+              On June 4, 2024, I met with Mr. Servies at his property to conduct my on-site investigation. Mr. Servies showed me what he
+              believed to be herbicide exposure symptoms on his tomato plants located near the south end of his property in his vegetable
+              garden. Mr. Servies also had two tomato plants planted in raised containers near his back porch at the south side of his
+              house. Mr. Servies' property is comprised of two lots, the west lot, which holds his house, garden, and ornamental plants,
+              and the east lot, which was mostly mowed grasses. Mr. Servies stated the turf on his west lot is treated by a pesticide
+              business, but his east lot is not. Mr. Servies stated his turf was last treated with fertilizer and a crabgrass preventer on
+              approximately April 8, 2024. Mr. Servies identified the fields located to the east and south of his property as the target fields
+              he believed was responsible for the off-target pesticide movement.
+
+              During my on-site investigation, I observed and photographed what I believed to be growth regulator exposure symptoms on
+              Mr. Servies' tomato plants, which included cupped leaves, strapped leaves, and twisted stems. I also observed small
+              amounts of necrotic spots on the leaves of an Oak and Maple tree near the south target field, which could have been from
+              herbicide exposure and/or disease. I observed the other vegetable and ornamental plants on the property to not show
+              herbicide exposure symptoms. Additionally, I observed the turf near the south target field to be thinner and lighter green than
+              the rest of the lawn, but the turf on the neighboring properties were not affected. I was unable to identify if the thin and
+              discolored turf was from herbicide exposure or environmental factors. I also could not confirm where the property line was to
+              determine exactly where Mr. Servies' property ended. I did not observe any type of herbicide exposure symptoms on the
+              north side of his property, nor did I identify a typically drift pattern of herbicide exposure on Mr. Servies' property.
+
+              I then looked for potential sources of herbicide drift. I observed two fields that directly neighbored Mr. Servies' property, which
+              included a field located to the east and south (Field #1) and a field located to the north (Field #2). I observed Field #1 & #2 to
+              be planted in soybeans and were at approximately the same growth stage. Mr. Servies stated he believed the same
+              applicator, Mr. Frey, was responsible for the applications to both fields and had treated Field #2 approximately two days after
+              Field #1. Due to my on-site observations, where I only found herbicide exposure symptoms on the south side of Mr. Servies'
+              property and he had witnessed the application to Field #1, my investigation focused on Field #1.
+
+              Lastly, I collected multiple vegetation and swab samples from Mr. Servies' property, along with a vegetation sample from Field
+              #1 for analysis by the OISC Residue Lab. I also collected samples of the impacted vegetation for observation by the Purdue
+              Plant & Pest Diagnostic Lab (PPDL).
+
+              I later called the pesticide business responsible for the turf application to Mr. Servies' property, Lawn Guard, who confirmed
+              they last visited his property on approximately April 8, 2024, and did not utilize a broadleaf herbicide.
+Necrotic Spots on Oak Tree Leaves (File 149226)
+
+
+
+
+Growth Regulator Injury on Tomato Plant (File 149199)
+          Attachments
+
+
+
+
+                  File 149207        File 149208          File 149209      File 149210   File 149211   File 149212
+
+
+
+
+                  File 149214        File 149215          File 149216      File 149217   File 149218   File 149219
+
+
+
+
+                  File 149220        File 149221          File 149222      File 149223   File 149224   File 149225
+
+
+
+
+                  File 149227        File 149228          File 149229      File 149230   File 149231   File 149232
+
+
+
+
+                  File 149176        File 149178          File 149180      File 149182   File 149184   File 149186
+
+
+
+
+                  File 149188        File 149190          File 149192      File 149193   File 149194   File 149196
+
+
+
+
+                  File 149197        File 149200          File 149202      File 149203   File 149204   File 149205
+
+
+
+
+                  File 149206
+
+Original Event:                 Investigation Activity (Pesticide) #7431
+Subject:                        Robert Servies
+Submitted By:                   James M. Trimble
+06/04/2024 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #2231
+           Client:                   Robert Servies
+           Firm Representative:      Robert Servies
+           Submitted By:             James M. Trimble
+           Attachments:              File 149233; ServiesNOI.pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6Qy/1fXh/1gqv/COZ/ZPXYOOyyhK9pjMoisoOv1lzdksUR1V
+                                            C8s4sd28nWc7c-
+
+
+06/04/2024 Residue Samples Collected
+           Original Event:         Residue Collection #300908 (24-4-0623 0)
+           Client:                 Robert Servies
+           Submitted By:           James M. Trimble
+           Sample:                 24-4-0623 0 | Veg; Comp; OFF-T, Front Yard, Grad1, 75yd N
+           Sample:                 24-4-0624 8 | Veg; Comp; OFF-T, Grad2, 50yd N
+           Sample:                 24-4-0625 3 | Veg; Comp; OFF-T, Grad3, 5yd N
+           Sample:                 24-4-0626 9 | Veg; Ctrl; OFF-T
+           Sample:                 24-4-0627 6 | Veg; Comp; OFF-T, E
+           Sample:                 24-4-0628 2 | Veg; Comp; OFF-T, W
+           Sample:                 24-4-0629 5 | Veg; Comp; Target
+           Sample:                 24-4-0630 5 | Swab (Acetone); Grab; Window; OFF-T, Grad1, 50yd N
+           Sample:                 24-4-0631 4 | Swab (Acetone); Grab; Window; OFF-T, Grad2, 5yd N
+           Sample:                 24-4-0632 2 | Swab (Acetone); Ctrl; Window; OFF-T, N
+           Sample:                 24-4-0633 3 | Swab (Acetone); Trip Blank
+
+06/04/2024 External Lab Sample Collected
+           Original Event:          External Lab Sample Collection #301293 (X24-72E5AA)
+           Client:                  Robert Servies
+           Submitted By:            James M. Trimble
+           Lab:                     Purdue Plant and Pest Diagnostic Laboratory
+           Sample:                  X24-72E5AA | On June 4, 2024, I collected plant samples from Mr. Servies' property and
+                                         submitted them to PPDL.
+           Attachments:             File 149169; ResponseSummary (6).pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qy/1fXh/1gnz/CNX/nCDWh_pKpUQFYuEbYsrgj4smTFXqL
+                                           RkoXTaDx2nP1cg-
+
+
+06/04/2024 Investigator Met with Business
+           Communication
+               On June 4, 2024, after leaving Mr. Servies property, I arrived at WCI Family Farms, where I was given contact information for
+               Nick Frey. I then called Mr. Frey, who confirmed they were responsible for the pesticide applications at the target fields. I
+               advised Mr. Frey I would send him an email containing a Notice of Inspection (NOI) and a Pesticide Investigation Inquiry (PII).
+           Original Event:                  Investigation Activity (Pesticide) #7433
+           Subject:                         WCI Family Farms
+           Submitted By:                    James M. Trimble
+
+06/04/2024 New Respondent Identified
+           Respondent Identified
+               On June 4, 2024, Mr. Frey confirmed WCI Family Farms were responsible for the pesticide applications at the target fields.
+           Original Event:                  Investigation Change #511
+           Respondent:                      WCI Family Farms
+           Submitted By:                    James M. Trimble
+
+06/04/2024 Investigator Sent Fax/Email to Business
+           Communication
+               On June 4, 2024, I emailed Mr. Frey a NOI, a map of the properties involved, and a PII with instructions to have the completed
+               form returned to me within 15 days of my email.
+                     Attachments
+                         File 149244; 6-4 email.pdf
+                            https://ocm.oisc.purdue.edu/p/f/i/6Qy/1fXh/1gqL/CPa/6d1ve7z89AkZtOLfYanXlWh32xyWAn2U4MY0jee0yGA-
+
+           Original Event:                  Investigation Activity (Pesticide) #7434
+           Subject:                         WCI Family Farms
+           Submitted By:                    James M. Trimble
+
+06/04/2024 Notice of Inspection Issued
+             Original Event:                    Notice of Inspection #2235
+             Client:                            WCI Family Farms
+             Firm Representative:               Nick Frey
+             Submitted By:                      James M. Trimble
+             Attachments:                       File 149245; WCInoi.pdf
+                                                   https://ocm.oisc.purdue.edu/p/f/i/6Qy/1fXh/1gqM/CPb/JqJfEBiBUNJTiRIzqoNzagL5HTvQAue
+                                                       jJcGiymLNXiM-
+
+
+06/04/2024 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #847
+           Submitted By:             James M. Trimble
+           Target Analyte:           Verdict
+           Target Analyte:           Roundup Powermax 3
+           PPLS Labels:              000524-00659-20200317.pdf
+                                       https://www3.epa.gov/pesticides/chem_search/ppls/000524-00659-20200317.pdf
+
+                                                007969-00279-20180504.pdf
+                                                  https://www3.epa.gov/pesticides/chem_search/ppls/007969-00279-20180504.pdf
+
+
+06/04/2024 Received External Lab Report
+              On June 4, 2024, I received the PPDL report, which stated, "Physical sample observations: Linden and Pin oak: these have
+              many tiny brown spots on leaves that may be due to a contact burn. Some similar spots on pin oak also turn out to be spot
+              anthracnose but it's a little early in the year for that. Otherwise these appear normal. Maple: Distorted leaves could be due to
+              some exposure to growth regulator but I see possible damage from leafhoppers and or other insects with the microscope
+              exam. Tomato: Distortion and curling of tomato leaves suggest exposure to a growth regulator herbicide such as 2,4- D or
+              Dicamba. Some leaves had yellowing we associate with glyphosate exposure at low doses. Photos show likely contact burn
+              on tomato and pin oak and growth regulator damage symptoms on tomato. The tomato may have hornworm damage on fruit
+              but that could not be seen clearly."
+             Original Event:                    External Lab Report #301294 (X24-72E5AA)
+             Submitted By:                      James M. Trimble
+             Sample:                            X24-72E5AA
+             Attachments:                       File 149171; FinalReport_Mitch Trimble.pdf
+                                                   https://ocm.oisc.purdue.edu/p/f/i/6Qy/1fXh/1gnA/CNZ/3.PvqVgqHSs4OEi8JHv5rpu2q2b2LcG
+                                                       cguXdLoL1msE-
+
+
+06/10/2024 Online Investigation Activity
+             Activity
+                 On June 10, 2024, I created a map of my sample collection during my on-site visit.
+                        Attachments
+
+
+
+
+                                  File 149345
+
+             Original Event:                    Investigation Activity (Pesticide) #7445
+             Submitted By:                      James M. Trimble
+
+06/12/2024 Investigator Received Fax/Email from Business
+             Investigation Inquiry
+                 On June 12, 2024, I received the completed PII from WCI Family Farms, which listed Kegan Smith had completed his
+                 application to Field #1 on May 21, 2024, while the wind was blowing from the south (towards the complainant's property).
+                        Attachments
+                            File 150096; Case PS24-0151.pdf
+                               https://ocm.oisc.purdue.edu/p/f/i/6Qy/1fXh/1gGt/D2U/8NWbZeuwB7yd1_kZLkVjMYqpkdBZOGid3a45sybwfsI-
+
+                  Inquiry Overview
+                        Certified Applicator Kegan Smith
+                        Company            WCI Family Farms
+                        Application Type   Commercial
+                        Target Field       South Field
+               Tank Mix
+                    Product                EPA        Rate
+                    Verdict                7969-279 10oz/Ac
+                    Roundup Powermax 3 524-659 19oz/Ac
+
+               Application Date
+                    Date        Start      End
+                    05/21/2024 12:29 PM 3:10 PM
+
+               Air Conditions
+                    Time Temp Direction Speed
+                    Start 83.4°F S          15.9mph
+                    End 85.7°F S            15.7mph
+          Original Event:                  Investigation Activity (Pesticide) #7481
+          Subject:                         WCI Family Farms
+          Submitted By:                    James M. Trimble
+          PPLS Labels:                     000524-00659-20200317.pdf
+                                              https://www3.epa.gov/pesticides/chem_search/ppls/000524-00659-20200317.pdf
+
+                                           007969-00279-20180504.pdf
+                                             https://www3.epa.gov/pesticides/chem_search/ppls/007969-00279-20180504.pdf
+
+
+06/12/2024 New Respondent Identified
+          Respondent Identified
+              On June 12, I received the completed PII from WCI Family Farms, which identified Mr. Smith as the applicator to the target
+              field.
+          Original Event:                  Investigation Change #522
+          Respondent:                      Kegan Michael Smith
+          Submitted By:                    James M. Trimble
+
+01/24/2025 Received Residue Lab Report Current
+          Investigatory Summary
+              On January 24, 2025, I received the OISC Residue Lab results, which stated it did not detect Dimethenamid in any of the off-
+              target samples, but did find low levels of Saflufenacil in four of the vegetation samples I collected from Mr. Servies' property.
+              The other two vegetation samples and three swab samples I collected from Mr. Servies' property were found to be negative of
+              Saflufenacil. The results for samples #24-4-0623, #24-4-0624, & #24-4-0625 showed a slight south to north gradient of
+              Saflufenacil on Mr. Servies' property. The lab results showed off-target movement of Saflufenacil onto Mr. Servies' property,
+              but the absence of Dimethenamid in all of the off-target samples along with the low levels of Saflufenacil detected in the
+              positive samples showed the pesticide movement occurred at a very low rate.
+           First Page of Lab Report
+
+
+
+
+           Original Event:                   Residue Lab Report #318829 (300908-R2982)
+           Submitted By:                     SYSTEM
+           Lab Report:                       Lab Report 300908-R2982.pdf
+
+01/30/2025 Online Investigation Activity
+           Label Use
+               On January 30, 2025, I reviewed the labels for the pesticides applied by Mr. Smith on May 21, 2024 to target field #1 while the
+               wind was blowing from the south (towards Mr. Servies' property) at 15 MPH. I identified the following label violations:
+
+               Verdict (EPA Reg. #7969-279, active ingredients of Saflufenacil & Dimethenamid-P)
+
+                      "Apply this product only when the potential for drift to adjacent nontarget areas is minimal (e.g. when the wind is 10
+                      MPH or less and is blowing away from sensitive areas)."
+
+               Roundup Powermax 3 (EPA Reg. #524-659, active ingredient of Glyphosate)
+
+                      "Do not allow the herbicide solution to mist, drip, drift, or splash onto desirable vegetation, as small quantities of this
+                      product can cause severe damage or destruction to the crop, plants or other vegetation on which application was not
+                      intended."
+
+               Although the above label violations were identified, I was unable to prove Mr. Smith's application caused an adverse effect on
+               Mr. Servies' property. Only small amounts of Saflufenacil was detected by the OISC Residue Lab in three of the vegetation
+               samples I collected from Mr. Servies' property, which was evidence Mr. Smith's application moved off-target and onto Mr.
+               Servies' non-target property and vegetation. However, the active ingredients used in Mr. Smith's tank mix were not growth
+               regulators and would not have caused the leaf cupping, leaf strapping, or stem twisting that I observed on Mr. Servies'
+               tomato plants. Additionally, the cause of the necrotic spots found on Mr. Servies' Oak tree's leaves could not be determined
+               between the low levels of Saflufenacil that was detected or was due to a fungus/disease, as indicated by the PPDL report.
+                     Attachments
+                         File 163260; Powermax3.pdf
+                            https://ocm.oisc.purdue.edu/p/f/i/6Qy/1fXh/1l3z/Gte/RFkZz7hzzwEjmzeXl.3VF850I4eet1L.OVxaneErXck-
+
+                             File 163261; Verdict.pdf
+                                https://ocm.oisc.purdue.edu/p/f/i/6Qy/1fXh/1l3z/Gtf/a_V40g6Xk.Vw8HDakFYYc3Rsm9lZh7_sYwSJ7Z27gyM-
+
+           Original Event:                   Investigation Activity (Pesticide) #8119
+           Subject:                          Kegan Michael Smith
+           Submitted By:                     James M. Trimble
+           PPLS Labels:                      000524-00659-20241213.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/000524-00659-20241213.pdf
+                                             007969-00279-20180504.pdf
+                                               https://www3.epa.gov/pesticides/chem_search/ppls/007969-00279-20180504.pdf
+
+
+02/03/2025 Proposed Judgement; Warning
+            Warning
+                Kegan Michael Smith was warned as prescribed by I.C. 15-16-5-66(b), for violation of section 65(2) of the Indiana Pesticide
+                Use and Application Law for failure to follow label directions regarding drift management for applying in winds over 10 mph
+                and blowing towards a sensitive area. Consideration was given to the fact this was their first violation of similar nature and no
+                adverse effect from this application could be established.
+            Original Event:                  Judgement #1835
+            Primary:                         Kegan Michael Smith
+            Business:                        WCI Family Farms
+            Submitted By:                    George Saxton
+            Legal Citation:                  IC 15-16-5-65(2)
+
+03/07/2025 Notice of Proposed Enforcement Mailed to Target
+              A copy of the proposed enforcement was also sent to WCI Family Farms.
+            Original Event:                  Outgoing Mail #4028
+            To:                              Kegan Michael Smith
+            Submitted By:                    Jacob A. Hatfield
+            USPS:                            7022 2410 0002 6982 7415
+            Enclosed:                        Notice of Proposed Enforcement
+            Attachments:                     File 165570; PS24-0151 Proposed WRN - Kegan M. Smith 3-7-25.docx
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qy/1fXh/1lTj/H4u/oFD3pRBSbNsDvgnas1dw5EoD1XE0WF
+                                                    h9oIQkOYoS0bI-
+
+
+03/17/2025 Received Mail Confirmation for Target
+           Original Event:          Compliance Receipt #2804
+           Subject:                 Kegan Michael Smith
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7022 2410 0002 6982 7415
+           Received:                03/17/2025
+           Attachments:             File 166904; CM 7022 2410 0002 6982 7415 - Kegan M. Smith - PS24-0151 - Received 3-17-
+                                         2025.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qy/1fXh/1mly/Hq0/2nRfBUritSNRS3GJ.aKBzpdmQ09j5Y4
+                                           Vru8zIU6AxX8-
+
+
+03/25/2025 Judgement; Warning
+            Warning
+                Kegan Michael Smith was warned as prescribed by I.C. 15-16-5-66(b), for violation of section 65(2) of the Indiana Pesticide
+                Use and Application Law for failure to follow label directions regarding drift management for applying in winds over 10 mph
+                and blowing towards a sensitive area. Consideration was given to the fact this was their first violation of similar nature and no
+                adverse effect from this application could be established.
+            Original Event:                  Judgement #1907
+            Primary:                         Kegan Michael Smith
+            Business:                        WCI Family Farms
+            Submitted By:                    George Saxton
+            Legal Citation:                  IC 15-16-5-65(2)
+
+04/03/2025 Notice of Enforcement Mailed to Target
+              A copy of the final determination was also sent to WCI Family Farms.
+            Original Event:                  Outgoing Mail #4100
+            To:                              Kegan Michael Smith
+            Submitted By:                    Jacob A. Hatfield
+            USPS:                            7020 3160 0001 0012 6568
+            Enclosed:                        Notice of Enforcement
+            Attachments:                     File 167476; PS24-0151 Final WRN - Kegan M. Smith 4-3-25.docx
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qy/1fXh/1mwg/Hze/jpzyAl7gciIr7mOwdyOLSM_5kI4xTNw
+                                                    eBqbBe98ZyzI-
+
+
+04/09/2025 Received Mail Confirmation for Target
+           Original Event:          Compliance Receipt #2860
+           Subject:                 Kegan Michael Smith
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7020 3160 0001 0012 6568
+           Received:                04/09/2025
+           Attachments:
+                                                File 168831; CM 7020 3160 0001 0012 6568 - Kegan M. Smith - PS24-0151 - Received 4-9-
+                                                     2025.pdf
+                                                   https://ocm.oisc.purdue.edu/p/f/i/6Qy/1fXh/1n8c/HV5/DH_Tq2HshnpIgD.DXbRdJaETXQKXjo1
+                                                       vM1HhdrhZcwI-
+
+
+  05/12/2025 Notice of Case Closure Mailed to Complainant
+             Original Event:          Outgoing Mail #4230
+             To:                      Robert Servies
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Enclosed:                Case Summary
+             Attachments:             File 170357; PS24-0151 - Robert Services - Case Closed Letter with Case Summary - 5-12-
+                                           2025.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6Qy/1fXh/1nLz/IjH/t.9wzmcoYuONkUpT1bJLSLHzvqp_cFEq
+                                             xcpJh6za11s-
+
+
+  05/12/2025 Notice of Case Closure Mailed to Business
+             Original Event:          Outgoing Mail #4231
+             To:                      WCI Family Farms
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 170358; PS24-0151 - WCI Family Farms - Case Closed Letter 5-12-2025.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6Qy/1fXh/1nLA/IjI/saLRJUA4e3c94ez3xEGXm0cuI8.3zDssR
+                                             KdwXVdj_MY-
+
+
+  05/12/2025 Notice of Case Closure Mailed to Applicator
+             Original Event:          Outgoing Mail #4232
+             To:                      Kegan Michael Smith
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 170359; PS24-0151 - Kegan M. Smith - Case Closed Letter 5-12-2025.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6Qy/1fXh/1nLB/IjJ/UQFOzJ2nOkF3vJRiMRBngaEt1gUZf037
+                                             p6JpWJ8Jb7U-
+
+
+  05/30/2025 Compliance Activity
+               I returned Mr. Servies' phone call but he did not answer. I left a message.
+               Original Event:                  Compliance Activity #2466
+               Primary:                         Robert Servies
+               Submitted By:                    George Saxton
+
+  05/30/2025 Compliance Activity
+               I spoke with Mr. Servies. He stated that we indicated this was Kegan Smith's first offense but they were cited for a fertilizer
+               offense before. I explained to Mr. Servies that pesticides and fertilizers were different laws and we kept them separate.
+               Original Event:                  Compliance Activity #2467
+               Primary:                         Robert Servies
+               Submitted By:                    George Saxton
+
+
+Chain of Custody
+  06/04/2024 Sample 24-4-0623 0
+             Original Event:                    Chain of Custody #12800 (24-4-0623 0)
+             06/04/2024 10:15:                  Sample Collected by James M. Trimble (Intact)
+             06/04/2024 12:53:                  Sample Delivered to Kylo (Intact)
+             06/04/2024 14:54:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/04/2024 Sample 24-4-0624 8
+             Original Event:                    Chain of Custody #12801 (24-4-0624 8)
+             06/04/2024 10:15:                  Sample Collected by James M. Trimble (Intact)
+             06/04/2024 12:53:                  Sample Delivered to Kylo (Intact)
+             06/04/2024 14:54:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/04/2024 Sample 24-4-0625 3
+             Original Event:                    Chain of Custody #12802 (24-4-0625 3)
+             06/04/2024 10:15:                  Sample Collected by James M. Trimble (Intact)
+             06/04/2024 12:53:                  Sample Delivered to Kylo (Intact)
+             06/04/2024 14:54:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+  06/04/2024 Sample 24-4-0626 9
+             Original Event:                   Chain of Custody #12803 (24-4-0626 9)
+             06/04/2024 10:15:                 Sample Collected by James M. Trimble (Intact)
+             06/04/2024 12:53:                 Sample Delivered to Kylo (Intact)
+             06/04/2024 14:54:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/04/2024 Sample 24-4-0627 6
+             Original Event:                   Chain of Custody #12804 (24-4-0627 6)
+             06/04/2024 10:15:                 Sample Collected by James M. Trimble (Intact)
+             06/04/2024 12:53:                 Sample Delivered to Kylo (Intact)
+             06/04/2024 14:54:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/04/2024 Sample 24-4-0628 2
+             Original Event:                   Chain of Custody #12805 (24-4-0628 2)
+             06/04/2024 10:15:                 Sample Collected by James M. Trimble (Intact)
+             06/04/2024 12:53:                 Sample Delivered to Kylo (Intact)
+             06/04/2024 14:54:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/04/2024 Sample 24-4-0629 5
+             Original Event:                   Chain of Custody #12806 (24-4-0629 5)
+             06/04/2024 10:15:                 Sample Collected by James M. Trimble (Intact)
+             06/04/2024 12:53:                 Sample Delivered to Kylo (Intact)
+             06/04/2024 14:54:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/04/2024 Sample 24-4-0630 5
+             Original Event:                   Chain of Custody #12807 (24-4-0630 5)
+             06/04/2024 10:15:                 Sample Collected by James M. Trimble (Intact)
+             06/04/2024 12:53:                 Sample Delivered to Kylo (Intact)
+             06/04/2024 14:54:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/04/2024 Sample 24-4-0631 4
+             Original Event:                   Chain of Custody #12808 (24-4-0631 4)
+             06/04/2024 10:15:                 Sample Collected by James M. Trimble (Intact)
+             06/04/2024 12:53:                 Sample Delivered to Kylo (Intact)
+             06/04/2024 14:54:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/04/2024 Sample 24-4-0632 2
+             Original Event:                   Chain of Custody #12809 (24-4-0632 2)
+             06/04/2024 10:15:                 Sample Collected by James M. Trimble (Intact)
+             06/04/2024 12:53:                 Sample Delivered to Kylo (Intact)
+             06/04/2024 14:54:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/04/2024 Sample 24-4-0633 3
+             Original Event:                   Chain of Custody #12810 (24-4-0633 3)
+             06/04/2024 10:15:                 Sample Collected by James M. Trimble (Intact)
+             06/04/2024 12:53:                 Sample Delivered to Kylo (Intact)
+             06/04/2024 14:54:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 11/17/2026)
+No holds found
+
+
+                 This record was generated on November 17, 2026, 03:09 PM EST. Information displayed may contain errors or omissions.
+                                  Official records may only be obtained directly from the Office of Indiana State Chemist.
+

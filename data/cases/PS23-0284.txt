@@ -1,0 +1,306 @@
+                     This record was generated on November 30, 2026, 10:32 AM EST. Information displayed may contain errors or omissions.
+                                      Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS23-0284
+    Agency          Office of Indiana State Chemist
+
+  Department        Pesticide
+
+   Originated       07/26/2023
+
+  Assigned To       Adam Brockman
+
+     Status         Closed
+
+
+Involved Parties
+               Complainant             Debbie Majors
+              Respondent               Wilkinson, IN 46186
+
+               Respondent              Tim W Atchison
+                                       Oakville, IN 47367
+
+
+
+Overviews
+  02/21/2024 Investigation Summary
+             Weather station and applicators PII indicate that the wind was blowing away from the complainants property. There was minor
+             adverse effect based on my pictures as well as PPDLs report. I was also unable to establish a consistent gradient which could
+             indicate that drift did not occur. With minor adverse effect with only GUPs applied there is no violation in this case.
+                 Submitted By:                     Adam Brockman
+                 Role:                             Investigator
+
+  02/21/2024 Disposition Summary
+             No violation of the Indiana Pesticide Use and Application Law was documented at this time.
+                 Submitted By:                     George Saxton
+                 Role:                             Compliance Officer
+
+
+Chronology of Events
+  07/25/2023 Intake Referral Filed
+                 Complainant stated a herbicide application made to an adjacent soybean field the week of July 16, 2023, injured fruit trees,
+                 flowers and garden plants on her property.
+                 Original Event:                   Intake Referral (Pesticide) #3162
+                 Complainant:                      Debbie Majors
+                 Respondent:                       Unknown
+                 Submitted By:                     Joseph D. Becovitz
+                 Assigned To:                      Adam Brockman
+
+  07/26/2023 Case Created
+             Original Event:                       Case PS23-0284
+             Submitted By:                         Joseph D. Becovitz
+             Assigned To:                          Adam Brockman
+
+  07/27/2023 Residue Samples Collected
+             Original Event:         Residue Collection #274014 (23-4-1501 6)
+             Client:                 Debbie Majors
+             Submitted By:           Adam Brockman
+             Sample:                 23-4-1501 6 | Soil; Comp; 2-4"; Target
+             Sample:                 23-4-1502 8 | Veg; Comp; Target
+             Sample:                 23-4-1503 7 | Soil; Comp; 2-4"; OFF-T, Grad1, 15yd N
+             Sample:                 23-4-1504 4 | Veg; Comp; OFF-T, Grad1, 15yd N
+             Sample:                 23-4-1505 9 | Veg; Comp; OFF-T, Grad2, 33yd N
+             Sample:                 23-4-1506 3 | Veg; Comp; OFF-T, Grad3, 50yd N
+             Sample:                 23-4-1507 1 | Veg; Comp; OFF-T, 40yd N
+
+  07/27/2023 Investigator Met with Complainant
+                 Photographs
+                     Photographs taken from complainants property.
+Attachments
+
+
+
+
+       File 130463   File 130464   File 130465   File 130466   File 130467   File 130468
+
+
+
+
+       File 130469   File 130470   File 130471   File 130472   File 130473   File 130474
+
+
+
+
+       File 130475   File 130476   File 130477   File 130478   File 130479   File 130480
+
+
+
+
+       File 130481   File 130482   File 130483   File 130484   File 130485   File 130486
+
+
+
+
+       File 130487   File 130488   File 130489   File 130490   File 130491   File 130492
+
+
+
+
+       File 130493   File 130494   File 130495   File 130496   File 130497   File 130498
+                             File 130499        File 130500          File 130501      File 130502    File 130503          File 130504
+
+
+
+
+                             File 130505        File 130506          File 130507      File 130508    File 130510          File 130511
+
+
+
+
+                             File 130512        File 130513          File 130514      File 130515    File 130516
+
+           Original Event:                 Investigation Activity (Pesticide) #6582
+           Subject:                        Debbie Majors
+           Submitted By:                   Adam Brockman
+
+07/27/2023 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #1735
+           Client:                   Debbie Majors
+           Firm Representative:      Debbie Majors
+           Submitted By:             Adam Brockman
+           Attachments:              File 130518; Scan from 2023-07-27 04_13_28 PM.pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6QL/19al/19lE/xX8/uy3iQeV.s.VI9i78oxPCKx3OqO8vte9KQb
+                                            9GfB9Cwd0-
+
+
+07/27/2023 External Lab Sample Collected
+           Original Event:          External Lab Sample Collection #274529 (X23-DB42CD)
+           Client:                  Debbie Majors
+           Submitted By:            Adam Brockman
+           Lab:                     Purdue Plant and Pest Diagnostic Laboratory
+           Sample:                  X23-DB42CD | Various types of vegetation collected from the complainants property.
+           Attachments:             File 131042; PPDL temp 1.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6QL/19al/19pT/y5A/8U17_SKVe0r31rP62O_tMjbZLW6KK3O
+                                           hRei9ozxFR8k-
+
+
+07/27/2023 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #767
+           Submitted By:             Adam Brockman
+           Target Analyte:           ROUNDUP POWERMAX 3 HERBICIDE
+           Target Analyte:           ENLIST DUO
+           Target Analyte:           WARRANT HERBICIDE
+           Target Analyte:           SECTION THREE HERBICIDE
+           PPLS Labels:              000524-00591-20200618.pdf
+                                       https://www3.epa.gov/pesticides/chem_search/ppls/000524-00591-20200618.pdf
+
+                                           000524-00659-20200317.pdf
+                                             https://www3.epa.gov/pesticides/chem_search/ppls/000524-00659-20200317.pdf
+
+                                           062719-00649-20220329.pdf
+                                             https://www3.epa.gov/pesticides/chem_search/ppls/062719-00649-20220329.pdf
+
+                                           066330-00414-20130411.pdf
+                                             https://www3.epa.gov/pesticides/chem_search/ppls/066330-00414-20130411.pdf
+
+           Attachments:                    File 132577; noreply@co-alliance.com_20230811_150512.pdf
+                                              https://ocm.oisc.purdue.edu/p/f/i/6QL/19al/19hH/yul/8rpgSg5xCeKDIUwZ6_3SMbhl3XnDXoxf
+                                                  feGP0SDh3B4-
+                                              File 132578; PII.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6QL/19al/19hH/yum/0_KdvQo03H6ue6perEXe_YGtp9yZ31y
+                                                     Hpu1zlTgsfRc-
+
+
+08/01/2023 Received External Lab Report
+           Original Event:          External Lab Report #274530 (X23-DB42CD)
+           Submitted By:            Adam Brockman
+           Sample:                  X23-DB42CD
+           Attachments:             File 131043; FinalReport_Adam Brockman (29).pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6QL/19al/19pU/y5B/2.5KKCCRNeD9FXE2yCmnXWoAqoR0
+                                           Rqtwq332Vr7w51E-
+
+
+08/24/2023 New Respondent Identified
+           Original Event:         Investigation Change #396
+           Respondent:             Tim W Atchison
+           Submitted By:           Adam Brockman
+
+10/31/2023 Received Residue Lab Report Current
+           First Page of Lab Report
+
+
+
+
+            Original Event:                   Residue Lab Report #282289 (274014-R1802)
+            Submitted By:                     SYSTEM
+            Lab Report:                       Lab Report 274014-R1802.pdf
+
+11/03/2023 Investigation Activity
+            Records
+                 Diagram of samples collected from complainant property.
+                       Attachments
+                           File 137324; diagram final.png
+                              https://ocm.oisc.purdue.edu/p/f/i/6QL/19al/1buP/zIU/PKuWOzRpuy_y0zrx6i9IK_vTGBJbWo0VN4PHiSS62Z0-
+
+            Original Event:                   Investigation Activity (Pesticide) #6898
+            Submitted By:                     Adam Brockman
+
+02/21/2024 Wind Data Researched
+              Weather station indicate that wind was blowing away from the complainants property at the time of the application.
+            Anderson Municipal
+                 Anderson, Indiana (17 miles N of site)
+                 Time Direction Speed (mph)
+                 12:59 NNW        4.6
+              Indianapolis Mount Comfort
+                  Greenfield, Indiana (18 miles W of site)
+                  Time Direction Speed (mph)
+                   13:15 N          5.75
+
+              Indianapolis Metro Airport
+                  Fishers, Indiana (23 miles W of site)
+                  Time Direction Speed (mph)
+                   13:15 NNW        6.9
+
+              Attachments
+                   File 141445; asos anderson.txt
+                      https://ocm.oisc.purdue.edu/p/f/i/6QL/19al/1dhE/ANn/n7sskrP18GYEnxBnUc2pEUrsHE5wwV2t5ZiZ_P0ZuC8-
+
+                   File 141446; asos indy metro.txt
+                      https://ocm.oisc.purdue.edu/p/f/i/6QL/19al/1dhE/ANo/1tV.pvARcv1iO8_0wJNL3j3qQ6.fSXWHsPu9sB8iDTQ-
+
+                   File 141447; asos mount comfort.txt
+                      https://ocm.oisc.purdue.edu/p/f/i/6QL/19al/1dhE/ANp/G_cc9oepmfrCekwZOyl0K7ywKAOzLAa8wnT75zKnjAI-
+
+              Original Event:                   Wind Data #210
+              Submitted By:                     Adam Brockman
+              Date of Weather:                  07/13/2023
+
+  02/21/2024 Case Closed; No Violation
+                No violation of the Indiana Pesticide Use and Application Law was documented at this time.
+              Original Event:                   Compliance Activity #2033
+              Primary:                          Debbie Majors
+              Secondary:                        Tim W Atchison
+              Submitted By:                     George Saxton
+
+  02/23/2024 Notice of Case Closure Mailed to Complainant
+             Original Event:          Outgoing Mail #3125
+             To:                      Debbie Majors
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 141712; PS23-0284 - Debbie Majors - Case Closed Letter 2-23-2024.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6QL/19al/1dpK/ARG/kr37mcqS0OmhgezPh13vmvskuUYdm
+                                             PtrItGw9xzzRVc-
+
+
+  02/23/2024 Notice of Case Closure Mailed to Applicator
+             Original Event:          Outgoing Mail #3126
+             To:                      Tim W Atchison
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 141713; PS23-0284 - Tim W. Atchison - Case Closed Letter 2-23-2024.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6QL/19al/1dpL/ARH/.7Qmu9QtSC4XCYEmUNWwcl9VSP_H
+                                             cKbAyqzvX2swTHg-
+
+
+
+Chain of Custody
+  07/27/2023 Sample 23-4-1501 6
+             Original Event:                    Chain of Custody #7980 (23-4-1501 6)
+             07/27/2023 15:00:                  Sample Collected by Adam Brockman (Intact)
+             07/28/2023 09:08:                  Sample Delivered to 218 (Intact)
+             07/28/2023 14:24:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/27/2023 Sample 23-4-1502 8
+             Original Event:                    Chain of Custody #7979 (23-4-1502 8)
+             07/27/2023 09:00:                  Sample Collected by Adam Brockman (Intact)
+             07/28/2023 09:08:                  Sample Delivered to 218 (Intact)
+             07/28/2023 14:24:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/27/2023 Sample 23-4-1503 7
+             Original Event:                    Chain of Custody #7981 (23-4-1503 7)
+             07/27/2023 15:00:                  Sample Collected by Adam Brockman (Intact)
+             07/28/2023 09:08:                  Sample Delivered to 218 (Intact)
+             07/28/2023 14:24:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+  07/27/2023 Sample 23-4-1504 4
+             Original Event:                   Chain of Custody #7982 (23-4-1504 4)
+             07/27/2023 15:00:                 Sample Collected by Adam Brockman (Intact)
+             07/28/2023 09:08:                 Sample Delivered to 218 (Intact)
+             07/28/2023 14:24:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/27/2023 Sample 23-4-1505 9
+             Original Event:                   Chain of Custody #7983 (23-4-1505 9)
+             07/27/2023 15:00:                 Sample Collected by Adam Brockman (Intact)
+             07/28/2023 09:08:                 Sample Delivered to 218 (Intact)
+             07/28/2023 14:24:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/27/2023 Sample 23-4-1506 3
+             Original Event:                   Chain of Custody #7984 (23-4-1506 3)
+             07/27/2023 15:00:                 Sample Collected by Adam Brockman (Intact)
+             07/28/2023 09:08:                 Sample Delivered to 218 (Intact)
+             07/28/2023 14:24:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/27/2023 Sample 23-4-1507 1
+             Original Event:                   Chain of Custody #7985 (23-4-1507 1)
+             07/27/2023 15:00:                 Sample Collected by Adam Brockman (Intact)
+             07/28/2023 09:08:                 Sample Delivered to 218 (Intact)
+             07/28/2023 14:24:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 11/30/2026)
+No holds found
+
+
+                 This record was generated on November 30, 2026, 10:32 AM EST. Information displayed may contain errors or omissions.
+                                  Official records may only be obtained directly from the Office of Indiana State Chemist.
+

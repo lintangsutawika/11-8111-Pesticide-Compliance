@@ -1,0 +1,67 @@
+{
+  "pair_id": "PS25-0181",
+  "source_case": "PS25-0181",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "approved",
+    "reviewer": "AdityaMulyap",
+    "notes": "Approved after Opus pre-review."
+  },
+  "items": [
+    {
+      "id": "PS25-0181",
+      "scenario": "My dad and I farm a soybean field in a rural area of southwest Indiana, and in late June I plan to spray the whole field with our ground sprayer from 10:40 to 11:30 in the morning. The tank mix is Up-Front (EPA Reg. No. 19713-677), Slam 5.4 (EPA Reg. No. 101873-2) and Enlist One (EPA Reg. No. 62719-695), for the weeds in the field. A neighbor's property borders the field on the east. His vegetable garden, with about 30 tomato plants plus sunflowers and sweet corn, is about 25 feet from the field edge with only a lane in between; a pear tree stands near the garden and the field, and a redbud is by his house. The forecast is a south-southeast wind at 1 to 5 mph. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "062719-00695-20240125.pdf",
+          "quote": "No application swath can be initiated in, or into an area that is within 30 feet of a sensitive area if the wind direction is towards the sensitive area.",
+          "explanation": "Enlist One Protection of Sensitive Areas (30-foot downwind buffer). The neighbor's garden is about 25 feet east of the field edge, so the field's east edge is within 30 feet of it, but a south-southeast wind blows toward the north-northwest, not toward the garden, pear tree or house to the east. The buffer only applies in the direction the wind is blowing, so spraying up to the east edge is allowed."
+        },
+        {
+          "label_file": "062719-00695-20240125.pdf",
+          "quote": "Do not apply at wind speeds greater than 15 mph.",
+          "explanation": "Enlist One Wind Speed requirement: the planned 1 to 5 mph is well under 15 mph (the 3 to 10 mph range that follows is worded as 'for best results', a recommendation)."
+        },
+        {
+          "label_file": "019713-00677-20230104.pdf",
+          "quote": "Do not apply when wind speeds exceed 15 miles per hour at the application site.",
+          "explanation": "Up-Front Ground Boom Applications requirement: 1 to 5 mph is under the limit. Slam 5.4's ground broadcast directions set no wind limit (its 2 mph and 10 mph wind statements sit in the aerial sections). No rate, crop stage or other stated fact meets a binding restriction on any of the three labels."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "ground sprayer — the record does not name the equipment; Enlist One may not be applied by air, so a ground application is the only one the tank mix allows",
+        "spraying the whole field — the record says the field was sprayed but does not describe the passes along the edge by the garden"
+      ],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS25-0181-twin",
+      "scenario": "My dad and I farm a soybean field in a rural area of southwest Indiana, and in late June I plan to spray the whole field with our ground sprayer from 10:40 to 11:30 in the morning. The tank mix is Up-Front (EPA Reg. No. 19713-677), Slam 5.4 (EPA Reg. No. 101873-2) and Enlist One (EPA Reg. No. 62719-695), for the weeds in the field. A neighbor's property borders the field on the east. His vegetable garden, with about 30 tomato plants plus sunflowers and sweet corn, is about 25 feet from the field edge with only a lane in between; a pear tree stands near the garden and the field, and a redbud is by his house. The forecast is a west wind at 1 to 5 mph. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "062719-00695-20240125.pdf",
+          "quote": "No application swath can be initiated in, or into an area that is within 30 feet of a sensitive area if the wind direction is towards the sensitive area.",
+          "explanation": "Enlist One Protection of Sensitive Areas. The garden is about 25 feet from the field edge, and a garden is not one of the listed exceptions (roads, planted agricultural fields, prepared fields, building footprints). A west wind blows east, straight toward the garden, so spraying the whole field means starting swaths inside the 30-foot downwind buffer, which the label forbids."
+        },
+        {
+          "label_file": "062719-00695-20240125.pdf",
+          "quote": "Do not apply under circumstances where spray drift may occur to food, forage, or other plantings that might be damaged or crops thereof rendered unfit for sale, use or consumption.",
+          "explanation": "Enlist One Susceptible Plants: with the wind blowing toward a vegetable garden of tomatoes and other food plants 25 feet downwind, the planned spraying is in circumstances where drift may reach food plantings."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "ground sprayer — the record does not name the equipment; Enlist One may not be applied by air, so a ground application is the only one the tank mix allows",
+        "spraying the whole field — the record says the field was sprayed but does not describe the passes along the edge by the garden"
+      ],
+      "change": "Forecast wind direction changed from south-southeast to west, so the wind blows east toward the neighbor's garden. Nothing else changed.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

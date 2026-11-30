@@ -1,0 +1,65 @@
+{
+  "pair_id": "PS25-0208",
+  "source_case": "PS25-0208",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "approved",
+    "reviewer": "AdityaMulyap",
+    "notes": "Approved after Opus pre-review."
+  },
+  "items": [
+    {
+      "id": "PS25-0208",
+      "scenario": "I farm a field in a rural part of east-central Indiana and do my own spraying. In late June I plan to spray the weeds in it from about 3 to 4 in the afternoon with a tank mix of Buccaneer 5 Extra (EPA Reg. No. 55467-15), Zidua SC (EPA Reg. No. 7969-374) and Enlist One (EPA Reg. No. 62719-695). The wind is forecast at 7 mph from the southwest at both the start and the end. A neighbor's home borders the field on the east. On that property there's a row of evergreens near the field, a lawn, small trees and ornamental plants in the front, a pond with a willow by the swimming area, and grape vines and fruit trees on the east side of the property. I'll spray the whole field, right up to the property-line fence on the east side. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "062719-00695-20240125.pdf",
+          "quote": "Applicator must maintain a 30-foot downwind buffer (in the direction in which the wind is blowing) from any area except: 1. Roads, paved or gravel surfaces. 2. Planted agricultural fields. (Except those crops listed in the “Susceptible Plants” section.) 3. Agricultural fields that have been prepared for planting. 4. Areas covered by the footprint of a building, shade house, silo, feed crib, or other man-made structure with walls and/or a roof.",
+          "explanation": "Enlist One, Protection of Sensitive Areas. A 7 mph southwest wind blows toward the neighbor's home property on the east side of the field. That residential yard (lawn, ornamentals, trees, pond) is none of the listed exceptions (roads or gravel, planted fields, fields prepared for planting, building footprints), so a 30-foot downwind buffer is required along the east side. Spraying right up to the east fence leaves no buffer."
+        },
+        {
+          "label_file": "062719-00695-20240125.pdf",
+          "quote": "No application swath can be initiated in, or into an area that is within 30 feet of a sensitive area if the wind direction is towards the sensitive area.",
+          "explanation": "The swaths along the east fence are within 30 feet of the neighbor's property while the wind blows toward it, so under Enlist One they cannot be started."
+        },
+        {
+          "label_file": "062719-00695-20240125.pdf",
+          "quote": "Do not apply under circumstances where spray drift may occur to food, forage, or other plantings that might be damaged or crops thereof rendered unfit for sale, use or consumption.",
+          "explanation": "Enlist One, Susceptible Plants. With the wind blowing toward the neighbor's grape vines, fruit trees, ornamentals and willow, and spraying right up to the fence, the application is made under circumstances where drift may reach plantings that can be damaged."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "spraying right up to the east property-line fence — the record says no downwind buffer was left and treated weeds were found within fifteen feet of the fence, but does not give the exact edge of the sprayed area"
+      ],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS25-0208-twin",
+      "scenario": "I farm a field in a rural part of east-central Indiana and do my own spraying. In late June I plan to spray the weeds in it from about 3 to 4 in the afternoon with a tank mix of Buccaneer 5 Extra (EPA Reg. No. 55467-15), Zidua SC (EPA Reg. No. 7969-374) and Enlist One (EPA Reg. No. 62719-695). The wind is forecast at 7 mph from the northeast at both the start and the end. A neighbor's home borders the field on the east. On that property there's a row of evergreens near the field, a lawn, small trees and ornamental plants in the front, a pond with a willow by the swimming area, and grape vines and fruit trees on the east side of the property. I'll spray the whole field, right up to the property-line fence on the east side. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "062719-00695-20240125.pdf",
+          "quote": "Applicator must maintain a 30-foot downwind buffer (in the direction in which the wind is blowing) from any area except: 1. Roads, paved or gravel surfaces. 2. Planted agricultural fields. (Except those crops listed in the “Susceptible Plants” section.) 3. Agricultural fields that have been prepared for planting. 4. Areas covered by the footprint of a building, shade house, silo, feed crib, or other man-made structure with walls and/or a roof.",
+          "explanation": "Enlist One requires the 30-foot buffer only on the downwind side. With a northeast wind the neighbor's property on the east is upwind, so spraying up to the east fence needs no buffer there. The 7 mph wind is also under the label's limit of 15 mph."
+        },
+        {
+          "label_file": "007969-00374-20250318.pdf",
+          "quote": "DO NOT apply when wind speeds exceed 10 miles per hour at the application site.",
+          "explanation": "Zidua SC (label in force in June 2025). The 7 mph wind is under this 10 mph limit, as low as any wind limit on the three labels; the wind now blows away from the neighbor's plantings, home and pond east of the field."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "spraying right up to the east property-line fence — the record says no downwind buffer was left and treated weeds were found within fifteen feet of the fence, but does not give the exact edge of the sprayed area"
+      ],
+      "change": "Wind direction changed from southwest to northeast (same 7 mph at start and end), so the wind blows away from the neighbor's property on the east side. Nothing else changed.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "pair_id": "PS24-0143",
+  "source_case": "PS24-0143",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "rejected",
+    "reviewer": "AdityaMulyap",
+    "notes": "Not clear-cut: the possible_violation verdict rests on wind direction toward sensitive plants or a home, with no stated speed or distance that breaks a binding label rule; the wind-direction lines on these labels are advice ('should')."
+  },
+  "items": [
+    {
+      "id": "PS24-0143",
+      "scenario": "I'm a public applicator with the state highway department. In early May I'm planning a spot right-of-way application along a state highway in a rural part of central Indiana, using Milestone (EPA Reg. No. 62719-519) and Escort (EPA Reg. No. 432-1549). A soybean field borders the right-of-way on the east side of the highway. The wind for the day I'm going out is forecast from the west, so it will be blowing from the highway toward the soybean field. Can I go ahead with the spot spraying as planned?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "062719-00519-20210204.pdf",
+          "quote": "Do not aerially apply Milestone within 50 feet of a border downwind (in the direction of wind movement), or allow spray drift to come in contact with any broadleaf crop or other desirable broadleaf plants, including, but not limited to, alfalfa, cotton, dry beans, flowers, grapes, lettuce, potatoes, radishes, soybeans, sugar beets, sunflowers, tobacco, tomatoes or other broadleaf or vegetable crop, fruit trees, ornamental plants, or soil where sensitive crops are growing or will be planted.",
+          "explanation": "Under 'Avoiding Injury to Non-Target Plants', the second clause applies to any application method: the applicator must not allow Milestone spray drift to contact soybeans or soil where they are growing or will be planted. The planned spot spray is on the right-of-way directly bordering a soybean field, with the wind blowing from the right-of-way toward that field, so spray drift would be carried onto the soybeans."
+        },
+        {
+          "label_file": "062719-00519-20210204.pdf",
+          "quote": "This product should be applied only when the potential for drift to adjacent sensitive areas (e.g., residential areas, bodies of water, non-target crops, and other plants) is minimal (e.g., when wind is blowing away from the sensitive areas).",
+          "explanation": "The Spray Drift Management section names wind blowing away from adjacent non-target crops as the condition for minimal drift; here the wind is blowing toward the adjacent soybean field, the opposite condition, which supports reading the plan as one that allows drift onto the soybeans."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "wind direction (from the west, toward the soybean field) - the record gives no application time or wind reading, only that wind data for both possible application dates showed the wind blowing toward the soybean field at some point in the day"
+      ],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS24-0143-twin",
+      "scenario": "I'm a public applicator with the state highway department. In early May I'm planning a spot right-of-way application along a state highway in a rural part of central Indiana, using Milestone (EPA Reg. No. 62719-519) and Escort (EPA Reg. No. 432-1549). A soybean field borders the right-of-way on the east side of the highway. The wind for the day I'm going out is forecast from the east, so it will be blowing from the soybean field toward the highway. Can I go ahead with the spot spraying as planned?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "062719-00519-20210204.pdf",
+          "quote": "This product should be applied only when the potential for drift to adjacent sensitive areas (e.g., residential areas, bodies of water, non-target crops, and other plants) is minimal (e.g., when wind is blowing away from the sensitive areas).",
+          "explanation": "The wind now blows from the soybean field toward the highway, away from the only adjacent sensitive crop, which is the label's example of minimal drift potential, so the plan does not allow Milestone drift onto the soybeans."
+        },
+        {
+          "label_file": "062719-00519-20210204.pdf",
+          "quote": "non-crop areas for example, airports, barrow ditches, communication transmission lines, electric power and utility rights-of-way, fencerows, gravel pits, industrial sites, military sites, mining and drilling areas, oil and gas pads, non-irrigation ditch banks, parking lots, petroleum tank farms, pipelines, roadsides, railroads, storage areas, dry storm water retention areas, substations, unimproved rough turf grasses;",
+          "explanation": "Milestone lists roadsides among its non-crop use sites, and spot application is an allowed method, so a spot treatment of the highway right-of-way is a labeled use."
+        },
+        {
+          "label_file": "000432-01549-20210224.pdf",
+          "quote": "ESCORT® XP HERBICIDE is registered for weed control on private, public and military lands as follows: Uncultivated nonagricultural areas (including airports, highway, railroad and utility rights-of-way, sewage disposal areas); uncultivated agricultural areas non-crop producing (including farmyards, fuel storage areas, fence rows, soil bank land, and barrier strips); industrial sites outdoor (including lumberyards, pipeline and tank farms) including grazed areas on these sites.",
+          "explanation": "Escort (EPA Reg. No. 432-1549, Escort XP) is registered for highway rights-of-way, so the planned site is labeled; no wind speed is stated, so its 10 mph limit is not engaged."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "wind direction (from the east, away from the soybean field) - the record gives no application time or wind reading, only that wind data for both possible application dates showed the wind blowing toward the soybean field at some point in the day"
+      ],
+      "change": "Wind direction changed from west (blowing from the highway toward the soybean field) to east (blowing from the soybean field toward the highway). Nothing else changed.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

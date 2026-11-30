@@ -1,0 +1,588 @@
+                     This record was generated on November 30, 2026, 10:14 AM EST. Information displayed may contain errors or omissions.
+                                      Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS25-0074
+    Agency          Office of Indiana State Chemist
+
+  Department        Pesticide
+
+   Originated       05/01/2025
+
+  Assigned To       Aaron P. Kreider
+
+     Status         Closed
+
+
+Involved Parties
+              Complainant              David A Settles
+                                       Shelbyville, IN 46176
+
+                Applicator             James K Douglas
+                                       Flat Rock, IN 47234
+
+                 Farmer                James E Douglas JR
+                                       Flat Rock, IN 47234
+
+                 Agency                Purdue Receivables & Collections
+
+
+Overviews
+  05/21/2026 Investigation Summary
+             The report from the OISC residue lab shows ingredients from Flat Rock Ag's (FRA) application were not detected in sufficient
+             amounts to cause injury to the vegetation on Mr. Settles' property. This would eliminate FRA's application as a source of the injury
+             to Mr. Settles' vegetation. The weather data collected shows winds were blowing towards Mr. Settles' property during Mr.
+             Douglas' application. The report from PPDL shows the injury to Mr. Settles' vegetation was consistent with the products in Mr.
+             Douglas' application. Based on the evidence, Mr. Douglas' application caused the injury to Mr. Settles' vegetation.
+                 Submitted By:                     Aaron P. Kreider
+                 Role:                             Investigator
+                 Drift:                            Confirmed
+
+  05/28/2026 Disposition Summary
+             James K. Douglas was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow
+             label directions regarding downwind sensitive areas. A civil penalty in the amount of $500.00 was assessed pursuant to IC 15-16-
+             5-66(c)6. Consideration was given to the fact a general use pesticide was involved causing an adverse effect. However, the civil
+             penalty was reduced to $400.00 for cooperation during the investigation.
+                 Submitted By:                     Paul Jay Kelley
+                 Role:                             Compliance Officer
+
+
+Chronology of Events
+  05/01/2025 Intake Referral Filed
+                 On May 1, 2025 David Settles contacted OISC to state that he believes a herbicide application to the neighboring farm field
+                 has drifted onto his property causing damage to trees and flowers.
+                 Original Event:                   Intake Referral (Pesticide) #3678
+                 Complainant:                      David A Settles
+                 Respondent:                       Unknown
+                 Submitted By:                     Garret A. Creason
+                 Assigned To:                      Aaron P. Kreider
+
+  05/01/2025 Case Created
+             Original Event:                       Case PS25-0074
+             Submitted By:                         Garret A. Creason
+             Assigned To:                          Aaron P. Kreider
+
+  05/01/2025 Investigator Called Complainant
+           Communication
+               On May 1, 2025, I contacted David Settles regarding his complaint. He stated on April 28, 2025, he witnessed an application
+               to the field south of his property that drifted onto his property. Mr. Settles stated he has videos of the application and can
+               provide them at a later date. He stated winds were above 10 mph during the application. Mr. Settles stated he believes this
+               application affected his trees and flowers. He stated the farmer of the south field is Jim Douglas. Mr. Settles stated he owns
+               the field to the east of his house and that it was sprayed two weeks ago.
+           Original Event:                  Investigation Activity (Pesticide) #8338
+           Subject:                         David A Settles
+           Submitted By:                    Aaron P. Kreider
+
+05/02/2025 Investigator Called Target
+           Communication
+               On May 2, 2025, I contacted James E. Douglas Jr. regarding Mr. Settles' complaint. Mr. Douglas confirmed he farms the
+               target field south of Mr. Settles. He confirmed an application took place to the field on April 28, 2025. Mr. Douglas stated his
+               son, James K. Douglas, made the application. He stated there was a little bit of wind but not too much. Mr. Douglas stated he
+               believed the tank mix consisted of Roundup and 2,4-D.
+           Original Event:                  Investigation Activity (Pesticide) #8340
+           Subject:                         James E Douglas JR
+           Submitted By:                    Aaron P. Kreider
+
+05/02/2025 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #2913
+           Client:                   James E Douglas JR
+           Firm Representative:      James E. Douglas Jr.
+           Submitted By:             Aaron P. Kreider
+           Attachments:              File 169681; NOI (J. Douglas Jr.).pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6QL/1nng/1nz7/I8N/foVcU9S0s.ZaTZTezQwAzsLbsx3_rmVP
+                                            s8X6.x9YzXc-
+
+
+05/02/2025 New Respondent Identified
+           Respondent Identified
+               After my conversation with Mr. Douglas, I was able to identify James K. Douglas as the person responsible for the application
+               to the south target field.
+           Original Event:                  Investigation Change #845
+           Respondent:                      James K Douglas
+           Submitted By:                    Aaron P. Kreider
+
+05/05/2025 Investigator Met with Complainant
+           Interaction
+               On May 5, 2025, I met with Mr. Settles at his residence. I had him show me the vegetation he believed was affected by
+               pesticide drift. There were multiple species of plants with cupping/curling leaves and twisting petioles/stems. There was
+               vegetation in the fields south and east of Mr. Settles' property that appeared to have been sprayed. The field west of Mr.
+               Settles' property was bare and weed free. Mr. Settles stated it was tilled on April 28, 2025. Mr. Settles provided a document
+               that contained information about the application to his field, weather data for the day of that application, and weather data for
+               the day of Mr. Douglas' application. This document showed Flat Rock Ag (FRA) made the application to Mr. Settles' field.
+                     Attachments
+                         File 170448; Settles Documents.pdf
+                            https://ocm.oisc.purdue.edu/p/f/i/6QL/1nng/1nAS/Ila/jUCEB6rD8Y394oqczJ1cZd7Fdp1NMHTDMr7tPapOQhw-
+
+           Photographs
+               During my on-site investigation, I collected the following photographs. Figure 1 shows the border between the target field
+               (left) and Mr. Settles property (right). Figures 2 and 3 show the symptoms that led to Mr. Settles' complaint.
+Figure 1 (File 169789)
+
+
+
+
+Figure 2 (File 169810)
+Figure 3 (File 169830)
+                     Attachments
+                         File 169790; DSC_0002.JPG
+                         File 169791; DSC_0003.JPG
+                         File 169792; DSC_0004.JPG
+                         File 169793; DSC_0005.JPG
+                         File 169794; DSC_0006.JPG
+                         File 169795; DSC_0007.JPG
+                         File 169796; DSC_0008.JPG
+                         File 169797; DSC_0009.JPG
+                         File 169798; DSC_0010.JPG
+                         File 169799; DSC_0011.JPG
+                         File 169800; DSC_0012.JPG
+                         File 169801; DSC_0013.JPG
+                         File 169802; DSC_0014.JPG
+                         File 169803; DSC_0015.JPG
+                         File 169804; DSC_0016.JPG
+                         File 169805; DSC_0017.JPG
+                         File 169806; DSC_0018.JPG
+                         File 169807; DSC_0019.JPG
+                         File 169808; DSC_0020.JPG
+                         File 169809; DSC_0021.JPG
+                         File 169811; DSC_0023.JPG
+                         File 169812; DSC_0024.JPG
+                         File 169813; DSC_0025.JPG
+                         File 169814; DSC_0026.JPG
+                         File 169815; DSC_0027.JPG
+                         File 169816; DSC_0028.JPG
+                         File 169817; DSC_0029.JPG
+                         File 169818; DSC_0030.JPG
+                         File 169819; DSC_0031.JPG
+                         File 169820; DSC_0032.JPG
+                         File 169821; DSC_0033.JPG
+                         File 169822; DSC_0034.JPG
+                         File 169823; DSC_0035.JPG
+                         File 169824; DSC_0036.JPG
+                         File 169825; DSC_0037.JPG
+                         File 169826; DSC_0038.JPG
+                         File 169827; DSC_0039.JPG
+                         File 169828; DSC_0040.JPG
+                         File 169829; DSC_0041.JPG
+                         File 169831; DSC_0043.JPG
+                         File 169832; DSC_0044.JPG
+                         File 169833; DSC_0045.JPG
+                         File 169834; DSC_0046.JPG
+                         File 169835; DSC_0047.JPG
+                         File 169836; DSC_0048.JPG
+                         File 169837; DSC_0049.JPG
+                         File 169838; DSC_0050.JPG
+                         File 169839; DSC_0051.JPG
+                         File 169840; DSC_0052.JPG
+           Photographs
+               Mr. Settles sent me the videos he collected of Mr. Douglas' application to the south target field. I was able to see the time
+               stamps from both videos. Video 1 was from April 28, 2025 at 3:06 PM and Video 2 was from April 28, 2025 at 3:09 PM
+                     Attachments
+                         File 169841; Video 2 (D. Settles).mp4
+                            https://ocm.oisc.purdue.edu/p/f/i/6QL/1nng/1nAS/Ibn/oR0kgv_4tgnBW2hW4UGYhO8bkCiHUWN4HtgFWcI_NEE-
+
+           Original Event:                  Investigation Activity (Pesticide) #8351
+           Subject:                         David A Settles
+           Submitted By:                    Aaron P. Kreider
+
+05/05/2025 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #2918
+           Client:                   David A Settles
+           Firm Representative:      David Settles
+           Submitted By:             Aaron P. Kreider
+           Attachments:              File 169842; NOI (D. Settles).pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6QL/1nng/1nAT/Ibo/XQYtKKgAYZnf9zs8G4mfO8YK3QlEiQf
+                                            y8AtsAzYYqss-
+05/05/2025 Residue Samples Collected
+           Original Event:         Residue Collection #329004 (25-4-0001 5)
+           Client:                 David A Settles
+           Submitted By:           Aaron P. Kreider
+           Sample:                 25-4-0001 5 | Veg; Grab; Crabapple; OFF-T, Front Yard
+           Sample:                 25-4-0002 7 | Veg; Grab; Maple; OFF-T, Middle Yard
+           Sample:                 25-4-0003 6 | Veg; Grab; Weeds; Target
+           Sample:                 25-4-0004 3 | Veg; Ctrl; Grass Weeds; OFF-T, Back Yard
+
+05/05/2025 External Lab Sample Collected
+              During my on-site investigation, I collected a sample of vegetation to submit to the Plant and Pest Diagnostic Lab (PPDL) at
+              Purdue.
+             Original Event:                 External Lab Sample Collection #329951 (X25-EB36D9)
+             Client:                         David A Settles
+             Submitted By:                   Aaron P. Kreider
+             Lab:                            Purdue Plant and Pest Diagnostic Laboratory
+             Sample:                         X25-EB36D9 | This sample contained branches of apple, maple and river birch.
+             Attachments:                    File 170497; PPDL-3-OISC (PS25-0074).pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6QL/1nng/1nPN/IlX/vh9UVpQDLR5ROth2trY5_QXvcjKR6k2
+                                                    ayMVtc9HsmK4-
+
+
+05/05/2025 Sample Collection Diagram
+             Activity
+                 This diagram shows the locations where samples were collected.
+                      Sample Collection Diagram (File 170496)
+
+
+
+
+           Original Event:             Investigation Activity (Pesticide) #8380
+           Submitted By:               Aaron P. Kreider
+
+05/05/2025 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #956
+           Submitted By:             Aaron P. Kreider
+           Target Analyte:           Buccaneer 5 Extra
+           Target Analyte:           2,4-D LV6
+           Target Analyte:           Buccaneer 5 Extra
+           Target Analyte:           Corsican
+           Target Analyte:           Zidua SC
+           Target Analyte:           2,4-D LV6
+           PPLS Labels:
+                                               042750-00020-20240618.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/042750-00020-20240618.pdf
+
+                                               055467-00015-20180920.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/055467-00015-20180920.pdf
+
+                                               007969-00279-20180504.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/007969-00279-20180504.pdf
+
+                                               007969-00374-20250318.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/007969-00374-20250318.pdf
+
+
+05/06/2025 Received External Lab Report
+              On May 6, 2025, I received a report from PPDL. The report stated, "Herbicide injury symptoms consistent with a synthetic
+              auxin herbicide and a contact burn were present on the samples submitted and in photos. Auxin symptoms were noted in
+              photos on apple, peony, poplar, maple, tomato, plum. The peach leaves with distorted leaves and bright red color are due to
+              peach leaf curl (Taphrina)."
+             Original Event:                   External Lab Report #329952 (X25-EB36D9)
+             Submitted By:                     Aaron P. Kreider
+             Sample:                           X25-EB36D9
+             Attachments:                      File 170498; PS25-0074 PPDL Report.pdf
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6QL/1nng/1nPO/IlY/GPY52tae69OdHtn_C8a5nTPdeOIx9H
+                                                      Mgfd9TPNf27F8-
+
+
+05/08/2025 Investigator Received Fax/Email from Target
+             Investigation Inquiry
+                 On May 8, 2025, I received a Pesticide Investigation Inquiry (PII) from Mr. Douglas. He indicated winds were blowing away
+                 from Mr. Settles' property during the application. Mr. Douglas indicated there were no downwind buffers. The nozzle type
+                 listed would be classified between medium and very coarse depending on pressure, which was not included on the PII. He
+                 included a statement about observations during the application.
+                       Attachments
+                           File 170019; PS25-0074 PII (J. Douglas).pdf
+                              https://ocm.oisc.purdue.edu/p/f/i/6QL/1nng/1nEY/Ief/C4qDBI27qDjmqc82sI3IbLS1hDyfWo0VFmqsexz8jKY-
+
+                  Inquiry Overview
+                       Certified Applicator James K. Douglas (PA277947)
+                       Application Type   Farmer
+                       Target Field       South Target (Major Farm)
+
+                  Tank Mix
+                       Product                      EPA      Rate
+                       2,4-D LV6                    42750-20 22 oz/A
+                       Buccaneer 5 Extra            55467-15 25 oz/A
+                       AMS (Water Conditioner)               1.5-2 lbs/A
+
+                  Application Date
+                       Date           Start   End
+                       04/28/2025 2:45 PM 4:30 PM
+
+                  Air Conditions
+                       Time Direction Speed
+                       Start NNE          12mph
+                       End NNE            13.4mph
+
+             Original Event:                   Investigation Activity (Pesticide) #8357
+             Subject:                          James E Douglas JR
+             Submitted By:                     Aaron P. Kreider
+             PPLS Labels:                      042750-00020-20240618.pdf
+                                                  https://www3.epa.gov/pesticides/chem_search/ppls/042750-00020-20240618.pdf
+
+                                               055467-00015-20180920.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/055467-00015-20180920.pdf
+
+
+05/08/2025 Wind Data Researched
+              This weather data shows conditions during Mr. Douglas' application. It does not confirm what was reported on the PII. It
+              shows winds were blowing towards Mr. Settles' property during the application.
+          Columbus Bakalar Municipal Airport (KBAK)
+              Columbus, Indiana (11.53 miles SSW of site)
+              Time    Temp (°F) Direction Speed (mph) Gust (mph)
+               2:45 PM 79           S          16               18
+               3:50 PM 81           S          14               17
+               4:50 PM 81           S          17               21
+
+          Shelbyville Municipal Airport (KGEZ)
+              Shelbyville, Indiana (12.16 miles N of site)
+               Time      Temp (°F) Direction Speed (mph) Gust (mph)
+               1:53 PM 81           S          15               21
+               2:53 PM 82           S          16               0
+               3:53 PM 83           S          15               23
+               4:53 PM 84           S          16               25
+
+          Batesville Airport (KHLB)
+              Batesville, Indiana (28.27 miles E of site)
+               Time      Temp (°F) Direction Speed (mph) Gust (mph)
+               2:45 PM 64           SE         8
+               3:15 PM 66           SSE        7
+               3:35 PM 68           SSE        9
+               3:45 PM 68           SE         7
+               4:15 PM 70           NW         7
+               4:35 PM 72                      5                13
+
+          Attachments
+               File 170549; ISUM Data 4.28.25 (KHLB).pdf
+                  https://ocm.oisc.purdue.edu/p/f/i/6QL/1nng/1nGg/ImN/SvkYrIj6X7Z0yDViySyg0rvNbe8VPi9fTL74hDWErWU-
+
+               File 170547; NOAA Data 4.28.25 (KBAK).pdf
+                  https://ocm.oisc.purdue.edu/p/f/i/6QL/1nng/1nGg/ImL/oFitgPdlMfgsRn0yyvBLbF0DBb_RcY7CQldJ0p6sdWU-
+
+               File 170548; NOAA Data 4.28.25 (KGEZ).pdf
+                  https://ocm.oisc.purdue.edu/p/f/i/6QL/1nng/1nGg/ImM/uvZswHCJJ6nad913hsywew1Vb5TxqlSobobKOGlDSU8-
+
+          Original Event:                    Wind Data #268
+          Submitted By:                      Aaron P. Kreider
+          Date of Weather:                   04/28/2025
+
+05/08/2025 Investigator Reviewed Label
+          2, 4-D LV6
+              The 2,4-D label states, "Only apply this product if the wind direction favors on-target deposition and are not sensitive areas
+              (including, but not limited to, residential areas, bodies of water, known habitat for nontarget species, nontarget crops) within
+              250 feet downwind. If applying a Medium spray, leave one swath unsprayed at the downwind edge of the treated field. "
+                      Attachments
+                          File 170082; 2,4-D LV6 Label.pdf
+                             https://ocm.oisc.purdue.edu/p/f/i/6QL/1nng/1nGi/Ifg/uuXMWvgpWJ9Rn3xjur2WJfZqeOoGMqYFErLjwOOImAQ-
+
+          Buccaneer 5 Extra
+              The Buccaneer 5 Extra label states, "The pesticide must only be applied when the potential for drift to adjacent sensitive areas
+              (e.g. residential areas, bodies of water, known habitat for threatened or endangered species, non-target crops) is minimal (e.g.
+              when wind is blowing away from the sensitive areas)."
+                      Attachments
+                          File 195939; Buccaneer 5 Extra Label.pdf
+                             https://ocm.oisc.purdue.edu/p/f/i/6QL/1nng/1nGi/OYj/vb0xIaR_NK4_shTwVh1osLlyhOwLtgMoTVrWsKcaDDg-
+
+          Original Event:                    Investigation Activity (Pesticide) #8365
+          Submitted By:                      Aaron P. Kreider
+          PPLS Labels:                       042750-00020-20240618.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/042750-00020-20240618.pdf
+
+                                             055467-00015-20180920.pdf
+                                               https://www3.epa.gov/pesticides/chem_search/ppls/055467-00015-20180920.pdf
+
+
+06/04/2025 Received Residue Lab Report Current
+            Investigatory Summary
+                This lab report shows ingredients from FRA's application were not found on Mr. Settle's property in sufficient quantities to
+                cause the injury symptoms observed. The samples were analyzed for ingredients in FRA's application because its ingredients
+                could differentiate it from Mr. Douglas' application.
+            First Page of Lab Report
+
+
+
+
+            Original Event:                  Residue Lab Report #333815 (329004-R3070)
+            Submitted By:                    SYSTEM
+            Lab Report:                      Lab Report 329004-R3070.pdf
+
+05/28/2026 Proposed Judgement; Civil Penalty Assessed
+            Civil Penalty
+                James K. Douglas was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow
+                label directions regarding downwind sensitive areas. A civil penalty in the amount of $500.00 was assessed pursuant to IC 15-
+                16-5-66(c)6. Consideration was given to the fact a general use pesticide was involved causing an adverse effect. However,
+                the civil penalty was reduced to $400.00 for cooperation during the investigation.
+            Original Event:                  Judgement #2235
+            Primary:                         James K Douglas
+            Submitted By:                    Paul Jay Kelley
+            Legal Citation:                  IC 15-16-5-65(2)
+            Penalty Amount:                  400
+
+08/31/2026 Notice of Proposed Enforcement Mailed to Target
+              Disclosure Notice was sent to James K. Douglas via email only.
+            Original Event:                  Outgoing Mail #5632
+            To:                              James K Douglas
+            Submitted By:                    Jacob A. Hatfield
+            Enclosed:                        Notice of Proposed Enforcement
+            Attachments:                     File 204502; PS25-0074 Disclosure Notice to James K. Douglas 8-31-26 - Mitigated CP EMAIL
+                                                  ONLY.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6QL/1nng/1ygO/Rcq/LVfQQkUwe.oANItGODUdHdnYCx.Gof
+                                                    TEAQLWrU76AJ4-
+
+                                             File 204501; PS25-0074 Disclosure Notice to James K. Douglas 8-31-26 - Mitigated CP.docx
+                                                https://ocm.oisc.purdue.edu/p/f/i/6QL/1nng/1ygO/Rcp/AI61zk8Z2ZnsXDA5_YrB5raEeNLpqzg
+                                                    P6cJt6gDbiKw-
+
+
+09/15/2026 Judgement; Civil Penalty Assessed
+            Civil Penalty
+                James K. Douglas was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow
+                label directions regarding downwind sensitive areas. A civil penalty in the amount of $500.00 was assessed pursuant to IC 15-
+                16-5-66(c)6. Consideration was given to the fact a general use pesticide was involved causing an adverse effect. However,
+                the civil penalty was reduced to $400.00 for cooperation during the investigation.
+             Original Event:                 Judgement #2272
+             Primary:                        James K Douglas
+             Submitted By:                   Paul Jay Kelley
+             Legal Citation:                 IC 15-16-5-65(2)
+             Penalty Amount:                 400
+
+09/16/2026 Notice of Enforcement Mailed to Target
+              Disclosure Notice was sent to James K. Douglas via email and certified mail.
+             Original Event:                 Outgoing Mail #5676
+             To:                             James K Douglas
+             Submitted By:                   Jacob A. Hatfield
+             USPS:                           7016 3010 0000 7443 5188
+             Enclosed:                       Notice of Enforcement
+             Attachments:                    File 205526; PS25-0074 Final Enf to James K. Douglas 9-16-26 - Mitigated CP.docx
+                                                https://ocm.oisc.purdue.edu/p/f/i/6QJ/1nng/1yEu/RsW/6IgfzdMXAZboLPoGiApaVBhYXt308Tlj
+                                                    x4tfRMxc5io-
+
+                                             File 205527; PS25-0074 Final Enf to James K. Douglas Email 9-16-26 - Mitigated CP.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6QJ/1nng/1yEu/RsX/tS9S1a9QvalAob3dPYmyI2xPHx.wIuG
+                                                    0I1BIJpPLf7s-
+
+
+09/29/2026 Received Mail Confirmation for Target
+           Original Event:          Compliance Receipt #3417
+           Subject:                 James K Douglas
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7016 3010 0000 7443 5188
+           Received:                09/24/2026
+           Attachments:             File 206422; CM 7016 3010 0000 7443 5188 - James K. Douglas - PS25-0074 - Received 9-24-
+                                         2026.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6QJ/1nng/1yZp/RHo/rjy4iETMUZqb0M9kvJHPBpzn7PyFJss
+                                           .zsGSOMWd5PI-
+
+
+10/19/2026 Penalty Payment Not Received for Applicator
+              As of October 19, 2026, James K. Douglas has not paid the $400.00 civil penalty. The case will be forwarded to collections.
+             Original Event:                 Compliance Receipt #3440
+             Subject:                        James K Douglas
+             Submitted By:                   Jacob A. Hatfield
+             Payment Expected:               $400.00
+             Payment Received:               $0
+
+10/19/2026 Sent to Collections
+              As of October 19, 2026, James K. Douglas had not paid the $400.00 civil penalty. The case was closed and forwarded to
+              collections.
+             Original Event:                 Compliance Activity #2959
+             Primary:                        James K Douglas
+             Agency:                         Purdue Receivables & Collections
+             Submitted By:                   Jacob A. Hatfield
+
+10/19/2026 Notice of Case Closure Mailed to Applicator
+              A copy of the notification of collection proceedings was also sent via email to Mr. Douglas.
+             Original Event:                 Outgoing Mail #5786
+             To:                             James K Douglas
+             Submitted By:                   Jacob A. Hatfield
+             Enclosed:                       Notice of Case Closure
+             Attachments:                    File 207312; PS25-0074 - James K. Douglas - Case Closed CP Fwd to Collections - 10-19-
+                                                  2026.docx
+                                                https://ocm.oisc.purdue.edu/p/f/i/6QJ/1nng/1zjf/RVK/eMIzJCJhDB7EtzfgiUEBVx0Vmra_Aft8IA
+                                                    oQNuMsIMA-
+10/19/2026 Notice of Case Closure Mailed to Farmer
+              A case-closed notification was also sent via email to James E. Douglas Jr.
+             Original Event:                  Outgoing Mail #5787
+             To:                              James E Douglas JR
+             Submitted By:                    Jacob A. Hatfield
+             Enclosed:                        Notice of Case Closure
+             Attachments:                     File 207313; PS25-0074 - James E. Douglas Jr. - Case Closed Letter 10-19-2026.docx
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6QJ/1nng/1zjh/RVL/MwZn8gL0LZ4VFurx9YIeglWs0H2e6hlh
+                                                     x7TM5q2ZU80-
+
+
+10/19/2026 Notice of Case Closure Mailed to Complainant
+              A case-closed notification was also sent via email to Mr. Settles.
+             Original Event:                  Outgoing Mail #5788
+             To:                              David A Settles
+             Submitted By:                    Jacob A. Hatfield
+             Enclosed:                        Notice of Case Closure
+             Attachments:                     File 207315; PS25-0074 - David A. Settles - Case Closed Letter 10-19-2026.docx
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6QJ/1nng/1zji/RVN/gP16dPd192NjGQcu631sBJpwXkGYyU
+                                                     Vtnw0iW732woI-
+
+
+10/20/2026 Received Penalty Payment for Target
+              Civil penalty payment received from client prior to documentation for the case being sent to collections. Collection
+              proceedings terminated.
+             Original Event:                  Compliance Receipt #3442
+             Subject:                         James K Douglas
+             Submitted By:                    Jacob A. Hatfield
+             Payment Expected:                $400.00
+             Payment Received:                $400.00
+             Attachments:                     File 207432; PS25-0074 - James K. Douglas - CP Received 10-20-2026.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6QJ/1nng/1zkj/RXG/rEyOPochSQkaguAH1vWLbJFgmbSCB
+                                                     ejRUBuYr6wdhHQ-
+
+
+10/20/2026 Notice Mailed to Target
+              Mr. Douglas was sent a confirmation letter via email and regular mail confirming that OISC received the civil penalty payment
+              and that the collection process was terminated.
+             Original Event:                  Outgoing Mail #5791
+             To:                              James K Douglas
+             Submitted By:                    Jacob A. Hatfield
+             Enclosed:                        Notice
+             Attachments:                     File 207436; PS25-0074 - James K. Douglas - Case Updated-Collections Terminated Letter 10-
+                                                   20-2026.docx
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6QJ/1nng/1zkl/RXK/rqfpx27SqpV_1THXyXbgyY1BSZtdMPj
+                                                     4hH0ekrqNMzA-
+
+
+10/20/2026 Notice Mailed to Applicator
+              Mr. Douglas was sent a confirmation email and a letter via regular mail confirming that OISC received the civil penalty
+              payment from James K. Douglas and that the collection process was terminated.
+             Original Event:                  Outgoing Mail #5792
+             To:                              James E Douglas JR
+             Submitted By:                    Jacob A. Hatfield
+             Enclosed:                        Notice
+             Attachments:                     File 207437; PS25-0074 - James E. Douglas Jr. - Case Updated-Collections Terminated Letter
+                                                   10-20-2026.docx
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6QJ/1nng/1zkm/RXL/K7nwDaj8xnkimB15ecymE3BeddVThn
+                                                     HqGJTTo8g10ys-
+
+
+10/20/2026 Notice Mailed to Complainant
+              Mr. Settles was sent a confirmation email and a letter via regular mail confirming that OISC received the civil penalty payment
+              from James K. Douglas and that the collection process was terminated.
+             Original Event:                  Outgoing Mail #5793
+             To:                              David A Settles
+             Submitted By:                    Jacob A. Hatfield
+             Enclosed:                        Notice
+             Attachments:
+                                               File 207438; PS25-0074 - David A. Settles - Case Updated-Collections Terminated Letter 10-20-
+                                                    2026.docx
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6QJ/1nng/1zkn/RXM/we7ofXwAmDKX107nGyjw1rpjKsPAT_
+                                                      6qIrtF8yQGoNU-
+
+
+
+Chain of Custody
+  05/05/2025 Sample 25-4-0001 5
+             Original Event:                   Chain of Custody #17939 (25-4-0001 5)
+             05/05/2025 10:00:                 Sample Collected by Aaron P. Kreider (Intact)
+             05/05/2025 16:08:                 Sample Delivered to Kylo (Intact)
+             05/07/2025 12:45:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/05/2025 Sample 25-4-0002 7
+             Original Event:                   Chain of Custody #17940 (25-4-0002 7)
+             05/05/2025 10:00:                 Sample Collected by Aaron P. Kreider (Intact)
+             05/05/2025 16:08:                 Sample Delivered to Kylo (Intact)
+             05/07/2025 12:45:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/05/2025 Sample 25-4-0003 6
+             Original Event:                   Chain of Custody #17941 (25-4-0003 6)
+             05/05/2025 10:00:                 Sample Collected by Aaron P. Kreider (Intact)
+             05/05/2025 16:08:                 Sample Delivered to Kylo (Intact)
+             05/07/2025 12:45:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/05/2025 Sample 25-4-0004 3
+             Original Event:                   Chain of Custody #17942 (25-4-0004 3)
+             05/05/2025 10:00:                 Sample Collected by Aaron P. Kreider (Intact)
+             05/05/2025 16:08:                 Sample Delivered to Kylo (Intact)
+             05/07/2025 12:45:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 11/30/2026)
+No holds found
+
+
+                 This record was generated on November 30, 2026, 10:14 AM EST. Information displayed may contain errors or omissions.
+                                  Official records may only be obtained directly from the Office of Indiana State Chemist.
+

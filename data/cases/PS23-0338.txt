@@ -1,0 +1,430 @@
+                     This record was generated on November 30, 2026, 10:40 AM EST. Information displayed may contain errors or omissions.
+                                      Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS23-0338
+    Agency          Office of Indiana State Chemist
+
+  Department        Pesticide
+
+   Originated       09/28/2023
+
+  Assigned To       Andrew R. Roth
+
+     Status         Closed
+
+
+Involved Parties
+              Complainant              Heidi King
+                                       Goshen, IN 46526
+
+                 Agency                Elkhart County Surveyor
+                                       Goshen, IN 46526
+
+                Business               Right of Way Management Co
+                                       St Joe, IN 46706
+
+                Applicator             Chadd A Baker
+                                       St Joe, IN 46785
+
+
+
+Overviews
+  02/06/2024 Investigation Summary
+             On September 29, I responded to a complaint of possible herbicide drift from a ditch application to vegetation on the property of
+             Heidi King. Leaf-spotting, curling and distortion was visible across a wide variety of plant species on the King property.
+                 I photographed the site and collected plant samples for assessment by the Plant & Pest Diagnostic Lab (PPDL) at Purdue. I also
+                 collected plant and soil samples for analysis by the OISC Residue Lab.
+                 I obtained application records from Right of Way Management which was contracted to control woody vegetation in the adjacent
+                 county ditch. Milestone and Platoon were applied August 24.
+                 The PPDL indicated growth regulator herbicide exposure symptoms were visible. Insect and disease issues were also identified.
+                 The OISC Residue Lab detected low levels of herbicide active ingredients in vegetation from the King property.
+                 Based on the evidence collected in this case, direct particle drift was not confirmed. However, upon examination of the herbicide
+                 labels, it was determined the application was made in violation of the Platoon label restrictions regarding wind direction.
+                 Submitted By:                     Andrew R. Roth
+                 Role:                             Investigator
+
+  02/07/2024 Disposition Summary
+             Chadd Baker was warned for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow label
+             directions regarding drift management by applying within 250 feet of a sensitive area. Consideration was given to the fact this was
+             Mr. Baker's first violation of similar nature; Mr. Baker cooperated during the investigation and no restricted use pesticides were
+             involved.
+                 Submitted By:                     George Saxton
+                 Role:                             Compliance Officer
+
+
+Chronology of Events
+  09/27/2023 Intake Referral Filed
+                 Complainant stated a herbicide application made to a county ditch on August 24, 2023, drifted onto her garden injuring
+                 raspberries, asparagus and other plants.
+                 Original Event:                   Intake Referral (Pesticide) #3217
+                 Complainant:                      Heidi King
+                 Respondent:                       Elkhart County Surveyor
+                 Submitted By:                     Joseph D. Becovitz
+                 Assigned To:                      Andrew R. Roth
+
+  09/28/2023 Investigator Called Complainant
+           Communication
+               On September 28, I spoke with Heidi King who reported garden plants and ornamentals on her property began to decline a
+               day after a herbicide application was made to a ditch behind her property on August 24. She indicated she contacted the
+               Elkhart County Surveyors Office and "Carl" came out the day after the application. He reportedly concluded there was no
+               drift.
+           Original Event:                 Investigation Activity (Pesticide) #6785
+           Subject:                        Heidi King
+           Submitted By:                   Andrew R. Roth
+
+09/28/2023 Investigator Called Organizer
+           Communication
+               On September 28, I contacted Elkhart County Drainage Supervisor Carl Gilbert about the complaint. He indicated he had
+               spoken with the complainant and visited the site. Mr. Gilbert indicated Right of Way Management was utilized for vegetation
+               control applications for several ditches in the county.
+           Original Event:                 Investigation Activity (Pesticide) #6786
+           Subject:                        Elkhart County Surveyor
+           Submitted By:                   Andrew R. Roth
+
+09/28/2023 New Respondent Identified
+           Respondent Identified
+               It was determined Right of Way Management was contracted for the application.
+           Original Event:                 Investigation Change #408
+           Respondent:                     Right of Way Management Co
+           Submitted By:                   Andrew R. Roth
+
+09/28/2023 Investigator Called Business
+           Interaction
+               On September 28, I contacted Chadd Baker, of Right of Way Management, and informed him of the complaint. He confirmed
+               his applicators sprayed the ditch behind the King property for the Surveyors Office. Mr. Baker was not at the office at the
+               time, but indicated he believed the tank mix contained Garlon 3A, Milestone and 2,4-D Amine. He stated he would confirm
+               the tank mix partners and provide application information.
+           Original Event:                 Investigation Activity (Pesticide) #6787
+           Subject:                        Right of Way Management Co
+           Submitted By:                   Andrew R. Roth
+
+09/28/2023 Case Created
+           Original Event:                 Case PS23-0338
+           Submitted By:                   Joseph D. Becovitz
+           Assigned To:                    Andrew R. Roth
+
+09/29/2023 Residue Samples Collected
+           Original Event:         Residue Collection #279703 (23-4-0841 4)
+           Client:                 Heidi King
+           Submitted By:           Andrew R. Roth
+           Sample:                 23-4-0841 4 | Soil; Comp; 0-2"; OFF-T, Garden
+           Sample:                 23-4-0842 2 | Soil; Comp; 0-2"; OFF-T, Fig bed
+           Sample:                 23-4-0843 3 | Soil; Comp; 0-2"; Target, Ditch
+           Sample:                 23-4-0844 6 | Veg; Comp; OFF-T, Garden
+           Sample:                 23-4-0845 1 | Veg; Comp; OFF-T, Fig
+           Sample:                 23-4-0846 7 | Veg; Comp; Target
+
+09/29/2023 Investigator Met with Complainant
+Interaction
+   On September 29, I met Ms. King at her residence for the on-site investigation. She reported she was outside on August 24
+   and smelled an odor which she then realized was coming from the application being made to the ditch behind her property.
+   The wind was reportedly blowing from a southerly direction, toward her property, at the time. Ms. King reportedly monitored
+   her plants after the application and observed leaf-spotting as well as leaves "drawing in" and curling. She indicated she
+   gardens organically and does not use pesticides on her property. Ms. King reported that she contacted a local organic
+   company which was utilized to rinse her property with water and microbes.
+
+   The target area was a vegetative ditch which ran down the center of a 130-foot wide, east-west county easement between
+   the King property and County Road 36. The property was open to the ditch (south) except for a couple of mature mulberry
+   trees along the property line near the garden. We looked at a variety of plants in and near the garden, in beds along the back
+   of the property and next to the house and in a raspberry patch near the property line. A variety of symptoms were observed
+   on plants across the property. Many plants had chlorotic spotting on leaves while others, including tomato, pepper, beans,
+   kale and lambsquarters in the garden, exhibited cupped leaves and distorted stems. Similar symptoms were observed on the
+   mulberry, ragweed and thistle at the back of the property. The cupping and distortion are symptoms consistent with exposure
+   to growth-regulator type herbicides. A few asparagus plants in a strip exposed to the ditch near the property line had
+   scorched and wilted foliage. There was no pattern of symptom severity across the property. Leaves on woody vegetation
+   along the banks of the ditch (target area) were curled and dead. We discussed the possible routes of exposure, particle drift
+   vs volatilization after application, for the off-target movement of certain herbicides. I photographed the site and collected a
+   variety of plant samples from the King property for assessment by the Plant & Pest Diagnostic Lab (PPDL) at Purdue.
+
+   We discussed potential plants to sample for residue analysis and ultimately decided to target garden foliage and fig leaves
+   from a planting at the southeast corner of the property. I collected those two vegetation samples as well as soil from the base
+   of the plants. I also collected foliage from a cluster of browned trees and soil from the base of those trees in the target area
+   along the ditch bank. That sample area was approximately 40 feet from the garden. The samples were submitted to the OISC
+   Residue Lab for analysis.
+Photographs
+   Photos from the site and an aerial photo.
+                     Attachments
+
+
+
+
+                             File 135490        File 135451          File 135452      File 135453   File 135454   File 135455
+
+
+
+
+                             File 135456        File 135457          File 135458      File 135459   File 135460   File 135461
+
+
+
+
+                             File 135462        File 135463          File 135464      File 135465   File 135466   File 135467
+
+
+
+
+                             File 135468        File 135469          File 135470      File 135471   File 135472   File 135473
+
+
+
+
+                             File 135474        File 135475          File 135476      File 135477   File 135478   File 135479
+
+
+
+
+                             File 135480        File 135481          File 135482      File 135483   File 135484   File 135485
+
+
+
+
+                             File 135486        File 135487          File 135488      File 135489
+
+           Original Event:                 Investigation Activity (Pesticide) #6793
+           Subject:                        Heidi King
+           Submitted By:                   Andrew R. Roth
+
+09/29/2023 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #1819
+           Client:                   Heidi King
+           Firm Representative:      Heid King
+           Submitted By:             Andrew R. Roth
+           Photos:
+                                                 File 135491
+
+09/29/2023 External Lab Sample Collected
+           Original Event:          External Lab Sample Collection #279746 (X23-2DFCF8)
+           Client:                  Heidi King
+           Submitted By:            Andrew R. Roth
+           Lab:                     Purdue Plant and Pest Diagnostic Laboratory
+           Sample:                  X23-2DFCF8 | Various plant samples were collected from the site for assessment by the Plant &
+                                        Pest Diagnostic Lab (PPDL) at Purdue.
+           Photos:
+
+
+
+
+                                                 File 135493
+
+09/29/2023 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #792
+           Submitted By:             Andrew R. Roth
+           Target Analyte:           Milestone
+           Target Analyte:           Platoon
+           PPLS Labels:              000228-00145-20150730.pdf
+                                       https://www3.epa.gov/pesticides/chem_search/ppls/000228-00145-20150730.pdf
+
+                                             062719-00519-20210204.pdf
+                                               https://www3.epa.gov/pesticides/chem_search/ppls/062719-00519-20210204.pdf
+
+
+10/02/2023 Investigator Received Fax/Email from Business
+            Records
+                On October 2, I received application information from Mr. Baker which indicated Registered Technicians Marc Smith and
+                Chris Heffley sprayed the small brush within the ditch, starting at 120pm on August 24. He clarified that the tank mix
+                contained Milestone (EPA Reg#62719-519), active ingredient aminopyralid, and Platoon (EPA Reg#228-145), active ingredient
+                2,4-D. Winds were reported as blowing from the southwest at 10mph during the application; the temperature was listed as 88
+                degrees. Winds from a southwesterly direction would have been blowing toward the King property.
+
+                A check of recorded wind data at the closest official weather station (Elkhart Municipal Airport), which is 12 miles northwest of
+                the site, confirmed winds were from the southwest, ranging from 8-15mph, during the reported time of the application.
+
+                The information provided by Right of Way Management did not list a certified supervisor for the application. In a subsequent
+                correspondence, Mr. Baker indicated he was the certified supervisor.
+                      Attachments
+                          File 139306; 23-0338AppInfo.pdf
+                             https://ocm.oisc.purdue.edu/p/f/i/6QL/1aJQ/1cnn/AeS/CqoCF2g2aA0mWt2k2sY8EBQLO7TT0xqIE6M.uaaQApk-
+
+            Original Event:                  Investigation Activity (Pesticide) #7023
+            Subject:                         Right of Way Management Co
+            Submitted By:                    Andrew R. Roth
+10/05/2023 Received External Lab Report
+              I did see symptoms of growth regulator exposure in a few of them.
+              Asparagus and giant ragweed plants show stem twisting.
+              The green beans show some leaf distortions and some of the pods are curling excessively.
+              This is consistent with exposure to synthetic auxin herbicides, but the rate of exposure appears to be low overall.
+              Marcelo Zimmer
+              Weed Science Program Specialist
+
+                 The sample and photos showed a number of plants that had minor to moderate distortion that is suggestive of growth
+                 regulator exposure.
+
+                 Raspberry plant: has Cladosporium growth on the fruit which is likely growing on damaged tissue (due to insect damage or
+                 some kind of mechanical injury, not due to growth regulator exposure). Leaves show damage due to insect damage including
+                 thrips and some kind of chewing insect. The chlorotic leaf symptoms could be
+                 associated with something else, but on the sample provided mites were present in all areas where there were chlorotic leaf
+                 spots.
+
+                 Orange flower near house: significant mite and thrips feeding damage
+
+                 Bean: deformation, but there are dark brown to black lesions on the crown tissue. Thielaviopsis, causal agent of black root
+                 rot, was observed growing from the crown tissue. https://purdueplantdoctor.com/factsheet/tree-82
+                 John Bonkowski
+             Original Event:                   External Lab Report #280046 (X23-2DFCF8)
+             Submitted By:                     Andrew R. Roth
+             Sample:                           X23-2DFCF8
+             Attachments:                      File 135665; 23-0338PPDLFinalReport.pdf
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6QL/1aJQ/1aQS/zi9/Cp5mDIREU_VcyfIn2dgqPmRH4LNDg
+                                                      nPwCXaW3MDkepo-
+
+
+12/19/2023 Received Residue Lab Report Current
+             Investigatory Summary
+                 The OISC Residue Lab analyzed the samples for the herbicide active ingredients reported to have been applied to the ditch
+                 (triclopyr was originally thought to have been in the tank mix).
+
+                 -Aminopyralid and 2,4-D were detected in the samples from the target area.
+                 -2,4-D was detected in the foliage from the garden.
+                 -Aminopyralid and 2,4-D were detected in the foliage from the fig near the garden.
+                 -No herbicide active ingredients were detected in the soil collected from the garden or from the base of the fig.
+
+                 The low levels (reported in parts per billion) of active ingredients detected in the off-target vegetation samples, the detection
+                 of only one active ingredient in the garden foliage and the lack of any detection in the corresponding soil samples do not
+                 support an incident of direct particle drift in this case. Rather, they suggest the active ingredients moved off-target as a result
+                 of volatilization (vapor movement).
+           First Page of Lab Report
+
+
+
+
+           Original Event:                   Residue Lab Report #285858 (279703-R2084)
+           Submitted By:                     SYSTEM
+           Lab Report:                       Lab Report 279703-R2084.pdf
+
+02/05/2024 Online Investigation Activity
+           Platoon
+               While herbicide active ingredients were detected in plants on the King property, the ultra-low levels detected, the detection of
+               only one active ingredient in the garden foliage and the weather conditions during the application suggest the herbicides
+               moved off-target as a result of volatilization (vapor drift) after the application.
+
+               I examined the labels for the herbicides in the tank mix applied to the ditch. While direct particle drift from the application site
+               to the King property was not confirmed in this case, the Platoon label reads, in part, "Only apply PLATOON if the wind
+               direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies
+               of water, known habitat for nontarget species, nontarget crops) within 250 feet downwind."
+                     Attachments
+                         File 140496; UAP-Platoon.pdf
+                            https://ocm.oisc.purdue.edu/p/f/i/6QL/1aJQ/1cZI/Ay4/Lz5AfugESP9CFgfwvkeGEeJvrYsVYBjlMOjEWCr13wM-
+
+           Original Event:                   Investigation Activity (Pesticide) #7044
+           Submitted By:                     Andrew R. Roth
+           PPLS Labels:                      000228-00145-20150730.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/000228-00145-20150730.pdf
+
+
+02/07/2024 Judgement; Warning
+           Warning
+               Chadd Baker was warned for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow
+               label directions regarding drift management by applying within 250 feet of a sensitive area. Consideration was given to the
+               fact this was Mr. Baker's first violation of similar nature; Mr. Baker cooperated during the investigation and no restricted use
+               pesticides were involved.
+           Original Event:                   Judgement #1650
+           Primary:                          Chadd A Baker
+           Submitted By:                     George Saxton
+           Legal Citation:                   IC 15-16-5-65(2)
+
+02/08/2024 Notice of Enforcement Mailed to Target
+           Original Event:         Outgoing Mail #3088
+           To:                     Chadd A Baker
+           Submitted By:           Jacob A. Hatfield
+           USPS:                   7021 2720 0003 1614 7294
+           Enclosed:               Notice of Enforcement
+           Attachments:
+                                          File 140666; PS23-0338EL WRN ~ Chadd A. Baker.docx
+                                             https://ocm.oisc.purdue.edu/p/f/i/6QL/1aJQ/1d2h/AAO/bLCaw77FQjovRnpv_bIk1JXyHBf6H9
+                                                 2jg3CX08pvH.E-
+
+
+  02/12/2024 Received Mail Confirmation for Target
+             Original Event:          Compliance Receipt #2426
+             Subject:                 Chadd A Baker
+             Submitted By:            Jacob A. Hatfield
+             USPS:                    7021 2720 0003 1614 7294
+             Received:                02/12/2024
+             Attachments:             File 141321; CM 7021 2720 0003 1614 7294 - Chadd A. Baker - PS23-0338 - Received 2-12-
+                                           2024.pdf
+                                         https://ocm.oisc.purdue.edu/p/f/i/6QL/1aJQ/1dfI/ALn/BffbfEcp4W8INVujvKaplwaSBiZAovAviD
+                                             3dmFFsv80-
+
+                                          File 141322; CM 7021 2720 0003 1614 7294 - Chadd A. Baker - PS23-0338 ~ USPS Tracking
+                                               Info - Received 2-12-2024 .pdf
+                                             https://ocm.oisc.purdue.edu/p/f/i/6QL/1aJQ/1dfI/ALo/a5au5nEiE6ijQZbY3O49kskXq7OGJgT
+                                                  mCD0wX2kUWho-
+
+
+  03/22/2024 Notice of Case Closure Mailed to Complainant
+             Original Event:          Outgoing Mail #3220
+             To:                      Heidi King
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 143284; PS23-0338 - Heidi King - Case Closed Letter 3-22-2024.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6QL/1aJQ/1dYS/Bh2/D4Q7FvW8xeFW9DG_rbG1GdG.xTed
+                                             vx6MSjQuVBxXV70-
+
+
+  03/22/2024 Notice of Case Closure Mailed to Subject
+             Original Event:          Outgoing Mail #3221
+             To:                      Elkhart County Surveyor
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 143290; PS23-0338 - Elkhart County Surveyor - Case Closed Letter 3-22-2024.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6QL/1aJQ/1dYU/Bh8/vCNh_F24A.arT6rsKlJbIaI6C_tVOvclfE
+                                             3tFHd245Y-
+
+
+  03/22/2024 Notice of Case Closure Mailed to Applicator
+             Original Event:          Outgoing Mail #3222
+             To:                      Chadd A Baker
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 143291; PS23-0338 - Chadd A. Baker - Case Closed Letter 3-22-2024.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6QL/1aJQ/1dYV/Bh9/9NSdo5uWT1zqbPkybohbz0EWgmeg
+                                             pnydExF9bpJPK3s-
+
+
+
+Chain of Custody
+  09/29/2023 Sample 23-4-0841 4
+             Original Event:              Chain of Custody #8973 (23-4-0841 4)
+             09/29/2023 12:00:            Sample Collected by Andrew R. Roth (Intact)
+             09/29/2023 16:25:            Sample Delivered to kylo (Intact)
+             10/02/2023 09:46:            Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  09/29/2023 Sample 23-4-0842 2
+             Original Event:              Chain of Custody #8974 (23-4-0842 2)
+             09/29/2023 12:00:            Sample Collected by Andrew R. Roth (Intact)
+             09/29/2023 16:25:            Sample Delivered to kylo (Intact)
+             10/02/2023 09:46:            Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  09/29/2023 Sample 23-4-0843 3
+             Original Event:              Chain of Custody #8975 (23-4-0843 3)
+             09/29/2023 12:00:            Sample Collected by Andrew R. Roth (Intact)
+             09/29/2023 16:25:            Sample Delivered to kylo (Intact)
+             10/02/2023 09:46:            Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  09/29/2023 Sample 23-4-0844 6
+             Original Event:                   Chain of Custody #8976 (23-4-0844 6)
+             09/29/2023 12:00:                 Sample Collected by Andrew R. Roth (Intact)
+             09/29/2023 16:25:                 Sample Delivered to kylo (Intact)
+             10/02/2023 09:46:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  09/29/2023 Sample 23-4-0845 1
+             Original Event:                   Chain of Custody #8977 (23-4-0845 1)
+             09/29/2023 12:00:                 Sample Collected by Andrew R. Roth (Intact)
+             09/29/2023 16:25:                 Sample Delivered to kylo (Intact)
+             10/02/2023 09:46:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  09/29/2023 Sample 23-4-0846 7
+             Original Event:                   Chain of Custody #8978 (23-4-0846 7)
+             09/29/2023 12:00:                 Sample Collected by Andrew R. Roth (Intact)
+             09/29/2023 16:25:                 Sample Delivered to kylo (Intact)
+             10/02/2023 09:46:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 11/30/2026)
+No holds found
+
+
+                 This record was generated on November 30, 2026, 10:40 AM EST. Information displayed may contain errors or omissions.
+                                  Official records may only be obtained directly from the Office of Indiana State Chemist.
+

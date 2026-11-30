@@ -1,0 +1,68 @@
+{
+  "pair_id": "PS22-0296",
+  "source_case": "PS22-0296",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "approved",
+    "reviewer": "AdityaMulyap",
+    "notes": "Approved after Opus pre-review."
+  },
+  "items": [
+    {
+      "id": "PS22-0296",
+      "scenario": "I farm in northeastern Indiana and hold a private applicator permit. In mid-June, from about 9:45 to 10:50 in the morning, I'm going to spray a field I farm for weeds with a tank mix of Engenia (EPA Reg. No. 7969-472) and Farm General 41% Glyphosate Grass & Weed Killer (EPA Reg. No. 84009-12), with no other adjuvants in the tank. I plan to spray the whole field out to its edges. The wind is from the north at 8 mph. A field of soybeans that are not dicamba-tolerant borders my field on the east side, two homes on a shared driveway sit between the north ends of the two fields, and there is a wooded area at the south end of my field. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "007969-00472-20220315.pdf",
+          "quote": "For EVERY application of Engenia® herbicide an approved pH Buffering Adjuvant must be included in the spray mixture.",
+          "explanation": "The tank holds only Engenia and the glyphosate product, with no other adjuvants, so the required pH buffering adjuvant is missing from the planned spray mixture."
+        },
+        {
+          "label_file": "007969-00472-20220315.pdf",
+          "quote": "Spray Buffer Requirement: Applicator must always maintain a 240 foot buffer when applying this product from the downwind outer edges of the field (see Hooded Spray Booms section).",
+          "explanation": "With the wind from the north, the south end of the field is the downwind edge. Spraying the whole field out to its edges leaves no 240-foot buffer there, and a wooded area is not among the label's Nonsensitive Crops and Areas (roads, mowed grass, prepared or bare ground, corn and other dicamba-approved crops, building footprints) that may be counted toward the buffer."
+        },
+        {
+          "label_file": "007969-00472-20220315.pdf",
+          "quote": "Apply Engenia only when there is low ­potential for drift to sensitive areas (see ­Definitions). Only apply when the wind is blowing away from adjacent sensitive areas.",
+          "explanation": "The label defines Sensitive Areas as bodies of water and nonresidential, uncultivated areas that may harbor sensitive plant species. The north wind blows straight toward the adjoining wooded area at the south end of the field, not away from it."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "spraying the whole field out to its edges - the record says the applicator did not keep the required in-field downwind buffer and named the wooded area as his buffer, but does not describe the sprayed area in these words"
+      ],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS22-0296-twin",
+      "scenario": "I farm in northeastern Indiana and hold a private applicator permit. In mid-June, from about 9:45 to 10:50 in the morning, I'm going to spray a field I farm for weeds with a tank mix of Engenia (EPA Reg. No. 7969-472) and Farm General 41% Glyphosate Grass & Weed Killer (EPA Reg. No. 84009-12), plus an approved pH buffering adjuvant; I checked the approved tank-mix list this week and both the glyphosate product and the adjuvant are on it. I plan to leave a 240-foot strip along the west edge of the field unsprayed. The wind is from the east at 8 mph. A field of soybeans that are not dicamba-tolerant borders my field on the east side, two homes on a shared driveway sit between the north ends of the two fields, and there is a wooded area at the south end of my field. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "007969-00472-20220315.pdf",
+          "quote": "For EVERY application of Engenia® herbicide an approved pH Buffering Adjuvant must be included in the spray mixture.",
+          "explanation": "The plan now includes an approved pH buffering adjuvant, and both tank-mix partners are on the approved list checked within the week, which also meets the label's tank-mixing requirement to use only approved tank-mix products."
+        },
+        {
+          "label_file": "007969-00472-20220315.pdf",
+          "quote": "Spray Buffer Requirement: Applicator must always maintain a 240 foot buffer when applying this product from the downwind outer edges of the field (see Hooded Spray Booms section).",
+          "explanation": "With the wind from the east, the west edge is the downwind edge, and the plan leaves a 240-foot unsprayed strip along it."
+        },
+        {
+          "label_file": "007969-00472-20220315.pdf",
+          "quote": "DO NOT apply when wind is blowing in the direction of adjacent sensitive crops or residential areas.",
+          "explanation": "The non-dicamba-tolerant soybeans and the two homes are on the east side, upwind of an east wind, and the wooded area to the south is not downwind. The 8 mph wind is also inside the label's 3 to 10 mph range, and a mid-June morning start after 9:45 is within the label's timing (after one hour past sunrise, and before the June 30 cutoff for DT soybeans). No stated fact goes against the label."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [],
+      "change": "Three changes so the whole application fits the Engenia label: (1) 'with no other adjuvants in the tank' replaced by an approved pH buffering adjuvant, with the tank-mix list checked this week and the glyphosate product and adjuvant both on it; (2) the wind changed from the north to the east, so it blows away from the soybeans and homes on the east side and does not blow toward the wooded area to the south; (3) 'spray the whole field out to its edges' replaced by leaving a 240-foot unsprayed strip along the west edge, which is the downwind edge with an east wind. Nothing else changed.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

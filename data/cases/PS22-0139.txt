@@ -1,0 +1,571 @@
+                    This record was generated on November 30, 2026, 10:50 AM EST. Information displayed may contain errors or omissions.
+                                     Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS22-0139
+    Agency         Office of Indiana State Chemist
+
+  Department       Pesticide
+
+   Originated      05/19/2022
+
+  Assigned To      Garret A. Creason
+
+     Status        Closed
+
+
+Involved Parties
+              Complainant              Michael Bane
+                                       Greens Fork, IN 47345
+
+              Respondent               Falmouth Farm Supply Inc
+                                       New Castle, IN 47362
+
+              Respondent               Ashley Tyler Schelle
+                                       New Castle, IN 47362
+
+              Respondent               Daniel Levi Stoten
+                                       Carthage, IN 46115
+
+
+
+Overviews
+  10/21/2022 Investigation Summary
+             On May 18, 2022 Complainant stated an application to a neighboring farm field made on May 13th, 2022, injured trees in his
+             hardwood plantation.
+                On May 25,2022 I met with Michael Bane at 10245 Fox Road Greens Fork, IN. Mr. Bane explained that he recently planted 4000
+                trees on his property, many of which are hardwoods. The trees planted range between 1 and 3 feet tall. Mr. Bane stated that
+                around May 8, 2022 he noticed that a mature cucumber magnolia tree on his property had leaves that were curling and wilting. He
+                then observed that many of the trees he had planted were also showing curling and wilted leave and some had lost all the leaves.
+                Mr. Bane showed me around the property. I noticed dead grass around all the trees and Mr. Bane stated that he sprayed
+                glyphosate around all the trees. While walking the property it appeared that the south side of the property had the most noticeable
+                symptoms on the trees. The south side of the property borders an agricultural field. Mr. Bane planted rye grass on his property
+                and the trees were planted withing the rye grass. The rye grass was taller than most of the new tress. The rye grass did not show
+                any visible symptoms of herbicide exposure.
+                On May 27, 2022 I spoke with Ashley S. at Falmouth Farm Supply. He stated that Falmouth Farm Supply makes pesticide
+                applications to the field south of Mr. Bane's property. I emailed the PII and NOI with instructions to return.
+                On October 21, 2022, I reviewed the weather data from weather stations surrounding the target field to compare to the recorded
+                information listed on the PII. I found the wind speed and wind direction recorded on the PII to be comparable to the weather
+                station's data, which listed the wind blowing towards the complainants property during the pesticide application to the target field.
+                ON October 21, 2022 I found a label use violation for Valor XLT.
+                Submitted By:                      Garret A. Creason
+                Role:                              Investigator
+
+  10/21/2022 Disposition Summary
+             Falmouth Farm Supply Inc was cited for violation of section 65(6) of the Indiana Pesticide Use and Application Law, specifically
+             357 IAC 1-12-2, for applying a pesticide in a manner that allows it to drift from the target site in sufficient quantity to cause harm
+             to a non-target site. Consideration was given to the fact no restricted use pesticides were involved.
+                Ashley T. Schelle was cited for violation of section 65(6) of the Indiana Pesticide Use and Application Law, specifically 357 IAC 1-
+                12-2, for applying a pesticide in a manner that allows it to drift from the target site in sufficient quantity to cause harm to a non-
+                target site. A civil penalty in the amount of $500.00 was assessed for this violation. Consideration was given to the fact this was
+                his second violation of similar nature. See case number PS20-0363. However, the civil penalty was reduced to $400.00.
+                Consideration was given to the fact no restricted use pesticides were involved and Mr. Schelle cooperated during the
+                investigation.
+                Daniel Stoten was cited for violation of section 65(6) of the Indiana Pesticide Use and Application Law, specifically 357 IAC 1-12-
+                2, for applying a pesticide in a manner that allows it to drift from the target site in sufficient quantity to cause harm to a non-target
+                site. Consideration was given to the fact no restricted use pesticides were involved.
+              Submitted By:                     George Saxton
+              Role:                             Compliance Officer
+
+
+Chronology of Events
+  05/18/2022 Intake Referral Filed
+                 Complainant stated an application to a neighboring farm field made on May 13th, 2022, injured trees in his hardwood
+                 plantation.
+              Original Event:                   Intake Referral (Pesticide) #2485
+              Complainant:                      Michael Bane
+              Respondent:                       Crossley Farms, LLC
+              Respondent 2:                     Doerstler Farms
+              Submitted By:                     Joseph D. Becovitz
+              Assigned To:                      Garret A. Creason
+
+  05/19/2022 Case Created
+             Original Event:                    Case PS22-0139
+             Submitted By:                      Joseph D. Becovitz
+             Assigned To:                       Garret A. Creason
+
+  05/25/2022 Investigator Met with Complainant
+              Communication
+                   On May 25,2022 I met with Michael Bane at 10245 Fox Road Greens Fork, IN. Mr. Bane explained that he recently planted
+                   4000 trees on his property, many of which are hardwoods. The trees planted range between 1 and 3 feet tall. Mr. Bane stated
+                   that around May 8, 2022 he noticed that a mature cucumber magnolia tree on his property had leaves that were curling and
+                   wilting. He then observed that many of the trees he had planted were also showing curling and wilted leave and some had
+                   lost all the leaves. Mr. Bane showed me around the property. I noticed dead grass around all the trees and Mr. Bane stated
+                   that he sprayed glyphosate around all the trees. While walking the property it appeared that the south side of the property had
+                   the most noticeable symptoms on the trees. The south side of the property borders an agricultural field. Mr. Bane planted rye
+                   grass on his property and the trees were planted withing the rye grass. The rye grass was taller than most of the new tress.
+                   The rye grass did not show any visible symptoms of herbicide exposure.
+              Original Event:                   Investigation Activity (Pesticide) #4714
+              Subject:                          Michael Bane
+              Submitted By:                     Garret A. Creason
+
+  05/25/2022 Residue Samples Collected
+             Original Event:         Residue Collection #213652 (22-4-0001 1)
+             Client:                 Michael Bane
+             Submitted By:           Garret A. Creason
+             Sample:                 22-4-0001 1 | Veg; Ctrl; Back Yard
+             Sample:                 22-4-0002 4 | Veg; Comp; OFF-T
+             Sample:                 22-4-0003 0 | Veg; Comp; OFF-T
+             Sample:                 22-4-0004 8 | Veg; Comp; OFF-T
+             Sample:                 22-4-0005 3 | Veg; Comp; OFF-T
+             Sample:                 22-4-0006 9 | Veg; Comp; Target
+             Photos:
+
+
+
+
+                                                    File 95624           File 95625          File 95626          File 95628
+
+
+
+
+                                                    File 95629
+
+  05/25/2022 External Lab Sample Collected
+             Original Event:          External Lab Sample Collection #214682 (X22-44A6A4)
+             Client:                  Michael Bane
+             Submitted By:            Garret A. Creason
+             Lab:                     Purdue Plant and Pest Diagnostic Laboratory
+             Sample:                  X22-44A6A4 | Cucumber Magnolia sample collected for PPDL.
+             Attachments:
+                                          File 96756; PPDL submission 0139.png
+                                             https://ocm.oisc.purdue.edu/p/f/i/6QL/TgD/TQC/paA/Qx4D3inoRo0AVJpNgxJ6yrw9S9fXA.2z
+                                                 P4Vsl1Sw6og-
+
+           Photos:
+
+
+
+
+                                               File 96751          File 96752        File 96753        File 96754
+
+
+
+
+                                               File 96755
+
+05/25/2022 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #590
+           Submitted By:             Garret A. Creason
+           Target Analyte:           Valor xlt
+           Target Analyte:           lv6
+           Target Analyte:           Abundit Edge
+           PPLS Labels:              000352-00922-20200501.pdf
+                                        https://www3.epa.gov/pesticides/chem_search/ppls/000352-00922-20200501.pdf
+
+                                          059639-00117-20190307.pdf
+                                            https://www3.epa.gov/pesticides/chem_search/ppls/059639-00117-20190307.pdf
+
+                                          066222-00220-20131211.pdf
+                                            https://www3.epa.gov/pesticides/chem_search/ppls/066222-00220-20131211.pdf
+
+
+05/27/2022 Investigator Called Facility
+           Communication
+               On May 27, 2022 I spoke with Ashley S. at Falmouth Farm Supply. He stated that Falmouth Farm Supply makes pesticide
+               applications to the field south of Mr. Bane's property. I emailed the PII and NOI with instructions to return.
+           Original Event:                Investigation Activity (Pesticide) #4748
+           Subject:                       Falmouth Farm Supply Inc
+           Submitted By:                  Garret A. Creason
+
+05/27/2022 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #923
+           Client:                   Falmouth Farm Supply Inc
+           Firm Representative:      Ashley
+           Submitted By:             Garret A. Creason
+           Photos:
+
+
+
+
+                                               File 96300
+
+05/27/2022 Investigator Received Fax/Email from Responsible Party
+           Investigation Inquiry
+               Recieved the completed PII from Mr. Schelle on May 27, 2022.
+                     Attachments
+                         File 97222; Falmouth Farm Supply PII.pdf
+                            https://ocm.oisc.purdue.edu/p/f/i/6QL/TgD/TU1/pi6/YCazpAVqQYo3kJeDK7m5OVbU6yknixv8x0qEigQRgKo-
+                 Inquiry Overview
+                      Certified Applicator   Ashley Schelle
+                      Non-Certified Applicator Daniel Stoten
+                      Company                Falmouth Farm Supply
+                      Target Field           se corner fox rd and sugar grove
+
+                 Tank Mix
+                      Product          EPA         Rate
+                      valor xlt        59639-117 3.5
+                      LV6              66222-220 22
+                      Abundit Edge 352-922
+
+                 Application Date
+                      Date           Start End
+                      05/13/2022 1pm 2pm
+
+                 Air Conditions
+                      Time Temp Direction Speed
+                      Start 80°F SE              10mph
+            Original Event:                      Investigation Activity (Pesticide) #4790
+            Subject:                             Falmouth Farm Supply Inc
+            Submitted By:                        Garret A. Creason
+            PPLS Labels:                         000352-00922-20200501.pdf
+                                                    https://www3.epa.gov/pesticides/chem_search/ppls/000352-00922-20200501.pdf
+
+                                                 059639-00117-20190307.pdf
+                                                   https://www3.epa.gov/pesticides/chem_search/ppls/059639-00117-20190307.pdf
+
+                                                 066222-00220-20131211.pdf
+                                                   https://www3.epa.gov/pesticides/chem_search/ppls/066222-00220-20131211.pdf
+
+
+05/27/2022 New Respondent Identified
+           Original Event:         Investigation Change #261
+           Respondent:             Ashley Tyler Schelle
+           Submitted By:           Garret A. Creason
+
+05/27/2022 New Respondent Identified
+           Original Event:         Investigation Change #262
+           Respondent:             Daniel L Stoten
+           Submitted By:           Garret A. Creason
+
+05/31/2022 Received External Lab Report
+              PPDL stated "Magnolia tree branches shows leaf curling and stem twisting (epinasty).
+              These injury symptoms are characteristic of exposure to synthetic auxin herbicides such as 2,4-D, dicamba, etc"
+            Original Event:                      External Lab Report #214683 (X22-44A6A4)
+            Submitted By:                        Garret A. Creason
+            Sample:                              X22-44A6A4
+            Attachments:                         File 96757; PPDL FinalReport_Garret Creason 22-0139.pdf
+                                                    https://ocm.oisc.purdue.edu/p/f/i/6QL/TgD/TQD/paB/BXFmFaQUl4P.rTtDHuIBU8fM.oSIjuTV3
+                                                        mcfrNFF1r8-
+
+
+07/14/2022 Received Residue Lab Report Current
+           First Page of Lab Report
+
+
+
+
+           Original Event:                 Residue Lab Report #219348 (213652-R598)
+           Submitted By:                   SYSTEM
+           Lab Report:                     Lab Report 213652-R598.pdf
+
+10/21/2022 Investigation Activity
+           Photographs
+               Photographs of complainants, Mr. Bane, property.
+                      Attachments
+
+
+
+
+                             File 111904         File 111905         File 111906        File 111907   File 111908     File 111909
+
+
+
+
+                             File 111910         File 111911         File 111912        File 111913   File 111914     File 111915
+
+
+
+
+                             File 111916
+
+           Original Event:                 Investigation Activity (Pesticide) #5523
+           Submitted By:                   Garret A. Creason
+
+10/21/2022 Online Investigation Activity
+           Activity
+               On October 21, 2022 I created a map of the sample locations for this case.
+                      Attachments
+                          File 111943; map.png
+                             https://ocm.oisc.purdue.edu/p/f/i/6QL/TgD/12a0/t7x/Kugc.SrMA6fZC3ILlklzNEYORjrUkUVe8N3lNbM.H5g-
+             Original Event:                   Investigation Activity (Pesticide) #5526
+             Submitted By:                     Garret A. Creason
+
+10/21/2022 Wind Data Researched
+              On October 21, 2022, I reviewed the weather data from weather stations surrounding the target field to compare to the
+              recorded information listed on the PII. I found the wind speed and wind direction recorded on the PII to be comparable to the
+              weather station's data, which listed the wind blowing towards the complainants property during the pesticide application to
+              the target field.
+             Dayton International Airport
+                 Dayton, Ohio (45 miles E of site)
+                 Time Direction Speed (mph)
+                  13:56 SE          8
+
+             Ft. Wayne Airport
+                 Ft. Wayne, Indiana (75 miles N of site)
+                 Time Direction Speed (mph)
+                  12:54 S           8
+                  13:54 N           0
+
+             Indianapolis International Airport
+                 Indianapolis, Indiana (66 miles WSW of site)
+                  Time Direction Speed (mph)
+                  13:54 SSE         9
+
+             Attachments
+
+
+
+
+                      File 111944          File 111945          File 111946
+
+             Original Event:                   Wind Data #138
+             Submitted By:                     Garret A. Creason
+             Date of Weather:                  05/13/2022
+
+10/21/2022 Online Investigation Activity
+             Valor XLT
+                 Due to the evidence collected in this investigation, which included the data showing that the wind blowing towards Mr. Bane's
+                 property during Mr. Stoten's application to the target field, and the information on the PII stating that the wind was blowing
+                 toward Mr. Bane's property. Also, the OISC formulation lab did detect the active ingredients in Valor XLT in the south off-
+                 target sample. The following label violation was found:
+
+                 Valor XLT (EPA Reg. # 59639-117, active ingredient of Flumioxazin and Chlorimuron ethy)
+                 RESTRICTIONS AND LIMITATIONS
+                         Do not apply this product when weather conditions favor spray
+                 drift from treated areas
+             Original Event:                   Investigation Activity (Pesticide) #5527
+             Subject:                          Daniel L Stoten
+             Submitted By:                     Garret A. Creason
+             PPLS Labels:                      059639-00117-20190307.pdf
+                                                  https://www3.epa.gov/pesticides/chem_search/ppls/059639-00117-20190307.pdf
+
+
+10/21/2022 Judgement; Civil Penalty Assessed
+             Citation
+                 Falmouth Farm Supply Inc was cited for violation of section 65(6) of the Indiana Pesticide Use and Application Law,
+                 specifically 357 IAC 1-12-2, for applying a pesticide in a manner that allows it to drift from the target site in sufficient quantity
+                 to cause harm to a non-target site. Consideration was given to the fact no restricted use pesticides were involved.
+             Citation
+                 Daniel Stoten was cited for violation of section 65(6) of the Indiana Pesticide Use and Application Law, specifically 357 IAC 1-
+                 12-2, for applying a pesticide in a manner that allows it to drift from the target site in sufficient quantity to cause harm to a
+                 non-target site. Consideration was given to the fact no restricted use pesticides were involved.
+           Civil Penalty
+               Ashley T. Schelle was cited for violation of section 65(6) of the Indiana Pesticide Use and Application Law, specifically 357 IAC
+               1-12-2, for applying a pesticide in a manner that allows it to drift from the target site in sufficient quantity to cause harm to a
+               non-target site. A civil penalty in the amount of $500.00 was assessed for this violation. Consideration was given to the fact
+               this was his second violation of similar nature. See case number PS20-0363. However, the civil penalty was reduced to
+               $400.00. Consideration was given to the fact no restricted use pesticides were involved and Mr. Schelle cooperated during
+               the investigation.
+           Original Event:                  Judgement #1383
+           Primary:                         Falmouth Farm Supply Inc
+           Secondary:                       Ashley Tyler Schelle
+           Additional:                      Daniel L Stoten
+           Submitted By:                    George Saxton
+           Legal Citation:                  357 IAC 1-12-2
+           Penalty Amount:                  400
+
+11/17/2022 Notice of Enforcement Mailed to Target
+           Original Event:         Outgoing Mail #1585
+           To:                     Falmouth Farm Supply Inc
+           Submitted By:           Jacob A. Hatfield
+           USPS:                   7021 0950 0000 0607 8902
+           Enclosed:               Notice of Enforcement
+           Attachments:            File 113250; PS22-0139EL_CIT_Falmouth Farm Supply, Inc..docx
+                                      https://ocm.oisc.purdue.edu/p/f/i/6QL/TgD/12I6/tsC/tnTEHB1qeG0T4LjJX0rtdkDclscIdflhDz1s
+                                          dqQLzYM-
+
+
+11/17/2022 Notice of Enforcement Mailed to Target
+           Original Event:         Outgoing Mail #1586
+           To:                     Ashley Tyler Schelle
+           Submitted By:           Jacob A. Hatfield
+           USPS:                   7021 0950 0000 0607 8919
+           Enclosed:               Notice of Enforcement
+           Attachments:            File 113251; PS22-0139EL_CP Mitigated_Mr. Ashley Tyler Schelle.docx
+                                      https://ocm.oisc.purdue.edu/p/f/i/6QL/TgD/12I7/tsD/5Q5yfIvBRzEwwSjLCirMg0TT4xSIkA__FF
+                                          Mk3flme40-
+
+
+11/17/2022 Notice of Enforcement Mailed to Target
+           Original Event:         Outgoing Mail #1587
+           To:                     Daniel L Stoten
+           Submitted By:           Jacob A. Hatfield
+           USPS:                   7021 0950 0000 0607 8926
+           Enclosed:               Notice of Enforcement
+           Attachments:            File 113252; PS22-0139EL_CIT_Daniel L. Stoten.docx
+                                      https://ocm.oisc.purdue.edu/p/f/i/6QL/TgD/12I8/tsE/wUjJg7d6KYOdO63kcBJ.fBvUywsVfF0Z
+                                          BAV14b8HZVw-
+
+
+11/23/2022 Received Mail Confirmation for Target
+           Original Event:          Compliance Receipt #1822
+           Subject:                 Falmouth Farm Supply Inc
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7021 0950 0000 0607 8902
+           Received:                11/23/2022
+           Attachments:             File 114078; CM 7021 0950 0000 0607 8902 - Falmouth Farm Supply, Inc. - PS22-0139 -
+                                         Received 11-23-2022.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6QL/TgD/133K/tFY/L1M03Og6eaAVmaN1Zhkob3eHNe3Pc
+                                           77rVYp6wVYtE2A-
+
+
+11/23/2022 Received Mail Confirmation for Target
+           Original Event:          Compliance Receipt #1823
+           Subject:                 Ashley Tyler Schelle
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7021 0950 0000 0607 8919
+           Received:                11/23/2022
+           Attachments:             File 114079; CM 7021 0950 0000 0607 8919 - Ashley T. Schelle - PS22-0139 - Received 11-23-
+                                         2022.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6QL/TgD/133L/tFZ/RDeNlKrOpaVHlKbWMJ5t46i4piO_0OO
+                                           UwpRbqMBTzQQ-
+12/01/2022 Mail Service Returned for Target
+              On December 1, 2022 Regular Mail was returned to OISC. Per USPS notification there is a new address. Address to be
+              updated in PLANTS by J.Davis. New enforcement letters will be sent using the corrected address.
+            Original Event:                 Compliance Receipt #1812
+            Subject:                        Daniel L Stoten
+            Submitted By:                   Jacob A. Hatfield
+            Returned:                       12/01/2022
+            Attachments:                    File 113994; PS22-0139 - Daniel L. Stoten - Regular Mail Returned 12-1-2022.pdf
+                                               https://ocm.oisc.purdue.edu/p/f/i/6QL/TgD/132i/tEC/PYjC6qOU3gFpGfEdlwx9IAqCphpiwksQ
+                                                   Kc_Eu4S26lk-
+
+
+12/05/2022 Mail Service Returned for Target
+              On December 5, 2022 Certified Mail was returned to OISC. Per USPS notification there is a new address. Address to be
+              updated in PLANTS by J.Davis. New enforcement letters will be sent using the corrected address.
+            Original Event:                 Compliance Receipt #1811
+            Subject:                        Daniel L Stoten
+            Submitted By:                   Jacob A. Hatfield
+            USPS:                           7021 0950 0000 0607 8926
+            Returned:                       12/05/2022
+            Attachments:                    File 113993; PS22-0139 - Daniel L. Stoten - Certified Mail Returned - 12-5-2022.pdf
+                                               https://ocm.oisc.purdue.edu/p/f/i/6QL/TgD/132h/tEB/JZtnIURhH5NkApZQ0BtESKYxyVBAIE7
+                                                   PPCshtLQGkEs-
+
+
+12/07/2022 Received Penalty Payment for Target
+           Original Event:         Compliance Receipt #1813
+           Subject:                Ashley Tyler Schelle
+           Submitted By:           Jacob A. Hatfield
+           Payment Expected:       $400.00
+           Payment Received:       $400.00
+           Attachments:            File 113995; PS22-0139 - Ashley T. Schelle - CP Received 12-7-2022.pdf
+                                      https://ocm.oisc.purdue.edu/p/f/i/6QL/TgD/132k/tED/hNNXvoYVM5FKtAlMhkuQTglh3zWKw3
+                                          1V1tycOuHlSYo-
+
+
+12/08/2022 Second Notice of Enforcement Mailed to Target; Second Attempt
+           Original Event:         Outgoing Mail #1653
+           To:                     Daniel L Stoten
+           Submitted By:           Jacob A. Hatfield
+           USPS:                   7021 0950 0000 0607 9282
+           Enclosed:               Notice of Enforcement
+           Attachments:            File 114080; CM 7021 0950 0000 0607 9282 - Daniel L. Stoten - PS22-0139.pdf
+                                      https://ocm.oisc.purdue.edu/p/f/i/6QL/TgD/133M/tG0/rn2Lt.s5Q0CpxjLBWJXwuN4Bl4c5RJS
+                                          UFADKdsB5ZQc-
+
+
+12/15/2022 Received Mail Confirmation for Target
+           Original Event:          Compliance Receipt #1874
+           Subject:                 Daniel L Stoten
+           Submitted By:            Joni D. Herman
+           USPS:                    7021 0950 0000 0607 9282
+           Received:                12/15/2022
+           Attachments:             File 117831; CM 7021 0950 0000 0607 9282 - Daniel Stoten - Recd. 12-15-22 - PS22-0139.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6QL/TgD/14uO/uEv/QNsBcPMXYMmGRsWHhGBP_C50yG
+                                           Btup3z7g62dLqkmkQ-
+
+
+02/10/2023 Notice of Case Closure Mailed to Complainant
+           Original Event:          Outgoing Mail #1860
+           To:                      Michael Bane
+           Submitted By:            Jacob A. Hatfield
+           Enclosed:                Notice of Case Closure
+           Attachments:             File 117837; PS22-0139 - Michael Bane - Case Closed Letter 2-10-2023.docx
+                                       https://ocm.oisc.purdue.edu/p/f/i/6QL/TgD/14uU/uEB/JNC_MqO0G5rpLl9QFMwuNAXEuuoz.
+                                           R6tqMVHaMU1GCI-
+
+
+02/10/2023 Notice of Case Closure Mailed to Target
+              Original Event:                Outgoing Mail #1861
+              To:                            Falmouth Farm Supply Inc
+              Submitted By:                  Jacob A. Hatfield
+              Enclosed:                      Notice of Case Closure
+              Attachments:                   File 117838; PS22-0139 - Falmouth Farm Supply Inc. - Case Closed Letter 2-10-2023.docx
+                                                https://ocm.oisc.purdue.edu/p/f/i/6QL/TgD/14uV/uEC/sEKoL4F92yX5abFSaN4vC_cid1GcxC
+                                                    O_gP_AUXxISj0-
+
+
+  02/10/2023 Notice of Case Closure Mailed to Target
+             Original Event:          Outgoing Mail #1862
+             To:                      Daniel Levi Stoten
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 117839; PS22-0139 - Daniel L. Stoten - Case Closed Letter 2-10-2023.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6QL/TgD/14uW/uED/klWNJ23bYNsUOWrWn4aoF.oZhX34S
+                                             d7uxGQ0Z4rSwmo-
+
+
+  02/28/2023 Mail Service Returned for Target
+                On February 28, 2022, closed case letter was returned to OISC. Sent to wrong address.
+                Needs resent to:
+                5509 W 800 N
+                Carthage IN, 46115
+              Original Event:                Compliance Receipt #1971
+              Subject:                       Daniel Levi Stoten
+              Submitted By:                  Jacob A. Hatfield
+              Returned:                      02/28/2023
+              Attachments:                   File 118931; PS22-0139 - Daniel L. Stoten - Case Closed Letter Returned 2-28-2023.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6QL/TgD/14TL/uWf/6XVf2.TLB3LZP5q.nvOeWK3x5tD2kSW
+                                                    q.b1fES8lJU8-
+
+
+  03/01/2023 Second Notice of Case Closure Mailed to Target; Second Attempt
+             Original Event:          Outgoing Mail #2001
+             To:                      Daniel Levi Stoten
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 118932; PS22-0139 - Daniel L. Stoten - Case Closed Letter 2-10-2023 - Second
+                                           Attemp.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6QL/TgD/14TM/uWg/aARctHljfLrxMsRC40F5_W_QLqzsKM
+                                             HZqtYuDyghAv0-
+
+
+
+Chain of Custody
+  05/25/2022 Sample 22-4-0001 1
+             Original Event:                 Chain of Custody #1369 (22-4-0001 1)
+             05/25/2022 08:00:               Sample Collected by Garret A. Creason (Intact)
+             05/27/2022 07:00:               Sample Delivered to 218 (Intact)
+             05/27/2022 09:13:               Delivery Affirmed by Vicki Vauters (Intact)
+
+  05/25/2022 Sample 22-4-0002 4
+             Original Event:                 Chain of Custody #1370 (22-4-0002 4)
+             05/25/2022 08:00:               Sample Collected by Garret A. Creason (Intact)
+             05/27/2022 07:00:               Sample Delivered to 218 (Intact)
+             05/27/2022 09:13:               Delivery Affirmed by Vicki Vauters (Intact)
+
+  05/25/2022 Sample 22-4-0003 0
+             Original Event:                 Chain of Custody #1371 (22-4-0003 0)
+             05/25/2022 08:00:               Sample Collected by Garret A. Creason (Intact)
+             05/27/2022 07:00:               Sample Delivered to 218 (Intact)
+             05/27/2022 09:13:               Delivery Affirmed by Vicki Vauters (Intact)
+
+  05/25/2022 Sample 22-4-0004 8
+             Original Event:                 Chain of Custody #1372 (22-4-0004 8)
+             05/25/2022 08:00:               Sample Collected by Garret A. Creason (Intact)
+             05/27/2022 07:00:               Sample Delivered to 218 (Intact)
+             05/27/2022 09:13:               Delivery Affirmed by Vicki Vauters (Intact)
+
+  05/25/2022 Sample 22-4-0005 3
+             Original Event:                   Chain of Custody #1373 (22-4-0005 3)
+             05/25/2022 08:00:                 Sample Collected by Garret A. Creason (Intact)
+             05/27/2022 07:00:                 Sample Delivered to 218 (Intact)
+             05/27/2022 09:13:                 Delivery Affirmed by Vicki Vauters (Intact)
+
+  05/25/2022 Sample 22-4-0006 9
+             Original Event:                   Chain of Custody #1374 (22-4-0006 9)
+             05/25/2022 08:00:                 Sample Collected by Garret A. Creason (Intact)
+             05/27/2022 07:00:                 Sample Delivered to 218 (Intact)
+             05/27/2022 09:13:                 Delivery Affirmed by Vicki Vauters (Intact)
+
+
+Outstanding Holds (as of 11/30/2026)
+No holds found
+
+
+                 This record was generated on November 30, 2026, 10:50 AM EST. Information displayed may contain errors or omissions.
+                                  Official records may only be obtained directly from the Office of Indiana State Chemist.
+

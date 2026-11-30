@@ -1,0 +1,406 @@
+                    This record was generated on November 30, 2026, 10:43 AM EST. Information displayed may contain errors or omissions.
+                                     Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS22-0138
+    Agency         Office of Indiana State Chemist
+
+  Department       Pesticide
+
+   Originated      05/19/2022
+
+  Assigned To      Andrew R. Roth
+
+     Status        Closed
+
+
+Involved Parties
+              Complainant             Bryan Grinstead
+                                      Atlanta, IN 46031
+
+              Respondent              Thomas Andrew Neese
+                                      Frankton, IN 46044
+
+              Respondent              Neese Farms
+                                      Frankton, IN 46044
+
+              Respondent              Scott Williams
+                                      Frankton, IN 46044
+
+
+
+Overviews
+  09/16/2022 Investigation Summary
+             Bryan Grinstead contacted the OISC to report leaves on his trees were affected by what he believed was drift from a herbicide
+             application made to an adjacent farm field.
+                On May 20, I spoke with Mr. Grinstead who reported he has had drift issues from the field in the past. He was not available but I
+                went to the site and observed cupped leaves on tulip poplar and oak trees. There was no pattern to the symptoms and herbicide
+                exposure symptoms from other herbicide groups were absent. We spoke again after I photographed the area and he ultimately
+                decided to proceed with a full investigation.
+                I spoke with Tom Neese who confirmed the adjacent fields are farmed by Neese Farms. He indicated the ground was sprayed on
+                May 14 because it was a day with calm winds. His farm partner Dusty Forrer later provided application information which
+                indicated Neese Farms employee Scott Williams sprayed parts of two fields which border the Grinstead property with 2,4-D,
+                Roundup PowerMax and Zidua Pro when winds were 0-3mph, toward the neighboring property.
+                I went back to the site and collected plant samples for assessment by the Plant & Pest Diagnostic Lab (PPDL) at Purdue. I also
+                collected weeds from the target field and three gradient foliage samples from trees across the Grinstead property.Those samples
+                were submitted to the OISC Residue Lab for analysis.
+                The PPDL report stated, in part, "Several trees show curled leaves that are characteristic symptoms of exposure to synthetic auxin
+                herbicides such as 2,4-D. Overall, the injury level appears to be light except for the oak and tulip samples, which are generally
+                more sensitive to synthetic auxin herbicides."
+                The OISC Residue Lab detected all five active ingredients from the tank mix in the weeds from the field and in the tree foliage from
+                a tree toward the back of the Grinstead property. Four were detected in the foliage from a maple behind the house and three were
+                detected in the foliage from a tulip poplar near the driveway.
+                While effort was made to make the application when winds were light, the detection of active ingredients in the foliage on the
+                Grinstead property supports an incident of off-target movement of herbicides from the application made by Mr. Williams.
+                The Roundup PowerMax label reads, in part, "Do not allow the herbicide solution to mist, drip, drift, or splash onto desirable
+                vegetation, as small quantities of this product can cause severe damage or destruction to the crop, plants or other vegetation on
+                which application was not intended." The Low Vol 6 (2,4-D) label reads, in part, "Only apply this product if the wind direction
+                favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water,
+                known habitat for nontarget species, nontarget crops) within 250 feet downwind."
+                Submitted By:                     Andrew R. Roth
+                Role:                             Investigator
+                Drift:                            Confirmed
+
+  09/17/2022 Disposition Summary
+               Neese Farms and Scott Williams were warned for violation of section 65(2) of the Indiana Pesticide Use and Application Law for
+               failure to follow label directions regarding drift. Consideration was given to the fact this was their first violation of similar nature
+               and general use pesticides were involved.
+               Submitted By:                      George Saxton
+               Role:                              Compliance Officer
+
+
+Chronology of Events
+  05/18/2022 Intake Referral Filed
+                 Complainant stated an application to a neighboring farm field injured trees on his property.
+               Original Event:                    Intake Referral (Pesticide) #2484
+               Complainant:                       Bryan Grinstead
+               Respondent:                        Thomas Andrew Neese
+               Submitted By:                      Joseph D. Becovitz
+               Assigned To:                       Andrew R. Roth
+
+  05/19/2022 New Respondent Identified
+               Respondent Identified
+                   Private Applicator Tom Neese was entered as a write-in client during complaint intake, based on the address provided.
+               Original Event:                    Investigation Change #162
+               Respondent:                        Thomas Andrew Neese
+               Submitted By:                      Andrew R. Roth
+
+  05/19/2022 Investigator Called Grower
+               Communication
+                   On May 19, after being unable to contact the complainant, I contacted Tom Neese who reportedly farmed the adjacent
+                   ground. He confirmed an application was made on May 14 specifically because winds were light. He reported the
+                   complainant contacted his farm partner Dusty Forrer on May 18 and that Mr. Forrer planned to look at the trees and then
+                   speak with the complainant. The tank mix reportedly contained Durango (glyphosate), 2,4-D and Zidua Pro.
+               Original Event:                    Investigation Activity (Pesticide) #4666
+               Subject:                           Thomas Andrew Neese
+               Submitted By:                      Andrew R. Roth
+
+  05/19/2022 Case Created
+             Original Event:                      Case PS22-0138
+             Submitted By:                        Joseph D. Becovitz
+             Assigned To:                         Andrew R. Roth
+
+  05/20/2022 Investigator Called Complainant
+               Communication
+                   On May 20, I spoke with Bryan Grinstead who reported he noticed leaves on tulip poplar, oak and persimmon trees on his
+                   property were cupped and wilted on Tuesday evening after the Saturday application. He expressed concern about the long-
+                   term health of the trees as there was herbicide drift from the field previously. OISC investigated a complaint at the site in
+                   2019. Mr. Grinstead was working but indicated I could go to the property without him being present. I then went to the
+                   property, a triangular lot with mature trees on the south side of N. Duck Creek Avenue in Hamilton County. The target field
+                   was on two sides of the back of the property (see aerial photo). Mature tulip poplars along the west side of the driveway
+                   exhibited cupped leaves, as did oaks and dogwood on the property. These species are sensitive to growth-regulator
+                   herbicides. There was no pattern of severity of this symptom across the property. Weeds in the field were chlorotic and dying
+                   but, other than cupping on the species mentioned, there were no other herbicide symptoms (chlorosis, necrotic spotting, etc)
+                   on other trees or grass near the field.
+               Photographs
+                   I photographed the site and created an aerial photo of the site.
+                      Attachments
+
+
+
+
+                               File 95216          File 95200          File 95203         File 95205          File 95206          File 95207
+
+
+
+
+                               File 95208          File 95209          File 95210         File 95211          File 95212          File 95213
+
+
+
+
+                               File 95214          File 95215
+
+            Original Event:                 Investigation Activity (Pesticide) #4682
+            Subject:                        Bryan Grinstead
+            Submitted By:                   Andrew R. Roth
+
+05/23/2022 Investigator Met with Complainant
+            Communication
+                After my site visit, I spoke with Mr. Grinstead regarding what I observed on his property. We discussed the investigative
+                options moving forward and, after re-inspecting the trees and talking to his wife, he indicated they wanted to proceed with a
+                full investigation. On may 23, I went back to the property and collected plant samples from various trees exhibiting cupped
+                and distorted leaves for assessment by the Plant & Pest Diagnostic Lab (PPDL) at Purdue. I also collected weeds from the
+                target field and three gradient foliage samples from south-to-north across the Grinstead property which included a deciduous
+                tree toward the back of the property, a maple behind the house and Tulip poplar near the driveway. Those samples were
+                submitted to the OISC Residue Lab for analysis. Mr. Grinstead was not present during the on-site investigation, but I left a
+                Notice of Inspection and a card at the house. There were areas of dead grass and weeds on the Grinstead property. Mr.
+                Grinstead indicated he spot-sprayed some areas and later forwarded a photo of a container of Eliminator Weed & Grass Killer
+                Concentrate (glufosinate) which he had applied.
+            Original Event:                 Investigation Activity (Pesticide) #4683
+            Subject:                        Bryan Grinstead
+            Submitted By:                   Andrew R. Roth
+
+05/23/2022 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #902
+           Client:                   Bryan Grinstead
+           Firm Representative:      Bryan Grinstead
+           Submitted By:             Andrew R. Roth
+           Photos:
+
+
+
+
+                                                 File 95217
+
+05/23/2022 External Lab Sample Collected
+           Original Event:          External Lab Sample Collection #213099 (X22-978D82)
+           Client:                  Bryan Grinstead
+           Submitted By:            Andrew R. Roth
+           Lab:                     Purdue Plant and Pest Diagnostic Laboratory
+           Sample:                  X22-978D82 | I collected plant samples from the Grinstead property for assessment by the
+                                        PPDL.
+           Photos:
+                                                   File 95218
+
+05/23/2022 Residue Samples Collected
+           Original Event:         Residue Collection #213103 (22-4-0845 7)
+           Client:                 Bryan Grinstead
+           Submitted By:           Andrew R. Roth
+           Sample:                 22-4-0845 7 | Veg; Comp; OFF-T, N
+           Sample:                 22-4-0846 1 | Veg; Comp; OFF-T
+           Sample:                 22-4-0847 4 | Veg; Comp; OFF-T, S
+           Sample:                 22-4-0848 8 | Veg; Comp; Target
+
+05/23/2022 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #580
+           Submitted By:             Andrew R. Roth
+           Target Analyte:           2,4-D
+           Target Analyte:           Durango
+           Target Analyte:           Zidua Pro
+
+05/24/2022 Received External Lab Report
+              Several trees show curled leaves that are characteristic symptoms of exposure to synthetic auxin herbicides such as 2,4-D.
+              Overall, the injury level appears to be light except for the oak and tulip samples, which are generally more sensitive to
+              synthetic auxin herbicides.
+              Marcelo Zimmer
+
+                 Few leaf spots are present on the dogwood and the apple/pear that are suggestive of a disease. Holes within the middle of
+                 oak leaves are likely associated with the oak shothole leaf miner. Leaf curling across multiple species, including some curling
+                 around the mid-rib in dogwood, suggest exposure to a growth regulator.
+                 John Bonkowski
+            Original Event:                   External Lab Report #214143 (X22-978D82)
+            Submitted By:                     Andrew R. Roth
+            Sample:                           X22-978D82
+            Attachments:                      File 96229; 22-0138PPDL.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6QL/Tgy/THV/p25/RZwKncM58_1ib_pSxcH6eYEASkaXUf.b
+                                                     ekwPiKWJcIw-
+
+
+05/25/2022 Investigator Received Fax/Email from Grower
+            Records
+                 Mr. Neese completed a Pesticide Investigation Inquiry for the May 14 application. Mr. Forrer emailed it to me on May 25 and
+                 later provided application summaries and field maps. He explained that the sprayed area consists of the northern section of
+                 two fields which meet at the back of the Grinstead property (2.5 acres to the southwest and 20 acres east of that). He added
+                 that Mr. Neese sprayed the majority of the field to the southwest on April 29 and the areas near the Grinstead property were
+                 left to be sprayed when winds were calm (May 14). Scott Williams, a Neese Farms employee, made the application between
+                 830am and 9am while winds were reportedly 0-3mph from the south, toward the Grinstead property. A check of the three
+                 closest official weather stations (Anderson, Marion and Indianapolis Executive Airports) confirmed winds were light and from
+                 the south. The tank mix contained the following:
+
+                 Low Vol 6 EPA Reg#34704-124, active ingredient 2,4-D
+                 Roundup PowerMax EPA Reg#524-549, active ingredient glyphosate
+                 Zidua Pro EPA Reg#7969-365, active ingredients pyroxasulfone, saflufenacil and imazethapyr
+                       Attachments
+                           File 109398; 22-0138PI.pdf
+                              https://ocm.oisc.purdue.edu/p/f/i/6QL/Tgy/11lV/ssu/SAeOkUFrPaI61c5D1DeXeB_J4mMZYdhHng4LWfF0XsI-
+
+            Original Event:                   Investigation Activity (Pesticide) #5364
+            Subject:                          Thomas Andrew Neese
+            Submitted By:                     Andrew R. Roth
+
+07/14/2022 Received Residue Lab Report Current
+           Investigatory Summary
+               The OISC Residue Lab analyzed the vegetation samples for the active ingredients reportedly applied to the field (AMPA is the
+               breakdown product of glyphosate). All active ingredients were detected in the weeds from the target field and in the foliage
+               collected from the tree in the wooded area toward the back of the Grinstead property. All but imazethapyr were detected in
+               the maple foliage from near the back of the house. 2,4-D, glyphosate and saflufenacil were detected in the tulip polar foliage
+               from near the driveway. While these are low level detects (reported in parts per billion), they support an occurrence of off-
+               target movement of herbicides from the application made to the adjacent field.
+           First Page of Lab Report
+
+
+
+
+           Original Event:                   Residue Lab Report #219343 (213103-R598)
+           Submitted By:                     SYSTEM
+           Lab Report:                       Lab Report 213103-R598.pdf
+
+09/17/2022 Judgement; Warning
+           Warning
+               Neese Farms and Scott Williams were warned for violation of section 65(2) of the Indiana Pesticide Use and Application Law
+               for failure to follow label directions regarding drift. Consideration was given to the fact this was their first violation of similar
+               nature and general use pesticides were involved.
+           Original Event:                   Judgement #1357
+           Primary:                          Neese Farms
+           Secondary:                        Scott Williams
+           Submitted By:                     George Saxton
+           Legal Citation:                   IC 15-16-5-65(2)
+
+09/26/2022 Notice of Enforcement Mailed to Target
+           Original Event:         Outgoing Mail #1373
+           To:                     Neese Farms
+           Submitted By:           Joni D. Herman
+           USPS:                   7021 0950 0000 0607 8629
+           Enclosed:               Notice of Enforcement
+           Attachments:            File 110276; PS22-0138EL WRN ~ Neese Farms.docx
+                                      https://ocm.oisc.purdue.edu/p/f/i/6QL/Tgy/11Dp/sGE/b.7HDwaqgbIWUWYPT5UgK64osn1vJ
+                                          PTNYB1BqpDeG6g-
+
+
+09/26/2022 Notice of Enforcement Mailed to Target
+           Original Event:         Outgoing Mail #1374
+           To:                     Scott Williams
+           Submitted By:           Joni D. Herman
+           USPS:                   7021 0950 0000 0607 8612
+           Enclosed:               Notice of Enforcement
+           Attachments:            File 110277; PS22-0138EL WRN ~ Scott Williams - Neese Farms.docx
+                                      https://ocm.oisc.purdue.edu/p/f/i/6QL/Tgy/11Dq/sGF/bbdlDEtSEUg_6NqxW4_KNIcsplwLN0z
+                                          dJuHZ5XWyeRI-
+
+
+10/03/2022 Received Mail Confirmation for Target
+             Original Event:                  Compliance Receipt #1756
+             Subject:                         Scott Williams
+             Submitted By:                    Jacob A. Hatfield
+             USPS:                            7021 0950 0000 0607 8612
+             Received:                        10/03/2022
+             Attachments:                     File 111136; CM 7021 0950 0000 0607 8612 - PS22-0138 - 10-3-2022.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6QL/Tgy/11WD/sUw/YW31_7H0v1B_F6mGNgVVBPkodywu
+                                                     t4VmOMyd.uoLY80-
+
+
+10/03/2022 Received Mail Confirmation for Target
+           Original Event:          Compliance Receipt #1757
+           Subject:                 Neese Farms
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7021 0950 0000 0607 8629
+           Received:                10/03/2022
+           Attachments:             File 111137; CM 7021 0950 0000 0607 8629 - PS22-0138 - 10-3-2022.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6QL/Tgy/11WE/sUx/ULoPa88Qkep4krTJrfsB2xMU1M8D4z
+                                           XGPx.RtMNQ40Y-
+
+
+10/28/2022 Hearing Requested
+              OISC received an email from Dustin Forrer asking for a formal hearing in this matter. David Scott, Secretary for the Indiana
+              Pesticide Review Board was notified immediately.
+             Original Event:                  Compliance Activity #1557
+             Primary:                         Neese Farms
+             Submitted By:                    George Saxton
+             Stage:                           Informal Review
+             Attachments:                     File 112236; 22-0138 hearing request.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6QL/Tgy/12fA/tcg/laK4byhr.WbgkQAtLEgLMHuO7eY7nFF3
+                                                     EQuG0HvlXyE-
+
+                                              File 112237; Formal Hearing Request for Neese Farms_Scott Williams.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6QL/Tgy/12fA/tch/OE_HQJXUPylLPQhJDXyRVUHkUNYSgo
+                                                     VICebvfb7OIO8-
+
+
+10/28/2022 Conference Call Occurred with Deputy Compliance Officer
+              On October 28, 2022, agent Jay Kelley spoke with Dusty Forrer regarding his letter requesting a Formal Hearing. I explained
+              to Mr. Forrer the informal hearing and formal hearing process. Agent Kelley asked Mr. Forrer if there was anything not factual
+              or incorrect with case summary PS22-0138. Mr. Forrer did not dispute the information within the case report. Furthermore,
+              agent Kelley answered questions regarding wind direction reported at time of application and licensing regarding impact to
+              Scott Williams (applicator). Agent Kelley explained label language specific to the products applied by Mr. Williams as the wind
+              was reported as blowing toward Mr. Grindstead's (complainant) property. Agent Kelley explained to Mr. Forrer that a warning
+              would not prevent Mr. Williams from obtaining a future credential. Mr. Forrer stated he would converse with his business
+              partner Thomas Neese about a final decision.
+             Original Event:                  Compliance Activity #1566
+             Primary:                         Neese Farms
+             Submitted By:                    George Saxton
+             Stage:                           Informal Review
+
+10/28/2022 Conference Call Occurred with Deputy Compliance Officer
+              On October 28, 2022, agent Jay Kelley spoke with Thomas Neese. Agent Kelley explained to Mr. Neese the procedure for
+              informal and Formal Hearing. After discussing the case, Mr. Neese stated he would accept the warning issued in case
+              summary PS22-0138 and forgo the request for a Formal Hearing.
+             Original Event:                  Compliance Activity #1567
+             Primary:                         Thomas Andrew Neese
+             Submitted By:                    George Saxton
+             Stage:                           Informal Review
+
+02/17/2023 Notice of Case Closure Mailed to Complainant
+           Original Event:          Outgoing Mail #1919
+           To:                      Bryan Grinstead
+           Submitted By:            Jacob A. Hatfield
+           Enclosed:                Notice of Case Closure
+           Attachments:             File 118286; PS22-0138 - Bryan Grinstead - Case Closed Letter 2-17-2023.docx
+                                       https://ocm.oisc.purdue.edu/p/f/i/6QL/Tgy/14Cw/uLQ/quMNx1X._SIM4iCHvhU0YKs8BJbWY
+                                           HzFkCDRXFfUkSI-
+
+
+02/17/2023 Notice of Case Closure Mailed to Target
+             Original Event:                   Outgoing Mail #1920
+             To:                               Neese Farms
+             Submitted By:                     Jacob A. Hatfield
+             Enclosed:                         Notice of Case Closure
+             Attachments:                      File 118287; PS22-0138 - Neese Farms - Case Closed Letter 2-17-2023.docx
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6QL/Tgy/14Cx/uLR/i1_Ep6nNUCturW0FksZFN99UEG_IMR9
+                                                      oX1GknY_MagU-
+
+
+  02/17/2023 Notice of Case Closure Mailed to Target
+             Original Event:          Outgoing Mail #1921
+             To:                      Scott Williams
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 118290; PS22-0138 - Scott Williams - Case Closed Letter 2-17-2023.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6QL/Tgy/14Cy/uLU/Hh18D2G0rfNRr_lbPhwBveFt2hZNT1sa
+                                             Ns3DHb2gp_4-
+
+
+
+Chain of Custody
+  05/23/2022 Sample 22-4-0845 7
+             Original Event:                   Chain of Custody #1227 (22-4-0845 7)
+             05/23/2022 10:00:                 Sample Collected by Andrew R. Roth (Intact)
+             05/23/2022 16:45:                 Sample Delivered to Nayane Udawatte (Intact)
+             05/23/2022 16:45:                 Delivery Affirmed by Nayane Udawatte (Intact)
+
+  05/23/2022 Sample 22-4-0846 1
+             Original Event:                   Chain of Custody #1228 (22-4-0846 1)
+             05/23/2022 10:00:                 Sample Collected by Andrew R. Roth (Intact)
+             05/23/2022 16:45:                 Sample Delivered to Nayane Udawatte (Intact)
+             05/23/2022 16:45:                 Delivery Affirmed by Nayane Udawatte (Intact)
+
+  05/23/2022 Sample 22-4-0847 4
+             Original Event:                   Chain of Custody #1229 (22-4-0847 4)
+             05/23/2022 10:00:                 Sample Collected by Andrew R. Roth (Intact)
+             05/23/2022 16:45:                 Sample Delivered to Nayane Udawatte (Intact)
+             05/23/2022 16:45:                 Delivery Affirmed by Nayane Udawatte (Intact)
+
+  05/23/2022 Sample 22-4-0848 8
+             Original Event:                   Chain of Custody #1230 (22-4-0848 8)
+             05/23/2022 10:00:                 Sample Collected by Andrew R. Roth (Intact)
+             05/23/2022 16:45:                 Sample Delivered to Nayane Udawatte (Intact)
+             05/23/2022 16:45:                 Delivery Affirmed by Nayane Udawatte (Intact)
+
+
+Outstanding Holds (as of 11/30/2026)
+No holds found
+
+
+                 This record was generated on November 30, 2026, 10:43 AM EST. Information displayed may contain errors or omissions.
+                                  Official records may only be obtained directly from the Office of Indiana State Chemist.
+

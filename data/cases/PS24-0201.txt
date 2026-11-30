@@ -1,0 +1,281 @@
+                    This record was generated on November 17, 2026, 03:08 PM EST. Information displayed may contain errors or omissions.
+                                     Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS24-0201
+    Agency         Office of Indiana State Chemist
+
+  Department       Pesticide
+
+   Originated      06/18/2024
+
+  Assigned To      Andrew R. Roth
+
+     Status        Closed
+
+
+Involved Parties
+              Complainant             Sharon Ratts
+                                      Jamestown, IN 46147
+
+              Respondent              Brian Robert Gott
+                                      Jamestown, IN 46147
+
+
+
+Overviews
+  01/22/2025 Investigation Summary
+             I responded to a complaint of possible herbicide drift from an ag application to vegetation on the property of Sharon Ratts. Trees
+             and garden plants exhibited minor growth regulator exposure symptoms.
+                I photographed the site and collected plant samples for assessment by the PPDL at Purdue. Residue samples were not collected
+                from the site; they were collected from the neighboring property (Case PS24-0202) for analysis by the OISC Residue Lab.
+                I contacted Brian Gott who confirmed he sprayed the adjacent field and provided records for the for-hire application.
+                The PPDL report indicated symptoms were suggestive of growth regulator herbicide exposure.
+                While herbicide exposure symptoms were observed on the Ratts property, drift was not confirmed. However, violations of the
+                herbicide label design standards were committed by Mr. Gott in making the application. Further, it was determined the certification
+                of Mr. Gott expired and, as a result, he made for-hire applications without a valid pesticide business license. Enforcement is
+                attached to Case PS24-0202.
+                Submitted By:                     Andrew R. Roth
+                Role:                             Investigator
+
+  01/23/2025 Disposition Summary
+             No violation of the Indiana Pesticide Use and Application Law was pursued for this case since Mr. Brian Robert Gott was already
+             cited and fined for this application under case number PS24-0202.
+                Submitted By:                     George Saxton
+                Role:                             Compliance Officer
+
+
+Chronology of Events
+  06/17/2024 Intake Referral Filed
+                 Complainant stated a herbicide application made to an adjacent farm field injured her oak trees, killed her flowers and
+                 destroyed her garden.
+                Original Event:                   Intake Referral (Pesticide) #3481
+                Complainant:                      Sharon Ratts
+                Respondent:                       Unknown
+                Submitted By:                     Joseph D. Becovitz
+                Assigned To:                      Andrew R. Roth
+
+  06/18/2024 Investigator Called Complainant
+                Communication
+                    On June 18, I contacted Sharon Ratts who reported vegetation on her property was adversely affected after an application
+                    was made to the farm field behind her residence.
+                Original Event:                   Investigation Activity (Pesticide) #7505
+                Subject:                          Sharon Ratts
+                Submitted By:                     Andrew R. Roth
+
+  06/18/2024 Case Created
+           Original Event:                  Case PS24-0201
+           Submitted By:                    Joseph D. Becovitz
+           Assigned To:                     Andrew R. Roth
+
+06/24/2024 Investigator Met with Complainant
+           Interaction
+               On June 24, Ms. Ratts was not available so I met with her son, Rob Brooks, at the property on the south side of CR100 South
+               in Boone County. Mr. Brooks indicated he maintains the property and puts out a garden every year. He reported he noticed
+               tomato and pepper plants in the garden at the back of the property "looked bad" after an application was made to the
+               adjacent farm field. After discussing the situation with a neighbor, both parties filed complaints with the OISC (see also case
+               PS24-0202). Mr. Brooks stated he had been watering the garden plants and they were looking better as a result.
+
+               A redbud tree in the west side yard exhibited cupped leaves. Minor leaf-cupping was observed on oak and pear trees behind
+               the house. In the garden, which was approximately 25 feet from the field, tomato and pepper plants exhibited minor strapping
+               and curling on new growth. These symptoms are consistent with exposure to growth-regulator herbicides such as 2,4-D. No
+               other types of herbicide symptoms were visible on off-target vegetation and there was no pattern of growth-regulator
+               herbicide symptoms across the property. We discussed the possible routes of herbicide exposure, including direct particle
+               drift from an application and volatilization (vapor drift) which can occur after an application is made. We also discussed
+               sampling plants for residue analysis. Because the symptoms were minor and plants appeared to be improving, it was decided
+               residue samples would be collected during the on-site investigation at the neighbor's property. I photographed the site and
+               collected samples from oak, redbud, pear and a tomato plant for assessment by the Plant & Pest Diagnostic Lab (PPDL) at
+               Purdue.
+           Photographs
+               Photos from the site and an aerial photo of the field and property.
+                     Attachments
+
+
+
+
+                              File 161951         File 151146         File 151147         File 151148         File 151149         File 151150
+
+
+
+
+                              File 151151         File 151152         File 151153         File 151154
+
+           Original Event:                  Investigation Activity (Pesticide) #7548
+           Subject:                         Sharon Ratts
+           Submitted By:                    Andrew R. Roth
+
+06/24/2024 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #2285
+           Client:                   Sharon Ratts
+           Firm Representative:      Sharon Ratts (Rob Brooks, son)
+           Submitted By:             Andrew R. Roth
+           Photos:
+
+
+
+
+                                                File 151155
+
+06/24/2024 External Lab Sample Collected
+           Original Event:          External Lab Sample Collection #303442 (X24-757896)
+           Client:                  Sharon Ratts
+           Submitted By:            Andrew R. Roth
+           Lab:                     Purdue Plant and Pest Diagnostic Laboratory
+           Sample:                  X24-757896 | Plant samples were collected for the PPDL.
+           Photos:
+                                                  File 151167
+
+06/25/2024 New Respondent Identified
+             Respondent Identified
+                 After a series of phone calls, I was able to determine the application was made by Brian Gott.
+             Original Event:                  Investigation Change #571
+             Respondent:                      Brian Robert Gott
+             Submitted By:                    Andrew R. Roth
+
+06/25/2024 Investigator Called Applicator
+             Communication
+                 On June 25, I contacted Brian Gott who confirmed he sprayed the field in question. He indicated he works for Nutrien Ag but
+                 also has a commercial ag spraying business (Gott Ag).
+             Records
+                 On June 28, I received application information from Mr. Gott via email which indicated he sprayed the field in question with a
+                 tank mix containing the following:
+
+                 -Makaze EPA Reg#34704-890, active ingredient glyphosate
+                 -Enlist One EPA Reg#62719-695, active ingredient 2,4-D
+                 -Zidua SC EPA Reg#7969-374, active ingredient pyroxysulfone
+                 -Intensity EPA Reg#34704-864, active ingredient clethodim
+
+                 Winds were reported as blowing from the south, toward the Ratts property, at 9mph at the start of the application. The
+                 application information, which Mr. Gott obtained from the sprayer, indicated the field was sprayed June 12-June 15. I
+                 contacted Mr. Gott about the date range and he clarified that the application was made on June 12 at 8pm.
+
+                 It was also determined that the business license for Gott Ag had not been renewed for 2024 as the Category 1 certification
+                 expired. He was instructed to cease making for-hire applications until the licensing issues were resolved. I requested records
+                 for applications he made in 2024 without proper licensing.
+                       Attachments
+                           File 155532; 24-0201PIGott.pdf
+                              https://ocm.oisc.purdue.edu/p/f/i/6Qy/1gI4/1i43/EsA/WgEOWeeowFbcmvls4bgorPw0q8lU5B6bcQwIZZw6HkA-
+
+             Original Event:                  Investigation Activity (Pesticide) #7775
+             Subject:                         Brian Robert Gott
+             Submitted By:                    Andrew R. Roth
+
+06/26/2024 Received External Lab Report
+              Multiple plant species show some symptoms suggestive of growth regulator exposure, including redbud, tomato, possibly
+              pepper: stunting, twisting, and curling of leaves and swollen areas of the stem (tomato). The oak tree has aphids on curled
+              leaves and this is likely contributing to the deformed symptoms. Few other plants showed significant deformation.
+
+                 The pear tree has some stem dieback which could be related to a fungal canker or environmental stress.
+
+                 John Bonkowski
+             Original Event:                  External Lab Report #303851 (X24-757896)
+             Submitted By:                    Andrew R. Roth
+             Sample:                          X24-757896
+             Attachments:                     File 151499; 24-0201PPDLFinalReport.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qy/1gI4/1h2P/Dpx/s8LLy5uiUKNhRUP_4yKznDD6me3blc
+                                                     mMwkBPqd0sxdM-
+
+
+12/20/2024 Investigator Received Fax/Email from Applicator
+             Statement
+                 On December 20, I received an email from Mr. Gott which included a statement and records which documented for-hire
+                 pesticide applications he made in 2024. Mr. Gott indicated he ceased making applications upon learning his license was
+                 expired. He took responsibility for the licensing oversight and reported he passed the Core and Category 1 exams on Dec 4.
+                       Attachments
+                           File 161883; GottStatement.pdf
+                              https://ocm.oisc.purdue.edu/p/f/i/6Qy/1gI4/1kxv/G71/_pNByIZ5A2GXlK.EbkolXvLYMjp8GsEvqMSZOiOiw7M-
+            Records
+                The spray records indicated applications were made on the following dates:
+
+                -April 25 and 26
+                -May 3, 4, 5, 6, 21 and 30
+                -June 4, 9, 10, 11, 12, 15, 16, 17, 18, 20, 21 and 24
+
+                For-hire applications were made on 20 days in 2024.
+                      Attachments
+                          File 161884; GottApplication_2024.pdf
+                             https://ocm.oisc.purdue.edu/p/f/i/6Qy/1gI4/1kxv/G72/R8L2LxaxpZMB5QM8Mi8Wh.L.ZhoehUSyt7_NZaxvN4U-
+
+            Original Event:                   Investigation Activity (Pesticide) #8075
+            Subject:                          Brian Robert Gott
+            Submitted By:                     Andrew R. Roth
+
+01/21/2025 Investigation Activity
+            Enlist One
+                The evidence at the site and the PPDL report do not support an incident of direct particle drift from the application. However,
+                based on the application information provided by Mr. Gott, violations of herbicide label design standards were committed. He
+                listed "0" as the size of the in-field downwind buffer. The Enlist One label reads as follows:
+
+                "You must maintain a 30 foot downwind buffer (in the direction in which the wind is blowing) from any area except:
+                1. Roads, paved or gravel surfaces.
+                2. Planted agricultural fields. (Except those crops listed in the "Susceptible Plants" section)
+                3. Agricultural fields that that have been prepared for planting.
+                4. Areas covered by the footprint of a building, shade house, green house, silo, feed crib, or other man made structure with
+                walls and or roof."
+
+                Mr. Gott listed "6-14-2024" as the date the Drift Watch website was checked for sensitive crops/sites. The application was
+                made two days prior on June 12. The Enlist One label reads as follows:
+
+                "Before making an application, please refer to your state's sensitive crop registry (if available) to identify any commercial
+                specialty or certified organic crops that may be located nearby."
+
+                Mr. Gott listed "6-14-2024" as the date EPA's Endangered Species Protection Bulletins website was checked. The application
+                was made two days prior on June 12. The Enlist One label reads as follows:
+
+                "When using this product, you must follow the measures contained in the Endangered Species Protection Bulletin for the area
+                in which you are applying the product You must obtain a Bulletin no earlier than six months before using this product To
+                obtain Bulletins, consult http://wwwepagov/espp/, call1-844-447-3813, or email ESPP@epagov." The Zidua SC label contains
+                similar language requiring applicators to check for bulletins prior to application.
+
+                Additionally, Mr. Gott made the for-hire application without being properly licensed by the OISC. According to application
+                records provided by Mr. Gott, he made for-hire applications on twenty (20) days with an expired license.
+            Original Event:                   Investigation Activity (Pesticide) #8101
+            Submitted By:                     Andrew R. Roth
+            PPLS Labels:                      062719-00695-20240125.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/062719-00695-20240125.pdf
+
+
+01/23/2025 Proposed Judgement
+            No Violation
+                No violation of the Indiana Pesticide Use and Application Law was pursued for this case since Mr. Brian Robert Gott was
+                already cited and fined for this application under case number PS24-0202.
+            Original Event:                   Judgement #1829
+            Primary:                          Brian Robert Gott
+            Submitted By:                     George Saxton
+
+05/15/2025 Notice of Case Closure Mailed to Target
+              Enforcement Documentation / Case Closed Combo Letter. Enforcement action was taken for this same application on PS24-
+              0202.
+            Original Event:                   Outgoing Mail #4247
+            To:                               Brian Robert Gott
+            Submitted By:                     Joni D. Herman
+            Enclosed:                         Notice of Case Closure
+            Attachments:
+                                               File 170901; PS24-0201 Enf. Documentation~Case Closed Combo - Brian R. Gott
+                                                    5.15.2025.docx
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qy/1gI4/1nUB/Ist/MJBTb.ThrTfgY8yXccb9mEFzSgzNSGx
+                                                      mc7uCnbQigs8-
+
+
+  05/15/2025 Notice of Case Closure Mailed to Complainant
+             Original Event:          Outgoing Mail #4248
+             To:                      Sharon Ratts
+             Submitted By:            Joni D. Herman
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 170903; PS24-0201 - Sharon Ratts - Case Closed Letter 5-15-2025.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6Qy/1gI4/1nUC/Isv/mvZ075jRrMNiMylqKvZBmPuOYsm1Ajk
+                                             kcIIr.I1.47I-
+
+
+
+Chain of Custody
+No electronic chain of custody (CoC) found. Refer to paper CoC in instances where samples were collected.
+
+
+Outstanding Holds (as of 11/17/2026)
+No holds found
+
+
+                 This record was generated on November 17, 2026, 03:08 PM EST. Information displayed may contain errors or omissions.
+                                  Official records may only be obtained directly from the Office of Indiana State Chemist.
+

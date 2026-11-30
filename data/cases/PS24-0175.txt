@@ -1,0 +1,535 @@
+                     This record was generated on November 17, 2026, 03:08 PM EST. Information displayed may contain errors or omissions.
+                                      Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS24-0175
+    Agency          Office of Indiana State Chemist
+
+  Department        Pesticide
+
+   Originated       06/05/2024
+
+  Assigned To       Elizabeth C. Carter
+
+     Status         Closed
+
+
+Involved Parties
+              Complainant                 David Peters
+                                          Earl Park, IN 47942
+
+                Applicator                Andy Trumble
+                                          Watseka, IL 60970
+
+                 Agency                   Purdue Receivables & Collections
+
+
+Overviews
+  01/03/2025 Investigation Summary
+             On June 5, 2024, Mr. David Peters contacted the Office of the Indiana State Chemist (OISC) to report a herbicide application made
+             to an adjacent farm field injured the ornamentals on his property. Mr. Peters identified an application made by Mr. Andy Trumble in
+             'windy conditions' as the possible cause.
+                 On June 7, 2024, I conducted my onsite investigation and interview. I took photos of the site and collected a variety of vegetation,
+                 soil, and swabs. Samples were submitted to the OISC Residue Lab and the Purdue Pest and Diagnostic Lab.
+                 The OISC Residue Lab analyzed the samples for 2,4-D and metolachlor, the two active ingredients applied by Trumble. Both
+                 active ingredients were found in the vegetation from the complainant's yard. Additionally the lab analyzed swab samples from the
+                 exterior of complainant's house, and all the swabs had confirmed presence of 2,4-D and metolachlor.
+                 Submitted By:                      Elizabeth C. Carter
+                 Role:                              Investigator
+
+  01/09/2025 Disposition Summary
+             Andy Trumble was cited for violation of section 65(20) of the Indiana Pesticide Use and Application Law for applying a pesticide in
+             a manner that allowed it to drift from the target site in a sufficient quantity to cause an adverse effect to a nontarget site. A civil
+             penalty in the amount of $500.00 was assessed for this violation pursuant to I.C. 15-16-5-66(C)(8). Consideration was given to the
+             fact a general use pesticide was involved and there was an adverse effect. However, the civil penalty was reduced to $400.00.
+             Consideration was also given to the fact Andy Trumble cooperated during the investigation. It should be noted this case was
+             brought to the attention of the Illinois Department of Agriculture regarding possible label violations of the Enlist label regarding the
+             Endangered Species Act.
+                 Submitted By:                      George Saxton
+                 Role:                              Compliance Officer
+
+
+Chronology of Events
+  06/05/2024 Intake Referral Filed
+                 Complainant stated a herbicide application made to an adjacent farm field injured the ornamentals on his property.
+                 Original Event:                    Intake Referral (Pesticide) #3455
+                 Complainant:                       David Peters
+                 Respondent:                        Unknown
+                 Submitted By:                      Joseph D. Becovitz
+                 Assigned To:                       Elizabeth C. Carter
+
+  06/05/2024 Case Created
+             Original Event:                        Case PS24-0175
+             Submitted By:                          Joseph D. Becovitz
+             Assigned To:                           Elizabeth C. Carter
+
+  06/07/2024 Investigator Met with Complainant
+            Interaction
+                On June 7, 2024, I met with Mr. David Peters regarding his complaint. The Peters' property was surrounded by farm ground.
+                During the course of the investigation, I learned that the soybean field west and across the road was farmed by Mr. Andy
+                Trumble. This road was the state line road, meaning the Trumble application field was located in Illinois and the complainant's
+                property, Indiana. The corn field north, south, and east of the Peters' residence was farmed by Wade Berenda. Mr. Peters
+                reported applying Trimec to his yard and glyphosate to the drive.
+
+                Mr. Peters' reported seeing Mr. Trumble making an application to the soybean field (west) on Mother's Day (May 12) when
+                "the wind was out of the west and strong." Mr. Peters stated he noticed symptoms of exposure on his trees approximately a
+                week later.
+
+                Upon inspecting the property, I noticed a variety of mature tree species with crinkled, cupped, and puckered leaves. I also
+                observed some yellowing between the leaf veins, some leaf bleaching and some thickening of the leaf cuticle. These
+                symptoms were most prominent on the deciduous trees in front of the house (west). Symptoms seemed to diminish as they
+                moved east on the property. I collected a variety of vegetation samples, soil, and swabs from the property. Physical samples
+                from a variety of trees were submitted to the Purdue Pest and Diagnostic Lab (PPDL) and the other samples were submitted
+                to the OISC Residue Lab. Photos of the site were taken.
+                      Attachments
+
+
+
+
+                              File 149323          File 149324         File 149325         File 149326         File 149327         File 149328
+
+
+
+
+                              File 149329          File 149330         File 149331         File 149332         File 149333         File 149334
+
+
+
+
+                              File 149335          File 149336         File 149337         File 149338         File 149339         File 149340
+
+
+
+
+                              File 149341          File 149342
+
+            Original Event:                  Investigation Activity (Pesticide) #7439
+            Subject:                         David Peters
+            Submitted By:                    Elizabeth C. Carter
+
+06/07/2024 External Lab Sample Collected
+           Original Event:          External Lab Sample Collection #301565 (X24-E4933C)
+           Client:                  David Peters
+           Submitted By:            Elizabeth C. Carter
+           Lab:                     Purdue Plant and Pest Diagnostic Laboratory
+           Sample:                  X24-E4933C | On June 7, 2024, I collected a variety of vegetation (tree branches) for the PPDL.
+                                         The sample was submitted the same day.
+           Photos:
+                                                 File 149279
+
+06/07/2024 Residue Samples Collected
+           Original Event:         Residue Collection #301581 (24-4-0753 1)
+           Client:                 David Peters
+           Submitted By:           Elizabeth C. Carter
+           Sample:                 24-4-0753 1 | Soil; Grab; 2-4"; Target
+           Sample:                 24-4-0759 6 | Swab (Acetone); Grab; Window; OFF-T
+           Sample:                 24-4-0760 5 | Swab (Acetone); Grab; Window; OFF-T
+           Sample:                 24-4-0754 9 | Veg; Grab; Target
+           Sample:                 24-4-0755 4 | Veg; Comp; OFF-T, Front Yard, Grad1
+           Sample:                 24-4-0756 5 | Veg; Comp; OFF-T, Back Yard, Grad2
+           Sample:                 24-4-0757 7 | Swab (Acetone); Trip Blank
+           Sample:                 24-4-0758 3 | Swab (Acetone); Grab; Siding; OFF-T
+
+06/07/2024 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #861
+           Submitted By:             Elizabeth C. Carter
+           Target Analyte:           Everprex
+           Target Analyte:           powermax
+           Target Analyte:           Enlist one
+           PPLS Labels:              000352-00923-20230131.pdf
+                                        https://www3.epa.gov/pesticides/chem_search/ppls/000352-00923-20230131.pdf
+
+                                             000524-00659-20200317.pdf
+                                               https://www3.epa.gov/pesticides/chem_search/ppls/000524-00659-20200317.pdf
+
+                                             062719-00695-20240125.pdf
+                                               https://www3.epa.gov/pesticides/chem_search/ppls/062719-00695-20240125.pdf
+
+
+06/08/2024 Received External Lab Report
+              The PPDL report stated in part, "Symptoms include leaf cupping, downward leaf curling, stunting, and epinasty. These are
+              suggestive of a growth regulator exposure. No disease or insect issues were observed that would contribute to the present
+              symptoms."
+            Original Event:                  External Lab Report #301618 (X24-E4933C)
+            Submitted By:                    Elizabeth C. Carter
+            Sample:                          X24-E4933C
+            Attachments:                     File 149318; FinalReport_PPDL peters.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qy/1gja/1gsO/CQm/8eOj3CfIAyyQdTg911LhAkXbZuXyFj5
+                                                    KWMy.L2j8Rvc-
+
+
+06/18/2024 Investigator Called Applicator
+            Communication
+                 On June 18, 2024, I contacted Mr. Andy Trumble, the farmer west of the Peters' residence. I explained the situation to him
+                 and told him I would be emailing him a Pesticide Investigation Inquiry and Notice of Inspection.
+            Original Event:                  Investigation Activity (Pesticide) #7500
+            Subject:                         Andy Trumble
+            Submitted By:                    Elizabeth C. Carter
+
+06/18/2024 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #2263
+           Client:                   Andy Trumble
+           Firm Representative:      Andrew Trumble
+           Submitted By:             Elizabeth C. Carter
+           Photos:
+
+
+
+
+                                                 File 152776
+06/18/2024 Investigator Called Farmer
+           Communication
+               On June 18, 2024, I contacted Mr. Craig Sands. Mr. Sands farms approximately 1/2 mile south and west of the Peters'
+               residence. Mr. Sands reported applying Volley Atz, glyphosate, and Seeker on June 3 at 1 PM.
+           Original Event:                     Investigation Activity (Pesticide) #7502
+           Subject:                            Craig Alan Sands
+           Submitted By:                       Elizabeth C. Carter
+
+06/18/2024 Investigator Called Applicator
+           Interaction
+               I spoke with Mr. Wade Berenda on the phone. He reported that Hayden Berenda applied Atrazine and Roundup to the corn
+               field surrounding the Peter's residence on May 31, 2024.
+           Original Event:                     Investigation Activity (Pesticide) #8067
+           Subject:                            Hayden B Berenda
+           Submitted By:                       Elizabeth C. Carter
+
+07/18/2024 Investigator Received Fax/Email from Applicator
+           Investigation Inquiry
+               According to the Pesticide Investigation Inquiry (PII) submitted by Mr. Andrew Trumble, he applied Everprex (EPA reg: 352-
+               923, AI: S-Metolachlor), PowerMax (EPA Reg:524-659, AI: glyphosate), and Enlist One (EPA Reg:62719-695, AI: 2,4-D) to his
+               soybean field on May 12, between 5:39-6:40 PM. He reported the wind was blowing 10 mph from the south/ southwest.
+
+               Questions 27 A-F were all marked "N/A." These questions referenced the date DriftWatch was checked, buffers used, and
+               when the Endangered Species Bulletin was referenced.
+                     Attachments
+
+
+
+
+                                File 152847
+
+                             File 152848; Trumble PII completed.pdf
+                                https://ocm.oisc.purdue.edu/p/f/i/6Qy/1gja/1hoV/DLi/ua3.W.8gHBhlzHqhOZ9o6_hmEuQBjltGNNKjRN2MyrU-
+
+                Inquiry Overview
+                     Certified Applicator Andrew Trumble
+
+                Tank Mix
+                     Product      EPA          Rate
+                     Everprex     352-923      .12
+                     Powermax 524-659          .19
+                     Enlist one 62719-695 .25
+
+                Application Date
+                     Date          Start End
+                     05/12/2024 5:39 6:40
+           Original Event:                     Investigation Activity (Pesticide) #7659
+           Subject:                            Andy Trumble
+           Submitted By:                       Elizabeth C. Carter
+           PPLS Labels:                        000352-00923-20230131.pdf
+                                                  https://www3.epa.gov/pesticides/chem_search/ppls/000352-00923-20230131.pdf
+
+                                               000524-00659-20200317.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/000524-00659-20200317.pdf
+
+                                               062719-00695-20240125.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/062719-00695-20240125.pdf
+
+
+11/26/2024 Received Residue Lab Report Superseded (v1 of 2)
+           Original Event:         Residue Lab Report #315819 (301581-R2944)
+           Submitted By:           SYSTEM
+           Lab Report:             Lab Report 301581-R2944.pdf
+
+12/06/2024 Investigation Activity
+            Activity
+                 This is the sampling scheme used for the investigation.
+                        Attachments
+
+
+
+
+                                File 161573
+
+            Original Event:                    Investigation Activity (Pesticide) #8042
+            Submitted By:                      Elizabeth C. Carter
+
+12/10/2024 Wind Data Researched
+              During the application time (accounting for central time zone), the Kankakee airport reported the wind was blowing
+              approximately 8 to 15 miles per hour out of the southwest. The Rensselaer airport reported the wind was blowing between 8
+              and 16 miles per hour out the the southwest. The applicator reported the wind was blowing 10 mph from the south/
+              southwest. The application field was west/ southwest of the Peters' residence.
+            Kankakee airport ikk
+                 kankakee, Illinois (30 miles NW of site)
+            Rensselaer airport RZL
+                 Rensselaer, Indiana (24 miles NE of site)
+            Attachments
+
+
+
+
+                       File 161588         File 161589
+
+            Original Event:                    Wind Data #236
+            Submitted By:                      Elizabeth C. Carter
+            Date of Weather:                   05/12/2024
+
+12/19/2024 Received Residue Lab Report Current (v2 of 2)
+            Investigatory Summary
+                 The OISC Residue Lab analyzed the samples for 2,4-D and metolachlor. Both active ingredients were found in the vegetation
+                 from the complainant's yard. Additionally the lab analyzed swab samples from the complainant's house. The swabs were
+                 taken from the front(0760), side (0759) and back (0758) of the house. All the swabs had confirmed presence of 2,4-D and
+                 metolachlor.
+           First Page of Lab Report
+
+
+
+
+           Original Event:                   Residue Lab Report #317226 (301581-R2972)
+           Submitted By:                     SYSTEM
+           Lab Report:                       Lab Report 301581-R2972.pdf
+
+01/03/2025 Investigation Activity
+           Everprex
+               Page 3 of the Everprex label states, "When using this product, you must follow the measures contained in the Endangered
+               Species Protection Bulletin for the area in which you are applying the product. You must obtain a Bulletin no earlier than six
+               months before using this product."
+
+               Page 8 states, "Apply pesticides when the potential for drift to adjacent sensitive areas (e.g., residential areas, bodies of water,
+               known habitat for threatened or endangered species, nontarget crops) is minimal (e.g., when wind is blowing away from the
+               sensitive areas.)"
+                     Attachments
+                         File 161876; everprex label.pdf
+                            https://ocm.oisc.purdue.edu/p/f/i/6Qy/1gja/1kxr/G6U/qeSYN15hdK7U0Mh2j3KTfnMi0woKuxKcqSApJYVrQbI-
+
+           Original Event:                   Investigation Activity (Pesticide) #8073
+           Submitted By:                     Elizabeth C. Carter
+           PPLS Labels:                      000352-00923-20240820.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/000352-00923-20240820.pdf
+
+
+01/09/2025 Proposed Judgement; Civil Penalty Assessed
+           Civil Penalty
+               Andy Trumble was cited for violation of section 65(20) of the Indiana Pesticide Use and Application Law for applying a
+               pesticide in a manner that allowed it to drift from the target site in a sufficient quantity to cause an adverse effect to a
+               nontarget site. A civil penalty in the amount of $500.00 was assessed for this violation pursuant to I.C. 15-16-5-66(C)(8).
+               Consideration was given to the fact a general use pesticide was involved and there was an adverse effect. However, the civil
+               penalty was reduced to $400.00. Consideration was also given to the fact Andy Trumble cooperated during the investigation.
+               It should be noted this case was brought to the attention of the Illinois Department of Agriculture regarding possible label
+               violations of the Enlist label regarding the Endangered Species Act.
+            Original Event:                  Judgement #1815
+            Primary:                         Andy Trumble
+            Submitted By:                    George Saxton
+            Legal Citation:                  IC 15-16-5-65(20)
+            Penalty Amount:                  400
+
+02/12/2025 Notice of Proposed Enforcement Mailed to Target
+           Original Event:          Outgoing Mail #3941
+           To:                      Andy Trumble
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7022 2410 0002 6982 7163
+           Enclosed:                Notice of Proposed Enforcement
+           Attachments:             File 164143; PS24-0175 Proposed CIT-CP Mitigated - Andy Trumble 2-12-25.docx
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qy/1gja/1lkH/GHt/cPE1abt1xv1CP64vIZd6t09hB0blCCOC
+                                           5XSDIkLn5dY-
+
+
+03/06/2025 Mail Confirmation Not Received for Target
+              As of 3/6/2025, the certified mail green card has not been returned to OISC. Per USPS tracking there was no access to the
+              delivery location on Februuary 26, 2025.
+            Original Event:                  Compliance Receipt #2779
+            Subject:                         Andy Trumble
+            Submitted By:                    Jacob A. Hatfield
+            USPS:                            7022 2410 0002 6982 7163
+            Attachments:                     File 165537; CM 7022 2410 0002 6982 7163 - Andy Trumble - PS24-0175 - USPS Tracking No
+                                                  Access - 2-26-2025.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qy/1gja/1lSH/H3X/ZVRm2rNMtHoZsTuE1vFWvti1aS0vlCC
+                                                    orXw1iTNUkm8-
+
+
+03/06/2025 Mail Confirmation Assumed for Target
+              As of March 6, 2025, regular mail has not been returned to OISC. It is assumed to have been received.
+            Original Event:                  Compliance Receipt #2780
+            Subject:                         Andy Trumble
+            Submitted By:                    Jacob A. Hatfield
+
+03/06/2025 Judgement; Civil Penalty Assessed
+            Civil Penalty
+                 Andy Trumble was cited for violation of section 65(20) of the Indiana Pesticide Use and Application Law for applying a
+                 pesticide in a manner that allowed it to drift from the target site in a sufficient quantity to cause an adverse effect to a
+                 nontarget site. A civil penalty in the amount of $500.00 was assessed for this violation pursuant to I.C. 15-16-5-66(C)(8).
+                 Consideration was given to the fact a general use pesticide was involved and there was an adverse effect. However, the civil
+                 penalty was reduced to $400.00. Consideration was also given to the fact Andy Trumble cooperated during the investigation.
+                 It should be noted this case was brought to the attention of the Illinois Department of Agriculture regarding possible label
+                 violations of the Enlist label regarding the Endangered Species Act.
+            Original Event:                  Judgement #1890
+            Primary:                         Andy Trumble
+            Submitted By:                    George Saxton
+            Legal Citation:                  IC 15-16-5-65(20)
+            Penalty Amount:                  400
+
+03/12/2025 Notice of Enforcement Mailed to Target
+           Original Event:         Outgoing Mail #4053
+           To:                     Andy Trumble
+           Submitted By:           Jacob A. Hatfield
+           USPS:                   7020 3160 0001 0012 6391
+           Enclosed:               Notice of Enforcement
+           Attachments:            File 165884; PS24-0175 Final CIT-CP Mitigated - Andy Trumble 3-12-25.docx
+                                      https://ocm.oisc.purdue.edu/p/f/i/6Qy/1gja/1m2f/H9y/HdoYi3AwXsDPta3N7ze7IFcUFVHOPY
+                                          bshbGBG3nUqLA-
+
+
+03/20/2025 Received Mail Confirmation for Target
+           Original Event:          Compliance Receipt #2819
+           Subject:                 Andy Trumble
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7020 3160 0001 0012 6391
+           Received:                03/20/2025
+           Attachments:
+                                             File 167329; CM 7020 3160 0001 0012 6391 - Andy Trumble - PS24-0175 - Received 3-20-
+                                                  2025.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qy/1gja/1msX/HwR/TlSlG1Qdav_xZi0Sn4QqJyBBPCimk9.i
+                                                    hIFbWM_JyGQ-
+
+
+05/15/2025 Penalty Payment Not Received for Target
+              As of today, OISC has not received the $400.00 mitigated civil penalty assessed on this case and there has been no contact
+              from Andy Trumble. The civil penalty will be forwarded to collections for the unmitigated amount of $500.00.
+             Original Event:                 Compliance Receipt #2890
+             Subject:                        Andy Trumble
+             Submitted By:                   Joni D. Herman
+             Payment Expected:               $400.00
+             Payment Received:               $0
+
+05/15/2025 Sent to Collections
+              As of 5/15/2025, Andy Trumble had not paid the civil penalty on this case. The case was closed and forwarded to collections
+              for the unmitigated civil penalty amount of $500.00.
+             Original Event:                 Compliance Activity #2447
+             Primary:                        Andy Trumble
+             Agency:                         Purdue Receivables & Collections
+             Entered By:                     Joni D. Herman
+             Submitted By:                   George Saxton
+
+05/15/2025 Notice of Case Closure Mailed to Target
+              Notification of case closure and forward to collections. Sent via USPS-regular mail.
+             Original Event:                 Outgoing Mail #4243
+             To:                             Andy Trumble
+             Submitted By:                   Joni D. Herman
+             Enclosed:                       Notice of Case Closure
+             Attachments:                    File 170856; PS24-0175 Case Closed-Fwd. Collections ~ Andy Trumble 5.15.2025.docx
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qy/1gja/1nU4/IrK/idaulExzkv7FFyk6.1PRNYneGMpDV.L1_
+                                                    p4emzEwpkY-
+
+
+05/15/2025 Notice of Case Closure Mailed to Complainant
+              Notification of case closure. Sent via both USPS regular mail and email.
+             Original Event:                 Outgoing Mail #4244
+             To:                             David Peters
+             Submitted By:                   Joni D. Herman
+             Enclosed:                       Notice of Case Closure
+             Attachments:                    File 170864; PS24-0175 Case Closed Letter ~ David Peters 5.15.2025.docx
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qy/1gja/1nU5/IrS/NCrYodt4yzX9D2enVf568z25fp9N6t00iS
+                                                    wyEDK9OFk-
+
+                                             File 170886; PS24-0175 Email & Delivery Receipt~David Peters~Case Closed 5.15.25.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qy/1gja/1nU5/Ise/GOiTKUX0bGwnmcrX..xmD8uDAY15kW
+                                                    f1TkmgytkX4OM-
+
+
+07/21/2025 Received Penalty Payment for Target
+              Civil penalty payment received from client prior to documentation for the case being sent to collections. Collection
+              proceedings terminated.
+             Original Event:                 Compliance Receipt #2960
+             Subject:                        Andy Trumble
+             Submitted By:                   Joni D. Herman
+             Payment Expected:               $500.00
+             Payment Received:               $500.00
+             Attachments:                    File 181461; PS24-0175 Andy Trumble - CP Recd. 7-21-25.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qy/1gja/1qFM/LcN/vxvBqRkdKA9HgHTbClAJTetXVq1yQn
+                                                    cB7h29UIfZVtI-
+
+
+09/05/2025 Notice Mailed to Target
+              Confirmation of OISC receiving the civil penalty payment and the collection process being terminated.
+             Original Event:                 Outgoing Mail #4554
+             To:                             Andy Trumble
+             Submitted By:                   Joni D. Herman
+             Enclosed:                       Notice
+             Attachments:
+                                             File 181462; PS24-0175 Andy Trumble ~ CP Received - Collections Terminated 9.5.2025.docx
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qy/1gja/1qFN/LcO/IJ1btCpEevYmDq6D5xiOPcak1QNyWu
+                                                    65sNgkaTj5ao4-
+
+
+  09/05/2025 Notice Mailed to Complainant
+                Documentation of updated case report acknowledging receipt of CP payment from Andy Trumble & collection process being
+                terminated.
+              Original Event:                Outgoing Mail #4555
+              To:                            David Peters
+              Submitted By:                  Joni D. Herman
+              Enclosed:                      Notice
+              Attachments:                   File 181468; PS24-0175 David Peters ~ Updated Case Report 9.5.25.docx
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qy/1gja/1qFP/LcU/XlFLhar5IztBkLHe_alXZlSIeucXsBXNtx
+                                                    S2mY0uVhI-
+
+                                             File 181478; PS24-0175 Email & Del.Recpt. to David Peters RE Updated Report 9.5.25.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qy/1gja/1qFP/Ld4/2gAXJVZnUQuhxvPWLNnf.wSwrJtZ_Q
+                                                    cRqKHKGf6Uqao-
+
+
+
+Chain of Custody
+  06/07/2024 Sample 24-4-0753 1
+             Original Event:                 Chain of Custody #12943 (24-4-0753 1)
+             06/07/2024 10:31:               Sample Collected by Elizabeth C. Carter (Intact)
+             06/10/2024 14:47:               Sample Delivered to Kylo (Intact)
+             06/11/2024 12:21:               Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/07/2024 Sample 24-4-0754 9
+             Original Event:                 Chain of Custody #12944 (24-4-0754 9)
+             06/07/2024 10:31:               Sample Collected by Elizabeth C. Carter (Intact)
+             06/10/2024 14:47:               Sample Delivered to Kylo (Intact)
+             06/11/2024 12:21:               Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/07/2024 Sample 24-4-0755 4
+             Original Event:                 Chain of Custody #12945 (24-4-0755 4)
+             06/07/2024 10:31:               Sample Collected by Elizabeth C. Carter (Intact)
+             06/10/2024 14:47:               Sample Delivered to Kylo (Intact)
+             06/11/2024 12:21:               Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/07/2024 Sample 24-4-0756 5
+             Original Event:                 Chain of Custody #12946 (24-4-0756 5)
+             06/07/2024 10:31:               Sample Collected by Elizabeth C. Carter (Intact)
+             06/10/2024 14:47:               Sample Delivered to Kylo (Intact)
+             06/11/2024 12:21:               Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/07/2024 Sample 24-4-0757 7
+             Original Event:                 Chain of Custody #12947 (24-4-0757 7)
+             06/07/2024 10:31:               Sample Collected by Elizabeth C. Carter (Intact)
+             06/10/2024 14:47:               Sample Delivered to Kylo (Intact)
+             06/11/2024 12:21:               Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/07/2024 Sample 24-4-0758 3
+             Original Event:                 Chain of Custody #12948 (24-4-0758 3)
+             06/07/2024 10:31:               Sample Collected by Elizabeth C. Carter (Intact)
+             06/10/2024 14:47:               Sample Delivered to Kylo (Intact)
+             06/11/2024 12:21:               Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/07/2024 Sample 24-4-0759 6
+             Original Event:                 Chain of Custody #12949 (24-4-0759 6)
+             06/07/2024 10:31:               Sample Collected by Elizabeth C. Carter (Intact)
+             06/10/2024 14:47:               Sample Delivered to Kylo (Intact)
+             06/11/2024 12:21:               Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/07/2024 Sample 24-4-0760 5
+             Original Event:                 Chain of Custody #12950 (24-4-0760 5)
+             06/07/2024 10:31:               Sample Collected by Elizabeth C. Carter (Intact)
+             06/10/2024 14:47:               Sample Delivered to Kylo (Intact)
+             06/11/2024 12:21:               Delivery Affirmed by Vicki L. Vauters (Intact)
+Outstanding Holds (as of 11/17/2026)
+No holds found
+
+
+                 This record was generated on November 17, 2026, 03:08 PM EST. Information displayed may contain errors or omissions.
+                                  Official records may only be obtained directly from the Office of Indiana State Chemist.
+

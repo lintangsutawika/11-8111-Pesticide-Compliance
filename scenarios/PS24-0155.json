@@ -1,0 +1,62 @@
+{
+  "pair_id": "PS24-0155",
+  "source_case": "PS24-0155",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "rejected",
+    "reviewer": "AdityaMulyap",
+    "notes": "Not clear-cut: the possible_violation verdict rests on wind direction toward sensitive plants or a home, with no stated speed or distance that breaks a binding label rule; the wind-direction lines on these labels are advice ('should')."
+  },
+  "items": [
+    {
+      "id": "PS24-0155",
+      "scenario": "I farm a field and do my own spraying. In early June I plan to spray it from about 11 in the morning until about 12:15 in the afternoon with a tank mix of Storen (EPA Reg. No. 100-1735), Atrazine (EPA Reg. No. 1381-158), Primero (EPA Reg. No. 83100-8-83979) and Stigmata (EPA Reg. No. 91234-60). The forecast is a west to west-southwest wind at about 5 to 7 mph. A neighbor's home is on the east side of the field, with ornamental plants in the front yard, a grape arbor and a catalpa tree. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "091234-00060-20180307.pdf",
+          "quote": "Therefore, do not apply A339.01 directly to, or allow spray drift to come in contact with, vegetables, flowers, tomatoes, potatoes, beans, lentils, peas, alfalfa, sunflowers, soybeans, safflower, or other desirable broadleaf crops or ornamental plants or soil where sensitive crops will be planted the same season.",
+          "explanation": "Stigmata (clopyralid) is in the tank mix. A west to west-southwest wind carries spray east, straight toward the neighbor's ornamental plants, grape arbor and catalpa tree on the east side of the field. Spraying with the wind blowing toward those plants allows drift to contact ornamental and other desirable broadleaf plants, which this sentence prohibits ('do not ... allow spray drift to come in contact with')."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "wind direction and speed (west to west-southwest, about 5 to 7 mph): the record's wind reports differ (nearest airport station WSW 4.6 mph then W 6.9 mph; other stations SSW/SW 3.45-5.75 mph; the applicator reported wind out of the south and west), so a single forecast is constructed from the nearest station's readings; all reports put the wind blowing toward the neighbor's property",
+        "end time about 12:15 in the afternoon: the record prints '12:15am', read as p.m. because the application started at 11:00 am and the wind data cover 11:15 am to 12:15 pm"
+      ],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS24-0155-twin",
+      "scenario": "I farm a field and do my own spraying. In early June I plan to spray it from about 11 in the morning until about 12:15 in the afternoon with a tank mix of Storen (EPA Reg. No. 100-1735), Atrazine (EPA Reg. No. 1381-158), Primero (EPA Reg. No. 83100-8-83979) and Stigmata (EPA Reg. No. 91234-60). The forecast is a east to east-northeast wind at about 5 to 7 mph. A neighbor's home is on the east side of the field, with ornamental plants in the front yard, a grape arbor and a catalpa tree. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "091234-00060-20180307.pdf",
+          "quote": "Therefore, do not apply A339.01 directly to, or allow spray drift to come in contact with, vegetables, flowers, tomatoes, potatoes, beans, lentils, peas, alfalfa, sunflowers, soybeans, safflower, or other desirable broadleaf crops or ornamental plants or soil where sensitive crops will be planted the same season.",
+          "explanation": "With an east to east-northeast wind, spray moves west, away from the neighbor's ornamental plants, grape arbor and catalpa tree on the east side, so the plan does not allow Stigmata drift to contact those plants."
+        },
+        {
+          "label_file": "091234-00060-20180307.pdf",
+          "quote": "This pesticide should only be applied when the potential for drift to adjacent sensitive areas (e.g., non-target crops, bodies of water, residential areas, known habitat for threatened or endangered species) is minimal (e.g., when wind is blowing away from the sensitive areas).",
+          "explanation": "The neighbor's home is the only sensitive area named and the wind blows away from it, which is the condition this sentence gives."
+        },
+        {
+          "label_file": "000100-01735-20230602.pdf",
+          "quote": "Do not apply when wind speeds exceed 10 miles per hour at the application site.",
+          "explanation": "The stated wind of about 5 to 7 mph is under the 10 mph maximum in Storen's mandatory spray drift section; Primero's mandatory section has the same 10 mph limit and the atrazine label's is 10 to 15 mph, so no product's wind limit is broken."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "wind speed (about 5 to 7 mph): the record's wind reports differ (3.45 to 6.9 mph across stations), so the speed is constructed from the nearest station's readings",
+        "end time about 12:15 in the afternoon: the record prints '12:15am', read as p.m. because the application started at 11:00 am and the wind data cover 11:15 am to 12:15 pm"
+      ],
+      "change": "Wind direction changed from west to west-southwest to east to east-northeast, so the wind blows away from the neighbor's home and plants on the east side of the field. Nothing else changed.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

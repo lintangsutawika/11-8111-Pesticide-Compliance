@@ -1,0 +1,238 @@
+                     This record was generated on November 30, 2026, 10:20 AM EST. Information displayed may contain errors or omissions.
+                                      Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS23-0223
+    Agency          Office of Indiana State Chemist
+
+  Department        Pesticide
+
+   Originated       06/25/2023
+
+  Assigned To       Aaron P. Kreider
+
+     Status         Closed
+
+
+Involved Parties
+               Complainant             Gary Tilford
+              Respondent               Indianapolis, IN 46240
+
+               Respondent              Unknown
+
+
+Overviews
+  01/29/2024 Investigation Summary
+             The report from the OISC residue lab shows fipronil was found in the sample of Mr. Tilford's bees. The report from the OISC
+             residue lab shows that fipronil was not found inside, or on the outside of the hive boxes. Based on the evidence, Mr. Tilford's hive
+             most likely came in contact with fipronil while out foraging. The amount of fipronil detected in the sample of bees is most likely
+             what caused the bee kill that led to Mr. Tilford's complaint.
+                 Submitted By:                     Aaron P. Kreider
+                 Role:                             Investigator
+
+  01/30/2024 Disposition Summary
+             No violation of the Indiana Pesticide Use and Application Law was documented at this time.
+                 Submitted By:                     George Saxton
+                 Role:                             Compliance Officer
+
+
+Chronology of Events
+  06/24/2023 Intake Referral Filed
+                 Complainant stated he has had a bee kill in one of his hives. The dead bees show symptoms of pesticide poisoning such as
+                 dieing with their tongues sticking out.
+                 Original Event:                   Intake Referral (Pesticide) #3100
+                 Complainant:                      Gary Tilford
+                 Respondent:                       Unknown
+                 Submitted By:                     Joseph D. Becovitz
+                 Assigned To:                      Aaron P. Kreider
+
+  06/25/2023 Case Created
+             Original Event:                       Case PS23-0223
+             Submitted By:                         Joseph D. Becovitz
+             Assigned To:                          Aaron P. Kreider
+
+  06/28/2023 Investigator Called Complainant
+                 Communication
+                     On June 28, 2023, I spoke with Gary Tilford regarding his complaint. He stated on June 14, 2023, he began to experience a
+                     bee kill with one of his two hives. He spoke with a local bee dealer and the bee dealer told him his situation sounded like
+                     poisoning and that he should contact OISC. Mr. Tilford stated he saw someone spraying the HOA next to him but did not
+                     believe that application directly drifted onto his bee hive. He also stated he has not seen the local health department spraying
+                     for mosquitos by his house this year. Mr. Tilford stated he had not treated his hive for varroa mites since he only found 2 mites
+                     during his last inspection.
+                 Original Event:                   Investigation Activity (Pesticide) #6702
+                 Subject:                          Gary Tilford
+                 Submitted By:                     Aaron P. Kreider
+
+  06/30/2023 Investigator Met with Complainant
+Interaction
+   On June 30, 2023, I met Mr. Tilford at his residence. I had him show me where his affected hive was located. Mr. Tilford
+   informed me he has spoken with his neighbor to the north of his property and they do not use pesticides on their property
+   because they do not want to harm his bees. He stated he was unsure whether or not his neighbor to the south has used
+   pesticides on their property. Mr. Tilford provided photographs and videos he collected of his bees dying. He also provided a
+   log of all activity dealing with the affected hive.
+         Attachments
+             File 134060; Hive Activity Log (Tilford).pdf
+                https://ocm.oisc.purdue.edu/p/f/i/6QL/18Br/1ag2/ySg/wT2GlX0T4NC666Jr_K5wgN6qQkJ0hlzpcbZT0TK2C38-
+
+Photographs
+   During my on-site investigation, I collected the following photographs. Figures 1-3 show the hive location and the bee colony.
+         Figure 1 (File 133941)
+
+
+
+
+         Figure 2 (File 133942)
+         Figure 3 (File 133943)
+
+
+
+
+         Figure 4 (File 133945)
+
+
+
+
+         Attachments
+             File 133937; DSC_0001.JPG
+             File 133938; DSC_0002.JPG
+             File 133939; DSC_0003.JPG
+             File 133940; DSC_0004.JPG
+             File 133944; DSC_0008.JPG
+             File 133946; DSC_0010.JPG
+             File 133947; DSC_0011.JPG
+             File 133948; DSC_0012.JPG
+Photographs
+   The following are the photographs and videos Mr. Tilford provided during my on-site investigation. He believes these
+   photographs and videos show the pesticide poisoning symptoms that caused his complaint.
+                      Attachments
+
+
+
+
+                             File 133981        File 133982          File 133983      File 133984   File 133985   File 133986
+
+
+
+
+                             File 133987        File 133988
+
+           Original Event:                 Investigation Activity (Pesticide) #6703
+           Subject:                        Gary Tilford
+           Submitted By:                   Aaron P. Kreider
+
+06/30/2023 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #1784
+           Client:                   Gary Tilford
+           Firm Representative:      Gary Tilford
+           Submitted By:             Aaron P. Kreider
+           Attachments:              File 134001; NOI (G. Tilford).pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6QL/18Br/1agd/yRj/lEJ3Kif6_cHANzBB1sMjThnbKNbaJp3T
+                                            nHRcCkLF0YE-
+
+
+06/30/2023 Sample Collection Diagram
+           Activity
+               This diagram shows the locations where samples were collected.
+                      Sample Collection Diagram (File 134056)
+
+
+
+
+           Original Event:                 Investigation Activity (Pesticide) #6705
+           Submitted By:                   Aaron P. Kreider
+
+06/30/2023 Residue Samples Collected
+            Original Event:                 Residue Collection #271847 (23-4-0421 9)
+            Client:                         Gary Tilford
+            Submitted By:                   Aaron P. Kreider
+            Sample:                         23-4-0421 9 | Swab (Acetone); Grab; Hive Lid Outside; OFF-T, Back Yard
+            Sample:                         23-4-0422 6 | Swab (Acetone); Grab; Hive Frame Inside; OFF-T, Back Yard
+            Sample:                         23-4-0423 5 | Swab (Acetone); Ctrl; Rear Garage Door; OFF-T, Back Yard
+            Sample:                         23-4-0424 2 | Pollinator; Grab; Comp Collected 062423; OFF-T, Back Yard
+            Sample:                         23-4-0425 7 | Swab (Acetone); Trip Blank
+
+06/30/2023 Investigator Met with Anonymous Subject
+            Communication
+                On June 30, 2023, I spoke with Mr. Tilford's neighbor to the south. She stated there have been no mosquito control
+                applications on her property.
+            Original Event:                 Investigation Activity (Pesticide) #6706
+            Submitted By:                   Aaron P. Kreider
+
+06/30/2023 Investigator Called Anonymous Subject
+            Communication
+                On June 30, 2023, I spoke with the Pennwood North HOA President. She stated the application Mr. Tilford witnessed to the
+                HOA property consisted of weed control and fertilization. She informed me she has not hired anyone to perform mosquito
+                control applications.
+            Original Event:                 Investigation Activity (Pesticide) #6707
+            Submitted By:                   Aaron P. Kreider
+
+06/30/2023 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #738
+           Submitted By:             Aaron P. Kreider
+
+01/11/2024 Received Residue Lab Report Current
+           First Page of Lab Report
+
+
+
+
+            Original Event:                 Residue Lab Report #286937 (271847-R2092)
+            Submitted By:                   SYSTEM
+            Lab Report:                     Lab Report 271847-R2092.pdf
+
+01/30/2024 Case Closed; No Violation
+              No violation of the Indiana Pesticide Use and Application Law was documented at this time.
+             Original Event:                   Compliance Activity #2021
+             Primary:                          Gary Tilford
+             Submitted By:                     George Saxton
+
+  01/30/2024 Notice of Case Closure Mailed to Complainant
+             Original Event:          Outgoing Mail #3068
+             To:                      Gary Tilford
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 140185; PS23-0223 - Gary Tilford - Case Closed Letter 1-30-2024.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6QL/18Br/1cEI/At3/tDygE.YpIeR4J4KadsBTH88kuWYuAGY
+                                             hq62hooB9g6I-
+
+
+
+Chain of Custody
+  06/30/2023 Sample 23-4-0421 9
+             Original Event:                   Chain of Custody #7479 (23-4-0421 9)
+             06/30/2023 14:00:                 Sample Collected by Aaron P. Kreider (Intact)
+             07/03/2023 16:24:                 Sample Delivered to Vicki L. Vauters (Intact)
+             07/03/2023 16:24:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/30/2023 Sample 23-4-0422 6
+             Original Event:                   Chain of Custody #7480 (23-4-0422 6)
+             06/30/2023 14:00:                 Sample Collected by Aaron P. Kreider (Intact)
+             07/03/2023 16:24:                 Sample Delivered to Vicki L. Vauters (Intact)
+             07/03/2023 16:24:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/30/2023 Sample 23-4-0423 5
+             Original Event:                   Chain of Custody #7481 (23-4-0423 5)
+             06/30/2023 14:00:                 Sample Collected by Aaron P. Kreider (Intact)
+             07/03/2023 16:24:                 Sample Delivered to Vicki L. Vauters (Intact)
+             07/03/2023 16:24:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/30/2023 Sample 23-4-0424 2
+             Original Event:                   Chain of Custody #7482 (23-4-0424 2)
+             06/30/2023 14:00:                 Sample Collected by Aaron P. Kreider (Intact)
+             07/03/2023 16:24:                 Sample Delivered to Vicki L. Vauters (Intact)
+             07/03/2023 16:24:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/30/2023 Sample 23-4-0425 7
+             Original Event:                   Chain of Custody #7483 (23-4-0425 7)
+             06/30/2023 14:00:                 Sample Collected by Aaron P. Kreider (Intact)
+             07/03/2023 16:24:                 Sample Delivered to Vicki L. Vauters (Intact)
+             07/03/2023 16:24:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 11/30/2026)
+No holds found
+
+
+                 This record was generated on November 30, 2026, 10:20 AM EST. Information displayed may contain errors or omissions.
+                                  Official records may only be obtained directly from the Office of Indiana State Chemist.
+

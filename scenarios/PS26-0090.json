@@ -1,0 +1,62 @@
+{
+  "pair_id": "PS26-0090",
+  "source_case": "PS26-0090",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "approved",
+    "reviewer": "AdityaMulyap",
+    "notes": "Approved after Opus pre-review."
+  },
+  "items": [
+    {
+      "id": "PS26-0090",
+      "scenario": "I'm a registered technician with a tree service company doing commercial vegetation work in east-central Indiana. In early April, from 7:30 in the morning to 5:00 in the afternoon, I'll spray vegetation on the banks of a ditch line that runs north-south beside a walkway in town. There is standing water in the ditch. The tank mix is Milestone (EPA Reg. No. 62719-519) at 5 oz per 100 gallons, Garlon 4 Ultra (EPA Reg. No. 62719-527) at 1.5 gallons per 100 gallons of water and Polaris (EPA Reg. No. 228-534) at 16 oz per 100 gallons. I'll work up the bank with the ditch behind me. The wind is forecast from the northwest at 10 mph at the start, rising to 15 mph by the end. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "062719-00527-20190923.pdf",
+          "quote": "This pesticide is toxic to fish. Do not apply directly to water, to areas where surface water is present, or to intertidal areas below the mean high water mark.",
+          "explanation": "Garlon 4 Ultra, Environmental Hazards. The ditch line being treated has standing water in it, so it is an area where surface water is present."
+        },
+        {
+          "label_file": "062719-00527-20190923.pdf",
+          "quote": "It is permissible to treat non-irrigation ditch banks, seasonally dry wetlands (such as flood plains, deltas, marshes, swamps, or bogs) and transitional areas between upland and lowland sites where surface water is not present except in isolated pockets due to uneven or unlevel conditions.",
+          "explanation": "Garlon 4 Ultra allows ditch bank treatment only where surface water is not present except in isolated pockets. The item describes standing water in the ditch itself, so the ditch-bank use is not permitted as planned. The forecast rise to 15 mph also exceeds the 10 mph Polaris limit for ground boom application."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "'per 100 gallons' for Milestone and Polaris - the record lists their rates as '5oz per 100' and '16oz per 100' without the unit; Garlon 4 Ultra is listed as '1.5 gal per 100 water'",
+        "ditch runs north-south - the record says the ditch was dammed at its north and south ends about 50 yards apart, which implies a north-south run"
+      ],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS26-0090-twin",
+      "scenario": "I'm a registered technician with a tree service company doing commercial vegetation work in east-central Indiana. In early April, from 7:30 in the morning to 5:00 in the afternoon, I'll spray vegetation on the banks of a ditch line that runs north-south beside a walkway in town. The ditch is dry, with no standing water. The tank mix is Milestone (EPA Reg. No. 62719-519) at 5 oz per 100 gallons, Garlon 4 Ultra (EPA Reg. No. 62719-527) at 1.5 gallons per 100 gallons of water and Polaris (EPA Reg. No. 228-534) at 16 oz per 100 gallons. I'll work up the bank with the ditch behind me. The wind is forecast from the northwest at 10 mph at the start, staying at 10 mph through the end. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "062719-00527-20190923.pdf",
+          "quote": "It is permissible to treat non-irrigation ditch banks, seasonally dry wetlands (such as flood plains, deltas, marshes, swamps, or bogs) and transitional areas between upland and lowland sites where surface water is not present except in isolated pockets due to uneven or unlevel conditions.",
+          "explanation": "The ditch is dry with no standing water, so its banks are non-irrigation ditch banks where surface water is not present, which Garlon 4 Ultra permits; Milestone and Polaris also list non-irrigation ditch banks as use sites."
+        },
+        {
+          "label_file": "000228-00534-20181009.pdf",
+          "quote": "Applications with wind speeds greater than 10 mph are prohibited.",
+          "explanation": "Polaris, Ground Boom Application. The wind stays at 10 mph, which is not greater than 10 mph, and it is under the Milestone 15 mph limit, so the stated weather is within the labels."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "'per 100 gallons' for Milestone and Polaris - the record lists their rates as '5oz per 100' and '16oz per 100' without the unit; Garlon 4 Ultra is listed as '1.5 gal per 100 water'",
+        "ditch runs north-south - the record says the ditch was dammed at its north and south ends about 50 yards apart, which implies a north-south run"
+      ],
+      "change": "The ditch changed from having standing water to being dry with no standing water, and the end-of-day wind forecast changed from rising to 15 mph to staying at 10 mph (so it never exceeds the 10 mph Polaris ground-boom limit). Everything else is unchanged.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

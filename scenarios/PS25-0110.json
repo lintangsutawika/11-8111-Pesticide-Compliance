@@ -1,0 +1,62 @@
+{
+  "pair_id": "PS25-0110",
+  "source_case": "PS25-0110",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "rejected",
+    "reviewer": "AdityaMulyap",
+    "notes": "Proceed item relies on a forest northwest of the field, which is not in the record and not listed as constructed. The 1.54 pt 2,4-D rate is legal only if the field is fallow, which the item does not say."
+  },
+  "items": [
+    {
+      "id": "PS25-0110",
+      "scenario": "I'm a certified applicator, and in late April I plan to spray a farm field in a rural part of south central Indiana. The tank mix is Cornerstone Plus (EPA Reg. No. 1381-192) at a rate of 32.89 oz, 2,4-D LV6 (EPA Reg. No. 1381-250) at a rate of 1.54 pints, and Zidua SC (EPA Reg. No. 7969-374) at a rate of 2.63 oz. I'll spray from 2:16 to 2:44 in the afternoon. The forecast is a south-southwest wind at 7 mph around 2:15 and 9 mph around 2:35. A neighbor's classified forest lies to the northwest of the field. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "007969-00374-20250318.pdf",
+          "quote": "DO NOT apply when wind speeds exceed 10 miles per hour at the application site.",
+          "explanation": "Zidua SC Mandatory Spray Drift Management (the same bullet appears under both Aerial Applications and Ground Applications). The planned wind of 7 mph rising to 9 mph stays at or under 10 mph, so the Zidua SC wind limit is met."
+        },
+        {
+          "label_file": "001381-00250-20171213.pdf",
+          "quote": "Do not apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for non-target species, non-target crops) within 250 feet downwind.",
+          "explanation": "For 2,4-D LV6, the 7 to 9 mph wind is under 15 mph. A south-southwest wind blows toward the north-northeast, so the neighbor's forest to the northwest is not downwind of the field and no stated sensitive area lies downwind."
+        },
+        {
+          "label_file": "001381-00192-20201201.pdf",
+          "quote": "The pesticide must only be applied when the potential for drift to adjacent sensitive areas (e.g., residential areas, bodies of water, known habitat for threatened or endangered species, non-target crops) is minimal (e.g., when wind is blowing away from the sensitive areas).",
+          "explanation": "For Cornerstone Plus, the south-southwest wind blows away from the forest to the northwest, which is the label's example of minimal drift potential. The item names no crop. All three stated rates fit labeled uses for a field between crops: 2,4-D LV6 fallow ground allows up to 2.8 pints per acre, Zidua SC fallow allows 1.75 to 6.5 fl oz per acre, and 32.89 oz of Cornerstone Plus is about 1 quart per acre."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "wind direction south-southwest — the record's reports differ: the applicator's form says the wind was out of the south, the airport data (about 5 miles away) shows south-southwest, and the investigator's note says southwest",
+        "weather given as a forecast — the record gives airport readings at 2:15 pm and 2:35 pm on the application day"
+      ],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS25-0110-twin",
+      "scenario": "I'm a certified applicator, and in late April I plan to spray a farm field in a rural part of south central Indiana. The tank mix is Cornerstone Plus (EPA Reg. No. 1381-192) at a rate of 32.89 oz, 2,4-D LV6 (EPA Reg. No. 1381-250) at a rate of 1.54 pints, and Zidua SC (EPA Reg. No. 7969-374) at a rate of 2.63 oz. I'll spray from 2:16 to 2:44 in the afternoon. The forecast is a south-southwest wind at 12 mph around 2:15 and 14 mph around 2:35. A neighbor's classified forest lies to the northwest of the field. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "007969-00374-20250318.pdf",
+          "quote": "DO NOT apply when wind speeds exceed 10 miles per hour at the application site.",
+          "explanation": "Zidua SC Mandatory Spray Drift Management (the same bullet appears under both Aerial Applications and Ground Applications, so it applies whatever the equipment). The forecast wind of 12 mph rising to 14 mph exceeds 10 mph for the whole job, so the Zidua SC in this tank mix cannot be applied in these conditions."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "wind direction south-southwest — the record's reports differ: the applicator's form says the wind was out of the south, the airport data (about 5 miles away) shows south-southwest, and the investigator's note says southwest",
+        "weather given as a forecast — the record gives airport readings at 2:15 pm and 2:35 pm on the application day"
+      ],
+      "change": "Wind speeds raised from 7 mph and 9 mph to 12 mph and 14 mph. Nothing else changed.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

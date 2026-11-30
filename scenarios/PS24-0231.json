@@ -1,0 +1,60 @@
+{
+  "pair_id": "PS24-0231",
+  "source_case": "PS24-0231",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "approved",
+    "reviewer": "AdityaMulyap",
+    "notes": "Approved after Opus pre-review."
+  },
+  "items": [
+    {
+      "id": "PS24-0231",
+      "scenario": "I own a farm field in a rural area of southwestern Indiana, and in late June, now that the wheat has been harvested, I'm going to spray the fence row along the property line to help out the farmer who works the field. I'll use AgSaver Glyphosate 53.8% (EPA Reg. No. 83772-12). My fence row sprayer is a large tank with three nozzles pulled behind a tractor: the left and right nozzles sit about 4 feet off the ground and spray sideways in a flat fan about 10 feet out, and the center nozzle sprays straight back. On the pass along the neighbor's property line, all three nozzles will be spraying. The neighbor's lawn and several trees, including sassafras, are directly next to the field along that line. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "083772-00012-20191231.pdf",
+          "quote": "Do not allow the herbicide solution to mist, drip, drift, or splash onto desirable vegetation since minute quantities of this product can cause severe damage or destruction to the crop, plants, or other areas on which treatment was not intended.",
+          "explanation": "With all three nozzles on during the pass along the property line, the side nozzle facing the neighbor sprays horizontally about 10 feet out, past the line and onto the neighbor's lawn and trees that sit directly next to the field. That puts the herbicide solution onto desirable vegetation, which the label prohibits."
+        },
+        {
+          "label_file": "083772-00012-20191231.pdf",
+          "quote": "AVOID CONTACT OF HERBICIDE WITH FOLIAGE, STEMS, EXPOSED NON-WOODY ROOTS OR FRUIT OF CROPS (EXCEPT AS SPECIFIED FOR INDIVIDUAL ROUNDUP READY® CROPS), DESIRABLE PLANTS AND TREES BECAUSE SEVERE INJURY OR DESTRUCTION MAY RESULT.",
+          "explanation": "Supports the same point: the neighbor's turf and sassafras and other trees are desirable plants and trees that the yard-side nozzle would spray directly."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "timing (late June) - the record gives no application date; the complaint was filed at the end of June about a recently harvested wheat field, so late June is inferred"
+      ],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS24-0231-twin",
+      "scenario": "I own a farm field in a rural area of southwestern Indiana, and in late June, now that the wheat has been harvested, I'm going to spray the fence row along the property line to help out the farmer who works the field. I'll use AgSaver Glyphosate 53.8% (EPA Reg. No. 83772-12). My fence row sprayer is a large tank with three nozzles pulled behind a tractor: the left and right nozzles sit about 4 feet off the ground and spray sideways in a flat fan about 10 feet out, and the center nozzle sprays straight back. On the pass along the neighbor's property line, only the center nozzle will be spraying, back toward the field and away from the neighbor's property, with the left and right nozzles shut off. The neighbor's lawn and several trees, including sassafras, are directly next to the field along that line. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "083772-00012-20191231.pdf",
+          "quote": "Do not allow the herbicide solution to mist, drip, drift, or splash onto desirable vegetation since minute quantities of this product can cause severe damage or destruction to the crop, plants, or other areas on which treatment was not intended.",
+          "explanation": "With the side nozzles shut off and only the center nozzle spraying back toward the field, no spray is aimed past the property line at the neighbor's lawn or trees, so the plan keeps the solution off desirable vegetation. No wind or other drift condition is stated."
+        },
+        {
+          "label_file": "083772-00012-20191231.pdf",
+          "quote": "USE DIRECTIONS: Use this product to control annual weeds, perennial weeds and woody brush which are found in any part of the farmstead, including building foundations, along and in fences, in dry ditches and canals, along ditchbanks, farm roads, and shelterbelts, prior to landscape plantings and equipment storage areas.",
+          "explanation": "Non-crop uses around the farmstead: vegetation along fences on the farm is a listed use. The label also allows post-harvest application after cereal crops, so treating the fence row of the harvested wheat field is on label."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "timing (late June) - the record gives no application date; the complaint was filed at the end of June about a recently harvested wheat field, so late June is inferred"
+      ],
+      "change": "On the pass along the neighbor's property line, only the center nozzle sprays (back toward the field, away from the neighbor's property) with the left and right nozzles shut off, instead of all three nozzles spraying. This is the setup the applicator in the record meant to use. Nothing else changed.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

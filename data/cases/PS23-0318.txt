@@ -1,0 +1,428 @@
+                    This record was generated on November 30, 2026, 10:35 AM EST. Information displayed may contain errors or omissions.
+                                     Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS23-0318
+    Agency         Office of Indiana State Chemist
+
+  Department       Pesticide
+
+   Originated      08/26/2023
+
+  Assigned To      Andrew R. Roth
+
+     Status        Closed
+
+
+Involved Parties
+              Complainant             Daniel Patten
+                                      Fort Wayne, IN 46825
+
+              Respondent              Northern Star Landscaping LLC
+              Issued To               Spencerville, IN 46788
+
+              Respondent              Logan Gerbers
+                                      Harlan, IN 46743
+
+
+
+Overviews
+  02/29/2024 Investigation Summary
+             I responded to a complaint of possible herbicide damage to trees at the property of Daniel Patten. Northern Star Landscaping
+             reportedly cleared unwanted vegetation at the property in 2022 and Mr. Patten believed the herbicides applied as part of the job
+             affected his trees.
+                Mature trees near the cleared area were void of leaves or only partially leafed-out. Those with leaves exhibited growth regulator
+                herbicide symptoms. I collected plant samples for assessment by the PPDL and tree foliage and soil for analysis by the OISC
+                Residue Lab.
+                I contacted Logan Gerbers of Northern Star Landscaping. Neither he nor the business were licensed by the OISC. He reportedly
+                applied a pre-emergent and Roundup at the site. When that did not work, a different herbicide was applied but he did not
+                remember what was applied and he had no record of the application. He also indicated he attended a training at Purdue while
+                working for another company, but he had not looked into obtaining licenses.
+                The PPDL indicated the stunting and distortion on the samples were likely due to root uptake after a herbicide application.
+                The OISC Residue Lab detected 2,4-D after performing a general screen. I requested additional analyses after compiling a list of
+                active ingredients in herbicides sold by Mr. Gerbers' supplier. The lab then detected imazapyr in the soil from the site.
+                Because the specific herbicide product applied at the site was not identified in this case, no label was available for examination.
+                However, Mr. Gerbers admitted to making herbicide applications at four locations without a license.
+                Submitted By:                     Andrew R. Roth
+                Role:                             Investigator
+
+  03/05/2024 Disposition Summary
+             Northern Star Landscaping LLC was cited for four (4) counts of violation of section 65(9) of the Indiana Pesticide Use and
+             Application Law for applying pesticides for hire without having a pesticide business license.
+                Logan Gerbers was cited for four (4) counts of violation of section 65(9) of the Indiana Pesticide Use and Application Law for
+                applying pesticides for hire without having a pesticide business license. A civil penalty in the amount of $2,000.00 (4 counts x
+                $500.00 per count) was assessed for this violation. However, the civil penalty was reduced to $1,200.00. Consideration was given
+                to the fact Mr. Gerbers cooperated during the investigation and corrective action was taken.
+                Submitted By:                     George Saxton
+                Role:                             Compliance Officer
+
+
+Chronology of Events
+  08/25/2023 Intake Referral Filed
+                 Complainant stated multiple herbicide applications made to his property in the summer and fall of 2022 killed and injured
+                 mature trees of all sizes on his property.
+           Original Event:                  Intake Referral (Pesticide) #3196
+           Complainant:                     Daniel Patten
+           Respondent:                      Northern Star Landscaping LLC
+           Submitted By:                    Joseph D. Becovitz
+           Assigned To:                     Andrew R. Roth
+
+08/26/2023 Case Created
+           Original Event:                  Case PS23-0318
+           Submitted By:                    Joseph D. Becovitz
+           Assigned To:                     Andrew R. Roth
+
+08/29/2023 Investigator Met with Complainant
+           Interaction
+               On August 29, I spoke with Daniel Patten who reported he hired Northern Star Landscaping, a company owned by brothers
+               Logan and Joe Gerbers, to clear overgrown vegetation and English ivy from his property in 2022. He indicated Snapshot, a
+               pre-emergent herbicide, and Roundup were reportedly applied as part of the landscape project, which took several months to
+               complete. Mr. Patten stated several mature trees in the area where herbicides were applied either died or only partially leafed-
+               out in 2023. He recalled receiving a text message at the end of August 2022 from the Gerbers indicating a herbicide being
+               applied at the end of the project was "toxic" and required a signature to purchase. Mr. Patten indicated he was working but
+               stated his wife would be home for the on-site investigation.
+
+               I then went to the Patten residence which was located on a corner lot in the North Pointe Woods subdivision in Ft. Wayne. Mr.
+               Patten had consulted an arborist and several trees near the street at the front of the property had been marked with ribbon for
+               removal. There was a low area between the house and the impacted trees near the street. Mature oaks and maples were
+               either void of leaves or were only partially foliated. Much of the area around the mature trees was bare dirt although there was
+               some weed growth down in the low area. Cut oak stumps had shoots with cupped and distorted leaves. Mature redbuds
+               exhibited cupped and strapped leaves, similar to the oaks. These symptoms are consistent with exposure to growth regulator
+               herbicides. Redbuds in the low area had also been cut to ground-level, but new growth did not exhibit herbicide symptoms.
+               One mature oak which exhibited symptoms on green leaves had a branch which extended over the street. I was able to
+               collect plant material from the tree using a ladder and pole pruner. I photographed the site and collected plant samples from
+               several tree species for assessment by the Plant & Pest Diagnostic Lab (PPDL) at Purdue. I also collected oak foliage and soil
+               from two areas near the affected trees. Those samples were submitted to the OISC Residue Lab for analysis.
+           Photographs
+               Photos of the site and an aerial photo.
+                     Attachments
+
+
+
+
+                             File 141946          File 133394         File 133395         File 133396          File 133397         File 133398
+
+
+
+
+                             File 133399          File 133400         File 133401         File 133402          File 133403         File 133404
+
+
+
+
+                             File 133405          File 133406         File 133407         File 133411          File 133412         File 133413
+
+
+
+
+                             File 133414          File 133408         File 133409         File 133410
+           Original Event:                 Investigation Activity (Pesticide) #6676
+           Subject:                        Daniel Patten
+           Submitted By:                   Andrew R. Roth
+
+08/29/2023 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #1773
+           Client:                   Daniel Patten
+           Firm Representative:      Daniel Patten
+           Submitted By:             Andrew R. Roth
+           Photos:
+
+
+
+
+                                               File 133416
+
+08/29/2023 External Lab Sample Collected
+           Original Event:          External Lab Sample Collection #277013 (X23-76BE6E)
+           Client:                  Daniel Patten
+           Submitted By:            Andrew R. Roth
+           Lab:                     Purdue Plant and Pest Diagnostic Laboratory
+           Sample:                  X23-76BE6E | Plant samples were collected for assessment by the PPDL.
+           Photos:
+
+
+
+
+                                               File 133418
+
+08/29/2023 Residue Samples Collected
+           Original Event:         Residue Collection #277015 (23-4-0835 7)
+           Client:                 Daniel Patten
+           Submitted By:           Andrew R. Roth
+           Sample:                 23-4-0835 7 | Veg; Ctrl; OFF-T
+           Sample:                 23-4-0836 1 | Veg; Comp; Front Yard, oak
+           Sample:                 23-4-0837 4 | Soil; Ctrl; 0-2"; OFF-T
+           Sample:                 23-4-0838 8 | Soil; Comp; 0-2"; Target, north
+           Sample:                 23-4-0839 0 | Soil; Comp; 0-2"; Target, south
+
+08/29/2023 Investigator Met with Business
+           Interaction
+               On August 29, I spoke with Logan Gerbers, of Northern Star Landscaping, and informed him of the complaint. He confirmed
+               he and his brother cleared brush and vines at the Patten property in 2022. As part of the project, Snapshot and Roundup
+               herbicides were reportedly applied. I informed Mr. Gerbers that, according to the OISC database, neither he nor the business
+               had been issued a license by the OISC. Mr. Gerbers stated he attended a training session at Purdue when he was employed
+               by Paragon Landscaping but the company did not send him to take any exams. He indicated he knew there were licensing
+               requirements but he had not had time to look into obtaining a license. He further explained that he was unaware a license was
+               needed to apply Roundup. I explained that any for-hire pesticide application made to the property of another requires
+               licensing.
+
+               I then met Mr. Gerbers at his residence where I issued an Action Order to cease making pesticide applications until he and the
+               business become properly licensed. He admitted to applying herbicides at a few other properties as part of his services and
+               agreed to provide information for those applications. Mr. Gerbers then showed me the herbicides he had purchased at
+               Menard's in 2023; they included granular Preen Garden Weed Preventer and Roundup Concentrate Plus. When asked what
+               he and his brother applied at the Patten property which would require a signature for purchase, as reported by Mr. Patten. Mr.
+               Gerbers indicated he did not recall having correspondence with Mr. Patten regarding the herbicide but an application was
+               made with a different product after the Roundup was not effective. He stated he did not remember what product was applied,
+               but it had to be mixed with water and it was purchased at Ag Plus Turf Center. Mr. Gerbers reported he did not have the
+               container as the application was made a year ago and the operation had moved to its current location at his house. He also
+               admitted he kept no records for applications at the Patten property.
+             Communication
+                 I corresponded with Mr. Gerbers via email during September in an attempt to identify the herbicide applied and to obtain a list
+                 of other locations where he applied herbicides without a license. He reported again the company was just starting up in 2022
+                 and he had no records for applications at the Patten property. In addition to the application at the Patten property, Mr.
+                 Gerbers took responsibility for making the following unlicensed herbicide applications as part of the company's for-hire
+                 services:
+
+                 -1st complex on right on Mutual Way Drive August 18, 2023 Roundup
+                 -12691 Berkhill Cove Fort Wayne IN 46818 March 12, 2023 Roundup
+                 -4819 Innsbruck Dr August 29 2023 Roundup
+             Original Event:                   Investigation Activity (Pesticide) #7018
+             Subject:                          Northern Star Landscaping LLC
+             Submitted By:                     Andrew R. Roth
+
+08/29/2023 Action Order Issued
+              Stop advertising or making pesticide applications for hire until your business location is credentialed by OISC as a Licensed
+              Pesticide Business.
+             Original Event:                   Action Order #360
+             Issued To:                        Northern Star Landscaping LLC
+             Firm Representative:              Logan Gerbers
+             Submitted By:                     Andrew R. Roth
+             Photos:
+
+
+
+
+                                                   File 140628
+
+08/30/2023 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #784
+           Submitted By:             Andrew R. Roth
+           Target Analyte:           General screen
+
+09/01/2023 Received External Lab Report
+              The only disease problem noted on the samples was powdery mildew on both the oaks and maple.
+
+                 The oaks had distorted leaves and one had severe interveinal necrosis. Severe stunting and leaf distortion was noted on the
+                 maple. All these symptoms are likely due to root uptake of a herbicide from a previous application.
+
+                 The crop of redbud seedlings seem to be unaffected, suggesting the application may have been to cut stumps and migrated
+                 to the other trees, rather than a broadcast soil application. Something like Tordon is a possibility.
+
+                 The trees in this situation would also likely have been stressed by loss of root structure when the houses were built and by
+                 drought stress in recent years in this type of site.
+
+                 Tom Creswell
+             Original Event:                   External Lab Report #277315 (X23-76BE6E)
+             Submitted By:                     Andrew R. Roth
+             Sample:                           X23-76BE6E
+             Attachments:                      File 133733; 23-0318PPDLFinalReport.pdf
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6QL/1a0b/1a8P/yMZ/WQNSx.bwk20FNS4dL7ZE5nUepN1n
+                                                      Rh79CAuUiMQq0jQ-
+
+
+09/15/2023 Investigation Activity
+             Activity
+                 On September 7, I spoke with Ag Plus New Haven Turf Center manager Matt Bischoff about the investigation. He indicated
+                 the location does not utilize waivers or otherwise require a customer signature for purchases. He further indicated there was
+                 no record of purchases made by Northern Star Landscaping because the company does not have an account on file.
+
+                 On September 15, I went to Ag Plus to check product inventory. Mr. Bischoff indicated the location generally carries the same
+                 herbicide products from year to year and that few, if any, have residual activity. I compiled a list of herbicide active ingredients
+                 in the products offered for sale at the location for possible analysis by the OISC Residue Lab.
+             Original Event:                   Investigation Activity (Pesticide) #7019
+             Submitted By:                     Andrew R. Roth
+
+11/17/2023 Received Residue Lab Report Superseded (v1 of 2)
+           Original Event:                  Residue Lab Report #284157 (277015-R1924)
+           Submitted By:                    SYSTEM
+           Lab Report:                      Lab Report 277015-R1924.pdf
+
+02/02/2024 Received Residue Lab Report Current (v2 of 2)
+           Investigatory Summary
+               The OISC Residue Lab first ran a growth regulator (Acidherb) screen on the samples collected from the Patten property. A low
+               level of 2,4-D, was detected in the oak foliage and in the control vegetation. After compiling a list of other potential herbicide
+               active ingredients which may have been applied at the site, the soil samples were analyzed for bromacil, diuron, imazapyr,
+               pramitol and tebuthiuron. Imazapyr, which is an active ingredient in one of the herbicide products offered for sale at Ag Plus,
+               was detected in the two soil samples collected from near the base of the affected trees on the Patten property. The lab was
+               not asked to schedule further analysis for the oak foliage sample.
+           First Page of Lab Report
+
+
+
+
+           Original Event:                  Residue Lab Report #288205 (277015-R2094)
+           Submitted By:                    SYSTEM
+           Lab Report:                      Lab Report 277015-R2094.pdf
+
+02/21/2024 Investigation Activity
+           Activity
+               After reviewing the evidence collected in this case and consulting with OISC and Purdue specialists, it was concluded that the
+               symptoms at the site were consistent with exposure to imazapyr, which persists in soil and was detected in samples from the
+               site. Based on the levels detected in soil collected near the impacted trees one year after the application, it is suspected the
+               over-application of a herbicide containing imazapyr likely caused the decline of the trees through root uptake. Because there
+               were no records for the purchase or the application of the herbicide, the specific herbicide product was not identified in this
+               case. As such, there is no label to to examine for possible violations. However, Mr. Gerbers admitted to making for-hire
+               herbicide applications without a license at four locations.
+           Original Event:                  Investigation Activity (Pesticide) #7104
+           Submitted By:                    Andrew R. Roth
+
+03/05/2024 Judgement; Civil Penalty Assessed
+           Citation
+               Northern Star Landscaping LLC was cited for four (4) counts of violation of section 65(9) of the Indiana Pesticide Use and
+               Application Law for applying pesticides for hire without having a pesticide business license.
+           Civil Penalty
+               Logan Gerbers was cited for four (4) counts of violation of section 65(9) of the Indiana Pesticide Use and Application Law for
+               applying pesticides for hire without having a pesticide business license. A civil penalty in the amount of $2,000.00 (4 counts x
+               $500.00 per count) was assessed for this violation. However, the civil penalty was reduced to $1,200.00. Consideration was
+               given to the fact Mr. Gerbers cooperated during the investigation and corrective action was taken.
+             Original Event:                 Judgement #1664
+             Primary:                        Northern Star Landscaping LLC
+             Secondary:                      Logan Gerbers
+             Submitted By:                   George Saxton
+             Legal Citation:                 IC 15-16-5-65(9)
+             Penalty Amount:                 1200
+
+03/08/2024 Notice of Enforcement Mailed to Target
+           Original Event:         Outgoing Mail #3188
+           To:                     Northern Star Landscaping LLC
+           Submitted By:           Jacob A. Hatfield
+           USPS:                   7020 3160 0001 0012 5899
+           Enclosed:               Notice of Enforcement
+           Attachments:            File 142718; PS23-0318EL CIT ~ Northern Star Landscaping LLC.docx
+                                      https://ocm.oisc.purdue.edu/p/f/i/6QL/1a0b/1dLD/B7U/j.R94V8aw3vIhJokfS7GUxILMdlvQvIb
+                                          kDbwEoT2pS0-
+
+
+03/08/2024 Notice of Enforcement Mailed to Target
+           Original Event:         Outgoing Mail #3189
+           To:                     Logan Gerbers
+           Submitted By:           Jacob A. Hatfield
+           USPS:                   7020 3160 0001 0012 5905
+           Enclosed:               Notice of Enforcement
+           Attachments:            File 142717; PS23-0318EL CIT - CP Mitigated ~ Logan Gerbers - Northern Star
+                                        Landscaping.docx
+                                      https://ocm.oisc.purdue.edu/p/f/i/6QL/1a0b/1dLE/B7T/wAEUTubHhI1lGJeOhYtKOrvriTKliKths
+                                          EVMQW_60fE-
+
+
+03/18/2024 Received Mail Confirmation for Target
+           Original Event:          Compliance Receipt #2467
+           Subject:                 Logan Gerbers
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7020 3160 0001 0012 5905
+           Received:                03/18/2024
+           Attachments:             File 143593; CM 7020 3160 0001 0012 5905 - Logan Gerbers - PS23-0318 - Received 3-28-
+                                         2024.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6QL/1a0b/1e6u/Bm1/xl1fuzNc_UhT7B8lvxRVgnmnGVG_Cv
+                                           AnX8NAOZDxJUU-
+
+
+04/15/2024 Received Penalty Payment for Target
+           Original Event:         Compliance Receipt #2494
+           Subject:                Logan Gerbers
+           Submitted By:           Jacob A. Hatfield
+           Payment Expected:       $1,200.00
+           Payment Received:       $1,200.00
+           Attachments:            File 144604; PS23-0318 - Logan Gerbers - CP Received 4-15-2024.pdf
+                                      https://ocm.oisc.purdue.edu/p/f/i/6QL/1a0b/1ey3/BCk/bX7LVafZGtXA.b5YB1hlWkPhs40ZJQC
+                                          q588Hg2n3O.Q-
+
+
+04/16/2024 Mail Service Returned for Target
+              On April 16, 2024, certified mail was returned to OISC. Regular mail has not been returned at this time.
+             Original Event:                 Compliance Receipt #2496
+             Subject:                        Northern Star Landscaping LLC
+             Submitted By:                   Jacob A. Hatfield
+             USPS:                           7020 3160 0001 0012 5899
+             Returned:                       04/16/2024
+             Attachments:                    File 144735; CM 7020 3160 0001 0012 5899 - Northern Star Landscaping LLC - PS23-0318 -
+                                                  CM Returned 4-16-2024.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6QL/1a0b/1eAV/BEr/ad6Af4ZYiOQaZjSYJt1WxYv64vso29rQ
+                                                    s1dNUYvHdgs-
+
+
+04/17/2024 Mail Confirmation Assumed for Target
+              As of April 17, 2024, regular mail has not been returned to OISC. It is assumed to have been received.
+             Original Event:                 Compliance Receipt #2497
+             Subject:                        Northern Star Landscaping LLC
+             Submitted By:                   Jacob A. Hatfield
+  04/18/2024 Notice of Case Closure Mailed to Complainant
+             Original Event:          Outgoing Mail #3275
+             To:                      Daniel Patten
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 144851; PS23-0318 - Daniel Patten - Case Closed Letter 4-18-2024.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6QL/1a0b/1eID/BGj/s.wPiuGDQHy2gsXM8szaf9H1OKcfD5
+                                             GAFl1b1uwa1e0-
+
+
+  04/18/2024 Notice of Case Closure Mailed to Business
+             Original Event:          Outgoing Mail #3277
+             To:                      Northern Star Landscaping LLC
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 144853; PS23-0318 - Northern Star Landscaping LLC - Case Closed Letter 4-18-2024.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6QL/1a0b/1eIF/BGl/PxO4LUMlC3U9mllmTJRoQgQPL5Pwxf
+                                             eb8Euhb14yA_4-
+
+
+  04/18/2024 Notice of Case Closure Mailed to Target
+             Original Event:          Outgoing Mail #3278
+             To:                      Logan Gerbers
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 144854; PS23-0318 - Logan Gerbers - Case Closed Letter 4-18-2024.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6QL/1a0b/1eIG/BGm/3h2GqHiNwTZ4hJ_ylYJ1yn9oPhf8GU
+                                             M0eaFSorp1O3U-
+
+
+
+Chain of Custody
+  08/30/2023 Sample 23-4-0835 7
+             Original Event:                   Chain of Custody #8542 (23-4-0835 7)
+             08/29/2023 14:00:                 Sample Collected by Andrew R. Roth (Intact)
+             08/30/2023 14:00:                 Sample Delivered to Vicki L. Vauters (Intact)
+             08/30/2023 14:00:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  08/30/2023 Sample 23-4-0836 1
+             Original Event:                   Chain of Custody #8543 (23-4-0836 1)
+             08/29/2023 14:00:                 Sample Collected by Andrew R. Roth (Intact)
+             08/30/2023 14:00:                 Sample Delivered to Vicki L. Vauters (Intact)
+             08/30/2023 14:00:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  08/30/2023 Sample 23-4-0837 4
+             Original Event:                   Chain of Custody #8544 (23-4-0837 4)
+             08/29/2023 14:00:                 Sample Collected by Andrew R. Roth (Intact)
+             08/30/2023 14:00:                 Sample Delivered to Vicki L. Vauters (Intact)
+             08/30/2023 14:00:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  08/30/2023 Sample 23-4-0838 8
+             Original Event:                   Chain of Custody #8545 (23-4-0838 8)
+             08/29/2023 14:00:                 Sample Collected by Andrew R. Roth (Intact)
+             08/30/2023 14:00:                 Sample Delivered to Vicki L. Vauters (Intact)
+             08/30/2023 14:00:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  08/30/2023 Sample 23-4-0839 0
+             Original Event:                   Chain of Custody #8546 (23-4-0839 0)
+             08/29/2023 14:00:                 Sample Collected by Andrew R. Roth (Intact)
+             08/30/2023 14:00:                 Sample Delivered to Vicki L. Vauters (Intact)
+             08/30/2023 14:00:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 11/30/2026)
+No holds found
+
+
+                 This record was generated on November 30, 2026, 10:35 AM EST. Information displayed may contain errors or omissions.
+                                  Official records may only be obtained directly from the Office of Indiana State Chemist.
+

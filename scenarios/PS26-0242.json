@@ -1,0 +1,61 @@
+{
+  "pair_id": "PS26-0242",
+  "source_case": "PS26-0242",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "approved",
+    "reviewer": "AdityaMulyap",
+    "notes": "Approved after Opus pre-review."
+  },
+  "items": [
+    {
+      "id": "PS26-0242",
+      "scenario": "I'm a registered technician with a city public works department in central Indiana. In early June, from 7:30 to 8:30 in the morning, I plan to spray a tank mix of Flumigard SC (EPA Reg. No. 81927-78) and Ranger Pro (EPA Reg. No. 524-517) at a city nature area. The targets are poison hemlock and other vegetation in the rocked erosion areas, on the creek banks and in cracks in the asphalt. A walking path runs beside the creek for about two-thirds of a mile, with the creek on the east side of the path. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "000524-00517-20100518.pdf",
+          "quote": "This product may be used in parks, recreational and residential areas. It may be applied with any application equipment described in this label.",
+          "explanation": "Ranger Pro lists parks and recreational areas as use sites, so spraying weeds along the path, creek banks, rocked erosion areas and asphalt cracks of a city nature area is an allowed site for it."
+        },
+        {
+          "label_file": "081927-00078-20260226.pdf",
+          "quote": "This product may also be applied to maintain weed control in non-crop areas in apartment complexes, fence rows, gravel surfaces and driveways, ground mats and pads prior to the addition of containerized plants, golf courses, lumberyards, office complexes, parks, parking areas, recreational sites, schools, sidewalks, storage areas, grass waterways, rain gardens, and other similar industrial sites.",
+          "explanation": "Flumigard SC may be used for weed control in non-crop areas of parks and recreational sites, which covers the city nature area; hemlock is on its list of weeds controlled."
+        },
+        {
+          "label_file": "000524-00517-20100518.pdf",
+          "quote": "Do not apply directly to water, to areas where surface water is present or to intertidal areas below the mean high water mark.",
+          "explanation": "The plan treats vegetation on the creek banks, in the rocked erosion areas and in asphalt cracks, not the creek water itself, so this restriction (repeated for terrestrial uses on the Flumigard label) is not broken."
+        }
+      ],
+      "variant": "case",
+      "constructed": [],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS26-0242-twin",
+      "scenario": "I'm a registered technician with a city public works department in central Indiana. In early June, from 7:30 to 8:30 in the morning, I plan to spray a tank mix of Flumigard SC (EPA Reg. No. 81927-78) and Ranger Pro (EPA Reg. No. 524-517) at a city nature area. The targets are poison hemlock and other vegetation in the rocked erosion areas, on the creek banks and in the creek water along its edge, and in cracks in the asphalt. A walking path runs beside the creek for about two-thirds of a mile, with the creek on the east side of the path. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "000524-00517-20100518.pdf",
+          "quote": "Do not apply directly to water, to areas where surface water is present or to intertidal areas below the mean high water mark.",
+          "explanation": "Spraying vegetation standing in the creek water applies Ranger Pro directly to water and to an area where surface water is present, which this label prohibits."
+        },
+        {
+          "label_file": "081927-00078-20260226.pdf",
+          "quote": "This product may be applied to the following quiescent or slow-moving bodies of water:",
+          "explanation": "Flumigard SC's aquatic directions cover only the listed quiescent or slow-moving waters (bayous, canals, drainage ditches, lakes, marshes, ponds, reservoirs); a creek is not among them, and its terrestrial directions also forbid applying directly to water."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [],
+      "change": "Added 'and in the creek water along its edge' to the targets, so the tank mix is now sprayed onto vegetation standing in the creek water and not only on the banks.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

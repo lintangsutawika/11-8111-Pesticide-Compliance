@@ -1,0 +1,276 @@
+                    This record was generated on November 30, 2026, 10:20 AM EST. Information displayed may contain errors or omissions.
+                                     Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS23-0286
+    Agency         Office of Indiana State Chemist
+
+  Department       Pesticide
+
+   Originated      07/26/2023
+
+  Assigned To      Garret A. Creason
+
+     Status        Closed
+
+
+Involved Parties
+              Complainant              Office Of Indiana State Chemist
+              Respondent               Amazon.Com Inc.
+              Issued To                Seattle, WA 98109
+
+              Respondent               HSP USA LLC
+              Registrant               MT Laurel, NJ 08054
+
+
+
+Overviews
+  10/30/2023 Product Registration Summary
+             With the products associated with this case, they are not registered in the state. They also have labeling violations connected to
+             the 40 CFR.
+                Submitted By:                     Sarah K. Caffery
+                Role:                             Product Registration Specialist
+
+  11/27/2023 Investigation Summary
+             On 7/24/2023 a Virtual Marketplace compliance inspection on Amazon.com was conducted. Purchased Purefypro in aerosol and
+             2 liter size for a label review.
+                The products arrived and were submitted to the OISC formulation lab on 7/28/2023.
+                THe OISC formulation lab found that the PurefyPro Aerosol product collected failed to meet label claim during analysis.
+                Upon Completion of the label reviews it was found that the products labels were not acceptable.
+                A Stop Sale Order was issued to the distributor, Amazon.com, to stop the sale of the unregistered pesticide products.
+                Submitted By:                     Garret A. Creason
+                Role:                             Investigator
+
+  01/24/2024 Disposition Summary
+             No violation of the Indiana Pesticide Use and Application Law was pursued at this time. The case was forwarded to U.S.
+             Environmental Protection Agency.
+                Submitted By:                     George Saxton
+                Role:                             Compliance Officer
+
+
+Chronology of Events
+  07/24/2023 Intake Referral Filed
+                 Unregistered Pesticide products ordered from Amazon.com. Products were sold into Indiana.
+                Original Event:                   Intake Referral (Pesticide) #3164
+                Complainant:                      Office Of Indiana State Chemist
+                Respondent:                       Amazon.Com Inc.
+                Respondent 2:                     HSP USA LLC
+                Entered By:                       Garret A. Creason
+                Submitted By:                     Joseph D. Becovitz
+
+  07/24/2023 Online Investigation Activity
+                Screenshots
+                    Virtual Marketplace compliance inspection on Amazon.com. Purchased Purefypro in aerosol and 2 liter size for a label review.
+                     Attachments
+
+
+
+
+                             File 130304        File 130305          File 130306      File 130307   File 130308    File 130309
+
+
+
+
+                             File 130310        File 130311          File 130312      File 130313   File 130314    File 130315
+
+
+
+
+                             File 130316        File 130317          File 130318      File 130319   File 130320    File 130321
+
+
+
+
+                             File 130322        File 130323          File 130324      File 130325   File 130326    File 130327
+
+
+
+
+                             File 130328        File 130329          File 130330      File 130331
+
+           Original Event:                 Investigation Activity (Pesticide) #6562
+           Subject:                        Amazon.Com Inc.
+           Submitted By:                   Garret A. Creason
+
+07/24/2023 Marketplace Inspection Conducted
+           Original Event:          Pesticide Inspection (Product) #335
+           Client:                  Amazon.Com Inc.
+           Firm Representative:     Amazon.Com
+           Submitted By:            Garret A. Creason
+
+07/26/2023 Case Created
+           Original Event:                 Case PS23-0286
+           Submitted By:                   Joseph D. Becovitz
+           Assigned To:                    Garret A. Creason
+
+07/28/2023 Formulation Samples Collected
+           Original Event:          Formulation Collection #274130 (23-3-0046 3)
+           Registrant:              HSP USA LLC
+           Client:                  Amazon.Com Inc.
+           Firm Representative:     Amazon.Com
+           Submitted By:            Garret A. Creason
+           Sample:                  23-3-0046 3 | purefypro
+           Sample:                  23-3-0045 9 | purefypro
+           PPLS Labels:             087518-00001-20200422.pdf
+                                      https://www3.epa.gov/pesticides/chem_search/ppls/087518-00001-20200422.pdf
+
+           Photos:
+                                               File 130291         File 130292        File 130293     File 130294
+
+
+
+
+                                               File 130295         File 130296        File 130297     File 130298
+
+
+
+
+                                               File 130299         File 130300        File 130301     File 130302
+
+
+
+
+                                               File 130303
+
+07/28/2023 Investigation Activity
+           Photographs
+               Photographs of the outer shipping box for the Purefy products.
+                     Attachments
+
+
+
+
+                             File 131767         File 131768         File 131769        File 131766
+
+           Original Event:                 Investigation Activity (Pesticide) #6626
+           Submitted By:                   Garret A. Creason
+
+08/31/2023 Received Formulation Lab Report Current
+           Analysis of 23-3-0046 3
+                 Component                        Claim           Found          Determination
+                 Available Chlorine                                              Deficient
+                                                 0.0243 %       0.0033 %
+                 Hypochlorous Acid                                               Deficient
+                                                  0.018 %         0.002 %
+           Original Event:                 Formulation Lab Report #277168 (274130-01-R1656)
+           Submitted By:                   SYSTEM
+           Lab Report:                     Lab Report 274130-01-R1656.pdf
+
+08/31/2023 Received Formulation Lab Report Current
+           Analysis of 23-3-0045 9
+                 Component                        Claim           Found
+                 Available Chlorine
+                                                 0.0243 %       0.0261 %
+                 Hypochlorous Acid
+                                                  0.018 %         0.019 %
+            Original Event:                   Formulation Lab Report #277169 (274130-02-R1656)
+            Submitted By:                     SYSTEM
+            Lab Report:                       Lab Report 274130-02-R1656.pdf
+
+10/24/2023 Label Review Conducted; Not Acceptable
+            purefypro
+                 NOT Acceptable; 1. No lot code/batch code on the label - violation of 40CFR 156.140(a)(4)
+                 2. KOOROC - small print on back label - violation of 40CFR 156.66(a)
+                 3. Label is missing required text - label is misbranded; see attached label review
+                       Attachments
+                           File 136778; 2023-10-24 Labeling Review Purefy.pdf
+                              https://ocm.oisc.purdue.edu/p/f/i/6QL/19bX/1bgs/zA6/NmViHn2dCUBT26oR_2l72BdcTjmzojMycvYUf7OWTe0-
+
+            Original Event:                   Label Review (Pesticide) #234 (HSP USA LLC)
+            Registrant:                       HSP USA LLC
+            Submitted By:                     Sarah K. Caffery
+            PPLS Labels:                      087518-00001-20200422.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/087518-00001-20200422.pdf
+
+
+10/24/2023 Label Review Conducted; Not Acceptable
+            purefypro
+                 NOT Acceptable; 1. No lot code/batch code on the label - violation of 40CFR 156.140(a)(4)
+                 2. KOOROC - small print on back label - violation of 40CFR 156.66(a)
+                 3. Label is missing required text - label is misbranded - see attached label review for details
+                       Attachments
+                           File 136779; 2023-10-24 Labeling Review Purefy.pdf
+                              https://ocm.oisc.purdue.edu/p/f/i/6QL/19bX/1bgt/zA7/KRBZtsQZMtZM2t9hZ9Nb1lq.15PdrHWEA3VcKUc7QGA-
+
+            Original Event:                   Label Review (Pesticide) #235 (HSP USA LLC)
+            Registrant:                       HSP USA LLC
+            Submitted By:                     Sarah K. Caffery
+            PPLS Labels:                      087518-00001-20200422.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/087518-00001-20200422.pdf
+
+
+11/06/2023 Stop Sale Order Issued
+           Original Event:                    Action Order #353
+           Issued To:                         Amazon.Com Inc.
+           Firm Representative:               Amazon.com
+           Submitted By:                      Garret A. Creason
+           Attachments:                       File 137394; AmazonHSP SS.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6QL/19bX/1bxb/zK2/4TmTtPPdZ7rvrskoiWMbgM31HOp99
+                                                     o9LpVG1yIuscew-
+
+
+01/24/2024 Case Closed; Referred to Epa
+              No violation of the Indiana Pesticide Use and Application Law was pursued at this time. The case was forwarded to U.S.
+              Environmental Protection Agency.
+            Original Event:                   Compliance Activity #2015
+            Primary:                          Amazon.Com Inc.
+            Secondary:                        HSP USA LLC
+            Submitted By:                     George Saxton
+
+01/24/2024 Notice of Case Closure Mailed to Target
+           Original Event:          Outgoing Mail #3041
+           To:                      Amazon.Com Inc.
+           Submitted By:            Jacob A. Hatfield
+           Enclosed:                Notice of Case Closure
+           Attachments:             File 139912; PS23-0286 - Amazon.com, Inc. - Case Closed Letter 1-24-2024.docx
+                                       https://ocm.oisc.purdue.edu/p/f/i/6QL/19bX/1czg/AoE/M1T3C3rFEtS4TMUesnJ4dtL29VaLa3
+                                           qBnYiO3_x4tAQ-
+
+
+01/24/2024 Notice of Case Closure Mailed to Target
+           Original Event:          Outgoing Mail #3042
+           To:                      HSP USA LLC
+           Submitted By:            Jacob A. Hatfield
+           Enclosed:                Notice of Case Closure
+           Attachments:
+                                               File 139915; PS23-0286 - HSP USA LLC - Case Closed Letter 1-24-2024.docx
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6QL/19bX/1czj/AoH/uyae869WWb6KsNtghMyr2fSyNrpSgtK
+                                                      T00l0XokznIA-
+
+
+  03/20/2025 Stop Sale Modified for Indefinite Hold
+             PurefyPro 3.4floz
+                 Product could not be registered. No product physically in Indiana for return or disposal.
+             Original Event:                   Stop Sale Release (PS) #103
+             Issued To:                        Amazon.Com Inc.
+             Submitted By:                     Victoria J. Matsumura
+
+  03/20/2025 Stop Sale Modified for Indefinite Hold
+             Purefypro 67.7floz
+                 Product could not be registered. No product physically in Indiana for return or disposal.
+             Original Event:                   Stop Sale Release (PS) #104
+             Issued To:                        Amazon.Com Inc.
+             Submitted By:                     Victoria J. Matsumura
+
+
+Chain of Custody
+  07/30/2023 Sample 23-3-0045 9
+             Original Event:                   Chain of Custody #8021 (23-3-0045 9)
+             07/28/2023 13:00:                 Sample Collected by Garret A. Creason (Intact)
+             07/28/2023 13:00:                 Sample Delivered to Natalie C. Wilson (Intact)
+             07/28/2023 13:00:                 Delivery Affirmed by Natalie C. Wilson (Intact)
+
+  07/30/2023 Sample 23-3-0046 3
+             Original Event:                   Chain of Custody #8022 (23-3-0046 3)
+             07/28/2023 13:00:                 Sample Collected by Garret A. Creason (Intact)
+             07/28/2023 13:00:                 Sample Delivered to Natalie C. Wilson (Intact)
+             07/28/2023 13:00:                 Delivery Affirmed by Natalie C. Wilson (Intact)
+
+
+Outstanding Holds (as of 11/30/2026)
+No holds found
+
+
+                 This record was generated on November 30, 2026, 10:20 AM EST. Information displayed may contain errors or omissions.
+                                  Official records may only be obtained directly from the Office of Indiana State Chemist.
+

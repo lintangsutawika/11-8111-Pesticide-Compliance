@@ -1,0 +1,56 @@
+{
+  "pair_id": "PS24-0069",
+  "source_case": "PS24-0069",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "approved",
+    "reviewer": "AdityaMulyap",
+    "notes": "Approved after Opus pre-review."
+  },
+  "items": [
+    {
+      "id": "PS24-0069",
+      "scenario": "I'm planning a herbicide application to a field in a rural part of central Indiana in early April. The tank mix is 2,4-D LV 6 (EPA Reg. No. 42750-20) and Roundup PowerMAX (EPA Reg. No. 524-659). The forecast for that morning is temperatures in the 60s with a south-southwest wind at 13 to 14 mph. My neighbor's house and yard border the field on the north side. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "042750-00020-20111006.pdf",
+          "quote": "Do not apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors on-target deposition and are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for nontarget species, nontarget crops) within 250 feet downwind.",
+          "explanation": "Spray Drift / Wind Speed section of the 2,4-D LV6 label in force in April 2024. The forecast south-southwest wind blows from the field toward the north, where the neighbor's house and yard (a residential area) border the field, i.e. well within 250 feet downwind. The label allows application only when no sensitive area is within 250 feet downwind, so the planned spray goes against this binding restriction even though 13 to 14 mph is under the 15 mph cap."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "wind speed of 13 to 14 mph: the record says the wind was 'over 10 mph' from the SSW (applicator's report and wind data); the two nearest stations read 13 and 14 mph, a farther one 8 mph",
+        "temperatures in the 60s: generalised from station readings of 60 and 68 F",
+        "neighbor's property described as a house and yard: the record calls it the complainant's property adjacent to the field (residue gradient to the north, swabs of hard surfaces) and treats it as a sensitive area, but does not say what is on it",
+        "application in the morning: the record's wind readings are from about 7:45 to 8:15 am; the exact application time is not recorded"
+      ],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS24-0069-twin",
+      "scenario": "I'm planning a herbicide application to a field in a rural part of central Indiana in early April. The tank mix is 2,4-D LV 6 (EPA Reg. No. 42750-20) and Roundup PowerMAX (EPA Reg. No. 524-659). The forecast for that morning is temperatures in the 60s with a south-southwest wind at 13 to 14 mph. My neighbor's house and yard border the field on the south side. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "042750-00020-20111006.pdf",
+          "quote": "Do not apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors on-target deposition and are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for nontarget species, nontarget crops) within 250 feet downwind.",
+          "explanation": "With a south-southwest wind the spray moves north, away from the neighbor's house and yard on the south side, so the only sensitive area the item names is upwind, not within 250 feet downwind. The 13 to 14 mph wind is below the 15 mph maximum. Roundup PowerMAX's 10 mph wind limits apply only to aerial and hooded-sprayer use, not stated here, so no stated fact breaks a binding requirement."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "wind speed of 13 to 14 mph: the record says the wind was 'over 10 mph' from the SSW (applicator's report and wind data); the two nearest stations read 13 and 14 mph, a farther one 8 mph",
+        "temperatures in the 60s: generalised from station readings of 60 and 68 F",
+        "neighbor's property described as a house and yard: the record calls it the complainant's property adjacent to the field (residue gradient to the north, swabs of hard surfaces) and treats it as a sensitive area, but does not say what is on it",
+        "application in the morning: the record's wind readings are from about 7:45 to 8:15 am; the exact application time is not recorded"
+      ],
+      "change": "The neighbor's house and yard are moved from the north side of the field (downwind of the south-southwest wind) to the south side (upwind). Nothing else changed.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

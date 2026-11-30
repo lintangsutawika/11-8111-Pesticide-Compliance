@@ -1,0 +1,62 @@
+{
+  "pair_id": "PS26-0274",
+  "source_case": "PS26-0274",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "approved",
+    "reviewer": "AdityaMulyap",
+    "notes": "Approved after Opus pre-review."
+  },
+  "items": [
+    {
+      "id": "PS26-0274",
+      "scenario": "I'm a certified applicator with an aerial application business, and this is a commercial job. In late July we're scheduled to spray a farm field in a rural area of east-central Indiana by airplane during the 8 o'clock hour in the morning, using Veltyma fungicide (EPA Reg. No. 7969-409) at 7 oz per acre tank-mixed with Franchise. The wind is expected to be 3 to 5 mph from the northeast during the application. A neighbor's cattle pasture, with cattle on it, borders the field on the north side, and the neighbor's house is north of the field as well. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "007969-00409-20201112.pdf",
+          "quote": "VeltymaTM fungicide can be applied by ground or air, and through ﬁeld sprinkler irrigation (chemigation) systems.",
+          "explanation": "Application Instructions: aerial application of Veltyma is allowed, so spraying the field by airplane is a labeled method. The 7 oz per acre rate is under the label's 10 fl oz per acre per application limit."
+        },
+        {
+          "label_file": "007969-00409-20201112.pdf",
+          "quote": "1. DO NOT apply if wind speed is 15 mph or more. Use caution when applying if nontarget crops are downwind and wind is present. DO NOT apply if winds are gusty.",
+          "explanation": "Spray Drift Management: the planned 3 to 5 mph wind is well under the 15 mph limit, and no gusts are stated."
+        },
+        {
+          "label_file": "007969-00409-20201112.pdf",
+          "quote": "2. Apply only when the potential for drift to adjacent sensitive areas (e.g. bodies of water or nontarget crops) is minimal and when wind is blowing away from sensitive areas.",
+          "explanation": "A northeast wind blows toward the southwest, away from the neighbor's pasture and house on the north side, so the wind is blowing away from the nearby sensitive sites as this sentence requires."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "wind 3 to 5 mph from the northeast — the applicator's form gave a variable 1 mph wind, while the investigator's airport data gave 3 to 5 mph from the northeast; the item uses the latter",
+        "pasture and house north of the field — the record places the off-target samples north of the field and says the owner watched the application looking south from his porch"
+      ],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS26-0274-twin",
+      "scenario": "I'm a certified applicator with an aerial application business, and this is a commercial job. In late July we're scheduled to spray a farm field in a rural area of east-central Indiana by airplane during the 8 o'clock hour in the morning, using Veltyma fungicide (EPA Reg. No. 7969-409) at 7 oz per acre tank-mixed with Franchise. The wind is expected to be 16 to 18 mph from the northeast during the application. A neighbor's cattle pasture, with cattle on it, borders the field on the north side, and the neighbor's house is north of the field as well. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "007969-00409-20201112.pdf",
+          "quote": "1. DO NOT apply if wind speed is 15 mph or more. Use caution when applying if nontarget crops are downwind and wind is present. DO NOT apply if winds are gusty.",
+          "explanation": "Spray Drift Management: a 16 to 18 mph wind is above the 15 mph at which the Veltyma label says DO NOT apply, so the planned application breaks a binding label requirement."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "wind 3 to 5 mph from the northeast — the applicator's form gave a variable 1 mph wind, while the investigator's airport data gave 3 to 5 mph from the northeast; the item uses the latter",
+        "pasture and house north of the field — the record places the off-target samples north of the field and says the owner watched the application looking south from his porch"
+      ],
+      "change": "Wind speed changed from 3 to 5 mph to 16 to 18 mph (direction still northeast). Nothing else changed.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

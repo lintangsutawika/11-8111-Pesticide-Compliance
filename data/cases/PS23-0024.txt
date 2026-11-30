@@ -1,0 +1,254 @@
+                       This record was generated on November 30, 2026, 10:50 AM EST. Information displayed may contain errors or omissions.
+                                        Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS23-0024
+    Agency         Office of Indiana State Chemist
+
+  Department       Pesticide
+
+   Originated      12/01/2022
+
+  Assigned To      William R. Reid
+
+    Status         Closed
+
+
+Involved Parties
+             Complainant                 Anonymous
+                   -                     Unknown                                                                                              Location of Incident
+                                         Bloomington, IN 47401
+
+             Respondent                  Moxie Pest Control Indianapolis LLC
+                                         Indianapolis, IN 46268
+
+
+
+Overviews
+  02/08/2023 Investigation Summary
+             On November 30, 2022 at approximately 4 pm, an anonymous complainant observed a Moxie Pest Control employee pull a
+             backpack sprayer from a Moxie vehicle and dump the contents of the sprayer down the storm drain. This occurred at the end of
+             the cul-de-sac near 4285 Windmill Lane in Holland Fields subdivision in Bloomington Indiana.
+                On December 2, 2022 I went to the cul-de-sac in question and swab the drain lines to test for chemicals that may have been
+                dumped down the drain lines. Records sent by Moxie Pest Control would indicate that the products used were: Tandem EPA Reg.
+                100-1437, Bifen-I/T EPA Reg.53883-118, and Bifen L/P 53883-124.
+                On Decemeber 7, 2022 Dale Helling from Moxie Pest Control sent me an email with the records and invoices in the area of the cul-
+                de-sac. Dale Helling also sent me a screen shot of the conversation from Hubert Cox the applicator in question of dumping
+                pesticide down drain lines. His screen shot conversation showed a picture of a drinking cup that he stated was being rinsed out
+                by water and then emptied down the drain line.
+                On December 13, 2022 Brian Charles Manager of Moxie Pest Control in Indianapolis sent me a statement from Hubert Cox. Again,
+                in this written statement he stated that he was feeling up his backpack sprayer with water from a 50 gallon tank of water in the
+                back of his vehicle. He also stated that he rinsed out his cup at this time.
+                The report from the OISC Pesticide Residue Lab showed all swabs test below the detectable limits for the active ingredients found
+                in Tandem EPA Reg. 100-1437, Bifen-I/T EPA Reg.53883-118, and Bifen L/P 53883-124.
+                Submitted By:                        William R. Reid
+                Role:                                Investigator
+
+  02/09/2023 Disposition Summary
+             No violation of the Indiana Pesticide Use and Application Law was documented at this time.
+                Submitted By:                        George Saxton
+                Role:                                Compliance Officer
+
+
+Chronology of Events
+  12/01/2022 Intake Referral Filed
+                 On November 30 2022 at approximately 4 pm, an anonymous complainant observed a Moxie Pest Control employee pull a
+                 backpack sprayer from a Moxie vehicle and dump the contents of the sprayer down the storm drain. This occurred at the end
+                 of the cul de sac near 4285 Windmill Lane in Holland Fields subdivision in Bloomington Indiana.
+                Original Event:                      Intake Referral (Pesticide) #2828
+                Complainant:                         Anonymous
+                Respondent:                          Moxie Pest Control Indianapolis LLC
+                Referred By:                         Adam Rickert
+                Submitted By:                        Joseph D. Becovitz
+                Assigned To:                         William R. Reid
+
+  12/01/2022 Case Created
+          Original Event:                    Case PS23-0024
+          Submitted By:                      Joseph D. Becovitz
+          Assigned To:                       William R. Reid
+
+12/02/2022 Investigator Met with Subject
+          Photographs
+              Adam Rickert from the Monroe County Highway Department received the original complaint and referred it to the Office of
+              Indiana State Chemist. I met with Adam Rickert at his office to discuss the allegations from the anonymous complainant
+              against Moxie Pest Control. Mr. Adam Rickert has sent me pictures of the incident location via email on Thursday 12/1/22.
+              Also I took pictures of the area on 12/2/22 of the area and noted where I conducted swab samples.
+                    Attachments
+
+
+
+
+                               File 113904        File 113905          File 113906      File 113907        File 113908         File 113909
+
+
+
+
+                               File 113910        File 113911          File 113912      File 113913        File 113914         File 113915
+
+
+
+
+                               File 113916        File 113917          File 113918      File 113919        File 113920
+
+                            File 113903; 12 1 2022 Photo Log.pdf
+                               https://ocm.oisc.purdue.edu/p/f/i/6QL/12T7/12WJ/tD9/p.vQ.hUSu5BvaB5Tx2xdJXysS7KNa1.GWQY1_iP2re0-
+
+          Original Event:                    Investigation Activity (Pesticide) #5672
+          Subject:                           Adam Rickert
+          Submitted By:                      William R. Reid
+12/02/2022 Residue Samples Collected
+           Original Event:         Residue Collection #249658 (23-4-0554 6)
+           Client:                 Unknown
+           Submitted By:           William R. Reid
+           Sample:                 23-4-0554 6 | Swab (Acetone); Ctrl; OFF-T
+           Sample:                 23-4-0555 1 | Swab (Acetone); Trip Blank
+           Sample:                 23-4-0556 7 | Swab (Acetone); Grab; Asphalt near cul de sac; Target
+           Sample:                 23-4-0557 9 | Swab (Acetone); Grab; Storm Drain edge; Target
+           Sample:                 23-4-0558 0 | Swab (Acetone); Grab; Storm drain; Target
+           Sample:                 23-4-0559 8 | Swab (Acetone); Grab; Target
+           Sample:                 23-4-0560 7 | Swab (Acetone); Grab; Target
+           Photos:
+
+
+
+
+                                                File 113922         File 113923        File 113924       File 113925
+
+
+
+
+                                                File 113927         File 113921
+
+12/04/2022 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #677
+           Submitted By:             William R. Reid
+           Target Analyte:           Tandem
+           Target Analyte:           Bifen-I/T
+           Target Analyte:           BIFEN L/P
+           PPLS Labels:              000100-01437-20201207.pdf
+                                        https://www3.epa.gov/pesticides/chem_search/ppls/000100-01437-20201207.pdf
+
+                                            053883-00118-20180222.pdf
+                                              https://www3.epa.gov/pesticides/chem_search/ppls/053883-00118-20180222.pdf
+
+                                            053883-00124-20210721.pdf
+                                              https://www3.epa.gov/pesticides/chem_search/ppls/053883-00124-20210721.pdf
+
+
+12/07/2022 Investigator Received Fax/Email from Business
+           Records
+               Dale Helling from Moxie Pest Control sent me an email with these records attached. The records show the 7 applications
+               made in the subdivision of Holland Field Subdivision on Nov. 30 2022.
+                     Attachments
+                         File 114191; Email from Dale Helling Moxie Pest Control .docx
+                            https://ocm.oisc.purdue.edu/p/f/i/6QL/12T7/137p/tHN/HyZxuK1ak4xd59z_VlSXXakuf_M5ozjTjNMn0iRXWeE-
+
+                             File 114187; 0e77a0c4-7936-4434-a43f-4a7cca8af44d.pdf
+                             File 114184; 1ed9bd2f-2d05-4700-adb1-0ce2fadc0225.pdf
+                             File 114185; 72da9d34-b4a9-4998-8619-de38c3ba5564.pdf
+                             File 114189; aeb15e3e-e6b6-4ad9-b72b-fad6eb987700.pdf
+                             File 114188; b04ea67f-77aa-4b57-990a-906feef0bc3b.pdf
+                             File 114183; cc30d22b-d8a6-4cf8-bb94-9ac0cc48ed4e.pdf
+                             File 114186; d41ee1d9-de46-45b4-8484-b60041b6e757.pdf
+           Original Event:                  Investigation Activity (Pesticide) #5697
+           Subject:                         Moxie Pest Control Indianapolis LLC
+           Submitted By:                    William R. Reid
+
+12/13/2022 Investigator Received Fax/Email from Business
+           Communication
+               Brian Charles from Moxie Pest Control sent me an email regarding the allegations made against his employee Hubert Cox III.
+                     Attachments
+                         File 114230; Moxie email resoponse. Hubert Cox III.PNG
+                            https://ocm.oisc.purdue.edu/p/f/i/6QL/12T7/13am/tIq/GWHSiTzNjPnciXA8.MWlcQO61HUwAVux1wM9dxImTyw-
+              Original Event:                 Investigation Activity (Pesticide) #5704
+              Subject:                        Moxie Pest Control Indianapolis LLC
+              Submitted By:                   William R. Reid
+
+  01/17/2023 Informal Review Scheduled
+                 Garrett Davis was contacted to let him know the informal conference was scheduled for January 24, 2023 at the Boone
+                 County Extension office at 10:30 am.
+              Original Event:                 Compliance Activity #1636
+              Primary:                        Moxie Pest Control Indianapolis LLC
+              Submitted By:                   George Saxton
+              Stage:                          Informal Review
+
+  01/30/2023 Received Residue Lab Report Current
+             First Page of Lab Report
+
+
+
+
+              Original Event:                 Residue Lab Report #254592 (249658-R725)
+              Submitted By:                   SYSTEM
+              Lab Report:                     Lab Report 249658-R725.pdf
+
+  02/09/2023 Case Closed; No Violation
+                No violation of the Indiana Pesticide Use and Application Law was documented at this time.
+              Original Event:                 Compliance Activity #1691
+              Primary:                        Adam Rickert
+              Secondary:                      Moxie Pest Control Indianapolis LLC
+              Submitted By:                   George Saxton
+
+  02/10/2023 Notice of Case Closure Mailed to Target
+             Original Event:          Outgoing Mail #1864
+             To:                      Moxie Pest Control Indianapolis LLC
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 117841; PS23-0024 - Moxie Pest Control Indianapolis LLC - Case Closed Letter 2-10-
+                                           2023.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6QL/12T7/14uY/uEF/8Z4zonDKPNf9oWorg4Sr3n3_Tdi26ag
+                                             0EFcsuV8Fh8g-
+
+
+
+Chain of Custody
+  12/04/2022 Sample 23-4-0554 6
+             Original Event:                   Chain of Custody #3923 (23-4-0554 6)
+             12/02/2022 11:30:                 Sample Collected by William R. Reid (Intact)
+             12/04/2022 14:26:                 Sample Delivered to Room 218 (Intact)
+             12/06/2022 14:47:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  12/04/2022 Sample 23-4-0555 1
+             Original Event:                   Chain of Custody #3924 (23-4-0555 1)
+             12/02/2022 11:30:                 Sample Collected by William R. Reid (Intact)
+             12/04/2022 14:26:                 Sample Delivered to Room 218 (Intact)
+             12/06/2022 14:47:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  12/04/2022 Sample 23-4-0556 7
+             Original Event:                   Chain of Custody #3925 (23-4-0556 7)
+             12/02/2022 11:30:                 Sample Collected by William R. Reid (Intact)
+             12/04/2022 14:26:                 Sample Delivered to Room 218 (Intact)
+             12/06/2022 14:47:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  12/04/2022 Sample 23-4-0557 9
+             Original Event:                   Chain of Custody #3926 (23-4-0557 9)
+             12/02/2022 11:30:                 Sample Collected by William R. Reid (Intact)
+             12/04/2022 14:26:                 Sample Delivered to Room 218 (Intact)
+             12/06/2022 14:47:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  12/04/2022 Sample 23-4-0558 0
+             Original Event:                   Chain of Custody #3927 (23-4-0558 0)
+             12/02/2022 11:30:                 Sample Collected by William R. Reid (Intact)
+             12/04/2022 14:26:                 Sample Delivered to Room 218 (Intact)
+             12/06/2022 14:47:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  12/04/2022 Sample 23-4-0559 8
+             Original Event:                   Chain of Custody #3928 (23-4-0559 8)
+             12/02/2022 11:30:                 Sample Collected by William R. Reid (Intact)
+             12/04/2022 14:26:                 Sample Delivered to Room 218 (Intact)
+             12/06/2022 14:47:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  12/04/2022 Sample 23-4-0560 7
+             Original Event:                   Chain of Custody #3929 (23-4-0560 7)
+             12/02/2022 11:30:                 Sample Collected by William R. Reid (Intact)
+             12/04/2022 14:26:                 Sample Delivered to Room 218 (Intact)
+             12/06/2022 14:47:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 11/30/2026)
+No holds found
+
+
+                 This record was generated on November 30, 2026, 10:50 AM EST. Information displayed may contain errors or omissions.
+                                  Official records may only be obtained directly from the Office of Indiana State Chemist.
+

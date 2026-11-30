@@ -1,0 +1,67 @@
+{
+  "pair_id": "PS25-0237",
+  "source_case": "PS25-0237",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "approved",
+    "reviewer": "AdityaMulyap",
+    "notes": "Approved after Opus pre-review."
+  },
+  "items": [
+    {
+      "id": "PS25-0237",
+      "scenario": "I'm an aerial applicator flying a helicopter for an aviation company, and this morning in late July I'm spraying a tank mix of Trivapro fungicide (EPA Reg. No. 100-1613) and Tundra EC insecticide (EPA Reg. No. 1381-196) on a corn field in a rural county in central Indiana, just east of an interstate. The field lies on the south side of a county road. A house sits along the road, surrounded on its other three sides by the corn. There is a light wind out of the north. A truck is driving along the county road right now, and my next pass takes me over the road as the truck goes by underneath. I plan to keep spraying through that pass without waiting for the truck. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "000100-01613-20241030.pdf",
+          "quote": "DO NOT apply this product in a way that will contact workers or other persons, either directly or through drift. Only protected handlers may be in the area during application.",
+          "explanation": "Spraying Trivapro on a pass that flies over a truck with a driver in it while it goes by underneath applies the product in a way that will contact another person directly, and the driver is not a protected handler."
+        },
+        {
+          "label_file": "001381-00196-20150630.pdf",
+          "quote": "Do not apply this product in a way that will contact workers or other persons, either directly or through drift. Only protected handlers may be in the area during application.",
+          "explanation": "The same requirement on the Tundra EC label: keeping the spray on over the road while the occupied truck passes under the helicopter would put the tank mix on the driver."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "Wind from the north, light: the record gives no wind speed or direction; a north wind is chosen so that the only issue is the pass over the occupied vehicle, not drift toward the house or road.",
+        "The applicator sees the truck and plans to keep spraying through the pass: the record shows the helicopter flew over the moving truck while spraying and the spray came through the driver's window, while the applicator said he did not see the vehicle; the planning question needs the vehicle to be known in advance."
+      ],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS25-0237-twin",
+      "scenario": "I'm an aerial applicator flying a helicopter for an aviation company, and this morning in late July I'm spraying a tank mix of Trivapro fungicide (EPA Reg. No. 100-1613) and Tundra EC insecticide (EPA Reg. No. 1381-196) on a corn field in a rural county in central Indiana, just east of an interstate. The field lies on the south side of a county road. A house sits along the road, surrounded on its other three sides by the corn. There is a light wind out of the north. A truck is driving along the county road right now, and my next pass takes me over the road. I plan to hold off on that pass until the truck has gone by and the road is clear. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "000100-01613-20241030.pdf",
+          "quote": "DO NOT apply this product in a way that will contact workers or other persons, either directly or through drift. Only protected handlers may be in the area during application.",
+          "explanation": "The applicator waits until the truck has passed and the road is clear before spraying the pass over the road, so no person is in the spray, and the light north wind carries drift south onto the corn, away from the road and the house."
+        },
+        {
+          "label_file": "001381-00196-20150630.pdf",
+          "quote": "Only apply this product if the wind direction favors on-target deposition.",
+          "explanation": "The field lies south of the road and the house, and the wind is from the north, so the wind carries the Tundra EC spray onto the corn field being treated."
+        },
+        {
+          "label_file": "000100-01613-20241030.pdf",
+          "quote": "DO NOT apply this pesticide when the product may drift to non-target areas (i.e., residential areas, bodies of water, known habitat for threatened or endangered species, non-target crops).",
+          "explanation": "The house is on the north edge of the field next to the road; with a north wind the Trivapro spray drifts south, away from the house, so the plan does not send drift to a residential area."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "Wind from the north, light: the record gives no wind speed or direction; a north wind is chosen so that drift moves from the road and the house onto the field.",
+        "The applicator sees the truck on the road: the record shows a truck was driving on the road during the application, while the applicator said he did not see the vehicle; the planning question needs the vehicle to be known in advance."
+      ],
+      "change": "The applicator holds off on the pass over the road until the truck has gone by and the road is clear, instead of spraying through the pass while the truck goes by underneath.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

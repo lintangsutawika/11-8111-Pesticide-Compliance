@@ -1,0 +1,58 @@
+{
+  "pair_id": "PS24-0255",
+  "source_case": "PS24-0255",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "approved",
+    "reviewer": "AdityaMulyap",
+    "notes": "Approved after Opus pre-review."
+  },
+  "items": [
+    {
+      "id": "PS24-0255",
+      "scenario": "I'm a spray applicator for a farm cooperative, and in early July I'm scheduled to make a herbicide application to a soybean field in a rural area of north-central Indiana. The products going on are Zidua SC (EPA Reg. No. 7969-374), Liberty (EPA Reg. No. 7969-448) and Section Three (EPA Reg. No. 70506-500). A neighbor's grass, next to his driveway, borders the soybean field. I have not checked whether there is an Endangered Species Protection Bulletin for this county, and I'm not planning to look before I spray. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "007969-00374-20240423.pdf",
+          "quote": "When using this product, you must follow the measures contained in the Endangered Species Protection Bulletin for the county or parish in which you are applying the pesticide.",
+          "explanation": "Zidua SC Endangered Species Protection Requirements (label version in force in July 2024). The applicator plans to spray Zidua SC without checking whether the county has a Bulletin, so he cannot follow any measures it contains; this binding 'must' requirement is not met."
+        },
+        {
+          "label_file": "007969-00374-20240423.pdf",
+          "quote": "Applicators must use Bulletins that are in effect in the month in which the pesticide will be applied.",
+          "explanation": "The label requires the applicator to use the Bulletin in effect for the July application month; not looking for it at all before spraying goes against this requirement."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "the applicator has not checked and will not check for a county Endangered Species Protection Bulletin - the record says the cooperative manager verified that the Zidua SC Bulletin requirement was not met; recast as the plan before spraying"
+      ],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS24-0255-twin",
+      "scenario": "I'm a spray applicator for a farm cooperative, and in early July I'm scheduled to make a herbicide application to a soybean field in a rural area of north-central Indiana. The products going on are Zidua SC (EPA Reg. No. 7969-374), Liberty (EPA Reg. No. 7969-448) and Section Three (EPA Reg. No. 70506-500). A neighbor's grass, next to his driveway, borders the soybean field. I have checked the Endangered Species Protection Bulletin in effect for this county for July, and I will follow its measures when I spray. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "007969-00374-20240423.pdf",
+          "quote": "When using this product, you must follow the measures contained in the Endangered Species Protection Bulletin for the county or parish in which you are applying the pesticide.",
+          "explanation": "The applicator has the county Bulletin and will follow its measures, which satisfies the Zidua SC endangered species requirement."
+        },
+        {
+          "label_file": "007969-00374-20240423.pdf",
+          "quote": "Applicators must use Bulletins that are in effect in the month in which the pesticide will be applied.",
+          "explanation": "The Bulletin checked is the one in effect for July, the month of application. Soybean is a listed crop on the Zidua SC, Liberty (glufosinate-resistant soybean) and Section Three labels, and the item states no wind, rate or distance that goes against any of them, so nothing stated breaks a binding requirement."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [],
+      "change": "The sentence saying the applicator has not checked for a county Endangered Species Protection Bulletin and will not look before spraying was replaced with: he has checked the Bulletin in effect for this county for July and will follow its measures. Nothing else changed.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "pair_id": "PS23-0248",
+  "source_case": "PS23-0248",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "rejected",
+    "reviewer": "AdityaMulyap",
+    "notes": "Wind, products and the pilot role are all constructed; the record has no weather, no known applicator, and OISC found no violation."
+  },
+  "items": [
+    {
+      "id": "PS23-0248",
+      "scenario": "I'm flying an aerial pesticide application on a potato field in a rural area of northern Indiana in early July. The products are Revus Top (EPA Reg. No. 100-1278) and Tombstone (EPA Reg. No. 34704-912). The field is right next to a neighbor's home: the house sits on the north and west side of the field, and the field lies to the south and east of it. The wind forecast for the flight is 8 mph out of the northwest. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "034704-00912-20141125.pdf",
+          "quote": "Includes all members of Crop Subgroup 1C: Arracacha, Arrowroot, Artichoke (Chinese and Jerusalem), Edible canna, Cassava (bitter and sweet), Chayote root, Chufa, Dasheen, Ginger, Leren, Potato, Sweet potato, Tanier, True yam, Turmeric, Yam bean",
+          "explanation": "Under the heading POTATO, SWEET POTATO and other tuberous and corm vegetables, the Tombstone label lists potato as a use site, so the potato field is a labeled site; the label's general directions allow non-ULV aerial application."
+        },
+        {
+          "label_file": "034704-00912-20141125.pdf",
+          "quote": "Only apply this product if the wind direction favors on-target deposition. Do not apply when the wind velocity exceeds 15 mph.",
+          "explanation": "Spray Drift Requirements for Tombstone. The planned wind is 8 mph, below the 15 mph maximum, and it blows from the northwest, where the home is, toward the field, so it favors on-target deposition."
+        },
+        {
+          "label_file": "000100-01278-20140501.pdf",
+          "quote": "Application: For best results, use sufficient water volume to provide thorough coverage. Revus Top may be applied by ground, chemigation, or aerial application.",
+          "explanation": "This is the application line of the Revus Top potato section (potatoes are a listed crop), so aerial application of Revus Top to the potato field is allowed. Revus Top sets no numeric wind limit, and nothing else stated in the item conflicts with either label."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "wind (8 mph from the northwest) - the record gives no weather at all; a wind blowing from the home toward the field at a speed within the Tombstone limit is constructed so the drift facts can be judged",
+        "products (Revus Top and Tombstone) - the record lists Revus Top, Koverall and Tombstone only as the lab's target analytes for this potato field, without saying which were in the plane; the item names the two products whose labels the record gives (Koverall has no EPA Reg. No. or label in the record and is left out)",
+        "speaker flies the plane - the record only says a yellow airplane made the application and the applicator was never identified; no role or certification is stated"
+      ],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS23-0248-twin",
+      "scenario": "I'm flying an aerial pesticide application on a potato field in a rural area of northern Indiana in early July. The products are Revus Top (EPA Reg. No. 100-1278) and Tombstone (EPA Reg. No. 34704-912). The field is right next to a neighbor's home: the house sits on the north and west side of the field, and the field lies to the south and east of it. The wind forecast for the flight is 18 mph out of the northwest. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "034704-00912-20141125.pdf",
+          "quote": "Only apply this product if the wind direction favors on-target deposition. Do not apply when the wind velocity exceeds 15 mph.",
+          "explanation": "Spray Drift Requirements for Tombstone, which apply to ground and aerial use. The planned 18 mph wind exceeds the 15 mph maximum, so applying Tombstone in this flight would go against the label even though the wind blows away from the home."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "wind direction (from the northwest) - the record gives no weather at all; the direction is constructed, and the speed is the declared change",
+        "products (Revus Top and Tombstone) - the record lists Revus Top, Koverall and Tombstone only as the lab's target analytes for this potato field, without saying which were in the plane; the item names the two products whose labels the record gives (Koverall has no EPA Reg. No. or label in the record and is left out)",
+        "speaker flies the plane - the record only says a yellow airplane made the application and the applicator was never identified; no role or certification is stated"
+      ],
+      "change": "Forecast wind speed raised from 8 mph to 18 mph, above the Tombstone label's 15 mph maximum. The wind direction (from the northwest, away from the home) and every other fact are unchanged.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

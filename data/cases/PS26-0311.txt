@@ -1,0 +1,189 @@
+                   This record was generated on November 30, 2026, 10:16 AM EST. Information displayed may contain errors or omissions.
+                                    Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS26-0311
+    Agency        Office of Indiana State Chemist
+
+  Department      Pesticide
+
+   Originated     09/03/2026
+
+  Assigned To     David G. McAdams
+
+    Status        Closed
+
+
+Involved Parties
+             Complainant              Helen Turner
+                                      Bennington, IN 47011
+
+             Respondent               Kyle Pervis
+                                      Bennington, IN 47011
+
+
+
+Overviews
+  09/14/2026 Investigation Summary
+             On September 8th 2026, I met with Helen Turner, complainant, about the affected area of the fence line. While on-site I
+             observed vegetative injury consistent a contact herbicide. Photos and PPDL samples were collected. The PPDL report stated
+             that "grasses and weeds along the fence row were killed by a non-selective herbicide." I spoke with the neighbor, Kyle Pervis,
+             who stated he was unaware of the problem and stated he would not let it happen again. This was a Documentary Investigation.
+                Submitted By:                     David G. McAdams
+                Role:                             Investigator
+                Drift:                            Confirmed
+
+  10/01/2026 Disposition Summary
+             This was a documentary pesticide exposure investigation only. No evidence was collected to assess the potential source of the
+             exposure or whether pesticides were used consistent with state or federal pesticide laws and regulations.
+                Submitted By:                     Aaron P. Kreider
+                Role:                             Compliance Officer
+
+
+Chronology of Events
+  09/02/2026 Intake Referral Filed
+                 Helen Turner stated her neighbor sprayed weed killer along the fenceline killing grass and turf on her property. The
+                 complainant requested a documentary only investigation.
+                Original Event:                   Intake Referral (Pesticide) #4237
+                Complainant:                      Helen Turner
+                Respondent:                       Unknown
+                Submitted By:                     Joseph D. Becovitz
+                Assigned To:                      David G. McAdams
+
+  09/03/2026 Investigator Called Complainant
+                Communication
+                    On September 3rd, 2026 I spoke with Helen Turner about the complaint of unknown chemical being sprayed along her
+                    fence line. I set up a date and time of September 8th, 2026 at 10am to document the damage stated.
+                Original Event:                   Investigation Activity (Pesticide) #10400
+                Subject:                          Helen Turner
+                Submitted By:                     David G. McAdams
+
+  09/03/2026 Case Created
+             Original Event:                      Case PS26-0311
+             Submitted By:                        Joseph D. Becovitz
+             Assigned To:                         David G. McAdams
+
+  09/08/2026 Investigator Met with Complainant
+           Communication
+               On September 8, 2026, I met with the complainant Helen Turner, at her property. Mrs. Turner identified the area of concern.
+
+               While on-site I observed vegetation with injury consistent with contact herbicide injury along the southeast fence line.
+               Photographs were collected to document the condition of the vegetation, and samples were collected for submission to
+               the Plant and Pest Diagnostic Lab (PPDL) for analysis. A Notice of Inspection (NOI) was provided to the complainant.
+           Original Event:                 Investigation Activity (Pesticide) #10410
+           Subject:                        Helen Turner
+           Submitted By:                   David G. McAdams
+
+09/08/2026 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #4015
+           Client:                   Helen Turner
+           Firm Representative:      Helen Turner
+           Submitted By:             David G. McAdams
+           Photos:
+
+
+
+
+                                               File 204906
+
+09/08/2026 External Lab Sample Collected
+           Original Event:          External Lab Sample Collection #370729 (X26-53BC6F)
+           Client:                  Helen Turner
+           Submitted By:            David G. McAdams
+           Lab:                     Purdue Plant and Pest Diagnostic Laboratory
+           Sample:                  X26-53BC6F | Samples collected for PPDL analysis.
+           Attachments:             File 204921; PPDL Request 26-311.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6QL/1ykl/1yrv/Rjb/0c6Bwdvod6m1n6ekU1EadJO0_2VurH
+                                           YsKM81S975ChI-
+
+           Photos:
+
+
+
+
+                                               File 204912         File 204913         File 204914         File 204915
+
+
+
+
+                                               File 204916         File 204917         File 204918         File 204919
+
+
+
+
+                                               File 204920         File 204911         File 204910         File 204909
+
+
+
+
+                                               File 204908         File 204907
+
+09/09/2026 INCIDENTAL Encounter
+               Original Event:                   Encounter #505
+               Linked From:                      Investigation Overview #2396
+               Subject:                          Kyle Pervis
+               Submitted By:                     David G. McAdams
+
+  09/09/2026 Applicator Called Investigator
+               Communication
+                   On September 9, 2026, I spoke by cell phone with Kyle Purvis, the owner of the property adjacent to the complainant's.
+                   Mr. Purvis stated that he was unaware the pesticide application had extended onto the adjacent property and assured me
+                   that he would prevent this from occurring again.
+               Original Event:                   Investigation Activity (Pesticide) #10469
+               Subject:                          Kyle Pervis
+               Submitted By:                     David G. McAdams
+
+  09/11/2026 Received External Lab Report
+                PPDL report stated:
+
+                   "Symptoms on the sample and shown in the photo indicate grasses and weeds along the fence row were killedby a non-
+                   selective herbicide. There was no indication of disease on the samples."
+               Original Event:                   External Lab Report #371202 (X26-53BC6F)
+               Submitted By:                     David G. McAdams
+               Sample:                           X26-53BC6F
+               Attachments:                      File 205239; PPDL 26-311.pdf
+                                                    https://ocm.oisc.purdue.edu/p/f/i/6QL/1ykl/1yz8/Roj/pv8bhNt0VM9NutzFxS1H0Fd2jETZ4bn
+                                                        DRQRDueqzOkQ-
+
+
+  10/01/2026 Case Closed; Documentary Only
+                This was a documentary pesticide exposure investigation only. No evidence was collected to assess the potential source
+                of the exposure or whether pesticides were used consistent with state or federal pesticide laws and regulations.
+               Original Event:                   Compliance Activity #2950
+               Submitted By:                     Aaron P. Kreider
+
+  10/07/2026 Notice of Case Closure Mailed to Complainant
+                A case-closed notification was also sent via email to Mrs. Turner.
+               Original Event:                   Outgoing Mail #5763
+               To:                               Helen Turner
+               Submitted By:                     Jacob A. Hatfield
+               Enclosed:                         Notice of Case Closure
+               Attachments:                      File 206734; PS26-0311 - Helen Turner - Case Closed Documentary Only Letter - 10-7-
+                                                      2026.docx
+                                                    https://ocm.oisc.purdue.edu/p/f/i/6QJ/1ykl/1z5E/RMq/kEQuTQCNS3B0OxgmQdodVuV8IST
+                                                        OPHVCID.dqKNt6iI-
+
+
+  10/07/2026 Notice of Case Closure Mailed to Applicator
+             Original Event:         Outgoing Mail #5764
+             To:                     Kyle Pervis
+             Submitted By:           Jacob A. Hatfield
+             Enclosed:               Notice of Case Closure
+             Attachments:            File 206735; PS26-0311 - Kyle Pervis - Case Closed Documentary Only Letter - 10-7-
+                                          2026.docx
+                                        https://ocm.oisc.purdue.edu/p/f/i/6QJ/1ykl/1z5F/RMr/awh9UFS4NGSQDOjYMu4HpzEWC.z
+                                            imQYa5QVDM4aST1c-
+
+
+
+Chain of Custody
+No electronic chain of custody (CoC) found. Refer to paper CoC in instances where samples were collected.
+
+
+Outstanding Holds (as of 11/30/2026)
+No holds found
+
+
+                  This record was generated on November 30, 2026, 10:16 AM EST. Information displayed may contain errors or omissions.
+                                   Official records may only be obtained directly from the Office of Indiana State Chemist.
+

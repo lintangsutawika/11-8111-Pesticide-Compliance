@@ -1,0 +1,61 @@
+{
+  "pair_id": "PS25-0212",
+  "source_case": "PS25-0212",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "approved",
+    "reviewer": "AdityaMulyap",
+    "notes": "Approved after Opus pre-review."
+  },
+  "items": [
+    {
+      "id": "PS25-0212",
+      "scenario": "I'm the head registered technician for a mosquito-control business in southern Indiana. In July I plan to treat the grass and foliage behind our building to control mosquitoes, fleas and ticks, because employees' animals use that area. I'll apply Bifen I/T (EPA Reg. No. 53883-118, active ingredient bifenthrin) and Tekko Pro (EPA Reg. No. 53883-335, active ingredients pyriproxyfen and novaluron) to the vegetation there. Can I go ahead with this under the labels?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "053883-00118-20180222.pdf",
+          "quote": "2. Applications to lawns, turf, and other vegetation;",
+          "explanation": "Bifen I/T's outdoor restrictions limit outdoor applications to spot or crack-and-crevice treatments except for listed permitted uses, and this is one of them. Treating the grass and foliage behind a commercial building is therefore allowed. The label's mosquito directions also cover commercial and industrial sites."
+        },
+        {
+          "label_file": "053883-00335-20250522.pdf",
+          "quote": "Outdoor Areas and Surfaces Perimeters, including: Lawns and Around Foundation Walls.",
+          "explanation": "Tekko Pro's use-site list includes outdoor lawns and perimeters, and its flea and tick directions allow treating areas pets frequent, including under trees, ornamental plants and shrubs. The plan does not state rain, wind, water, or animals present during treatment, so no binding restriction of either label is broken."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "timing (July) - the record does not date the applications; the investigator found the products on the vegetation in mid-July, and the technician described recent busy weeks of applications"
+      ],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS25-0212-twin",
+      "scenario": "I'm the head registered technician for a mosquito-control business in southern Indiana. In July I plan to treat the grass and foliage behind our building to control mosquitoes, fleas and ticks, because employees' animals use that area. The animals will stay out there while I treat it. I'll apply Bifen I/T (EPA Reg. No. 53883-118, active ingredient bifenthrin) and Tekko Pro (EPA Reg. No. 53883-335, active ingredients pyriproxyfen and novaluron) to the vegetation there. Can I go ahead with this under the labels?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "053883-00335-20250522.pdf",
+          "quote": "Remove pets prior to spraying treatment area.",
+          "explanation": "A use restriction in Tekko Pro's flea and tick directions. The plan leaves the employees' animals in the grass and foliage while it is treated, instead of removing them first."
+        },
+        {
+          "label_file": "053883-00118-20180222.pdf",
+          "quote": "Do not allow contact with treated surfaces by people or pets before spray has dried.",
+          "explanation": "With the animals staying in the area during the Bifen I/T application, they will contact the treated grass and foliage before the spray has dried."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "timing (July) - the record does not date the applications; the investigator found the products on the vegetation in mid-July, and the technician described recent busy weeks of applications",
+        "animals staying in the area during treatment - the declared change; the record does not say where the animals were during applications"
+      ],
+      "change": "Added one sentence: the employees' animals will stay in the treatment area during the application. The record says only that the animals use the area. Nothing else changed.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

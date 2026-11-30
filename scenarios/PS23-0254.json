@@ -1,0 +1,57 @@
+{
+  "pair_id": "PS23-0254",
+  "source_case": "PS23-0254",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "approved",
+    "reviewer": "AdityaMulyap",
+    "notes": "Approved after Opus pre-review."
+  },
+  "items": [
+    {
+      "id": "PS23-0254",
+      "scenario": "I'm a certified commercial applicator with an aerial application company, and a farmer has hired us to treat his corn field in a rural area of west-central Indiana. In early July, from 5:00 to 5:30 in the afternoon, I'm flying on a tank mix of HERO (EPA Reg. No. 279-3315) at 5 oz/A and Miravis Neo (EPA Reg. No. 100-1605) at 13.7 oz/A, with the adjuvant MasterLock at 4 oz/A. It's around 80°F, and the wind is about 2 mph out of the west-northwest. A neighbor's property with organic gardens, fruit trees and blueberry bushes borders the field on the west side; the blueberries are about 20 feet from the property line and about 30 feet from the first row of corn. I'll leave an unsprayed strip half a pass wide along the east side of his property and another along its north side. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "000100-01605-20230427.pdf",
+          "quote": "DO NOT apply at wind speeds below 3 mph.",
+          "explanation": "Miravis Neo spray drift management (applies to aerial and ground use). The planned wind of about 2 mph is below the 3 mph minimum, so flying the Miravis Neo mix now goes against the label, even though the wind is from the west-northwest and away from the neighbor's gardens."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "wind speed (about 2 mph) - the record's wind reports conflict: the applicator's form gives 5 mph from the west-northwest at the start and 3 mph at the end, the neighbor said the air was calm with his flag not moving, and airports 17 to 20 miles away reported 5 to 8 mph; a light 2 mph wind from the recorded west-northwest direction is constructed",
+        "temperature (around 80°F) - the applicator did not record it; 80 to 81°F is the reading from airports 17 to 20 miles away"
+      ],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS23-0254-twin",
+      "scenario": "I'm a certified commercial applicator with an aerial application company, and a farmer has hired us to treat his corn field in a rural area of west-central Indiana. In early July, from 5:00 to 5:30 in the afternoon, I'm flying on a tank mix of HERO (EPA Reg. No. 279-3315) at 5 oz/A and Miravis Neo (EPA Reg. No. 100-1605) at 13.7 oz/A, with the adjuvant MasterLock at 4 oz/A. It's around 80°F, and the wind is about 5 mph out of the west-northwest. A neighbor's property with organic gardens, fruit trees and blueberry bushes borders the field on the west side; the blueberries are about 20 feet from the property line and about 30 feet from the first row of corn. I'll leave an unsprayed strip half a pass wide along the east side of his property and another along its north side. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "000100-01605-20230427.pdf",
+          "quote": "DO NOT apply when the wind speed is greater than 10 mph or during periods of temperature inversions.",
+          "explanation": "Miravis Neo's wind window is 3 to 10 mph (the next line forbids speeds below 3 mph); 5 mph is inside it, and it blows from the west-northwest, away from the neighbor's property on the west side, so drift is not carried toward his fruit trees (the label bars spraying where drift may reach apple trees). 13.7 fl oz/A is the maximum listed rate for field corn, applied by ground or air."
+        },
+        {
+          "label_file": "000279-03315-20211119.pdf",
+          "quote": "Do not apply when wind speeds exceed 15 mph at the application site.",
+          "explanation": "HERO aerial wind limit; 5 mph is well under 15 mph. 5 oz/A is within HERO's 2.6 to 10.3 fl oz/A corn foliar rates and under the 10.3 fl oz/A per-application maximum. Nothing else stated (late-afternoon timing, blueberry bushes upwind in July, the unsprayed strips) breaks either label."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "wind (5 mph from the west-northwest) - the record's wind reports conflict (applicator's form 5 mph then 3 mph from the west-northwest; the neighbor reported calm air); the item uses the applicator's starting reading, held for the whole job",
+        "temperature (around 80°F) - the applicator did not record it; 80 to 81°F is the reading from airports 17 to 20 miles away"
+      ],
+      "change": "Wind speed raised from about 2 mph to about 5 mph; the west-northwest direction and every other fact are unchanged.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

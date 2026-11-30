@@ -1,0 +1,59 @@
+{
+  "pair_id": "PS23-0147",
+  "source_case": "PS23-0147",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "approved",
+    "reviewer": "AdityaMulyap",
+    "notes": "Approved after Opus pre-review."
+  },
+  "items": [
+    {
+      "id": "PS23-0147",
+      "scenario": "I plan to spray a farm field in a rural area of central Indiana this spring with Power Max III (EPA Reg. No. 524-659) and 2,4-D LV4 (EPA Reg. No. 1381-102). I'd do it around midday. The forecast for that time is wind from the west at about 4 mph, with gusts to 5 mph. My neighbor keeps twelve beehives on his property, which sits right next to the field on its west side. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "001381-00102-20150622.pdf",
+          "quote": "Do not apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for non-target species, non-target crops) within 250 feet downwind.",
+          "explanation": "The forecast wind is about 4 mph with gusts to 5, under the 15 mph maximum for 2,4-D LV4. It blows from the west, so the neighbor's property and beehives on the west side are upwind of the field, not downwind; the wind is also above the 3 mph level at which the label requires an inversion check."
+        },
+        {
+          "label_file": "000524-00659-20200317.pdf",
+          "quote": "Apply this product only when the potential for drift to adjacent sensitive areas (e.g., residential areas, bodies of water, known habitat for threatened or endangered species, non-target crops) is minimal (e.g., when wind is blowing away from a sensitive area).",
+          "explanation": "For Power Max III, the west wind blows away from the adjacent property with the beehives, which is the condition this sentence asks for."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "timing given only as 'this spring' — the record gives conflicting application dates (late April in the wind data, May 11 per the complainant, May 24 in the summary), so no month is stated",
+        "time of day (around midday) — the record gives no application time; its wind reading is from 11:53",
+        "beehive property on the west side of the field — the record says the hives are adjacent and that the wind was calm or blowing away from that property; with the recorded west wind this places the property west (upwind) of the field"
+      ],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS23-0147-twin",
+      "scenario": "I plan to spray a farm field in a rural area of central Indiana this spring with Power Max III (EPA Reg. No. 524-659) and 2,4-D LV4 (EPA Reg. No. 1381-102). I'd do it around midday. The forecast for that time is wind from the west at about 18 mph, with gusts to 22 mph. My neighbor keeps twelve beehives on his property, which sits right next to the field on its west side. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "001381-00102-20150622.pdf",
+          "quote": "Do not apply at wind speeds greater than 15 mph.",
+          "explanation": "The forecast wind of about 18 mph (gusts to 22) is above the 15 mph maximum for 2,4-D LV4, so spraying under that forecast goes against the label even though the beehives are upwind."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "timing given only as 'this spring' — the record gives conflicting application dates (late April in the wind data, May 11 per the complainant, May 24 in the summary), so no month is stated",
+        "time of day (around midday) — the record gives no application time; its wind reading is from 11:53",
+        "beehive property on the west side of the field — the record says the hives are adjacent and that the wind was calm or blowing away from that property; with the recorded west wind this places the property west (upwind) of the field"
+      ],
+      "change": "Forecast wind speed raised from about 4 mph with gusts to 5 mph to about 18 mph with gusts to 22 mph. Wind direction and everything else unchanged.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

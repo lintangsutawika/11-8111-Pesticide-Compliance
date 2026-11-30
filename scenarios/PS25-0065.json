@@ -3,9 +3,9 @@
   "source_case": "PS25-0065",
   "job": "scenario-writer-gpt55",
   "review": {
-    "status": "pending",
-    "reviewer": "",
-    "notes": ""
+    "status": "rejected",
+    "reviewer": "AdityaMulyap",
+    "notes": "Home is placed northwest of the field, but the record says the field borders the home on the north, east and south. Under the real layout the proceed twin would be a violation."
   },
   "items": [
     {

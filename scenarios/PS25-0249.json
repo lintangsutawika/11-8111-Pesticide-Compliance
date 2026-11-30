@@ -1,0 +1,55 @@
+{
+  "pair_id": "PS25-0249",
+  "source_case": "PS25-0249",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "approved",
+    "reviewer": "AdityaMulyap",
+    "notes": "Approved after Opus pre-review."
+  },
+  "items": [
+    {
+      "id": "PS25-0249",
+      "scenario": "I'm a certified commercial applicator with a farm co-op in a rural part of southwestern Indiana. In late July I'm going to spray a soybean field with Section Three (EPA Reg. No. 70506-500-1381) at a rate of 10.06 oz, using a spray rig, from 8:00 to 9:52 in the morning. The forecast is a 2 mph wind from the north-northeast at the start, picking up to 6 mph from the north-northeast by the end. A neighbor's home sits across the road on the south side of the field. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "070506-00500-20240412.pdf",
+          "quote": "DO NOT apply when wind speeds exceed 10 miles per hour at the application site.",
+          "explanation": "Under the label's Spray Drift heading for Ground Boom Applications (the spray rig is ground equipment). The forecast wind is 2 mph at the start and 6 mph at the end, never above 10 mph. The label has no binding rule against wind blowing toward a home across the road, and no person is stated to be in or near the field."
+        },
+        {
+          "label_file": "070506-00500-20240412.pdf",
+          "quote": "DO NOT apply more than 10.3 fl oz (0.242 lb ai) per acre per application.",
+          "explanation": "Restriction in the Soybean row of the crop-specific table, where soybean is a listed crop with use rates up to 10.3 fl oz per acre. The planned 10.06 oz rate is under the 10.3 fl oz per-application maximum."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "wind (NNE 2 mph at the start, NNE 6 mph at the end) - these are the readings on the applicator's inquiry form, but the record has other reports of the same wind (the applicator by phone: from the north at 3-5 mph; the neighbor: from the north at a low speed), so the wind is declared here; all reports agree it was light and from the north toward the home"
+      ],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS25-0249-twin",
+      "scenario": "I'm a certified commercial applicator with a farm co-op in a rural part of southwestern Indiana. In late July I'm going to spray a soybean field with Section Three (EPA Reg. No. 70506-500-1381) at a rate of 10.06 oz, using a spray rig, from 8:00 to 9:52 in the morning. The forecast is a 2 mph wind from the north-northeast at the start, picking up to 13 mph from the north-northeast by the end. A neighbor's home sits across the road on the south side of the field. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "070506-00500-20240412.pdf",
+          "quote": "DO NOT apply when wind speeds exceed 10 miles per hour at the application site.",
+          "explanation": "Under the label's Spray Drift heading for Ground Boom Applications (the spray rig is ground equipment). The plan keeps spraying until 9:52 while the wind rises to 13 mph, so the last part of the application would be made with the wind above the 10 mph limit."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "wind at the start (NNE 2 mph) and wind direction at the end (NNE) - these are the readings on the applicator's inquiry form, but the record has other reports of the same wind (the applicator by phone: from the north at 3-5 mph; the neighbor: from the north at a low speed); the 13 mph end speed is the declared change"
+      ],
+      "change": "The forecast wind at the end of the job raised from 6 mph to 13 mph (still from the north-northeast), above the label's 10 mph limit for ground applications. Nothing else changed.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

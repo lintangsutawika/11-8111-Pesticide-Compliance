@@ -1,0 +1,627 @@
+                     This record was generated on November 17, 2026, 03:51 PM EST. Information displayed may contain errors or omissions.
+                                      Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS24-0138
+    Agency          Office of Indiana State Chemist
+
+  Department        Pesticide
+
+   Originated       05/24/2024
+
+  Assigned To       Nathan J. Davis
+
+     Status         Closed
+
+
+Involved Parties
+               Complainant             DeeAnn Vaupel
+              Respondent               Poseyville, IN 47633
+
+               Respondent              Alan D Bender                                                                                        Private Applicator
+                                       Poseyville, IN 47633
+
+               Respondent              Kenneth R Seibert                                                                                    Private Applicator
+                                       Poseyville, IN 47633
+
+               Respondent              Phillip Andrew Rexing                                                                                Private Applicator
+                                       Owensville, IN 47665
+
+
+
+Overviews
+  04/09/2025 Investigation Summary
+             The complainant advised she had injury to trees and ornamental plants on her property. The target fields are located to the south,
+             north, northeast and northwest of the complainant's property. I observed and photographed slight cupping on redbud trees. The
+             PPDL report indicated herbicide exposure caused the plant injury. The OISC Residue Laboratory analysis of the differentiating
+             tank mix partners in the off target composite vegetation samples were below detection limits. The wind data and application
+             records from the three separate applications indicate the wind direction during each application was blowing away from the
+             complainant's property.
+                 Submitted By:                     Nathan J. Davis
+                 Role:                             Investigator
+
+  04/09/2025 Disposition Summary
+             No violation of the Indiana Pesticide Use and Application Law was documented at this time.
+                 Submitted By:                     George Saxton
+                 Role:                             Compliance Officer
+
+
+Chronology of Events
+  05/23/2024 Intake Referral Filed
+                 Complainant stated a herbicide application made to a neighboring farm field injured ornamentals on her property.
+                 Original Event:                   Intake Referral (Pesticide) #3418
+                 Complainant:                      Deeann Vaupel
+                 Respondent:                       Unknown
+                 Submitted By:                     Joseph D. Becovitz
+                 Assigned To:                      Nathan J. Davis
+
+  05/24/2024 Case Created
+             Original Event:                       Case PS24-0138
+             Submitted By:                         Joseph D. Becovitz
+             Assigned To:                          Nathan J. Davis
+
+  06/04/2024 Notice of Inspection Issued
+             Original Event:           Notice of Inspection #2221
+             Client:                   Deeann Vaupel
+             Firm Representative:      Deeann Vaupel
+             Submitted By:             Nathan J. Davis
+             Attachments:
+                                           File 148597; NOI-Complainant 6-4-24.pdf
+                                              https://ocm.oisc.purdue.edu/p/f/i/6Qy/1fSI/1giY/CEJ/Ue7DwNsehZpBT4Uixuk7aIt0kcaW_8Dn
+                                                  VUdDJ03.E9I-
+
+
+06/04/2024 Investigator Met with Complainant
+          Interaction
+              On June 4, 2024, I went to the complainant's property, the complainant was unavailable to be on-site during the investigation.
+              The complainant advised previously she had injury to trees and ornamental plants.
+
+              During my on-site investigation I did the following:
+
+              a. Looked for and found four potential sources of pesticide application in the area. The target fields are located to the south,
+              north, northeast and northwest of the complainant's property.
+
+              b. Observed and photographed cupping and strapping on redbud trees on the complainant's property.
+
+              c. Collected a sample of the injured redbud trees from the complainant's property for assessment by the Purdue Plant & Pest
+              Diagnostic Laboratory (PPPDL).
+
+              d. Collected composite soil sample from each target field. Collected composite vegetation sample from the complainant's
+              property. The residue samples were submitted to the OISC Residue Laboratory for analysis.
+          Original Event:                  Investigation Activity (Pesticide) #7406
+          Subject:                         Deeann Vaupel
+          Submitted By:                    Nathan J. Davis
+
+06/04/2024 Investigator Met with Complainant
+          Photographs
+              Photographs taken during the on-site investigation.
+20240604_173156184_iOS.jpg (File 148767)
+20240604_173257474_iOS.jpg (File 148771)
+20240604_173424040_iOS.jpg (File 148760)
+20240604_174242512_iOS.jpg (File 148761)
+                     20240604_175232324_iOS.jpg (File 148764)
+
+
+
+
+                    Attachments
+
+
+
+
+                            File 148766        File 148768          File 148770      File 148762   File 148763
+
+          Original Event:                 Investigation Activity (Pesticide) #7412
+          Subject:                        Deeann Vaupel
+          Submitted By:                   Nathan J. Davis
+
+06/04/2024 External Lab Sample Collected
+           Original Event:              External Lab Sample Collection #301041 (X24-ADDE1C)
+           Client:                      Deeann Vaupel
+           Submitted By:                Nathan J. Davis
+           Lab:                         Purdue Plant and Pest Diagnostic Laboratory
+           Sample:                      X24-ADDE1C | Redbud Tree
+
+06/04/2024 Residue Samples Collected
+           Original Event:         Residue Collection #301076 (24-4-0063 0)
+           Client:                 Deeann Vaupel
+           Submitted By:           Nathan J. Davis
+           Sample:                 24-4-0063 0 | Veg; Comp; OFF-T
+           Sample:                 24-4-0064 8 | Veg; Ctrl; OFF-T
+
+06/04/2024 Residue Samples Collected
+           Original Event:         Residue Collection #301156 (24-4-0056 7)
+           Client:                 Daniel Woolston
+           Submitted By:           Nathan J. Davis
+           Sample:                 24-4-0056 7 | Soil; Comp; 2-4"; Target, N
+           Sample:                 24-4-0057 9 | Soil; Comp; 2-4"; Target, NW
+           Sample:                 24-4-0058 0 | Soil; Comp; 2-4"; Target, NE
+           Sample:                 24-4-0059 8 | Soil; Comp; 2-4"; Target, S
+
+06/05/2024 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #854
+           Submitted By:             Nathan J. Davis
+           Target Analyte:           Enlist Duo
+           Target Analyte:           Zidua SC
+           Target Analyte:           Outlook
+           Target Analyte:           Roundup Powermax 3
+           Target Analyte:           Resicore XL
+           Target Analyte:           Atrazine 4L
+           Target Analyte:           Aatrex
+           Target Analyte:           Agsaver Glyphosate
+           Target Analyte:           Barrage HF
+           PPLS Labels:              000100-00497-20211110.pdf
+                                       https://www3.epa.gov/pesticides/chem_search/ppls/000100-00497-20211110.pdf
+
+                                        034704-00069-20211110.pdf
+                                          https://www3.epa.gov/pesticides/chem_search/ppls/034704-00069-20211110.pdf
+
+                                        000524-00659-20200317.pdf
+                                          https://www3.epa.gov/pesticides/chem_search/ppls/000524-00659-20200317.pdf
+
+                                        005905-00529-20210421.pdf
+                                          https://www3.epa.gov/pesticides/chem_search/ppls/005905-00529-20210421.pdf
+
+                                        062719-00649-20240125.pdf
+                                          https://www3.epa.gov/pesticides/chem_search/ppls/062719-00649-20240125.pdf
+
+                                        062719-00756-20220725.pdf
+                                          https://www3.epa.gov/pesticides/chem_search/ppls/062719-00756-20220725.pdf
+
+                                        007969-00156-20191129.pdf
+                                          https://www3.epa.gov/pesticides/chem_search/ppls/007969-00156-20191129.pdf
+
+                                        007969-00374-20240423.pdf
+                                          https://www3.epa.gov/pesticides/chem_search/ppls/007969-00374-20240423.pdf
+
+                                        083772-00008-20150312.pdf
+                                          https://www3.epa.gov/pesticides/chem_search/ppls/083772-00008-20150312.pdf
+
+           Attachments:                 File 151545; Aatrex.pdf
+                                           https://ocm.oisc.purdue.edu/p/f/i/6Qy/1fSI/1gk7/Dqh/ipiuM2p6hYKjF4qPlWT8Tp1CFO9mK_4
+                                               Jiszx8SXmJJ0-
+
+                                        File 151546; Agsaver.pdf
+                                           https://ocm.oisc.purdue.edu/p/f/i/6Qy/1fSI/1gk7/Dqi/xIhkny4V1A9IBwCpKVse2Ls7.7j1Gsfe5Q
+                                               66ltWz1uo-
+
+                                        File 151547; Atrazine 4L 34704-69.PDF
+                                           https://ocm.oisc.purdue.edu/p/f/i/6Qy/1fSI/1gk7/Dqj/DJUq3mtBeThbQdFGX2ox_uL7892hwp
+                                               OewnnDtOroL_0-
+                                              File 151548; BARRAGE HF LOW VOLATILE HERBICIDE.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qy/1fSI/1gk7/Dqk/Da9SFXXns4NiZsZp7XZDKV9zX.Suw4r
+                                                     4A_QJTDv.EmM-
+
+                                              File 151549; ENLIST DUO HERBICIDE.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qy/1fSI/1gk7/Dql/OUCmk1ujvB0CkE5mAmxKfzv06UDScs
+                                                     c.4S8iV.I_N4U-
+
+                                              File 151550; OUTLOOK HERBICIDE.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qy/1fSI/1gk7/Dqm/CuajVcrI21hxHhzB3bBiYP4pdx4InEn8
+                                                     MVQhJ.Ysmxw-
+
+                                              File 151552; Resicore XL.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qy/1fSI/1gk7/Dqo/VDaO4_3.P0jDiQJoXiSgBs_H98NxKcx7
+                                                     E4yODRFhUt8-
+
+                                              File 151553; ROUNDUP POWERMAX 3 HERBICIDE.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qy/1fSI/1gk7/Dqp/6W8CU8HdLCQXw4NQcMT8dLCsehdV
+                                                     XVfKUq47YAakH6A-
+
+                                              File 151554; Zidua SC 7969-374.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qy/1fSI/1gk7/Dqq/EsKBFyUDBDAWX5mP8g2Dcme.xbk6e
+                                                     2knbsRYiiD5h.A-
+
+
+06/05/2024 INCIDENTAL Lab Advised of Target Analytes
+           Original Event:         Residue Collections Follow Up #858
+           Linked From:            Residue Collection #301156 (24-4-0056 7)
+           Submitted By:           Nathan J. Davis
+
+06/06/2024 Received External Lab Report
+              Diagnosis and Recommendations
+              Host/Habitat Redbud (Cercis sp./spp.)
+              List of Diagnosis/ID(s): Suspected for Herbicide injury; Exposure (Abiotic disorder)
+
+                 Final Report
+                 The symptoms on redbud, including leaf stunting, epinasty, and deformation, are all consistent with exposure
+                 to a growth regulator. No other plants in the photos showed this kind of symptom. One tree shows significant
+                 dieback which is likely associated with a canker issue and general environmental stress. If a growth regulator
+                 herbicide was not applied to the lawn or within the landscape, the pesticide's origin is unclear.
+             Original Event:                  External Lab Report #301297 (X24-ADDE1C)
+             Submitted By:                    Nathan J. Davis
+             Sample:                          X24-ADDE1C
+             Attachments:                     File 149201; FinalReport_Nathan Davis.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qy/1fSI/1gnD/COt/tJYMJ4PR9X5p9uWZ6snoY9OGz80KS
+                                                     hny9g87imsQfko-
+
+
+06/10/2024 INCIDENTAL Notice of Inspection Issued
+           Original Event:          Notice of Inspection #2297
+           Linked From:             Investigation Activity (Pesticide) #7577
+           Client:                  Alan D Bender
+           Firm Representative:     Alan Bender
+           Submitted By:            Nathan J. Davis
+           Attachments:             File 151493; NOI-Bender 6-10-24.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qy/1fSI/1h2F/Dpr/eJtmT3RBru4Iy_QiUPxP.3rFKAB3w2Yxr
+                                           YcX9dh3Gas-
+
+
+06/10/2024 Investigator Sent Fax/Email to Farmer
+             Communication
+                 On June 10, 2024, I contacted private applicator Allen Bender. I advised Mr. Bender I was pesticide investigator with OISC
+                 and of the complaint I was investigating. Mr. Bender advised he had made an application to the fields to the north and
+                 northeast of the complainant's property. Mr. Bender advised the application took place on the same day and included the
+                 same tank mix. I advised Mr. Bender I would be sending him via email a pesticide investigation inquiry to complete for the
+                 application.
+             Original Event:                  Investigation Activity (Pesticide) #7577
+             Subject:                         Alan D Bender
+             Submitted By:                    Nathan J. Davis
+
+06/14/2024 INCIDENTAL Notice of Inspection Issued
+           Original Event:                   Notice of Inspection #2298
+           Linked From:                      Investigation Activity (Pesticide) #7578
+           Client:                           Kenneth R Seibert
+           Firm Representative:              Kenneth Seibert
+           Submitted By:                     Nathan J. Davis
+           Attachments:                      File 151494; NOI-Seibert 6-14-24.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qy/1fSI/1h2G/Dps/bxX1AvadLjiUmsiq5U6YtmP7vAWThR1
+                                                    NsEaP3y8e6sU-
+
+
+06/14/2024 Investigator Called Farmer
+           Communication
+               On June 14, 2024, I contacted private applicator Kenneth Seibert. I advised Mr. Seibert I was pesticide investigator with OISC
+               and of the complaint I was investigating. Mr. Seibert advised he had made an application to the field to the south of the
+               complainant's property. I advised Mr. Seibert I would be sending him via email a pesticide investigation inquiry to complete
+               for the application.
+           Original Event:                   Investigation Activity (Pesticide) #7578
+           Subject:                          Kenneth R Seibert
+           Submitted By:                     Nathan J. Davis
+
+06/17/2024 INCIDENTAL Notice of Inspection Issued
+           Original Event:          Notice of Inspection #2299
+           Linked From:             Investigation Activity (Pesticide) #7579
+           Client:                  Phillip Andrew Rexing
+           Firm Representative:     Phillip Rexing
+           Submitted By:            Nathan J. Davis
+           Attachments:             File 151495; NOI-Rexing 6-17-24.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qy/1fSI/1h2H/Dpt/7ePJc13SVG..eVSlDW2ZRwrUmrt79Bva
+                                            g77dRachuss-
+
+
+06/17/2024 Investigator Called Farmer
+           Communication
+               On June 17, 2024, I contacted private applicator Phillip Rexing. I advised Mr. Rexing I was pesticide investigator with OISC
+               and of the complaint I was investigating. Mr. Rexing advised he had made an application to the field to the northwest of the
+               complainant's property. I advised Mr. Rexing I would be sending him via email a pesticide investigation inquiry to complete for
+               the application.
+           Original Event:                   Investigation Activity (Pesticide) #7579
+           Subject:                          Phillip Andrew Rexing
+           Submitted By:                     Nathan J. Davis
+
+06/17/2024 Investigator Received Fax/Email from Farmer
+           Investigation Inquiry
+               On June 17, 2024, I received a completed pesticide investigation inquiry from Mr. Seibert for the application which indicated
+               the following:
+                     Attachments
+                         File 151506; Seibert PII Completed 6-17-24.PDF
+                Inquiry Overview
+                     Certified Applicator Kenneth Seibert
+                     Company            Seibert Bros. Inc
+                     Application Type   Farmer
+                     Target Field       East of Stewartsville
+
+                Tank Mix
+                     Product                EPA             Rate
+                     Aatrex 4L              100-497-5905 1qt/acre
+                     Agsaver Glyphosate 83772-8             1qt/acre
+                     Barrage HF             5905-529        1pt/acre
+
+                Application Date
+                     Date           Start   End
+                     04/22/2024 11:30am 11:45am
+
+                Air Conditions
+                     Time Temp Direction Speed
+                     Start 60°F W             3mph
+                     End 60°F W               3mph
+          Original Event:                     Investigation Activity (Pesticide) #7581
+          Subject:                            Kenneth R Seibert
+          Submitted By:                       Nathan J. Davis
+          PPLS Labels:                        000100-00497-20211110.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/000100-00497-20211110.pdf
+
+                                              005905-00529-20210421.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/005905-00529-20210421.pdf
+
+                                              083772-00008-20150312.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/083772-00008-20150312.pdf
+
+
+06/21/2024 Investigator Received Mail from Farmer
+          Investigation Inquiry
+              On June 21, 2024, I received a completed pesticide investigation inquiry from Mr. Bender for the application which indicated
+              the following:
+                    Attachments
+                        File 151507; Bender PII Completed 6-21-24.pdf
+               Inquiry Overview
+                    Certified Applicator Allen Bender
+                    Application Type   Farmer
+                    Target Field       N and NE
+
+               Tank Mix
+                    Product                   EPA         Rate
+                    Roundup Powermax 3 524-659            32oz/acre
+                    Resicore XL               62719-756 1.75pts/acre
+                    Atrazine 4L               34704-69 1qt/acre
+                    Reign                                 2qt/acre
+                    Choice Trio                           2qt/acre
+
+               Application Date
+                    Date           Start   End
+                    05/13/2024 2:17pm 4:16pm
+
+               Air Conditions
+                    Time Temp Direction Speed
+                    Start 76°F N              13mph
+                    End 70°F N                14mph
+
+          Original Event:                     Investigation Activity (Pesticide) #7580
+          Subject:                            Alan D Bender
+          Submitted By:                       Nathan J. Davis
+          PPLS Labels:                        034704-00069-20211110.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/034704-00069-20211110.pdf
+
+                                              000524-00659-20200317.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/000524-00659-20200317.pdf
+
+                                              062719-00756-20220725.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/062719-00756-20220725.pdf
+
+
+06/21/2024 Investigator Received Fax/Email from Farmer
+          Investigation Inquiry
+              On June 21, 2024, I received a completed pesticide investigation inquiry from Mr. Rexing for the application which indicated
+              the following:
+                    Attachments
+                        File 151505; Rexing PII Completed 6-21-24.pdf
+               Inquiry Overview
+                    Certified Applicator Phillip Rexing
+                    Application Type   Farmer
+                    Target Field       Barrett Switch Road
+               Tank Mix
+                    Product    EPA         Rate
+                    Enlist Duo 62719-649 1qt/acre
+                    Zidua SC 7969-374 3.25oz/acre
+                    Outlook    7969-156 4oz/acre
+                    AMS                    17lbs/100gal
+
+               Application Date
+                    Date        Start     End
+                    06/20/2024 11:00am 1:00pm
+
+               Air Conditions
+                    Time Temp Direction Speed
+                    Start 84°F SSE          10mph
+                    End 86°F SSE            11mph
+          Original Event:                  Investigation Activity (Pesticide) #7582
+          Subject:                         Phillip Andrew Rexing
+          Submitted By:                    Nathan J. Davis
+          PPLS Labels:                     062719-00649-20240125.pdf
+                                              https://www3.epa.gov/pesticides/chem_search/ppls/062719-00649-20240125.pdf
+
+                                           007969-00156-20191129.pdf
+                                             https://www3.epa.gov/pesticides/chem_search/ppls/007969-00156-20191129.pdf
+
+                                           007969-00374-20240423.pdf
+                                             https://www3.epa.gov/pesticides/chem_search/ppls/007969-00374-20240423.pdf
+
+
+10/07/2024 Received Residue Lab Report Current
+          Investigatory Summary
+              Target field analysis was not required.
+          First Page of Lab Report
+
+
+
+
+          Original Event:                  Residue Lab Report #311179 (301156-R2725)
+          Submitted By:                    SYSTEM
+          Lab Report:                      Lab Report 301156-R2725.pdf
+
+11/11/2024 Received Residue Lab Report Current
+          Investigatory Summary
+              The OISC Residue Laboratory analyzed the off target composite vegetation samples collected for the differentiating tank mix
+              active ingredients clopyralid, dimethenamid and pyroxasulfone, and reported the following laboratory report. The OISC
+              Residue Laboratory analysis indicated the active ingredients clopyralid, dimethenamid, and pyroxasulfone in the off target
+              composite vegetation samples were below detection limits.
+          First Page of Lab Report
+            Original Event:                     Residue Lab Report #314126 (301076-R2858)
+            Submitted By:                       SYSTEM
+            Lab Report:                         Lab Report 301076-R2858.pdf
+
+04/08/2025 Wind Data Researched
+              The wind data for the northwest target field application from the Lawrenceville-Vincennes International Airport (KLWV)- ASOS
+              and Evansville Regional Airport (KEVV) ASOS, indicate the wind speed during the application was between 9 and 13 mph with
+              no gust out of the southwest.
+            Evansville Regional Airport - ASOS
+                 Evansville, Indiana (19 miles SE of site)
+                 Time       Temp (°F) Direction Speed (mph) Gust (mph)
+                 10:54am 85             SW         10             0
+                 11:54am 86             SSE        9              0
+                 12:54pm 86             S          10             0
+
+            Lawrenceville-Vincennes International Airport - ASOS
+                 Lawrenceville, Illinois (41 miles N of site)
+                 Time         Temp (°F) Direction Speed (mph) Gust (mph)
+                 10:53am 85             S          10             0
+                 11:53am 86             SW         13             0
+                 12:53pm 87             SW         10             0
+            Original Event:                     Wind Data #265
+            Submitted By:                       Nathan J. Davis
+            Date of Weather:                    05/20/2024
+
+04/08/2025 Wind Data Researched
+              The wind data for the north and northeast target fields from the Lawrenceville-Vincennes International Airport (KLWV)- ASOS
+              and Evansville Regional Airport (KEVV) ASOS, indicate the wind speed during the application was between 13 and 18 mph
+              with gusts up to 26 mph out of the south.
+            Evansville Regional Airport - ASOS
+                 Evansville, Indiana (19 miles SE of site)
+                 Time Temp (°F) Direction Speed (mph) Gust (mph)
+                 1:54pm 78            SSW         14            28
+                 2:54pm 76            S           14            22
+                 3:54pm 76            S           13            22
+
+            Lawrenceville-Vincennes International Airport - ASOS
+                 Lawrenceville, Illinois (41 miles N of site)
+                 Time Temp (°F) Direction Speed (mph) Gust (mph)
+                 1:53pm 82            S           18            26
+                 2:53pm 82            S           18            24
+                 3:53pm 82            S           18            26
+
+            Original Event:                     Wind Data #266
+            Submitted By:                       Nathan J. Davis
+            Date of Weather:                    05/13/2024
+04/08/2025 Wind Data Researched
+              The wind data for the south target field from the Lawrenceville-Vincennes International Airport (KLWV)- ASOS and Evansville
+              Regional Airport (KEVV) ASOS, indicate the wind speed during the application was between 3 and 15 mph with on gust of 22
+              mph out of the south and west.
+            Evansville Regional Airport - ASOS
+                 Evansville, Indiana (19 miles SE of site)
+                 Time         Temp (°F) Direction Speed (mph) Gust (mph)
+                 10:54am 60             W          3              0
+                 11:54am 61             VAR        7              0
+
+            Lawrenceville-Vincennes International Airport - ASOS
+                 Lawrenceville, Illinois (41 miles N of site)
+                 Time         Temp (°F) Direction Speed (mph) Gust (mph)
+                 10:53am 59             VAR        3              0
+                 11:53am 62             SSW        15             22
+
+            Original Event:                     Wind Data #267
+            Submitted By:                       Nathan J. Davis
+            Date of Weather:                    04/22/2024
+
+04/09/2025 Investigation Activity
+            Photographs
+                 An aerial diagram including property lines, wind direction and where samples were collected from.
+                        PS24-0138.png (File 167841)
+
+
+
+
+            Original Event:                     Investigation Activity (Pesticide) #8278
+            Submitted By:                       Nathan J. Davis
+
+04/09/2025 Investigation Activity
+            Activity
+                 The wind data and application records from the three separate applications indicate the wind direction during each
+                 application was blowing away from the complainant's property. The OISC Residue Laboratory analysis of the differentiating
+                 tank mix partners of the active ingredients clopyralid, dimethenamid, and pyroxasulfone in the off target composite vegetation
+                 samples were below detection limits. Although herbicide exposure symptoms were observed, OISC was not able to
+                 determine whether the injury was caused by the herbicide moving off-target from a different application, as the result of drift,
+                 application into an inversion, or volatilization at some point after the application, and was not able to clearly identify the
+                 source of the off-target movement. No violations of the Indiana pesticide laws or regulations were documented at this time.
+            Original Event:                     Investigation Activity (Pesticide) #8282
+            Submitted By:                       Nathan J. Davis
+
+04/09/2025 Case Closed; No Violation
+              No violation of the Indiana Pesticide Use and Application Law was documented at this time.
+              Original Event:                 Compliance Activity #2421
+              Primary:                        DeeAnn Vaupel
+              Secondary:                      Alan D Bender
+              Additional:                     Kenneth R Seibert
+              Submitted By:                   George Saxton
+
+  04/09/2025 Case Closed; No Violation
+                No violation of the Indiana Pesticide Use and Application Law was documented at this time.
+              Original Event:                 Compliance Activity #2422
+              Primary:                        Phillip Andrew Rexing
+              Submitted By:                   George Saxton
+
+  04/10/2025 Notice of Case Closure Mailed to Complainant
+             Original Event:          Outgoing Mail #4129
+             To:                      DeeAnn Vaupel
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 167961; PS24-0138 - DeeAnn Vaupel - Case Closed Letter 4-10-2025.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6Qy/1fSI/1mMJ/HH3/njKIi7sh.i0F.wUlfnUXwZJJoMSyV_4Fo
+                                             6Gf.LCb5U8-
+
+
+  04/10/2025 Notice of Case Closure Mailed to Applicator
+             Original Event:          Outgoing Mail #4130
+             To:                      Alan D Bender
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 167962; PS24-0138 - Alan D. Blender - Case Closed Letter 4-10-2025.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6Qy/1fSI/1mMK/HH4/eoVkXz.kN1OhemBNkXi7d2pbQ._USs
+                                             BX2HWGv14W8EY-
+
+
+  04/10/2025 Notice of Case Closure Mailed to Applicator
+             Original Event:          Outgoing Mail #4131
+             To:                      Kenneth R Seibert
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 167963; PS24-0138 - Kenneth R. Seibert - Case Closed Letter 4-10-2025.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6Qy/1fSI/1mML/HH5/WV4Tu0fF0F_56VGeOefs8._QOz70r8Z
+                                             RtJjVaB_uQHA-
+
+
+  04/10/2025 Notice of Case Closure Mailed to Applicator
+             Original Event:          Outgoing Mail #4132
+             To:                      Phillip Andrew Rexing
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 167964; PS24-0138 - Phillip A. Rexing - Case Closed Letter 4-10-2025.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6Qy/1fSI/1mMM/HH6/Hug5yty4l7YFeGtqz0styeo2XKbpwIL
+                                              g2Wyd_qPGXLY-
+
+
+
+Chain of Custody
+  06/06/2024 Sample 24-4-0056 7
+             Original Event:                  Chain of Custody #12899 (24-4-0056 7)
+             06/04/2024 11:00:                Sample Collected by Nathan J. Davis (Intact)
+             06/06/2024 11:26:                Sample Delivered to Vicki L. Vauters (Intact)
+             06/06/2024 11:26:                Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/06/2024 Sample 24-4-0057 9
+             Original Event:                  Chain of Custody #12900 (24-4-0057 9)
+             06/04/2024 11:00:                Sample Collected by Nathan J. Davis (Intact)
+             06/06/2024 11:26:                Sample Delivered to Vicki L. Vauters (Intact)
+             06/06/2024 11:26:                Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/06/2024 Sample 24-4-0058 0
+             Original Event:                  Chain of Custody #12901 (24-4-0058 0)
+             06/04/2024 11:00:                Sample Collected by Nathan J. Davis (Intact)
+             06/06/2024 11:26:                Sample Delivered to Vicki L. Vauters (Intact)
+             06/06/2024 11:26:                Delivery Affirmed by Vicki L. Vauters (Intact)
+  06/06/2024 Sample 24-4-0059 8
+             Original Event:                   Chain of Custody #12902 (24-4-0059 8)
+             06/04/2024 11:00:                 Sample Collected by Nathan J. Davis (Intact)
+             06/06/2024 11:26:                 Sample Delivered to Vicki L. Vauters (Intact)
+             06/06/2024 11:26:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/05/2024 Sample 24-4-0063 0
+             Original Event:                   Chain of Custody #12860 (24-4-0063 0)
+             06/04/2024 10:00:                 Sample Collected by Nathan J. Davis (Intact)
+             06/06/2024 11:23:                 Sample Delivered to Vicki L. Vauters (Intact)
+             06/06/2024 11:23:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/05/2024 Sample 24-4-0064 8
+             Original Event:                   Chain of Custody #12861 (24-4-0064 8)
+             06/04/2024 10:00:                 Sample Collected by Nathan J. Davis (Intact)
+             06/06/2024 11:23:                 Sample Delivered to Vicki L. Vauters (Intact)
+             06/06/2024 11:23:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 11/17/2026)
+No holds found
+
+
+                 This record was generated on November 17, 2026, 03:51 PM EST. Information displayed may contain errors or omissions.
+                                  Official records may only be obtained directly from the Office of Indiana State Chemist.
+

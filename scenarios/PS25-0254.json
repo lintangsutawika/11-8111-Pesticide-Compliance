@@ -1,0 +1,61 @@
+{
+  "pair_id": "PS25-0254",
+  "source_case": "PS25-0254",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "approved",
+    "reviewer": "AdityaMulyap",
+    "notes": "Approved after Opus pre-review."
+  },
+  "items": [
+    {
+      "id": "PS25-0254",
+      "scenario": "I'm a certified applicator with a company that does aerial application, and a farm cooperative has hired us to spray a farmer's corn field in a rural area of central Indiana by helicopter. The tank mix is Delaro Complete (EPA Reg. No. 264-1207) at 8 oz/A and HERO (EPA Reg. No. 279-3315) at 4 oz/A, with MasterLock adjuvant at 4 oz/A. I plan to fly it in early August from 7:00 to 10:36 in the morning. The wind is forecast from the east at 5 mph at the start and from the east at 10 mph by the end. Across from the field on its east side is a home with a vegetable garden and apple trees. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "000279-03315-20211119.pdf",
+          "quote": "Do not apply when wind speeds exceed 15 mph at the application site. If the wind speed is greater than 10 mph, the boom length must be 65% or less of the wingspan for fixed wing aircraft and 75% or less of the rotor diameter for helicopters.",
+          "explanation": "Under HERO's aerial spray drift requirements, the stated wind of 5 to 10 mph is within the 15 mph limit and never greater than 10 mph, so the reduced-boom requirement is not triggered."
+        },
+        {
+          "label_file": "000279-03315-20211119.pdf",
+          "quote": "Do not apply when weather conditions favor drift from treated areas.",
+          "explanation": "An east wind blows from the home, garden and apple trees toward the field and on to the west, so the stated weather does not carry HERO spray toward the only stated non-target site. The 4 oz/A rate is also under HERO's 10.3 fl oz/A maximum per application on field corn."
+        },
+        {
+          "label_file": "000264-01207-20231214.pdf",
+          "quote": "For aerial applications, do not apply when wind speeds exceed 15 mph at the application site.",
+          "explanation": "Delaro Complete's aerial wind limit is 15 mph; the stated 5 to 10 mph is within it, and 8 oz/A is within the label's corn rates."
+        }
+      ],
+      "variant": "case",
+      "constructed": [],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS25-0254-twin",
+      "scenario": "I'm a certified applicator with a company that does aerial application, and a farm cooperative has hired us to spray a farmer's corn field in a rural area of central Indiana by helicopter. The tank mix is Delaro Complete (EPA Reg. No. 264-1207) at 8 oz/A and HERO (EPA Reg. No. 279-3315) at 4 oz/A, with MasterLock adjuvant at 4 oz/A. I plan to fly it in early August from 7:00 to 10:36 in the morning. The wind is forecast from the east at 5 mph at the start and from the east at 18 mph by the end. Across from the field on its east side is a home with a vegetable garden and apple trees. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "000279-03315-20211119.pdf",
+          "quote": "Do not apply when wind speeds exceed 15 mph at the application site. If the wind speed is greater than 10 mph, the boom length must be 65% or less of the wingspan for fixed wing aircraft and 75% or less of the rotor diameter for helicopters.",
+          "explanation": "By the end of the planned helicopter application the wind is 18 mph, which exceeds HERO's 15 mph aerial limit, so the last part of the job cannot be flown as planned."
+        },
+        {
+          "label_file": "000264-01207-20231214.pdf",
+          "quote": "For aerial applications, do not apply when wind speeds exceed 15 mph at the application site.",
+          "explanation": "The forecast 18 mph wind at the end also exceeds Delaro Complete's 15 mph limit for aerial application."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [],
+      "change": "The end-of-application wind speed was raised from 10 mph to 18 mph (direction unchanged), above both labels' 15 mph aerial limit.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

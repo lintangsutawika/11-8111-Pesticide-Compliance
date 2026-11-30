@@ -1,0 +1,67 @@
+{
+  "pair_id": "PS25-0125",
+  "source_case": "PS25-0125",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "approved",
+    "reviewer": "AdityaMulyap",
+    "notes": "Approved after Opus pre-review."
+  },
+  "items": [
+    {
+      "id": "PS25-0125",
+      "scenario": "I farm in a rural area of northwest Indiana and I'm a certified applicator. In mid-May I plan to spray a field that I'm going to plant to corn, from 7:50 to 8:30 in the morning. The tank mix is Degree Xtra (EPA Reg. No. 524-511) at 3 qt/acre, Incinerate (EPA Reg. No. 100-1131-1381), 2,4-D LV6 (EPA Reg. No. 81927-39) at 1 pt/acre and Roundup PowerMax (EPA Reg. No. 524-659) at 1 pt/acre. The forecast is a 5 mph wind from the east-southeast at the start and a 5 mph wind from the east-southeast at the end. A neighbor's residential property with numerous trees borders the field on the south side. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "081927-00039-20210625.pdf",
+          "quote": "Do not apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for nontarget species, nontarget crops) within 250 feet downwind.",
+          "explanation": "The neighbor's residential property is on the south side of the field. An east-southeast wind carries spray toward the west-northwest, away from that property, so no sensitive area is downwind, and 5 mph is under the 15 mph limit. The 2,4-D LV6 wind condition is met."
+        },
+        {
+          "label_file": "081927-00039-20210625.pdf",
+          "quote": "Pre-plant: To control emerged broadleaf weed seedlings or existing cover crops prior to planting corn, apply 7 to 14 days before planting.",
+          "explanation": "The field is still to be planted to corn, so this is the 2,4-D LV6 corn pre-plant use, whose rate in the corn table is 2/3 to 1-1/2 pints per acre; the planned 1 pt/acre is inside that range."
+        },
+        {
+          "label_file": "000524-00511-20211110.pdf",
+          "quote": "Do not use more than 4.4 quarts of this product per acre in corn per calendar year.",
+          "explanation": "Degree Xtra at 3 qt/acre on a corn field is under the 4.4 quart yearly maximum, and its 10 mph ground wind limit is also met by the 5 mph forecast."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "the corn not yet planted (a field 'I'm going to plant to corn') — the record lists the target field as corn but does not say whether it was planted; the field had no vegetation when sampled three weeks later, and 2,4-D LV6 at 1 pt/acre with atrazine is labeled for corn only as a preplant use",
+        "Incinerate rate left out — the record's tank-mix table lists '3qt/acre' for it, the same figure as the Degree Xtra row; for this mesotrione product that is about twelve times the label's 7.7 fl oz/A yearly maximum and looks like a recording error, and the final judgement found no label violation"
+      ],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS25-0125-twin",
+      "scenario": "I farm in a rural area of northwest Indiana and I'm a certified applicator. In mid-May I plan to spray a field that I'm going to plant to corn, from 7:50 to 8:30 in the morning. The tank mix is Degree Xtra (EPA Reg. No. 524-511) at 3 qt/acre, Incinerate (EPA Reg. No. 100-1131-1381), 2,4-D LV6 (EPA Reg. No. 81927-39) at 1 pt/acre and Roundup PowerMax (EPA Reg. No. 524-659) at 1 pt/acre. The forecast is a 5 mph wind from the north at the start and a 5 mph wind from the north at the end. A neighbor's residential property with numerous trees borders the field on the south side. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "081927-00039-20210625.pdf",
+          "quote": "Do not apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for nontarget species, nontarget crops) within 250 feet downwind.",
+          "explanation": "A north wind blows from the field straight toward the neighbor's residential property that borders it on the south side, so a residential area lies within 250 feet downwind. The 2,4-D LV6 label allows application only when no sensitive area is within 250 feet downwind."
+        },
+        {
+          "label_file": "000524-00659-20241213.pdf",
+          "quote": "Apply this product only when the potential for drift to adjacent sensitive areas (e.g., residential areas, bodies of water, known habitat for threatened or endangered species, non-target crops) is minimal (e.g., when wind is blowing away from a sensitive area).",
+          "explanation": "Roundup PowerMax may be applied only when drift potential to an adjacent residential area is minimal; with the wind blowing from the north toward the bordering residential property on the south side, it is not."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "the corn not yet planted (a field 'I'm going to plant to corn') — the record lists the target field as corn but does not say whether it was planted",
+        "Incinerate rate left out — the record's '3qt/acre' for it repeats the Degree Xtra figure and looks like a recording error (the mesotrione label maximum is 7.7 fl oz/A per year)"
+      ],
+      "change": "Wind direction changed from east-southeast to north at both the start and the end, so the wind now blows from the field toward the neighbor's residential property on the south side.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

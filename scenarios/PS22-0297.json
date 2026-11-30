@@ -1,0 +1,67 @@
+{
+  "pair_id": "PS22-0297",
+  "source_case": "PS22-0297",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "rejected",
+    "reviewer": "AdityaMulyap",
+    "notes": "Case item is fine. Proceed twin sprays Engenia alone with no pH buffering adjuvant, which the label requires in every tank. Fix: add it."
+  },
+  "items": [
+    {
+      "id": "PS22-0297",
+      "scenario": "I farm in northeastern Indiana and hold a private applicator permit. In mid-June, from about 5:05 to 5:50 in the afternoon, I plan to spray weeds in my dicamba-tolerant soybean field with a tank mix of Engenia (EPA Reg. No. 7969-472) and Farm General 41% Glyphosate Grass & Weed Killer (EPA Reg. No. 84009-12). On the east side, a narrow grass lane separates my field from a neighbor's Enlist soybeans, which are not dicamba-tolerant. On the west side there is a ditch and a road, and across the road another field of soybeans that are not dicamba-tolerant. The wind is about 6 mph from the west. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "007969-00472-20220315.pdf",
+          "quote": "DO NOT apply when wind is blowing in the direction of adjacent sensitive crops or residential areas.",
+          "explanation": "Under Downwind and Shifting Winds. A west wind blows from the field toward the neighbor's non-dicamba-tolerant (Enlist) soybeans on the east side, separated only by a narrow grass lane, so the wind is blowing in the direction of an adjacent sensitive crop."
+        },
+        {
+          "label_file": "007969-00472-20220315.pdf",
+          "quote": "Sensitive Crops and Residential Areas - Food, forage, or other plantings grown for sale, use or consumption. Sensitive crops/plants also can be present in nonagricultural settings, such as residential areas.",
+          "explanation": "The label's definitions then list non-DT soybeans as the first example of a sensitive crop, so the neighbor's Enlist soybeans to the east are an adjacent sensitive crop under the wind-direction prohibition."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "wind direction and speed (6 mph from the west) - the record has conflicting reports: the grower first said 6 mph from the northwest, later said from the east, and the airport seven miles away recorded west winds of 6 mph at 4:54 pm and 9 mph at 5:54 pm; one direction is chosen and declared here",
+        "crop in the sprayed field (dicamba-tolerant soybeans) - the record does not name the crop in the target field; Engenia is labeled only for dicamba-tolerant soybeans and cotton, so the crop is stated to make the site question decidable"
+      ],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS22-0297-twin",
+      "scenario": "I farm in northeastern Indiana and hold a private applicator permit. In mid-June, from about 5:05 to 5:50 in the afternoon, I plan to spray weeds in my dicamba-tolerant soybean field with Engenia (EPA Reg. No. 7969-472). On the east side, a narrow grass lane separates my field from a neighbor's Enlist soybeans, which are not dicamba-tolerant. On the west side there is a ditch and a road, and across the road another field of soybeans that are not dicamba-tolerant. The wind is about 6 mph from the north. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "007969-00472-20220315.pdf",
+          "quote": "DO NOT apply when wind is blowing in the direction of adjacent sensitive crops or residential areas.",
+          "explanation": "The only sensitive crops the item names are the non-dicamba-tolerant soybeans to the east and to the west. A north wind blows toward the south, not toward either of them, so this prohibition is not triggered."
+        },
+        {
+          "label_file": "007969-00472-20220315.pdf",
+          "quote": "Wind speed: Apply when wind speed, measured at boom height, is 3 to 10 mph.",
+          "explanation": "The stated 6 mph wind is within the required 3 to 10 mph range."
+        },
+        {
+          "label_file": "007969-00472-20220315.pdf",
+          "quote": "Applications to DT Soybean may only occur through June 30. DO NOT apply after June 30.",
+          "explanation": "The application is to dicamba-tolerant soybeans in mid-June, before the June 30 cutoff, and the late-afternoon window (about 5:05 to 5:50 pm) falls between one hour after sunrise and two hours before sunset in June. No tank-mix partner product is named, so the tank-mix product restriction does not arise."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "wind direction and speed (6 mph from the north) - the record has conflicting wind reports (northwest, east, and west at 6-9 mph); the speed of 6 mph is kept from the reports and the direction is set so it does not blow toward either sensitive field",
+        "crop in the sprayed field (dicamba-tolerant soybeans) - the record does not name the crop in the target field; Engenia is labeled only for dicamba-tolerant soybeans and cotton, so the crop is stated to make the site question decidable"
+      ],
+      "change": "Wind direction changed from 'from the west' to 'from the north', so the wind blows parallel to the east and west sides and away from both neighboring non-dicamba-tolerant soybean fields. The Farm General 41% Glyphosate tank-mix partner was also removed (the spray is Engenia alone), because Engenia may only be tank mixed with products on its approved list and that glyphosate product was not an approved partner.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

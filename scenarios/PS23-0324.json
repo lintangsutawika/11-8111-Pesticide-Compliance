@@ -1,0 +1,63 @@
+{
+  "pair_id": "PS23-0324",
+  "source_case": "PS23-0324",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "approved",
+    "reviewer": "AdityaMulyap",
+    "notes": "Approved after Opus pre-review."
+  },
+  "items": [
+    {
+      "id": "PS23-0324",
+      "scenario": "I'm a certified applicator with an agricultural retailer, and a farmer has hired us to spray a corn field in a rural area of north-central Indiana. The tank mix is Harness Xtra 5.6L (EPA Reg. No. 524-485) at 2.3 qt/A, Balance Flexx (EPA Reg. No. 264-1067) at 5 oz/A and Roundup PowerMAX 3 (EPA Reg. No. 524-659) at 32 oz/A, with Request adjuvant at 2 qt/100 gal. I plan to spray in late May from 2:16 to 2:21 in the afternoon. The forecast is 70°F with a 9 mph wind from the east-northeast at the start and the same at the end. A neighbor's home borders the field on its west side, with a lawn, maple and other trees, raspberries, lilac, flowering quince and a vegetable garden. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "000524-00485-20211110.pdf",
+          "quote": "Do not apply when winds are gusty or in excess of 5 miles per hour or when other conditions, including lesser wind velocities, will allow drift to occur.",
+          "explanation": "This restriction governs Harness Xtra 5.6L tank mixes with Roundup agricultural herbicides (section 12.2). The stated 9 mph wind is in excess of 5 mph, and an east-northeast wind blows from the field toward the neighbor's home, trees and garden on the west side, a condition that will allow drift."
+        },
+        {
+          "label_file": "000524-00659-20200317.pdf",
+          "quote": "Do not allow the herbicide solution to mist, drip, drift, or splash onto desirable vegetation, as small quantities of this product can cause severe damage or destruction to the crop, plants or other vegetation on which application was not intended.",
+          "explanation": "With the wind blowing toward the adjoining yard, Roundup PowerMAX 3 spray would drift onto the neighbor's trees, raspberries, lilac, quince and garden, which are desirable vegetation not intended for treatment."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "wind speed of 9 mph: this is the applicator's on-site reading in the record; airport stations 20 to 28 miles away reported the same east-northeast direction but 13 to 18 mph with gusts, so the speed is taken from the on-site report only"
+      ],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS23-0324-twin",
+      "scenario": "I'm a certified applicator with an agricultural retailer, and a farmer has hired us to spray a corn field in a rural area of north-central Indiana. The tank mix is Harness Xtra 5.6L (EPA Reg. No. 524-485) at 2.3 qt/A, Balance Flexx (EPA Reg. No. 264-1067) at 5 oz/A and Roundup PowerMAX 3 (EPA Reg. No. 524-659) at 32 oz/A, with Request adjuvant at 2 qt/100 gal. I plan to spray in late May from 2:16 to 2:21 in the afternoon. The forecast is 70°F with a 5 mph wind from the west-southwest at the start and the same at the end. A neighbor's home borders the field on its west side, with a lawn, maple and other trees, raspberries, lilac, flowering quince and a vegetable garden. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "000524-00485-20211110.pdf",
+          "quote": "Do not apply when winds are gusty or in excess of 5 miles per hour or when other conditions, including lesser wind velocities, will allow drift to occur.",
+          "explanation": "The stated wind is 5 mph, not in excess of 5 mph, and from the west-southwest it blows from the neighbor's home across the field and away from it, so no stated condition allows drift to the home or its plants. 5 mph is also under the 10 mph ground limit for Harness Xtra 5.6L."
+        },
+        {
+          "label_file": "000524-00659-20200317.pdf",
+          "quote": "Do not allow the herbicide solution to mist, drip, drift, or splash onto desirable vegetation, as small quantities of this product can cause severe damage or destruction to the crop, plants or other vegetation on which application was not intended.",
+          "explanation": "The neighbor's trees, raspberries, lilac, quince and garden are upwind of the field, so the wind carries the Roundup PowerMAX 3 spray away from that desirable vegetation."
+        },
+        {
+          "label_file": "000264-01067-20201117.pdf",
+          "quote": "Do not apply when wind speeds exceed 10 miles per hour at the application site.",
+          "explanation": "Balance Flexx's ground-application wind limit is 10 mph; the stated 5 mph is within it, and 5 oz/A is under the label's 6.0 fl oz per acre maximum."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [],
+      "change": "Wind direction changed from east-northeast to west-southwest (blowing away from the neighbor's home on the west side), and wind speed lowered from 9 mph to 5 mph at start and end so it is not in excess of the 5 mph limit for Harness Xtra 5.6L tank mixes with Roundup.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

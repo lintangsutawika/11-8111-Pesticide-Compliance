@@ -1,0 +1,448 @@
+                    This record was generated on November 17, 2026, 03:09 PM EST. Information displayed may contain errors or omissions.
+                                     Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS24-0185
+    Agency         Office of Indiana State Chemist
+
+  Department       Pesticide
+
+   Originated      06/12/2024
+
+  Assigned To      Nathan J. Davis
+
+     Status        Closed
+
+
+Involved Parties
+              Complainant             Linda Gardner
+                                      Bicknell, IN 47512
+
+              Respondent              Andrew D Miller                                                                                      Private Applicator
+                                      Oaktown, IN 47561
+
+
+
+Overviews
+  12/11/2024 Investigation Summary
+             The complainant advised she observed injury to trees and ornamental plants on her property. The complainant advised she
+             believed the injury was caused by a recent pesticide application to a field neighboring her property. During my on-site
+             investigation I found one potential source of pesticide application in the area. Photographed cupping and strapping on trees and
+             ornamental plants on the complainant's property. Collected samples for the Purdue Plant & Pest Diagnostic Laboratory (PPPDL)
+             and the OISC Residue Laboratory for analysis.
+                The wind data indicates at the time of the application the wind was out of the west blowing towards the complainant's property.
+                The PPDL report indicated the injury symptoms to the vegetation on the complainant's property was consistent with growth
+                regulator injury. property The OISC Residue Laboratory report detected the active ingredient 2,4-D in the off target composite
+                vegetation sample at levels consistent with off-target movement.
+                Submitted By:                     Nathan J. Davis
+                Role:                             Investigator
+
+  12/12/2024 Disposition Summary
+             Andrew Miller was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow label
+             directions regarding allowing contact with desirable vegetation. A civil penalty in the amount of $500.00 was assessed for this
+             violation as prescribed by I.C. 15-16-5-66(c)(6). However, the civil penalty was reduced to $400.00. Consideration was given to the
+             fact Mr. Miller cooperated during the investigation. Consideration was also given to the fact this was Mr. Miller's second violation
+             of similar nature within the past five (5) years. See case number PS24-0064.
+                Submitted By:                     George Saxton
+                Role:                             Compliance Officer
+
+
+Chronology of Events
+  06/11/2024 Intake Referral Filed
+                 Complainant stated a herbicide application made to an adjacent farm field near dusk drifted onto her property injuring plants
+                 in her garden and on her porch.
+                Original Event:                   Intake Referral (Pesticide) #3465
+                Complainant:                      Linda Gardner
+                Respondent:                       Unknown
+                Submitted By:                     Joseph D. Becovitz
+                Assigned To:                      Nathan J. Davis
+
+  06/12/2024 Case Created
+             Original Event:                      Case PS24-0185
+             Submitted By:                        Joseph D. Becovitz
+             Assigned To:                         Nathan J. Davis
+
+  06/17/2024 Notice of Inspection Issued
+             Original Event:           Notice of Inspection #2260
+             Client:                   Linda Gardner
+             Firm Representative:      Linda Gardner
+             Submitted By:             Nathan J. Davis
+          Attachments:                     File 150353; NOI-Complainant 6-17-24.pdf
+                                              https://ocm.oisc.purdue.edu/p/f/i/6Qy/1gxL/1gIg/D73/mGM5iY9T0Zy1BWDmqc5JoiShhSfEq3
+                                                  0wTievVhFVPes-
+
+
+06/17/2024 Investigator Met with Complainant
+          Interaction
+              On June 17, 2024, I met with the complainant at her residence. The complainant advised she observed injury to trees and
+              ornamental plants on her property. The complainant advised she believed the injury was caused by a recent pesticide
+              application to a field neighboring her property.
+
+              During my on-site investigation I did the following:
+
+              a. Looked for and found one potential source of pesticide application in the area. The target field is located to the south and
+              west directly bordering the complainant's property.
+
+              b. Observed and photographed cupping and strapping on trees and ornamental plants on the complainants property.
+
+              c. Collected a sample of the injured trees and ornamental plants from the complainant's property for assessment by the
+              Purdue Plant & Pest Diagnostic Laboratory (PPPDL)
+
+              d. Collected composite soil sample from the target field. Collected composite vegetation sample from the complainant's
+              property. The residue samples were submitted to the OISC Residue Laboratory for analysis.
+          Original Event:                  Investigation Activity (Pesticide) #7495
+          Subject:                         Linda Gardner
+          Submitted By:                    Nathan J. Davis
+
+06/17/2024 Investigator Met with Complainant
+          Photographs
+              Photographs taken during the on-site investigation.
+20240617_154520453_iOS.jpg (File 150363)
+20240617_154622269_iOS.jpg (File 150368)
+20240617_154639688_iOS.jpg (File 150355)
+20240617_154730355_iOS.jpg (File 150357)
+                     Attachments
+
+
+
+
+                             File 150361        File 150362          File 150364      File 150365      File 150366        File 150367
+
+
+
+
+                             File 150369        File 150370          File 150356      File 150358      File 150359        File 150360
+
+           Original Event:                 Investigation Activity (Pesticide) #7497
+           Subject:                        Linda Gardner
+           Submitted By:                   Nathan J. Davis
+
+06/17/2024 External Lab Sample Collected
+           Original Event:          External Lab Sample Collection #302588 (X24-A915B3)
+           Client:                  Linda Gardner
+           Submitted By:            Nathan J. Davis
+           Lab:                     Purdue Plant and Pest Diagnostic Laboratory
+           Sample:                  X24-A915B3 | Assortment of trees and ornamental plants
+
+06/17/2024 Residue Samples Collected
+           Original Event:         Residue Collection #302600 (24-4-0080 0)
+           Client:                 Linda Gardner
+           Submitted By:           Nathan J. Davis
+           Sample:                 24-4-0080 0 | Soil; Comp; 2-4"; Target, W
+           Sample:                 24-4-0081 6 | Veg; Comp; OFF-T, E
+           Sample:                 24-4-0082 8 | Veg; Ctrl; OFF-T, NE
+
+06/18/2024 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #878
+           Submitted By:             Nathan J. Davis
+           Target Analyte:           GLYPEX 5
+           Target Analyte:           Enlist One
+           Target Analyte:           Everprex
+           PPLS Labels:              000352-00923-20230131.pdf
+                                       https://www3.epa.gov/pesticides/chem_search/ppls/000352-00923-20230131.pdf
+
+                                           062719-00695-20240125.pdf
+                                             https://www3.epa.gov/pesticides/chem_search/ppls/062719-00695-20240125.pdf
+
+                                           093033-00001-20240130.pdf
+                                             https://www3.epa.gov/pesticides/chem_search/ppls/093033-00001-20240130.pdf
+
+           Attachments:                    File 151610; DUPONT EVERPREX HERBICIDE.pdf
+                                              https://ocm.oisc.purdue.edu/p/f/i/6Qy/1gxL/1gII/Drk/uRC6Yqp7JvjskIYHGxAL2j4ukZhLh_xz0k
+                                                  qcm_3nVzM-
+
+                                           File 151611; ENLIST ONE HERBICIDE.pdf
+                                              https://ocm.oisc.purdue.edu/p/f/i/6Qy/1gxL/1gII/Drl/163ava8myanI2jND3bbVOHJpRr2TczX3u
+                                                  s__imHQkx8-
+
+                                           File 151612; Glypex.pdf
+                                              https://ocm.oisc.purdue.edu/p/f/i/6Qy/1gxL/1gII/Drm/XEePayElO6Ev5DREfVDRBRKsEwAPUY
+                                                  _ryH.OKxSM5ko-
+06/19/2024 Received External Lab Report
+              Final Report
+
+               Diagnosis and Recommendations
+               Host/Habitat Multiple plant species (Mixed species)
+               List of Diagnosis/ID(s): Suspected for Herbicide injury; Exposure (Abiotic disorder)
+
+               Leaf deformation, including upward leaf cupping, downward leaf curling, and stem twisting was observed on
+               multiple plant species including blackberry, cucurbit, pea, oak, redbud, and a few other plant species.
+               Symptoms are suggestive of growth regulator exposure. No disease or insect problems were observed that
+               might contribute to these symptoms.
+           Original Event:                     External Lab Report #303286 (X24-A915B3)
+           Submitted By:                       Nathan J. Davis
+           Sample:                             X24-A915B3
+           Attachments:                        File 150844; FinalReport_Nathan Davis.pdf
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qy/1gxL/1gTI/DeY/WQKhRDp67dlPmNL4RYdwO8mb9jxB
+                                                      dcSbrgvAyTzD2g8-
+
+
+06/24/2024 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #2304
+           Client:                   Andrew D Miller
+           Firm Representative:      Andrew Miller
+           Submitted By:             Nathan J. Davis
+
+06/24/2024 Investigator Sent Fax/Email to Farmer
+           Communication
+               On June 24, 2024, I sent private applicator Andrew Miller an email. I advised Mr. Miller I was pesticide investigator with OISC
+               and of the complaint I was investigating. I advised Mr. Miller to complete the attached pesticide investigation inquiry for the
+               application he made to the field to east of the complainant's property.
+           Original Event:                     Investigation Activity (Pesticide) #7588
+           Subject:                            Andrew D Miller
+           Submitted By:                       Nathan J. Davis
+
+06/28/2024 Investigator Received Fax/Email from Farmer
+           Investigation Inquiry
+               On June 28, 2024, I received a completed pesticide investigation inquiry from Mr. Miller for the application which indicated the
+               following:
+                     Attachments
+                         File 151724; PII-Miller Completed 6-28-24.pdf
+                Inquiry Overview
+                     Certified Applicator Andrew Miller
+                     Company              Miller Family Farms
+                     Application Type     Farmer
+                     Target Field         Front of House
+
+                Tank Mix
+                     Product        EPA        Rate
+                     Glypex 5 93033-1          3pt/acre
+                     Enlist One 62719-695 36oz/acre
+                     Everprex 352-923          1pt/acre
+                     AMS
+
+                Application Date
+                     Date           Start    End
+                     06/07/2024 9:15pm 9:36pm
+
+                Air Conditions
+                     Time Temp Direction Speed
+                     Start 77°F N              2.4mph
+                     End 74°F N                2.6mph
+
+           Original Event:                     Investigation Activity (Pesticide) #7589
+           Subject:                            Andrew D Miller
+           Submitted By:                       Nathan J. Davis
+           PPLS Labels:
+                                                000352-00923-20230131.pdf
+                                                  https://www3.epa.gov/pesticides/chem_search/ppls/000352-00923-20230131.pdf
+
+                                                062719-00695-20240125.pdf
+                                                  https://www3.epa.gov/pesticides/chem_search/ppls/062719-00695-20240125.pdf
+
+                                                093033-00001-20240130.pdf
+                                                  https://www3.epa.gov/pesticides/chem_search/ppls/093033-00001-20240130.pdf
+
+
+06/28/2024 New Respondent Identified
+           Original Event:         Investigation Change #539
+           Respondent:             Andrew D Miller
+           Submitted By:           Nathan J. Davis
+
+11/26/2024 Received Residue Lab Report Current
+            Investigatory Summary
+                 The OISC Residue Laboratory analyzed the off target composite vegetation samples collected for the active ingredient 2,4-D,
+                 and reported the following laboratory report. The OISC Residue Laboratory analysis detected the active ingredients 2,4-D in
+                 the off target composite vegetation sample.
+            First Page of Lab Report
+
+
+
+
+            Original Event:                     Residue Lab Report #315814 (302600-R2943)
+            Submitted By:                       SYSTEM
+            Lab Report:                         Lab Report 302600-R2943.pdf
+
+12/11/2024 Wind Data Researched
+              The wind data from the Lawrenceville-Vincennes International Airport (KLWV)- ASOS, Terre Haute Regional Airport (KHUF) -
+              ASOS and Evansville Regional Airport (KEVV) ASOS indicate the wind speed during the application was between 5 and 14
+              mph with gusts up to 23 mph out of the west and south.
+            Lawrenceville-Vincennes International Airport (KLWV)- ASOS
+                 Lawrenceville, Illinois (16 miles W of site)
+                 Time Temp (°F) Direction Speed (mph) Gust (mph)
+                 8:53am 76            W          7            0
+                 9:53am 79            W          14           23
+
+            Terre Haute Regional Airport (KHUF) - ASOS
+                 Terre Haute, Indiana (45 miles N of site)
+                 Time     Temp (°F) Direction Speed (mph) Gust (mph)
+                 8:53am 73            W          8            0
+                 9:53am 76            WSW        12           0
+
+            Evansville Regional Airport (KEVV) ASOS
+                 Evansville , Indiana (54 miles S of site)
+                 Time     Temp (°F) Direction Speed (mph) Gust (mph)
+                 8:54am 78            VAR        5            0
+                 9:54am 80            VAR        7            17
+
+            Original Event:                     Wind Data #237
+            Submitted By:                       Nathan J. Davis
+            Date of Weather:                    06/07/2024
+
+12/11/2024 Investigation Activity
+            Photographs
+                 An aerial diagram including property lines, wind direction and where soil and vegetation samples were collected from.
+                       PS24-0185.png (File 161621)
+
+
+
+
+            Original Event:                  Investigation Activity (Pesticide) #8045
+            Submitted By:                    Nathan J. Davis
+
+12/11/2024 Investigation Activity
+            Activity
+                The wind data indicates at the time of the application the wind was out of the west blowing towards the complainant's
+                property. The PPDL report indicated the injury symptoms to the vegetation on the complainant's property was consistent with
+                growth regulator injury. property The OISC Residue Laboratory report detected the active ingredient 2,4-D in the off target
+                composite vegetation sample at levels consistent with off-target movement. The label for Enlist, EPA Reg.# 62719-695, active
+                ingredient = 2,4-D states: "Do not allow contact of herbicide with foliage of desirable plants".
+            Original Event:                  Investigation Activity (Pesticide) #8046
+            Submitted By:                    Nathan J. Davis
+
+12/12/2024 Proposed Judgement; Civil Penalty Assessed
+            Civil Penalty
+                Andrew Miller was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow
+                label directions regarding allowing contact with desirable vegetation. A civil penalty in the amount of $500.00 was assessed
+                for this violation as prescribed by I.C. 15-16-5-66(c)(6). However, the civil penalty was reduced to $400.00. Consideration was
+                given to the fact Mr. Miller cooperated during the investigation. Consideration was also given to the fact this was Mr. Miller's
+                second violation of similar nature within the past five (5) years. See case number PS24-0064.
+            Original Event:                  Judgement #1798
+            Primary:                         Andrew D Miller
+            Submitted By:                    George Saxton
+            Legal Citation:                  IC 15-16-5-65(2)
+            Penalty Amount:                  400
+
+02/03/2025 Notice of Proposed Enforcement Mailed to Target
+           Original Event:          Outgoing Mail #3915
+           To:                      Andrew D Miller
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7022 2410 0002 6982 7033
+           Enclosed:                Notice of Proposed Enforcement
+           Attachments:             File 163387; PS24-0185 Proposed CIT-CP Mitigated - Andrew D. Miller 2-3-25.docx
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qy/1gxL/1l5T/Gvh/5zsGTLccLPwDiM.cRHipzr_81DI6lERuz
+                                           hA5YTDYKIo-
+
+
+02/12/2025 Received Mail Confirmation for Target
+              No green card as of 2/18/25. USPS Online Tracking shows delivery on 2/12/25.
+            Original Event:                  Compliance Receipt #2743
+            Subject:                         Andrew D Miller
+            Submitted By:                    Joni D. Herman
+            USPS:                            7022 2410 0002 6982 7033
+            Received:                        02/12/2025
+            Attachments:
+                                              File 164811; CM 7022 2410 0002 6982 7033 - Andrew D. Miller - PS24-0185 - Received 2-12-
+                                                   2025.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qy/1gxL/1lwJ/GSf/Ufaa1Yc6OdpRLN0FUjFaTeUnk.ksOY5
+                                                     CiQJhzGxBEg4-
+
+                                              File 164536; CM 7022 2410 0002 6982 7033~ PS24-0185 Received 2.12.25 Per USPS
+                                                   Tracking.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qy/1gxL/1lwJ/GNO/GZv7NhCydH6PDyW_2rmPzUDubBx1
+                                                      FJa4.mWQxlkk.hE-
+
+
+02/18/2025 Judgement; Civil Penalty Assessed
+            Civil Penalty
+                 Andrew Miller was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow
+                 label directions regarding allowing contact with desirable vegetation. A civil penalty in the amount of $500.00 was assessed
+                 for this violation as prescribed by I.C. 15-16-5-66(c)(6). However, the civil penalty was reduced to $400.00. Consideration was
+                 given to the fact Mr. Miller cooperated during the investigation. Consideration was also given to the fact this was Mr. Miller's
+                 second violation of similar nature within the past five (5) years. See case number PS24-0064.
+            Original Event:                   Judgement #1848
+            Primary:                          Andrew D Miller
+            Submitted By:                     George Saxton
+            Legal Citation:                   IC 15-16-5-65(2)
+            Penalty Amount:                   400
+
+03/05/2025 Notice of Enforcement Mailed to Target
+           Original Event:         Outgoing Mail #4019
+           To:                     Andrew D Miller
+           Submitted By:           Jacob A. Hatfield
+           USPS:                   7022 2410 0002 6982 7330
+           Enclosed:               Notice of Enforcement
+           Attachments:            File 165448; PS24-0185 Final CIT-CP Mitigated - Andrew D. Miller 3-5-25.docx
+                                      https://ocm.oisc.purdue.edu/p/f/i/6Qy/1gxL/1lR5/H2w/dI39qZA5IPDp32ceMpeLvOJGyRiUV9
+                                          RkLF8VBKxNE6s-
+
+
+03/29/2025 Received Mail Confirmation for Target
+           Original Event:          Compliance Receipt #2841
+           Subject:                 Andrew D Miller
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7022 2410 0002 6982 7330
+           Received:                03/29/2025
+           Attachments:             File 167928; CM 7022 2410 0002 6982 7330 - Andrew D. Miller - PS24-0185 - Received 3-29-
+                                         2025.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qy/1gxL/1mMf/HGw/8wlJ08uxk5.mY91Qvs5nG_EwYFaaa
+                                           qkpRSwm2DLUo0Q-
+
+
+04/10/2025 Informal Review Occurred
+               Andrew Miller called and said he is sending in the civil penalties today for PS24-0064 and PS24-0185.
+            Original Event:                   Compliance Activity #2427
+            Primary:                          Andrew D Miller
+            Submitted By:                     George Saxton
+            Stage:                            Informal Review
+
+04/16/2025 Received Penalty Payment for Target
+           Original Event:         Compliance Receipt #2854
+           Subject:                Andrew D Miller
+           Submitted By:           Jacob A. Hatfield
+           Payment Expected:       $400.00
+           Payment Received:       $400.00
+           Attachments:            File 168374; PS24-0185 - Andrew D. Miller - CP Received 4-16-2025.pdf
+                                      https://ocm.oisc.purdue.edu/p/f/i/6Qy/1gxL/1mWx/HNI/0BvGluriMkdlyovIuDBhkKrR.hlF8pZiO
+                                          kKHdtxBpEQ-
+
+
+04/16/2025 Notice of Case Closure Mailed to Complainant
+           Original Event:          Outgoing Mail #4176
+           To:                      Linda Gardner
+           Submitted By:            Jacob A. Hatfield
+           Enclosed:                Notice of Case Closure
+           Attachments:
+                                               File 168378; PS24-0185 - Linda Gardner - Case Closed Letter 4-16-2025.docx
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qy/1gxL/1mWC/HNM/PgdUlQUjqugsL0JJsolA3zhFoWIDV
+                                                      Ys2JvFMdyApKYM-
+
+
+  04/16/2025 Notice of Case Closure Mailed to Target
+             Original Event:          Outgoing Mail #4177
+             To:                      Andrew D Miller
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 168379; PS24-0185 - Andrew D. Miller - Case Closed Letter 4-16-2025.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6Qy/1gxL/1mWD/HNN/e2U9Nr53.AdYE9zSHwXSEe4jd8Yd
+                                             aVK_kPCftHTIJ70-
+
+
+
+Chain of Custody
+  06/18/2024 Sample 24-4-0080 0
+             Original Event:                   Chain of Custody #13138 (24-4-0080 0)
+             06/17/2024 11:00:                 Sample Collected by Nathan J. Davis (Intact)
+             06/18/2024 12:25:                 Sample Delivered to Vicki L. Vauters (Intact)
+             06/18/2024 12:44:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/18/2024 Sample 24-4-0081 6
+             Original Event:                   Chain of Custody #13139 (24-4-0081 6)
+             06/17/2024 11:00:                 Sample Collected by Nathan J. Davis (Intact)
+             06/18/2024 12:25:                 Sample Delivered to Vicki L. Vauters (Intact)
+             06/18/2024 12:44:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/18/2024 Sample 24-4-0082 8
+             Original Event:                   Chain of Custody #13140 (24-4-0082 8)
+             06/17/2024 11:00:                 Sample Collected by Nathan J. Davis (Intact)
+             06/18/2024 12:25:                 Sample Delivered to Vicki L. Vauters (Intact)
+             06/18/2024 12:44:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 11/17/2026)
+No holds found
+
+
+                 This record was generated on November 17, 2026, 03:09 PM EST. Information displayed may contain errors or omissions.
+                                  Official records may only be obtained directly from the Office of Indiana State Chemist.
+

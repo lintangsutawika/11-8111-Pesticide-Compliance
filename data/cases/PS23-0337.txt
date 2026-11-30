@@ -1,0 +1,284 @@
+                     This record was generated on November 30, 2026, 10:32 AM EST. Information displayed may contain errors or omissions.
+                                      Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS23-0337
+    Agency          Office of Indiana State Chemist
+
+  Department        Pesticide
+
+   Originated       09/26/2023
+
+  Assigned To       Adam Brockman
+
+     Status         Closed
+
+
+Involved Parties
+               Complainant             Wayne Busse
+              Respondent               Aurora, IN 47001
+
+               Respondent              Javier Lopez Garcia
+                                       Russellville, AR 72812
+
+
+
+Overviews
+  02/21/2024 Investigation Summary
+             Samples collected from the complaints property indicate that an application did occur in the right of way, which was expected.
+             This was demonstrated by the water and target samples from the right of way showing some of the active ingredient left. The
+             water samples show the actives for Aquanet, but are extremely low levels and the vegetation from the right of way show the active
+             ingredients from Arsenal AC. No other samples from the property show any actives that were known to be applied to the right of
+             way.
+                 Submitted By:                     Adam Brockman
+                 Role:                             Investigator
+
+  02/21/2024 Disposition Summary
+             No violation of the the Indiana Pesticide Use and Application Law was documented at this time.
+                 Submitted By:                     George Saxton
+                 Role:                             Compliance Officer
+
+
+Chronology of Events
+  09/26/2023 Intake Referral Filed
+                 Complainant stated a right-of-way application contaminated his irrigation pond injuring vegetables in his hoop houses and in
+                 the field.
+                 Original Event:                   Intake Referral (Pesticide) #3216
+                 Complainant:                      Wayne Busse
+                 Respondent:                       Unknown
+                 Submitted By:                     Joseph D. Becovitz
+                 Assigned To:                      Adam Brockman
+
+  09/26/2023 Case Created
+             Original Event:                       Case PS23-0337
+             Submitted By:                         Joseph D. Becovitz
+             Assigned To:                          Adam Brockman
+
+  09/27/2023 Residue Samples Collected
+             Original Event:         Residue Collection #278837 (23-4-1522 4)
+             Client:                 Wayne Busse
+             Submitted By:           Adam Brockman
+             Sample:                 23-4-1522 4 | Surface Water; Comp; Pond; OFF-T
+             Sample:                 23-4-1523 0 | Sediment; Comp; Pond; OFF-T
+             Sample:                 23-4-1524 8 | Veg; Comp; Target
+             Sample:                 23-4-1525 3 | Soil; Comp; 2-4"; Target
+             Sample:                 23-4-1526 9 | Veg; Comp; OFF-T
+             Sample:                 23-4-1527 6 | Soil; Comp; 2-4"; OFF-T
+             Sample:                 23-4-1528 2 | Soil; Comp; 2-4"; OFF-T
+             Sample:                 23-4-1529 5 | Veg; Comp; OFF-T
+             Sample:                 23-4-1530 5 | Veg; Ctrl; OFF-T
+09/27/2023 Investigator Met with Complainant
+          Photographs
+             Photographs taken from the complainants property.
+Attachments
+
+
+
+
+       File 135115   File 135116   File 135117   File 135118   File 135119   File 135120
+
+
+
+
+       File 135121   File 135122   File 135123   File 135124   File 135125   File 135126
+
+
+
+
+       File 135127   File 135128   File 135129   File 135130   File 135131   File 135132
+
+
+
+
+       File 135133   File 135134   File 135135   File 135136   File 135137   File 135138
+
+
+
+
+       File 135139   File 135140   File 135141   File 135142   File 135143   File 135144
+
+
+
+
+       File 135145   File 135146   File 135147   File 135148   File 135149   File 135150
+                             File 135151        File 135152          File 135153      File 135154    File 135155          File 135156
+
+
+
+
+                             File 135157        File 135158          File 135159      File 135160    File 135161          File 135162
+
+
+
+
+                             File 135163        File 135164          File 135165      File 135166    File 135167          File 135168
+
+           Original Event:                 Investigation Activity (Pesticide) #6790
+           Subject:                        Wayne Busse
+           Submitted By:                   Adam Brockman
+
+09/27/2023 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #1817
+           Client:                   Wayne Busse
+           Firm Representative:      Wayne Busse
+           Submitted By:             Adam Brockman
+           Attachments:              File 135346; Scan from 2023-09-27 01_43_18 PM.pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6QL/1aw0/1aL5/zd0/hgox4zdSPhuWFfVMAyktPJk9Rl8dBZ
+                                            dDCdbQuviDbFg-
+
+
+09/27/2023 External Lab Sample Collected
+           Original Event:          External Lab Sample Collection #280044 (X23-B5A3A2)
+           Client:                  Wayne Busse
+           Submitted By:            Adam Brockman
+           Lab:                     Purdue Plant and Pest Diagnostic Laboratory
+           Sample:                  X23-B5A3A2 | Various samples collected from the the complainants property.
+           Attachments:             File 135663; Scan from 2023-10-05 09_57_51 AM.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6QL/1aw0/1aQQ/zi7/PgHwAoDSH3kS1AcjSwV.Kn_gm16ydl
+                                           PIh3oGOnw7hMg-
+
+
+09/27/2023 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #791
+           Submitted By:             Adam Brockman
+           Target Analyte:           AQUANEAT AQUATIC
+           Target Analyte:           ARSENAL
+           PPLS Labels:              000228-00365-20150512.pdf
+                                       https://www3.epa.gov/pesticides/chem_search/ppls/000228-00365-20150512.pdf
+
+                                           000241-00299-20170907.pdf
+                                             https://www3.epa.gov/pesticides/chem_search/ppls/000241-00299-20170907.pdf
+
+           Attachments:                    File 136272; Scan from 2023-10-13 10_55_36 AM.pdf
+                                              https://ocm.oisc.purdue.edu/p/f/i/6QL/1aw0/1axx/zrW/E9bFfLNnY935fuEaHiqaMXUE_4TZuy
+                                                  H1r0kpNH1EJTY-
+
+                                           File 136271; Spray Records 13832.pdf
+                                              https://ocm.oisc.purdue.edu/p/f/i/6QL/1aw0/1axx/zrV/vSXLA7r7FubHlnv8JeNqTMwQP4QArL
+                                                  h9uKApYejSDN8-
+
+
+09/29/2023 Received External Lab Report
+            Original Event:                 External Lab Report #280045 (X23-B5A3A2)
+            Submitted By:                   Adam Brockman
+            Sample:                         X23-B5A3A2
+            Attachments:                    File 135664; FinalReport_Adam Brockman.pdf
+                                               https://ocm.oisc.purdue.edu/p/f/i/6QL/1aw0/1aQR/zi8/o03RmV108oOlNPQ__.I2AZlKfHObmx
+                                                   M3tQdysA1sh2A-
+
+
+01/29/2024 Received Residue Lab Report Current
+           First Page of Lab Report
+
+
+
+
+            Original Event:                 Residue Lab Report #286947 (278837-R2093)
+            Submitted By:                   SYSTEM
+            Lab Report:                     Lab Report 278837-R2093.pdf
+
+02/21/2024 New Respondent Identified
+           Original Event:         Investigation Change #449
+           Respondent:             Javier Lopez Garcia
+           Submitted By:           Adam Brockman
+
+02/21/2024 Investigation Activity
+            Records
+                 Diagram of samples taken from the complainants property.
+                      Attachments
+                          File 141451; diagram final.png
+                             https://ocm.oisc.purdue.edu/p/f/i/6QL/1aw0/1dhK/ANt/Wg7fv69rH93HzrQaWjQHVwiVtJK5eITRLBb6N9o0JsM-
+
+            Original Event:                 Investigation Activity (Pesticide) #7077
+            Submitted By:                   Adam Brockman
+
+02/21/2024 Case Closed; No Violation
+              No violation of the the Indiana Pesticide Use and Application Law was documented at this time.
+            Original Event:                 Compliance Activity #2034
+            Primary:                        Wayne Busse
+            Secondary:                      Javier Lopez Garcia
+            Submitted By:                   George Saxton
+
+02/23/2024 Notice of Case Closure Mailed to Complainant
+           Original Event:          Outgoing Mail #3127
+           To:                      Wayne Busse
+           Submitted By:            Jacob A. Hatfield
+           Enclosed:                Notice of Case Closure
+           Attachments:
+                                        File 141714; PS23-0337 - Wayne Busse - Case Closed Letter 2-23-2024.docx
+                                           https://ocm.oisc.purdue.edu/p/f/i/6QL/1aw0/1dpM/ARI/3rPm1qmpyLaquEhuBHnNEmXtCKRE
+                                               Mou9JEVGMOCuCe4-
+
+
+  02/23/2024 Notice of Case Closure Mailed to Applicator
+             Original Event:          Outgoing Mail #3128
+             To:                      Javier Lopez Garcia
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 141715; PS23-0337 - Javier L. Garcia - Case Closed Letter 2-23-2024.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6QL/1aw0/1dpN/ARJ/qoGfVLepMu3mjUqBCNSvPO_smiLN
+                                             6RsHUoDzbNaTZsE-
+
+
+
+Chain of Custody
+  09/27/2023 Sample 23-4-1522 4
+             Original Event:            Chain of Custody #8901 (23-4-1522 4)
+             09/27/2023 09:00:          Sample Collected by Adam Brockman (Intact)
+             09/28/2023 08:54:          Sample Delivered to Kylo (Intact)
+             09/28/2023 10:42:          Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  09/27/2023 Sample 23-4-1523 0
+             Original Event:            Chain of Custody #8902 (23-4-1523 0)
+             09/27/2023 09:00:          Sample Collected by Adam Brockman (Intact)
+             09/28/2023 08:54:          Sample Delivered to Kylo (Intact)
+             09/28/2023 10:42:          Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  09/27/2023 Sample 23-4-1524 8
+             Original Event:            Chain of Custody #8903 (23-4-1524 8)
+             09/27/2023 09:00:          Sample Collected by Adam Brockman (Intact)
+             09/28/2023 08:54:          Sample Delivered to Kylo (Intact)
+             09/28/2023 10:42:          Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  09/27/2023 Sample 23-4-1525 3
+             Original Event:            Chain of Custody #8904 (23-4-1525 3)
+             09/27/2023 09:00:          Sample Collected by Adam Brockman (Intact)
+             09/28/2023 08:54:          Sample Delivered to Kylo (Intact)
+             09/28/2023 10:42:          Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  09/27/2023 Sample 23-4-1526 9
+             Original Event:            Chain of Custody #8905 (23-4-1526 9)
+             09/27/2023 09:00:          Sample Collected by Adam Brockman (Intact)
+             09/28/2023 08:54:          Sample Delivered to Kylo (Intact)
+             09/28/2023 10:42:          Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  09/27/2023 Sample 23-4-1527 6
+             Original Event:            Chain of Custody #8906 (23-4-1527 6)
+             09/27/2023 09:00:          Sample Collected by Adam Brockman (Intact)
+             09/28/2023 08:54:          Sample Delivered to Kylo (Intact)
+             09/28/2023 10:42:          Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  09/27/2023 Sample 23-4-1528 2
+             Original Event:            Chain of Custody #8907 (23-4-1528 2)
+             09/27/2023 09:00:          Sample Collected by Adam Brockman (Intact)
+             09/28/2023 08:54:          Sample Delivered to Kylo (Intact)
+             09/28/2023 10:42:          Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  09/27/2023 Sample 23-4-1529 5
+             Original Event:            Chain of Custody #8908 (23-4-1529 5)
+             09/27/2023 09:00:          Sample Collected by Adam Brockman (Intact)
+             09/28/2023 08:54:          Sample Delivered to Kylo (Intact)
+             09/28/2023 10:42:          Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  09/27/2023 Sample 23-4-1530 5
+             Original Event:            Chain of Custody #8909 (23-4-1530 5)
+             09/27/2023 09:00:          Sample Collected by Adam Brockman (Intact)
+             09/28/2023 08:54:          Sample Delivered to Kylo (Intact)
+             09/28/2023 10:42:          Delivery Affirmed by Vicki L. Vauters (Intact)
+Outstanding Holds (as of 11/30/2026)
+No holds found
+
+
+                 This record was generated on November 30, 2026, 10:32 AM EST. Information displayed may contain errors or omissions.
+                                  Official records may only be obtained directly from the Office of Indiana State Chemist.
+

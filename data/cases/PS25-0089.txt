@@ -1,0 +1,184 @@
+                    This record was generated on November 17, 2026, 03:08 PM EST. Information displayed may contain errors or omissions.
+                                     Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS25-0089
+    Agency         Office of Indiana State Chemist
+
+  Department       Pesticide
+
+   Originated      05/12/2025
+
+  Assigned To      Aaron P. Kreider
+
+    Status         Closed
+
+
+Involved Parties
+              Complainant             Mary Holland
+             Respondent               Greenfield, IN 46140
+
+              Respondent              Unknown
+
+
+Overviews
+  05/19/2025 Investigation Summary
+             This was a documentary pesticide exposure investigation only. No evidence was collected to assess the potential source of the
+             exposure or whether pesticides were used consistent with state or federal pesticide laws and regulations. Based on the report
+             from PPDL, OISC was able to determine that some of the injured vegetation from Mrs. Holland's complaint was caused by
+             pesticides.
+                Submitted By:                     Aaron P. Kreider
+                Role:                             Investigator
+
+  05/19/2025 Disposition Summary
+             This was a documentary pesticide exposure investigation only. No evidence was collected to assess the potential source of the
+             exposure or whether pesticides were used consistent with state or federal pesticide laws and regulations.
+                Submitted By:                     George Saxton
+                Role:                             Compliance Officer
+
+
+Chronology of Events
+  05/12/2025 Intake Referral Filed
+                 On May 12, 2025 Mary Holland contacted OISC to state that she believes her property was drifted onto by a neighboring
+                 agricultural pesticide application. Mrs. Holland stated that she would like a documentary investigation.
+                Original Event:                   Intake Referral (Pesticide) #3694
+                Complainant:                      Mary Holland
+                Respondent:                       Unknown
+                Submitted By:                     Garret A. Creason
+                Assigned To:                      Aaron P. Kreider
+
+  05/12/2025 Case Created
+             Original Event:                      Case PS25-0089
+             Submitted By:                        Garret A. Creason
+             Assigned To:                         Aaron P. Kreider
+
+  05/12/2025 Investigator Called Complainant
+                Communication
+                    On May 12, 2025, I contacted Mary Holland regarding her complaint. Mrs. Holland stated on April 30, 2025, a neighboring
+                    pesticide application drifted onto her property and injured her trees. She stated the injured trees consisted of peach, tulip,
+                    redbud, and other fruit and nut trees. Mrs. Holland reiterated she wanted a documentary investigation.
+                Original Event:                   Investigation Activity (Pesticide) #8369
+                Subject:                          Mary Holland
+                Submitted By:                     Aaron P. Kreider
+
+  05/14/2025 Investigator Met with Complainant
+Interaction
+   On May 14, 2025, I met with Mrs. Holland and her husband Christopher at their residence. I had them identify the vegetation
+   they believed was affected by pesticide drift. There were multiple species of trees with cupped/curled leaves. There were
+   peach trees with red and yellow growths on their leaves.
+Photographs
+   During my on-site investigation, I collected the following photographs. Figures 1-3 show the symptoms that led to Mrs.
+   Holland's complaint.
+         Figure 1 (File 170667)
+
+
+
+
+         Figure 2 (File 170669)
+                        Figure 3 (File 170678)
+
+
+
+
+                       Attachments
+                           File 170661; DSC_0001.JPG
+                           File 170662; DSC_0002.JPG
+                           File 170663; DSC_0003.JPG
+                           File 170664; DSC_0004.JPG
+                           File 170665; DSC_0005.JPG
+                           File 170666; DSC_0006.JPG
+                           File 170668; DSC_0008.JPG
+                           File 170670; DSC_0010.JPG
+                           File 170671; DSC_0011.JPG
+                           File 170672; DSC_0012.JPG
+                           File 170673; DSC_0013.JPG
+                           File 170674; DSC_0014.JPG
+                           File 170675; DSC_0015.JPG
+                           File 170676; DSC_0016.JPG
+                           File 170677; DSC_0017.JPG
+                           File 170679; DSC_0019.JPG
+                           File 170680; DSC_0020.JPG
+                           File 170681; DSC_0021.JPG
+             Original Event:                 Investigation Activity (Pesticide) #8395
+             Subject:                        Mary Holland
+             Submitted By:                   Aaron P. Kreider
+
+05/14/2025 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #2962
+           Client:                   Mary Holland
+           Firm Representative:      Mary Holland
+           Submitted By:             Aaron P. Kreider
+           Attachments:              File 170682; NOI (M. and C. Holland).pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6Qy/1nLY/1nSC/IoW/dFK9_Bn4ysYR9d7SH9nFv345CbIYKx
+                                            9_SuRmNLM55JE-
+
+
+05/14/2025 External Lab Sample Collected
+              During my on-site investigation, I collected a vegetation sample to submit for analysis by the Plant and Pest Diagnostic Lab
+              (PPDL) at Purdue.
+             Original Event:                 External Lab Sample Collection #330127 (X25-542975)
+             Client:                         Mary Holland
+             Submitted By:                   Aaron P. Kreider
+             Lab:                            Purdue Plant and Pest Diagnostic Laboratory
+             Sample:                         X25-542975 | This sample consisted of branches from tulip, peach, and redbud trees.
+             Attachments:
+                                         File 170683; PPDL-3-OISC (PS25-0089).pdf
+                                            https://ocm.oisc.purdue.edu/p/f/i/6Qy/1nLY/1nSD/IoX/82kACOs5Svx_Zc7zUhE1bsz3Uv4iY0w
+                                                jzTpayZ_9Y.8-
+
+
+05/14/2025 Sample Collection Diagram
+          Activity
+              This diagram shows the locations where samples were collected.
+                     Sample Collection Diagram (File 170684)
+
+
+
+
+          Original Event:                Investigation Activity (Pesticide) #8396
+          Submitted By:                  Aaron P. Kreider
+  05/16/2025 Received External Lab Report
+                On May 16, 2025, I received a report from PPDL. The report stated, "Physical sample: Severe leaf distortion and necrosis was
+                found on the redbud. This is severe enough that the tree will die back and may die. Tulip tree: Moderate leaf curl/distortion.
+                Damage on both is consistent with synthetic auxin herbicide. Peach: The leaf curl is due to peach leaf curl disease. No
+                herbicide damage seen. https://ipm.ucanr.edu/home-and-landscape/peach-leaf-curl/pest-notes/#gsc.tab=0. Photos: Peach
+                leaf curl shown in several photos. The birch (probably river birch) has raised ridges in the leaves caused by eriophyid mites.
+                They cause no real harm. Damage overall, except for redbud, is mild. Leaf spots on shrub at edge of wooded area looks like a
+                fungal spot but can't be sure without a sample."
+               Original Event:                   External Lab Report #330402 (X25-542975)
+               Submitted By:                     Aaron P. Kreider
+               Sample:                           X25-542975
+               Attachments:                      File 171048; PS25-0089 PPDL Report.pdf
+                                                    https://ocm.oisc.purdue.edu/p/f/i/6Qy/1nLY/1nX4/IuQ/iNS6yZU_ThFy7GPROj1LOHzw2LQxYV
+                                                        O.un5fObhzXpc-
+
+
+  05/19/2025 Case Closed; Documentary Only
+                This was a documentary pesticide exposure investigation only. No evidence was collected to assess the potential source of
+                the exposure or whether pesticides were used consistent with state or federal pesticide laws and regulations.
+               Original Event:                   Compliance Activity #2450
+               Primary:                          Mary Holland
+               Submitted By:                     George Saxton
+
+  05/21/2025 Notice of Case Closure Mailed to Complainant
+             Original Event:          Outgoing Mail #4269
+             To:                      Mary Holland
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 171367; PS25-0089 - Mary Holland - Case Closed Letter 5-21-2025.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6Qy/1nLY/1o1a/IzZ/8Sx.CPDueiuXzvuYTZZS5NnbAFXxhYG
+                                             ozPnlnxtqb8Y-
+
+
+
+Chain of Custody
+No electronic chain of custody (CoC) found. Refer to paper CoC in instances where samples were collected.
+
+
+Outstanding Holds (as of 11/17/2026)
+No holds found
+
+
+                   This record was generated on November 17, 2026, 03:08 PM EST. Information displayed may contain errors or omissions.
+                                    Official records may only be obtained directly from the Office of Indiana State Chemist.
+

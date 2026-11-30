@@ -1,0 +1,181 @@
+                    This record was generated on November 17, 2026, 03:08 PM EST. Information displayed may contain errors or omissions.
+                                     Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS25-0047
+    Agency         Office of Indiana State Chemist
+
+  Department       Pesticide
+
+   Originated      03/24/2025
+
+  Assigned To      Aaron P. Kreider
+
+     Status        Closed
+
+
+Involved Parties
+              Complainant              Office Of Indiana State Chemist
+              Respondent               Jones Fish Hatcheries & Distributors Inc
+                                       Indianapolis, IN 46214
+
+
+
+Overviews
+  05/13/2025 Investigation Summary
+             The report from the OISC formulation lab shows the sample of Jones's copper sulfate use dilution was deficient. The manner in
+             which the product was stored did not violate the label. Mr. Haley was advised he could use the product but to accommodate for
+             its deficiency.
+                Submitted By:                     Aaron P. Kreider
+                Role:                             Investigator
+
+  05/14/2025 Disposition Summary
+             Since there was no label violation, no violation of the Indiana Pesticide Use and Application Law was documented at this time.
+                Submitted By:                     George Saxton
+                Role:                             Compliance Officer
+
+
+Chronology of Events
+  03/20/2025 Intake Referral Filed
+                 On March 20, 2025, I met with Kyle Haley of Jones Fish Hatcheries & Distributors to perform an inspection. During the
+                 inspection, I observed multiple 2.5 gallon jugs containing a copper sulfate use dilution. When I asked Mr. Haley when the
+                 product was mixed, he believed it was mixed and stored towards the end of October 2024. This prompted me to collect a
+                 sample to determine the viability of the product.
+                Original Event:                   Intake Referral (Pesticide) #3649
+                Complainant:                      Office Of Indiana State Chemist
+                Respondent:                       Jones Fish Hatcheries & Distributors Inc
+                Entered By:                       Aaron P. Kreider
+                Submitted By:                     Garret A. Creason
+
+  03/20/2025 General Inspection Conducted
+                Credentials Inspection
+                    On March 20, 2025, I met with Kyle Haley of Jones Fish Hatcheries & Distributors (Jones) to perform an inspection. Jones
+                    was compliant with all Credential requirements. All applicators are fully licensed (no RTs).
+                Disposal Inspection
+                    Jones was compliant with all Disposal requirements.
+                Attachments
+
+
+
+
+                         File 166666          File 166667          File 166668          File 166669           File 166670          File 166671
+            Original Event:                  Pesticide Inspection (General) #2803
+            Client:                          Jones Fish Hatcheries & Distributors Inc
+            Firm Representative:             Kyle Haley
+            Submitted By:                    Aaron P. Kreider
+
+03/20/2025 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #2704
+           Client:                   Jones Fish Hatcheries & Distributors Inc
+           Firm Representative:      Kyle Haley
+           Submitted By:             Aaron P. Kreider
+           Attachments:              File 166665; NOI (K. Haley - Jones).pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6Qy/1mkK/1mgY/Hm9/pgoZpU855DebDSJSzGSVeybDn_K
+                                            FJliKUrhMxcE64qA-
+
+
+03/20/2025 Marketplace Inspection Conducted
+            Marketplace
+                During my on-site inspection, I reviewed the products in Jones's inventory. There were 2.5 gallon service containers with a
+                use dilution of a copper sulfate product. The labels on the service containers identified the product as "24% Copper Sulfate
+                Pentahydrate Solution Weight by Volume." These labels include the EPA registration number 56576-1. Mr. Haley stated the
+                product in those containers was most likely Copper Sulfate Fine Crystals with the EPA registration number 46923-4. Mr. Haley
+                stated Jones is currently using this use dilution and made applications on March 19, 2025. He stated the containers were
+                likely filled at the end of October 2024. There was a product with a cracked container that appeared to be aged. I advised Mr.
+                Haley to dispose of this product. On March 21, 2025, I reviewed the products in Jones's inventory. The following products
+                were in Discontinued Year One:
+
+                       Copper Sulfate Fine Crystals (EPA Reg. #46923-4)
+                       Copper Sulfate Crystals (EPA Reg. #56576-1-8959)
+                       Hydrothol Granular (EPA Reg. #70506-174)
+
+                On March 25, 2025, I contacted Mr. Haley to inform him of the statuses of these products and offer potential solutions for this
+                issue.
+            Original Event:                  Pesticide Inspection (Product) #435
+            Client:                          Jones Fish Hatcheries & Distributors Inc
+            Firm Representative:             Kyle Haley
+            Submitted By:                    Aaron P. Kreider
+
+03/20/2025 Formulation Samples Collected
+           Original Event:          Formulation Collection #324142 (25-3-0001 6)
+           Client:                  Jones Fish Hatcheries & Distributors Inc
+           Firm Representative:     Kyle Haley
+           Submitted By:            Aaron P. Kreider
+           Sample:                  25-3-0001 6 | Copper Sulfate Fine Crystals
+           PPLS Labels:             046923-00004-20240321.pdf
+                                      https://www3.epa.gov/pesticides/chem_search/ppls/046923-00004-20240321.pdf
+
+            Attachments:                     File 166996; Sample Collection Report (Jones).pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qy/1mkK/1mk6/Hru/HsAnIjSLG7mWCsHKF8HzCjeOP3Eq
+                                                    7Z9wmatjEsOdwv0-
+
+
+03/21/2025 Investigator Reviewed Label
+            Copper Sulfate Fine Crystals
+                I reviewed the label for Copper Sulfate Fine Crystals. No label violations could be documented.
+            Original Event:                  Investigation Activity (Pesticide) #8250
+            Submitted By:                    Aaron P. Kreider
+            PPLS Labels:                     046923-00004-20240321.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/046923-00004-20240321.pdf
+
+
+03/24/2025 Case Created
+           Original Event:                   Case PS25-0047
+           Submitted By:                     Garret A. Creason
+           Assigned To:                      Aaron P. Kreider
+
+04/10/2025 Received Formulation Lab Report Current
+              This report shows the product sampled was deficient.
+              Analysis of 25-3-0001 6
+                    Component                                         Found
+                    Copper
+                                                                        4.40 %
+                    Copper Sulfate Pentahydrate
+                                                                        17.3 %
+              Original Event:                    Formulation Lab Report #325961 (324142-01-R3031)
+              Submitted By:                      SYSTEM
+              Lab Report:                        Lab Report 324142-01-R3031.pdf
+
+  04/18/2025 Investigator Called Target
+              Communication
+                   On April 18, 2025, I contacted Mr. Haley regarding the report from the OISC formulation lab. I informed Mr. Haley the
+                   containers of copper sulfate use dilution were deficient. I informed Mr. Haley they could be used but needed to be applied in a
+                   way to accommodate for their deficiency.
+              Original Event:                    Investigation Activity (Pesticide) #8371
+              Subject:                           Jones Fish Hatcheries & Distributors Inc
+              Submitted By:                      Aaron P. Kreider
+
+  05/14/2025 Case Closed; No Violation
+                Since there was no label violation, no violation of the Indiana Pesticide Use and Application Law was documented at this
+                time.
+              Original Event:                    Compliance Activity #2444
+              Primary:                           Jones Fish Hatcheries & Distributors Inc
+              Submitted By:                      George Saxton
+
+  05/15/2025 Notice of Case Closure Mailed to Business
+             Original Event:          Outgoing Mail #4252
+             To:                      Jones Fish Hatcheries & Distributors Inc
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 170907; PS25-0047 - Jones Fish Hatcheries & Distributors, Inc - Case Closed Letter 5-15-
+                                           2025.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6Qy/1mkK/1nUG/Isz/DVHj0K8g27pqqW26Mrih4krgoNwykTf
+                                             cMeBEn.3m7_0-
+
+
+
+Chain of Custody
+  03/21/2025 Sample 25-3-0001 6
+             Original Event:                     Chain of Custody #17029 (25-3-0001 6)
+             03/20/2025 13:30:                   Sample Collected by Aaron P. Kreider (Intact)
+             03/25/2025 14:13:                   Sample Delivered to Natalie C. Wilson (Intact)
+             03/25/2025 14:13:                   Delivery Affirmed by Natalie C. Wilson (Intact)
+
+
+Outstanding Holds (as of 11/17/2026)
+No holds found
+
+
+                   This record was generated on November 17, 2026, 03:08 PM EST. Information displayed may contain errors or omissions.
+                                    Official records may only be obtained directly from the Office of Indiana State Chemist.
+

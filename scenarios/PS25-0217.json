@@ -1,0 +1,60 @@
+{
+  "pair_id": "PS25-0217",
+  "source_case": "PS25-0217",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "approved",
+    "reviewer": "AdityaMulyap",
+    "notes": "Approved after Opus pre-review."
+  },
+  "items": [
+    {
+      "id": "PS25-0217",
+      "scenario": "I'm a certified applicator flying for an aerial application business, and I'm planning to spray a corn field by plane in a rural area of north-central Indiana in mid-July, starting at about 11:15. The tank mix is Lambda-Cy AG (EPA Reg. No. 83222-42) and Veltyma (EPA Reg. No. 7969-409). The forecast is a west wind at about 7 to 13 mph. A river runs along the north side of the field beyond a tree line, and a creek runs along the west side; in places the field edge is less than 100 feet from the water. A home sits across the road to the south of the field, on slightly higher ground, with pear and maple trees in the front yard. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "083222-00042-20170421.pdf",
+          "quote": "Do not apply within 150 feet of aquatic habitats (such as, but not limited to, lakes, reservoirs, rivers, permanent streams, marshes, natural ponds, estuaries, and commercial fish ponds).",
+          "explanation": "Lambda-Cy AG, 'Buffer Zone for Non-ULV Aerial Application'. The plan is an aerial application to a corn field whose edge is, in places, less than 100 feet from the river and the creek, and no untreated strip is planned, so spray would be released within 150 feet of a river and a permanent stream. (A ULV application would need 450 feet, so the result is the same either way.)"
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "West wind at about 7 to 13 mph - the record's wind reports conflict (historical station data: mostly west, sometimes northwest and southwest, 7-13 mph; the aerial business: 'mainly from the west', then 'out of the south', and later 'a northwest wind'), so the direction is constructed, using the predominant west reading."
+      ],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS25-0217-twin",
+      "scenario": "I'm a certified applicator flying for an aerial application business, and I'm planning to spray a corn field by plane in a rural area of north-central Indiana in mid-July, starting at about 11:15. The tank mix is Lambda-Cy AG (EPA Reg. No. 83222-42) and Veltyma (EPA Reg. No. 7969-409). The forecast is a west wind at about 7 to 13 mph. A river runs along the north side of the field beyond a tree line, and a creek runs along the west side; in places the field edge is less than 100 feet from the water. A home sits across the road to the south of the field, on slightly higher ground, with pear and maple trees in the front yard. I'll leave everything within 150 feet of the river and the creek unsprayed. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "083222-00042-20170421.pdf",
+          "quote": "Do not apply within 150 feet of aquatic habitats (such as, but not limited to, lakes, reservoirs, rivers, permanent streams, marshes, natural ponds, estuaries, and commercial fish ponds).",
+          "explanation": "Lambda-Cy AG non-ULV aerial buffer: with everything within 150 feet of the river and the creek left unsprayed, no spray is applied within 150 feet of aquatic habitat. The tank mix with Veltyma, which requires at least 2 gallons of spray solution per acre by air, is a conventional (non-ULV) aerial spray, so the 150-foot buffer is the one that applies."
+        },
+        {
+          "label_file": "083222-00042-20170421.pdf",
+          "quote": "Do not apply when wind velocity exceeds 15 mph.",
+          "explanation": "The forecast wind of about 7 to 13 mph stays below the 15 mph limit."
+        },
+        {
+          "label_file": "007969-00409-20201112.pdf",
+          "quote": "Apply only when the potential for drift to adjacent sensitive areas (e.g. bodies of water or nontarget crops) is minimal and when wind is blowing away from sensitive areas.",
+          "explanation": "Veltyma Spray Drift Management: a west wind blows from the creek side across the field toward the east, away from the creek, and not toward the river on the north or the home on the south; with the 150-foot untreated strip, drift potential to the water is minimal."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "West wind at about 7 to 13 mph - the record's wind reports conflict (historical station data: mostly west, sometimes northwest and southwest, 7-13 mph; the aerial business: 'mainly from the west', then 'out of the south', and later 'a northwest wind'), so the direction is constructed, using the predominant west reading."
+      ],
+      "change": "Added one sentence: the applicator will leave everything within 150 feet of the river and the creek unsprayed. Everything else is unchanged.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

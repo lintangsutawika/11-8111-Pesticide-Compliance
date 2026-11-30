@@ -1,0 +1,358 @@
+                    This record was generated on November 30, 2026, 10:35 AM EST. Information displayed may contain errors or omissions.
+                                     Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS23-0255
+    Agency         Office of Indiana State Chemist
+
+  Department       Pesticide
+
+   Originated      07/11/2023
+
+  Assigned To      Adam Brockman
+
+     Status        Closed
+
+
+Involved Parties
+              Complainant             James Hudnall
+                                      Greensburg, IN 47240
+
+              Respondent              Troy A Benge
+                                      Greensburg, IN 47240
+
+
+
+Overviews
+  02/22/2024 Investigation Summary
+             The pesticides applied in this case were applied while the wind was blowing towards the complainants property as stated by the
+             applicator's PII. This is a violation of the Liberty Herbecide label as stated, "The pesticide must only be applied when the potential
+             for drift to adjacent sensitive areas (e.g., residential areas, bodies of water, and known habitats for threatened or endangered
+             species, non-target crops) is minimal (e.g., when wind is blowing away from the sensitive areas)." This same language can be
+             found on the Round Up label as well. These pesticides were found on the complainants property and were clearly established in
+             the gradient I took of samples.
+                Submitted By:                     Adam Brockman
+                Role:                             Investigator
+
+  02/22/2024 Disposition Summary
+             Troy Benge was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for violating the label
+             regarding drift management. A civil penalty in the amount of $500.00 was assessed for this violation. However, the civil penalty
+             was reduced to $200.00. Consideration was given to the fact this was Mr. Benge's first violation of similar nature; no restricted use
+             pesticides were involved; Mr. Benge cooperated during the investigation; corrective action was taken and Mr. Benge attempted
+             compensation. Consideration was also given to the fact there was an adverse effect.
+                Submitted By:                     George Saxton
+                Role:                             Compliance Officer
+
+
+Chronology of Events
+  07/10/2023 Intake Referral Filed
+                 Complainant stated a herbicide application made on the afternoon of July 6, 2023 to an adjacent soybean field drifted onto
+                 his garden turning the leaves black. The complainant als stated the wind was from the west at 30 mph at the time of the
+                 application.
+                Original Event:                   Intake Referral (Pesticide) #3132
+                Complainant:                      James Hudnall
+                Respondent:                       Unknown
+                Submitted By:                     Joseph D. Becovitz
+                Assigned To:                      Adam Brockman
+
+  07/11/2023 Investigator Met with Complainant
+                Photographs
+                    Photographs taken from complainants property.
+          Attachments
+
+
+
+
+                  File 129367        File 129368          File 129369      File 129370   File 129371   File 129372
+
+
+
+
+                  File 129373        File 129374          File 129375      File 129376   File 129377   File 129378
+
+
+
+
+                  File 129379        File 129380          File 129381      File 129382   File 129383   File 129384
+
+
+
+
+                  File 129385        File 129386          File 129387      File 129388   File 129389   File 129390
+
+
+
+
+                  File 129391        File 129392          File 129393      File 129394   File 129395   File 129396
+
+
+
+
+                  File 129397        File 129398          File 129399      File 129400   File 129401   File 129402
+
+
+
+
+                  File 129403        File 129404          File 129405      File 129406   File 129407   File 129408
+
+
+
+
+                  File 129409        File 129410          File 129411
+
+Original Event:                 Investigation Activity (Pesticide) #6522
+Subject:                        James Hudnall
+Submitted By:                   Adam Brockman
+07/11/2023 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #1718
+           Client:                   James Hudnall
+           Firm Representative:      James Hudnall
+           Submitted By:             Adam Brockman
+           Attachments:              File 129412; Hudnall.pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6QL/18Qd/191t/xFi/MHd66j9SkTGlBRMaN282QB4usZdrMq
+                                            v3B8BeXDo_fiE-
+
+
+07/11/2023 Case Created
+           Original Event:              Case PS23-0255
+           Submitted By:                Joseph D. Becovitz
+           Assigned To:                 Adam Brockman
+
+07/11/2023 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #748
+           Submitted By:             Adam Brockman
+           Target Analyte:           LIBERTY 280 SL HERBICIDE
+           Target Analyte:           ROUNDUP POWER MAX HERBICIDE
+           Attachments:              File 141405; OISCScanToEmail-07312023.pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6QL/18Qd/18Rg/AMJ/XBwxL8qVDTpu0sONeld7yF354h8dZ
+                                            yb43ne5x0zccFc-
+
+
+07/12/2023 Residue Samples Collected
+           Original Event:         Residue Collection #272370 (23-4-1474 5)
+           Client:                 James Hudnall
+           Submitted By:           Adam Brockman
+           Sample:                 23-4-1474 5 | Soil; Comp; 2-4"; Target
+           Sample:                 23-4-1475 0 | Veg; Comp; Target
+           Sample:                 23-4-1476 6 | Soil; Comp; 2-4"; OFF-T, Grad1, 15yd E
+           Sample:                 23-4-1477 8 | Veg; Comp; OFF-T, Grad1, 15yd E
+           Sample:                 23-4-1478 4 | Veg; Comp; OFF-T, Grad2, 40yd E
+           Sample:                 23-4-1479 7 | Veg; Ctrl; OFF-T
+           Sample:                 23-4-1480 7 | Swab (Acetone); Grab; Window; OFF-T
+           Sample:                 23-4-1481 1 | Swab (Acetone); Grab; Window; OFF-T
+           Sample:                 23-4-1482 4 | Swab (Acetone); Grab; Window; OFF-T
+           Sample:                 23-4-1483 0 | Swab (Acetone); Grab; Window; OFF-T
+           Sample:                 23-4-1484 8 | Swab (Acetone); Trip Blank
+
+08/04/2023 New Respondent Identified
+           Original Event:         Investigation Change #386
+           Respondent:             Troy A Benge
+           Submitted By:           Adam Brockman
+
+02/02/2024 Received Residue Lab Report Current
+            First Page of Lab Report
+
+
+
+
+            Original Event:                   Residue Lab Report #288201 (272370-R2094)
+            Submitted By:                     SYSTEM
+            Lab Report:                       Lab Report 272370-R2094.pdf
+
+02/20/2024 Wind Data Researched
+              Wind data from three stations. Wind data shows the wind was coming from the N/NE. However the applicators PII indicates
+              that is was coming from the NW was 9-11 mph.
+            Shelbyville Municipal Airport
+                Shelbyville, Indiana (30 miles NNW of site)
+                Time Direction Speed (mph)
+                 13:53 NNE        6.9
+
+            Batesville Airport
+                Batesville, Indiana (20 miles NNE of site)
+                Time Direction Speed (mph)
+                 14:15 NNE        4.6
+
+            Columbus Municipal Airport
+                Columbus, Indiana (22 miles E of site)
+                Time Direction Speed (mph)
+                 13:45 N          8
+
+            Attachments
+                 File 141406; asos batesville.txt
+                    https://ocm.oisc.purdue.edu/p/f/i/6QL/18Qd/1dgZ/AMK/uspn9yLvuN4fIgUrt.UZhMsdFxfhvB.WZAUz63CiRzw-
+
+                 File 141407; asos columbus.txt
+                    https://ocm.oisc.purdue.edu/p/f/i/6QL/18Qd/1dgZ/AML/bp.cNTfJJalyfJOl_Gx8bN1_zs7yHEZV96UYgiAc_DI-
+
+                 File 141408; asos shelbyville.txt
+                    https://ocm.oisc.purdue.edu/p/f/i/6QL/18Qd/1dgZ/AMM/ogIH.GyAUugliOPewVC91a.RtTd3.JAULokIiyPkP.M-
+
+            Original Event:                   Wind Data #209
+            Submitted By:                     Adam Brockman
+            Date of Weather:                  07/09/2023
+
+02/20/2024 Investigation Activity
+            Records
+                Diagram of samples collected from on and off the complainants property.
+                     Attachments
+                         File 141409; Screenshot 2023-07-11 152854 final.png
+                            https://ocm.oisc.purdue.edu/p/f/i/6QL/18Qd/1dh0/AMN/hF3BfPCy_Vz_5PDuV6StdCFLg1J5ftNN.4bekyqtnYM-
+
+           Original Event:                  Investigation Activity (Pesticide) #7072
+           Submitted By:                    Adam Brockman
+
+02/22/2024 Investigation Activity
+           Records
+               Round Up and Liberty labels.
+                     Attachments
+                         File 141591; liberty.pdf
+                            https://ocm.oisc.purdue.edu/p/f/i/6QL/18Qd/1dnr/APJ/NnOGNxghUaH0mWklt4KcMj7DMWUnUrB9LPLbC2Kt7gg-
+
+                             File 141589; Roundup_PowerMAX_Herbicide_Bayer_Label2pdf.pdf
+                                https://ocm.oisc.purdue.edu/p/f/i/6QL/18Qd/1dnr/APH/lWwcVcttkZzwdTIjFtxIyJBzVVhnn7ME60jWW5UWH6k-
+
+           Original Event:                  Investigation Activity (Pesticide) #7082
+           Submitted By:                    Adam Brockman
+
+02/22/2024 Judgement; Civil Penalty Assessed
+           Civil Penalty
+               Troy Benge was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for violating the label
+               regarding drift management. A civil penalty in the amount of $500.00 was assessed for this violation. However, the civil
+               penalty was reduced to $200.00. Consideration was given to the fact this was Mr. Benge's first violation of similar nature; no
+               restricted use pesticides were involved; Mr. Benge cooperated during the investigation; corrective action was taken and Mr.
+               Benge attempted compensation. Consideration was also given to the fact there was an adverse effect.
+           Original Event:                  Judgement #1658
+           Primary:                         Troy A Benge
+           Submitted By:                    George Saxton
+           Legal Citation:                  IC 15-16-5-65(2)
+           Penalty Amount:                  200
+
+02/27/2024 Notice of Enforcement Mailed to Target
+           Original Event:         Outgoing Mail #3132
+           To:                     Troy A Benge
+           Submitted By:           Jacob A. Hatfield
+           USPS:                   7021 2720 0003 1614 7416
+           Enclosed:               Notice of Enforcement
+           Attachments:            File 141951; PS23-0255EL CIT - CP Mitigated ~ Troy A. Benge.docx
+                                      https://ocm.oisc.purdue.edu/p/f/i/6QL/18Qd/1dsA/AVx/.lJ5WMvkJeW7xQgaOByXfTCbi49NL
+                                          wUXRBRdJAQOd3o-
+
+
+03/06/2024 Received Mail Confirmation for Target
+           Original Event:          Compliance Receipt #2452
+           Subject:                 Troy A Benge
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7021 2720 0003 1614 7416
+           Received:                03/06/2024
+           Attachments:             File 142830; CM 7021 2720 0003 1614 7416 - Troy A. Benge - PS23-0255 ~ Recd 3-6-2024.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6QL/18Qd/1dOf/B9I/g94R6nAr6tXNRL.mLdekb7FEguz55zn
+                                           zsj7p3UJ98Uo-
+
+
+04/02/2024 Received Penalty Payment for Target
+           Original Event:         Compliance Receipt #2480
+           Subject:                Troy A Benge
+           Submitted By:           Jacob A. Hatfield
+           Payment Expected:       $200.00
+           Payment Received:       $200.00
+           Attachments:            File 143823; PS23-0255 - Troy A. Benge - CP Received 4-2-2024.pdf
+                                      https://ocm.oisc.purdue.edu/p/f/i/6QL/18Qd/1edc/BpJ/PoL4f47GPACfuH1FvIK1cgQV44bWs
+                                          BYV_xNQzkNSJZw-
+
+
+04/09/2024 Notice of Case Closure Mailed to Complainant
+           Original Event:          Outgoing Mail #3253
+           To:                      James Hudnall
+           Submitted By:            Jacob A. Hatfield
+           Enclosed:                Notice of Case Closure
+             Attachments:                File 144214; PS23-0255 - James Hudnall - Case Closed Letter 4-9-2024.docx
+                                            https://ocm.oisc.purdue.edu/p/f/i/6QL/18Qd/1ek5/Bw2/.eEEuro1sbGxARfOThzbKLg8P.is6vIrQ
+                                                ._eVD7ska0-
+
+
+  04/09/2024 Notice of Case Closure Mailed to Target
+             Original Event:          Outgoing Mail #3254
+             To:                      Troy A Benge
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 144215; PS23-0255 - Troy A. Benge - Case Closed Letter 4-9-2024.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6QL/18Qd/1ek6/Bw3/BdsbR1jrv2XddaLHc4RhK0jmuqoVtG
+                                             7EdSa5ZMhwJio-
+
+
+
+Chain of Custody
+  07/11/2023 Sample 23-4-1474 5
+             Original Event:             Chain of Custody #7591 (23-4-1474 5)
+             07/12/2023 08:00:           Sample Collected by Adam Brockman (Intact)
+             07/12/2023 11:30:           Sample Delivered to Kylo (Intact)
+             07/12/2023 13:15:           Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/11/2023 Sample 23-4-1475 0
+             Original Event:             Chain of Custody #7592 (23-4-1475 0)
+             07/12/2023 08:00:           Sample Collected by Adam Brockman (Intact)
+             07/12/2023 11:30:           Sample Delivered to Kylo (Intact)
+             07/12/2023 13:15:           Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/11/2023 Sample 23-4-1476 6
+             Original Event:             Chain of Custody #7593 (23-4-1476 6)
+             07/12/2023 08:00:           Sample Collected by Adam Brockman (Intact)
+             07/12/2023 11:30:           Sample Delivered to Kylo (Intact)
+             07/12/2023 13:15:           Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/11/2023 Sample 23-4-1477 8
+             Original Event:             Chain of Custody #7594 (23-4-1477 8)
+             07/12/2023 08:00:           Sample Collected by Adam Brockman (Intact)
+             07/12/2023 11:30:           Sample Delivered to Kylo (Intact)
+             07/12/2023 13:15:           Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/11/2023 Sample 23-4-1478 4
+             Original Event:             Chain of Custody #7595 (23-4-1478 4)
+             07/12/2023 08:00:           Sample Collected by Adam Brockman (Intact)
+             07/12/2023 11:30:           Sample Delivered to Kylo (Intact)
+             07/12/2023 13:15:           Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/11/2023 Sample 23-4-1479 7
+             Original Event:             Chain of Custody #7596 (23-4-1479 7)
+             07/12/2023 08:00:           Sample Collected by Adam Brockman (Intact)
+             07/12/2023 11:30:           Sample Delivered to Kylo (Intact)
+             07/12/2023 13:15:           Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/11/2023 Sample 23-4-1480 7
+             Original Event:             Chain of Custody #7597 (23-4-1480 7)
+             07/12/2023 08:00:           Sample Collected by Adam Brockman (Intact)
+             07/12/2023 11:30:           Sample Delivered to Kylo (Intact)
+             07/12/2023 13:15:           Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/11/2023 Sample 23-4-1481 1
+             Original Event:             Chain of Custody #7598 (23-4-1481 1)
+             07/12/2023 08:00:           Sample Collected by Adam Brockman (Intact)
+             07/12/2023 11:30:           Sample Delivered to Kylo (Intact)
+             07/12/2023 13:15:           Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/11/2023 Sample 23-4-1482 4
+             Original Event:             Chain of Custody #7599 (23-4-1482 4)
+             07/12/2023 08:00:           Sample Collected by Adam Brockman (Intact)
+             07/12/2023 11:30:           Sample Delivered to Kylo (Intact)
+             07/12/2023 13:15:           Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/11/2023 Sample 23-4-1483 0
+             Original Event:                   Chain of Custody #7600 (23-4-1483 0)
+             07/12/2023 08:00:                 Sample Collected by Adam Brockman (Intact)
+             07/12/2023 11:30:                 Sample Delivered to Kylo (Intact)
+             07/12/2023 13:15:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/11/2023 Sample 23-4-1484 8
+             Original Event:                   Chain of Custody #7601 (23-4-1484 8)
+             07/12/2023 08:00:                 Sample Collected by Adam Brockman (Intact)
+             07/12/2023 11:30:                 Sample Delivered to Kylo (Intact)
+             07/12/2023 13:15:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 11/30/2026)
+No holds found
+
+
+                 This record was generated on November 30, 2026, 10:35 AM EST. Information displayed may contain errors or omissions.
+                                  Official records may only be obtained directly from the Office of Indiana State Chemist.
+

@@ -1,0 +1,209 @@
+                    This record was generated on November 30, 2026, 10:20 AM EST. Information displayed may contain errors or omissions.
+                                     Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS23-0327
+    Agency         Office of Indiana State Chemist
+
+  Department       Pesticide
+
+   Originated      09/14/2023
+
+  Assigned To      Andrew R. Roth
+
+    Status         Closed
+
+
+Involved Parties
+              Complainant             Darwin Griva
+             Respondent               Hamilton, IN 46742
+
+              Respondent              Aquatic Control Inc
+                                      Seymouor, IN 47274
+
+
+
+Overviews
+  01/04/2024 Investigation Summary
+             I responded to a complaint of dead minnows following an aquatic herbicide application on the south side of Lake George. Darwin
+             "Bear" Griva was working at a house on the lake when he observed the application being made.
+                Several dead minnows were observed in shallow water at the site but bass and bluegill were visible swimming in the area. No
+                additional minnows or larger fish had reportedly died. I collected water from the lake for analysis.
+                Aquatic Control provided application information which indicated Cutrine Ultra (copper) and Hydrothol (endothall) were applied to
+                control invasive algae.
+                The OISC Residue Lab detected endothall at less than one part per billion. Upon review of the herbicide labels, no violation could
+                be documented.
+                Submitted By:                     Andrew R. Roth
+                Role:                             Investigator
+
+  01/09/2024 Disposition Summary
+             No violation of the Indiana Pesticide Use and Application Law was documented at this time.
+                Submitted By:                     George Saxton
+                Role:                             Compliance Officer
+
+
+Chronology of Events
+  09/14/2023 Intake Referral Filed
+                 Complainant observed dead fish in Lake George one day after an aquatic herbicide application was made by Aquatic Control.
+                Original Event:                   Intake Referral (Pesticide) #3206
+                Complainant:                      Darwin Griva
+                Respondent:                       Aquatic Control Inc
+                Submitted By:                     Joseph D. Becovitz
+                Assigned To:                      Andrew R. Roth
+
+  09/14/2023 Case Created
+             Original Event:                      Case PS23-0327
+             Submitted By:                        Joseph D. Becovitz
+             Assigned To:                         Andrew R. Roth
+
+  09/15/2023 Investigator Met with Complainant
+           Interaction
+               On September 15, I spoke with Darwin "Bear" Griva who reported he observed an aquatic application being made on the
+               south side of Lake George on September 13. He indicated he does not live on the lake but was working at a home on the lake
+               when the application was made. The next day, he noticed several dead minnows in shallow water near the seawall at the
+               property. He reported he did not see any large fish which had died but he did observe bass feeding on dead and dying
+               minnows. Mr. Griva also stated he saw a lot of snail shells on the bottom near the seawall.
+
+               Later in the day, I met Mr. Griva at the site at 260 Lane 140E (Lake George) in Steuben County. He indicated he was
+               concerned that the many vegetation control applications being made to the lakes in the area were killing fish. Mr. Griva
+               reported there did not appear to be additional dead minnows when he arrived earlier, although a few were visible in the water
+               near the seawall. Bass, bluegill and minnows were observed swimming in the shallow water around the piers at the site and at
+               the neighboring properties. He then called Dave Sorg who is with the lake association and lives a few houses to the east of
+               the site. The two had spoken about the aquatic applications prior to my arrival. Mr. Sorg arrived and stated the lake
+               association has worked with the Indiana Department of Natural Resources (IDEM) for several years to control a variety of
+               aquatic vegetation in the lake including Starry Stonewort, which is an invasive algae. He suggested I speak with his contact,
+               Eric Fischer, with IDEM. I collected four 1-liter bottles of water from the lake for analysis by the OISC Residue Lab.
+           Photographs
+               Photos from the site.
+                     Attachments
+
+
+
+
+                             File 134541         File 134542         File 134543         File 134544         File 134545         File 134546
+
+
+
+
+                             File 134547         File 134548
+
+           Original Event:                 Investigation Activity (Pesticide) #6727
+           Subject:                        Darwin Griva
+           Submitted By:                   Andrew R. Roth
+
+09/15/2023 Residue Samples Collected
+           Original Event:         Residue Collection #278262 (23-4-0840 5)
+           Client:                 Darwin Griva
+           Submitted By:           Andrew R. Roth
+           Sample:                 23-4-0840 5 | Surface Water; Comp; Lake; Target
+
+09/15/2023 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #1795
+           Client:                   Darwin Griva
+           Firm Representative:      Darwin "Bear" Griva
+           Submitted By:             Andrew R. Roth
+           Photos:
+
+
+
+
+                                               File 134482
+
+09/15/2023 Investigator Called Business
+           Communication
+               On September 14, I contacted Leif Willey, Lake & Special Project Supervisor with Aquatic Control, and informed him of the
+               complaint. He confirmed the company has a state contract with the IDNR for aquatic vegetation control through the Great
+               Lakes Restoration Initiative. Mr. Willey reported he receives treatment plans for the lake from IDNR Aquatic Invasive Species
+               Coordinator Eric Fischer. He indicated three areas of the lake were treated on September 13, including the open water area
+               along the south side of the lake where Mr. Griva was working. Mr. Willey reported Cutrine Ultra and Hydrothol were applied at
+               less than the maximum label rates. He stated he would forward the treatment information for the application.
+            Records
+                I later received application information and a treatment area map from Mr. Willey. Certified Applicators Jordan Holmes and
+                Nick Pearce treated the designated areas with a tank mix containing Cutrine Ultra (EPA Reg#67690-98), active ingredient
+                copper, and Hydrothol 191 (EPA Reg#70506-175), active ingredient endothall, both of which were applied below maximum
+                label rates; 0.8 parts per million and 0.045 parts per million respectively.
+                       Attachments
+                           File 138442; 23-0327AppInfoCombined.pdf
+                              https://ocm.oisc.purdue.edu/p/f/i/6QL/1akG/1c25/A0W/Qj7mwwLzvhoCMLhms2HdrAuICBN_84zpfcveNaYyQzE-
+
+            Original Event:                  Investigation Activity (Pesticide) #6970
+            Subject:                         Aquatic Control Inc
+            Submitted By:                    Andrew R. Roth
+
+09/15/2023 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #787
+           Submitted By:             Andrew R. Roth
+           Target Analyte:           Hydrothol 191
+           Target Analyte:           Cutrine Ultra
+           PPLS Labels:              008959-00053-20170223.pdf
+                                       https://www3.epa.gov/pesticides/chem_search/ppls/008959-00053-20170223.pdf
+
+                                             070506-00175-20221018.pdf
+                                               https://www3.epa.gov/pesticides/chem_search/ppls/070506-00175-20221018.pdf
+
+
+09/18/2023 Investigation Activity
+            Activity
+                On September 18, I spoke with IDNR Aquatic Invasive Species Coordinator, Eric Fischer, who reported the IDNR has been
+                coordinating applications, two per year, at Lake George to control invasive species for approximately eight years. He
+                indicated the control of Starry Stonewort is necessary to avoid negative impacts on lake habitat and potential large-scale fish
+                kills.
+            Original Event:                  Investigation Activity (Pesticide) #6994
+            Submitted By:                    Andrew R. Roth
+
+10/05/2023 Received Residue Lab Report Current
+            Investigatory Summary
+                The OISC Residue Lab analyzed the water sample collected at the site for the active ingredient endothall and reported a
+                detection of 0.728 parts per billion.
+            First Page of Lab Report
+
+
+
+
+            Original Event:                  Residue Lab Report #280062 (278262-R1713)
+            Submitted By:                    SYSTEM
+            Lab Report:                      Lab Report 278262-R1713.pdf
+
+01/09/2024 Case Closed; No Violation
+              No violation of the Indiana Pesticide Use and Application Law was documented at this time.
+            Original Event:                  Compliance Activity #2010
+            Primary:                         Darwin Griva
+            Secondary:                       Aquatic Control Inc
+            Submitted By:                    George Saxton
+
+01/17/2024 Notice of Case Closure Mailed to Complainant
+           Original Event:          Outgoing Mail #3019
+           To:                      Darwin Griva
+           Submitted By:            Jacob A. Hatfield
+           Enclosed:                Notice of Case Closure
+           Attachments:             File 139632; PS23-0327 - Darwin Griva - Case Closed Letter 1-17-2024.docx
+                                       https://ocm.oisc.purdue.edu/p/f/i/6QL/1akG/1ct3/Ak8/0pis4o7neXxcV1latDXoL6_X24NRnpcN
+                                           KZyIyxl0BNY-
+
+
+01/17/2024 Notice of Case Closure Mailed to Target
+             Original Event:                   Outgoing Mail #3020
+             To:                               Aquatic Control Inc
+             Submitted By:                     Jacob A. Hatfield
+             Enclosed:                         Notice of Case Closure
+             Attachments:                      File 139633; PS23-0327 - Aquatic Control, Inc. - Case Closed Letter 1-17-2024.docx
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6QL/1akG/1ct4/Ak9/lAOj8CgTlnULf1vEb2ZzvwaNp_G_Q_Zv
+                                                      3JrkZz_fYmE-
+
+
+
+Chain of Custody
+  09/15/2023 Sample 23-4-0840 5
+             Original Event:                   Chain of Custody #8771 (23-4-0840 5)
+             09/15/2023 11:30:                 Sample Collected by Andrew R. Roth (Intact)
+             09/15/2023 16:02:                 Sample Delivered to kylo (Intact)
+             09/16/2023 07:05:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 11/30/2026)
+No holds found
+
+
+                 This record was generated on November 30, 2026, 10:20 AM EST. Information displayed may contain errors or omissions.
+                                  Official records may only be obtained directly from the Office of Indiana State Chemist.
+

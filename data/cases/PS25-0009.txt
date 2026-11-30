@@ -1,0 +1,399 @@
+                      This record was generated on November 17, 2026, 03:08 PM EST. Information displayed may contain errors or omissions.
+                                       Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS25-0009
+    Agency          Office of Indiana State Chemist
+
+  Department        Pesticide
+
+   Originated       11/12/2024
+
+  Assigned To       Elizabeth C. Carter
+
+     Status         Closed
+
+
+Involved Parties
+              Complainant                 Office Of Indiana State Chemist
+                Distributor               QC Supply
+                                          Delphi, IN 46923
+
+              Respondent                  Vital Solutions LLC
+                                          West Palm Beach, FL 33404
+
+                Distributor               Amazon.com Inc.
+                                          Seattle, WA 98109
+
+
+
+Overviews
+  12/05/2024 Product Registration Summary
+             One violation each of IC 15-16-4-57 (2) (5) and (9). Revised labels and website must be submitted that match the SAL. Additional
+             registrations are needed for product refills and co-packs. Need conformation that expired label is no longer in channels or trade,
+             or i f it is, a recall of those labels.
+                 Submitted By:                      Victoria J. Matsumura
+                 Role:                              Product Registration Specialist
+
+  12/18/2024 Investigation Summary
+             During the course of a routine marketplace inspection at QC Supply in Delphi, I sampled Vital Oxide (EPA reg: 82972-1). Later, it
+             was discovered that the product was expired, therefore another sample was ordered from Amazon. Both samples were submitted
+             for label review and formulation analysis. The OISC formulation analysis confirmed the product met the label claim/ guarantee. The
+             label review found violations.
+                 Submitted By:                      Elizabeth C. Carter
+                 Role:                              Investigator
+
+  01/09/2025 Disposition Summary
+             Vital Solutions was cited for violation of section 57(2) of the Indiana Pesticide Registration Law for producing, distributing,
+             displaying, selling, offering for sale, or transporting a pesticide product with labeling claims or directions for use different from that
+             registered. A civil penalty in the amount of $500.00 was assessed for this violation pursuant to I.C. 15-16-4-69(d)(2). However, the
+             civil penalty was reduced to $300.00. Consideration was given to the fact Vital Solutions cooperated during the investigation and
+             corrective action was taken.
+                 Vital Solutions was cited for violation of section 57(5) of the Indiana Pesticide Registration Law for producing, distributing,
+                 displaying, selling, offering for sale, or transporting an adulterated or misbranded pesticide product. A civil penalty in the amount
+                 of $500.00 was assessed for this violation pursuant to I.C. 15-16-4-69(d)(2). However, the civil penalty was reduced to $300.00.
+                 Consideration was given to the fact Vital Solutions cooperated during the investigation and corrective action was taken.
+                 Vital Solutions was cited for violation of section 57(8) of the Indiana Pesticide Registration Law for producing, distributing,
+                 displaying, selling, offering for sale, or transporting a pesticide product that violates the Federal Insecticide, Fungicide, and
+                 Rodenticide Act (U.S.C. 136 et seq.) or regulations adopted under the Act. A civil penalty in the amount of $1,000.00 was
+                 assessed for this violation pursuant to I.C. 15-16-4-69(e)(2). By law, this violation may not be mitigated.
+                 Submitted By:                      George Saxton
+                 Role:                              Compliance Officer
+
+
+Chronology of Events
+  11/11/2024 Intake Referral Filed
+                 During the course of a routine marketplace inspection at QC Supply In Delphi, I sampled a 32 fl oz bottle of Vital Oxide.
+           Original Event:                 Intake Referral (Pesticide) #3610
+           Complainant:                    Office Of Indiana State Chemist
+           Location:                       QC Supply
+           Respondent:                     Vital Solutions LLC
+           Entered By:                     Elizabeth C. Carter
+           Submitted By:                   Garret A. Creason
+
+11/11/2024 Investigator Met with Business
+           Interaction
+               During the course of a routine marketplace inspection at QC Supply in Delphi, I sampled Vital Oxide. I then photographed the
+               product and submitted the sample for label review and formulation analysis.
+           Original Event:                 Investigation Activity (Pesticide) #7980
+           Subject:                        QC Supply
+           Submitted By:                   Elizabeth C. Carter
+
+11/11/2024 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #2522
+           Client:                   QC Supply
+           Firm Representative:      Shawn Scott
+           Submitted By:             Elizabeth C. Carter
+           Photos:
+
+
+
+
+                                               File 160440
+
+11/11/2024 Formulation Samples Collected
+           Original Event:          Formulation Collection #314233 (25-3-0059 3)
+           Distributor:             QC Supply
+           Submitted By:            Elizabeth C. Carter
+           Sample:                  25-3-0059 3 | Vital Oxide
+           PPLS Labels:             082972-00001-20230515.pdf
+                                       https://www3.epa.gov/pesticides/chem_search/ppls/082972-00001-20230515.pdf
+
+           Photos:
+
+
+
+
+                                               File 160448         File 160449         File 160450        File 160451
+
+
+
+
+                                               File 160452         File 160453         File 160454        File 160455
+
+
+
+
+                                               File 160456         File 160457         File 160458        File 160459
+
+
+
+
+                                               File 160443
+11/11/2024 Marketplace Inspection Conducted
+           Original Event:          Pesticide Inspection (Product) #393
+           Client:                  QC Supply
+           Firm Representative:     Shawn Scott
+           Submitted By:            Elizabeth C. Carter
+
+11/12/2024 Case Created
+           Original Event:                    Case PS25-0009
+           Submitted By:                      Garret A. Creason
+           Assigned To:                       Elizabeth C. Carter
+
+11/21/2024 Received Formulation Lab Report Current
+           Analysis of 25-3-0059 3
+                 Component                                              Found
+                 No Analysis Performed
+                                                                        0.000 %
+           Original Event:                    Formulation Lab Report #315224 (314233-01-R2914)
+           Submitted By:                      SYSTEM
+           Lab Report:                        Lab Report 314233-01-R2914.pdf
+
+11/21/2024 Online Investigation Activity
+           Screenshots
+               Since the original Vital Oxide sample purchased from QC Supply was expired, another sample was ordered from Amazon.
+               Agent Garrett Creason placed the order for the Vital Oxide since he had the Purdue credit card.
+                     Attachments
+
+
+
+
+                                File 161360        File 161367          File 161368      File 161369    File 161370        File 161371
+
+                             File 161361; amazon screenshot.png
+                                https://ocm.oisc.purdue.edu/p/f/i/6Qy/1jGY/1k5m/FYB/sXc4J1I_gd5ozbScY4a1R8_uGWKE3NVfzQI7kmSr7Gs-
+
+           Original Event:                    Investigation Activity (Pesticide) #8025
+           Subject:                           Amazon.com Inc.
+           Submitted By:                      Elizabeth C. Carter
+
+11/26/2024 Formulation Samples Collected
+           Original Event:          Formulation Collection #315519 (25-3-0060 4)
+           Distributor:             Amazon.com Inc.
+           Submitted By:            Elizabeth C. Carter
+           Sample:                  25-3-0060 4 | Vital Oxide
+           PPLS Labels:             082972-00001-20230515.pdf
+                                       https://www3.epa.gov/pesticides/chem_search/ppls/082972-00001-20230515.pdf
+
+           Photos:
+                                               File 161299      File 161300       File 161301       File 161302
+
+
+
+
+                                               File 161303      File 161304       File 161305       File 161306
+
+
+
+
+                                               File 161307      File 161308       File 161309       File 161310
+
+
+
+
+                                               File 161311      File 161312       File 161313
+
+12/05/2024 Label Review Conducted; Not Acceptable
+          Vital Oxide
+              NOT Acceptable
+                    Attachments
+                        File 161516; email label review.pdf
+                           https://ocm.oisc.purdue.edu/p/f/i/6Qy/1jGY/1kaf/G16/XfEvxgJ8fbzn_bxY2z4d01kD60qAuaEM1MbHK71CWLI-
+
+                            File 161515; label review VItal Oxide.pdf
+                               https://ocm.oisc.purdue.edu/p/f/i/6Qy/1jGY/1kaf/G15/vOaWOKaIXlDJjMWcb3f51fSu2k4RZFgpuFXRUkRwU8U-
+
+          Original Event:                  Label Review (Pesticide) #273
+          Submitted By:                    Victoria J. Matsumura
+          PPLS Labels:                     082972-00001-20230515.pdf
+                                              https://www3.epa.gov/pesticides/chem_search/ppls/082972-00001-20230515.pdf
+
+
+12/05/2024 Label Review Conducted; Not Acceptable
+          Vital Oxide
+              NOT Acceptable
+                    Attachments
+                        File 161517; email label review.pdf
+                           https://ocm.oisc.purdue.edu/p/f/i/6Qy/1jGY/1kag/G17/4_.gru63OpI5nCiZqdMbD0s5kJcLx7AJyhaeZfkJMcM-
+
+                            File 161518; label review VItal Oxide.pdf
+                               https://ocm.oisc.purdue.edu/p/f/i/6Qy/1jGY/1kag/G18/bK1yZNclL4RwjUD1_wXm219gdIBT8VX7ZS01kgz5leE-
+
+          Original Event:                  Label Review (Pesticide) #274
+          Submitted By:                    Victoria J. Matsumura
+          PPLS Labels:                     082972-00001-20230515.pdf
+                                              https://www3.epa.gov/pesticides/chem_search/ppls/082972-00001-20230515.pdf
+
+
+12/05/2024 Received Formulation Lab Report Current
+             Analysis of 25-3-0060 4
+                   Component                                               Claim            Found
+                   Available Chlorine
+                                                                           0.526 %          0.537 %
+                   Chlorine Dioxide
+                                                                           0.200 %          0.204 %
+                   Quaternary Nitrogen equivalent
+                                                                        0.00928 %        0.00975 %
+             Original Event:                   Formulation Lab Report #315884 (315519-01-R2957)
+             Submitted By:                     SYSTEM
+             Lab Report:                       Lab Report 315519-01-R2957.pdf
+
+01/09/2025 Proposed Judgement; Civil Penalty Assessed
+             Civil Penalty
+                 Vital Solutions was cited for violation of section 57(2) of the Indiana Pesticide Registration Law for producing, distributing,
+                 displaying, selling, offering for sale, or transporting a pesticide product with labeling claims or directions for use different from
+                 that registered. A civil penalty in the amount of $500.00 was assessed for this violation pursuant to I.C. 15-16-4-69(d)(2).
+                 However, the civil penalty was reduced to $300.00. Consideration was given to the fact Vital Solutions cooperated during the
+                 investigation and corrective action was taken.
+             Civil Penalty
+                 Vital Solutions was cited for violation of section 57(5) of the Indiana Pesticide Registration Law for producing, distributing,
+                 displaying, selling, offering for sale, or transporting an adulterated or misbranded pesticide product. A civil penalty in the
+                 amount of $500.00 was assessed for this violation pursuant to I.C. 15-16-4-69(d)(2). However, the civil penalty was reduced to
+                 $300.00. Consideration was given to the fact Vital Solutions cooperated during the investigation and corrective action was
+                 taken.
+             Civil Penalty
+                 Vital Solutions was cited for violation of section 57(8) of the Indiana Pesticide Registration Law for producing, distributing,
+                 displaying, selling, offering for sale, or transporting a pesticide product that violates the Federal Insecticide, Fungicide, and
+                 Rodenticide Act (U.S.C. 136 et seq.) or regulations adopted under the Act. A civil penalty in the amount of $1,000.00 was
+                 assessed for this violation pursuant to I.C. 15-16-4-69(e)(2). By law, this violation may not be mitigated.
+             Original Event:                   Judgement #1816
+             Primary:                          Vital Solutions LLC
+             Submitted By:                     George Saxton
+             Legal Citations:                  IC 15-16-4-57(2); IC 15-16-4-57(5); IC 15-16-4-57(8)
+             Penalty Amount:                   1600
+
+03/24/2025 Notice of Proposed Enforcement Mailed to Target
+              A copy of the proposed enforcement was emailed to ABURNETT@VITALSOLUTIONS.COM for review.
+             Original Event:                   Outgoing Mail #4096
+             To:                               Vital Solutions LLC
+             Submitted By:                     Jacob A. Hatfield
+             USPS:                             7020 3160 0001 0012 6131
+             Enclosed:                         Notice of Proposed Enforcement
+             Attachments:                      File 167323; PS25-0009 Proposed CIT-CP Mitigated - Vital Solutions LLC 3-24-25.docx
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qy/1jGY/1msP/HwL/fld7Xx7vlX.CrQwGZP2o8S0C3wzVRO
+                                                       1UUA5oi5scVvk-
+
+
+04/07/2025 Received Mail Confirmation for Target
+              The certified mail card has not been returned to OISC. According to USPS tracking, it was delivered on April 7, 2025;
+              therefore, it is assumed to have been received.
+             Original Event:                   Compliance Receipt #2834
+             Subject:                          Vital Solutions LLC
+             Submitted By:                     Jacob A. Hatfield
+             USPS:                             7020 3160 0001 0012 6131
+             Received:                         04/07/2025
+             Attachments:                      File 167790; CM 7020 3160 0001 0012 6131 - Vital Solutions LLC - PS25-0009 - USPS Tracking
+                                                    Delivered 4-7-2025.pdf
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qy/1jGY/1mHA/HEi/eJF7gCO0c8y3ZDGzeWKEoqtWK0uXf
+                                                       HTuOWOaBW6Lb3g-
+
+
+04/08/2025 Judgement; Civil Penalty Assessed
+             Civil Penalty
+                 Vital Solutions was cited for violation of section 57(2) of the Indiana Pesticide Registration Law for producing, distributing,
+                 displaying, selling, offering for sale, or transporting a pesticide product with labeling claims or directions for use different from
+                 that registered. A civil penalty in the amount of $500.00 was assessed for this violation pursuant to I.C. 15-16-4-69(d)(2).
+                 However, the civil penalty was reduced to $300.00. Consideration was given to the fact Vital Solutions cooperated during the
+                 investigation and corrective action was taken.
+           Civil Penalty
+               Vital Solutions was cited for violation of section 57(5) of the Indiana Pesticide Registration Law for producing, distributing,
+               displaying, selling, offering for sale, or transporting an adulterated or misbranded pesticide product. A civil penalty in the
+               amount of $500.00 was assessed for this violation pursuant to I.C. 15-16-4-69(d)(2). However, the civil penalty was reduced to
+               $300.00. Consideration was given to the fact Vital Solutions cooperated during the investigation and corrective action was
+               taken.
+           Civil Penalty
+               Vital Solutions was cited for violation of section 57(8) of the Indiana Pesticide Registration Law for producing, distributing,
+               displaying, selling, offering for sale, or transporting a pesticide product that violates the Federal Insecticide, Fungicide, and
+               Rodenticide Act (U.S.C. 136 et seq.) or regulations adopted under the Act. A civil penalty in the amount of $1,000.00 was
+               assessed for this violation pursuant to I.C. 15-16-4-69(e)(2). By law, this violation may not be mitigated.
+           Original Event:                   Judgement #1920
+           Primary:                          Vital Solutions LLC
+           Submitted By:                     George Saxton
+           Legal Citations:                  IC 15-16-4-57(2); IC 15-16-4-57(5); IC 15-16-4-57(8)
+           Penalty Amount:                   1600
+
+04/09/2025 Notice of Enforcement Mailed to Target
+              A copy of the proposed enforcement was emailed to ABURNETT@VITALSOLUTIONS.COM for review.
+           Original Event:                   Outgoing Mail #4144
+           To:                               Vital Solutions LLC
+           Submitted By:                     Jacob A. Hatfield
+           USPS:                             7020 3160 0001 0012 6704
+           Enclosed:                         Notice of Enforcement
+           Attachments:                      File 168021; PS25-0009 Final CIT-CP Mitigated ProdReg - Vital Solutions LLC 4-9-25.docx
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qy/1jGY/1mOb/HI1/k0vCV6Veu9VQSNHQ1hO0IXkBw6AQ
+                                                     ORlVTez1q7IQ6Lw-
+
+
+04/22/2025 Received Mail Confirmation for Target
+           Original Event:          Compliance Receipt #2880
+           Subject:                 Vital Solutions LLC
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7020 3160 0001 0012 6704
+           Received:                04/22/2025
+           Attachments:             File 170528; CM 7020 3160 0001 0012 6704 - Vital Solutions LLC - PS25-0009 - Received 4-22-
+                                         2025.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qy/1jGY/1nQd/Ims/9.70Uqsv8LZ54dcgkQG_xBzlfFgmo0T
+                                            xy.MSiIs1zKQ-
+
+                                             File 170529; CM 7020 3160 0001 0012 6704 - Vital Solutions LLC - PS25-0009 - USPS Tracking
+                                                  Proof of Delivery 4-22-2025.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qy/1jGY/1nQd/Imt/vlwknbPt24htZaGKud1ChOtYVvVfjx1Yl
+                                                    H4NbIxZfDE-
+
+
+04/29/2025 Received Penalty Payment for Target
+           Original Event:         Compliance Receipt #2870
+           Subject:                Vital Solutions LLC
+           Submitted By:           Jacob A. Hatfield
+           Payment Expected:       $1,600.00
+           Payment Received:       $1,600.00
+           Attachments:            File 169352; PS25-0009 - Vital Solutions LLC - CP Received 4-29-2025.pdf
+                                      https://ocm.oisc.purdue.edu/p/f/i/6Qy/1jGY/1nld/I3u/JCRYmIFsN83MJ..bp.Qk4NsrXnIn3iqNYi
+                                           1wW2d1sZE-
+
+
+05/13/2025 Notice of Case Closure Mailed to Distributor
+           Original Event:          Outgoing Mail #4236
+           To:                      QC Supply
+           Submitted By:            Jacob A. Hatfield
+           Enclosed:                Notice of Case Closure
+           Attachments:             File 170550; PS25-0009 - QC Supply - Case Closed Letter 5-13-2025.docx
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qy/1jGY/1nQG/ImO/wZiTwHg99_XcnglPZ1cKMEBcUtVCrj
+                                           VHinndwd_7bA4-
+
+
+05/13/2025 Notice of Case Closure Mailed to Target
+           Original Event:          Outgoing Mail #4237
+           To:                      Vital Solutions LLC
+           Submitted By:            Jacob A. Hatfield
+           Enclosed:                Notice of Case Closure
+             Attachments:                      File 170551; PS25-0009 - Vital Solutions LLC - Case Closed Letter 5-13-2025.docx
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qy/1jGY/1nQH/ImP/LfpNODw5B_Lo5r2qtbVMqVpBj1zEeI
+                                                      ExX07z37_lihw-
+
+
+  05/13/2025 Notice of Case Closure Mailed to Distributor
+             Original Event:          Outgoing Mail #4238
+             To:                      Amazon.com Inc.
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 170552; PS25-0009 - Amazon.com, Inc. - Case Closed Letter 5-13-2025.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6Qy/1jGY/1nQI/ImQ/Gi.kdSi9iNkRGIVJFnUIkrCyHvdtXrDMhl
+                                             .5OZCyqJ4-
+
+
+
+Chain of Custody
+  11/12/2024 Sample 25-3-0059 3
+             Original Event:                   Chain of Custody #15449 (25-3-0059 3)
+             11/11/2024 00:00:                 Sample Collected by Elizabeth C. Carter (Intact)
+             11/13/2024 09:00:                 Sample Delivered to Lily (Intact)
+             11/13/2024 10:38:                 Delivery Affirmed by Natalie C. Wilson (Intact)
+             11/13/2024 00:00:                 Delivery Affirmation Rescinded by Natalie C. Wilson
+             11/13/2024 10:55:                 Delivery Affirmed by Natalie C. Wilson (COMPROMISED)
+
+  11/26/2024 Sample 25-3-0060 4
+             Original Event:                   Chain of Custody #15643 (25-3-0060 4)
+             11/26/2024 10:00:                 Sample Collected by Elizabeth C. Carter (Intact)
+             11/26/2024 10:40:                 Sample Delivered to Natalie C. Wilson (Intact)
+             11/26/2024 10:40:                 Delivery Affirmed by Natalie C. Wilson (Intact)
+
+
+Outstanding Holds (as of 11/17/2026)
+No holds found
+
+
+                 This record was generated on November 17, 2026, 03:08 PM EST. Information displayed may contain errors or omissions.
+                                  Official records may only be obtained directly from the Office of Indiana State Chemist.
+

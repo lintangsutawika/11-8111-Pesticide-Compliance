@@ -3,9 +3,9 @@
   "source_case": "PS26-0074",
   "job": "scenario-writer-gpt55",
   "review": {
-    "status": "pending",
-    "reviewer": "",
-    "notes": ""
+    "status": "rejected",
+    "reviewer": "AdityaMulyap",
+    "notes": "Label 000432-00772-20160805.pdf is not in pesticide-labels/, so neither quote can be checked. The twin rests entirely on 'Do not make applications during rain.', which the record does not quote."
   },
   "items": [
     {

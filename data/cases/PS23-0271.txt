@@ -1,0 +1,617 @@
+                        This record was generated on November 30, 2026, 10:26 AM EST. Information displayed may contain errors or omissions.
+                                         Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS23-0271
+    Agency          Office of Indiana State Chemist
+
+  Department        Pesticide
+
+   Originated       07/19/2023
+
+  Assigned To       James M. Trimble
+
+     Status         Closed
+
+
+Involved Parties
+              Complainant                 Justin Coleman
+                                          Pittsboro, IN 46167
+
+                Business                  Keystone Cooperative Inc
+                                          Danville, IN 46122
+
+                Applicator                Justin W Frey
+                                          North Salem, IN 46165
+
+                    -                     Co-Alliance Cooperative Inc                                                        Elizabeth A. South, V.P. & General
+                                                                                                                                                       Counsel
+                                          Indianapolis, IN 46214
+
+
+
+Overviews
+  01/08/2024 Investigation Summary
+             On July 18, 2023, the complainant reported to OISC that a herbicide application made to an adjacent soybean field drifted onto
+             and injured his corn field.
+                 On July 25, 2023, I met with the complainant to conduct my on-site investigation. I observed the impacted corn field to have a
+                 pattern of herbicide exposure symptoms at its west end, next to the target soybean field. I then collected multiple samples from
+                 the fields for analysis by the OISC Residue Lab & the PPDL.
+                 It was later determined that Co-Alliance had made an application to the target soybean field while the wind was blowing towards
+                 the non-target corn field, which was in violation of three pesticide labels applied. The OISC Residue lab also confirmed the
+                 pesticides from the target field's application had moved off-target and onto the corn field.
+                 Submitted By:                        James M. Trimble
+                 Role:                                Investigator
+                 Drift:                               Confirmed
+
+  01/09/2024 Disposition Summary
+             Co Alliance Cooperative was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to
+             follow label directions regarding drift management. Consideration was given to the fact Co Alliance Cooperative cooperated
+             during the investigation and no restricted use pesticides were involved. Consideration was also given to the fact there was an
+             adverse effect.
+                 Justin Frey was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow label
+                 directions regarding drift management. A civil penalty in the amount of $500.00 was assessed for this violation. However, the civil
+                 penalty was reduced to $400.00. Consideration was given to the fact Justin Frey cooperated during the investigation and no
+                 restricted use pesticides were involved. Consideration was also given to the fact there was an adverse effect.
+                 Submitted By:                        George Saxton
+                 Role:                                Compliance Officer
+
+
+Chronology of Events
+  07/18/2023 Intake Referral Filed
+                 Complainant stated a glyphosate application made to an adjacent farm field by Co-alliance killed 8 to 12 rows of corn in his
+                 field.
+           Original Event:                  Intake Referral (Pesticide) #3148
+           Complainant:                     Justin Coleman
+           Respondent:                      Co Alliance Cooperative Inc
+           Submitted By:                    Joseph D. Becovitz
+           Assigned To:                     James M. Trimble
+
+07/19/2023 Case Created
+           Original Event:                  Case PS23-0271
+           Submitted By:                    Joseph D. Becovitz
+           Assigned To:                     James M. Trimble
+
+07/24/2023 Investigator Called Complainant
+           Communication
+               On July 24, 2023, I called and spoke with Mr. Coleman, who reported he observed herbicide exposure symptoms to his non-
+               GMO corn field from a herbicide application by Co-Alliance to the neighboring soybean field. Mr. Coleman stated he
+               witnessed the application on July 10, 2023 while the wind was blowing out of the west (towards his corn field) at 15 MPH. Mr.
+               Coleman stated he believed Co-Alliance had applied Roundup on the target soybean field.
+           Original Event:                  Investigation Activity (Pesticide) #6536
+           Subject:                         Justin Coleman
+           Submitted By:                    James M. Trimble
+
+07/26/2023 Investigator Met with Complainant
+           Photographs
+               On July 25, 2023, I met with Mr. Coleman to conduct my on-site investigation, where I followed Mr. Coleman to the location of
+               his corn field that he believed had herbicide exposure symptoms. Mr. Coleman identified the soybean field located to the
+               west of his corn field as the target field. Mr. Coleman stated he had witnessed Co-Alliance's pesticide application to the target
+               soybean field on July 10, 2023, in the afternoon, while the wind was 15 MPH out of the west (towards his corn field). Mr.
+               Coleman stated he noticed herbicide exposure symptoms to his corn approximately one week after he witnessed the
+               application to the soybean field. Mr. Coleman stated his corn field was planted in non-GMO corn and he had not completed a
+               post-emergent herbicide application to his corn field. Mr. Coleman stated he had only used 2,4-D outside the south end of his
+               corn field for noxious weed control along the roadway.
+
+               During my on-site investigation, I observed and photographed the west edge of Mr. Coleman's corn field, where his corn field
+               and the target soybean field had a shared border without separation or a barrier between the two. I observed herbicide
+               exposure symptoms to Mr. Coleman's corn plants along portions of its west border, which included stunted growth, pale
+               green/yellow leaves and stalks, and brown & yellow leaf streaking. I observed the herbicide exposure symptoms in the corn
+               field was not widespread and confined only to areas of its west edge in an uneven north to south "s" pattern. I observed the
+               herbicide exposure symptoms to the west edge of the corn field varied from approximately one to eight rows deep.
+
+               I then looked for potential sources of off-target herbicide movement. I observed the target soybean field located to the west
+               of Mr. Coleman's corn field was largely clean of noxious weeds, but found is east edge had an uneven "s" pattern of dense
+               weeds that followed the pattern of herbicide exposure symptoms I observed in the corn field. The pattern I observed on both
+               fields was consistent with off-target herbicide movement from what I believed to be caused by drift and/or uneven application
+               equipment movement.
+
+               I collected multiple corn leaf samples from Mr. Coleman's corn field and a soil sample from the target soybean field for
+               analysis by the OISC Residue Lab.
+
+               I also collected impacted corn plants from Mr. Coleman's corn field for observation by the Purdue Plant & Pest Diagnostic
+               Lab (PPDL).
+Herbicide Exposure Symptom in Corn Field (File 130116)
+
+
+
+
+Observed "S" Pattern (File 139087)
+                     Attachments
+
+
+
+
+                             File 130084        File 130085          File 130086      File 130087   File 130088   File 130089
+
+
+
+
+                             File 130090        File 130091          File 130092      File 130093   File 130094   File 130095
+
+
+
+
+                             File 130096        File 130097          File 130098      File 130099   File 130101   File 130102
+
+
+
+
+                             File 130103        File 130104          File 130105      File 130106   File 130107   File 130108
+
+
+
+
+                             File 130109        File 130110          File 130111      File 130112   File 130113   File 130114
+
+
+
+
+                             File 130115        File 130080          File 130081      File 130082   File 130083
+
+           Original Event:                 Investigation Activity (Pesticide) #6549
+           Subject:                        Justin Coleman
+           Submitted By:                   James M. Trimble
+
+07/26/2023 Residue Samples Collected
+           Original Event:         Residue Collection #273653 (23-4-0959 3)
+           Client:                 Justin Coleman
+           Submitted By:           James M. Trimble
+           Sample:                 23-4-0959 3 | Veg; Comp; OFF-T, Grad1, 100yd E
+           Sample:                 23-4-0960 4 | Veg; Comp; OFF-T, Grad2, 50yd E
+           Sample:                 23-4-0961 5 | Veg; Comp; OFF-T, Grad3, 5yd E
+           Sample:                 23-4-0962 7 | Veg; Ctrl; OFF-T
+           Sample:                 23-4-0963 6 | Soil; Comp; 2-4"; Target
+
+07/26/2023 Lab Advised of Target Analytes
+            Original Event:                 Residue Collections Follow Up #762
+            Submitted By:                   James M. Trimble
+            Target Analyte:                 Enlist One
+            Target Analyte:                 Liberty 280 SL
+            Target Analyte:                 Roundup Powermax 3
+            Target Analyte:                 Everprex
+            PPLS Labels:                    000352-00923-20230131.pdf
+                                               https://www3.epa.gov/pesticides/chem_search/ppls/000352-00923-20230131.pdf
+
+                                            000524-00659-20200317.pdf
+                                              https://www3.epa.gov/pesticides/chem_search/ppls/000524-00659-20200317.pdf
+
+                                            062719-00695-20220329.pdf
+                                              https://www3.epa.gov/pesticides/chem_search/ppls/062719-00695-20220329.pdf
+
+
+07/26/2023 External Lab Sample Collected
+           Original Event:          External Lab Sample Collection #274143 (X23-42A963)
+           Client:                  Justin Coleman
+           Submitted By:            James M. Trimble
+           Lab:                     Purdue Plant and Pest Diagnostic Laboratory
+           Sample:                  X23-42A963 | On July 27, 2023, I submitted the samples I collected from Mr. Coleman's field on
+                                         July 26, 2023 to PPDL for analysis.
+           Attachments:             File 130350; ResponseSummary (4).pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6QL/191C/19jF/xUq/E1bionrlA493lqRbReIUFpxrOwspIUBsh
+                                           x9Xa.dL_k8-
+
+
+07/26/2023 Investigator Sent Fax/Email to Business
+            Communication
+                On July 26, 2023, I sent Mr. Wedemeyer; Co-Alliance an email that contained the Pesticide Investigation Inquiry with
+                instructions to have the completed form returned to me within 15 days of the email.
+                       Attachments
+                           File 130351; 7-26 email.pdf
+                              https://ocm.oisc.purdue.edu/p/f/i/6QL/191C/19jG/xUr/ll6x0V1vLJgr0M2uL_QGAPNBC2yO6C72E3tGKd4Klqc-
+
+            Original Event:                 Investigation Activity (Pesticide) #6564
+            Subject:                        Co Alliance Cooperative Inc
+            Submitted By:                   James M. Trimble
+
+07/26/2023 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #1730
+           Client:                   Co Alliance Cooperative Inc
+           Firm Representative:      Caleb Wedemeyer
+           Submitted By:             James M. Trimble
+           Photos:
+
+
+
+
+                                                File 130352
+
+07/31/2023 Online Investigation Activity
+            Activity
+                On July 31, 2023, I created a map of my sample collection on July 26, 2023.
+                        Collection Map (File 130354)
+
+
+
+
+             Original Event:                  Investigation Activity (Pesticide) #6565
+             Submitted By:                    James M. Trimble
+
+08/01/2023 Received External Lab Report
+              On August 1, 2023, I received the PPDL report, which stated, "Corn plants are stunted and show bleaching/chlorosis of leaves
+              particularly in the whorl. These symptoms are characteristic of exposure to a low rate of glyphosate (Group #9) or ACCase
+              herbicides (Group #1) in susceptible corn. The pattern of injury is also consistent with herbicide drift." It further stated, "The
+              samples show general bleaching symptoms in newer leaves as well as sporadically on older leaves in the form of non-uniform
+              interveinal bleaching. Given the distribution of plants along the field edge, this is suggestive of drift into corn. Symptoms are
+              not consistent with a nutritional deficiency nor a disease."
+             Original Event:                  External Lab Report #274281 (X23-42A963)
+             Submitted By:                    James M. Trimble
+             Sample:                          X23-42A963
+             Attachments:                     File 130576; FinalReport_Mitch Trimble.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6QL/191C/19lT/xY4/NXGELs.VUMLvoFRCvTiYfMVXq9Lcew
+                                                     aSLiqzzxDrM4k-
+
+
+08/04/2023 Investigator Received Fax/Email from Business
+             Investigation Inquiry
+                 On August 4, 2023, I received the completed PII from Mr. Wedemeyer, which listed their application occurred while the wind
+                 was blowing from the west (towards the non-target corn field).
+                        Attachments
+                            File 131393; PII.pdf
+                               https://ocm.oisc.purdue.edu/p/f/i/6QL/191C/19uM/ybf/gVMSh_Qh54RvGTtar3oDMBV_086vdtpy.laVpmroF4M-
+                Inquiry Overview
+                     Certified Applicator Justin Frey
+                     Company            Co-Alliance Cooperative
+                     Application Type   Commercial
+                     Target Field       Soybeans
+
+                Tank Mix
+                     Product                   EPA        Rate
+                     Enlist One                62719-695 32oz
+                     Liberty SL280             264-829    32oz
+                     Roundup Powermax 3 524-659           30oz
+                     Everprex                  352-923    1 pint
+
+                Application Date
+                     Date           Start    End
+                     07/10/2023 2:02 PM 2:52 PM
+
+                Air Conditions
+                     Time Temp Direction Speed
+                     Start 80°F W              8mph
+                     End 80°F W                7mph
+           Original Event:                     Investigation Activity (Pesticide) #6606
+           Subject:                            Co Alliance Cooperative Inc
+           Submitted By:                       James M. Trimble
+           PPLS Labels:                        000352-00923-20230131.pdf
+                                                  https://www3.epa.gov/pesticides/chem_search/ppls/000352-00923-20230131.pdf
+
+                                               000524-00659-20200317.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/000524-00659-20200317.pdf
+
+                                               062719-00695-20220329.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/062719-00695-20220329.pdf
+
+
+08/04/2023 New Respondent Identified
+           Respondent Identified
+               Co-Alliance's completed PII listed Justin Frey as the certified applicator responsible for the application to the target soybean
+               field.
+           Original Event:                     Investigation Change #427
+           Respondent:                         Justin W Frey
+           Submitted By:                       James M. Trimble
+
+09/28/2023 Received Residue Lab Report Superseded (v1 of 2)
+           Original Event:         Residue Lab Report #279642 (273653-R1709)
+           Submitted By:           SYSTEM
+           Lab Report:             Lab Report 273653-R1709.pdf
+
+12/04/2023 Received Residue Lab Report Current (v2 of 2)
+           Investigatory Summary
+               On December 4, 2023, I received the OISC Residue Lab report, which detected positive amounts of Glufosinate, Glyphosate,
+               & Metolachlor in sample #23-4-0961, but was negative in samples #23-4-0959, #23-4-0960, and #23-4-0962. Samples #23-
+               4-0959 (Gradient #1), #23-4-0960 (Gradient #2), & #23-4-0961 (Gradient #3) were the three gradient samples collected from
+               the non-target corn field, with sample #23-4-0959 being the sample collected farthest from the target soybean field and
+               sample #23-4-0961 being the sample collected closest to the target soybean field. When the elevated levels of the analytes
+               detected in sample #23-4-0961 were compared to the negative result in samples #23-4-0959 & #23-4-0960, it showed that
+               the application to the target soybean field had moved off-target and onto the non-target corn field in sufficient quantity to
+               cause adverse effect, but only traveled a minimal distance and did not effect the corn field past sample #23-4-0961.
+
+               Note: Due to the use of 2,4-D by the complainant near his corn field, the 2,4-D results were not used in the above
+               comparisons, but would have not changed the outcome.
+            First Page of Lab Report
+
+
+
+
+            Original Event:                    Residue Lab Report #284470 (273653-R2010)
+            Submitted By:                      SYSTEM
+            Lab Report:                        Lab Report 273653-R2010.pdf
+
+01/04/2024 Wind Data Researched
+              On January 4, 2023, I reviewed the weather data from nearby weather stations to compare with Co-Alliance's PII, where I
+              found them to be consistent with each other.
+            Indianapolis International Airport Station
+                 Indianapolis, Indiana (13.5 miles SE of site)
+                 Time      Direction Speed (mph)
+                 1:54 PM W            13
+                 2:54 PM WSW          8
+
+            Crawsfordsville Municipal Station
+                 Crawfordsville, Indiana (26 miles NW of site)
+                 Time     Direction Speed (mph)
+                 2:15 PM W            8
+                 2:55 PM WSW          8
+
+            Purdue University Airport Station
+                 West Lafayette, Indiana (45 miles NNW of site)
+                 Time     Direction Speed (mph)
+                 1:54 PM N            6
+                 2:54 PM SSW          6
+
+            Attachments
+
+
+
+
+                      File 139092          File 139091           File 139093
+
+            Original Event:                    Wind Data #203
+            Submitted By:                      James M. Trimble
+            Date of Weather:                   07/10/2023
+
+01/04/2024 Investigator Sent Fax/Email to Applicator
+           Communication
+               On January 4, 2023, while reviewing the label for Enlist One, which was used by Mr. Frey during his July 10, 2023 application
+               to the target soybean field, I found that the product required the applicator to maintain a 30 foot downwind buffer from
+               sensitive areas. I sent Mr. Frey an email that asked if he had followed the label's instructions of maintaining the 30 foot buffer
+               since the wind was blowing towards the complainant's property (sensitive area) during his application.
+                     Attachments
+                         File 139224; 1-4 email.pdf
+                            https://ocm.oisc.purdue.edu/p/f/i/6QL/191C/1cmx/Ady/WgL_zI8iDZx0n9.yT30q24ZQOBRE5wpSGppUe74p4xA-
+
+           Original Event:                   Investigation Activity (Pesticide) #7020
+           Subject:                          Justin W Frey
+           Submitted By:                     James M. Trimble
+
+01/08/2024 Investigator Called Applicator
+           Communication
+               On January 8, 2023, after not receiving a response from my January 4, 2023 email to Mr. Frey, I attempted to call him. Mr.
+               Frey did not answer, but called me back shortly thereafter. I then asked Mr. Frey if he had maintained a 30' downwind buffer
+               from the non-target corn field (sensitive area) during his application to the target soybean field. Mr. Frey stated he did maintain
+               the required 30' downwind buffer.
+           Original Event:                   Investigation Activity (Pesticide) #7021
+           Subject:                          Justin W Frey
+           Submitted By:                     James M. Trimble
+
+01/08/2024 Online Investigation Activity
+           Label Use
+               On January 8, 2023, I reviewed the labels for the pesticides used by Mr. Frey during his July 10, 2023 application to the target
+               soybean field while the wind was blowing from the west (towards the complainant's nontarget property). I identified the
+               following label violations:
+
+               Liberty 280 SL (EPA Reg. #264-829, active ingredient of Glufosinate)
+
+                      "The pesticide must only be applied when the potential for drift to adjacent sensitive areas (e.g., residential areas,
+                      bodies of water, and known habitats for threatened or endangered species, non-target crops) is minimal (e.g., when
+                      wind is blowing away from the sensitive areas)."
+
+               Roundup Powermax 3 (EPA Reg. #524-659, active ingredient of Glyphosate)
+
+                      "Do not allow the herbicide solution to mist, drip, drift, or splash onto desirable vegetation, as small quantities of this
+                      product can cause severe damage or destruction to the crop, plants or other vegetation on which application was not
+                      intended."
+
+               Everprex (EPA Reg. #352-923, active ingredient of S-Metolachlor)
+
+                      "Apply pesticides when the potential for drift to adjacent sensitive areas (e.g., residential areas, bodies of water, and
+                      known habitat for threatened or endangered species, nontarget crops) is minimal (e.g., when wind is blowing away from
+                      the sensitive areas)."
+
+               In addition to the above label violations, the evidence collected in this investigation found that Mr. Frey's application of the
+               listed pesticides had drifted from the target field and onto the non-target corn field, which caused adverse effect. Although
+               adverse effect was documented, a Restricted Use Pesticide was not involved.
+                     Attachments
+                         File 139100; Enlist.pdf
+                            https://ocm.oisc.purdue.edu/p/f/i/6QL/191C/1cjt/Aby/Imo6dWTs7qEOtgJMSmOYh.DFxZyApceyCWigsJYAbww-
+
+                             File 139098; Everprex.pdf
+                                https://ocm.oisc.purdue.edu/p/f/i/6QL/191C/1cjt/Abw/RzPgJW_pG4DyfYhtTxZNhdvGcfz1ra4ArnvFQbgv2mA-
+
+                             File 139099; liberty 17.pdf
+                                https://ocm.oisc.purdue.edu/p/f/i/6QL/191C/1cjt/Abx/6qNs1qMUg.DcWd4ViVtEkVMbBuYbNT8MvLA2QmXMzuI-
+
+                             File 139101; powermax3.pdf
+                                https://ocm.oisc.purdue.edu/p/f/i/6QL/191C/1cjt/Abz/glD.PkiXZSpcr8ieQKsyt6HyY6NAYyInyEdpl0.dsIs-
+
+           Original Event:                   Investigation Activity (Pesticide) #7015
+           Subject:                          Justin W Frey
+           Submitted By:                     James M. Trimble
+           PPLS Labels:                      000352-00923-20230131.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/000352-00923-20230131.pdf
+                                              000524-00659-20200317.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/000524-00659-20200317.pdf
+
+                                              062719-00695-20220329.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/062719-00695-20220329.pdf
+
+
+01/09/2024 Judgement; Civil Penalty Assessed
+             Citation
+                 Co Alliance Cooperative Inc was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for
+                 failure to follow label directions regarding drift management. Consideration was given to the fact Co Alliance Cooperative Inc
+                 cooperated and no restricted use pesticides were involved. Consideration was also given to the fact there was an adverse
+                 effect.
+             Civil Penalty
+                 Justin Frey was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow label
+                 directions regarding drift management. A civil penalty in the amount of $500.00 was assessed for this violation. However, the
+                 civil penalty was reduced to $400.00. Consideration was given to the fact Justin Frey cooperated during the investigation and
+                 no restricted use pesticides were involved. Consideration was also given to the fact there was an adverse effect.
+             Original Event:                  Judgement #1638
+             Primary:                         Co Alliance Cooperative Inc
+             Secondary:                       Justin W Frey
+             Submitted By:                    George Saxton
+             Legal Citation:                  IC 15-16-5-65(2)
+             Penalty Amount:                  400
+
+01/19/2024 Notice of Enforcement Mailed to Target
+              A copy of Justin Frey's enforcement letter was also included.
+             Original Event:                  Outgoing Mail #3031
+             To:                              Co Alliance Cooperative Inc
+             Submitted By:                    Jacob A. Hatfield
+             USPS:                            7021 2720 0003 1615 2168
+             Enclosed:                        Notice of Enforcement
+             Enclosed:                        Notice of Enforcement
+             Attachments:                     File 139749; PS23-0271EL CIT - CP Mitigated ~ Justin W. Frey - CoAlliance Cooperative -
+                                                   Copy.docx
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6QL/191C/1ctV/Am1/S3M7hWz5i2Lu4AdkeBNwmRXiIC4SF
+                                                     5uQgpDqnyp_ic4-
+
+                                              File 139713; PS23-0271EL CIT ~ CoAlliance Cooperative - Danville.docx
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6QL/191C/1ctV/Alr/dCFdIOocNYCUvOIe7UPr6ex_lnH.x8LNj
+                                                     81WUdA2kWQ-
+
+
+01/19/2024 Notice of Enforcement Mailed to Target
+           Original Event:         Outgoing Mail #3032
+           To:                     Justin W Frey
+           Submitted By:           Jacob A. Hatfield
+           USPS:                   7021 2720 0003 1615 2175
+           Enclosed:               Notice of Enforcement
+           Attachments:            File 139714; PS23-0271EL CIT - CP Mitigated ~ Justin W. Frey - CoAlliance Cooperative.docx
+                                      https://ocm.oisc.purdue.edu/p/f/i/6QL/191C/1ctW/Als/dPIdihPKSVdVsl_mGF6sAUM.sZ8WGN
+                                          F6Z6g_dM3ooAg-
+
+
+01/19/2024 Requested Documents Mailed to Subject
+              All complaints, regulatory or licensing enforcement actions for Co-Alliance Cooperative, Inc., or one of its employees are to be
+              cc'd and sent to Elizabeth A. South as Registered Agent, at Co-Alliance's Legal Service Address, as follows:
+
+                 Co-Alliance Cooperative, Inc.
+                  Attn: Elizabeth A. South, V.P. & General Counsel
+                  770 North High School Road
+                 Indianapolis, Indiana 46214
+             Original Event:                  Outgoing Mail #3033
+             To:                              Co-Alliance Cooperative Inc
+             Submitted By:                    Jacob A. Hatfield
+             Enclosed:                        Requested Documents
+             Attachments:                     File 139768; PS23-0271 - Email copy - Co-Alliance - Danville and Justin Frey Enforcement
+                                                   Action Letter to Elizabeth South - 1-19-2024.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6QL/191C/1cur/Amk/ZR2lJlDbO_3mkUdeKZ5v.9z6LUSEWf
+                                                     Jfz3lwjQnNQRg-
+01/25/2024 Received Mail Confirmation for Target
+           Original Event:          Compliance Receipt #2408
+           Subject:                 Co Alliance Cooperative Inc
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7021 2720 0003 1615 2168
+           Received:                01/25/2024
+           Attachments:             File 140918; CM 7021 2720 0003 1615 2168 - Co Alliance Cooperative, Inc. - PS23-0271 -
+                                         Received 1-25-2024.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6QL/191C/1d8C/AES/ZFURQ1FTHLJao.r6e1W0tRe1i0sMD.
+                                           A_9gnouPxmYyw-
+
+
+01/27/2024 Received Mail Confirmation for Target
+           Original Event:          Compliance Receipt #2409
+           Subject:                 Justin W Frey
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7021 2720 0003 1615 2175
+           Received:                01/27/2024
+           Attachments:             File 140919; CM 7021 2720 0003 1615 2175 - Justin W. Frey - PS23-0271 - Received 1-27-
+                                         2024.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6QL/191C/1d8F/AET/eAiEUvp62z3zIYhn7SUSVLBJKDsxQy
+                                           XW8xBvKvl9GVs-
+
+                                        File 140920; CM 7021 2720 0003 1615 2175 - Justin W. Frey - PS23-0271 - USPS Tracking
+                                             Proof of Delivery 1-27-2024.pdf
+                                           https://ocm.oisc.purdue.edu/p/f/i/6QL/191C/1d8F/AEU/_0haVLWNv44jlOdFClSSH2fCUu2mP
+                                               LHN1vCihdE0P8A-
+
+
+02/21/2024 Received Penalty Payment for Target
+           Original Event:         Compliance Receipt #2430
+           Subject:                Justin W Frey
+           Submitted By:           Jacob A. Hatfield
+           Payment Expected:       $400.00
+           Payment Received:       $400.00
+           Attachments:            File 141698; PS23-0271 - Justin W. Frey - CP Received 2-21-2024.pdf
+                                      https://ocm.oisc.purdue.edu/p/f/i/6QL/191C/1dpA/ARs/vH68igmWCQLSCkAQNFdPWkSTRk.
+                                          LlfaZ3CLqNq_eUCM-
+
+
+03/01/2024 Notice of Case Closure Mailed to Complainant
+           Original Event:          Outgoing Mail #3154
+           To:                      Justin Coleman
+           Submitted By:            Jacob A. Hatfield
+           Enclosed:                Notice of Case Closure
+           Enclosed:                Case Summary
+           Attachments:             File 142111; PS23-0271 - Justin Coleman - Case Closed Letter 3-1-2024.docx
+                                       https://ocm.oisc.purdue.edu/p/f/i/6QL/191C/1dvy/AY7/vH8og6p6nxsLoVgsnX9tbjUw4RPH8jT
+                                           ba9Ja96hPe.A-
+
+
+03/01/2024 Notice of Case Closure Mailed to Business
+           Original Event:          Outgoing Mail #3155
+           To:                      Keystone Cooperative Inc
+           Submitted By:            Jacob A. Hatfield
+           Enclosed:                Notice of Case Closure
+           Attachments:             File 142112; PS23-0271 - Co Alliance Cooperative, Inc. - Case Closed Letter 3-1-2024.docx
+                                       https://ocm.oisc.purdue.edu/p/f/i/6QL/191C/1dvz/AY8/PXZyMfzNsngI89QQRLoHunSypz78Ph
+                                           CwskHBDfpb384-
+
+
+03/01/2024 Notice of Case Closure Mailed to Applicator
+           Original Event:          Outgoing Mail #3156
+           To:                      Justin W Frey
+           Submitted By:            Jacob A. Hatfield
+           Enclosed:                Notice of Case Closure
+           Attachments:             File 142113; PS23-0271 - Justin W. Frey - Case Closed Letter 3-1-2024.docx
+                                       https://ocm.oisc.purdue.edu/p/f/i/6QL/191C/1dvA/AY9/Gd5xB8Lmi.QxqFccRVKyWKy1rUYMa
+                                           _fs18yBCk0LvzY-
+  03/01/2024 Requested Documents Mailed to Subject
+                All complaints, regulatory or licensing enforcement actions for Co-Alliance Cooperative, Inc., or one of its employees are to be
+                cc'd and sent to Elizabeth A. South as Registered Agent, at Co-Alliance's Legal Service Address, as follows:
+
+                    Co-Alliance Cooperative, Inc.
+                    Attn: Elizabeth A. South, V.P. & General Counsel
+                    770 North High School Road
+                    Indianapolis, Indiana 46214
+               Original Event:                   Outgoing Mail #3157
+               To:                               Co-Alliance Cooperative Inc
+               Submitted By:                     Jacob A. Hatfield
+               Enclosed:                         Requested Documents
+               Attachments:                      File 142120; PS23-0271 - Notice of Case Closure Email to Elizabeth South - 3-1-2024.pdf
+                                                    https://ocm.oisc.purdue.edu/p/f/i/6QL/191C/1dvD/AYg/6DmtY3.CGHc76RxRoNb3gEHb5AyB
+                                                        kDznT91Mmdh6GfI-
+
+
+
+Chain of Custody
+  07/26/2023 Sample 23-4-0959 3
+             Original Event:                     Chain of Custody #7914 (23-4-0959 3)
+             07/26/2023 10:00:                   Sample Collected by James M. Trimble (Intact)
+             07/27/2023 11:40:                   Sample Delivered to Kylo (Intact)
+             07/28/2023 13:13:                   Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/26/2023 Sample 23-4-0960 4
+             Original Event:                     Chain of Custody #7915 (23-4-0960 4)
+             07/26/2023 10:00:                   Sample Collected by James M. Trimble (Intact)
+             07/27/2023 11:40:                   Sample Delivered to Kylo (Intact)
+             07/28/2023 13:13:                   Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/26/2023 Sample 23-4-0961 5
+             Original Event:                     Chain of Custody #7916 (23-4-0961 5)
+             07/26/2023 10:00:                   Sample Collected by James M. Trimble (Intact)
+             07/27/2023 11:40:                   Sample Delivered to Kylo (Intact)
+             07/28/2023 13:13:                   Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/26/2023 Sample 23-4-0962 7
+             Original Event:                     Chain of Custody #7917 (23-4-0962 7)
+             07/26/2023 10:00:                   Sample Collected by James M. Trimble (Intact)
+             07/27/2023 11:40:                   Sample Delivered to Kylo (Intact)
+             07/28/2023 13:13:                   Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  07/26/2023 Sample 23-4-0963 6
+             Original Event:                     Chain of Custody #7918 (23-4-0963 6)
+             07/26/2023 10:00:                   Sample Collected by James M. Trimble (Intact)
+             07/27/2023 11:40:                   Sample Delivered to Kylo (Intact)
+             07/28/2023 13:13:                   Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 11/30/2026)
+No holds found
+
+
+                   This record was generated on November 30, 2026, 10:26 AM EST. Information displayed may contain errors or omissions.
+                                    Official records may only be obtained directly from the Office of Indiana State Chemist.
+

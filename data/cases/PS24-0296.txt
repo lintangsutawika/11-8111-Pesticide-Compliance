@@ -1,0 +1,543 @@
+                     This record was generated on November 17, 2026, 03:08 PM EST. Information displayed may contain errors or omissions.
+                                      Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS24-0296
+    Agency          Office of Indiana State Chemist
+
+  Department        Pesticide
+
+   Originated       08/19/2024
+
+  Assigned To       Elizabeth C. Carter
+
+     Status         Closed
+
+
+Involved Parties
+               Complainant                Greg Michel
+                                          North Manchester, IN 46962
+
+                 Farmer                   Chad Lauer
+                                          North Manchester, IN 46962
+
+                Business                  Keystone Cooperative Inc
+                                          Wabash, IN 46992
+
+                Applicator                Trevor Joe Rebholz
+                                          Wabash, IN 46992
+
+              Corporate Firm              Keystone Cooperative Inc                                                        Elizabeth A. South, V.P. & General
+                                                                                                                                                    Counsel
+                                          Indianapolis, IN 46214
+
+
+
+Overviews
+  01/21/2025 Investigation Summary
+             On August 16, 2024, Mr. Greg Michel, contacted the Office of the Indiana State Chemist (OISC) to report Keystone made an
+             application to a neighboring farm field (Lauer), and now Mr. Michel's non-dicamba tolerant soybeans have growth regulator injury.
+                 On August 20, 2024, I performed my onsite investigation. I inspected the soybean fields, took photos, and collected a variety
+                 samples for the OISC Residue Lab and the Purdue Pest and Diagnostic Lab (PPDL).
+                 Mr. Trevor Rebholz was identified as the applicator from Keystone.
+                 The PPDL report stated in part, "I do not suspect that the damage to Hog barn (Michel) field was caused by the herbicide
+                 application to the Lauer field." The weather data stated the wind was blowing away from the Michel field. The OISC Residue Lab
+                 did not find any of the active ingredient applied by Rebholz in the off target samples. In one of the samples from the off target
+                 Michel field a low level of dicamba was found (.611 ppb). It is unclear the source of this dicamba.
+                 The Enlist One label stated, "Before making an application, please refer to your state's sensitive crop registry." According to the
+                 Pesticide Investigation Inquiry, Mr. Rebholz did not consult the registry. Further the label mandated only certain tank mix partners.
+                 Topaz was not on the approved list.
+                 Submitted By:                      Elizabeth C. Carter
+                 Role:                              Investigator
+
+  01/28/2025 Disposition Summary
+             Trevor Joe Rebholz was warned for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow
+             label directions regarding drift management by not checking the sensitive crop registry and tank mixing Topaz which was not on
+             the approved list for tank mix partner for Enlist One. Consideration was given to the fact Mr. Rebholz cooperated during the
+             investigation and no adverse effects could be associated with particle drift.
+                 Submitted By:                      George Saxton
+                 Role:                              Compliance Officer
+
+
+Chronology of Events
+  08/16/2024 Intake Referral Filed
+                 Complainant stated Keystone Coop sprayed herbicide on a neighboring farm field on Monday August 12, 2024. Complainant
+                 stated his non-dicamba tolerant soybeans began to show signs of growth regulator injury the next day.
+           Original Event:                  Intake Referral (Pesticide) #3577
+           Complainant:                     Greg Michel
+           Respondent:                      Unknown
+           Submitted By:                    Joseph D. Becovitz
+           Assigned To:                     Elizabeth C. Carter
+
+08/19/2024 Case Created
+           Original Event:                  Case PS24-0296
+           Submitted By:                    Joseph D. Becovitz
+           Assigned To:                     Elizabeth C. Carter
+
+08/20/2024 Investigator Met with Complainant
+           Interaction
+               On August 20, 2024, I met with Mr. Michel regarding his complaint. The impacted soybeans were located on County Line road
+               south of the Michel residence and north of the hog barns. Mr. Michel had two different soybean fields, both Enlist traited but
+               different hybrid numbers. Mr. Michel stated that the neighboring soybean field, east of his house (Lauer farm), was sprayed on
+               August 12, and shortly thereafter he started noticing symptoms on his southern soybeans near the hog barns. Mr. Michel also
+               reported it was very warm after the application, and it rained half-inch a few days later.
+
+               During my onsite investigation, I made the following observations:
+
+               -The southern field near the hog barns had leaf puckering and some white tipping. I noticed symptoms near the edges of the
+               field and in the high parts (north, northeast, east and south). I observed no symptoms in the western portion of the field near
+               the ditch or where it was low. Symptoms were somewhat sporadic though.
+               -Only the southern field showed exposure symptoms; the northern field (which was closer to the application area) appeared
+               without symptoms.
+               - I observed significant leaf pucker and white tipping in the northeast corner of the hog barn (southern) field, but no
+               symptoms in the southeastern portion of the northern field. These two areas are very close to each other and only separated
+               by the ditch.
+               - The northern Michel soybean field looked healthy and without symptoms. The area immediately west of the dead portion in
+               the Lauer field had no symptoms.
+               -The Lauer target application field had a very pronounced area of dead soybeans. There were approximately 26 rows of dead
+               soybeans near the road. Otherwise, the Lauer field had typical dying weeds and the majority of the soybeans seemed healthy.
+
+               Finally, I took photos of the site and collected a variety of vegetation/ soybean samples. All samples were submitted to the
+               OISC Residue Lab.
+                     Attachments
+
+
+
+
+                             File 156566          File 156575         File 156576         File 156577         File 156578          File 156579
+
+
+
+
+                             File 156567          File 156568         File 156569         File 156570         File 156571          File 156572
+
+
+
+
+                             File 156573          File 156574         File 162840
+
+           Original Event:                  Investigation Activity (Pesticide) #7798
+           Subject:                         Greg Michel
+           Submitted By:                    Elizabeth C. Carter
+
+08/20/2024 Residue Samples Collected
+           Original Event:                  Residue Collection #308214 (24-4-1094 7)
+           Client:                          Greg Michel
+           Submitted By:                    Elizabeth C. Carter
+           Sample:                          24-4-1094 7 | Veg; Grab; OFF-T
+           Sample:                          24-4-1095 2 | Veg; Grab; OFF-T
+           Sample:                          24-4-1096 8 | Veg; Grab; OFF-T
+           Sample:                          24-4-1097 5 | Veg; Grab; OFF-T
+           Sample:                          24-4-1098 1 | Veg; Grab; Target
+           Sample:                          24-4-1099 9 | Veg; Grab; Target
+
+08/21/2024 Investigator Received Fax/Email from Business
+           Records
+               On August 21, 2024, I received the following information from Brad Bollinger, the CEO of Dalton Inc, regarding the ROW
+               applications made near the Michel bean fields. Mr. Bollinger reported that Element 3A and Escort XP were applied to the
+               Garber-Bechtold ditch on July 2 and 4. He also stated the roadsides were sprayed on June 11.
+                     Attachments
+
+
+
+
+                             File 156580         File 156581
+
+           Original Event:                  Investigation Activity (Pesticide) #7819
+           Subject:                         Daltons Inc
+           Submitted By:                    Elizabeth C. Carter
+
+08/21/2024 Investigator Called Farmer
+           Communication
+               On August 21, 2024, I spoke with Mr. Chad Lauer, the soybean farmer east of the Michel residence. I explained my purpose in
+               calling and asked him if he had seen his field recently. He stated he had been to that farm. He reported that, by accident, the
+               northwest corner had been planted in Extend soybeans (non-Enlist tolerant beans) and that the rest of the field was Enlist
+               traited. He acknowledged that the small portion of dead soybeans in the northwest corner were his error/mistake.
+           Original Event:                  Investigation Activity (Pesticide) #7825
+           Subject:                         Chad Lauer
+           Submitted By:                    Elizabeth C. Carter
+
+08/21/2024 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #927
+           Submitted By:             Elizabeth C. Carter
+           Target Analyte:           Enlist one
+           Target Analyte:           dicamba
+           Target Analyte:           grizzly too
+           PPLS Labels:              000100-01295-20141113.pdf
+                                        https://www3.epa.gov/pesticides/chem_search/ppls/000100-01295-20141113.pdf
+
+                                            000264-01093-20221024.pdf
+                                              https://www3.epa.gov/pesticides/chem_search/ppls/000264-01093-20221024.pdf
+
+                                            042750-00211-20200414.pdf
+                                              https://www3.epa.gov/pesticides/chem_search/ppls/042750-00211-20200414.pdf
+
+                                            000524-00659-20200317.pdf
+                                              https://www3.epa.gov/pesticides/chem_search/ppls/000524-00659-20200317.pdf
+
+                                            062719-00695-20240125.pdf
+                                              https://www3.epa.gov/pesticides/chem_search/ppls/062719-00695-20240125.pdf
+
+
+08/22/2024 External Lab Sample Collected
+           Original Event:          External Lab Sample Collection #309115 (X24-863B1E)
+           Client:                  Greg Michel
+           Submitted By:            Elizabeth C. Carter
+           Lab:                     Purdue Plant and Pest Diagnostic Laboratory
+           Sample:                  X24-863B1E | Digital images and a narrative were submitted to the PPDL.
+           Attachments:             File 156582; ppdl- Michel.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qy/1i8M/1ipJ/EJw/.s7Ck.DUycxKGYLtW1IuoILmGoNrqxO
+                                           Yrdpm7jqTZLM-
+08/26/2024 Investigator Sent Fax/Email to Business
+           Communication
+               On August 26, I emailed branch manager, Brain Finney, the Pesticide Investigation Inquiry.
+           Original Event:                 Investigation Activity (Pesticide) #7820
+           Subject:                        Keystone Cooperative Inc
+           Submitted By:                   Elizabeth C. Carter
+
+08/26/2024 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #2413
+           Client:                   Keystone Cooperative Inc
+           Firm Representative:      Brian Finney
+           Submitted By:             Elizabeth C. Carter
+           Photos:
+
+
+
+
+                                                File 156612
+08/26/2024 Investigator Received Fax/Email from Applicator
+             Investigation Inquiry
+                 According to the Pesticide investigation Inquiry (PII), Mr. Trevor Rebholz applied Enlist One (EPA reg:62719-695, AI: 2,4-D),
+                 Roundup Powermax (EPA reg: 524-659, AI: glyphosate), Protegam YLD fungicide (EPA reg: 264-1093-1381,
+                 AI:Prothioconazole and Trifloxystrobin), Topaz (EPA reg: 42750-211-1381, AI: Propiconazole), and Grizzly Too insecticide (EPA
+                 reg: 100-1295-1381, AI: lambda-Cyhalothrin) on August 12, 2024 between 10:55 and 11:25 AM. Mr. Rebholz listed the wind
+                 was blowing 6-8 miles per hour out of the west/ northwest, meaning it was blowing away from the Michel soybeans. The
+                 temperature was recorded as 73. The PII also listed that the same tank mix was used prior to this application. For question
+                 27A "Date DriftWatch checked for sensitive crop/sites," "N/A" ws recorded.
+                        Attachments
+                            File 156613; completed PII.pdf
+                               https://ocm.oisc.purdue.edu/p/f/i/6Qy/1i8M/1iqy/EK1/U3KA23ysX1I06PUpB7aO1pn89tU8OVvWB.LdCcpPNho-
+
+                  Inquiry Overview
+                        Certified Applicator Trevor Rebholz
+                        Company            Keystone
+                        Application Type   Commercial
+
+                  Tank Mix
+                        Product                     EPA
+                        Enlist one                  62719-695
+                        Roundup powermax            524-659
+                        Protegam YLD fungicide 264-1093-1381
+                        Topaz                       42750-211-1381
+                        Grizzly Too insecticide     100-1295-1381
+
+                  Application Date
+                        Date         Start End
+                        08/12/2024 10:55 11:25
+
+             Original Event:                      Investigation Activity (Pesticide) #7821
+             Subject:                             Trevor Joe Rebholz
+             Submitted By:                        Elizabeth C. Carter
+             PPLS Labels:                         000100-01295-20141113.pdf
+                                                     https://www3.epa.gov/pesticides/chem_search/ppls/000100-01295-20141113.pdf
+
+                                                  000264-01093-20221024.pdf
+                                                    https://www3.epa.gov/pesticides/chem_search/ppls/000264-01093-20221024.pdf
+
+                                                  042750-00211-20200414.pdf
+                                                    https://www3.epa.gov/pesticides/chem_search/ppls/042750-00211-20200414.pdf
+
+                                                  000524-00659-20200317.pdf
+                                                    https://www3.epa.gov/pesticides/chem_search/ppls/000524-00659-20200317.pdf
+
+                                                  062719-00695-20240125.pdf
+                                                    https://www3.epa.gov/pesticides/chem_search/ppls/062719-00695-20240125.pdf
+
+
+08/29/2024 Received External Lab Report
+              The PPDL report stated in part, "Based on the distribution/pattern of herbicide injury and the herbicides applied to the Lauer
+              field, I do not suspect that the damage to Hog barn field was caused by the herbicide application to the Lauer field. Many corn
+              and ditch herbicide applications may also contain dicamba or other auxin herbicides that can cause soybean leaf cupping."
+             Original Event:                      External Lab Report #309130 (X24-863B1E)
+             Submitted By:                        Elizabeth C. Carter
+             Sample:                              X24-863B1E
+             Attachments:                         File 156606; PPDL final Michel.pdf
+                                                     https://ocm.oisc.purdue.edu/p/f/i/6Qy/1i8M/1ipY/EJU/L1o_U8Knr4iVoCgzFEouTMcO9yaMxqJ
+                                                         qsfoOu5wxbGQ-
+
+
+09/05/2024 Investigation Activity
+             Activity
+                 This is the sampling scheme I followed during the investigation.
+                      Attachments
+
+
+
+
+                               File 156780
+
+            Original Event:                  Investigation Activity (Pesticide) #7829
+            Submitted By:                    Elizabeth C. Carter
+
+01/17/2025 Received Residue Lab Report Current
+            Investigatory Summary
+                The OISC Residue Lab analyzed for three active ingredients: 2,4-D, dicamba, and cyhalothrin. The applicator (Rebholz)
+                reported applying 2,4-D and cyhalothrin to the target soybean field. (Other active ingredients were applied, but these were the
+                selected active ingredients for the analysis.) A dicamba analysis was also preformed because the complainant (Michel) had
+                suspected dicamba use/ contamination.
+
+                None of the active ingredients applied by Rebholz were found in the off target samples from the Michel field. Dicamba was
+                not found in any of the samples from the target field, only the two active ingredients that were reportedly applied. In one of
+                the samples from the off target Michel field a low level of dicamba was found (.611 ppb). It is unclear the source of this
+                dicamba. However, it appears to be unrelated to the application by Keystone/ Rebholz.
+            First Page of Lab Report
+
+
+
+
+            Original Event:                  Residue Lab Report #318239 (308214-R2979)
+            Submitted By:                    SYSTEM
+            Lab Report:                      Lab Report 308214-R2979.pdf
+
+01/21/2025 Wind Data Researched
+              According to the weather data, the wind was blowing 3.5 miles per hour out of the west. This means the wind was blowing
+              from the point of application away from the complainant's soybean field.
+            Huntington Airport
+                Huntington , Indiana (12 miles SE of site)
+                Time Direction Speed (mph)
+                 11:15 W          3.5
+
+            Attachments
+                      File 162622
+
+            Original Event:                    Wind Data #250
+            Submitted By:                      Elizabeth C. Carter
+            Date of Weather:                   08/12/2025
+
+01/21/2025 Investigation Activity
+            enlist one
+                 Page 5 of the Enlist One label states, "Before making an application, please refer to your state's sensitive crop registry (if
+                 available) to identify any commercial specialty or certified organic crops that may be located nearby." Question 27A on the
+                 Pesticide Investigation Inquiry was marked "N/A"
+
+                 Page 1 of the Enlist One label states, "DO NOT TANK-MIX ANY PRODUCT WITH Enlist One unless: 1. You check the list of
+                 tested products found not to adversely affect the spray drift properties of Enlist One at EnlistTankMix.com no more than 7 days
+                 before applying Enlist One; and 2. The product you tank-mix with Enlist One is identified on that list of tested products." Topaz
+                 was not listed on EnlistTankMix.com as an approved tank mix partner.
+                       Attachments
+
+
+
+
+                                 File 162655
+
+                              File 162654; 62719-695 Enlist One Label 97015803 NOR 1-31-17 Notif 6-7-17.pdf
+                                 https://ocm.oisc.purdue.edu/p/f/i/6Qy/1i8M/1kQP/Gjs/sTEtSF48z27XIJ6cntVO2IhHQ0sNhVJrB.Vi.89.3w0-
+
+            Original Event:                    Investigation Activity (Pesticide) #8103
+            Submitted By:                      Elizabeth C. Carter
+            PPLS Labels:                       062719-00695-20240125.pdf
+                                                  https://www3.epa.gov/pesticides/chem_search/ppls/062719-00695-20240125.pdf
+
+
+01/28/2025 Proposed Judgement; Warning
+            Warning
+                 Trevor Joe Rebholz was warned for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to
+                 follow label directions regarding drift management by not checking the sensitive crop registry and tank mixing Topaz which
+                 was not on the approved list for tank mix partner for Enlist One. Consideration was given to the fact Mr. Rebholz cooperated
+                 during the investigation and no adverse effects could be associated with particle drift.
+            Original Event:                    Judgement #1832
+            Primary:                           Trevor Joe Rebholz
+            Business:                          Keystone Cooperative Inc
+            Submitted By:                      George Saxton
+            Legal Citation:                    IC 15-16-5-65(2)
+
+03/07/2025 Notice of Proposed Enforcement Mailed to Target
+              A copy of the proposed enforcement was also sent to Keystone Cooperative to the Wabash location.
+            Original Event:                    Outgoing Mail #4025
+            To:                                Trevor Joe Rebholz
+            Submitted By:                      Jacob A. Hatfield
+            USPS:                              7022 2410 0002 6982 7408
+            Enclosed:                          Notice of Proposed Enforcement
+            Attachments:                       File 165567; PS24-0296 Proposed WRN - Trevor J. Rebholz 3-7-25.docx
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6Qy/1i8M/1lTg/H4r/6GmCrHKmL0KuEf5Zyf4N3WenSDSrw
+                                                      mwYSo7v2cm_1Iw-
+
+
+03/07/2025 Requested Documents Mailed to Subject
+              A copy of the proposed enforcement has been sent to Elizabeth South via email for her review.
+             Original Event:                 Outgoing Mail #4026
+             To:                             Keystone Cooperative Inc
+             Submitted By:                   Jacob A. Hatfield
+             Enclosed:                       Requested Documents
+             Attachments:                    File 165568; PS24-0296 - Proposed Enforcement Letter for Trevor J. Rebholz - Email to Elizabeth
+                                                  South 3-7-2025.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qy/1i8M/1lTh/H4s/PGE1tdZDuTh_TwNiNepHhLcJJJ.RDEb
+                                                    U13IxQkHIiKc-
+
+
+03/15/2025 Mail Confirmation Not Received for Target
+              As of March 26, 2025, the certified mail card has not been returned to OISC. According to USPS tracking, there was a
+              delivery attempt on March 15, 2025, but "No Authorized Recipient Available". It is assumed to have not been received.
+             Original Event:                 Compliance Receipt #2813
+             Subject:                        Trevor Joe Rebholz
+             Submitted By:                   Jacob A. Hatfield
+             USPS:                           7022 2410 0002 6982 7408
+             Attachments:                    File 167038; CM 7022 2410 0002 6982 7408 - Trevor J. Rebholz - PS24-0296 - USPS Tracking
+                                                  Not Received 3-15-2025.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qy/1i8M/1mnI/Hsa/zKOXx4_yGwDvPs7W39tG.13afugb7hk
+                                                    hA2X8mX5oIak-
+
+
+03/26/2025 Mail Confirmation Assumed for Target
+              As of March 26, 2025, regular mail has not been returned to OISC. It is assumed to have been received.
+             Original Event:                 Compliance Receipt #2814
+             Subject:                        Trevor Joe Rebholz
+             Submitted By:                   Jacob A. Hatfield
+
+03/26/2025 Judgement; Warning
+             Warning
+                 Trevor Joe Rebholz was warned for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to
+                 follow label directions regarding drift management by not checking the sensitive crop registry and tank mixing Topaz which
+                 was not on the approved list for tank mix partner for Enlist One. Consideration was given to the fact Mr. Rebholz cooperated
+                 during the investigation and no adverse effects could be associated with particle drift.
+             Original Event:                 Judgement #1911
+             Primary:                        Trevor Joe Rebholz
+             Business:                       Keystone Cooperative Inc
+             Submitted By:                   George Saxton
+             Legal Citation:                 IC 15-16-5-65(2)
+
+04/03/2025 Notice of Enforcement Mailed to Target
+              A copy of the final determination was also sent to Keystone Cooperative at the Wabash location.
+             Original Event:                 Outgoing Mail #4105
+             To:                             Trevor Joe Rebholz
+             Submitted By:                   Jacob A. Hatfield
+             USPS:                           7020 3160 0001 0012 6612
+             Enclosed:                       Notice of Enforcement
+             Attachments:                    File 167481; PS24-0296 Final WRN - Trevor J. Rebholz 4-3-25.docx
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qy/1i8M/1mwI/Hzj/5Tke4cHYQsdosLY7Znw2mih_.zElLKXz
+                                                    aVemlEQDmQc-
+
+
+04/03/2025 Requested Documents Mailed to Subject
+              A copy of the final determination has been sent to Elizabeth South via email for her review.
+             Original Event:                 Outgoing Mail #4106
+             To:                             Keystone Cooperative Inc
+             Submitted By:                   Jacob A. Hatfield
+             Enclosed:                       Requested Documents
+             Attachments:                    File 167482; PS24-0296 - Final Determination Letter for Trevor J. Rebholz Email 4-3-2025.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qy/1i8M/1mwJ/Hzk/wjRsFk_e4qoOESL9WjwM34nRTiw3F
+                                                    XEM0KsgV_ZjzhA-
+
+
+04/09/2025 Received Mail Confirmation for Target
+           Original Event:          Compliance Receipt #2862
+           Subject:                 Trevor Joe Rebholz
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7020 3160 0001 0012 6612
+           Received:                04/09/2025
+           Attachments:
+                                              File 168837; CM 7020 3160 0001 0012 6612 - Trevor J. Rebholz - PS24-0296 - Received 4-9-
+                                                   2025.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qy/1i8M/1n8e/HVb/lmfBBOLZ35Gijzk4tjoDgmiU9dZkCIWu
+                                                     9O2K_4OI5mU-
+
+
+  05/21/2025 Notice of Case Closure Mailed to Complainant
+             Original Event:          Outgoing Mail #4282
+             To:                      Greg Michel
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 171411; PS24-0296 - Greg Michel - Case Closed Notification - 5-21-2025.pdf
+                                         https://ocm.oisc.purdue.edu/p/f/i/6Qy/1i8M/1o26/IAH/iKd9YRFqGSWAJFGpMmSP5opVhjXAx
+                                             jE.8C9gy3Rczl0-
+
+
+  05/21/2025 Notice of Case Closure Mailed to Farmer
+             Original Event:          Outgoing Mail #4283
+             To:                      Chad Lauer
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 171400; PS24-0296 - Chad Lauer - Case Closed Letter 5-21-2025.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6Qy/1i8M/1o27/IAw/jaLGXklOk5OFG6ypr8MCReC2mQKNN
+                                             q.YSDLEkvoC7HY-
+
+
+  05/21/2025 Notice of Case Closure Mailed to Business
+             Original Event:          Outgoing Mail #4284
+             To:                      Keystone Cooperative Inc
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 171402; PS24-0296 - Keystone Cooperative, Inc. - Case Closed Letter 5-21-2025.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6Qy/1i8M/1o28/IAy/sJ0Mw8R2jZnZCS.X9KT04fvxojPAb2JD
+                                             6Mzh9ssxqG0-
+
+
+  05/21/2025 Notice of Case Closure Mailed to Applicator
+             Original Event:          Outgoing Mail #4285
+             To:                      Trevor Joe Rebholz
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 171403; PS24-0296 - Trevor J. Rebholz - Case Closed Letter 5-21-2025.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6Qy/1i8M/1o29/IAz/rWDCouiN_RkTCGzVkOi8LGsBgLFC8K
+                                             kMs9dSgk9Dpw0-
+
+
+  05/21/2025 Notice of Case Closure Mailed to Subject
+                Elizabeth South was notified of the case closure via email.
+              Original Event:                 Outgoing Mail #4286
+              To:                             Keystone Cooperative Inc
+              Submitted By:                   Jacob A. Hatfield
+              Enclosed:                       Notice of Case Closure
+              Attachments:                    File 171412; PS24-0296 - Elizabeth South - Notice of Case Closure 5-21-2025.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qy/1i8M/1o2d/IAI/03oeOfgpr.eu3pX0WpCZgupb5_RFrCi7
+                                                     CHZBzyVBYr0-
+
+
+
+Chain of Custody
+  08/21/2024 Sample 24-4-1094 7
+             Original Event:                  Chain of Custody #14297 (24-4-1094 7)
+             08/20/2024 11:30:                Sample Collected by Elizabeth C. Carter (Intact)
+             08/22/2024 08:51:                Sample Delivered to Vicki L. Vauters (Intact)
+             08/22/2024 09:31:                Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  08/21/2024 Sample 24-4-1095 2
+             Original Event:                  Chain of Custody #14298 (24-4-1095 2)
+             08/20/2024 11:30:                Sample Collected by Elizabeth C. Carter (Intact)
+             08/22/2024 08:51:                Sample Delivered to Vicki L. Vauters (Intact)
+             08/22/2024 09:31:                Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  08/21/2024 Sample 24-4-1096 8
+             Original Event:                   Chain of Custody #14299 (24-4-1096 8)
+             08/20/2024 11:30:                 Sample Collected by Elizabeth C. Carter (Intact)
+             08/22/2024 08:51:                 Sample Delivered to Vicki L. Vauters (Intact)
+             08/22/2024 09:31:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  08/21/2024 Sample 24-4-1097 5
+             Original Event:                   Chain of Custody #14300 (24-4-1097 5)
+             08/20/2024 11:30:                 Sample Collected by Elizabeth C. Carter (Intact)
+             08/22/2024 08:51:                 Sample Delivered to Vicki L. Vauters (Intact)
+             08/22/2024 09:31:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  08/21/2024 Sample 24-4-1098 1
+             Original Event:                   Chain of Custody #14301 (24-4-1098 1)
+             08/20/2024 11:30:                 Sample Collected by Elizabeth C. Carter (Intact)
+             08/22/2024 08:51:                 Sample Delivered to Vicki L. Vauters (Intact)
+             08/22/2024 09:31:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  08/21/2024 Sample 24-4-1099 9
+             Original Event:                   Chain of Custody #14302 (24-4-1099 9)
+             08/20/2024 11:30:                 Sample Collected by Elizabeth C. Carter (Intact)
+             08/22/2024 08:51:                 Sample Delivered to Vicki L. Vauters (Intact)
+             08/22/2024 09:31:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 11/17/2026)
+No holds found
+
+
+                 This record was generated on November 17, 2026, 03:08 PM EST. Information displayed may contain errors or omissions.
+                                  Official records may only be obtained directly from the Office of Indiana State Chemist.
+

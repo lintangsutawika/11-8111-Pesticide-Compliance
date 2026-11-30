@@ -1,0 +1,676 @@
+                     This record was generated on November 30, 2026, 10:21 AM EST. Information displayed may contain errors or omissions.
+                                      Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS23-0148
+    Agency          Office of Indiana State Chemist
+
+  Department        Pesticide
+
+   Originated       05/17/2023
+
+  Assigned To       James M. Trimble
+
+     Status         Closed
+
+
+Involved Parties
+              Complainant              Gary Wessling
+                                       Boggstown, IN 46110
+
+                Business               Premier Ag Co Op Inc-Shelbyville
+                                       Shelbyvillle, IN 46176
+
+                Applicator             Kelly Gordon Zufall
+                                       Seymour, IN 47274
+
+
+
+Overviews
+  11/07/2023 Investigation Summary
+             On May 16, 2023, the complainant reported a herbicide application to an adjacent farm field injured trees on his property.
+                 On May 18, 2023, I arrived at the complainant's property to conduct my on-site investigation, where I observed growth regulator
+                 exposure symptoms. I collected multiple samples for analysis by the OISC Residue Lab and PPDL.
+                 I identified Premier Ag was responsible for the application to the field located to the east and south of the complainant's property.
+                 I received Premier Ag's application record which listed their application had occurred while the wind was blowing towards the
+                 complainant's property.
+                 The lab report found the pesticides from Premier Ag's application had moved off-target and onto the complainant's property.
+                 Three label violations were also documented.
+                 Submitted By:                     James M. Trimble
+                 Role:                             Investigator
+                 Drift:                            Confirmed
+
+  11/09/2023 Disposition Summary
+             Premier Ag - Shelbyville was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to
+             follow label directions regarding drift management. Consideration was given to the fact this was their second violation of similar
+             nature. See case number PS22-0126.
+                 Kelly Gordon Zufall was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow
+                 label directions regarding drift management. A civil penalty in the amount of $500.00 was assessed for this violation. However, the
+                 civil penalty was reduced to $400.00. Consideration was given to the fact Mr. Zufall and Premier Ag cooperated during the
+                 investigation. Consideration was also given to the fact this was Mr. Zufall's second violation of similar nature. See case number
+                 PS22-0126.
+                 Submitted By:                     George Saxton
+                 Role:                             Compliance Officer
+
+
+Chronology of Events
+  05/16/2023 Intake Referral Filed
+                 Complainant stated a herbicide application to an adjacent farm field injured trees on his property.
+                 Original Event:                   Intake Referral (Pesticide) #3024
+                 Complainant:                      Gary Wessling
+                 Respondent:                       Unknown
+                 Submitted By:                     Joseph D. Becovitz
+                 Assigned To:                      James M. Trimble
+
+  05/17/2023 Investigator Met with Complainant
+           Communication
+               On May 17, 2023, I called and spoke with Mr. Wessling, who reported pesticide exposure symptoms to the Poplar, Penn Oak,
+               and Burl Oak trees on his property. Mr. Wessling advised his trees had the same exposure symptoms as the incident he
+               reported to OISC in 2022 (see Case #PS22-0126), which included curled/cupped leaves and leaf deformation. Mr. Wessling
+               stated that he had only observed the exposure symptoms to the trees in his front yard, not his back yard.
+
+               Mr. Wessling stated that he witnessed an application to the field located to the west of his property on approximately May 10,
+               2023, but stated the wind was blowing away from his property at the time of application. Mr. Wessling stated that the fields
+               located to the east and south of his property also had symptoms of an application.
+           Original Event:                   Investigation Activity (Pesticide) #6199
+           Subject:                          Gary Wessling
+           Submitted By:                     James M. Trimble
+
+05/17/2023 Case Created
+           Original Event:                   Case PS23-0148
+           Submitted By:                     Joseph D. Becovitz
+           Assigned To:                      James M. Trimble
+
+05/18/2023 Investigator Met with Complainant
+           Photographs
+               On May 18, 2023, I met with Mr. Wessling at his property to conduct my on-site investigation. Mr. Wessling showed me the
+               exposure symptoms on his Oak and Poplar trees throughout his property, which included curled & cupped leaves, but stated
+               his vegetable garden and his wife's flowers did not seem to be impacted. Mr. Wessling suspected the exposure symptoms to
+               his trees had been caused by a pesticide application to one or more of the adjacent agricultural fields. Mr. Wessling stated he
+               observed an application to the west field (Field #1), but the wind was not blowing towards his property and was unsure about
+               applications to the north (Field #2) and east/south (Field #3) fields. Mr. Wessling stated he had used herbicides on his
+               property, which included glyphosate on his gravel driveway and fence posts, as well as a granular weed & feed on his turf
+               around the middle of April. Mr. Wessling believed the weed & feed he used was Scott's Turf Builder Weed & Feed but no
+               longer had the product's container.
+
+               During my on-site investigation, I observed and photographed what I believed to be growth regulator exposure symptoms to
+               Mr. Wessling's Oak trees, Poplar trees, and one grapevine by the cupped and strapped leaves. I observed the flowers,
+               vegetable plants, and other tree varieties throughout Mr. Wessling's property to not be effected. I observed the exposure
+               symptoms to the trees to be evenly distributed on the entirety of the tree's leaf canopy and not on just one side of a tree as
+               typically seen in a drift event. I also did not observe a drift pattern on Mr. Wessling's property as the effected trees were in
+               different locations of the property. Due to the lack of drift pattern and that no pesticide exposure symptoms were observed to
+               the flowers, vegetable plants, and other tree varieties, volatility and/or an inversion event may have occurred.
+
+               I then looked for potential sources of herbicide drift. I observed three fields surrounding Mr. Wessling's property, which I
+               identified as Field #1 (west field), Field #2 (north field), and Field #3 (east & south field). I observed Field #1 & Field #2 to show
+               older symptoms of a pesticide application around its borders, but the soil has since been worked over and corn had
+               germinated (See Case #PS24-0011 for Field #1 & #2). I observed Field #3 also showed older symptoms of a pesticide
+               application, was no-till, and soybeans had germinated (See Case #PS23-0148 for Field 3). I observed the borders of three
+               fields to show even spray lines around its borders without obvious signs of drift coming from any of the fields.
+
+               I then collected multiple vegetation samples and swab samples from Mr. Wessling's property, along with soil samples from
+               Fields #1, #2, and #3 for analysis by the OISC Residue Lab.
+
+               I also collected vegetation samples that exhibited symptoms of herbicide injury from Mr. Wessling's property for observation
+               by the Purdue Plant & Pest Diagnostic Lab (PPDL).
+Curled Leaves on Tulip-Poplar (File 124603)
+
+
+
+
+Curled Leaves on Oak Tree (File 124633)
+                     Attachments
+
+
+
+
+                             File 124592        File 124593          File 124594      File 124595   File 124596   File 124597
+
+
+
+
+                             File 124598        File 124599          File 124600      File 124601   File 124602   File 124604
+
+
+
+
+                             File 124605        File 124606          File 124607      File 124608   File 124609   File 124610
+
+
+
+
+                             File 124611        File 124612          File 124613      File 124614   File 124615   File 124616
+
+
+
+
+                             File 124617        File 124618          File 124619      File 124620   File 124621   File 124622
+
+
+
+
+                             File 124623        File 124624          File 124625      File 124626   File 124627   File 124628
+
+
+
+
+                             File 124629        File 124630          File 124631      File 124632   File 124634
+
+           Original Event:                 Investigation Activity (Pesticide) #6223
+           Subject:                        Gary Wessling
+           Submitted By:                   James M. Trimble
+
+05/18/2023 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #1595
+           Client:                   Gary Wessling
+           Firm Representative:      Gary Wessling
+           Submitted By:             James M. Trimble
+           Attachments:
+                                           File 124637; WesslingNOI.pdf
+                                              https://ocm.oisc.purdue.edu/p/f/i/6QL/17qU/17Dd/wqh/JArhCofV3pYG7jNxP7qC0JiIhnzFeRH
+                                                  q3RiF0feLwGc-
+
+
+05/18/2023 Residue Samples Collected
+           Original Event:         Residue Collection #267270 (23-4-0923 0)
+           Client:                 Gary Wessling
+           Submitted By:           James M. Trimble
+           Sample:                 23-4-0923 0 | Veg; Comp; OFF-T, Grad1, 110yd E
+           Sample:                 23-4-0924 8 | Veg; Comp; OFF-T, Grad2, 50yd E
+           Sample:                 23-4-0925 3 | Veg; Comp; OFF-T, Grad3, 15yd E
+           Sample:                 23-4-0926 9 | Veg; Comp; OFF-T, Grad1, 100yd S
+           Sample:                 23-4-0927 6 | Veg; Comp; OFF-T, Grad2, 65yd S
+           Sample:                 23-4-0928 2 | Veg; Ctrl; OFF-T
+           Sample:                 23-4-0929 5 | Soil; Comp; 4-6"; Field 1; Target, W
+           Sample:                 23-4-0930 5 | Soil; Comp; 4-6"; Field 2; Target, N
+           Sample:                 23-4-0931 4 | Soil; Comp; 4-6"; Field 3; Target, E
+           Sample:                 23-4-0932 2 | Swab (Acetone); Grab; Window; OFF-T, W
+           Sample:                 23-4-0933 3 | Swab (Acetone); Grab; Window; OFF-T, N
+           Sample:                 23-4-0934 6 | Swab (Acetone); Grab; Window; OFF-T, E
+           Sample:                 23-4-0935 1 | Swab (Acetone); Grab; Window; OFF-T, S
+           Sample:                 23-4-0936 7 | Swab (Acetone); Ctrl; Window; OFF-T, minibarn
+           Sample:                 23-4-0937 9 | Swab (Acetone); Trip Blank
+
+05/18/2023 External Lab Sample Collected
+           Original Event:          External Lab Sample Collection #267665 (X23-4BB95A)
+           Client:                  Gary Wessling
+           Submitted By:            James M. Trimble
+           Lab:                     Purdue Plant and Pest Diagnostic Laboratory
+           Sample:                  X23-4BB95A | On May 19, 2023, I submitted the plant samples I collected from Mr. Wessling's
+                                         property on May 18, 2023.
+           Attachments:             File 124635; ResponseSummary (47).pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6QL/17qU/17Db/wqf/ZZSB0qK.l2_BK3WcqSxRn3hKihybFM
+                                           d9LpANnA0i7CE-
+
+
+05/18/2023 Investigator Met with Business
+           Communication
+               On May 18, 2023, after I left Mr. Wessling's property, I arrived at Premier Ag and met with General Manager, Burke Admire. Mr.
+               Admire confirmed they were responsible for the pesticide applications to Field #3. Later that day, I emailed Mr. Admire a
+               Pesticide Investigation Inquiry with instructions to have the completed form returned to me within 15 days of my email.
+           Original Event:                 Investigation Activity (Pesticide) #6224
+           Subject:                        Premier Ag Co Op Inc-Shelbyville
+           Submitted By:                   James M. Trimble
+
+05/18/2023 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #1596
+           Client:                   Premier Ag Co Op Inc-Shelbyville
+           Firm Representative:      Burke Admire
+           Submitted By:             James M. Trimble
+           Attachments:              File 124638; PremierNOI.pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6QL/17qU/17De/wqi/K6o1UC47pCOsMMFpFw.ix4FIIbHsnn
+                                            HF2xvr9VOX8J8-
+
+
+05/18/2023 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #701
+           Submitted By:             James M. Trimble
+           Target Analyte:           Trivolt
+           Target Analyte:           Atrazine 4L
+           Target Analyte:           Trivolt
+           Target Analyte:           Atrazine 4L
+           Target Analyte:           Boundary
+           Target Analyte:           Roundup PM 3
+           Target Analyte:           2,4-D LV6
+           PPLS Labels:              000100-01162-20221214.pdf
+                                        https://www3.epa.gov/pesticides/chem_search/ppls/000100-01162-20221214.pdf
+
+                                           001381-00250-20171213.pdf
+                                             https://www3.epa.gov/pesticides/chem_search/ppls/001381-00250-20171213.pdf
+                                             000264-01211-20230109.pdf
+                                               https://www3.epa.gov/pesticides/chem_search/ppls/000264-01211-20230109.pdf
+
+                                             000524-00659-20200317.pdf
+                                               https://www3.epa.gov/pesticides/chem_search/ppls/000524-00659-20200317.pdf
+
+                                             066222-00036-20211110.pdf
+                                               https://www3.epa.gov/pesticides/chem_search/ppls/066222-00036-20211110.pdf
+
+
+05/18/2023 New Respondent Identified
+             Respondent Identified
+                 On May 18, 2023, Mr. Burke confirmed Premier Ag was the business responsible for the application to target Field #3.
+             Original Event:                 Investigation Change #348
+             Respondent:                     Premier Ag Co Op Inc-Shelbyville
+             Submitted By:                   James M. Trimble
+
+05/19/2023 Received External Lab Report
+              On May 19, 2023, I received the report from PPDL, which stated, "The sample shows leaf curling, stunting, and cupping on
+              multiple species which are suggestive of exposure to a growth regulator. As indicated on the form, plants that were likely
+              farther away from potential drift (maples and Prunus spp.) have few to no symptoms of distortion, however, the Prunus tree
+              shows disease symptoms consistent with Peach leaf curl, caused by Taphrina deformans.".
+             Original Event:                 External Lab Report #267666 (X23-4BB95A)
+             Submitted By:                   James M. Trimble
+             Sample:                         X23-4BB95A
+             Attachments:                    File 124636; FinalReport_Mitch Trimble.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6QL/17qU/17Dc/wqg/ZwiPmW7VzYpm4WvqqdacZJMEFCj
+                                                    hzOx_P2_97czle30-
+
+
+05/22/2023 Online Investigation Activity
+             Activity
+                 On May 22, 2023, I created a map of my sample collection at the Wessling property on May 18, 2023.
+                        Collection Map (File 124641)
+
+
+
+
+             Original Event:                 Investigation Activity (Pesticide) #6227
+             Submitted By:                   James M. Trimble
+
+05/30/2023 Investigator Received Fax/Email from Business
+           Investigation Inquiry
+               On May 31, 2023, I received the completed PII from Mr. Admire; Premier Ag, where I observed a discrepancy of who the
+               applicator to the target field was. Mr. Admire was listed as the certified applicator while their in-house records listed Kelly
+               Zufall. I contacted Mr. Admire, who confirmed that Mr. Zufall was the applicator responsible to the target field. Mr. Admire
+               gave me permission to amend the PII to reflect the change.
+
+               The completed PII stated Mr. Zufall's application to the target field occurred on April 13, 2023, while the wind was blowing
+               from the south at 5 MPH.
+                     Attachments
+                         File 125572; OISC Case PS23-0148.pdf
+                            https://ocm.oisc.purdue.edu/p/f/i/6QL/17qU/1817/wFm/9q45LZZ72kCFI.0folVloft2jAM84bHMP4wB4nq06tA-
+
+                             File 125574; PA-PII amended.pdf
+                                https://ocm.oisc.purdue.edu/p/f/i/6QL/17qU/1817/wFo/ReBC3fu6jWrh2KyajN1b.VgtRo3vxJsIRzKVkV2dqI0-
+
+                Inquiry Overview
+                     Certified Applicator Kelly Zufall
+                     Company             Premier Ag
+                     Application Type    Commercial
+                     Target Field        Field 3
+
+                Tank Mix
+                     Product            EPA        Rate
+                     Boundary           100-1162 1.75 pt
+                     Roundup PM 3 524-659 20 oz
+                     2,4-D LV6          1381-250 .75 pt
+
+                Application Date
+                     Date           Start      End
+                     04/13/2023 10:00 AM 12:00 PM
+
+                Air Conditions
+                     Time Temp Direction Speed
+                     Start 80°F S               5mph
+                     End 80°F S                 5mph
+
+           Attachments
+                File 125575; 5-30-31 emails.pdf
+                   https://ocm.oisc.purdue.edu/p/f/i/6QL/17qU/1817/wFp/E_vFKJabU4NOTfih532lzdxK7AXByRoxAjdXl0QiB.Q-
+
+           Original Event:                     Investigation Activity (Pesticide) #6291
+           Subject:                            Premier Ag Co Op Inc-Shelbyville
+           Submitted By:                       James M. Trimble
+           PPLS Labels:                        000100-01162-20221214.pdf
+                                                  https://www3.epa.gov/pesticides/chem_search/ppls/000100-01162-20221214.pdf
+
+                                               001381-00250-20171213.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/001381-00250-20171213.pdf
+
+                                               000524-00659-20200317.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/000524-00659-20200317.pdf
+
+
+05/30/2023 New Respondent Identified
+           Respondent Identified
+               Mr. Zufall was listed as the certified applicator to Field #3.
+           Original Event:                     Investigation Change #345
+           Respondent:                         Kelly Gordon Zufall
+           Submitted By:                       James M. Trimble
+
+06/21/2023 Case Created
+           Original Event:                     Case PS23-0213
+           Submitted By:                       Joseph D. Becovitz
+           Assigned To:                        James M. Trimble
+
+07/18/2023 Received Residue Lab Report Current
+            Investigatory Summary
+                 On July 18, 2023, I received the lab report from the OISC Residue Lab, which detected positive amounts of 2,4-D,
+                 Metolachlor, Metribuzin (Field #3), and Atrazine (Fields #1 & #2) in multiple samples collected from the Wessling property. The
+                 levels of 2,4-D and Atrazine found in the samples varied greatly with many of them found near or just above their
+                 environmental baselines. Metolachlor and Metribuzin, which do not have environmental baselines, were found in slightly
+                 elevated levels that were indicative of off-target pesticide movement. Due to the low and varied amounts of the analytes
+                 found in the samples, a gradient was unable to be established from any of the target fields.
+            First Page of Lab Report
+
+
+
+
+            Original Event:                    Residue Lab Report #272963 (267270-R1615)
+            Submitted By:                      SYSTEM
+            Lab Report:                        Lab Report 267270-R1615.pdf
+
+10/23/2023 Case Created
+           Original Event:                     Case PS24-0011
+           Submitted By:                       Joseph D. Becovitz
+           Assigned To:                        James M. Trimble
+
+11/06/2023 Wind Data Researched
+              On November 6, 2023, I compared the wind data Premier Ag had listed on their PII to the wind data recorded from nearby
+              weather stations. I found Premier Ag's listed wind data as the wind blowing from the south at 5 MPH was consistent with the
+              weather stations.
+            Indianapolis International Airport
+                 Indianapolis, Indiana (24 miles NW of site)
+                  Time      Direction Speed (mph)
+                 9:54 AM SW             6
+                 11:54 AM S             5
+
+            Shelbyville Municipal Station
+                 Shelbyville, Indiana (6 miles NE of site)
+                 Time         Direction Speed (mph)
+                 9:53 AM SW             7
+                 11:53 AM S             6
+            Original Event:                    Wind Data #193
+            Submitted By:                      James M. Trimble
+            Date of Weather:                   11/13/2023
+
+11/06/2023 Online Investigation Activity
+          Label Use
+              On November 6, 2023, I reviewed the labels for the pesticides Mr. Zufall had applied on April 13, 2023 to Field #3 while the
+              wind was blowing from the south (towards Mr. Wessling's property) at 5 MPH, which found the following label violations:
+
+              2,4-D LV6 (EPA Reg. #1381-250, active ingredient of 2,4-D)
+
+                     "Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but
+                     not limited to, residential areas, bodies of water, known habitat for non-target species, non-target crops) within 250 feet
+                     downwind."
+
+              Roundup Powermax 3 (EPA Reg. #524-659, active ingredient of Glyphosate)
+
+                     "Apply this product only when the potential for drift to adjacent sensitive areas (e.g., residential areas, bodies of water,
+                     known habitat for threatened or endangered species, non-target crops) is minimal (e.g., when wind is blowing away from
+                     a sensitive area)."
+
+              Boundary 6.5 EC (EPA Reg. #100-1162, active ingredients of Metolachlor & Metribuzin)
+
+                     "Only apply Boundary 6.5EC when the potential for drift to adjacent sensitive areas (e.g., residential areas, bodies of
+                     water, known habitat for threatened or endangered species, non-target crops) is minimal (e.g., when wind is blowing
+                     away from the sensitive areas)."
+
+              In addition to the above label violations, the lab report confirmed the pesticides applied by Mr. Zufall had moved off-target
+              and onto the Wessling property. The low levels of Metribuzin and Metolachlor detected in the samples by the OISC Residue
+              Lab was not high enough to have caused an adverse effect to Mr. Wessling's vegetation. The levels of 2,4-D found, although
+              low, were high enough to contribute to the adverse effect found in the most sensitive of vegetation, which included Mr.
+              Wessling's Oak and Poplar trees.
+                     Attachments
+                         File 137395; Boundary.pdf
+                            https://ocm.oisc.purdue.edu/p/f/i/6QL/17qU/1bxg/zK3/qKYMNepHrSZdGEsjyhmoRB4fceNaSmGntIE__IizNnA-
+
+                            File 137396; LV6.pdf
+                               https://ocm.oisc.purdue.edu/p/f/i/6QL/17qU/1bxg/zK4/AcmIW.CHl37o09Q72ZMZZ.235l7.ggezBrd3j8Xp1wU-
+
+                            File 137397; RoundUp.pdf
+                               https://ocm.oisc.purdue.edu/p/f/i/6QL/17qU/1bxg/zK5/fjIADCqivF_jfvDbo_bgQJ6daTAuNTHuUqB7f4W_QTM-
+
+          Original Event:                   Investigation Activity (Pesticide) #6901
+          Subject:                          Kelly Gordon Zufall
+          Submitted By:                     James M. Trimble
+          PPLS Labels:                      000100-01162-20230622.pdf
+                                               https://www3.epa.gov/pesticides/chem_search/ppls/000100-01162-20230622.pdf
+
+                                            001381-00250-20171213.pdf
+                                              https://www3.epa.gov/pesticides/chem_search/ppls/001381-00250-20171213.pdf
+
+                                            000524-00659-20200317.pdf
+                                              https://www3.epa.gov/pesticides/chem_search/ppls/000524-00659-20200317.pdf
+
+
+11/09/2023 Judgement; Civil Penalty Assessed
+          Citation
+              Premier Ag - Shelbyville was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to
+              follow label directions regarding drift management. Consideration was given to the fact this was their second violation of
+              similar nature. See case number PS22-0126.
+          Civil Penalty
+              Kelly Gordon Zufall was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to
+              follow label directions regarding drift management. A civil penalty in the amount of $500.00 was assessed for this violation.
+              However, the civil penalty was reduced to $400.00. Consideration was given to the fact Mr. Zufall and Premier Ag cooperated
+              during the investigation. Consideration was also given to the fact this was Mr. Zufall's second violation of similar nature. See
+              case number PS22-0126.
+          Original Event:                   Judgement #1609
+          Primary:                          Premier Ag Co Op Inc-Shelbyville
+          Secondary:                        Kelly Gordon Zufall
+          Submitted By:                     George Saxton
+          Legal Citation:                   IC 15-16-5-65(2)
+          Penalty Amount:                   400
+
+11/20/2023 Notice of Enforcement Mailed to Target
+            Original Event:                  Outgoing Mail #2858
+            To:                              Premier Ag Co Op Inc-Shelbyville
+            Submitted By:                    Jacob A. Hatfield
+            USPS:                            7021 2720 0003 1615 1772
+            Enclosed:                        Notice of Enforcement
+            Attachments:                     File 137918; PS23-0148EL CIT ~ Premier Ag Co Op, Inc.-Shelbyville.docx
+                                                https://ocm.oisc.purdue.edu/p/f/i/6QL/17qU/1bPt/zSu/hmEm5Peev0eLiu6z6TVSCzMiCZO3tIv
+                                                    f513viVjWDBo-
+
+
+11/20/2023 Notice of Enforcement Mailed to Target
+           Original Event:         Outgoing Mail #2859
+           To:                     Kelly Gordon Zufall
+           Submitted By:           Jacob A. Hatfield
+           USPS:                   7021 2720 0003 1615 1789
+           Enclosed:               Notice of Enforcement
+           Attachments:            File 137916; PS23-0148EL CIT - CP Mitigated ~ Kelly Gordon Zufall - Premier Ag.docx
+                                      https://ocm.oisc.purdue.edu/p/f/i/6QL/17qU/1bPu/zSs/bqv8IQn8yS58n4ffo74yonFKjygOthA9
+                                          n.zp5vfLJzY-
+
+
+11/20/2023 Notice of Enforcement Mailed to Target
+              A copy of Kelly Zufalls's enforcement letter was also sent to his PO Box.
+            Original Event:                  Outgoing Mail #2860
+            To:                              Kelly Gordon Zufall
+            Submitted By:                    Jacob A. Hatfield
+            USPS:                            7021 2720 0003 1615 1796
+            Enclosed:                        Notice of Enforcement
+            Attachments:                     File 137915; PS23-0148EL CIT - CP Mitigated ~ Kelly Gordon Zufall - Premier Ag - Copy.docx
+                                                https://ocm.oisc.purdue.edu/p/f/i/6QL/17qU/1bPv/zSr/8wdHpEs__xR6m.1ERcWZm28SIKfY3
+                                                    6sjAPEJqY.jvYw-
+
+
+11/28/2023 Received Mail Confirmation for Target
+           Original Event:          Compliance Receipt #2340
+           Subject:                 Kelly Gordon Zufall
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7021 2720 0003 1615 1796
+           Received:                11/28/2023
+           Attachments:             File 138429; CM 7021 2720 0003 1615 1796 - Kelly G. Zufall - PS23-0148 - Copy - Received 11-
+                                         28-2023.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6QL/17qU/1c1T/A0J/f.pnF.fO1pCzOqfTsGRUz1367OYulQJlT
+                                           QhdqN0zA7Y-
+
+
+11/30/2023 Received Mail Confirmation for Target
+           Original Event:          Compliance Receipt #2361
+           Subject:                 Premier Ag Co Op Inc-Shelbyville
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7021 2720 0003 1615 1772
+           Received:                11/30/2023
+           Attachments:             File 138941; CM 7021 2720 0003 1615 1772 - Premier Ag Co Op, Inc. - PS23-0148 - Received
+                                         11-30-2023.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6QL/17qU/1cf9/A8Z/OFr3csBm3OHSOauVRRegUWoVEn.R
+                                           YmuczoHe5okKIzg-
+
+
+12/12/2023 Mail Service Returned for Target
+              On December 12, 2023, regular mail was returned to OISC.
+            Original Event:                  Compliance Receipt #2351
+            Subject:                         Kelly Gordon Zufall
+            Submitted By:                    Jacob A. Hatfield
+            Returned:                        12/12/2023
+            Attachments:                     File 138738; PS23-0148 - Kelly G. Zufall - Regular Mail Returned 12-12-2023.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6QL/17qU/1car/A5I/mZuXZozAsZSYcG9zs.0wg_ni.amLuSC
+                                                    t7.oTIM_DVZg-
+
+
+12/13/2023 Received Penalty Payment for Target
+              Original Event:                Compliance Receipt #2355
+              Subject:                       Kelly Gordon Zufall
+              Submitted By:                  Jacob A. Hatfield
+              Payment Expected:              $400.00
+              Payment Received:              $400.00
+              Attachments:                   File 138908; PS23-0148 - Kelly G. Zufall - CP Received 12-13-2023.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6QL/17qU/1ce5/A8s/S5K_2QtmSazOz7GPdLIBAUaGdiP6n
+                                                    LadPxwUT0gDWNs-
+
+
+  01/09/2024 Mail Service Returned for Target
+                On January 9, 2024, certified mail was returned to OISC.
+              Original Event:                Compliance Receipt #2376
+              Subject:                       Kelly Gordon Zufall
+              Submitted By:                  Jacob A. Hatfield
+              USPS:                          7021 2720 0003 1615 1789
+              Returned:                      01/09/2024
+              Attachments:                   File 139397; CM 7021 2720 0003 1615 1789 - Kelly G. Zufall - PS23-0148 - CM Returned 1-9-
+                                                  2024_0001.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6QL/17qU/1cpn/Agl/kccckCdsGqNsZSavYak19P6EzM0lZO
+                                                    9UY7ppXtMPjOs-
+
+
+  01/10/2024 Notice of Case Closure Mailed to Complainant
+             Original Event:          Outgoing Mail #2978
+             To:                      Gary Wessling
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 139413; PS23-0148 - Gary Wessling - Case Closed Letter 1-10-2024.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6QL/17qU/1cpK/AgB/j32mztBYgGbWeLE5lZOT5YZeEaNhR
+                                             8HMUjhhgh5bNTU-
+
+
+  01/10/2024 Notice of Case Closure Mailed to Target
+             Original Event:          Outgoing Mail #2979
+             To:                      Premier Ag Co Op Inc-Shelbyville
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 139414; PS23-0148 - Premier Ag Co Op, Inc. - Case Closed Letter 1-10-2024.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6QL/17qU/1cpL/AgC/WGTrsMhDbSsqyE8W7NuGx1Q1sWrl
+                                             aBXYuGoeCCn5b1I-
+
+
+  01/10/2024 Notice of Case Closure Mailed to Target
+             Original Event:          Outgoing Mail #2980
+             To:                      Kelly Gordon Zufall
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 139415; PS23-0148 - Kelly G. Zufall - Case Closed Letter 1-10-2024.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6QL/17qU/1cpM/AgD/aDOIdjVet9agDMddwcmHVG1gpbuh
+                                             GwU_AjTGHAVl14Q-
+
+
+
+Chain of Custody
+  05/18/2023 Sample 23-4-0923 0
+             Original Event:                 Chain of Custody #6793 (23-4-0923 0)
+             05/18/2023 10:00:               Sample Collected by James M. Trimble (Intact)
+             05/19/2023 08:44:               Sample Delivered to 218 (Intact)
+             05/19/2023 10:42:               Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/18/2023 Sample 23-4-0924 8
+             Original Event:                 Chain of Custody #6794 (23-4-0924 8)
+             05/18/2023 10:00:               Sample Collected by James M. Trimble (Intact)
+             05/19/2023 08:44:               Sample Delivered to 218 (Intact)
+             05/19/2023 10:42:               Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/18/2023 Sample 23-4-0925 3
+             Original Event:                 Chain of Custody #6795 (23-4-0925 3)
+             05/18/2023 10:00:               Sample Collected by James M. Trimble (Intact)
+             05/19/2023 08:44:               Sample Delivered to 218 (Intact)
+             05/19/2023 10:42:               Delivery Affirmed by Vicki L. Vauters (Intact)
+05/18/2023 Sample 23-4-0926 9
+           Original Event:      Chain of Custody #6796 (23-4-0926 9)
+           05/18/2023 10:00:    Sample Collected by James M. Trimble (Intact)
+           05/19/2023 08:44:    Sample Delivered to 218 (Intact)
+           05/19/2023 10:42:    Delivery Affirmed by Vicki L. Vauters (Intact)
+
+05/18/2023 Sample 23-4-0927 6
+           Original Event:      Chain of Custody #6797 (23-4-0927 6)
+           05/18/2023 10:00:    Sample Collected by James M. Trimble (Intact)
+           05/19/2023 08:44:    Sample Delivered to 218 (Intact)
+           05/19/2023 10:42:    Delivery Affirmed by Vicki L. Vauters (Intact)
+
+05/18/2023 Sample 23-4-0928 2
+           Original Event:      Chain of Custody #6798 (23-4-0928 2)
+           05/18/2023 10:00:    Sample Collected by James M. Trimble (Intact)
+           05/19/2023 08:44:    Sample Delivered to 218 (Intact)
+           05/19/2023 10:42:    Delivery Affirmed by Vicki L. Vauters (Intact)
+
+05/18/2023 Sample 23-4-0929 5
+           Original Event:      Chain of Custody #6799 (23-4-0929 5)
+           05/18/2023 10:00:    Sample Collected by James M. Trimble (Intact)
+           05/19/2023 08:44:    Sample Delivered to 218 (Intact)
+           05/19/2023 10:42:    Delivery Affirmed by Vicki L. Vauters (Intact)
+
+05/18/2023 Sample 23-4-0930 5
+           Original Event:      Chain of Custody #6800 (23-4-0930 5)
+           05/18/2023 10:00:    Sample Collected by James M. Trimble (Intact)
+           05/19/2023 08:44:    Sample Delivered to 218 (Intact)
+           05/19/2023 10:42:    Delivery Affirmed by Vicki L. Vauters (Intact)
+
+05/18/2023 Sample 23-4-0931 4
+           Original Event:      Chain of Custody #6801 (23-4-0931 4)
+           05/18/2023 10:00:    Sample Collected by James M. Trimble (Intact)
+           05/19/2023 08:44:    Sample Delivered to 218 (Intact)
+           05/19/2023 10:42:    Delivery Affirmed by Vicki L. Vauters (Intact)
+
+05/18/2023 Sample 23-4-0932 2
+           Original Event:      Chain of Custody #6802 (23-4-0932 2)
+           05/18/2023 10:00:    Sample Collected by James M. Trimble (Intact)
+           05/19/2023 08:44:    Sample Delivered to 218 (Intact)
+           05/19/2023 10:42:    Delivery Affirmed by Vicki L. Vauters (Intact)
+
+05/18/2023 Sample 23-4-0933 3
+           Original Event:      Chain of Custody #6803 (23-4-0933 3)
+           05/18/2023 10:00:    Sample Collected by James M. Trimble (Intact)
+           05/19/2023 08:44:    Sample Delivered to 218 (Intact)
+           05/19/2023 10:42:    Delivery Affirmed by Vicki L. Vauters (Intact)
+
+05/18/2023 Sample 23-4-0934 6
+           Original Event:      Chain of Custody #6804 (23-4-0934 6)
+           05/18/2023 10:00:    Sample Collected by James M. Trimble (Intact)
+           05/19/2023 08:44:    Sample Delivered to 218 (Intact)
+           05/19/2023 10:42:    Delivery Affirmed by Vicki L. Vauters (Intact)
+
+05/18/2023 Sample 23-4-0935 1
+           Original Event:      Chain of Custody #6805 (23-4-0935 1)
+           05/18/2023 10:00:    Sample Collected by James M. Trimble (Intact)
+           05/19/2023 08:44:    Sample Delivered to 218 (Intact)
+           05/19/2023 10:42:    Delivery Affirmed by Vicki L. Vauters (Intact)
+
+05/18/2023 Sample 23-4-0936 7
+           Original Event:      Chain of Custody #6806 (23-4-0936 7)
+           05/18/2023 10:00:    Sample Collected by James M. Trimble (Intact)
+           05/19/2023 08:44:    Sample Delivered to 218 (Intact)
+           05/19/2023 10:42:    Delivery Affirmed by Vicki L. Vauters (Intact)
+
+05/18/2023 Sample 23-4-0937 9
+           Original Event:      Chain of Custody #6807 (23-4-0937 9)
+           05/18/2023 10:00:    Sample Collected by James M. Trimble (Intact)
+           05/19/2023 08:44:    Sample Delivered to 218 (Intact)
+           05/19/2023 10:42:    Delivery Affirmed by Vicki L. Vauters (Intact)
+Outstanding Holds (as of 11/30/2026)
+No holds found
+
+
+                 This record was generated on November 30, 2026, 10:21 AM EST. Information displayed may contain errors or omissions.
+                                  Official records may only be obtained directly from the Office of Indiana State Chemist.
+

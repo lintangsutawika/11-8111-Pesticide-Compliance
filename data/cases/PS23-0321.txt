@@ -1,0 +1,354 @@
+                    This record was generated on November 30, 2026, 10:20 AM EST. Information displayed may contain errors or omissions.
+                                     Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS23-0321
+    Agency         Office of Indiana State Chemist
+
+  Department       Pesticide
+
+   Originated      08/29/2023
+
+  Assigned To      Garret A. Creason
+
+     Status        Closed
+
+
+Involved Parties
+              Complainant              Office Of Indiana State Chemist
+              Respondent               HSP USA LLC
+              Registrant               MT Laurel, NJ 08054
+              Issued To
+
+
+Overviews
+  10/30/2023 Product Registration Summary
+             With the products connected to this case, there are federally unregistered Section 3 pesticides and state unregistered pesticides.
+             Labeling has been identified in violation of 40 CFR resulting in misbranding via false or misleading claims.
+                Submitted By:                     Sarah K. Caffery
+                Role:                             Product Registration Specialist
+
+  11/27/2023 Investigation Summary
+             On August 21, 2023 a Virtual Marketplace inspeciton was conducted on purefylife.com. During the inspection screenshots were
+             taken and multiple products were able to be ordered through the website.
+                On August 29, 2023 the products arrived at OISC. I collected and photographed the products and delivered them to the OISC
+                Formulation Lab.
+                With the products connected to this case, there are federally unregistered Section 3 pesticides and state unregistered pesticides.
+                Labeling has been identified in violation of 40 CFR resulting in misbranding via false or misleading claims.
+                A Stop Sale Order was issued to the registrant on November 7, 2023.
+                Submitted By:                     Garret A. Creason
+                Role:                             Investigator
+
+  01/24/2024 Disposition Summary
+             No violation of the Indiana Pesticide Use and Application Law was pursued at this time. The case was forwarded to U.S.
+             Environmental Protection Agency.
+                Submitted By:                     George Saxton
+                Role:                             Compliance Officer
+
+
+Chronology of Events
+  08/21/2023 Intake Referral Filed
+                 Virtual Marketplace inspection conducted to verify product registration requirements.
+                Original Event:                   Intake Referral (Pesticide) #3200
+                Complainant:                      Office Of Indiana State Chemist
+                Respondent:                       HSP USA LLC
+                Entered By:                       Garret A. Creason
+                Submitted By:                     George Saxton
+
+  08/21/2023 Online Investigation Activity
+                Screenshots
+                    On August 21, 2023 a Virtual Marketplace inspeciton was conducted on purefylife.com. During the inspection screenshots
+                    were taken and multiple products were able to be ordered through the website.
+                      Attachments
+
+
+
+
+                              File 133383        File 133384          File 133385       File 133386    File 133387   File 133388
+
+
+
+
+                              File 133389        File 133390          File 133391       File 133392    File 133393
+
+            Original Event:                 Investigation Activity (Pesticide) #6677
+            Subject:                        HSP USA LLC
+            Submitted By:                   Garret A. Creason
+
+08/21/2023 Marketplace Inspection Conducted
+            Marketplace
+                Remedies for compliance will be assessed upon completion of the Label reviews.
+            Original Event:                 Pesticide Inspection (Product) #338
+            Client:                         HSP USA LLC
+            Firm Representative:            Purefylife.Com
+            Submitted By:                   Garret A. Creason
+
+08/29/2023 Formulation Samples Collected
+           Original Event:          Formulation Collection #277025 (23-3-0047 1)
+           Registrant:              HSP USA LLC
+           Submitted By:            Garret A. Creason
+           Sample:                  23-3-0047 1 | Purefy Air and Surface
+           Sample:                  23-3-0048 5 | Purefy Air and Surface
+           Sample:                  23-3-0049 2 | Purefy Air Refill
+           Sample:                  23-3-0050 3 | Purefy Air Dual Purpose Purifier and Humidifier
+           Photos:
+
+
+
+
+                                                File 133420         File 133421        File 133422    File 133423
+
+
+
+
+                                                File 133424         File 133425        File 133426    File 133427
+
+
+
+
+                                                File 133428         File 133429        File 133430    File 133431
+                                         File 133432      File 133433       File 133434   File 133436
+
+
+
+
+                                         File 133437      File 133438       File 133439   File 133440
+
+
+
+
+                                         File 133441      File 133442       File 133443   File 133444
+
+
+
+
+                                         File 133445      File 133446       File 133447   File 133448
+
+
+
+
+                                         File 133449      File 133450
+
+08/29/2023 Case Created
+           Original Event:           Case PS23-0321
+           Submitted By:             George Saxton
+           Assigned To:              Garret A. Creason
+
+08/31/2023 Received Formulation Lab Report Current
+           Analysis of 23-3-0048 5
+                 Component                      Found
+                 No Analysis Performed
+                                                0.000 %
+           Original Event:           Formulation Lab Report #277170 (277025-02-R1656)
+           Submitted By:             SYSTEM
+           Lab Report:               Lab Report 277025-02-R1656.pdf
+
+08/31/2023 Received Formulation Lab Report Current
+           Analysis of 23-3-0050 3
+                 Component                      Found
+                 No Analysis Performed
+                                                0.000 %
+           Original Event:           Formulation Lab Report #277171 (277025-04-R1656)
+           Submitted By:             SYSTEM
+           Lab Report:               Lab Report 277025-04-R1656.pdf
+
+09/19/2023 Received Formulation Lab Report Current
+          Analysis of 23-3-0047 1
+                Component                               Claim          Found
+                Available Chlorine
+                                                           N/A         0.010 %
+                Hypochlorous Acid
+                                                           N/A         0.007 %
+          Original Event:                    Formulation Lab Report #278337 (277025-01-R1687)
+          Submitted By:                      SYSTEM
+          Lab Report:                        Lab Report 277025-01-R1687.pdf
+
+09/19/2023 Received Formulation Lab Report Current
+          Analysis of 23-3-0049 2
+                Component                               Claim          Found
+                Available Chlorine
+                                                           N/A         0.006 %
+                Hypochlorous Acid
+                                                           N/A         0.005 %
+          Original Event:                    Formulation Lab Report #278338 (277025-03-R1687)
+          Submitted By:                      SYSTEM
+          Lab Report:                        Lab Report 277025-03-R1687.pdf
+
+10/24/2023 Label Review Conducted; Not Acceptable
+          Purefy Air and Surface
+              NOT Acceptable; Labeling includes "other contaminants in the air or on hard and soft surfaces", "tough on contaminants"
+              and "neutralize contaminants". These are implied pesticidal claims. Claims either need to be removed or the product needs to
+              be registered as a Section 3 pesticide.
+
+              Additional labeling violations were identified on the website. See attached label review.
+                    Attachments
+                        File 136773; 2023-10-24 Labeling Review Purefy.pdf
+                           https://ocm.oisc.purdue.edu/p/f/i/6QL/1a2Y/1bgg/zA1/QTTp8clAlO0OV6geWgm1b1vbkQAEEQJX82WE_IMaTBE-
+
+          Original Event:                    Label Review (Pesticide) #230 (HSP USA LLC)
+          Registrant:                        HSP USA LLC
+          Submitted By:                      Sarah K. Caffery
+
+10/24/2023 Label Review Conducted; Not Acceptable
+          Purefy Air and Surface
+              NOT Acceptable; Labeling includes "other contaminants in the air or on hard and soft surfaces", "tough on contaminants"
+              and "neutralize contaminants". These are implied pesticidal claims.
+              Additional labeling violations were identified on the website. See attached label review
+                    Attachments
+                        File 136774; 2023-10-24 Labeling Review Purefy.pdf
+                           https://ocm.oisc.purdue.edu/p/f/i/6QL/1a2Y/1bgh/zA2/1A5mtuTdSvREoDbcQuS_ocpYBAV8Wk1okEJ1hYOEOU4-
+
+          Original Event:                    Label Review (Pesticide) #231 (HSP USA LLC)
+          Registrant:                        HSP USA LLC
+          Submitted By:                      Sarah K. Caffery
+
+10/24/2023 Label Review Conducted; Not Acceptable
+          Purefy Air Refill
+              NOT Acceptable; PurefyAir + Refill product requires federal registration as a Section 3 pesticide. PurefyAir is pesticide device.
+              When sold with a chemical (refill) the product becomes a pesticide product that requires Section 3 registration. Labeling
+              includes "remove contaminants" and "...other contaminants" - these are implied pesticide claims. Labeling references the
+              ability of the product to fight off germs. Claims identify that the product "purifies" with the use of the refill; refill is therefore an
+              unregistered Section 3 pesticide. The refill claims to prevent algae build-up - EPA's cleaner vs pesticide website identifies that
+              a claim that relates to the clean or remove the habitat where biofilm, germs, allergens or microorganisms can hide, thrive or
+              grow is a pesticidal claim.
+
+              Additional violations were identified on the website.
+                    Attachments
+                        File 136775; 2023-10-24 Labeling Review Purefy.pdf
+                           https://ocm.oisc.purdue.edu/p/f/i/6QL/1a2Y/1bgi/zA3/ADmqumRgbKt88iK2K_hV_UJlt0a1TujH83JMuN2fzD0-
+
+                            File 136776; 2023-10-24 Labeling Review Purefy.pdf
+                               https://ocm.oisc.purdue.edu/p/f/i/6QL/1a2Y/1bgi/zA4/nEk3sh5v6C_Tx2Z_6hFXVSrMFpKFLbf7Y7nbMEEpcXI-
+            Original Event:                   Label Review (Pesticide) #232 (HSP USA LLC)
+            Registrant:                       HSP USA LLC
+            Submitted By:                     Sarah K. Caffery
+
+10/24/2023 Label Review Conducted; Not Acceptable
+            Purefy Air Dual Purpose Purifier and Humidifier
+                 NOT Acceptable; PurefyAir + Refill product requires federal registration as a Section 3 pesticide. PurefyAir is pesticide device.
+                 When sold with a chemical (refill) the product becomes a pesticide product that requires Section 3 registration.
+
+                 PurefyAir device does not have an EPA Est. Number on the labeling. The labeling also does not include full company name
+                 and address on the outer packaging or the device itself.
+
+                 See full review in attached document.
+                       Attachments
+                           File 136777; 2023-10-24 Labeling Review Purefy.pdf
+                              https://ocm.oisc.purdue.edu/p/f/i/6QL/1a2Y/1bgj/zA5/ZKM.mPr2yuVxLzRns55gfLxrIBoT78BXSidgK.QPFZk-
+
+            Original Event:                   Label Review (Pesticide) #233 (HSP USA LLC)
+            Registrant:                       HSP USA LLC
+            Submitted By:                     Sarah K. Caffery
+
+11/07/2023 Stop Sale Order Issued
+           Original Event:                    Action Order #354
+           Issued To:                         HSP USA LLC
+           Firm Representative:               HSP USA
+           Submitted By:                      Garret A. Creason
+           Attachments:                       File 137452; 2023-11-7 SSURO Notification Email to HSP USA LLC.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6QL/1a2Y/1bz7/zKY/I7HEPf7TzVb7LNJpTW6K89FSFJuyM
+                                                     O4cfoBot6s.Rag-
+
+                                              File 137451; HSP Stop Sale Order.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6QL/1a2Y/1bz7/zKX/Dq6nJfy_VY3apAZ0J9n7zWm5xUHkp
+                                                     YA23x0SWZNwOhw-
+
+
+11/09/2023 Notice of Stop Sale Sent
+              SSURO Notification sent via email 11/7/23. Label review and next steps provided. Registrant replied 11/7/23 "Thank you. We
+              will exclude those products for State of Indiana on the website and will not ship to any address within Indiana."
+            Original Event:                   Pesticide Products Activity #77
+            Primary:                          HSP USA LLC
+            Submitted By:                     Sarah K. Caffery
+            Attachments:                      File 137503; 2023-10-24 Labeling Review Purefy.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6QL/1a2Y/1bAP/zLN/rbU6iKlWgkUc1gj0sqJjXH6Yyd5_FAD
+                                                     Vvx6dnesIvhY-
+
+                                              File 137502; 2023-11-7 SSURO Notification Email to HSP USA LLC.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6QL/1a2Y/1bAP/zLM/e1p7yMHm4VZjQ8_m6x3lQJFYi_.zGj
+                                                     N64PiEs.NUvzI-
+
+
+01/24/2024 Case Closed; Referred to Epa
+              No violation of the Indiana Pesticide Use and Application Law was pursued at this time. The case was forwarded to U.S.
+              Environmental Protection Agency.
+            Original Event:                   Compliance Activity #2016
+            Primary:                          HSP USA LLC
+            Submitted By:                     George Saxton
+
+01/24/2024 Notice of Case Closure Mailed to Target
+           Original Event:          Outgoing Mail #3043
+           To:                      HSP USA LLC
+           Submitted By:            Jacob A. Hatfield
+           Enclosed:                Notice of Case Closure
+           Attachments:             File 139920; PS23-0321 - HSP USA LLC - Case Closed Letter 1-24-2024.docx
+                                       https://ocm.oisc.purdue.edu/p/f/i/6QL/1a2Y/1czm/AoM/nZu2oLOEI2YmdAomFuEx5guYSe4Fi
+                                           mcuNL1pmSD.JME-
+
+
+03/20/2025 Stop Sale Modified for Indefinite Hold
+            Purefy Air and Surface 4oz
+                 SSURO Notification sent via email 11/7/23. Label review and next steps provided. Registrant replied 11/7/23 "Thank you. We
+                 will exclude those products for State of Indiana on the website and will not ship to any address within Indiana."
+             Original Event:                   Stop Sale Release (PS) #105
+             Issued To:                        HSP USA LLC
+             Submitted By:                     Victoria J. Matsumura
+
+  03/20/2025 Stop Sale Modified for Indefinite Hold
+             Purefy Air and Surface .27floz
+                 SSURO Notification sent via email 11/7/23. Label review and next steps provided. Registrant replied 11/7/23 "Thank you. We
+                 will exclude those products for State of Indiana on the website and will not ship to any address within Indiana."
+             Original Event:                   Stop Sale Release (PS) #106
+             Issued To:                        HSP USA LLC
+             Submitted By:                     Victoria J. Matsumura
+
+  03/20/2025 Stop Sale Modified for Indefinite Hold
+             Purefy Air Refill 67.7floz
+                 SSURO Notification sent via email 11/7/23. Label review and next steps provided. Registrant replied 11/7/23 "Thank you. We
+                 will exclude those products for State of Indiana on the website and will not ship to any address within Indiana."
+             Original Event:                   Stop Sale Release (PS) #107
+             Issued To:                        HSP USA LLC
+             Submitted By:                     Victoria J. Matsumura
+
+  03/20/2025 Stop Sale Modified for Indefinite Hold
+             Purefy Air Dual Purpose Purifier and Humidifier
+                 SSURO Notification sent via email 11/7/23. Label review and next steps provided. Registrant replied 11/7/23 "Thank you. We
+                 will exclude those products for State of Indiana on the website and will not ship to any address within Indiana."
+             Original Event:                   Stop Sale Release (PS) #108
+             Issued To:                        HSP USA LLC
+             Submitted By:                     Victoria J. Matsumura
+
+
+Chain of Custody
+  08/30/2023 Sample 23-3-0047 1
+             Original Event:                   Chain of Custody #8547 (23-3-0047 1)
+             08/29/2023 10:00:                 Sample Collected by Garret A. Creason (Intact)
+             08/29/2023 10:00:                 Sample Delivered to Natalie C. Wilson (Intact)
+             08/29/2023 10:00:                 Delivery Affirmed by Natalie C. Wilson (Intact)
+
+  08/30/2023 Sample 23-3-0048 5
+             Original Event:                   Chain of Custody #8548 (23-3-0048 5)
+             08/29/2023 10:00:                 Sample Collected by Garret A. Creason (Intact)
+             08/29/2023 10:00:                 Sample Delivered to Natalie C. Wilson (Intact)
+             08/29/2023 10:00:                 Delivery Affirmed by Natalie C. Wilson (Intact)
+
+  08/30/2023 Sample 23-3-0049 2
+             Original Event:                   Chain of Custody #8549 (23-3-0049 2)
+             08/29/2023 10:00:                 Sample Collected by Garret A. Creason (Intact)
+             08/29/2023 10:00:                 Sample Delivered to Natalie C. Wilson (Intact)
+             08/29/2023 10:00:                 Delivery Affirmed by Natalie C. Wilson (Intact)
+
+  08/30/2023 Sample 23-3-0050 3
+             Original Event:                   Chain of Custody #8550 (23-3-0050 3)
+             08/29/2023 10:00:                 Sample Collected by Garret A. Creason (Intact)
+             08/29/2023 10:00:                 Sample Delivered to Natalie C. Wilson (Intact)
+             08/29/2023 10:00:                 Delivery Affirmed by Natalie C. Wilson (Intact)
+
+
+Outstanding Holds (as of 11/30/2026)
+No holds found
+
+
+                 This record was generated on November 30, 2026, 10:20 AM EST. Information displayed may contain errors or omissions.
+                                  Official records may only be obtained directly from the Office of Indiana State Chemist.
+

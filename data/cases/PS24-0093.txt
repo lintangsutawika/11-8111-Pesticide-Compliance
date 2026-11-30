@@ -1,0 +1,448 @@
+                    This record was generated on November 17, 2026, 03:51 PM EST. Information displayed may contain errors or omissions.
+                                     Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS24-0093
+    Agency         Office of Indiana State Chemist
+
+  Department       Pesticide
+
+   Originated      05/03/2024
+
+  Assigned To      Adam Brockman
+
+     Status        Closed
+
+
+Involved Parties
+              Complainant             Chris Zink
+                                      Salem, IN 47167
+
+              Respondent              Michael Stephen Gettelfinger
+                                      Salem, IN 47167
+
+              Respondent              Kelsey Pierce Gettelfinger
+                                      Salem, IN 47167
+
+
+
+Overviews
+  12/19/2024 Investigation Summary
+             Wind data that was provided from Kelsey Gettelfinger stated that at the time of his application wind was blowing toward the
+             complainants property at 10-12 mph. This caused adverse effect on the complainants property. All samples collected
+             demonstrated that a drift occurred through the gradient. The complainant was home the day the application occurred and he also
+             stated that it was very windy and and blowing toward his property. The label for 2, 4-D states: "Only apply this product if the wind
+             direction favors on target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of
+             water, known habitat for nontarget species, nontarget crops) within 250 feet downwind." The wind was not favorable at the time of
+             the application as it was blowing toward the complainant's property and the applicator did not stay 250 feet away from the
+             complainants property during application.
+                Submitted By:                     Adam Brockman
+                Role:                             Investigator
+
+  01/08/2025 Disposition Summary
+             Kelsey Pierce Gettelfinger was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to
+             follow label directions regarding drift management. A civil penalty in the amount of $1,000.00 was assessed for this violation
+             pursuant to I.C. 15-16-5-66(d)(10). Consideration was given to the fact there was an adverse effect and a restricted use pesticide
+             was involved.
+                Submitted By:                     George Saxton
+                Role:                             Compliance Officer
+
+
+Chronology of Events
+  05/03/2024 Intake Referral Filed
+                 Complainant stated a herbicide application made to an adjacent farm field on April 25, 2024, injured his ornamentals.
+                Original Event:                   Intake Referral (Pesticide) #3372
+                Complainant:                      Chris Zink
+                Respondent:                       Michael Stephen Gettelfinger
+                Submitted By:                     Joseph D. Becovitz
+                Assigned To:                      Adam Brockman
+
+  05/03/2024 Case Created
+             Original Event:                      Case PS24-0093
+             Submitted By:                        Joseph D. Becovitz
+             Assigned To:                         Adam Brockman
+
+  05/06/2024 Investigator Met with Complainant
+                Photographs
+                    Photographs taken from the complainant property.
+                     Attachments
+
+
+
+
+                             File 145947        File 145948          File 145949          File 145950         File 145951       File 145952
+
+
+
+
+                             File 145953        File 145954          File 145955          File 145956         File 145957       File 145958
+
+
+
+
+                             File 145959        File 145960          File 145961          File 145962         File 145963       File 145964
+
+
+
+
+                                                                                          File 145968; IMG 4575     File 145969; IMG 4576
+                             File 145965        File 145966          File 145967                  File 145968               File 145969
+
+                             File 145970; IMG 4577      File 145971; IMG 4578         File 145973; IMG 4579     File 145974; IMG 4580
+                                     File 145970                File 145971                   File 145973               File 145974
+                             File 145975; IMG 4581      File 145977; IMG 4582         File 145978; IMG 4583     File 145979; IMG 4584
+                                     File 145975                File 145977                   File 145978               File 145979
+
+                             File 145980; IMG 4585      File 145981; IMG 4586         File 145982; IMG 4587     File 145983; IMG 4588
+                                     File 145980                File 145981                   File 145982               File 145983
+
+                             File 145984; IMG 4589      File 145985; IMG 4590         File 145986; IMG 4591     File 145987; IMG 4592
+                                     File 145984                File 145985                   File 145986               File 145987
+                             File 145988; IMG 4593      File 145989; IMG 4594
+                                     File 145988                File 145989
+
+           Original Event:                 Investigation Activity (Pesticide) #7259
+           Subject:                        Chris Zink
+           Submitted By:                   Adam Brockman
+
+05/06/2024 Residue Samples Collected
+           Original Event:         Residue Collection #296903 (24-4-0822 3)
+           Client:                 Chris Zink
+           Submitted By:           Adam Brockman
+           Sample:                 24-4-0822 3 | Soil; Grab; 2-4"; Target
+           Sample:                 24-4-0823 4 | Veg; Grab; Target
+           Sample:                 24-4-0824 7 | Soil; Comp; 2-4"; OFF-T, Grad1, 10yd N
+           Sample:                 24-4-0825 2 | Veg; Comp; OFF-T, Grad1, 10yd N
+           Sample:                 24-4-0826 8 | Veg; Comp; OFF-T, Grad2, 40yd N
+           Sample:                 24-4-0827 5 | Veg; Comp; OFF-T, Grad3, 110yd N
+           Sample:                 24-4-0828 1 | Veg; Ctrl; OFF-T
+           Sample:                 24-4-0829 9 | Swab (Acetone); Trip Blank
+           Sample:                 24-4-0830 9 | Swab (Acetone); Grab; OFF-T, S
+           Sample:                 24-4-0831 3 | Swab (Acetone); Grab; OFF-T, E
+           Sample:                 24-4-0832 1 | Swab (Acetone); Grab; OFF-T, W
+           Sample:                 24-4-0833 2 | Swab (Acetone); Grab; OFF-T, N
+
+05/06/2024 Notice of Inspection Issued
+           Original Event:              Notice of Inspection #2148
+           Client:                      Chris Zink
+           Firm Representative:         Chris Zink
+           Submitted By:                Adam Brockman
+           Attachments:                 File 145990; Ps24-0093.pdf
+                                           https://ocm.oisc.purdue.edu/p/f/i/6Qy/1fct/1ff1/BYG/aNgOBkeFtKjgFOPssykOgOidUZJ2mFB
+                                               W1HZqkeKvyys-
+
+
+05/06/2024 External Lab Sample Collected
+           Original Event:          External Lab Sample Collection #300993 (X24-18F919)
+           Client:                  Chris Zink
+           Submitted By:            Adam Brockman
+           Lab:                     Purdue Plant and Pest Diagnostic Laboratory
+           Sample:                  X24-18F919 | Various species of plants and trees submitted.
+           Attachments:             File 148551; PPDL.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qy/1fct/1giJ/CDZ/hQUGvKHwXk5v6pq8MbHvbWuqRPrkq
+                                           NBpAducecrhAHI-
+
+
+05/06/2024 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #815
+           Submitted By:             Adam Brockman
+           Target Analyte:           AQUESTA FR
+           Target Analyte:           ALLIGARE 2,4-D LV 6
+           Target Analyte:           AGSAVER BIFENTHRIN 2EC
+           PPLS Labels:              081927-00039-20210625.pdf
+                                       https://www3.epa.gov/pesticides/chem_search/ppls/081927-00039-20210625.pdf
+
+                                        083772-00002-20100127.pdf
+                                          https://www3.epa.gov/pesticides/chem_search/ppls/083772-00002-20100127.pdf
+
+                                        091234-00041-20180727.pdf
+                                          https://www3.epa.gov/pesticides/chem_search/ppls/091234-00041-20180727.pdf
+
+           Attachments:                 File 161277; PII.pdf
+                                           https://ocm.oisc.purdue.edu/p/f/i/6Qy/1fct/1feY/FXf/p._JpNsKRUEjIBD3wIF2NOZ4ZwUFqlI3S
+                                               QWs4Z2Hb9Q-
+
+
+06/05/2024 Received External Lab Report
+           Original Event:          External Lab Report #300994 (X24-18F919)
+           Submitted By:            Adam Brockman
+           Sample:                  X24-18F919
+           Attachments:             File 148552; FinalReport_Adam Brockman.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qy/1fct/1giK/CE0/9E0oMfKP4JIuyB7A4hD.RFxdbOsF0C3
+                                           UVmAJPuBYrsg-
+
+
+10/14/2024 Received Residue Lab Report Current
+            First Page of Lab Report
+
+
+
+
+            Original Event:                   Residue Lab Report #311703 (296903-R2749)
+            Submitted By:                     SYSTEM
+            Lab Report:                       Lab Report 296903-R2749.pdf
+
+11/25/2024 New Respondent Identified
+           Original Event:         Investigation Change #608
+           Respondent:             Kelsey Pierce Gettelfinger
+           Submitted By:           Adam Brockman
+
+12/19/2024 Investigation Activity
+            Records
+                 Diagram of where samples were taken.
+                       Attachments
+
+
+
+
+                                File 161772
+
+            Original Event:                   Investigation Activity (Pesticide) #8059
+            Submitted By:                     Adam Brockman
+
+12/19/2024 Wind Data Researched
+              Weather data from date of application, weather from Clark Regional is inconclusive. Weather data from the other two stations
+              are inconsistent with what the applicator provided.
+            French Lick Municipal Airport
+                 French Lick, Indiana (35 miles W of site)
+                 Time Direction Speed (mph)
+                 19:55 NE          10
+            Virgil Grissom
+                 Bedford, Indiana (30 miles NW of site)
+                 Time Direction Speed (mph)
+                 19:55 E           5.7
+
+            Clark Regional Airport
+                 Sellersburg, Indiana (25 miles SW of site)
+            Attachments
+                 File 161774; asos bedford.txt
+                    https://ocm.oisc.purdue.edu/p/f/i/6Qy/1fct/1kwo/G5g/UkzzfEmY11pK..eheJpmF0d1jbF4G6JT4Mh63j79yII-
+
+                 File 161773; asos french lick.txt
+                    https://ocm.oisc.purdue.edu/p/f/i/6Qy/1fct/1kwo/G5f/oNa48S9XAA6h1NRawljPFatWpkVqZSFPhl9nlDliv.g-
+
+                 File 161775; asos jefferson.txt
+                    https://ocm.oisc.purdue.edu/p/f/i/6Qy/1fct/1kwo/G5h/tcMcygg1FBmzJbAGshhfbTfMvPDOLF0vppHAEXXZh00-
+
+            Original Event:                   Wind Data #240
+            Submitted By:                     Adam Brockman
+            Date of Weather:                  04/25/2024
+
+12/19/2024 Investigation Activity
+            Records
+                 Attached label for 2,4-D.
+                       Attachments
+                           File 161781; 081927-00039-20210625.pdf
+                              https://ocm.oisc.purdue.edu/p/f/i/6Qy/1fct/1kwx/G5n/m_LNNfXISDssBvcnHktft11iVy4TOgzQgKOi439fQlM-
+
+            Original Event:                   Investigation Activity (Pesticide) #8061
+            Submitted By:                     Adam Brockman
+
+01/08/2025 Proposed Judgement; Civil Penalty Assessed
+            Civil Penalty
+                 Kelsey Pierce Gettelfinger was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure
+                 to follow label directions regarding drift management. A civil penalty in the amount of $1,000.00 was assessed for this
+                 violation pursuant to I.C. 15-16-5-66(d)(10). Consideration was given to the fact there was an adverse effect and a restricted
+                 use pesticide was involved.
+            Original Event:                   Judgement #1807
+            Primary:                          Kelsey Pierce Gettelfinger
+            Submitted By:                     George Saxton
+            Legal Citation:                   IC 15-16-5-65(2)
+            Penalty Amount:                   1000
+
+02/12/2025 Notice of Proposed Enforcement Mailed to Target
+           Original Event:          Outgoing Mail #3940
+           To:                      Kelsey Pierce Gettelfinger
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7022 2410 0002 6982 7170
+           Enclosed:                Notice of Proposed Enforcement
+           Attachments:             File 164142; PS24-0093 Proposed CIT-CP - Kelsey Pierce Gettelfinger 2-12-25.docx
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qy/1fct/1lkG/GHs/Sr9uYa4TynFr4hIhPeaEqIpwE2gfMdQE
+                                           UQuuaKZB72U-
+
+
+03/06/2025 Mail Confirmation Not Received for Target
+              According to USPS tracking, there was a delivery attempt on March 3, 2025. Certified mail is assumed to have not been
+              received.
+            Original Event:                   Compliance Receipt #2787
+            Subject:                          Kelsey Pierce Gettelfinger
+            Submitted By:                     Jacob A. Hatfield
+            USPS:                             7022 2410 0002 6982 7170
+            Attachments:                      File 165543; CM 7022 2410 0002 6982 7170 - Kelsey Pierce Gettelfinger - PS24-0093 - USPS
+                                                   Tracking Delivery Attempt 3-4-2025.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qy/1fct/1lSR/H43/liQtOnkyuHfYP6f2yJA8h8Y0sfGRPQaK.I
+                                                      bOwRD3Ro8-
+
+
+03/06/2025 Mail Confirmation Assumed for Target
+              As of March 6, 2025, regular mail has not been returned to OISC. It is assumed to have been received.
+             Original Event:                  Compliance Receipt #2788
+             Subject:                         Kelsey Pierce Gettelfinger
+             Submitted By:                    Jacob A. Hatfield
+
+03/06/2025 Judgement; Civil Penalty Assessed
+             Civil Penalty
+                 Kelsey Pierce Gettelfinger was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure
+                 to follow label directions regarding drift management. A civil penalty in the amount of $1,000.00 was assessed for this
+                 violation pursuant to I.C. 15-16-5-66(d)(10). Consideration was given to the fact there was an adverse effect and a restricted
+                 use pesticide was involved.
+             Original Event:                  Judgement #1889
+             Primary:                         Kelsey Pierce Gettelfinger
+             Submitted By:                    George Saxton
+             Legal Citation:                  IC 15-16-5-65(2)
+             Penalty Amount:                  1000
+
+03/12/2025 Notice of Enforcement Mailed to Target
+           Original Event:         Outgoing Mail #4052
+           To:                     Kelsey Pierce Gettelfinger
+           Submitted By:           Jacob A. Hatfield
+           USPS:                   7020 3160 0001 0012 6384
+           Enclosed:               Notice of Enforcement
+           Attachments:            File 165883; PS24-0093 Final CIT-CP - Kelsey Pierce Gettelfinger 3-12-25.docx
+                                      https://ocm.oisc.purdue.edu/p/f/i/6Qy/1fct/1m2e/H9x/.vaSbRe4nV8GRUy.FdNQE3WmEj28nJ
+                                          kGBdL_CyZgbbM-
+
+
+03/19/2025 Received Mail Confirmation for Target
+              The certified mail card has not been returned to OISC. According to USPS tracking, it was delivered on March 19, 2025;
+              therefore, it is assumed to have been received.
+             Original Event:                  Compliance Receipt #2849
+             Subject:                         Kelsey Pierce Gettelfinger
+             Submitted By:                    Jacob A. Hatfield
+             USPS:                            7020 3160 0001 0012 6384
+             Received:                        03/19/2025
+             Attachments:                     File 168118; CM 7020 3160 0001 0012 6384 - Kelsey Pierce Gettelfinger - PS24-0093 - USPS
+                                                   Tracking Delivered on 3-19-2025.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6Qy/1fct/1mQ0/HJA/qTCduXP2WRxuKTwpXjXvEDaEpBkrT
+                                                      ny3dLWtfGTNQGE-
+
+
+04/14/2025 Mail Confirmation Assumed for Target
+              As of April 14, 2025, regular mail has not been returned to OISC. It is assumed to have been received.
+             Original Event:                  Compliance Receipt #2850
+             Subject:                         Kelsey Pierce Gettelfinger
+             Submitted By:                    Jacob A. Hatfield
+
+04/14/2025 Received Penalty Payment for Target
+           Original Event:         Compliance Receipt #2851
+           Subject:                Kelsey Pierce Gettelfinger
+           Submitted By:           Jacob A. Hatfield
+           Payment Expected:       $1,000.00
+           Payment Received:       $1,000.00
+           Attachments:            File 168143; PS24-0093 - Kelsey Pierce Gettelfinger - CP Received 4-14-2025.pdf
+                                      https://ocm.oisc.purdue.edu/p/f/i/6Qy/1fct/1mQW/HJZ/gCscmm1ypBA754bkgHBoe.jkGraCZ
+                                          aCrrXK7ZNBUVls-
+
+
+04/14/2025 Notice of Case Closure Mailed to Complainant
+           Original Event:          Outgoing Mail #4149
+           To:                      Chris Zink
+           Submitted By:            Jacob A. Hatfield
+           Enclosed:                Notice of Case Closure
+           Attachments:             File 168144; PS24-0093 - Chris Zink - Case Closed Letter 4-14-2025.docx
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qy/1fct/1mQY/HK0/_ArlerriB.cxQLVhe9bwc1hv0z7Cxp55a
+                                           70pC8kISF0-
+
+
+04/14/2025 Notice of Case Closure Mailed to Farmer
+             Original Event:              Outgoing Mail #4150
+             To:                          Michael Stephen Gettelfinger
+             Submitted By:                Jacob A. Hatfield
+             Enclosed:                    Notice of Case Closure
+             Attachments:                 File 168146; PS24-0093 - Michael S. Gettelfinger - Case Closed Letter 4-14-2025.docx
+                                             https://ocm.oisc.purdue.edu/p/f/i/6Qy/1fct/1mR1/HK2/pmY3pcRXjYZy74vI9Hdp5yYEcmn_b2
+                                                 QCmSXia.bwmnM-
+
+
+  04/14/2025 Notice of Case Closure Mailed to Target
+             Original Event:          Outgoing Mail #4151
+             To:                      Kelsey Pierce Gettelfinger
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 168147; PS24-0093 - Kelsey P. Gettelfinger - Case Closed Letter 4-14-2025.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6Qy/1fct/1mR2/HK3/L_mWi1jASv.ym_rUnZcP6iWwTTl04zcj
+                                             V3ieka_lJTQ-
+
+
+
+Chain of Custody
+  05/06/2024 Sample 24-4-0822 3
+             Original Event:              Chain of Custody #12105 (24-4-0822 3)
+             05/06/2024 10:00:            Sample Collected by Adam Brockman (Intact)
+             05/08/2024 10:33:            Sample Delivered to Kylo (Intact)
+             05/09/2024 12:59:            Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/06/2024 Sample 24-4-0823 4
+             Original Event:              Chain of Custody #12106 (24-4-0823 4)
+             05/06/2024 10:00:            Sample Collected by Adam Brockman (Intact)
+             05/08/2024 10:33:            Sample Delivered to Kylo (Intact)
+             05/09/2024 12:59:            Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/06/2024 Sample 24-4-0824 7
+             Original Event:              Chain of Custody #12107 (24-4-0824 7)
+             05/06/2024 10:00:            Sample Collected by Adam Brockman (Intact)
+             05/08/2024 10:33:            Sample Delivered to Kylo (Intact)
+             05/09/2024 12:59:            Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/06/2024 Sample 24-4-0825 2
+             Original Event:              Chain of Custody #12108 (24-4-0825 2)
+             05/06/2024 10:00:            Sample Collected by Adam Brockman (Intact)
+             05/08/2024 10:33:            Sample Delivered to Kylo (Intact)
+             05/09/2024 12:59:            Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/06/2024 Sample 24-4-0826 8
+             Original Event:              Chain of Custody #12109 (24-4-0826 8)
+             05/06/2024 10:00:            Sample Collected by Adam Brockman (Intact)
+             05/08/2024 10:33:            Sample Delivered to Kylo (Intact)
+             05/09/2024 12:59:            Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/06/2024 Sample 24-4-0827 5
+             Original Event:              Chain of Custody #12110 (24-4-0827 5)
+             05/06/2024 10:00:            Sample Collected by Adam Brockman (Intact)
+             05/08/2024 10:33:            Sample Delivered to Kylo (Intact)
+             05/09/2024 12:59:            Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/06/2024 Sample 24-4-0828 1
+             Original Event:              Chain of Custody #12111 (24-4-0828 1)
+             05/06/2024 10:00:            Sample Collected by Adam Brockman (Intact)
+             05/08/2024 10:33:            Sample Delivered to Kylo (Intact)
+             05/09/2024 12:59:            Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/06/2024 Sample 24-4-0829 9
+             Original Event:              Chain of Custody #12112 (24-4-0829 9)
+             05/06/2024 10:00:            Sample Collected by Adam Brockman (Intact)
+             05/08/2024 10:33:            Sample Delivered to Kylo (Intact)
+             05/09/2024 12:59:            Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/06/2024 Sample 24-4-0830 9
+             Original Event:                   Chain of Custody #12113 (24-4-0830 9)
+             05/06/2024 10:00:                 Sample Collected by Adam Brockman (Intact)
+             05/08/2024 10:33:                 Sample Delivered to Kylo (Intact)
+             05/09/2024 12:59:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/06/2024 Sample 24-4-0831 3
+             Original Event:                   Chain of Custody #12114 (24-4-0831 3)
+             05/06/2024 10:00:                 Sample Collected by Adam Brockman (Intact)
+             05/08/2024 10:33:                 Sample Delivered to Kylo (Intact)
+             05/09/2024 12:59:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/07/2024 Sample 24-4-0832 1
+             Original Event:                   Chain of Custody #12140 (24-4-0832 1)
+             05/06/2024 10:00:                 Sample Collected by Adam Brockman (Intact)
+             05/08/2024 10:33:                 Sample Delivered to Kylo (Intact)
+             05/09/2024 12:59:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/06/2024 Sample 24-4-0833 2
+             Original Event:                   Chain of Custody #12115 (24-4-0833 2)
+             05/06/2024 10:00:                 Sample Collected by Adam Brockman (Intact)
+             05/08/2024 10:33:                 Sample Delivered to Kylo (Intact)
+             05/09/2024 12:59:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 11/17/2026)
+No holds found
+
+
+                 This record was generated on November 17, 2026, 03:51 PM EST. Information displayed may contain errors or omissions.
+                                  Official records may only be obtained directly from the Office of Indiana State Chemist.
+

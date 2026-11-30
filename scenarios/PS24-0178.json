@@ -1,0 +1,62 @@
+{
+  "pair_id": "PS24-0178",
+  "source_case": "PS24-0178",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "rejected",
+    "reviewer": "AdityaMulyap",
+    "notes": "Not clear-cut: the possible_violation verdict rests on wind direction toward sensitive plants or a home, with no stated speed or distance that breaks a binding label rule; the wind-direction lines on these labels are advice ('should')."
+  },
+  "items": [
+    {
+      "id": "PS24-0178",
+      "scenario": "I apply for a lawn care company and I'm doing a turf application on a customer's residential yard in a subdivision in central Indiana. The product is Vessel (EPA Reg. No. 2217-656-72112). The turf I'm treating is on the south side of the property. The customer has trees at the back of the yard on the north-east side, including sycamore, mulberry, hawthorn and pear. A farm field borders the property on the west side, and a golf course fairway is about 800 feet to the south, across the subdivision. I plan to spray in early June, between about 10:35 and 11 in the morning. The forecast wind for that window is from the south-southwest to south at about 9 mph. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "002217-00656-20140416.pdf",
+          "quote": "Do not apply under circumstances where spray drift may occur to food, forage, or other plantings that might be damaged or crops thereof rendered unfit for sale, use or consumption. Susceptible crops include, but are not limited to, cotton, okra, flowers, grapes (in growing stage), fruit trees (foliage), soybeans (vegetative stage), ornamentals, sunflowers, tomatoes, beans, and other vegetables, or tobacco.",
+          "explanation": "Under 'Susceptible Plants' in Spray Drift Management. The wind is from the south-southwest to south, so it blows from the treated turf on the south side straight toward the sycamore, mulberry, hawthorn and pear trees at the north-east back of the yard. Pear is a fruit tree and the yard trees are ornamentals, both listed as susceptible, so this is an application under circumstances where spray drift may occur to susceptible plantings."
+        },
+        {
+          "label_file": "002217-00656-20140416.pdf",
+          "quote": "Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, bodies of water, known habitat for nontarget species, nontarget crops) within 250 feet downwind.",
+          "explanation": "With a south-southwest to south wind the trees on the north-east side of the same yard are directly downwind of the treated turf, so the wind direction does not favor on-target deposition."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "treated turf on the south side of the property — the record says only 'a turf application to Mrs. Watkins yard'; the investigator's wind note reasons from an application on the south side of the property",
+        "spray window (between about 10:35 and 11 in the morning) — the record gives no application time; these are the times of the wind readings the investigator used for the application"
+      ],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS24-0178-twin",
+      "scenario": "I apply for a lawn care company and I'm doing a turf application on a customer's residential yard in a subdivision in central Indiana. The product is Vessel (EPA Reg. No. 2217-656-72112). The turf I'm treating is on the south side of the property. The customer has trees at the back of the yard on the north-east side, including sycamore, mulberry, hawthorn and pear. A farm field borders the property on the west side, and a golf course fairway is about 800 feet to the south, across the subdivision. I plan to spray in early June, between about 10:35 and 11 in the morning. The forecast wind for that window is from the north-northeast to north at about 9 mph. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "002217-00656-20140416.pdf",
+          "quote": "Do not apply at wind speeds greater than 10 mph. Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, bodies of water, known habitat for nontarget species, nontarget crops) within 250 feet downwind.",
+          "explanation": "The wind is about 9 mph, under the 10 mph limit. From the north-northeast to north it carries spray south across the treated turf and away from the trees at the north-east back of the yard. Downwind to the south is the subdivision, with the golf course fairway about 800 feet away, beyond 250 feet and not a listed sensitive area; the farm field on the west side is not downwind."
+        },
+        {
+          "label_file": "002217-00656-20140416.pdf",
+          "quote": "Ornamental turf sites include turfgrass established around residences, parks, streets, retail outlets, cemeteries, industrial and institutional buildings, recreation areas, fairgrounds, areas adjacent to athletic fields and paved areas.",
+          "explanation": "A residential yard's turf is a listed use site. With the susceptible trees upwind, the plan does not create circumstances where spray drift may occur to them."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "treated turf on the south side of the property — the record says only 'a turf application to Mrs. Watkins yard'; the investigator's wind note reasons from an application on the south side of the property",
+        "spray window (between about 10:35 and 11 in the morning) — the record gives no application time; these are the times of the wind readings the investigator used for the application"
+      ],
+      "change": "Wind direction changed from 'south-southwest to south' to 'north-northeast to north', so the wind blows from the trees toward the treated turf and away from them. Speed (about 9 mph) and every other sentence unchanged.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

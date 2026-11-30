@@ -1,0 +1,65 @@
+{
+  "pair_id": "PS24-0165",
+  "source_case": "PS24-0165",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "approved",
+    "reviewer": "AdityaMulyap",
+    "notes": "Approved after Opus pre-review."
+  },
+  "items": [
+    {
+      "id": "PS24-0165",
+      "scenario": "I'm a registered technician with a farm cooperative, working under a supervising certified applicator, and a farmer has hired us to spray his corn field in a rural part of central Indiana. The tank mix is Atrazine 4L (EPA Reg. No. 1381-158) at 1 qt/A, Incinerate (EPA Reg. No. 100-1131-1381) at 4 oz/A, Roundup PowerMAX 3 (EPA Reg. No. 524-659) at 30 oz/A and Zidua SC (EPA Reg. No. 7969-374) at 4 oz/A, with Class Act NG at 24 oz/A and InterLock at 3 oz/A as adjuvants. I plan to spray in late May from 10:06 to 10:46 in the morning. The forecast is 67°F with a southeast wind at 12 mph at the start and 69°F with a southeast wind at 11 mph by the end. A neighbor's home and yard, with fruit trees, borders the field on its northwest side. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "007969-00374-20240423.pdf",
+          "quote": "DO NOT apply when wind speeds exceed 10 miles per hour at the application site.",
+          "explanation": "Zidua SC (Mandatory Spray Drift Management) gives this limit for both aerial and ground applications. The forecast southeast wind of 12 mph at the start and 11 mph at the end is above 10 mph, so spraying the Zidua SC tank mix as planned would go against the label whatever the equipment."
+        },
+        {
+          "label_file": "000524-00659-20200317.pdf",
+          "quote": "Apply this product only when the potential for drift to adjacent sensitive areas (e.g., residential areas, bodies of water, known habitat for threatened or endangered species, non-target crops) is minimal (e.g., when wind is blowing away from a sensitive area).",
+          "explanation": "Roundup PowerMAX 3 (Sensitive Areas): a southeast wind blows toward the northwest, straight at the neighbor's home and yard that border the field on that side, so the wind is blowing toward an adjacent residential area rather than away from it."
+        },
+        {
+          "label_file": "000100-01131-20180313.pdf",
+          "quote": "Do not apply when wind speeds exceed 10 miles per hour at the application site.",
+          "explanation": "Incinerate is a supplemental distributor product of EPA Reg. No. 100-1131 (Callisto). Under its Ground Boom Applications drift rules the 11-12 mph wind is above the 10 mph limit as well."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "home's direction from the field (northwest side) - the record says the field wraps around the neighbor's property and that the wind blew toward the property during the application, but gives no compass direction for the home"
+      ],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS24-0165-twin",
+      "scenario": "I'm a registered technician with a farm cooperative, working under a supervising certified applicator, and a farmer has hired us to spray his corn field in a rural part of central Indiana. The tank mix is Atrazine 4L (EPA Reg. No. 1381-158) at 1 qt/A, Incinerate (EPA Reg. No. 100-1131-1381) at 4 oz/A, Roundup PowerMAX 3 (EPA Reg. No. 524-659) at 30 oz/A and Zidua SC (EPA Reg. No. 7969-374) at 4 oz/A, with Class Act NG at 24 oz/A and InterLock at 3 oz/A as adjuvants. I plan to spray in late May from 10:06 to 10:46 in the morning. The forecast is 67°F with a southeast wind at 9 mph at the start and 69°F with a southeast wind at 8 mph by the end. A neighbor's home and yard, with fruit trees, borders the field on its southeast side. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "007969-00374-20240423.pdf",
+          "quote": "DO NOT apply when wind speeds exceed 10 miles per hour at the application site.",
+          "explanation": "Zidua SC sets a 10 mph limit for aerial and ground applications; the planned 9 mph and 8 mph winds are within it. The same 10 mph limit in the Atrazine 4L and Incinerate (Callisto) ground drift rules is also met."
+        },
+        {
+          "label_file": "000524-00659-20200317.pdf",
+          "quote": "Apply this product only when the potential for drift to adjacent sensitive areas (e.g., residential areas, bodies of water, known habitat for threatened or endangered species, non-target crops) is minimal (e.g., when wind is blowing away from a sensitive area).",
+          "explanation": "Roundup PowerMAX 3 (Sensitive Areas): the neighbor's home is on the southeast side of the field and the wind comes from the southeast, so spray moves northwest, away from the home. The stated corn site and rates raise no other binding conflict, so the plan is allowed."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "home's direction from the field (southeast side, the declared change) - the record says the field wraps around the neighbor's property but gives no compass direction for the home"
+      ],
+      "change": "Two decisive facts changed: the wind speed was lowered from 12 mph (start) and 11 mph (end) to 9 mph and 8 mph, and the neighbor's home was moved from the northwest side of the field to the southeast side, so the southeast wind blows away from it. Everything else is unchanged.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

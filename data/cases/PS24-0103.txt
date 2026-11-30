@@ -1,0 +1,444 @@
+                       This record was generated on November 17, 2026, 03:51 PM EST. Information displayed may contain errors or omissions.
+                                        Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS24-0103
+    Agency         Office of Indiana State Chemist
+
+  Department       Pesticide
+
+   Originated      05/07/2024
+
+  Assigned To      Adam Brockman
+
+     Status        Closed
+
+
+Involved Parties
+              Complainant                Tracey Bledsoe
+                                         Shelbyville, IN 46176
+
+              Respondent                 Michael C Mccain
+                                         Edinburgh, IN 46124
+
+                   -                     INCIDENTAL Dave Crisler
+                                         Shelbyville, IN 46176
+
+
+
+Overviews
+  01/06/2025 Investigation Summary
+             Review of this case shows that McCain did this application while the winds were blowing toward multiple residence from the
+             south at 20 mph according to his PII. I also confirmed this with three weather stations that all had winds coming from the south at
+             13.8, 11.5, and 14.9 mph. According to the Verdict label, which states: Apply this product only when the potential for drift to
+             adjacent nontarget areas is minimal (e.g. when the wind is 10 MPH or less and is blowing away from nontarget areas). This is
+             violation of the Verdict label. The gradient from my samples supports these findings as well as the adverse effect I found
+             throughout the complainant's property.
+                Submitted By:                        Adam Brockman
+                Role:                                Investigator
+                Drift:                               Confirmed
+
+  01/08/2025 Disposition Summary
+             Michael C McCain was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow
+             label directions regarding drift management. A civil penalty in the amount of $500.00 was assessed for this violation pursuant to
+             I.C. 15-16-5-66(C)(6). Consideration was given to the fact a general use pesticide was involved with adverse effect. However, the
+             civil penalty was reduced to $300.00. Consideration was given to the fact Michael C McCain cooperated during the investigation
+             and corrective action was taken.
+                Submitted By:                        George Saxton
+                Role:                                Compliance Officer
+
+
+Chronology of Events
+  05/07/2024 Intake Referral Filed
+                 Complainant stated a herbicide application made to an adjacent farm field on April 28, 2024, injured ornamentals on her
+                 property.
+                Original Event:                      Intake Referral (Pesticide) #3382
+                Complainant:                         Tracey Bledsoe
+                Respondent:                          Unknown
+                Submitted By:                        Joseph D. Becovitz
+                Assigned To:                         Adam Brockman
+
+  05/07/2024 Case Created
+             Original Event:                         Case PS24-0103
+             Submitted By:                           Joseph D. Becovitz
+             Assigned To:                            Adam Brockman
+05/13/2024 New Respondent Identified
+           Original Event:         Investigation Change #484
+           Respondent:             Michael C Mccain
+           Submitted By:           Adam Brockman
+
+05/14/2024 Residue Samples Collected
+           Original Event:         Residue Collection #297651 (24-4-0835 0)
+           Client:                 Tracey Bledsoe
+           Submitted By:           Adam Brockman
+           Sample:                 24-4-0835 0 | Soil; Comp; 2-4"; Target
+           Sample:                 24-4-0836 6 | Veg; Comp; Target
+
+05/14/2024 Residue Samples Collected
+           Original Event:         Residue Collection #297662 (24-4-0837 8)
+           Client:                 Tracey Bledsoe
+           Submitted By:           Adam Brockman
+           Sample:                 24-4-0837 8 | Soil; Grab; 2-4"; OFF-T, Grad1, 15yd N
+           Sample:                 24-4-0838 4 | Veg; Grab; OFF-T, Grad1, 15yd N
+           Sample:                 24-4-0839 7 | Veg; Grab; OFF-T, Grad2, 55yd N
+           Sample:                 24-4-0840 2 | Veg; Grab; OFF-T, Grad3, 110yd N
+           Sample:                 24-4-0841 8 | Veg; Ctrl; OFF-T
+
+05/14/2024 INCIDENTAL Residue Samples Collected
+           Original Event:        Residue Collection #297714 (24-4-0842 5)
+           Linked From:           Residue Collection #297651 (24-4-0835 0)
+           Client:                Dave Crisler
+           Submitted By:          Adam Brockman
+           Sample:                24-4-0842 5 | Soil; Grab; 2-4"; OFF-T, Grad1, 15yd N
+           Sample:                24-4-0843 9 | Veg; Comp; OFF-T, Grad1, 15yd N
+           Sample:                24-4-0844 1 | Veg; Comp; OFF-T, Grad2, 65yd N
+           Sample:                24-4-0845 6 | Veg; Comp; OFF-T, Grad3, 115yd N
+           Sample:                24-4-0846 0 | Veg; Ctrl; OFF-T
+
+05/14/2024 Investigator Met with Complainant
+           Photographs
+               Photos taken from complainants property.
+                     Attachments
+
+
+
+
+                             File 146500        File 146501          File 146502      File 146503    File 146505          File 146506
+
+
+
+
+                             File 146507        File 146508          File 146509      File 146510    File 146511          File 146512
+
+
+
+
+                             File 146513        File 146514          File 146515      File 146516    File 146517          File 146519
+
+
+
+
+                             File 146520        File 146522          File 146523      File 146524    File 146525          File 146526
+
+
+
+
+                             File 146527        File 146528          File 146529      File 146530
+
+           Original Event:                 Investigation Activity (Pesticide) #7288
+           Subject:                        Tracey Bledsoe
+           Submitted By:                   Adam Brockman
+
+05/14/2024 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #2169
+           Client:                   Tracey Bledsoe
+           Firm Representative:      Tracey Bledsoe
+           Submitted By:             Adam Brockman
+           Attachments:              File 146553; Bledsoe.pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6Qy/1fh3/1fsw/C7L/ZlhD7x7_DZGrK14FGeKGdGlCzxBHbIL
+                                            _V31WlP3O1pE-
+
+
+05/14/2024 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #822
+           Submitted By:             Adam Brockman
+           Target Analyte:           VERDICT POWERED BY KIXOR HERBICIDE
+           Target Analyte:           Power max
+           PPLS Labels:              000524-00659-20200317.pdf
+                                       https://www3.epa.gov/pesticides/chem_search/ppls/000524-00659-20200317.pdf
+
+                                           007969-00279-20180504.pdf
+                                             https://www3.epa.gov/pesticides/chem_search/ppls/007969-00279-20180504.pdf
+
+
+05/14/2024 Lab Advised of Target Analytes
+           Original Event:             Residue Collections Follow Up #823
+           Submitted By:               Adam Brockman
+           Target Analyte:             Verdict
+           Target Analyte:             Power Max
+           PPLS Labels:                000524-00659-20200317.pdf
+                                         https://www3.epa.gov/pesticides/chem_search/ppls/000524-00659-20200317.pdf
+
+                                       007969-00279-20180504.pdf
+                                         https://www3.epa.gov/pesticides/chem_search/ppls/007969-00279-20180504.pdf
+
+
+05/14/2024 INCIDENTAL Lab Advised of Target Analytes
+           Original Event:         Residue Collections Follow Up #824
+           Linked From:            Residue Collection #297651 (24-4-0835 0)
+           Submitted By:           Adam Brockman
+           Target Analyte:         Product Name VERDICT POWERED
+           Target Analyte:         ROUNDUP POWERMAX 3 HERBICIDE
+           PPLS Labels:            007969-00279-20180504.pdf
+                                     https://www3.epa.gov/pesticides/chem_search/ppls/007969-00279-20180504.pdf
+
+           Attachments:                File 150322; shelbyville multi case.pdf
+                                          https://ocm.oisc.purdue.edu/p/f/i/6Qy/1fh3/1frW/D6y/dDXt9gdQbSQ0OpPlFeJenq1f1ayU.zlv7
+                                              Gsy1cqcwcQ-
+
+
+08/26/2024 Received Residue Lab Report Current
+           First Page of Lab Report
+
+
+
+
+           Original Event:             Residue Lab Report #308551 (297651-R2679)
+           Submitted By:               SYSTEM
+           Lab Report:                 Lab Report 297651-R2679.pdf
+
+10/30/2024 Received Residue Lab Report Current
+           First Page of Lab Report
+
+
+
+
+           Original Event:             Residue Lab Report #313009 (297662-R2804)
+           Submitted By:               SYSTEM
+           Lab Report:                 Lab Report 297662-R2804.pdf
+01/06/2025 Wind Data Researched
+              All wind data confirms what the applicator reported that the wind was blowing toward the complainants property at the time
+              of the application.
+            Shelbyville Municipal Airport
+                 Shelbyville, Indiana (11 miles NE of site)
+                 Time Direction Speed (mph)
+                 11:53 S           13.8
+
+            Columbus
+                 Columbus, Indiana (20 miles S of site)
+                 Time Direction Speed (mph)
+                 11:45 S           11.5
+
+            Bloomington
+                 Bloomington, Indiana (55 miles SW of site)
+                 Time Direction Speed (mph)
+                 11:53 S           14.9
+
+            Attachments
+                 File 161945; asos bloomington.txt
+                    https://ocm.oisc.purdue.edu/p/f/i/6Qy/1fh3/1kyx/G81/GMHSewOoixL7Inc2OtJ3embuOLM5G9FmPXkWl25YhNo-
+
+                 File 161946; asos columbus.txt
+                    https://ocm.oisc.purdue.edu/p/f/i/6Qy/1fh3/1kyx/G82/PBeoD9yyYHoO9AN8m8drx.m6B2YvjCg8caxE.JSXRPI-
+
+                 File 161947; asos shelbyville.txt
+                    https://ocm.oisc.purdue.edu/p/f/i/6Qy/1fh3/1kyx/G83/FpEh3wQ7AlaWyLcDlofEwvKg_3UdNkEDirmuU_x6Kbo-
+
+            Original Event:                    Wind Data #241
+            Submitted By:                      Adam Brockman
+            Date of Weather:                   04/28/2024
+
+01/06/2025 Investigation Activity
+            Records
+                 Diagram of where samples were collected.
+                       Attachments
+                           File 161948; final diagram.png
+                              https://ocm.oisc.purdue.edu/p/f/i/6Qy/1fh3/1kyB/G84/x0LfunPfayYc5pSGbgtaEzFr.ejXJvN1PUCIJbt4uSQ-
+
+            Original Event:                    Investigation Activity (Pesticide) #8076
+            Submitted By:                      Adam Brockman
+
+01/06/2025 Online Investigation Activity
+            Records
+                 Verdict label which was the herbicide used in this case.
+                       Attachments
+                           File 161949; 24 d.pdf
+                              https://ocm.oisc.purdue.edu/p/f/i/6Qy/1fh3/1kyC/G85/DvWTh4Jjw_AAlIDjva3s5iV7BNimo3NMdlNGy9ns_8w-
+
+            Original Event:                    Investigation Activity (Pesticide) #8077
+            Submitted By:                      Adam Brockman
+
+01/08/2025 Proposed Judgement; Civil Penalty Assessed
+            Civil Penalty
+                 Michael C McCain was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow
+                 label directions regarding drift management. A civil penalty in the amount of $500.00 was assessed for this violation pursuant
+                 to I.C. 15-16-5-66(C)(6). Consideration was given to the fact a general use pesticide was involved with adverse effect.
+                 However, the civil penalty was reduced to $300.00. Consideration was given to the fact Michael C McCain cooperated during
+                 the investigation and corrective action was taken.
+            Original Event:                    Judgement #1808
+            Primary:                           Michael C Mccain
+            Submitted By:                      George Saxton
+            Legal Citation:                    IC 15-16-5-65(2)
+            Penalty Amount:                    300
+
+02/12/2025 Notice of Proposed Enforcement Mailed to Target
+            Original Event:                  Outgoing Mail #3938
+            To:                              Michael C Mccain
+            Submitted By:                    Jacob A. Hatfield
+            USPS:                            7022 2410 0002 6982 7194
+            Enclosed:                        Notice of Proposed Enforcement
+            Attachments:                     File 164140; PS24-0103 Proposed CIT-CP Mitigated - Michael C. McCain 2-12-25.docx
+                                                https://ocm.oisc.purdue.edu/p/f/i/6Qy/1fh3/1lkE/GHq/ViGy32vZPEpb3QNgGycf0H6ExmWZE3
+                                                    vbNj.wb6rbpF0-
+
+
+02/20/2025 Received Mail Confirmation for Target
+           Original Event:          Compliance Receipt #2768
+           Subject:                 Michael C Mccain
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7022 2410 0002 6982 7194
+           Received:                02/20/2025
+           Attachments:             File 165215; CM 7022 2410 0002 6982 7194 - Michael C. McCain - PS24-0103 - Received 2-20-
+                                         2025.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qy/1fh3/1lKx/GYL/5jDESiPSErrAi1W1d.gJ2Rde9GWeRsrR
+                                           wPtGRiYZ0Yo-
+
+
+02/28/2025 Judgement; Civil Penalty Assessed
+            Civil Penalty
+                Michael C McCain was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow
+                label directions regarding drift management. A civil penalty in the amount of $500.00 was assessed for this violation pursuant
+                to I.C. 15-16-5-66(C)(6). Consideration was given to the fact a general use pesticide was involved with adverse effect.
+                However, the civil penalty was reduced to $300.00. Consideration was given to the fact Michael C McCain cooperated during
+                the investigation and corrective action was taken.
+            Original Event:                  Judgement #1875
+            Primary:                         Michael C Mccain
+            Submitted By:                    George Saxton
+            Legal Citation:                  IC 15-16-5-65(2)
+            Penalty Amount:                  300
+
+03/12/2025 Notice of Enforcement Mailed to Target
+           Original Event:         Outgoing Mail #4045
+           To:                     Michael C Mccain
+           Submitted By:           Jacob A. Hatfield
+           USPS:                   7022 2410 0002 6982 7477
+           Enclosed:               Notice of Enforcement
+           Attachments:            File 165862; PS24-0103 Final CIT-CP Mitigated - Michael C. McCain 3-12-25.docx
+                                      https://ocm.oisc.purdue.edu/p/f/i/6Qy/1fh3/1m1A/H9c/m7yrg1bwVYPuTINYsNTXnmr50zApa
+                                          Uc5o_lZwIFU7Mw-
+
+
+03/21/2025 Event Occurred
+              Michael McCain called to clarify the civil penalty amount due on cases PS24-0103 and PS24-0113. Both cases were from the
+              same application, therefore PS24-0113 was included on this case (PS24-0103). OISC should receive a $300.00 check from
+              Mr. McCain that covers both cases.
+            Original Event:                  Compliance Activity #2408
+            Primary:                         Michael C Mccain
+            Submitted By:                    Joni D. Herman
+            Stage:                           Disposition
+
+03/28/2025 Received Mail Confirmation for Target
+           Original Event:          Compliance Receipt #2842
+           Subject:                 Michael C Mccain
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7022 2410 0002 6982 7477
+           Received:                03/28/2025
+           Attachments:             File 167929; CM 7022 2410 0002 6982 7477 - Michael C. McCain - PS24-0103 - Received 3-28-
+                                         2025.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6Qy/1fh3/1mMg/HGx/BvGDXdZKLLfGdezX2H8yYHBA2Mn2
+                                           VPetwC.HhGTb0d4-
+
+
+04/01/2025 Received Penalty Payment for Target
+             Original Event:             Compliance Receipt #2825
+             Subject:                    Michael C Mccain
+             Submitted By:               Jacob A. Hatfield
+             Payment Expected:           $300.00
+             Payment Received:           $300.00
+             Attachments:                File 167384; PS24-0103 - Michael C. McCain - CP Received 4-1-2025.pdf
+                                            https://ocm.oisc.purdue.edu/p/f/i/6Qy/1fh3/1mu1/HxK/xU.J4JEgtBgkQDIwi6Z4oOuCUGty0rvj
+                                                mknY9q9bfks-
+
+
+  04/14/2025 Notice of Case Closure Mailed to Complainant
+             Original Event:          Outgoing Mail #4152
+             To:                      Tracey Bledsoe
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 168148; PS24-0103 - Tracey Bledsoe - Case Closed Letter 4-14-2025.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6Qy/1fh3/1mR3/HK4/m38qK9vdOAD61SiCTy1e0KC9lImMx
+                                             NC_mO5yc4a6cxI-
+
+
+  04/14/2025 Notice of Case Closure Mailed to Target
+             Original Event:          Outgoing Mail #4153
+             To:                      Michael C Mccain
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 168149; PS24-0103 - Michael C. McCain - Case Closed Letter 4-14-2025.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6Qy/1fh3/1mR4/HK5/3YbuRInEP3d_rCXAFNXlnfd0r0VKSxu
+                                             3_hgkPXkL76g-
+
+
+
+Chain of Custody
+  05/14/2024 Sample 24-4-0835 0
+             Original Event:             Chain of Custody #12315 (24-4-0835 0)
+             05/14/2024 09:00:           Sample Collected by Adam Brockman (Intact)
+             05/15/2024 08:37:           Sample Delivered to Kylo (Intact)
+             05/15/2024 10:26:           Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/14/2024 Sample 24-4-0836 6
+             Original Event:             Chain of Custody #12316 (24-4-0836 6)
+             05/14/2024 09:00:           Sample Collected by Adam Brockman (Intact)
+             05/15/2024 08:37:           Sample Delivered to Kylo (Intact)
+             05/15/2024 10:26:           Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/14/2024 Sample 24-4-0837 8
+             Original Event:             Chain of Custody #12317 (24-4-0837 8)
+             05/14/2024 08:00:           Sample Collected by Adam Brockman (Intact)
+             05/15/2024 08:38:           Sample Delivered to Kylo (Intact)
+             05/15/2024 09:24:           Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/14/2024 Sample 24-4-0838 4
+             Original Event:             Chain of Custody #12318 (24-4-0838 4)
+             05/14/2024 08:00:           Sample Collected by Adam Brockman (Intact)
+             05/15/2024 08:38:           Sample Delivered to Kylo (Intact)
+             05/15/2024 09:24:           Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/14/2024 Sample 24-4-0839 7
+             Original Event:             Chain of Custody #12319 (24-4-0839 7)
+             05/14/2024 08:00:           Sample Collected by Adam Brockman (Intact)
+             05/15/2024 08:38:           Sample Delivered to Kylo (Intact)
+             05/15/2024 09:24:           Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/14/2024 Sample 24-4-0840 2
+             Original Event:             Chain of Custody #12320 (24-4-0840 2)
+             05/14/2024 08:00:           Sample Collected by Adam Brockman (Intact)
+             05/15/2024 08:38:           Sample Delivered to Kylo (Intact)
+             05/15/2024 09:24:           Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/14/2024 Sample 24-4-0841 8
+             Original Event:                   Chain of Custody #12321 (24-4-0841 8)
+             05/14/2024 08:00:                 Sample Collected by Adam Brockman (Intact)
+             05/15/2024 08:38:                 Sample Delivered to Kylo (Intact)
+             05/15/2024 09:24:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/14/2024 Sample 24-4-0842 5
+             Original Event:                   Chain of Custody #12322 (24-4-0842 5)
+             05/14/2024 08:00:                 Sample Collected by Adam Brockman (Intact)
+             05/15/2024 08:39:                 Sample Delivered to Kylo (Intact)
+             05/15/2024 09:10:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/14/2024 Sample 24-4-0843 9
+             Original Event:                   Chain of Custody #12323 (24-4-0843 9)
+             05/14/2024 08:00:                 Sample Collected by Adam Brockman (Intact)
+             05/15/2024 08:39:                 Sample Delivered to Kylo (Intact)
+             05/15/2024 09:10:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/14/2024 Sample 24-4-0844 1
+             Original Event:                   Chain of Custody #12324 (24-4-0844 1)
+             05/14/2024 08:00:                 Sample Collected by Adam Brockman (Intact)
+             05/15/2024 08:39:                 Sample Delivered to Kylo (Intact)
+             05/15/2024 09:10:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/14/2024 Sample 24-4-0845 6
+             Original Event:                   Chain of Custody #12325 (24-4-0845 6)
+             05/14/2024 08:00:                 Sample Collected by Adam Brockman (Intact)
+             05/15/2024 08:39:                 Sample Delivered to Kylo (Intact)
+             05/15/2024 09:10:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  05/14/2024 Sample 24-4-0846 0
+             Original Event:                   Chain of Custody #12326 (24-4-0846 0)
+             05/14/2024 08:00:                 Sample Collected by Adam Brockman (Intact)
+             05/15/2024 08:39:                 Sample Delivered to Kylo (Intact)
+             05/15/2024 09:10:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 11/17/2026)
+No holds found
+
+
+                 This record was generated on November 17, 2026, 03:51 PM EST. Information displayed may contain errors or omissions.
+                                  Official records may only be obtained directly from the Office of Indiana State Chemist.
+

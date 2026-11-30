@@ -1,0 +1,438 @@
+                     This record was generated on November 30, 2026, 10:16 AM EST. Information displayed may contain errors or omissions.
+                                      Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS25-0304
+    Agency          Office of Indiana State Chemist
+
+  Department        Pesticide
+
+   Originated       09/29/2025
+
+  Assigned To       Dylan L. Mack
+
+     Status         Closed
+
+
+Involved Parties
+              Complainant              David Swartz
+                                       Pleasant Lake, IN 46779
+
+                 Farmer                Kevin Lynn Stockwell
+                                       Hudson, IN 46747
+
+                Applicator             Kyle Lynn Stockwell
+                                       Hudson, IN 46747
+
+
+
+Overviews
+  03/16/2026 Investigation Summary
+             On September 27, 2025, Dave Swartz contacted the Office of the Indiana State Chemist (OISC) alleging that neighboring farmer
+             Kevin Stockwell intentionally introduced pesticide into a drain tile in an effort to kill tree roots on Mr. Swartz's property. During
+             follow-up communications, Mr. Stockwell acknowledged that a bag of copper sulfate had been poured into a tile riser earlier in the
+             year by his son, Kyle Stockwell, in an attempt to address suspected root intrusion that they believed was contributing to flooding
+             in a field. On September 30, 2025, I, Investigator Mack, conducted an on-site inspection with Mr. Swartz, during which soil and
+             swab samples were collected. Laboratory analysis indicated a highly elevated copper concentration at the riser location
+             (3,190,000 ppb), consistent with direct deposition of copper sulfate; however, soil samples collected along the gradient showed
+             copper levels of 14,400 ppb at 40 yards and 10,600 ppb at 100 yards, both within established natural background levels of
+             10,000-30,000 ppb, with one intermediate sample at 75 yards measuring 216,000 ppb. Tree decline was observed throughout the
+             affected area, including locations where soil copper concentrations were within normal background levels, and did not correlate
+             consistently with elevated copper levels. Consultation with Purdue's Plant and Pest Diagnostic Laboratory indicated that
+             environmental factors, including prolonged wet soil conditions followed by drought stress, could not be ruled out as contributing
+             causes of the oak decline. Based on the spatial distribution of copper concentrations and site conditions, the findings do not
+             support uniform soil contamination at levels sufficient to account for the widespread tree injury. While a label violation was
+             identified due to the copper sulfate being applied to a site not listed on the product label, it cannot be scientifically determined
+             that the copper sulfate application was the cause of the tree mortality.
+                 Submitted By:                     Dylan L. Mack
+                 Role:                             Investigator
+
+  03/18/2026 Disposition Summary
+             Kyle Lynn Stockwell was warned for violation of section 65(3) of the Indiana Pesticide Use and Application Law for using an
+             improper pesticide product to treat roots in an agricultural drain tile. Consideration was given to the fact this was Mr. Stockwell's
+             first violation of a similar nature and the copper sulfate could not be proven to be the cause of the complainant's tree's health
+             decline.
+                 Submitted By:                     James M. Trimble
+                 Role:                             Compliance Officer
+
+
+Chronology of Events
+09/29/2025 Intake Referral Filed
+               On September 27, 2025 Dave Swartz contacted OISC to state that he believes the neighboring farmer, Kevin Stockwell has
+               intentionally put pesticide down the drain tile in an effort to kill the tree roots on Mr. Swartz's property. Mr. Swartz stated he
+               has noticed the tree decline over recent years. He has also noticed a blue substance in the drain tile on his property over the
+               last two years.
+             Original Event:                   Intake Referral (Pesticide) #3918
+             Complainant:                      David Swartz
+             Respondent:                       Kevin Lynn Stockwell
+             Submitted By:                     Garret A. Creason
+             Assigned To:                      Dylan L. Mack
+
+09/29/2025 Investigator Called Complainant
+             Photographs
+                  Spoke with complainant about the incident reported. Set up a time to visit the property on Tuesday 09/30/2025. He stated
+                  after a conversation with earlier in the year with respondent, Kevin Stockwell, the copper sulfate was poured into the riser
+                  sometime in March.
+                     Tile Riser (File 182831)
+
+
+
+
+          Original Event:                  Investigation Activity (Pesticide) #9247
+          Subject:                         David Swartz
+          Submitted By:                    Dylan L. Mack
+
+09/29/2025 Investigator Called Farmer
+          Photographs
+              Spoke with Respondent, Kevin Stockwell, who advised that he knew his son had poured a bag of Copper Sulfate down the
+              riser earlier in the year. Mr. Stockwell stated that his field was located south of Mr. Swartz and at the time he was dealing with
+              heavy flooding. He stated the use of the product was an attempt to clear any roots of vegetation that had penetrated the tile
+              and caused the blockage. Mr. Stockwell stated he has since capped the tile at the roadway and ran it south through his field
+              to a county ditch to avoid any further accusation of him killing Mr. Swartz's trees. Mr. Stockwell provided me with a label of
+              the product that was used via text message and EPA number 46923-4.
+                       Attachments
+                           File 182844; Label.pdf
+                              https://ocm.oisc.purdue.edu/p/f/i/6QL/1r1Q/1ra0/Lz6/5QxRJlXJZ_4NpI8fMmH3Jr5ifGMCJ65rys68ItUvBZ0-
+
+            Original Event:                    Investigation Activity (Pesticide) #9263
+            Subject:                           Kevin Lynn Stockwell
+            Submitted By:                      Dylan L. Mack
+
+09/29/2025 New Respondent Identified
+            Respondent Identified
+                 On September 29, 2025, Kevin Stockwell advised that his son, Kyle Stockwell, was the individual who poured the bag of
+                 copper sulfate into the tile in an attempt to address what they believed to be a root issue contributing to flooding in the field.
+            Original Event:                    Investigation Change #805
+            Respondent:                        Kyle Lynn Stockwell
+            Submitted By:                      Dylan L. Mack
+
+09/29/2025 Case Created
+           Original Event:                     Case PS25-0304
+           Submitted By:                       Garret A. Creason
+           Assigned To:                        Dylan L. Mack
+
+09/30/2025 Residue Samples Collected
+           Original Event:         Residue Collection #342597 (25-4-0995 3)
+           Client:                 David Swartz
+           Submitted By:           Dylan L. Mack
+           Sample:                 25-4-0995 3 | Soil; Comp; 2-4"; Target, S
+           Sample:                 25-4-0996 9 | Swab (Water); Comp; Target, S
+           Sample:                 25-4-0997 6 | Swab (Water); Trip Blank
+           Sample:                 25-4-0998 2 | Swab (Water); Ctrl; OFF-T
+           Sample:                 25-4-0999 5 | Swab (Water); Comp; OFF-T, N
+           Sample:                 25-4-1000 8 | Soil; Comp; 2-4"; OFF-T, Grad1, N
+           Sample:                 25-4-1001 2 | Soil; Comp; 2-4"; OFF-T, Grad2, 40yd NE
+           Sample:                 25-4-1002 0 | Soil; Comp; 2-4"; OFF-T, Grad3, 75yd NE
+           Sample:                 25-4-1003 1 | Soil; Comp; 2-4"; OFF-T, Grad4, 100yd NE
+           Sample:                 25-4-1004 9 | Soil; Ctrl; 2-4"; OFF-T
+
+09/30/2025 External Lab Sample Collected
+              Photos taken of the dead trees during the inspection were forwarded to PPDL for their opinion.
+            Original Event:                    External Lab Sample Collection #342737 (X25-48A958)
+            Client:                            David Swartz
+            Submitted By:                      Dylan L. Mack
+            Lab:                               Purdue Plant and Pest Diagnostic Laboratory
+            Sample:                            X25-48A958 | dead tree photos
+            Attachments:                       File 182845; PPDL-3-OISC.pdf
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6QL/1r1Q/1ra1/Lz7/eMIB.I2c9ap2TiJVEkwgEZFh3YnP0J79x
+                                                      yiV4BzDN7M-
+
+
+09/30/2025 Investigator Met with Complainant
+            Photographs
+                 On 09/30/2025 I, Investigator Mack, met with the complainant, David Swartz, in reference to a pesticide complaint he made
+                 OISC. Mr. Swartz advised that the neighboring farmer, Kevin Stockwell, had poured a pesticide directly into a field tile riser.
+                 Mr. Swartz stated the filed is located south of his property, but the tile runs north under the road and through his property. Mr.
+                 Swartz believes that what Mr. Stockwell poured into the riser has caused his trees to die. During my inspection of the
+                 property, I located the location of the old riser Mr. Stockwell stated his son had poured the copper sulfate down and he had
+                 since sealed it off. The plastic riser was still laying nearby. I collected a soil sample of where I believed the riser was once
+                 located and took a swab sample of the inside of it. I then went across the street to the tile riser on Mr. Swartz property located
+                 just north of the roadway. A soil sample was taken here along with a swab of the interior of the riser. Why collecting the swab
+                 sample, I observed a blue residue on the interior of the riser. From there I followed what I believed the course of the buried tile
+                 northeast through Mr. Swartz property taking a soil sample at 40, 75, and 100 yards. These samples will be submitted to
+                 OISC residue lab for analysis. Photos of the dead trees were also forwarded to Purdue's Plant and Pest Diagnostic Lab
+                 (PPDL) for their opinion.
+Riser (File 182850)
+
+
+
+
+Dead Tree (File 182855)
+                       Attachments
+
+
+
+
+                                File 182846         File 182847         File 182848         File 182849          File 182851         File 182852
+
+
+
+
+                                File 182853         File 182854         File 182856         File 182857          File 182858
+
+             Original Event:                  Investigation Activity (Pesticide) #9264
+             Subject:                         David Swartz
+             Submitted By:                    Dylan L. Mack
+
+09/30/2025 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #3406
+           Client:                   David Swartz
+           Firm Representative:      David Swartz
+           Submitted By:             Dylan L. Mack
+           Attachments:              File 182891; Complaintant NOI.pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6QL/1r1Q/1rbj/LzR/Umv1Rs3LTI0oexHiVWqy1Gl1G33cDjzt
+                                            N.i_r_CHkCE-
+
+
+09/30/2025 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #1063
+           Submitted By:             Dylan L. Mack
+           Target Analyte:           Old Bridge Copper Sulfate
+           PPLS Labels:              002217-00539-20210806.pdf
+                                       https://www3.epa.gov/pesticides/chem_search/ppls/002217-00539-20210806.pdf
+
+                                              046923-00004-20240321.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/046923-00004-20240321.pdf
+
+
+10/07/2025 Received External Lab Report
+              There is not enough information to determine a cause of death of the oaks. Environmental conditions, such as prolonged wet
+              soil in spring followed by drought stress in summer, can't be ruled out. Copper hydroxide products are used in nurseries to
+              prevent unwanted encircling roots in pots, but we do not have any experience or data on the potential for damage by copper
+              sulfate. I don't know what type of damage to expect or how far it would travel. My guess is it would likely affect most species
+              of trees in the same way, not just the oaks.
+             Original Event:                  External Lab Report #343256 (X25-48A958)
+             Submitted By:                    Dylan L. Mack
+             Sample:                          X25-48A958
+             Attachments:                     File 183132; FinalReport_Dylan Mack.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6QL/1r1Q/1rio/LDK/8Is3jPD8zSm5hMy7NnmZRwL5fexYiYT
+                                                     _tWicuZINmMc-
+
+
+02/25/2026 Received Residue Lab Report Current
+             Investigatory Summary
+                 Review of the residue laboratory results indicates a highly elevated copper concentration at the tile riser location (3,190,000
+                 ppb), consistent with direct deposition of copper sulfate at that point. However, soil samples collected along the northeast
+                 gradient through the affected oak stand showed copper concentrations of 14,400 ppb at 40 yards and 10,600 ppb at 100
+                 yards, both within established natural background levels of 10,000-30,000 ppb. One intermediate sample at 75 yards tested
+                 at 216,000 ppb, which is elevated above background but was not representative of the entire gradient. Observed oak
+                 mortality and decline were distributed throughout the affected area, including locations where soil copper concentrations
+                 were within normal background range, and did not correlate consistently with elevated copper levels. Additionally, site
+                 conditions indicated a chronically wet or seasonally flooded area, and prolonged soil saturation is a known stressor for oak
+                 species due to reduced root oxygen availability. Based on the spatial distribution of soil copper concentrations and observed
+                 site conditions, the findings do not support uniform soil contamination at levels sufficient to account for the widespread tree
+                 injury, and environmental stress associated with excessive soil moisture is a more plausible contributing factor.
+           First Page of Lab Report
+
+
+
+
+           Original Event:                   Residue Lab Report #351238 (342597-R3636)
+           Submitted By:                     SYSTEM
+           Lab Report:                       Lab Report 342597-R3636.pdf
+
+03/09/2026 Investigation Activity
+           Old Bridge Copper Sulfate
+               After reviewing the product label, it was determined that the applicator violated the label by applying the product to a site not
+               listed as a labeled use and by failing to follow the required mixing directions, instead pouring the product directly into the tile
+               riser.
+                     Attachments
+                         File 190135; Copper Sulfate Label.pdf
+                            https://ocm.oisc.purdue.edu/p/f/i/6QL/1r1Q/1tEz/NsH/ftrIT88mplx3GcH4rX6.nv8vNQlyABoHIr58V0AKIcA-
+
+           Original Event:                   Investigation Activity (Pesticide) #9593
+           Subject:                          Kyle Lynn Stockwell
+           Submitted By:                     Dylan L. Mack
+           PPLS Labels:                      046923-00004-20240321.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/046923-00004-20240321.pdf
+
+
+03/16/2026 Investigator Called Applicator
+           Communication
+               On March 16, 2026, I, Investigator Mack, made contact with Kyle Stockwell to confirm the product and EPA registration
+               number used. Mr. Stockwell confirmed that the product label he previously provided was the product he used.
+           Original Event:                   Investigation Activity (Pesticide) #9627
+           Subject:                          Kyle Lynn Stockwell
+           Submitted By:                     Dylan L. Mack
+
+03/18/2026 Proposed Judgement; Warning
+           Warning
+               Kyle Lynn Stockwell was warned for violation of section 65(3) of the Indiana Pesticide Use and Application Law for using an
+               improper pesticide product to treat roots in an agricultural drain tile. Consideration was given to the fact this was Mr.
+               Stockwell's first violation of a similar nature and the copper sulfate could not be proven to be the cause of the complainant's
+               tree's health decline.
+           Original Event:                   Judgement #2195
+           Primary:                          Kyle Lynn Stockwell
+           Submitted By:                     James M. Trimble
+           Legal Citation:                   IC 15-16-5-65(3)
+08/31/2026 Notice of Proposed Enforcement Mailed to Target
+              Disclosure Notice was sent to Kyle Stockwell and Kevin Stockwill via email only.
+             Original Event:                  Outgoing Mail #5634
+             To:                              Kyle Lynn Stockwell
+             Submitted By:                    Jacob A. Hatfield
+             Enclosed:                        Notice of Proposed Enforcement
+             Attachments:                     File 204507; PS25-0304 Disclosure Notice to Kyle L. Stockwell 8-31-26 - Warning EMAIL
+                                                   ONLY.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6QL/1r1Q/1ygQ/Rcv/b6svlveoTrBMs8EQtsZ5MESXMTHoaS
+                                                     30MphK2_D6XBs-
+
+                                              File 204505; PS25-0304 Disclosure Notice to Kyle L. Stockwell 8-31-26 - Warning.docx
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6QL/1r1Q/1ygQ/Rct/jYwBILptD30KxLvnZ7Xtz..WXutQCf6jD
+                                                     h8XARsdJ8w-
+
+
+09/15/2026 Judgement; Warning
+             Warning
+                 Kyle Lynn Stockwell was warned for violation of section 65(3) of the Indiana Pesticide Use and Application Law for using an
+                 improper pesticide product to treat roots in an agricultural drain tile. Consideration was given to the fact this was Mr.
+                 Stockwell's first violation of a similar nature and the copper sulfate could not be proven to be the cause of the complainant's
+                 tree's health decline.
+             Original Event:                  Judgement #2273
+             Primary:                         Kyle Lynn Stockwell
+             Submitted By:                    Aaron P. Kreider
+             Legal Citation:                  IC 15-16-5-65(3)
+
+09/16/2026 Notice of Enforcement Mailed to Target
+              Disclosure Notice was sent to Kyle Stockwell via email and certified mail.
+             Original Event:                  Outgoing Mail #5680
+             To:                              Kyle Lynn Stockwell
+             Submitted By:                    Jacob A. Hatfield
+             USPS:                            7016 3010 0000 7443 5232
+             Enclosed:                        Notice of Enforcement
+             Attachments:                     File 205545; PS25-0304 Final Enf to Kyle L. Stockwell 9-16-26 - Warning.docx
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6QJ/1r1Q/1yFs/Rtf/7jR.KyKsfdlKCbruTXD6P5greCVZ48GRL
+                                                     qQvW2cHww8-
+
+                                              File 205546; PS25-0304 Final Enf to Kyle L. Stockwell Email 9-16-26 - Warning.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6QJ/1r1Q/1yFs/Rtg/Jt3Ra0rnUTsZo0aKsCPp.bhQe8blvXVc
+                                                     50Sc7Cp7MQk-
+
+
+10/19/2026 Mail Confirmation Not Received for Target
+              As of October 19, 2026, the certified mail card has not been returned to OISC. According to USPS tracking, it was
+              "Unclaimed/Being Returned to Sender", however it appears to have been lost in transit. The email copy is assumed to have
+              been received.
+             Original Event:                  Compliance Receipt #3437
+             Subject:                         Kyle Lynn Stockwell
+             Submitted By:                    Jacob A. Hatfield
+             USPS:                            7016 3010 0000 7443 5232
+             Attachments:                     File 207294; CM 7016 3010 0000 7443 5232 - Kyle L. Stockwell - PS25-0304 - Lost in Transit.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6QJ/1r1Q/1ziU/RVs/JArCdbgG76MBhknwaxJlpY4gBFL.tY7f
+                                                     rNOvUDwFbMs-
+
+                                              File 207960; CM 7016 3010 0000 7443 5232 - Kyle L. Stockwell - PS25-0304 - Returned 10-30-
+                                                   2026.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6QJ/1r1Q/1ziU/S6c/Y3lWV_Fpp16vb05HPm3HMO7WLCy6
+                                                     VIPbK_NrCHs62xA-
+
+
+10/19/2026 Notice of Case Closure Mailed to Complainant
+           Original Event:          Outgoing Mail #5777
+           To:                      David Swartz
+           Submitted By:            Jacob A. Hatfield
+           Enclosed:                Notice of Case Closure
+           Attachments:             File 207296; PS25-0304 - David Swartz - Case Closed Letter 10-19-2026.docx
+                                       https://ocm.oisc.purdue.edu/p/f/i/6QJ/1r1Q/1ziW/RVu/iAv8Aau1vDvil0DaqJ1oZFk9yswoYYElr
+                                           GMz.9pSFGY-
+  10/19/2026 Notice of Case Closure Mailed to Farmer
+             Original Event:          Outgoing Mail #5778
+             To:                      Kevin Lynn Stockwell
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 207297; PS25-0304 - Kevin Lynn Stockwell - Case Closed Letter 10-19-2026.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6QJ/1r1Q/1ziX/RVv/ekvwwZ2rfwpDLyPHVXAQLYAWZWBw
+                                             Ua_12rPPJlkJ_7A-
+
+
+  10/19/2026 Notice of Case Closure Mailed to Target
+                A case-closed notification was also sent via email to Mr. Stockwell.
+              Original Event:                  Outgoing Mail #5779
+              To:                              Kyle Lynn Stockwell
+              Submitted By:                    Jacob A. Hatfield
+              Enclosed:                        Notice of Case Closure
+              Attachments:                     File 207298; PS25-0304 - Kyle L. Stockwell - Case Closed Letter 10-19-2026.docx
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6QJ/1r1Q/1ziY/RVw/IWobSgUiTfkjEjDDGdo2UE2iMIXErQcY
+                                                      4N3klTSsY7A-
+
+
+  11/17/2026 Mail Service Returned for Complainant
+                On November 17, 2026, the case closed letter was returned to OISC.
+              Original Event:                  Compliance Receipt #3476
+              Subject:                         David Swartz
+              Submitted By:                    Jacob A. Hatfield
+              Returned:                        11/17/2026
+              Attachments:                     File 208535; PS25-0304 - David Swartz - Case Closed Letter Returned 11-17-2026.pdf
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6QJ/1r1Q/1zT0/Sft/w8tz25mKt7pVSDUbxjLLegj03jgWbfoAj
+                                                      s703OYIU0U-
+
+
+
+Chain of Custody
+  09/30/2025 Sample 25-4-0995 3
+             Original Event:                   Chain of Custody #19648 (25-4-0995 3)
+             09/30/2025 10:00:                 Sample Collected by Dylan L. Mack (Intact)
+             09/30/2025 15:44:                 Sample Delivered to Kylo (Intact)
+             10/01/2025 11:10:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  09/30/2025 Sample 25-4-0996 9
+             Original Event:                   Chain of Custody #19649 (25-4-0996 9)
+             09/30/2025 10:00:                 Sample Collected by Dylan L. Mack (Intact)
+             09/30/2025 15:44:                 Sample Delivered to Kylo (Intact)
+             10/01/2025 11:10:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  09/30/2025 Sample 25-4-0997 6
+             Original Event:                   Chain of Custody #19650 (25-4-0997 6)
+             09/30/2025 10:00:                 Sample Collected by Dylan L. Mack (Intact)
+             09/30/2025 15:44:                 Sample Delivered to Kylo (Intact)
+             10/01/2025 11:10:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  09/30/2025 Sample 25-4-0998 2
+             Original Event:                   Chain of Custody #19651 (25-4-0998 2)
+             09/30/2025 10:00:                 Sample Collected by Dylan L. Mack (Intact)
+             09/30/2025 15:44:                 Sample Delivered to Kylo (Intact)
+             10/01/2025 11:10:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  09/30/2025 Sample 25-4-0999 5
+             Original Event:                   Chain of Custody #19652 (25-4-0999 5)
+             09/30/2025 10:00:                 Sample Collected by Dylan L. Mack (Intact)
+             09/30/2025 15:44:                 Sample Delivered to Kylo (Intact)
+             10/01/2025 11:10:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  09/30/2025 Sample 25-4-1000 8
+             Original Event:                   Chain of Custody #19653 (25-4-1000 8)
+             09/30/2025 10:00:                 Sample Collected by Dylan L. Mack (Intact)
+             09/30/2025 15:44:                 Sample Delivered to Kylo (Intact)
+             10/01/2025 11:10:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  09/30/2025 Sample 25-4-1001 2
+             Original Event:                   Chain of Custody #19654 (25-4-1001 2)
+             09/30/2025 10:00:                 Sample Collected by Dylan L. Mack (Intact)
+             09/30/2025 15:44:                 Sample Delivered to Kylo (Intact)
+             10/01/2025 11:10:                 Delivery Affirmed by Vicki L. Vauters (COMPROMISED)
+
+  09/30/2025 Sample 25-4-1002 0
+             Original Event:                   Chain of Custody #19655 (25-4-1002 0)
+             09/30/2025 10:00:                 Sample Collected by Dylan L. Mack (Intact)
+             09/30/2025 15:44:                 Sample Delivered to Kylo (Intact)
+             10/01/2025 11:10:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  09/30/2025 Sample 25-4-1003 1
+             Original Event:                   Chain of Custody #19656 (25-4-1003 1)
+             09/30/2025 10:00:                 Sample Collected by Dylan L. Mack (Intact)
+             09/30/2025 15:44:                 Sample Delivered to Kylo (Intact)
+             10/01/2025 11:10:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  09/30/2025 Sample 25-4-1004 9
+             Original Event:                   Chain of Custody #19657 (25-4-1004 9)
+             09/30/2025 10:00:                 Sample Collected by Dylan L. Mack (Intact)
+             09/30/2025 15:44:                 Sample Delivered to Kylo (Intact)
+             10/01/2025 11:10:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 11/30/2026)
+No holds found
+
+
+                 This record was generated on November 30, 2026, 10:16 AM EST. Information displayed may contain errors or omissions.
+                                  Official records may only be obtained directly from the Office of Indiana State Chemist.
+

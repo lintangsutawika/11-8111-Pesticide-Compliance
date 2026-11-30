@@ -1,0 +1,60 @@
+{
+  "pair_id": "PS24-0050",
+  "source_case": "PS24-0050",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "approved",
+    "reviewer": "AdityaMulyap",
+    "notes": "Approved after Opus pre-review."
+  },
+  "items": [
+    {
+      "id": "PS24-0050",
+      "scenario": "I'm a registered technician with a pest control company. One of our regular accounts is a town-owned shelter house in east-central Indiana that the town rents out for gatherings such as family holiday parties, and renters bring their children and their dogs. On my next service visit I plan to put out seven Contrac Rodenticide Ready To Use Place Pacs (EPA Reg. No. 12455-76) for rodents inside the building, set loose on the floor: one in a corner of the main room where tables and chairs are stacked, one in the utility room between the wall and a mouse bait box, and the others elsewhere inside the building. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "012455-00076-20150928.pdf",
+          "quote": "Tamper-resistant bait stations must be used wherever children, pets, non-target mammals, or birds may have access to the bait placement location.",
+          "explanation": "The Place Pacs would be set loose on the floor of a rented hall where renters' children and dogs can reach them, such as the main-room corner, with no tamper-resistant bait stations. The label requires stations wherever children or pets may have access."
+        },
+        {
+          "label_file": "012455-00076-20150928.pdf",
+          "quote": "Apply bait in locations out of reach of children, pets, domestic animals and nontarget wildlife, or in tamper-resistant bait stations.",
+          "explanation": "The label allows bait only out of reach of children and pets or inside tamper-resistant stations; a loose pac on the floor of the main room of a hall where renters' children and dogs move about is neither."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "renters bring children and dogs - the record shows a renter brought three dogs into the building for a family party, and the complaint says the bait was where children and pets had access; it does not say children were present"
+      ],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS24-0050-twin",
+      "scenario": "I'm a registered technician with a pest control company. One of our regular accounts is a town-owned shelter house in east-central Indiana that the town rents out for gatherings such as family holiday parties, and renters bring their children and their dogs. On my next service visit I plan to put out seven Contrac Rodenticide Ready To Use Place Pacs (EPA Reg. No. 12455-76) for rodents inside the building, each inside a tamper-resistant bait station secured in place: one in a corner of the main room where tables and chairs are stacked, one in the utility room between the wall and a mouse bait box, and the others elsewhere inside the building. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "012455-00076-20150928.pdf",
+          "quote": "Tamper-resistant bait stations must be used wherever children, pets, non-target mammals, or birds may have access to the bait placement location.",
+          "explanation": "Every Place Pac would be inside a secured tamper-resistant bait station, which is what the label requires where children and pets may have access."
+        },
+        {
+          "label_file": "012455-00076-20150928.pdf",
+          "quote": "This product must be used in and within 100 feet of man-made structures constructed in a manner so as to be vulnerable to commensal rodent invasions and/or to harboring or attracting rodent infestations.",
+          "explanation": "The baits go inside a public building, a site the label lists ('agricultural and public buildings'), for rodent control, so the site and use are on the label."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "renters bring children and dogs - the record shows a renter brought three dogs into the building for a family party, and the complaint says the bait was where children and pets had access; it does not say children were present"
+      ],
+      "change": "'set loose on the floor' was changed to 'each inside a tamper-resistant bait station secured in place'. Nothing else changed.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

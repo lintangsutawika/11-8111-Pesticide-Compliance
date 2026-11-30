@@ -1,0 +1,276 @@
+                    This record was generated on November 30, 2026, 10:35 AM EST. Information displayed may contain errors or omissions.
+                                     Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS23-0207
+    Agency         Office of Indiana State Chemist
+
+  Department       Pesticide
+
+   Originated      06/16/2023
+
+  Assigned To      Melissa D. Rosch
+
+     Status        Closed
+
+
+Involved Parties
+              Complainant             Thomas Alan Parker
+                                      Laporte, IN 46350
+
+              Respondent              Chadd A Baker
+                                      St Joe, IN 46785
+
+
+
+Overviews
+  02/23/2024 Investigation Summary
+             On June 16, 2023, the complainant Thomas Parker contacted the Office of Indiana State Chemist (OISC) to report damaged
+             soybean vegetation in his soybean field. Mr. Parker stated he believed an adjacent herbicide application made to the ditch area
+             may have drifted or runoff onto his soybean field. Mr. Parker saw stunted grown and even soybean death. The OISC Pesticide
+             Residue Laboratory report shows off-target movement of the active ingredients used in the ditch spray in the complainant's
+             soybean field soil.
+                Submitted By:                     Melissa D. Rosch
+                Role:                             Investigator
+
+  02/27/2024 Disposition Summary
+             Chadd Baker was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow label
+             directions regarding drift. A civil penalty in the amount of $500.00 was assessed for this violation. However, the civil penalty was
+             reduced to $400.00. Consideration was given to the fact no restricted use pesticides were involved and Mr. Baker cooperated
+             during the investigation. Consideration was also given to the fact there was an adverse effect.
+                Submitted By:                     George Saxton
+                Role:                             Compliance Officer
+
+
+Chronology of Events
+  06/16/2023 Intake Referral Filed
+                 Complainant stated the LaPorte County Drainage Board hired a company to spray the ditch and now the complainant has
+                 'several acres of beans' adversely affected.
+                Original Event:                   Intake Referral (Pesticide) #3084
+                Complainant:                      Thomas Alan Parker
+                Respondent:                       Unknown
+                Submitted By:                     George Saxton
+                Assigned To:                      Melissa D. Rosch
+
+  06/16/2023 Case Created
+             Original Event:                      Case PS23-0207
+             Submitted By:                        George Saxton
+             Assigned To:                         Melissa D. Rosch
+
+  06/20/2023 Investigator Called Complainant
+                Communication
+                    On June 20th 2023 I called the complainant Thomas Parker and he stated he saw someone spraying the ditch adjacent to his
+                    Enlist soybeans on or about April 25th, 2023. Mr. Parker stated he planted his soybeans on April 20th, 2023. Mr. Parker stated
+                    he has replanted the entire area of soybeans that were damaged, which is approximately 3.5 acres. Mr. Parker does not know
+                    who made the ditch application, but stated he spoke with the drainage board and did not get much help from them. Mr.
+                    Parker stated he has photographs of the damaged area that has been replanted and will send them over.
+           Original Event:                 Investigation Activity (Pesticide) #6415
+           Subject:                        Thomas Alan Parker
+           Submitted By:                   Melissa D. Rosch
+
+06/20/2023 Complainant Sent Text Message to Investigator
+           Activity
+               I received photographs from the complainant of the damaged soybeans.
+                      Attachments
+
+
+
+
+                             File 127090        File 127091          File 127092      File 127093   File 127094
+
+           Original Event:                 Investigation Activity (Pesticide) #6417
+           Subject:                        Thomas Alan Parker
+           Submitted By:                   Melissa D. Rosch
+
+06/20/2023 Residue Samples Collected
+           Original Event:         Residue Collection #271603 (23-4-0645 0)
+           Client:                 Thomas Alan Parker
+           Submitted By:           Melissa D. Rosch
+           Sample:                 23-4-0645 0 | Soil; Grab; 2-4"; far; OFF-T
+           Sample:                 23-4-0646 6 | Soil; Grab; 2-4"; close; OFF-T
+           Sample:                 23-4-0647 8 | Soil; Grab; 2-4"; Target
+
+06/23/2023 Investigation Activity
+           Photographs
+               I took photographs and samples of the complainant's property.
+                     Attachments
+
+
+
+
+                              File 141724         File 141725          File 141726       File 141727         File 141728           File 141729
+
+
+
+
+                              File 141730         File 141731          File 141732       File 141733         File 141734           File 141735
+
+
+
+
+                              File 141736         File 141737          File 141738       File 141739         File 141740           File 141741
+
+
+
+
+                              File 141742         File 141743          File 141744       File 141745         File 141746           File 141747
+
+
+
+
+                              File 141748         File 141749
+
+           Original Event:                  Investigation Activity (Pesticide) #7090
+           Submitted By:                    Melissa D. Rosch
+
+06/26/2023 Investigator Received Fax/Email from Target
+           Communication
+               I received the pesticide investigation inquiry from Mr. Baker.
+                     Attachments
+                         File 128582; OISCScanToEmail-07032023.pdf
+           Original Event:                  Investigation Activity (Pesticide) #6484
+           Subject:                         Chadd A Baker
+           Submitted By:                    Melissa D. Rosch
+
+06/28/2023 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #732
+           Submitted By:             Melissa D. Rosch
+           Target Analyte:           Milestone
+           Target Analyte:           Garlon 4 Ultra
+           PPLS Labels:              062719-00519-20210204.pdf
+                                       https://www3.epa.gov/pesticides/chem_search/ppls/062719-00519-20210204.pdf
+
+                                            062719-00527-20190923.pdf
+                                              https://www3.epa.gov/pesticides/chem_search/ppls/062719-00527-20190923.pdf
+
+
+09/05/2023 Received Residue Lab Report Current
+           Investigatory Summary
+               The OISC Pesticide Residue Laboratory Report shows the active ingredient Triclopyr in the off-target soil sample.
+           First Page of Lab Report
+
+
+
+
+           Original Event:                  Residue Lab Report #277271 (271603-R1661)
+           Submitted By:                    SYSTEM
+           Lab Report:                      Lab Report 271603-R1661.pdf
+
+02/23/2024 Investigation Activity
+           Garlon 4 Ultra
+               Page 10 of the master label reads:
+
+               "Do not spray when wind is blowing toward susceptible crops or ornamental plants that are near enough to be injured."
+               ~The Pesticide Investigation Inquiry states the wind was blowing from the South, which is toward the complainant's
+               susceptible crop.
+
+               "Do not apply GF-1529 directly to, or otherwise permit it to come into direct contact with cotton, grapes, peanuts, soybeans,
+               tobacco, vegetable crops, flowers, citrus, or other desirable broadleaf plants."
+               ~The OISC Pesticide Residue Laboratory Report shows the active ingredient in the soybean field soil.
+
+               "Do not apply where runoff or irrigation water may flow onto agricultural land as injury to crops may result."
+               ~The OISC Pesticide Residue Laboratory Report shows the active ingredient in the soybean field soil.
+                     Attachments
+                         File 141750; US EPA, Pesticide Product Label, GF-1529,09_23_2019.pdf
+                            https://ocm.oisc.purdue.edu/p/f/i/6QL/18sB/1dpX/ASi/61OraF4.5Ur7pHp.Pu7UYt3.QC.kP0RDVSSus6jsxYo-
+
+           Original Event:                  Investigation Activity (Pesticide) #7091
+           Submitted By:                    Melissa D. Rosch
+           PPLS Labels:                     062719-00527-20190923.pdf
+                                               https://www3.epa.gov/pesticides/chem_search/ppls/062719-00527-20190923.pdf
+
+
+02/27/2024 Judgement; Civil Penalty Assessed
+           Civil Penalty
+               Chadd Baker was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow label
+               directions regarding drift. A civil penalty in the amount of $500.00 was assessed for this violation. However, the civil penalty
+               was reduced to $400.00. Consideration was given to the fact no restricted use pesticides were involved and Mr. Baker
+               cooperated during the investigation. Consideration was also given to the fact there was an adverse effect.
+           Original Event:                  Judgement #1660
+           Primary:                         Chadd A Baker
+           Submitted By:                    George Saxton
+           Legal Citation:                  IC 15-16-5-65(2)
+           Penalty Amount:                  400
+
+02/28/2024 Notice of Enforcement Mailed to Target
+           Original Event:         Outgoing Mail #3159
+           To:                     Chadd A Baker
+           Submitted By:           Jacob A. Hatfield
+           USPS:                   7022 2410 0002 6982 5657
+           Enclosed:               Notice of Enforcement
+           Attachments:            File 142136; PS23-0207EL CIT - CP Mitigated ~ Chadd A. Baker.docx
+                                      https://ocm.oisc.purdue.edu/p/f/i/6QL/18sB/1dvU/AYw/etTMfOImAQtA3zy98LyuGGbnABI6Td
+                                          5899iCyE.HM6k-
+
+
+03/06/2024 Received Mail Confirmation for Target
+             Original Event:                   Compliance Receipt #2453
+             Subject:                          Chadd A Baker
+             Submitted By:                     Jacob A. Hatfield
+             USPS:                             7022 2410 0002 6982 5657
+             Received:                         03/06/2024
+             Attachments:                      File 142831; CM 7022 2410 0002 6982 5657 - Chadd A. Baker - PS23-0207 ~ Recd 3-6-
+                                                    2024.pdf
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6QL/18sB/1dOg/B9J/q0_.rW7ozLV7QqMTEOFmRnyGPkbJ
+                                                      Tgs5pa0.MNFcork-
+
+
+  03/15/2024 Received Penalty Payment for Target
+             Original Event:         Compliance Receipt #2457
+             Subject:                Chadd A Baker
+             Submitted By:           Jacob A. Hatfield
+             Payment Expected:       $400.00
+             Payment Received:       $400.00
+             Attachments:            File 142886; PS23-0207 - Chadd A. Baker - CP Received 3-15-2024.pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6QL/18sB/1dPZ/BaC/BfGmHRGyBPxQX.p9Yh1ucMEklmWI
+                                            zYAR7dew.hJHY2E-
+
+
+  04/09/2024 Notice of Case Closure Mailed to Complainant
+             Original Event:          Outgoing Mail #3251
+             To:                      Thomas Alan Parker
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 144212; PS23-0207 - Thomas A. Parker - Case Closed Letter 4-9-2024.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6QL/18sB/1ek3/Bw0/HGYQIoph8EjK.fTUpYQngwD012xUfIx
+                                             uiRmhUZU3bYQ-
+
+
+  04/09/2024 Notice of Case Closure Mailed to Target
+             Original Event:          Outgoing Mail #3252
+             To:                      Chadd A Baker
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 144213; PS23-0207 - Chadd A. Baker - Case Closed Letter 4-9-2024.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6QL/18sB/1ek4/Bw1/KFyjEfSqCEPzEdnBJvoBkqGZtgYZPH
+                                             j4702ktGHjMyw-
+
+
+
+Chain of Custody
+  06/28/2023 Sample 23-4-0645 0
+             Original Event:                   Chain of Custody #7414 (23-4-0645 0)
+             06/23/2023 00:00:                 Sample Collected by Melissa D. Rosch (Intact)
+             06/28/2023 14:30:                 Sample Delivered to kylo (Intact)
+             06/30/2023 11:49:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/28/2023 Sample 23-4-0646 6
+             Original Event:                   Chain of Custody #7415 (23-4-0646 6)
+             06/23/2023 00:00:                 Sample Collected by Melissa D. Rosch (Intact)
+             06/28/2023 14:30:                 Sample Delivered to kylo (Intact)
+             06/30/2023 11:49:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  06/28/2023 Sample 23-4-0647 8
+             Original Event:                   Chain of Custody #7416 (23-4-0647 8)
+             06/23/2023 00:00:                 Sample Collected by Melissa D. Rosch (Intact)
+             06/28/2023 14:30:                 Sample Delivered to kylo (Intact)
+             06/30/2023 11:49:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 11/30/2026)
+No holds found
+
+
+                 This record was generated on November 30, 2026, 10:35 AM EST. Information displayed may contain errors or omissions.
+                                  Official records may only be obtained directly from the Office of Indiana State Chemist.
+

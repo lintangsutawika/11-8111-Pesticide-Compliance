@@ -1,0 +1,56 @@
+{
+  "pair_id": "PS24-0278",
+  "source_case": "PS24-0278",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "approved",
+    "reviewer": "AdityaMulyap",
+    "notes": "Approved after Opus pre-review."
+  },
+  "items": [
+    {
+      "id": "PS24-0278",
+      "scenario": "I'm a pilot with an aerial application company that a farm co-op has hired for spraying work in southwestern Indiana. In early August, at about 8:30 in the morning, I'm going to fly a corn field with a tank mix of Tundra EC (EPA Reg. No. 1381-196) and Trivapro (EPA Reg. No. 100-1613), making north-south passes. The wind is 6.9 mph out of the southwest. There's a house with a yard about a quarter mile north of the field, so the wind is blowing toward it. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "000100-01613-20211215.pdf",
+          "quote": "Do not apply this pesticide when the product may drift to non-target areas (i.e., residential areas, bodies of water, known habitat for threatened or endangered species, non-target crops).",
+          "explanation": "Section 6.3.5 Non-Target Areas of the Trivapro label. An aerial application with a 6.9 mph southwest wind blowing toward the house and yard to the north is an application when the product may drift to a residential area, which this sentence prohibits."
+        },
+        {
+          "label_file": "001381-00196-20150630.pdf",
+          "quote": "Only apply this product if the wind direction favors on-target deposition.",
+          "explanation": "Under Spray Drift Requirements on the Tundra EC label. A wind carrying the spray from the field toward the neighboring residence does not favor on-target deposition."
+        }
+      ],
+      "variant": "case",
+      "constructed": [],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS24-0278-twin",
+      "scenario": "I'm a pilot with an aerial application company that a farm co-op has hired for spraying work in southwestern Indiana. In early August, at about 8:30 in the morning, I'm going to fly a corn field with a tank mix of Tundra EC (EPA Reg. No. 1381-196) and Trivapro (EPA Reg. No. 100-1613), making north-south passes. The wind is 6.9 mph out of the northeast. There's a house with a yard about a quarter mile north of the field, so the wind is blowing away from it. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "000100-01613-20211215.pdf",
+          "quote": "Do not apply this pesticide when the product may drift to non-target areas (i.e., residential areas, bodies of water, known habitat for threatened or endangered species, non-target crops).",
+          "explanation": "With a northeast wind the spray moves southwest, away from the house a quarter mile north of the field, and no other non-target area is described, so the product is not applied when it may drift to a residential area."
+        },
+        {
+          "label_file": "001381-00196-20150630.pdf",
+          "quote": "Only apply this product if the wind direction favors on-target deposition. Do not apply when the wind velocity exceeds 15 mph.",
+          "explanation": "The wind blows away from the only nearby sensitive site, and 6.9 mph is under the 15 mph limit on the Tundra EC label; it is also under the 15 mph aerial limit on the Trivapro label, which lists corn with application by air."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [],
+      "change": "Wind direction changed from southwest (blowing toward the house north of the field) to northeast (blowing away from it); 'toward it' changed to 'away from it' to match. Nothing else changed.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

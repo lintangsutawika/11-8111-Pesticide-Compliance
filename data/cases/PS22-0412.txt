@@ -1,0 +1,302 @@
+                    This record was generated on November 30, 2026, 10:43 AM EST. Information displayed may contain errors or omissions.
+                                     Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS22-0412
+    Agency         Office of Indiana State Chemist
+
+  Department       Pesticide
+
+   Originated      09/14/2022
+
+  Assigned To      Garret A. Creason
+
+     Status        Closed
+
+
+Involved Parties
+              Complainant              Office Of Indiana State Chemist
+              Respondent               West Marine
+              Issued To                Indianapolis, IN 46250
+
+              Respondent               Kop-Coat Inc Pettit Paint Brand
+              Registrant               Rockaway, NJ 07866
+
+
+
+Overviews
+  09/26/2022 Product Registration Summary
+             Violation of IC 15-16-4-57(1): Co-pack was not registered for sale in Indiana. State registration required within 30 days of receipt.
+                Submitted By:                     Victoria J. Matsumura
+                Role:                             Product Registration Specialist
+
+  10/12/2022 Investigation Summary
+             On 9-14-2022 A marketplace inspection was conducted at West Marine in Indianapolis. During the inspection, one unregistered
+             pesticide product was located. The product was FW 21 Freshwater Antifouling Paint Bronze. The product was placed under Stop
+             Sale and a sample was collected, leaving one unit at the store.
+                ON 9-15-2022 the evidentiary sample was delivered to the OISC formulation lab.
+                ON 9-26-2022 a full label review was completed and found that the label was not acceptable.
+                ON 10-10-2022 the OISC formulation Lab completed the lab analysis and found that the product met the label claim for active
+                ingredient.
+                Submitted By:                     Garret A. Creason
+                Role:                             Investigator
+
+  10/27/2022 Disposition Summary
+             West Marine was warned for violation of section 57(1) of the Indiana Pesticide Registration Law for distributing an unregistered
+             pesticide product in Indiana.
+                Kop-Coat Inc Pettit Paint Brand was cited for violation of section 57(1) of the Indiana Pesticide Registration Law for knowingly
+                distributing an unregistered pesticide product in Indiana. A civil penalty in the amount of $1,000.00 was assessed for this violation.
+                Submitted By:                     George Saxton
+                Role:                             Compliance Officer
+
+
+Chronology of Events
+  09/14/2022 Intake Referral Filed
+                 Unregistered Pesticide product located for sale at West Marine in Indianapolis, IN.
+                Original Event:                   Intake Referral (Pesticide) #2766
+                Complainant:                      Office Of Indiana State Chemist
+                Respondent:                       West Marine
+                Respondent 2:                     Kop-Coat Inc Pettit Paint Brand
+                Entered By:                       Garret A. Creason
+                Submitted By:                     George Saxton
+
+  09/14/2022 Formulation Samples Collected
+            Original Event:                Formulation Collection #243196 (22-3-0033 8)
+            Registrant:                    Kop-Coat Inc Pettit Paint Brand
+            Client:                        West Marine
+            Firm Representative:           Darrell Norris
+            Submitted By:                  Garret A. Creason
+            Sample:                        22-3-0033 8 | FW 21 Freshwater Antifouling Paint
+            PPLS Labels:                   060061-00110-20210609.pdf
+                                             https://www3.epa.gov/pesticides/chem_search/ppls/060061-00110-20210609.pdf
+
+            Photos:
+
+
+
+
+                                               File 109125        File 109126        File 109127        File 109128
+
+
+
+
+                                               File 109129        File 109130        File 109131        File 109132
+
+
+
+
+                                               File 109133        File 109134
+
+09/14/2022 INCIDENTAL Stop Sale Order Issued
+           Original Event:         Action Order #273
+           Linked From:            Formulation Collection #243196 (22-3-0033 8), Pesticide Inspection (Product) #285, and 4 other
+                                       events
+           Issued To:              West Marine
+           Registrant:             Kop-Coat Inc Pettit Paint Brand
+           Firm Representative:    Darrell Norris
+           Submitted By:           Garret A. Creason
+           Photos:
+
+
+
+
+                                               File 109137
+
+09/14/2022 Marketplace Inspection Conducted
+            Marketplace
+                A marketplace inspection was conducted at West Marine in Indianapolis. During the inspection one unregistered pesticide
+                product was located. The product was FW 21 Freshwater Antifouling Paint Bronze. The product was placed under Stop Sale
+                and a sample was collected, leaving one unit at the store.
+            Original Event:                Pesticide Inspection (Product) #285
+            Client:                        West Marine
+            Firm Representative:           Darrell Norris
+            Submitted By:                  Garret A. Creason
+
+09/14/2022 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #1185
+           Client:                   West Marine
+           Firm Representative:      Darrell Norris
+           Submitted By:             Garret A. Creason
+           Photos:
+                                                   File 109481
+
+09/14/2022 Investigator Met with Distributor
+            Communication
+                A marketplace inspection was conducted at West Marine. One unregistered pesticide product was located.
+            Original Event:                    Investigation Activity (Pesticide) #5366
+            Subject:                           West Marine
+            Submitted By:                      Garret A. Creason
+
+09/14/2022 Case Created
+           Original Event:                     Case PS22-0412
+           Submitted By:                       George Saxton
+           Assigned To:                        Garret A. Creason
+
+09/26/2022 Notice of Stop Sale Sent
+              Email sent to Kop_coat with notification of SSURO 9/26/22
+            Original Event:                    Pesticide Products Activity #26
+            Primary:                           Kop-Coat Inc Pettit Paint Brand
+            Submitted By:                      Victoria J. Matsumura
+            Attachments:                       File 110198; Email to Kop-Coat SSURO.pdf
+                                                  https://ocm.oisc.purdue.edu/p/f/i/6QL/11gB/11Ci/sFo/Of377rsGX7gsYZCK6.wYk91sLX6c.se_
+                                                       k6Yor83JLYA-
+
+
+09/26/2022 Label Review Conducted; Not Acceptable
+            FW 21 Freshwater Antifouling Paint
+                NOT Acceptable; The bin labels appear to be consistent with master labels for both products within the co-pack. The Co-
+                pack is unregistered.
+                      Attachments
+                          File 110199; PS22-0412 Kop-Coat Inc Pettit Paint Brand label review.pdf
+                             https://ocm.oisc.purdue.edu/p/f/i/6QL/11gB/11Cj/sFp/m_LN6T3s6io5nML7FC0tjPx.wZXSxUw1WIB12.HRsiE-
+
+            Original Event:                    Label Review (Pesticide) #194 (Kop-Coat Inc Pett...)
+            Registrant:                        Kop-Coat Inc Pettit Paint Brand
+            Submitted By:                      Victoria J. Matsumura
+            PPLS Labels:                       060061-00110-20210609.pdf
+                                                  https://www3.epa.gov/pesticides/chem_search/ppls/060061-00110-20210609.pdf
+
+
+09/28/2022 Stop Sale Modified for Return/Disposal
+            FW 21 Freshwater Antifouling Paint
+                Letter mailed to West Marine (hard copy) on 9/29/22 to modify the SSURO (return or destroy). A copy of pdf was emailed to
+                Kop-Coat on 09/28/22.
+                      Attachments
+
+
+
+
+                                 File 113159
+
+                              File 110553; PS22-0412 Kop Coat-rev.pdf
+                                 https://ocm.oisc.purdue.edu/p/f/i/6QL/11gB/11GR/sL7/VvlMNs1xBQ4mBWWe6.44afKQRxH_QWqSLccfQKvVBaw-
+
+                              File 113161; RE_ Notification of Stop Sale_ Kop-Coat Inc Pettit Paint Brand.pdf
+                                 https://ocm.oisc.purdue.edu/p/f/i/6QL/11gB/11GR/trb/2oKBi2nomOWoShwIjXUoeTRr3NMxSzf7BRVyDP5FEhc-
+
+                              File 113160; SR 21 Documentation.pdf
+                                 https://ocm.oisc.purdue.edu/p/f/i/6QL/11gB/11GR/tra/ul_w91ZWknQWmJWutZSQ7BhgOzM8bMkmnK_K9pzdVvI-
+           Original Event:                  Stop Sale Release (PS) #10
+           Issued To:                       West Marine
+           Registrant:                      Kop-Coat Inc Pettit Paint Brand
+           Submitted By:                    Victoria J. Matsumura
+
+10/10/2022 Received Formulation Lab Report Current
+           Analysis of 22-3-0033 8
+                 Component            Found
+                 Copper Ion
+                                      85.74 %
+           Original Event:                  Formulation Lab Report #245860 (243196-01-R668)
+           Submitted By:                    SYSTEM
+           Lab Report:                      Lab Report 243196-01-R668.pdf
+
+10/27/2022 Judgement; Civil Penalty Assessed
+           Warning
+               West Marine was warned for violation of section 57(1) of the Indiana Pesticide Registration Law for distributing an
+               unregistered pesticide product in Indiana.
+           Civil Penalty
+               Kop-Coat Inc Pettit Paint Brand was cited for violation of section 57(1) of the Indiana Pesticide Registration Law for knowingly
+               distributing an unregistered pesticide product in Indiana. A civil penalty in the amount of $1,000.00 was assessed for this
+               violation.
+           Original Event:                  Judgement #1389
+           Primary:                         West Marine
+           Secondary:                       Kop-Coat Inc Pettit Paint Brand
+           Submitted By:                    George Saxton
+           Legal Citations:                 IC 15-16-4-57(1), IC 15-16-4-66(1); IC 15-16-4-57(1)
+           Penalty Amount:                  1000
+
+01/06/2023 Notice of Enforcement Mailed to Target
+           Original Event:         Outgoing Mail #1687
+           To:                     West Marine
+           Submitted By:           Joni D. Herman
+           USPS:                   7021 0950 0000 0607 9442
+           Enclosed:               Notice of Enforcement
+           Attachments:            File 115276; PS22-0412EL WRN ~ West Marine.docx
+                                      https://ocm.oisc.purdue.edu/p/f/i/6QL/11gB/13Pk/tZi/zlOXZBjx2BBPF.Wv3J8OPU.L0t2LDtLn
+                                          QRQEJte1kgs-
+
+
+01/06/2023 Notice of Enforcement Mailed to Target
+           Original Event:         Outgoing Mail #1688
+           To:                     Kop-Coat Inc Pettit Paint Brand
+           Submitted By:           Joni D. Herman
+           USPS:                   7021 0950 0000 0607 9459
+           Enclosed:               Notice of Enforcement
+           Attachments:            File 115277; PS22-0412EL CP ~ Kop-Coat Inc. Pettit Paint Brand.docx
+                                      https://ocm.oisc.purdue.edu/p/f/i/6QL/11gB/13Pl/tZj/UjpLnNfv18NTGvtyDE3OsTA_.OAZ3oPd
+                                          tPZ0gudKtD0-
+
+
+01/13/2023 Received Mail Confirmation for Target
+           Original Event:          Compliance Receipt #1923
+           Subject:                 West Marine
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7021 0950 0000 0607 9442
+           Received:                01/13/2023
+           Attachments:             File 118139; CM 7021 0950 0000 0607 9442 - West Marine - Recd. 1-13-23 - PS22-0412.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6QL/11gB/14A2/uJt/YnB5T1nH_56rzFd9zGSaVK7.0pJ8J3V
+                                           YGd0XDjROcOw-
+
+
+02/09/2023 Received Penalty Payment for Target
+           Original Event:         Compliance Receipt #1867
+           Subject:                Kop-Coat Inc Pettit Paint Brand
+           Submitted By:           Jacob A. Hatfield
+           Payment Expected:       $1,000.00
+           Payment Received:       $1,000.00
+           Attachments:
+                                                 File 117817; PS22-0412 - Kop-Coat, Inc. Pettit Paint Brand - CP Received 2-9-2023.pdf
+                                                    https://ocm.oisc.purdue.edu/p/f/i/6QL/11gB/14uw/uEh/VhK4GUcGIQnu51pS7aWIrJ1oV2DAz
+                                                        2L9FuYX5w2qQDk-
+
+
+  02/16/2023 Mail Confirmation Assumed for Target
+                According to USPS tracking CM was out for delivery on 1/15/2023. Green card was never returned, however, it is assumed to
+                have been received because the civil penalty was paid with a copy of the enforcement letter.
+              Original Event:                    Compliance Receipt #1924
+              Subject:                           Kop-Coat Inc Pettit Paint Brand
+              Submitted By:                      Jacob A. Hatfield
+              USPS:                              7021 0950 0000 0607 9459
+              Attachments:                       File 118140; CM 7021 0950 0000 0607 9459 - Kop-Coat Inc, Pettit Paint Brand - Assumed 1-15-
+                                                      2023.pdf
+                                                    https://ocm.oisc.purdue.edu/p/f/i/6QL/11gB/14A3/uJu/R0bla1ijhH7xuDTN5OFR2fCm8Mvandf
+                                                        I02RRLQzzonQ-
+
+
+  02/17/2023 Notice of Case Closure Mailed to Target
+             Original Event:          Outgoing Mail #1940
+             To:                      West Marine
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 118317; PS22-0412 - West Marine - Case Closed Letter 2-17-2023.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6QL/11gB/14Dr/uMl/nSAONaiVxtlCY_A2.tbZ5fTYhtPmYVbZ
+                                             sHTEo4WL4B0-
+
+
+  02/17/2023 Notice of Case Closure Mailed to Target
+             Original Event:          Outgoing Mail #1941
+             To:                      Kop-Coat Inc Pettit Paint Brand
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 118318; PS22-0412 - Kop-Coat, Inc. Pettit Paint Brand - Case Closed Letter 2-17-
+                                           2023.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6QL/11gB/14Ds/uMm/XQDdUbPzD.uXOo8RWzw_v9qVuSjv
+                                             YKvKkYclAiFRwzc-
+
+
+
+Chain of Custody
+  09/14/2022 Sample 22-3-0033 8
+             Original Event:                     Chain of Custody #3045 (22-3-0033 8)
+             09/14/2022 13:00:                   Sample Collected by Garret A. Creason (Intact)
+             09/15/2022 10:00:                   Sample Delivered to Natalie C. Wilson (Intact)
+             09/15/2022 10:00:                   Delivery Affirmed by Natalie C. Wilson (Intact)
+
+
+Outstanding Holds (as of 11/30/2026)
+No holds found
+
+
+                   This record was generated on November 30, 2026, 10:43 AM EST. Information displayed may contain errors or omissions.
+                                    Official records may only be obtained directly from the Office of Indiana State Chemist.
+

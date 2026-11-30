@@ -1,0 +1,65 @@
+{
+  "pair_id": "PS25-0218",
+  "source_case": "PS25-0218",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "rejected",
+    "reviewer": "AdityaMulyap",
+    "notes": "Not clear-cut: the possible_violation verdict rests on wind direction toward sensitive plants or a home, with no stated speed or distance that breaks a binding label rule; the wind-direction lines on these labels are advice ('should')."
+  },
+  "items": [
+    {
+      "id": "PS25-0218",
+      "scenario": "I farm and I'm not a certified applicator. In late June I plan to spray a soybean field I farm in a rural area of west-central Indiana, over two days, from about 10:30 in the morning to 4:30 in the afternoon each day. The tank mix is Liberty 280 SL (EPA Reg. No. 7969-448) at 32 oz, Roundup PowerMax 3 (EPA Reg. No. 524-659) at 24 oz and Intensity One (EPA Reg. No. 34704-976) at 8 oz. The forecast is a south wind of about 5 to 7 mph, blowing from the field toward a home across the road on the north side, which has a vineyard, fruit trees, a mulberry tree and pine trees on the property. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "000524-00659-20241213.pdf",
+          "quote": "Do not allow the herbicide solution to mist, drip, drift, or splash onto desirable vegetation, as small quantities of this product can cause severe damage or destruction to the crop, plants, or other vegetation on which application was not intended.",
+          "explanation": "This is in section 8.1 Spray Drift Management, which applies to every method. The south wind blows from the soybean field toward the grapevines, fruit trees, mulberry and pines across the road to the north, so spraying Roundup PowerMax 3 under that wind would let spray drift onto desirable vegetation, which the label forbids."
+        },
+        {
+          "label_file": "007969-00448-20250603.pdf",
+          "quote": "DO NOT apply when winds are gusty or when conditions will favor movement of spray particles off the desired spray target.",
+          "explanation": "Under Liberty 280 SL's Application Restrictions, a steady 5 to 7 mph wind blowing from the field straight toward the home, vineyard and trees across the road is a condition that favors movement of spray particles off the soybean field onto that property, so Liberty may not be applied then."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "wind direction and speed (from the south, about 5 to 7 mph) - the record's reports conflict: the applicator's inquiry form gives 6 mph from the west-southwest at start and end, the investigation summary gives 6-7 mph west-southwest at the start and 5 mph from the south at the end, and distant weather stations differ; the record does say the wind was blowing toward the home north of the field"
+      ],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS25-0218-twin",
+      "scenario": "I farm and I'm not a certified applicator. In late June I plan to spray a soybean field I farm in a rural area of west-central Indiana, over two days, from about 10:30 in the morning to 4:30 in the afternoon each day. The tank mix is Liberty 280 SL (EPA Reg. No. 7969-448) at 32 oz and Roundup PowerMax 3 (EPA Reg. No. 524-659) at 24 oz. The forecast is a north wind of about 5 to 7 mph, blowing from a home across the road on the north side toward the field; the home has a vineyard, fruit trees, a mulberry tree and pine trees on the property. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "000524-00659-20241213.pdf",
+          "quote": "Do not allow the herbicide solution to mist, drip, drift, or splash onto desirable vegetation, as small quantities of this product can cause severe damage or destruction to the crop, plants, or other vegetation on which application was not intended.",
+          "explanation": "Section 8.1 Spray Drift Management applies to every method. With a north wind blowing from the home toward the soybean field, spray from the field moves south, away from the vineyard, fruit trees, mulberry and pines on the property to the north, so Roundup PowerMax 3 can be applied without drifting onto that desirable vegetation. The 24 oz rate is within the label's 40 fl oz/A single in-crop maximum for glyphosate-tolerant soybean."
+        },
+        {
+          "label_file": "007969-00448-20250603.pdf",
+          "quote": "DO NOT apply when winds are gusty or when conditions will favor movement of spray particles off the desired spray target.",
+          "explanation": "Under Liberty 280 SL's Application Restrictions: the forecast is a steady 5 to 7 mph wind, not gusty, blowing from the home toward the field rather than toward the home and its plants, so nothing stated favors spray moving off the soybean field onto the neighbouring property. The 32 oz rate is within the soybean section's 29 to 43 fl oz/A in-crop range."
+        },
+        {
+          "label_file": "007969-00448-20250603.pdf",
+          "quote": "DO NOT apply when wind speeds exceed 10 miles per hour at the application site.",
+          "explanation": "This is in Liberty 280 SL's Mandatory Spray Drift Mitigation list. The forecast wind of about 5 to 7 mph is below the 10 mph limit, so the stated weather is allowed for the Liberty 280 SL and Roundup PowerMax 3 tank mix on the soybean field."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "wind speed (about 5 to 7 mph) - the record's reports give 6 mph, 6-7 mph and 5 mph at different times and do not agree; the wind direction is the twin's declared change"
+      ],
+      "change": "Two changes. (1) Wind: the case item's south wind blowing from the field toward the home on the north side becomes a north wind of the same speed blowing from the home toward the field, so spray moves away from the home, vineyard, fruit trees, mulberry and pines. (2) Intensity One (EPA Reg. No. 34704-976) at 8 oz is taken out of the tank mix. The only Intensity One labeling supplied is a supplemental label for vegetable and tree-nut crops that does not list soybeans and states it expired May 2, 2023, while the Liberty 280 SL soybean section allows tank-mix partners only if they are labeled for the timing and method of application for the soybean; so with Intensity One in the mix the labels supplied could not show the whole application is allowed. Every other sentence is unchanged.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}
