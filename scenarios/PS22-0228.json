@@ -1,0 +1,61 @@
+{
+  "pair_id": "PS22-0228",
+  "source_case": "PS22-0228",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "approved",
+    "reviewer": "AdityaMulyap",
+    "notes": "Approved: the verdict rests on a binding label rule."
+  },
+  "items": [
+    {
+      "id": "PS22-0228",
+      "scenario": "I'm a farmer and a certified applicator. In mid-May, from 12:50 to 2:15 in the afternoon, I plan a burndown on a farm field in a rural area of west-central Indiana with a tank mix of Engenia (EPA Reg. No. 7969-472) at 5.11 fl oz per acre and AgSaver Glyphosate (EPA Reg. No. 83772-12) at 24.5 fl oz per acre. The forecast is 80°F with a 3.9 mph wind from the southeast at the start, and 86.5°F with a 10 mph wind from the southeast by the end. A woodlot with several kinds of trees shares the field's east property line. I have not taken dicamba training this year; the last time was about three years ago, I believe. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "007969-00472-20220315.pdf",
+          "quote": "Prior to applying this product, all applicators must complete dicamba-specific training on an annual basis; NOT to be used by uncertified persons working under the supervision of a certified applicator, except that uncertified persons may transport containers.",
+          "explanation": "Under 'Training Requirements' the Engenia label requires dicamba-specific training every year before applying. The applicator has not taken it this year (the last time was about three years ago), so applying Engenia goes against this requirement even though he is certified."
+        },
+        {
+          "label_file": "007969-00472-20220315.pdf",
+          "quote": "Prior to applying, applicator must complete dicamba-specific training. Only certified applicators may apply this product.",
+          "explanation": "The 'Mandatory Training' entry of the label's requirements summary repeats that training must be completed before applying; being a certified applicator alone is not enough."
+        }
+      ],
+      "variant": "case",
+      "constructed": [],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS22-0228-twin",
+      "scenario": "I'm a farmer and a certified applicator. In mid-May, from 12:50 to 2:15 in the afternoon, I plan a burndown on a farm field in a rural area of west-central Indiana with a tank mix of Engenia (EPA Reg. No. 7969-472) at 5.11 fl oz per acre and AgSaver Glyphosate (EPA Reg. No. 83772-12) at 24.5 fl oz per acre. The forecast is 80°F with a 3.9 mph wind from the southeast at the start, and 86.5°F with a 10 mph wind from the southeast by the end. A woodlot with several kinds of trees shares the field's east property line. I completed my dicamba-specific training earlier this year. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "007969-00472-20220315.pdf",
+          "quote": "Prior to applying this product, all applicators must complete dicamba-specific training on an annual basis; NOT to be used by uncertified persons working under the supervision of a certified applicator, except that uncertified persons may transport containers.",
+          "explanation": "The applicator is certified and has completed dicamba-specific training this year, so the annual training requirement is met."
+        },
+        {
+          "label_file": "007969-00472-20220315.pdf",
+          "quote": "Wind speed: Apply when wind speed, measured at boom height, is 3 to 10 mph.",
+          "explanation": "The forecast wind runs from 3.9 mph at the start to 10 mph at the end, inside the 3 to 10 mph window. The 12:50 to 2:15 pm timing is within the label's one hour after sunrise to two hours before sunset window, and mid-May is before the June 30 cutoff for dicamba-tolerant soybeans."
+        },
+        {
+          "label_file": "007969-00472-20220315.pdf",
+          "quote": "Sensitive areas, crops and residential areas downwind: DO NOT apply if sensitive areas, crops and residential areas, as defined in this label (see Downwind Spray Buffer Areas and Sensitive Crops, Areas and Residential Areas), are adjacent downwind to the application site.",
+          "explanation": "The woodlot lies on the field's east side and the wind comes from the southeast, so it blows toward the northwest, away from the woodlot. The woodlot is not adjacent downwind."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [],
+      "change": "The training sentence changed from 'I have not taken dicamba training this year; the last time was about three years ago, I believe.' to 'I completed my dicamba-specific training earlier this year.' Nothing else changed.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

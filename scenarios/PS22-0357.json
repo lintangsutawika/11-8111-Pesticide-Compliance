@@ -1,0 +1,62 @@
+{
+  "pair_id": "PS22-0357",
+  "source_case": "PS22-0357",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "approved",
+    "reviewer": "AdityaMulyap",
+    "notes": "Approved: the verdict rests on a binding label rule."
+  },
+  "items": [
+    {
+      "id": "PS22-0357",
+      "scenario": "I'm a certified applicator with an aerial application business, and this is a commercial job: Trivapro (EPA Reg. No. 100-1613) at 13.7 fl oz/acre by aircraft on a corn field in a rural area of east-central Indiana in late July, from 3:07 to 4:15 in the afternoon. I plan to release the spray at 15 feet above the corn canopy. It's about 83°F with a west wind at 10 mph at the start, and 81°F with a west wind at 9 mph by the end. A neighbor's property, with his house and the organic, grass-fed cattle he raises, borders the field on the north side. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "000100-01613-20211215.pdf",
+          "quote": "Do not release spray at a height greater than 10 ft. above the crop canopy, unless a greater application height is necessary for pilot safety.",
+          "explanation": "Trivapro (December 2021 label, in force in July 2022), Aerial Applications section: release height may not exceed 10 ft above the crop canopy unless pilot safety requires it. The plan is to release the spray at 15 feet above the corn canopy, with no pilot-safety need stated, which is above the limit."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "Time window 3:07 to 4:15 pm — from the applicator's work order and inquiry; the neighbor reported an aircraft at about 1-2 pm on a different day",
+        "West wind (83°F, 10 mph at start; 81°F, 9 mph at end) — from the applicator's inquiry (270 then 260 degrees); nearby weather stations reported southwest or west-southwest winds at 6-8 mph, so the direction is not settled by the record"
+      ],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS22-0357-twin",
+      "scenario": "I'm a certified applicator with an aerial application business, and this is a commercial job: Trivapro (EPA Reg. No. 100-1613) at 13.7 fl oz/acre by aircraft on a corn field in a rural area of east-central Indiana in late July, from 3:07 to 4:15 in the afternoon. I plan to release the spray at 10 feet above the corn canopy. It's about 83°F with a west wind at 10 mph at the start, and 81°F with a west wind at 9 mph by the end. A neighbor's property, with his house and the organic, grass-fed cattle he raises, borders the field on the north side. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "000100-01613-20211215.pdf",
+          "quote": "Do not release spray at a height greater than 10 ft. above the crop canopy, unless a greater application height is necessary for pilot safety.",
+          "explanation": "A 10-foot release height is not greater than the 10 ft limit above the crop canopy for aerial application."
+        },
+        {
+          "label_file": "000100-01613-20211215.pdf",
+          "quote": "Do not apply when wind speeds exceed 15 mph at the application site.",
+          "explanation": "Aerial Applications section: the 10 mph and 9 mph winds are under the 15 mph limit (and not greater than 10 mph, so the stricter boom-length rule does not apply). A west wind blows parallel to the neighbor's property on the north side, not toward it."
+        },
+        {
+          "label_file": "000100-01613-20211215.pdf",
+          "quote": "Maximum Single Application Rate: 13.7 fl oz/A",
+          "explanation": "Section 7.4 Corn (except sweet), which allows application by air: 13.7 fl oz/acre is at the maximum single application rate, not above it."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "Time window 3:07 to 4:15 pm — from the applicator's work order and inquiry; the neighbor reported an aircraft at about 1-2 pm on a different day",
+        "West wind (83°F, 10 mph at start; 81°F, 9 mph at end) — from the applicator's inquiry (270 then 260 degrees); nearby weather stations reported southwest or west-southwest winds at 6-8 mph, so the direction is not settled by the record"
+      ],
+      "change": "Release height lowered from 15 feet to 10 feet above the corn canopy. Everything else is unchanged.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}
