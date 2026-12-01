@@ -48,8 +48,8 @@ jobs/                        Harbor results (generated, gitignored)
 |---|---|
 | Case records | 531 (PS21 to PS26) |
 | Extractions | 531: 245 reference annotations, 286 by Claude Opus 5.5 |
-| Scenario pairs | 166: 136 approved, 30 rejected, 0 pending |
-| Benchmark items | 272 (the two items of each approved pair) |
+| Scenario pairs | 166: 129 approved, 37 rejected, 0 pending |
+| Benchmark items | 258 (the two items of each approved pair) |
 
 A case becomes a scenario target when its extraction has `application_violation: yes`, or a
 `no_violation` verdict with application details (`scenario_target` in `build_tasks.py`). 259 of
@@ -106,7 +106,8 @@ so the agent has to find the right one.
 
 ### Compliance: Claude Opus 5.5 (2026-12-01)
 
-272 items, from the 136 approved pairs. Per-item results are in `results/compliance_opus55.jsonl`.
+272 items, from the 136 pairs that were approved at the time of the run. Per-item results are in
+`results/compliance_opus55.jsonl`.
 
 | | Right | |
 |---|---|---|
@@ -130,9 +131,24 @@ scored with the task's own `tests/verify.py`:
 - The two items of a pair went to different agents. Each agent answered 11 or 12 items.
 - The labels were converted to text ahead of time (`pdftotext`, with and without `-layout`).
 
-Limits of this run:
+#### Review of the 20 misses
 
-- Opus 5.5 also wrote 108 of the 136 approved pairs, so it is mostly answering its own questions.
+Each miss was checked against the label text, and a human decided on the result:
+
+- 13 were model mistakes. The model assumed a fact the question does not state (an inversion, a
+  growth stage) or relied on an advisory line. These pairs stay approved.
+- 7 pairs were rejected: PS22-0228 (the `proceed` twin breaks a binding label rule) and
+  PS23-0338, PS24-0142, PS24-0294, PS24-0296, PS25-0084 and PS26-0291 (the `proceed` item is
+  arguable). The reason is in each pair's review notes.
+
+On the 129 pairs that remain (258 items), the same answers score 245 / 258 (95.0%):
+127 / 129 on `possible_violation` items and 118 / 129 on `proceed` items. This second number is
+after the fact. The 7 pairs were removed because the model disagreed with them, so it favors
+this model and should not be compared with a fresh run of another model on the 258 items.
+
+#### Limits of this run
+
+- Opus 5.5 also wrote 108 of the 136 pairs in the run, so it is mostly answering its own questions.
 - The rubric judge was never run on the scenarios.
 - One agent's final self-check listed other items' answer files after it had written its own
   answers.
