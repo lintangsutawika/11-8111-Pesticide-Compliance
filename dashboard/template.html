@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Benchmark Data Overview</title>
+<style>
+:root {
+  color-scheme: light;
+  --surface-0: #f4f3ef;
+  --surface-1: #fcfcfb;
+  --border: #e3e1da;
+  --grid: #ecebe6;
+  --text-primary: #0b0b0b;
+  --text-secondary: #52514e;
+  --text-muted: #77766f;
+  --series-1: #2a78d6;
+  --series-2: #eb6834;
+  --neutral-mark: #b9b7ae;
+  --tip-bg: #0b0b0b;
+  --tip-fg: #f0efec;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --surface-0: #121211;
+    --surface-1: #1a1a19;
+    --border: #2e2d2a;
+    --grid: #262624;
+    --text-primary: #f0efec;
+    --text-secondary: #c3c2b7;
+    --text-muted: #96958c;
+    --series-1: #3987e5;
+    --series-2: #d95926;
+    --neutral-mark: #57564f;
+    --tip-bg: #f0efec;
+    --tip-fg: #0b0b0b;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --surface-0: #121211;
+  --surface-1: #1a1a19;
+  --border: #2e2d2a;
+  --grid: #262624;
+  --text-primary: #f0efec;
+  --text-secondary: #c3c2b7;
+  --text-muted: #96958c;
+  --series-1: #3987e5;
+  --series-2: #d95926;
+  --neutral-mark: #57564f;
+  --tip-bg: #f0efec;
+  --tip-fg: #0b0b0b;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--surface-0); color: var(--text-primary);
+  font: 14px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+main { max-width: 1120px; margin: 0 auto; padding: 24px 16px 48px; }
+h1 { font-size: 22px; margin: 0 0 4px; font-weight: 650; }
+.sub { color: var(--text-secondary); margin: 0 0 20px; }
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)); gap: 12px; margin-bottom: 16px; }
+.tile, .card { background: var(--surface-1); border: 1px solid var(--border); border-radius: 10px; padding: 16px; }
+.tile .num { font-size: 30px; font-weight: 650; font-variant-numeric: tabular-nums; line-height: 1.1; }
+.tile .lbl { color: var(--text-secondary); margin-top: 4px; }
+.tile .note { color: var(--text-muted); font-size: 12px; margin-top: 2px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(340px, 100%), 1fr)); gap: 12px; margin-bottom: 12px; }
+.card h2 { font-size: 15px; margin: 0 0 2px; font-weight: 600; }
+.card .desc { color: var(--text-muted); font-size: 12.5px; margin: 0 0 12px; }
+.legend { display: flex; gap: 14px; flex-wrap: wrap; font-size: 12.5px; color: var(--text-secondary); margin-bottom: 10px; }
+.legend span { display: inline-flex; align-items: center; gap: 6px; }
+.sw { width: 10px; height: 10px; border-radius: 2px; display: inline-block; }
+.hbar { display: grid; grid-template-columns: minmax(120px, 42%) 1fr; align-items: center; gap: 4px 10px; }
+.hbar .name { color: var(--text-secondary); font-size: 13px; text-align: right; }
+.hbar .track { display: flex; align-items: center; gap: 8px; height: 26px; }
+.hbar .bar { height: 16px; border-radius: 0 4px 4px 0; min-width: 2px; cursor: default; }
+.hbar .val { font-size: 12.5px; color: var(--text-secondary); font-variant-numeric: tabular-nums; }
+.vchart svg { width: 100%; height: auto; display: block; overflow: visible; }
+.vchart text { fill: var(--text-secondary); font-size: 12px; }
+.vchart .axis { stroke: var(--border); }
+.vchart .gridline { stroke: var(--grid); }
+.hit { cursor: default; }
+#tip {
+  position: fixed; pointer-events: none; background: var(--tip-bg); color: var(--tip-fg);
+  padding: 6px 9px; border-radius: 6px; font-size: 12.5px; opacity: 0; transition: opacity .08s;
+  max-width: 280px; z-index: 10;
+}
+.controls { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 10px; }
+.controls input, .controls select {
+  font: inherit; color: var(--text-primary); background: var(--surface-0);
+  border: 1px solid var(--border); border-radius: 6px; padding: 6px 8px;
+}
+.controls input { flex: 1 1 200px; min-width: 0; }
+.tablewrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 13px; }
+th, td { text-align: left; padding: 7px 8px; border-bottom: 1px solid var(--border); vertical-align: top; }
+th { color: var(--text-muted); font-weight: 600; font-size: 12px; position: sticky; top: 0; background: var(--surface-1); }
+td.mono { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.count { color: var(--text-muted); font-size: 12.5px; margin-bottom: 6px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Pesticide compliance benchmark: data overview</h1>
+  <p class="sub">All OISC case records, scenario pairs and stage 3 results on the main repo. Built __DATE__.</p>
+
+  <div class="tiles" id="tiles"></div>
+
+  <div class="grid">
+    <div class="card">
+      <h2>What the cases were about</h2>
+      <p class="desc">Only cases about an actual spraying job can become a scenario.</p>
+      <div class="legend"><span><i class="sw" style="background:var(--series-1)"></i>Can become a scenario</span><span><i class="sw" style="background:var(--neutral-mark)"></i>Can't</span></div>
+      <div class="hbar" id="c-category"></div>
+    </div>
+    <div class="card">
+      <h2 id="h-usable">The usable cases</h2>
+      <p class="desc">Where each one stands after writing and review.</p>
+      <div class="legend"><span><i class="sw" style="background:var(--series-1)"></i>Has a pair</span><span><i class="sw" style="background:var(--neutral-mark)"></i>No pair</span></div>
+      <div class="hbar" id="c-status"></div>
+    </div>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <h2>Cases by year</h2>
+      <p class="desc">From the case number (PS25 = 2025).</p>
+      <div class="legend"><span><i class="sw" style="background:var(--series-1)"></i>Can become a scenario</span><span><i class="sw" style="background:var(--neutral-mark)"></i>Can't</span></div>
+      <div class="vchart" id="c-year"></div>
+    </div>
+    <div class="card">
+      <h2>Benchmark items by verdict</h2>
+      <p class="desc">Each pair is a real case item plus a twin with the opposite verdict.</p>
+      <div class="legend"><span><i class="sw" style="background:var(--series-1)"></i>Case item</span><span><i class="sw" style="background:var(--series-2)"></i>Twin</span></div>
+      <div class="vchart" id="c-verdict"></div>
+    </div>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <h2>Outcome on the record</h2>
+      <p class="desc">What OISC decided, all cases.</p>
+      <div class="hbar" id="c-outcome"></div>
+    </div>
+    <div class="card">
+      <h2>Pesticide type</h2>
+      <p class="desc">As extracted from each record, all cases.</p>
+      <div class="hbar" id="c-ptype"></div>
+    </div>
+  </div>
+
+  <div class="grid" id="s3-grid">
+    <div class="card">
+      <h2>Stage 3: Opus 5.5 answers</h2>
+      <p class="desc">Grouped by the correct answer. Opus saw only the question and the labels.</p>
+      <div class="legend"><span><i class="sw" style="background:var(--series-1)"></i>Right</span><span><i class="sw" style="background:var(--series-2)"></i>Wrong</span></div>
+      <div class="vchart" id="c-s3"></div>
+    </div>
+    <div class="card">
+      <h2>Stage 3: share right, by group</h2>
+      <p class="desc">Percent of test items Opus 5.5 answered correctly.</p>
+      <div class="hbar" id="c-s3-groups"></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>All cases</h2>
+    <p class="desc">Search by case number or reason. Filter to see the usable cases with no pair.</p>
+    <div class="controls">
+      <input id="q" type="search" placeholder="Search case, outcome or reason">
+      <select id="f-status">
+        <option value="">All statuses</option>
+        <option value="pair">Has a pair</option>
+        <option value="nopair">Usable, no pair</option>
+        <option value="case item only">Case item only</option>
+        <option value="skipped">Skipped</option>
+        <option value="left out">Left out</option>
+        <option value="unusable">Can't become a scenario</option>
+        <option value="s3miss">Stage 3: Opus got one wrong</option>
+      </select>
+      <select id="f-year"><option value="">All years</option></select>
+    </div>
+    <div class="count" id="count"></div>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>Case</th><th>Year</th><th>Outcome</th><th>What it was about</th><th>Scenario status</th><th>Stage 3 (Opus 5.5)</th><th>Reason / note</th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+  </div>
+</main>
+<div id="tip" role="tooltip"></div>
+<script>
+const DATA = __DATA__;
+const cases = DATA.cases, items = DATA.items;
+const NICE = {
+  no_violation: "No violation", cited: "Cited", documentary_only: "Paperwork only",
+  warned: "Warned", referred_to_epa: "Sent to EPA", mixed: "Mixed",
+  herbicide: "Herbicide", not_mentioned: "Not mentioned", insecticide: "Insecticide", mix: "Mix",
+  unclear: "Unclear", repellent: "Repellent", fungicide: "Fungicide", antimicrobial: "Antimicrobial",
+  rodenticide: "Rodenticide", other: "Other"
+};
+const nice = k => NICE[k] || k;
+const tip = document.getElementById("tip");
+function showTip(e, html) {
+  tip.innerHTML = html; tip.style.opacity = 1;
+  const r = tip.getBoundingClientRect();
+  let x = e.clientX + 12, y = e.clientY + 12;
+  if (x + r.width > innerWidth - 8) x = e.clientX - r.width - 12;
+  if (y + r.height > innerHeight - 8) y = e.clientY - r.height - 12;
+  tip.style.left = x + "px"; tip.style.top = y + "px";
+}
+function hideTip() { tip.style.opacity = 0; }
+function bindTip(el, html) {
+  el.addEventListener("mousemove", e => showTip(e, html));
+  el.addEventListener("mouseleave", hideTip);
+}
+const count = (arr, f) => arr.reduce((m, x) => { const k = f(x); m[k] = (m[k] || 0) + 1; return m; }, {});
+const usable = c => !!c.target;
+
+// tiles
+const nUsable = cases.filter(usable).length;
+const nPairs = DATA.pair_files;
+const nPending = items.length / 2;
+const tiles = [
+  [cases.length, "Case records", `${cases.filter(c => c.source === "annotated").length} with reference annotations, ${cases.filter(c => c.source === "new").length} extracted by Opus`],
+  [nUsable, "Can become a scenario", Math.round(100 * nUsable / cases.length) + "% of all cases"],
+  [nPairs, "Scenario pairs", `${cases.filter(c => c.review === "approved").length} approved, ${cases.filter(c => c.review === "rejected").length} rejected`],
+  [cases.filter(c => usable(c) && c.pair !== "pair").length, "Usable cases with no pair", "Opus tried every one; see the table for reasons"],
+];
+const s3 = DATA.s3 || [];
+if (s3.length) {
+  const right = s3.filter(r => r.correct).length;
+  tiles.push([(100 * right / s3.length).toFixed(1) + "%", "Stage 3 score, Opus 5.5", `${right} of ${s3.length} test items right`]);
+}
+document.getElementById("tiles").innerHTML = tiles.map(([n, l, s]) =>
+  `<div class="tile"><div class="num">${n}</div><div class="lbl">${l}</div><div class="note">${s}</div></div>`).join("");
+
+// horizontal bars
+function hbars(id, rows, total) {
+  const max = Math.max(...rows.map(r => r.n));
+  const el = document.getElementById(id);
+  el.innerHTML = "";
+  rows.forEach(r => {
+    const name = document.createElement("div"); name.className = "name"; name.textContent = r.label;
+    const track = document.createElement("div"); track.className = "track";
+    const bar = document.createElement("div"); bar.className = "bar hit";
+    bar.style.width = (100 * r.n / max * 0.82) + "%";
+    bar.style.background = r.color || "var(--series-1)";
+    const val = document.createElement("span"); val.className = "val"; val.textContent = r.n;
+    track.append(bar, val);
+    const pct = total ? ` (${Math.round(100 * r.n / total)}%)` : "";
+    bindTip(track, `<b>${r.label}</b><br>${r.n} cases${pct}${r.note ? "<br>" + r.note : ""}`);
+    el.append(name, track);
+  });
+}
+const catOrder = ["Violation from the spraying", "No violation, spraying described", "Paperwork only",
+  "No violation, no spraying details", "Cited/warned for something else", "Sent to EPA or mixed"];
+const catUsable = new Set(catOrder.slice(0, 2));
+const catN = count(cases, c => c.category);
+hbars("c-category", catOrder.map(k => ({ label: k, n: catN[k] || 0,
+  color: catUsable.has(k) ? "var(--series-1)" : "var(--neutral-mark)",
+  note: catUsable.has(k) ? "Can become a scenario" : "Can't become a scenario" })), cases.length);
+
+const u = cases.filter(usable);
+const st = [
+  ["Pair, approved", c => c.pair === "pair" && c.review === "approved", true, "In the benchmark"],
+  ["Pair, rejected", c => c.pair === "pair" && c.review === "rejected", true, "Reviewed and kept out of the benchmark"],
+  ["Skipped by Opus", c => c.pair === "skipped", false, "Withdrawn complaint, missing label, or a violation not about the spraying"],
+  ["Case item only", c => c.pair === "case item only", false, "Good case item, no clean twin"],
+  ["Left out", c => c.pair === "left out", false, "Duplicates, an unreadable label, or an arguable pair left out before review"],
+  ["No output found", c => c.pair === "no attempt", false, "The writer's output for this case is not on disk"],
+].filter(([l, f]) => u.filter(f).length);
+hbars("c-status", st.map(([l, f, ok, note]) => ({ label: l, n: u.filter(f).length,
+  color: ok ? "var(--series-1)" : "var(--neutral-mark)", note })), u.length);
+
+const outN = count(cases, c => c.verdict);
+hbars("c-outcome", Object.entries(outN).sort((a, b) => b[1] - a[1]).map(([k, n]) => ({ label: nice(k), n })), cases.length);
+const ptN = count(cases, c => c.pesticide_type);
+hbars("c-ptype", Object.entries(ptN).sort((a, b) => b[1] - a[1]).map(([k, n]) => ({ label: nice(k), n })), cases.length);
+
+// vertical stacked / grouped bars in SVG
+const NS = "http://www.w3.org/2000/svg";
+function svgEl(tag, attrs, parent) {
+  const e = document.createElementNS(NS, tag);
+  for (const k in attrs) e.setAttribute(k, attrs[k]);
+  if (parent) parent.append(e); return e;
+}
+function niceMax(v) { const s = [10, 20, 25, 50, 100, 200, 250, 500]; for (const x of s) if (v <= x) return x; return Math.ceil(v / 100) * 100; }
+function roundTop(x, y, w, h, r) {
+  r = Math.min(r, h, w / 2);
+  return `M${x},${y + h}V${y + r}Q${x},${y} ${x + r},${y}H${x + w - r}Q${x + w},${y} ${x + w},${y + r}V${y + h}Z`;
+}
+// groups: [{label, segs:[{n, color, name}]}], stacked
+function vstack(id, groups, unit) {
+  const W = 480, H = 240, L = 36, B = 28, T = 12, R = 8;
+  const max = niceMax(Math.max(...groups.map(g => g.segs.reduce((s, x) => s + x.n, 0))));
+  const svg = svgEl("svg", { viewBox: `0 0 ${W} ${H}`, role: "img" });
+  const y = v => T + (H - T - B) * (1 - v / max);
+  for (let i = 0; i <= 4; i++) {
+    const v = max * i / 4;
+    svgEl("line", { x1: L, x2: W - R, y1: y(v), y2: y(v), class: i ? "gridline" : "axis" }, svg);
+    const t = svgEl("text", { x: L - 6, y: y(v) + 4, "text-anchor": "end" }, svg); t.textContent = v;
+  }
+  const band = (W - L - R) / groups.length, bw = Math.min(56, band * 0.55);
+  groups.forEach((g, i) => {
+    const x = L + band * i + (band - bw) / 2;
+    let acc = 0;
+    g.segs.forEach((s, j) => {
+      if (!s.n) return;
+      const y0 = y(acc + s.n), h = y(acc) - y0 - (acc ? 2 : 0);
+      const isTop = j === g.segs.length - 1 || g.segs.slice(j + 1).every(z => !z.n);
+      const d = isTop ? roundTop(x, y0, bw, h, 4) : `M${x},${y0}h${bw}v${h}h${-bw}Z`;
+      svgEl("path", { d, fill: s.color }, svg);
+      acc += s.n;
+    });
+    const total = acc;
+    const lt = svgEl("text", { x: x + bw / 2, y: y(total) - 6, "text-anchor": "middle" }, svg); lt.textContent = total;
+    const xl = svgEl("text", { x: x + bw / 2, y: H - 8, "text-anchor": "middle" }, svg); xl.textContent = g.label;
+    const hit = svgEl("rect", { x: L + band * i, y: T, width: band, height: H - T - B, fill: "transparent", class: "hit" }, svg);
+    bindTip(hit, `<b>${g.label}</b><br>` + g.segs.map(s => `${s.name}: ${s.n}`).join("<br>") + `<br>Total: ${total} ${unit}`);
+  });
+  document.getElementById(id).append(svg);
+}
+const years = [...new Set(cases.map(c => c.year))].sort();
+vstack("c-year", years.map(yr => {
+  const cs = cases.filter(c => c.year === yr);
+  return { label: yr, segs: [
+    { n: cs.filter(usable).length, color: "var(--series-1)", name: "Can become a scenario" },
+    { n: cs.filter(c => !usable(c)).length, color: "var(--neutral-mark)", name: "Can't" } ] };
+}), "cases");
+vstack("c-verdict", [["possible_violation", "Possible violation"], ["proceed", "Proceed"]].map(([k, l]) => ({
+  label: l, segs: [
+    { n: items.filter(i => i.verdict === k && i.variant === "case").length, color: "var(--series-1)", name: "Case item" },
+    { n: items.filter(i => i.verdict === k && i.variant === "twin").length, color: "var(--series-2)", name: "Twin" } ] })), "items");
+
+// stage 3
+if (s3.length) {
+  const byCase = Object.fromEntries(cases.map(c => [c.id, c]));
+  vstack("c-s3", [["possible_violation", "Possible violation"], ["proceed", "Proceed"]].map(([k, l]) => ({
+    label: l, segs: [
+      { n: s3.filter(r => r.expected === k && r.correct).length, color: "var(--series-1)", name: "Right" },
+      { n: s3.filter(r => r.expected === k && !r.correct).length, color: "var(--series-2)", name: "Wrong" } ] })), "items");
+  const isTwin = r => r.id.endsWith("-twin");
+  const writer = r => (byCase[r.id.replace("-twin", "")] || {}).writer;
+  const groups = [
+    ["All items", r => true],
+    ["Should be: possible violation", r => r.expected === "possible_violation"],
+    ["Should be: proceed", r => r.expected === "proceed"],
+    ["Case items", r => !isTwin(r)],
+    ["Twins", r => isTwin(r)],
+    ["Pairs written by Opus 5.5", r => writer(r) === "Opus 5.5"],
+    ["Pairs written by GPT-5.5", r => writer(r) === "GPT-5.5"],
+  ];
+  const el = document.getElementById("c-s3-groups");
+  groups.forEach(([label, f]) => {
+    const rows = s3.filter(f), right = rows.filter(r => r.correct).length, pct = rows.length ? 100 * right / rows.length : 0;
+    const name = document.createElement("div"); name.className = "name"; name.textContent = label;
+    const track = document.createElement("div"); track.className = "track";
+    const bar = document.createElement("div"); bar.className = "bar hit";
+    bar.style.width = (pct * 0.78) + "%"; bar.style.background = "var(--series-1)";
+    const val = document.createElement("span"); val.className = "val"; val.textContent = pct.toFixed(1) + "%";
+    track.append(bar, val);
+    bindTip(track, `<b>${label}</b><br>${right} of ${rows.length} right<br>${rows.length - right} wrong`);
+    el.append(name, track);
+  });
+} else {
+  document.getElementById("s3-grid").remove();
+}
+function s3Text(c) {
+  if (!c.s3) return "";
+  const a = c.s3.case, b = c.s3.twin;
+  if (a && b) return "Both right";
+  if (!a && !b) return "Both wrong";
+  return a ? "Twin wrong" : "Case item wrong";
+}
+
+// table
+const yrSel = document.getElementById("f-year");
+years.forEach(y => yrSel.insertAdjacentHTML("beforeend", `<option>${y}</option>`));
+function statusText(c) {
+  if (!usable(c)) return "Can't become a scenario";
+  if (c.pair === "pair") return `Pair by ${c.writer}, ${c.review || "pending"}`;
+  if (c.pair === "no attempt") return "No output found";
+  return { "case item only": "Case item only", skipped: "Skipped", "left out": "Left out" }[c.pair] || c.pair;
+}
+const esc = s => String(s ?? "").replace(/[&<>"]/g, ch => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[ch]));
+function render() {
+  const q = document.getElementById("q").value.trim().toLowerCase();
+  const fs = document.getElementById("f-status").value, fy = yrSel.value;
+  const rows = cases.filter(c => {
+    if (fy && c.year !== fy) return false;
+    if (fs === "pair" && c.pair !== "pair") return false;
+    if (fs === "nopair" && !(usable(c) && c.pair !== "pair")) return false;
+    if (["case item only", "skipped", "left out"].includes(fs) && c.pair !== fs) return false;
+    if (fs === "unusable" && usable(c)) return false;
+    if (fs === "s3miss" && !(c.s3 && !(c.s3.case && c.s3.twin))) return false;
+    if (q && ![c.id, nice(c.verdict), c.category, c.reason, statusText(c), s3Text(c)].join(" ").toLowerCase().includes(q)) return false;
+    return true;
+  }).sort((a, b) => a.id.localeCompare(b.id));
+  document.getElementById("count").textContent = `${rows.length} of ${cases.length} cases`;
+  document.getElementById("rows").innerHTML = rows.map(c =>
+    `<tr><td class="mono">${esc(c.id)}</td><td class="mono">${esc(c.year)}</td><td>${esc(nice(c.verdict))}</td><td>${esc(c.category)}</td><td>${esc(statusText(c))}</td><td>${esc(s3Text(c))}</td><td>${esc(c.reason || "")}</td></tr>`).join("");
+}
+["q", "f-status"].forEach(id => document.getElementById(id).addEventListener("input", render));
+yrSel.addEventListener("input", render);
+render();
+</script>
+</body>
+</html>
