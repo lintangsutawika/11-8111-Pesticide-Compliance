@@ -38,6 +38,7 @@ data/
 pesticide-labels/            label PDFs (named <EPA reg no>-<date>.pdf; gitignored, from EPA PPLS)
 scenarios/<pair_id>.json     benchmark items, one file per pair (case item + twin) with a review status
 results/                     compliance results per model (one JSONL per run)
+dashboard/                   data overview page: index.html (built), template.html, build.py
 datasets/                    built task instances (generated, gitignored)
 jobs/                        Harbor results (generated, gitignored)
 ```
@@ -59,6 +60,17 @@ or the label is missing or unreadable) or left out as duplicates.
 
 125 of the pairs were written by Claude Opus 5.5 and 41 by GPT-5.5 (`job` in each pair file).
 Every pair was reviewed by a human; only approved pairs go into the benchmark.
+
+## Dashboard
+
+`dashboard/index.html` is a single-page overview of the data: case counts, what the cases were
+about, where each usable case stands, the review status of the pairs, the stage 3 results, and a
+searchable table of all 531 cases. Open the file in a browser, or serve it:
+
+```bash
+python3 dashboard/build.py                                        # rebuild from the repo data
+python3 -m http.server 8790 --bind 127.0.0.1 --directory dashboard   # http://127.0.0.1:8790
+```
 
 ## Pipeline
 
