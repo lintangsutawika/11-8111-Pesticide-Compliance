@@ -1,0 +1,576 @@
+                     This record was generated on November 30, 2026, 10:58 AM EST. Information displayed may contain errors or omissions.
+                                      Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS22-0228
+    Agency          Office of Indiana State Chemist
+
+  Department        Pesticide
+
+   Originated       06/27/2022
+
+  Assigned To       James M. Trimble
+
+     Status         Closed
+
+
+Involved Parties
+              Complainant              Office Of Indiana State Chemist
+              Complainant              Lora Scott
+                                       Roachdale, IN 46172
+
+                Applicator             Abe B Hodgen
+                                       Roachdale, IN 46172
+
+
+
+Overviews
+  01/11/2023 Investigation Summary
+             On May 25, 2022, the complainant reported herbicide applications made to neighboring farm fields injured multiple tree
+             plantations that are in her care, custody or control.
+                 On May 31, 2022, I conducted my on-site investigation, where I observed multiple types of injury to the complainant's trees within
+                 a large woodlot. I collected several samples for analysis by the OISC Residue Lab. I later identified four target fields around the
+                 complainant's woodlot and collected their application records.
+                 The OISC Residue Lab results were not consistent with direct spray drift and did not confirm drift from Field #4. A label violation
+                 was found for the applicator's use of Engenia without first attending the annual mandatory dicamba training.
+                 Submitted By:                     James M. Trimble
+                 Role:                             Investigator
+
+  01/11/2023 Disposition Summary
+             Abe B Hodgen was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow label
+             directions regarding annual training. A civil penalty in the amount of $500.00 was assessed for this violation. However, the civil
+             penalty was reduced to $400.00. Consideration was given to the fact Mr. Hodgen cooperated during the investigation. It should be
+             noted a restricted use pesticide was involved.
+                 Submitted By:                     George Saxton
+                 Role:                             Compliance Officer
+
+
+Chronology of Events
+  05/25/2022 Intake Referral Filed
+                 Complainant stated herbicide applications made to neighboring farm fields injured multiple tree plantations that are in her
+                 care, custody or control.
+                 Original Event:                   Intake Referral (Pesticide) #2510
+                 Complainant:                      Lora Scott
+                 Respondent:                       Co Alliance Cooperative Inc
+                 Submitted By:                     Joseph D. Becovitz
+                 Assigned To:                      James M. Trimble
+                 Attachments:                      File 95719; Lora Scott complaint.pdf
+                                                      https://ocm.oisc.purdue.edu/p/f/i/6QL/Uup/TBK/oTR/CZo0GhGlOB3TkCNBgt2PXw3oj2GIkxq
+                                                          srtSaAcmvSUs-
+
+
+  05/26/2022 Investigator Called Complainant
+           Communication
+               On May 26, 2022, I called and spoke with Mrs. Scott, who reported that she owns in whole or in part approximately 550 acres
+               of mixed agricultural fields and woodlots. Mrs. Scott stated that they had contracted with Co-Alliance; Bainbridge, to
+               complete the pesticide applications to their fields. Mrs. Scott stated that soon after Co-Alliance's applications, she observed
+               widespread herbicide exposure symptoms to multiple varieties of trees on her property, which included cupped leaves and
+               some defoliation.
+           Original Event:                   Investigation Activity (Pesticide) #4786
+           Subject:                          Lora Scott
+           Submitted By:                     James M. Trimble
+
+05/26/2022 Case Created
+           Original Event:                   Case PS22-0164
+           Submitted By:                     Joseph D. Becovitz
+           Assigned To:                      James M. Trimble
+
+05/31/2022 Investigator Met with Complainant
+           Photographs
+               On May 31, 2022, I met with Mrs. Scott at her residence to conduct my on-site investigation, where she provided me with
+               documents that helped identify many of the fields and/or applicators that surrounded the woodlots where she observed the
+               herbicide exposure symptoms. Mrs. Scott then transported me around her approximately 550 acre farm, which included the
+               woodlots and agricultural fields, where she identified the areas of concern. Due to the large amount of land, the multiple
+               surrounding target fields, and the separation and/or boundaries of the woodlots, Mrs. Scott and I split her property into four
+               separate parcels to help identify a clear source of any possible off-target pesticide movement. The four original case numbers
+               assigned to the separate parcels were #PS22-0164, #PS22-0171, #PS22-0172, & #PS22-0173.
+
+               During my on-site investigation, I observed and photographed what I believed to be growth regulator exposure symptoms to
+               the multiple varieties of trees throughout Mrs. Scott's woodlot by the cupped and/or curled leaves on the trees. I also
+               observed insect and disease injury on the tree's leaves by the shotholing, lesions, blisters, discoloration, jagged edges, and
+               curling. I found both types of injury to be evenly distributed throughout the woodlot with no patterns of injury that I identified
+               to be consistent with herbicide drift. I observed the vegetation along the ground of the woodlot to not show symptoms of
+               herbicide exposure symptoms. Lastly, the borders of the woodlot did not show more or less herbicide exposure symptoms to
+               help identify a source of herbicide drift.
+
+               I then looked for potential sources of herbicide drift. I observed five agricultural fields surrounding Mrs. Scott's woodlot with
+               four of them that showed signs of a herbicide applications (burndown), which included fields located to the east (Field #2,
+               case #PS23-0040), to the south (Field #3, case #PS22-0164), to the west (Field #4, case #PS22-0228), and the near
+               southeast (Field #5, case #PS23-0041) by the dead and/or dying vegetation throughout the fields. I observed the north field
+               (Field #1) showed no signs of herbicide activity (no case number, later found there to be no pesticide applications within
+               timeline). I observed the borders of the four fields that shared property lines with Mrs. Scott's woodlot to have even spray
+               lines without obvious signs of drift coming from any of the fields. My observations led me to believe the herbicide exposure
+               symptoms to the trees within the woodlot was possibly caused by herbicide volatility and/or an inversion.
+
+               I then collected multiple gradient vegetation samples and a vegetation control sample from Mrs. Scott's woodlot, along with
+               soil samples from Fields #1, #2, #3, #4, and #5 for analysis by the OISC Residue Lab.
+
+               I also collected vegetation samples that exhibited symptoms of herbicide injury from Mrs. Scott's woodlot for observation by
+               the Purdue Plant & Pest Diagnostic Lab (PPDL).
+Leaf curling, shotholing, and blisters. (File 96642)
+
+
+
+
+Leaf curling, shotholing, and discoloration. (File 96651)
+                     Attachments
+
+
+
+
+                             File 96631         File 96632           File 96633      File 96634   File 96635     File 96636
+
+
+
+
+                             File 96637         File 96638           File 96639      File 96640   File 96641     File 96643
+
+
+
+
+                             File 96644         File 96645           File 96646      File 96647   File 96648     File 96649
+
+
+
+
+                             File 96650         File 96652           File 96653      File 96654   File 96655
+
+           Original Event:                Investigation Activity (Pesticide) #4766
+           Subject:                       Lora Scott
+           Submitted By:                  James M. Trimble
+
+05/31/2022 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #934
+           Client:                   Lora Scott
+           Firm Representative:      Lora Scott
+           Submitted By:             James M. Trimble
+           Attachments:              File 97066; Scott NOI.pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6QL/Uup/TTI/pfA/zQ5vi.OARAAonBOCAnqSKrOI2anRd2Vy
+                                            Xiu7u6xX1bQ-
+
+
+05/31/2022 Residue Samples Collected
+           Original Event:         Residue Collection #214381 (22-4-1036 5)
+           Client:                 Lora Scott
+           Submitted By:           James M. Trimble
+           Sample:                 22-4-1036 5 | Veg; Comp; OFF-T, Grad1, N
+           Sample:                 22-4-1037 7 | Veg; Comp; OFF-T, Grad2
+           Sample:                 22-4-1038 3 | Veg; Comp; OFF-T, Grad3, S
+           Sample:                 22-4-1039 6 | Veg; Comp; OFF-T, Grad1, E
+           Sample:                 22-4-1040 1 | Veg; Comp; OFF-T, Grad2
+           Sample:                 22-4-1041 7 | Veg; Comp; OFF-T, Grad3, W
+           Sample:                 22-4-1042 9 | Veg; Ctrl; OFF-T
+           Sample:                 22-4-1043 8 | Soil; Comp; 2-4"; Target, N, Field 1
+           Sample:                 22-4-1044 0 | Soil; Comp; 2-4"; Target, E, Field 2
+           Sample:                 22-4-1045 5 | Soil; Comp; 0-2"; Target, S, Field 3
+           Sample:                 22-4-1046 4 | Soil; Comp; 2-4"; Target, W, Field 4
+           Sample:                 22-4-1047 2 | Soil; Comp; 2-4"; Target, Field 5
+
+05/31/2022 External Lab Sample Collected
+             Original Event:                  External Lab Sample Collection #214879 (X22-42D3C8)
+             Client:                          Lora Scott
+             Submitted By:                    James M. Trimble
+             Lab:                             Purdue Plant and Pest Diagnostic Laboratory
+             Sample:                          X22-42D3C8 | On June 1, 2022, I submitted the vegetation samples I collected from Mrs. Scott's
+                                                   property on May 31, 2022.
+             Attachments:                     File 97104; PPDL Submission 164.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6QL/Uup/TTN/pgc/2Ea_eFOlaFlMYmq129nz83QJWDbmoE
+                                                     4Q7x6dgaMrCKg-
+
+
+06/01/2022 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #597
+           Submitted By:             James M. Trimble
+           Target Analyte:           Roundup Powermax 3
+           Target Analyte:           2,4-D LV6
+           Target Analyte:           Resicore
+           Target Analyte:           Atrazine 4L
+           Target Analyte:           Roundup Powermax 3
+           Target Analyte:           Engenia
+           Target Analyte:           AgSaver Glyphosate
+           Target Analyte:           Roundup Powermax 3
+           Target Analyte:           2,4-D LV6
+           Target Analyte:           Sonic
+           Target Analyte:           2,4-D LV6
+           Target Analyte:           Crossbow
+           PPLS Labels:              001381-00250-20171213.pdf
+                                       https://www3.epa.gov/pesticides/chem_search/ppls/001381-00250-20171213.pdf
+
+                                              000524-00659-20200317.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/000524-00659-20200317.pdf
+
+                                              062719-00260-20091106.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/062719-00260-20091106.pdf
+
+                                              062719-00680-20220107.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/062719-00680-20220107.pdf
+
+                                              062719-00693-20170524.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/062719-00693-20170524.pdf
+
+                                              007969-00472-20220315.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/007969-00472-20220315.pdf
+
+                                              083772-00012-20191231.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/083772-00012-20191231.pdf
+
+
+06/02/2022 Received External Lab Report
+              On June 2, 2022, I received the report from PPDL, which stated, "Most of the damage to the oaks in this set of photos and
+              physical sample was caused by insect feeding. However, image #5 shows significant damage to one plant. Symptoms include
+              leaf curling and dead meristems. These symptoms are characteristic of exposure to synthetic auxin herbicides such as 2,4-D."
+              It further stated, "The oak had injury from shothole leaf miner insects, dieback due to old cicada injury and some anthracnose
+              (small leaf spots). The tulip poplar had leaf curl, the cause of which often can't be pinpointed."
+             Original Event:                  External Lab Report #214883 (X22-42D3C8)
+             Submitted By:                    James M. Trimble
+             Sample:                          X22-42D3C8
+             Attachments:                     File 97129; FinalReport_Mitch Trimble 164.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6QL/Uup/TTR/pgB/Fm.WvPw5DCrYNWabvyiR8zhb26VPU9l
+                                                     H87U1VZun0lA-
+
+
+06/02/2022 Online Investigation Activity
+             Activity
+                 On June 2, 2022, I created a map of my sample collection for this investigation.
+                      Attachments
+
+
+
+
+                                File 100578
+
+           Original Event:                     Investigation Activity (Pesticide) #5029
+           Submitted By:                       James M. Trimble
+
+06/09/2022 Investigator Called Applicator
+           Interaction
+               On June 9, 2022, I called and spoke with Abe Hodgen, who confirmed he was responsible for the pesticide applications to
+               Field #4 for case #PS22-0228 & Field #1 for case #PS22-0171. Mr. Hodgen requested I mail him the Pesticide Investigation
+               Inquiry (PII) to his residence.
+           Original Event:                     Investigation Activity (Pesticide) #4827
+           Subject:                            Abe B Hodgen
+           Submitted By:                       James M. Trimble
+
+06/09/2022 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #954
+           Client:                   Abe B Hodgen
+           Firm Representative:      Abe Hodgen
+           Submitted By:             James M. Trimble
+           Attachments:              File 97953; HodgenNOI.pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6QL/Uup/U28/ptT/9Nj9HUDaMUeH1524pkJDVbkvVvexxy9T
+                                            q.K84Yj8J5U-
+
+
+06/10/2022 Investigator Sent Mail to Applicator
+           Activity
+               On June 10, 2022, I mailed Mr. Hodgen the PII for PS22-0171 & PS22-0164.
+           Original Event:                     Investigation Activity (Pesticide) #4840
+           Subject:                            Abe B Hodgen
+           Submitted By:                       James M. Trimble
+
+06/23/2022 Investigator Received Mail from Applicator
+           Investigation Inquiry
+               On June 23, 2022, I received Mr. Hodgen's completed Pesticide Investigation Inquiry (PII), which listed he had applied
+               Engenia (EPA Reg. #7969-472, active ingredient of Dicamba) and AgSaver Glyphosate __(EPA Reg. #83772-12, active
+               ingredient of Glyphosate) to Field #4.
+
+               In order to legally use Engenia, an annual mandatory dicamba training must be completed. #27(f) on the PII asks the
+               applicator to provide verification of their attendance to the annual dicamba training. Mr. Hodgen did not provide verification
+               and listed "4-H 2019 Rockville" on the PII.
+                      Attachments
+                          File 99567; Hodgen PII.pdf
+                             https://ocm.oisc.purdue.edu/p/f/i/6QL/Uup/UrM/pTV/fi7CYu2faYVxmn0plO2.P44eF6VzVs6fK4Ke_jXEmOw-
+
+                Inquiry Overview
+                      Certified Applicator Abe Hodgen
+                      Application Type   Farmer
+                      Target Field       southwest of Roachdale by 2 mi
+
+                Tank Mix
+                      Product                 EPA       Rate
+                      Engenia                 7969-472 5.11 fl oz/ac
+                      AgSaver Glyphosate 83772-12 24.5 fl oz/ac
+
+                Application Date
+                      Date           Start     End
+                      05/11/2022 12:50 PM 2:15 PM
+                  Air Conditions
+                       Time Temp Direction Speed
+                       Start 80°F   SE         3.9mph
+                       End 86.5°F SE           10mph
+             Original Event:                  Investigation Activity (Pesticide) #4951
+             Subject:                         Abe B Hodgen
+             Submitted By:                    James M. Trimble
+             PPLS Labels:                     007969-00472-20220315.pdf
+                                                 https://www3.epa.gov/pesticides/chem_search/ppls/007969-00472-20220315.pdf
+
+                                              083772-00012-20191231.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/083772-00012-20191231.pdf
+
+
+06/23/2022 New Respondent Identified
+             Respondent Identified
+                 On June 23, 2022, I received the PII from Mr. Hodgen, which confirmed he was the applicator to Field #4.
+             Original Event:                  Investigation Change #196
+             Respondent:                      Abe B Hodgen
+             Submitted By:                    James M. Trimble
+
+06/24/2022 Intake Referral Filed
+               While investigating case #PS22-0164, I received a completed Pesticide Investigation Inquiry (PII) from Mr. Hodgen for a field
+               where he had applied Engenia (EPA Reg. #7969-472, active ingredient of Dicamba). I observed on the PII that he may not
+               have completed the annual mandatory dicamba training for 2022. I later spoke with Mr. Hodgen, who confirmed that he had
+               not completed the training for 2022 before applying Engenia.
+             Original Event:                  Intake Referral (Pesticide) #2574
+             Complainant:                     Office Of Indiana State Chemist
+             Respondent:                      Abe B Hodgen
+             Entered By:                      James M. Trimble
+             Submitted By:                    Joseph D. Becovitz
+
+06/24/2022 Investigator Called Applicator
+             Interaction
+                 On June 24, 2022, I called and spoke with Mr. Hodgen regarding the annual dicamba training. Mr. Hodgen stated that he had
+                 not completed the mandatory training for 2022. Mr. Hodgen stated that he believed the last time he completed the training
+                 was in 2019 but was not certain. Mr. Hodgen stated he received notifications, via mail, in past years that would notify him of
+                 the dicamba trainings but that he hadn't received a notification in a few years. Mr. Hodgen stated since the notifications had
+                 stopped, he was unaware that he still needed to attend the training to apply dicamba.
+
+                 I advised Mr. Hodgen that the training mandate is located on Engenia's label and that the training for applicators had been the
+                 responsibility of the registrant over the past few years.
+             Original Event:                  Investigation Activity (Pesticide) #4965
+             Subject:                         Abe B Hodgen
+             Submitted By:                    James M. Trimble
+
+06/27/2022 Case Created
+           Original Event:                    Case PS22-0228
+           Submitted By:                      Joseph D. Becovitz
+           Assigned To:                       James M. Trimble
+
+09/15/2022 Received Residue Lab Report Current
+             Investigatory Summary
+                 On September 15, 2022, I received the OISC Residue Lab results, which detected low amounts of 2,4-D and Atrazine in all of
+                 the samples collected from the Scott property. When the levels of 2,4-D & Atrazine were compared to their environmental
+                 baselines (10 ppb-2,4-D & 20 ppb-Atrazine) and taking into account the multiple agricultural fields surrounding the Scott
+                 property along with their pesticide applications in the same time period (environmental loading), the amounts listed were
+                 insignificant and did not indicate direct pesticide drift. Lastly, the gradients from the collected samples did not show a pattern
+                 of pesticide drift coming from any of the five target fields.
+           First Page of Lab Report
+
+
+
+
+           Original Event:                   Residue Lab Report #243256 (214381-R644)
+           Submitted By:                     SYSTEM
+           Lab Report:                       Lab Report 214381-R644.pdf
+
+01/05/2023 Case Created
+           Original Event:                   Case PS23-0040
+           Submitted By:                     George Saxton
+           Assigned To:                      James M. Trimble
+
+01/05/2023 Case Created
+           Original Event:                   Case PS23-0041
+           Submitted By:                     George Saxton
+           Assigned To:                      James M. Trimble
+
+01/11/2023 Judgement; Civil Penalty Assessed
+           Civil Penalty
+               Abe B Hodgen was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow
+               label directions regarding annual training. A civil penalty in the amount of $500.00 was assessed for this violation. However,
+               the civil penalty was reduced to $400.00. Consideration was given to the fact Mr. Hodgen cooperated during the
+               investigation. It should be noted a restricted use pesticide was involved.
+           Original Event:                   Judgement #1437
+           Primary:                          Abe B Hodgen
+           Submitted By:                     George Saxton
+           Legal Citation:                   IC 15-16-5-65(2)
+           Penalty Amount:                   400
+
+01/11/2023 Online Investigation Activity
+           Label Use
+               On January 11, 2023, I reviewed the labels for the pesticides used by Mr. Hodgen on his May 11, 2022 application to Field #4,
+               which included Engenia (EPA Reg. #7969-472, active ingredient of Dicamba) and AgSaver Glyphosate (EPA Reg. #83772-
+               12, active ingredient of Glyphosate).
+
+               Due to Mr. Hodgen's use of Engenia without first completing the mandatory dicamba training, I found the following label
+               violation;
+
+               Engenia- Restricted Use Pesticide
+
+                      "Prior to applying this product, all applicators must complete dicamba-specific training on an annual basis; NOT to be
+                      used by uncertified persons working under the supervision of a certified applicator, except that uncertified persons may
+                      transport containers. If training is available and required by the state where the applicator intends to apply this product,
+                      the applicator must complete that training before applying this product in-crop. If your state does not require dicamba-
+                      specific training, then the applicator must complete dicamba specific training provided by one of the following sources:
+                      a) a registrant of a dicamba product approved for in-crop use with dicamba-tolerant crops, or b) a state or state-
+                      authorized provider."
+
+                      "Mandatory Training: Prior to applying, applicator must complete dicamba-specific training. Only certified applicators
+                      may apply this product."
+
+               Although the above label violation was documented, the fact that the wind was blowing away from the Scott property during
+               Mr. Hodgen's application and Dicamba & Glyphosate was not found in the residue samples, drift from Mr. Hodgen's
+               application to Field #4 was not confirmed.
+                     Attachments
+                         File 114967; AGSAVER.pdf
+                            https://ocm.oisc.purdue.edu/p/f/i/6QL/Uup/Uvi/tUj/ia5VaoMOgrG4Fm9rAvmr0qLz_PzPqaxLMuKNgeBXEyA-
+
+                             File 114966; Engenia.pdf
+                                https://ocm.oisc.purdue.edu/p/f/i/6QL/Uup/Uvi/tUi/cAq8iQWce8niZr3ODX4_ouBzwN0hnVaLSRrlagrmrBo-
+
+           Original Event:                   Investigation Activity (Pesticide) #4963
+           Subject:                          Abe B Hodgen
+           Submitted By:                     James M. Trimble
+           PPLS Labels:                      007969-00472-20220315.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/007969-00472-20220315.pdf
+
+                                             083772-00012-20191231.pdf
+                                               https://www3.epa.gov/pesticides/chem_search/ppls/083772-00012-20191231.pdf
+
+
+01/13/2023 Case Created
+           Original Event:                   Case PS23-0048
+           Submitted By:                     George Saxton
+           Assigned To:                      James M. Trimble
+
+01/17/2023 Notice of Enforcement Mailed to Target
+           Original Event:         Outgoing Mail #1740
+           To:                     Abe B Hodgen
+           Submitted By:           Joni D. Herman
+           USPS:                   7021 0950 0000 0607 9848
+           Enclosed:               Notice of Enforcement
+           Attachments:            File 116951; PS22-0228EL CIT-CP Mitigated ~ Abe B. Hodgen.docx
+                                      https://ocm.oisc.purdue.edu/p/f/i/6QL/Uup/145I/uqj/a1k46z3giN92qotlAGxufuG1pQCPnrECA
+                                          Jj9NaubZPc-
+
+
+01/25/2023 Received Mail Confirmation for Target
+           Original Event:          Compliance Receipt #1906
+           Subject:                 Abe B Hodgen
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7021 0950 0000 0607 9848
+           Received:                01/25/2023
+           Attachments:             File 118122; CM 7021 0950 0000 0607 9848 - Abe Hodgen - Recd. 1-25-23 - PS22-0228.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6QL/Uup/14zL/uJc/S419NDlgoA2AH9GZaJeTENQwGPFGe
+                                           e60.vuNqGabEQ0-
+
+
+01/31/2023 Received Penalty Payment for Target
+           Original Event:         Compliance Receipt #1846
+           Subject:                Abe B Hodgen
+           Submitted By:           Jacob A. Hatfield
+           Payment Expected:       $400.00
+           Payment Received:       $400.00
+           Attachments:            File 117665; PS22-0228 - Abe B. Hodgen - CP Received 1-31-2023.pdf
+                                      https://ocm.oisc.purdue.edu/p/f/i/6QL/Uup/14oy/uBP/jgWJvMTlxbPp4qlJXTKKXLcRCc5hsk6
+                                          m.0LtXZ4QWtE-
+
+
+02/27/2023 Notice of Case Closure Mailed to Complainant
+           Original Event:          Outgoing Mail #1981
+           To:                      Lora Scott
+           Submitted By:            Jacob A. Hatfield
+           Enclosed:                Notice of Case Closure
+           Attachments:             File 118837; PS22-0228 - Lora Scott - Case Closed Letter 2-27-2023.docx
+                                       https://ocm.oisc.purdue.edu/p/f/i/6QL/Uup/14QP/uUJ/EmQFYodnaGCQsikBCUbOxI089jPWc
+                                           EGVV3pGgL7JRHc-
+  02/27/2023 Notice of Case Closure Mailed to Target
+             Original Event:          Outgoing Mail #1982
+             To:                      Abe B Hodgen
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 118838; PS22-0228 - Abe B. Hodgen - Case Closed Letter 2-27-2023.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6QL/Uup/14QQ/uUK/SY780gqE3qkpQegDH6JsEz2tvtHRUa
+                                             E0QNCJ7UqANDU-
+
+
+  03/23/2023 Mail Service Returned for Complainant
+                On March 23, 2023, case closed letter was returned to OISC.
+              Original Event:                Compliance Receipt #2020
+              Subject:                       Lora Scott
+              Submitted By:                  Jacob A. Hatfield
+              Returned:                      03/23/2023
+              Attachments:                   File 120749; PS22-0228 - Lora Scott - Case Closed Letter Returned 3-23-2023.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6QL/Uup/15p5/vpz/l4HQKAy6ursWi2tVadLMH0Him.q8VP7
+                                                    Qjc.Ce1_0.a8-
+
+
+
+Chain of Custody
+  06/01/2022 Sample 22-4-1036 5
+             Original Event:                 Chain of Custody #1498 (22-4-1036 5)
+             05/31/2022 13:00:               Sample Collected by James M. Trimble (Intact)
+             06/01/2022 15:02:               Sample Delivered to Kylo (Intact)
+             06/02/2022 11:51:               Delivery Affirmed by Vicki Vauters (Intact)
+
+  06/01/2022 Sample 22-4-1037 7
+             Original Event:                 Chain of Custody #1499 (22-4-1037 7)
+             05/31/2022 13:00:               Sample Collected by James M. Trimble (Intact)
+             06/01/2022 15:02:               Sample Delivered to Kylo (Intact)
+             06/02/2022 11:51:               Delivery Affirmed by Vicki Vauters (Intact)
+
+  06/01/2022 Sample 22-4-1038 3
+             Original Event:                 Chain of Custody #1500 (22-4-1038 3)
+             05/31/2022 13:00:               Sample Collected by James M. Trimble (Intact)
+             06/01/2022 15:02:               Sample Delivered to Kylo (Intact)
+             06/02/2022 11:51:               Delivery Affirmed by Vicki Vauters (Intact)
+
+  06/01/2022 Sample 22-4-1039 6
+             Original Event:                 Chain of Custody #1501 (22-4-1039 6)
+             05/31/2022 13:00:               Sample Collected by James M. Trimble (Intact)
+             06/01/2022 15:02:               Sample Delivered to Kylo (Intact)
+             06/02/2022 11:51:               Delivery Affirmed by Vicki Vauters (Intact)
+
+  06/01/2022 Sample 22-4-1040 1
+             Original Event:                 Chain of Custody #1502 (22-4-1040 1)
+             05/31/2022 13:00:               Sample Collected by James M. Trimble (Intact)
+             06/01/2022 15:02:               Sample Delivered to Kylo (Intact)
+             06/02/2022 11:51:               Delivery Affirmed by Vicki Vauters (Intact)
+
+  06/01/2022 Sample 22-4-1041 7
+             Original Event:                 Chain of Custody #1503 (22-4-1041 7)
+             05/31/2022 13:00:               Sample Collected by James M. Trimble (Intact)
+             06/01/2022 15:02:               Sample Delivered to Kylo (Intact)
+             06/02/2022 11:51:               Delivery Affirmed by Vicki Vauters (Intact)
+
+  06/01/2022 Sample 22-4-1042 9
+             Original Event:                 Chain of Custody #1504 (22-4-1042 9)
+             05/31/2022 13:00:               Sample Collected by James M. Trimble (Intact)
+             06/01/2022 15:02:               Sample Delivered to Kylo (Intact)
+             06/02/2022 11:51:               Delivery Affirmed by Vicki Vauters (Intact)
+
+  06/01/2022 Sample 22-4-1043 8
+             Original Event:                 Chain of Custody #1505 (22-4-1043 8)
+             05/31/2022 13:00:               Sample Collected by James M. Trimble (Intact)
+             06/01/2022 15:02:               Sample Delivered to Kylo (Intact)
+             06/02/2022 11:51:               Delivery Affirmed by Vicki Vauters (Intact)
+  06/01/2022 Sample 22-4-1044 0
+             Original Event:                   Chain of Custody #1506 (22-4-1044 0)
+             05/31/2022 13:00:                 Sample Collected by James M. Trimble (Intact)
+             06/01/2022 15:02:                 Sample Delivered to Kylo (Intact)
+             06/02/2022 11:51:                 Delivery Affirmed by Vicki Vauters (Intact)
+
+  06/01/2022 Sample 22-4-1045 5
+             Original Event:                   Chain of Custody #1507 (22-4-1045 5)
+             05/31/2022 13:00:                 Sample Collected by James M. Trimble (Intact)
+             06/01/2022 15:02:                 Sample Delivered to Kylo (Intact)
+             06/02/2022 11:51:                 Delivery Affirmed by Vicki Vauters (Intact)
+
+  06/01/2022 Sample 22-4-1046 4
+             Original Event:                   Chain of Custody #1508 (22-4-1046 4)
+             05/31/2022 13:00:                 Sample Collected by James M. Trimble (Intact)
+             06/01/2022 15:02:                 Sample Delivered to Kylo (Intact)
+             06/02/2022 11:51:                 Delivery Affirmed by Vicki Vauters (Intact)
+
+  06/01/2022 Sample 22-4-1047 2
+             Original Event:                   Chain of Custody #1509 (22-4-1047 2)
+             05/31/2022 13:00:                 Sample Collected by James M. Trimble (Intact)
+             06/01/2022 15:02:                 Sample Delivered to Kylo (Intact)
+             06/02/2022 11:51:                 Delivery Affirmed by Vicki Vauters (Intact)
+
+
+Outstanding Holds (as of 11/30/2026)
+No holds found
+
+
+                 This record was generated on November 30, 2026, 10:58 AM EST. Information displayed may contain errors or omissions.
+                                  Official records may only be obtained directly from the Office of Indiana State Chemist.
+

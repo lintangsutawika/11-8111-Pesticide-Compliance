@@ -1,0 +1,600 @@
+                       This record was generated on November 30, 2026, 10:58 AM EST. Information displayed may contain errors or omissions.
+                                        Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS22-0181
+    Agency         Office of Indiana State Chemist
+
+  Department       Pesticide
+
+   Originated      06/02/2022
+
+  Assigned To      Garret A. Creason
+
+     Status        Closed
+
+
+Involved Parties
+              Complainant                Richard Pusharich
+                                         Anderson, IN 46011
+
+              Respondent                 Unknown
+              Respondent                 Co Alliance Cooperative Inc
+                                         Anderson, IN 46011
+
+              Respondent                 Tanner Austin Everling
+                                         Anderson, IN 46011
+
+              Respondent                 Thomas Davison Barfield
+                                         Anderson, IN 46011
+
+                   -                     Co-Alliance Cooperative, Inc.                                                      Elizabeth A. South, V.P. & General
+                                                                                                                                                      Counsel
+                                         Indianapolis, IN 46214
+
+
+
+Overviews
+  11/11/2022 Investigation Summary
+             Complainant stated a herbicide application made to a neighboring farm field injured trees on his property.
+                On 6-2-2022 I met with Mr. Pusharich at 2056 W 700 N Anderson, IN. Mr. Pusharich and I walked the west side of his property and
+                observed trees that appeared to have symptoms of pesticide drift. On the north edge of Mr. Pusharichs' property were multiple
+                walnut trees that appeared to be turning white in color on the side nearest to the field directly north. Looking south on Mr.
+                Pusharichs' property was a group of locust trees displaying the same symptoms as the walnut trees. The locust trees were also
+                showing the symptoms primarily on the north side of the tree. Residue samples were collected as well as samples for Purdue
+                Plant Diagnostic Lab.
+                On 6-6-2022 I spoke with Tom Barfield of Co-alliance. I informed Mr. Barfield of the drift complaint at the NW corner of W 700 N
+                and N 200 W. I asked Mr. Barfield if Co-Alliance makes pesticide applications to the field directly north of the complaints property.
+                Mr. Barfield confirmed that Co-alliance does make pesticide applications to that field. Mr. Barfield explained that he was at the
+                complainants property, with the complainant the previous week and they did not walk all the way down to the west end of the
+                property where i had located the trees with the possible herbicide injury. Mr. Barfield stated that while he was there they looked at
+                the trees near the house. I advised Mr. Barfield that the injury to the trees was first noticed by the compliant while i was at the
+                property on 6-2-2022. I advised Mr. Barfield that i would be emailing a PII to be completed and returned within 15 days.
+                On July 26, 2022, I received the lab results from the OISC Residue Lab, which found positive amounts of Atrazine in all of the
+                samples collected from the complainants property. Samples #22-4-0021 (483 ppb), #22-4-0022 (276 ppb), & #22-4-0023 (175
+                ppb) showed a north to south gradient of Atrazine coming from the North Target Field. Sample #22-4-0019(243ppb) and #22-4-
+                0018(108ppb) were collected on the south east side of the complainants property and also show a North to South gradient of
+                Atrazine. The North target field soil sample detected 242ppb of Atrazine and the South Target field detected 2.55ppb of Atrazine.
+                The amount of Atrazine found in the south target field is indicative of an application made from a previous growing season.
+                ON Oct. 31, 2022 I met with Tom Barfield at Co-Alliance in Anderson. I advised Mr. Barfield that i have been looking at data from
+                this case and had some follow up questions. Upon receiving the OISC residue lab results, it appeared that a north to south
+                gradient of atrazine was present on the complainants property. After reviewing the historical weather data for the date listed on the
+                PII, it appeared that the wind was blowing away from the complainants property during the application. I asked Mr. Barfield to
+                confirm that we were looking at the same field. Mr. Barfield confirmed the field in question. I asked if Co-Alliance could provide the
+                application record for that application so that i could compare it to the information on the PII. Another Co_alliance employee
+                began looking for the application record, however they could not locate. I advised them to email me the record as soon as they
+                located it.
+               On November 4, 2022 Mr. Barfield emailed a copy of the application record for the pesticide application made to the field directly
+               north of the complainants property. The application record indicated that the application was made on May 23, 2022 rather than
+               May 31, 2022, which was listed on the PII. It also stated that other pesticide products were used during the application that were
+               not listed on the PII. I asked Mr. Barfield via email, to submit a new PII with the correct information for the application.
+               On November 11, 2022, I reviewed the weather data from weather stations surrounding the target field to compare to the recorded
+               information listed on the application record from Co-Alliance. I found the wind speed and wind direction recorded on the
+               application record to be contradict to the weather station's data. The historical weather data listed the wind blowing towards the
+               complainants property during the Co-Alliance application
+               Due to the evidence collected in this investigation, which included the pattern of injury I observed on the complainants property
+               coming from the north target field, the fact that the wind blowing towards the complainants property during Mr. Everling's
+               application to the target field, and the gradient of Atrazine found in the samples collected from the complainants off-target
+               property by the OISC Residue Lab, I determined that Mr. Everling applied a pesticide in a manner that allowed it to drift from the
+               target field in sufficient quantity to cause harm to a non-target site.
+               In addition to the above information, I found the following label violation: The Atrazine 4L label, EPA Reg# 1381-158, states "Do
+               not apply when weather conditions favor drift from treated areas".
+               Submitted By:                     Garret A. Creason
+               Role:                             Investigator
+
+  11/14/2022 Disposition Summary
+             Co Alliance Cooperative Inc and Tanner Austin Everling were cited for violation of section 65(6) of the Indiana Pesticide Use and
+             Application Law, specifically 357 IAC 1-12-2, for applying a pesticide in a manner that allows it to drift from the target site in
+             sufficient quantity to cause harm to a non-target site. Consideration was given to the fact a restricted use pesticide was involved
+             and there was an adverse effect.
+               Thomas Davison Barfield was cited for violation of section 65(6) of the Indiana Pesticide Use and Application Law, specifically 357
+               IAC 1-12-2, for applying a pesticide in a manner that allows it to drift from the target site in sufficient quantity to cause harm to a
+               non-target site. A civil penalty in the amount of $1,000.00 was assessed for this violation. Consideration was given to the fact a
+               restricted use pesticide was involved, there was an adverse effect and this was Mr. Barfield's second violation of similar nature.
+               See case number PS19-0278.
+               Submitted By:                     George Saxton
+               Role:                             Compliance Officer
+
+
+Chronology of Events
+  06/02/2022 Intake Referral Filed
+                 Complainant stated a herbicide application made to a neighboring farm field injured trees on his property.
+               Original Event:                   Intake Referral (Pesticide) #2527
+               Complainant:                      Richard Pusharich
+               Respondent:                       Unknown
+               Submitted By:                     Joseph D. Becovitz
+               Assigned To:                      Garret A. Creason
+
+  06/02/2022 INCIDENTAL Residue Samples Collected
+             Original Event:        Residue Collection #214553 (22-4-0017 9)
+             Linked From:           Residue Collections Follow Up #602, Residue Lab Report #236443 (214553-R604)
+             Client:                Richard Pusharich
+             Submitted By:          Garret A. Creason
+             Sample:                22-4-0017 9 | Veg; Ctrl; Back Yard
+             Sample:                22-4-0018 0 | Veg; Grab; OFF-T, Grad1, 15yd N
+             Sample:                22-4-0019 8 | Veg; Grab; OFF-T, Grad2, 80yd N
+             Sample:                22-4-0020 0 | Soil; Grab; 2-4"; Target
+             Sample:                22-4-0021 6 | Veg; Comp; OFF-T, Grad1, 5yd S
+             Sample:                22-4-0022 8 | Veg; Comp; OFF-T, Grad2, 30yd S
+             Sample:                22-4-0023 7 | Veg; Comp; OFF-T, Grad3, 50yd S
+             Sample:                22-4-0024 4 | Soil; Grab; 2-4"; Target
+
+  06/02/2022 INCIDENTAL External Lab Sample Collected
+             Original Event:          External Lab Sample Collection #214669 (X22-15B92B)
+             Linked From:             External Lab Report #214670 (X22-15B92B)
+             Client:                  Richard Pusharich
+             Submitted By:            Garret A. Creason
+             Lab:                     Purdue Plant and Pest Diagnostic Laboratory
+             Sample:                  X22-15B92B | A sample of a walnut tree and a beech tree were collected due to possible
+                                           herbicide exposure.
+             Attachments:             File 96746; 175&181 PPDL Sub.pdf
+                                         https://ocm.oisc.purdue.edu/p/f/i/6QL/TOo/TQp/paq/pNDfAe8NKtVnWE1dgcd0JRC4tNVnvwI
+                                             o6Iwue1ar7C4-
+
+               Photos:
+                                                  File 96742          File 96743           File 96744          File 96745
+
+
+
+
+                                                  File 96737          File 96738           File 96739          File 96740
+
+
+
+
+                                                  File 96741
+
+06/02/2022 Received External Lab Report
+              PPDL stated that "Walnut and Beech leaves show chlorosis followed by necrosis of leaves towards the edges and tips.
+              These symptoms are suggestive of exposure to Photosystem II inhibiting herbicides (group #5) such
+              as atrazine or metribuzin.
+              HPPD-inhibiting herbicides (group #27) may also cause similar symptoms in some plants."
+            Original Event:                  External Lab Report #214670 (X22-15B92B)
+            Submitted By:                    Garret A. Creason
+            Sample:                          X22-15B92B
+            Attachments:                     File 96747; PPDL FinalReport_Garret Creason 175&181.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6QL/TOo/TQq/par/_53IwHjc4J5vHVMuo.GX2Ouml5b9.R05
+                                                    UDnttq1AJGY-
+
+
+06/02/2022 Investigator Met with Complainant
+            Communication
+                On 6-2-2022 I met with Mr. Pusharich at 2056 W 700 N Anderson, IN. Mr. Pusharich and I walked the west side of his
+                property and observed trees that appeared to have symptoms of pesticide drift. On the north edge of Mr. Pusharichs'
+                property were multiple walnut trees that appeared to be turning white in color on the side nearest to the field directly north.
+                Looking south on Mr. Pusharichs' property was a group of locust trees displaying the same symptoms as the walnut trees.
+                The locust trees were also showing the symptoms primarily on the north side of the tree. Residue samples were collected as
+                well as samples for Purdue Plant Diagnostic Lab.
+            Original Event:                  Investigation Activity (Pesticide) #4778
+            Subject:                         Richard Pusharich
+            Submitted By:                    Garret A. Creason
+
+06/02/2022 Case Created
+           Original Event:                   Case PS22-0181
+           Submitted By:                     Joseph D. Becovitz
+           Assigned To:                      Garret A. Creason
+
+06/02/2022 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #602
+           Submitted By:             Garret A. Creason
+           Target Analyte:           Atrazine
+
+06/06/2022 Investigator Called Responsible Party
+            Communication
+                On 6-6-2022 I spoke with Tom Barfield of Co-alliance. I informed Mr. Barfield of the drift complaint at the NW corner of W 700
+                N and N 200 W. I asked Mr. Barfield if Co-Alliance makes pesticide applications to the field directly north of the complaints
+                property. Mr. Barfield confirmed that Co-alliance does make pesticide applications to that field. Mr. Barfield explained that he
+                was at the complainants property, with the complainant the previous week and they did not walk all the way down to the west
+                end of the property where i had located the trees with the possible herbicide injury. Mr. Barfield stated that while he was there
+                they looked at the trees near the house. I advised Mr. Barfield that the injury to the trees was first noticed by the compliant
+                while i was at the property on 6-2-2022. I advised Mr. Barfield that i would be emailing a PII to be completed and returned
+                within 15 days.
+           Original Event:                         Investigation Activity (Pesticide) #4787
+           Subject:                                Co Alliance Cooperative Inc
+           Submitted By:                           Garret A. Creason
+
+06/06/2022 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #935
+           Client:                   Co Alliance Cooperative Inc
+           Firm Representative:      Tom Barfield
+           Submitted By:             Garret A. Creason
+           Photos:
+
+
+
+
+                                                       File 97211
+
+06/06/2022 Investigator Received Fax/Email from Applicator
+           Investigation Inquiry
+               Mr. Barfield provided the completed PII on June 6, 2022.
+                     Attachments
+                         File 97863; PII 175&181 co-alliance.com_20220606_162258.pdf
+                            https://ocm.oisc.purdue.edu/p/f/i/6QL/TOo/U1G/psr/rerQoS43KaYMO_CFz.Lybupj1VOXZp_lqx.k7k4NHYU-
+
+                Inquiry Overview
+                     Certified Applicator     Tom Barfield
+                     Supervisor               Tom Barfield
+                     Non-Certified Applicator Tanner Everling
+                     Registered Technician    Tanner Everling
+                     Company                  Co-Alliance
+                     Target Field             700N and 200w
+
+                Tank Mix
+                     Product EPA             Rate
+                     Atrazine 1381-158 2.5qt
+                     Atrazine                1qt
+
+                Application Date
+                     Date           Start End
+                     05/31/2022 1:00 1:30
+
+                Air Conditions
+                     Time Temp Direction Speed
+                     Start 61°F SW                 8mph
+
+           Original Event:                         Investigation Activity (Pesticide) #4823
+           Subject:                                Co Alliance Cooperative Inc
+           Submitted By:                           Garret A. Creason
+           PPLS Labels:                            001381-00158-20211110.pdf
+                                                      https://www3.epa.gov/pesticides/chem_search/ppls/001381-00158-20211110.pdf
+
+
+07/26/2022 Received Residue Lab Report Current
+           Investigatory Summary
+               On July 26, 2022, I received the lab results from the OISC Residue Lab, which found positive amounts of Atrazine in all of the
+               samples collected from the complainants property. Samples #22-4-0021 (483 ppb), #22-4-0022 (276 ppb), & #22-4-0023 (175
+               ppb) showed a north to south gradient of Atrazine coming from the North Target Field. Sample #22-4-0019(243ppb) and #22-
+               4-0018(108ppb) were collected on the south east side of the complainants property and also show a North to South gradient
+               of Atrazine. The North target field soil sample detected 242ppb of Atrazine and the South Target field detected 2.55ppb of
+               Atrazine. The amount of Atrazine found in the south target field is indicative of an application made from a previous growing
+               season.
+           First Page of Lab Report
+
+
+
+
+           Original Event:                  Residue Lab Report #236443 (214553-R604)
+           Submitted By:                    SYSTEM
+           Lab Report:                      Lab Report 214553-R604.pdf
+
+10/28/2022 Online Investigation Activity
+           Activity
+               On October 28, 2022 I created a map of the sampling diagram for this case.
+                      Attachments
+                          File 112281; map.png
+                             https://ocm.oisc.purdue.edu/p/f/i/6QL/TOo/12gR/tcZ/OeuXKFcPgH_AX.GTAoKpaN1WtV0ewMfv.WVwjyQhn.w-
+
+           Original Event:                  Investigation Activity (Pesticide) #5540
+           Submitted By:                    Garret A. Creason
+
+10/31/2022 Investigator Met with Applicator
+           Communication
+               ON Oct. 31, 2022 I met with Tom Barfield at Co-Alliance in Anderson. I advised Mr. Barfield that i have been looking at data
+               from this case and had some follow up questions. Upon receiving the OISC residue lab results, it appeared that a north to
+               south gradient of atrazine was present on the complainants property. After reviewing the historical weather data for the date
+               listed on the PII, it appeared that the wind was blowing away from the complainants property during the application. I asked
+               Mr. Barfield to confirm that we were looking at the same field. Mr. Barfield confirmed the field in question. I asked if Co-
+               Alliance could provide the application record for that application so that i could compare it to the information on the PII.
+               Another Co_alliance employee began looking for the application record, however they could not locate. I advised them to
+               email me the record as soon as they located it.
+           Original Event:                  Investigation Activity (Pesticide) #5570
+           Subject:                         Co Alliance Cooperative Inc
+           Submitted By:                    Garret A. Creason
+
+11/04/2022 Investigator Received Fax/Email from Applicator
+           Records
+               On November 4, 2022 Mr. Barfield emailed a copy of the application record for the pesticide application made to the field
+               directly north of the complainants property. The application record indicated that the application was made on May 23, 2022
+               rather than May 31, 2022, which was listed on the PII. It also stated that other pesticide products were used during the
+               application that were not listed on the PII. I asked Mr. Barfield via email, to submit a new PII with the correct information for
+               the application.
+                      Attachments
+                          File 112665; Application record.pdf
+                             https://ocm.oisc.purdue.edu/p/f/i/6QL/TOo/12v4/tjb/.xoJDZZXCLrBpwSDBJTp_5zmJHzElr8tQgzdBFVNOko-
+
+           Original Event:                  Investigation Activity (Pesticide) #5571
+           Subject:                         Co Alliance Cooperative Inc
+           Submitted By:                    Garret A. Creason
+11/11/2022 Wind Data Researched
+              On November 11, 2022, I reviewed the weather data from weather stations surrounding the target field to compare to the
+              recorded information listed on the application record from Co-Alliance. I found the wind speed and wind direction recorded on
+              the application record to be contradict to the weather station's data. The historical weather data listed the wind blowing
+              towards the complainants property during the Co-Alliance application.
+            Indianapolis International Airport
+                 Indianapolis, Indiana (45 miles SW of site)
+                  Time     Direction Speed (mph)
+                 12:54pm NNE            13
+
+            Dayton International Airport
+                 Dayton, Ohio (80 miles ESE of site)
+                 Time Direction Speed (mph)
+                 12:56 NNE          9
+
+            Ft. Wayne International Airport
+                 Fort Wayne, Indiana (60 miles NNE of site)
+                 Time         Direction Speed (mph)
+                 12:54pm ENE            14
+
+            Attachments
+
+
+
+
+                      File 112842            File 112843        File 112844
+
+            Original Event:                     Wind Data #150
+            Submitted By:                       Garret A. Creason
+            Date of Weather:                    05/23/2022
+
+11/11/2022 Online Investigation Activity
+            Atrazine 4L
+                 Due to the evidence collected in this investigation, which included the pattern of injury I observed on the complainants
+                 property coming from the north target field, the fact that the wind blowing towards the complainants property during Mr.
+                 Everling's application to the target field, and the gradient of Atrazine found in the samples collected from the complainants
+                 off-target property by the OISC Residue Lab, I determined that Mr. Everling applied a pesticide in a manner that allowed it to
+                 drift from the target field in sufficient quantity to cause harm to a non-target site.
+
+                 In addition to the above information, I found the following label violation:
+
+                 The Atrazine 4L label, EPA Reg# 1381-158, states "Do not apply when weather conditions favor drift from treated areas"
+                        Attachments
+                            File 112906; AGRISOLUTIONS ATRAZINE 4L.pdf
+                               https://ocm.oisc.purdue.edu/p/f/i/6QL/TOo/12zK/tn4/_eBVM2v6LfBiOAlbn_oUJDXhYf4qm9z1AmhNkbvCOmY-
+
+            Original Event:                     Investigation Activity (Pesticide) #5589
+            Subject:                            Co Alliance Cooperative Inc
+            Submitted By:                       Garret A. Creason
+            PPLS Labels:                        001381-00158-20211110.pdf
+                                                   https://www3.epa.gov/pesticides/chem_search/ppls/001381-00158-20211110.pdf
+
+
+11/11/2022 New Respondent Identified
+            Respondent Identified
+                 Registered Technician for Co-Alliance.
+            Original Event:                     Investigation Change #279
+            Respondent:                         Tanner Austin Everling
+            Submitted By:                       Garret A. Creason
+
+11/11/2022 New Respondent Identified
+           Original Event:         Investigation Change #280
+           Respondent:             Thomas Davison Barfield
+           Submitted By:           Garret A. Creason
+11/14/2022 Judgement; Civil Penalty Assessed
+           Citation
+               Co Alliance Cooperative Inc and Tanner Austin Everling were cited for violation of section 65(6) of the Indiana Pesticide Use
+               and Application Law, specifically 357 IAC 1-12-2, for applying a pesticide in a manner that allows it to drift from the target site
+               in sufficient quantity to cause harm to a non-target site. Consideration was given to the fact a restricted use pesticide was
+               involved and there was an adverse effect.
+           Civil Penalty
+               Thomas Davison Barfield was cited for violation of section 65(6) of the Indiana Pesticide Use and Application Law, specifically
+               357 IAC 1-12-2, for applying a pesticide in a manner that allows it to drift from the target site in sufficient quantity to cause
+               harm to a non-target site. A civil penalty in the amount of $1,000.00 was assessed for this violation. Consideration was given
+               to the fact a restricted use pesticide was involved, there was an adverse effect and this was Mr. Barfield's second violation of
+               similar nature. See case number PS19-0278.
+           Original Event:                   Judgement #1402
+           Primary:                          Co Alliance Cooperative Inc
+           Secondary:                        Thomas Davison Barfield
+           Additional:                       Tanner Austin Everling
+           Submitted By:                     George Saxton
+           Legal Citation:                   357 IAC 1-12-2
+           Penalty Amount:                   1000
+
+01/09/2023 Notice of Enforcement Mailed to Target
+           Original Event:         Outgoing Mail #1693
+           To:                     Co Alliance Cooperative Inc
+           Submitted By:           Joni D. Herman
+           USPS:                   7021 0950 0000 0607 9503
+           Enclosed:               Notice of Enforcement
+           Attachments:            File 115519; PS22-0181EL CIT ~ Co-Alliance Cooperative.docx
+                                      https://ocm.oisc.purdue.edu/p/f/i/6QL/TOo/13PN/u3d/BRotCsG19ngX4n5woeiakGFymwCuU
+                                          AD1aRaB0G0SsN0-
+
+
+01/09/2023 Notice of Enforcement Mailed to Target
+           Original Event:         Outgoing Mail #1694
+           To:                     Thomas Davison Barfield
+           Submitted By:           Joni D. Herman
+           USPS:                   7021 0950 0000 0607 9510
+           Enclosed:               Notice of Enforcement
+           Attachments:            File 115520; PS22-0181EL CIT-CP ~ Thomas Davison Barfield - Co-Alliance Cooperative.docx
+                                      https://ocm.oisc.purdue.edu/p/f/i/6QL/TOo/13PO/u3e/iKFPOFSqYhcBxoI_iwvvPrfqAuVTdK4H
+                                          LTdEnSvEIpc-
+
+
+01/09/2023 Notice of Enforcement Mailed to Target
+           Original Event:         Outgoing Mail #1695
+           To:                     Tanner Austin Everling
+           Submitted By:           Joni D. Herman
+           USPS:                   7021 0950 0000 0607 9527
+           Enclosed:               Notice of Enforcement
+           Attachments:            File 115521; PS22-0181EL CIT ~ Tanner Austin Everling - Co-Alliance Cooperative.docx
+                                      https://ocm.oisc.purdue.edu/p/f/i/6QL/TOo/13PP/u3f/tN_1zIoy4dlWVr9Xcwebn0qI59OAXGLM
+                                          68f6bIT0abw-
+
+
+01/13/2023 Received Mail Confirmation for Target
+           Original Event:          Compliance Receipt #1918
+           Subject:                 Tanner Austin Everling
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7021 0950 0000 0607 9527
+           Received:                01/13/2023
+           Attachments:             File 118134; CM 7021 0950 0000 0607 9527 - Tanner A. Everling - Recd. 1-13-23 - PS22-
+                                         0181.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6QL/TOo/14zX/uJo/F5pGUgyewdJOPSHckoSCFR9iW1jN8q
+                                           MDImhjAU_vXIE-
+
+
+01/13/2023 Received Mail Confirmation for Target
+           Original Event:          Compliance Receipt #1919
+           Subject:                 Thomas Davison Barfield
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7021 0950 0000 0607 9510
+           Received:                01/13/2023
+             Attachments:                     File 118135; CM 7021 0950 0000 0607 9510 - Thomas D. Barfield - Recd. 1-13-23 - PS22-
+                                                   0181.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6QL/TOo/14zY/uJp/41rrIDvCKfb9oJFZI_4Ub0R85n5rHQVi6j
+                                                     64q2s9HS0-
+
+
+01/13/2023 Received Mail Confirmation for Target
+           Original Event:          Compliance Receipt #1920
+           Subject:                 Co Alliance Cooperative Inc
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7021 0950 0000 0607 9503
+           Received:                01/13/2023
+           Attachments:             File 118136; CM 7021 0950 0000 0607 9503 - Co-Alliance Cooperative - Recd. 1-13-23 - PS22-
+                                         0181.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6QL/TOo/14zZ/uJq/YbJnrur3K3n3lbY6QIHx_0i6zBHWY.wIK
+                                           D1xGzlfsbo-
+
+
+02/15/2023 Requested Documents Mailed to Subject
+              All complaints, regulatory or licensing enforcement actions for Co-Alliance Cooperative, Inc., or one of its employees are to be
+              cc'd and sent to Elizabeth A. South as Registered Agent, at Co-Alliance's Legal Service Address, as follows:
+
+                 Co-Alliance Cooperative, Inc.
+                 Attn: Elizabeth A. South, V.P. & General Counsel
+                 770 North High School Road
+                 Indianapolis, Indiana 46214
+             Original Event:                  Outgoing Mail #1912
+             To:                              Co-Alliance Cooperative, Inc.
+             Submitted By:                    Joni D. Herman
+             Enclosed:                        Requested Documents
+             Attachments:                     File 118055; PS22-0181EL CIT ~ Co-Alliance Cooperative.docx
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6QL/TOo/14z0/uI7/OD9h9iNZrp2z8iKyUeGCYOq0Il2iEvneS
+                                                     c7R_9GnkOI-
+
+                                              File 118057; PS22-0181EL CIT ~ Tanner Austin Everling - Co-Alliance Cooperative.docx
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6QL/TOo/14z0/uI9/21PPzTqN8fDmP22GsuFFWHClAdfmHN
+                                                     nOyQyDO7hu8cc-
+
+                                              File 118056; PS22-0181EL CIT-CP ~ Thomas Davison Barfield - Co-Alliance Cooperative.docx
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6QL/TOo/14z0/uI8/M6w1dqowq6nsOrA04Mk1JEDd5jBiFTH
+                                                     dSI7suU6dGr4-
+
+
+02/17/2023 Received Penalty Payment for Target
+           Original Event:         Compliance Receipt #1957
+           Subject:                Thomas Davison Barfield
+           Submitted By:           Jacob A. Hatfield
+           Payment Expected:       $1,000.00
+           Payment Received:       $1,000.00
+           Attachments:            File 118345; PS22-0181 - Thomas D. Barfield - CP Received 2-17-2023.pdf
+                                      https://ocm.oisc.purdue.edu/p/f/i/6QL/TOo/14Em/uMN/DOuMOxmFC.bum_hlbbEkhn270ygtG
+                                          FndbmXruPOe0AI-
+
+
+02/21/2023 Notice of Case Closure Mailed to Complainant
+           Original Event:          Outgoing Mail #1957
+           To:                      Richard Pusharich
+           Submitted By:            Jacob A. Hatfield
+           Enclosed:                Notice of Case Closure
+           Attachments:             File 118447; PS22-0181 - Richard Pusharich - Case Closed Letter 2-21-2023.docx
+                                       https://ocm.oisc.purdue.edu/p/f/i/6QL/TOo/14FG/uOr/H_ir64mx.BtCZodL_Agd687WTOKImF
+                                           QR_XiLYPWQOxE-
+
+
+02/21/2023 Notice of Case Closure Mailed to Target
+           Original Event:          Outgoing Mail #1958
+           To:                      Co Alliance Cooperative Inc
+           Submitted By:            Jacob A. Hatfield
+           Enclosed:                Notice of Case Closure
+           Attachments:             File 118448; PS22-0181 - Co-Alliance Cooperative, Inc. - Case Closed Letter 2-21-2023.docx
+                                       https://ocm.oisc.purdue.edu/p/f/i/6QL/TOo/14FH/uOs/yX1HbtC9e2EQEe8v62qAjHQmB5O9W
+                                           fp874Ij0fiL3GA-
+  02/21/2023 Notice of Case Closure Mailed to Target
+             Original Event:          Outgoing Mail #1959
+             To:                      Tanner Austin Everling
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 118450; PS22-0181 - Tanner A. Everling - Case Closed Letter 2-21-2023.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6QL/TOo/14FI/uOu/uN8261OzRph_anAfi3Lb8yi3FQprQHfB
+                                             oH6VIJU7RQI-
+
+
+  02/21/2023 Notice of Case Closure Mailed to Target
+             Original Event:          Outgoing Mail #1960
+             To:                      Thomas Davison Barfield
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 118452; PS22-0181 - Thomas D. Barfield - Case Closed Letter 2-21-2023.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6QL/TOo/14FJ/uOw/x0zR7Bh7cgCMHvzmazrPLvj52Y1KUK
+                                             HiXp607WTETw8-
+
+
+  02/21/2023 Document Request Mailed to Subject
+                All complaints, regulatory or licensing enforcement actions for Co-Alliance Cooperative, Inc., or one of its employees are to be
+                cc'd and sent to Elizabeth A. South as Registered Agent, at Co-Alliance's Legal Service Address, as follows:
+
+                    Co-Alliance Cooperative, Inc.
+                    Attn: Elizabeth A. South, V.P. & General Counsel
+                    770 North High School Road
+                    Indianapolis, Indiana 46214
+               Original Event:                  Outgoing Mail #1961
+               To:                              Co-Alliance Cooperative, Inc.
+               Submitted By:                    Jacob A. Hatfield
+               Enclosed:                        Document Request
+               Attachments:                     File 118453; PS22-0181 - Co-Alliance Cooperative, Inc. - Case Closed Letter 2-21-2023.docx
+                                                   https://ocm.oisc.purdue.edu/p/f/i/6QL/TOo/14FK/uOx/.ImyddtacRLjyd8pXX0dftcqgVhDppDOf
+                                                       Bch_X2fhv4-
+
+
+
+Chain of Custody
+  06/02/2022 Sample 22-4-0017 9
+             Original Event:                    Chain of Custody #1562 (22-4-0017 9)
+             06/02/2022 09:00:                  Sample Collected by Garret A. Creason (Intact)
+             06/02/2022 13:00:                  Sample Delivered to 218 (Intact)
+             06/03/2022 09:04:                  Delivery Affirmed by Vicki Vauters (Intact)
+
+  06/02/2022 Sample 22-4-0018 0
+             Original Event:                    Chain of Custody #1563 (22-4-0018 0)
+             06/02/2022 09:00:                  Sample Collected by Garret A. Creason (Intact)
+             06/02/2022 13:00:                  Sample Delivered to 218 (Intact)
+             06/03/2022 09:04:                  Delivery Affirmed by Vicki Vauters (Intact)
+
+  06/02/2022 Sample 22-4-0019 8
+             Original Event:                    Chain of Custody #1564 (22-4-0019 8)
+             06/02/2022 09:00:                  Sample Collected by Garret A. Creason (Intact)
+             06/02/2022 13:00:                  Sample Delivered to 218 (Intact)
+             06/03/2022 09:04:                  Delivery Affirmed by Vicki Vauters (Intact)
+
+  06/02/2022 Sample 22-4-0020 0
+             Original Event:                    Chain of Custody #1565 (22-4-0020 0)
+             06/02/2022 09:00:                  Sample Collected by Garret A. Creason (Intact)
+             06/02/2022 13:00:                  Sample Delivered to 218 (Intact)
+             06/03/2022 09:04:                  Delivery Affirmed by Vicki Vauters (Intact)
+
+  06/02/2022 Sample 22-4-0021 6
+             Original Event:                    Chain of Custody #1566 (22-4-0021 6)
+             06/02/2022 09:00:                  Sample Collected by Garret A. Creason (Intact)
+             06/02/2022 13:00:                  Sample Delivered to 218 (Intact)
+             06/03/2022 09:04:                  Delivery Affirmed by Vicki Vauters (Intact)
+
+  06/02/2022 Sample 22-4-0022 8
+             Original Event:                   Chain of Custody #1567 (22-4-0022 8)
+             06/02/2022 09:00:                 Sample Collected by Garret A. Creason (Intact)
+             06/02/2022 13:00:                 Sample Delivered to 218 (Intact)
+             06/03/2022 09:04:                 Delivery Affirmed by Vicki Vauters (Intact)
+
+  06/02/2022 Sample 22-4-0023 7
+             Original Event:                   Chain of Custody #1568 (22-4-0023 7)
+             06/02/2022 09:00:                 Sample Collected by Garret A. Creason (Intact)
+             06/02/2022 13:00:                 Sample Delivered to 218 (Intact)
+             06/03/2022 09:04:                 Delivery Affirmed by Vicki Vauters (Intact)
+
+  06/02/2022 Sample 22-4-0024 4
+             Original Event:                   Chain of Custody #1569 (22-4-0024 4)
+             06/02/2022 09:00:                 Sample Collected by Garret A. Creason (Intact)
+             06/02/2022 13:00:                 Sample Delivered to 218 (Intact)
+             06/03/2022 09:04:                 Delivery Affirmed by Vicki Vauters (Intact)
+
+
+Outstanding Holds (as of 11/30/2026)
+No holds found
+
+
+                 This record was generated on November 30, 2026, 10:58 AM EST. Information displayed may contain errors or omissions.
+                                  Official records may only be obtained directly from the Office of Indiana State Chemist.
+

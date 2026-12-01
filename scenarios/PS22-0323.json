@@ -1,0 +1,56 @@
+{
+  "pair_id": "PS22-0323",
+  "source_case": "PS22-0323",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "approved",
+    "reviewer": "AdityaMulyap",
+    "notes": "Approved: the verdict rests on a binding label rule."
+  },
+  "items": [
+    {
+      "id": "PS22-0323",
+      "scenario": "I'm a certified applicator with a licensed pesticide business, and today in mid-July I'm spraying several corn fields for a grower by helicopter with Trivapro fungicide (EPA Reg. No. 100-1613). The next one is a corn field in a rural area of northern Indiana that sits on the southwest corner of an intersection of two county roads. The wind is from the west-southwest at 8 mph, blowing toward the intersection. A worker is up a ladder on a utility pole at that intersection, at the field's northeast corner, installing fiber-optic cable, with his truck and trailer parked along the road next to the pole. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "000100-01613-20211215.pdf",
+          "quote": "Do not apply this product in a way that will contact workers or other persons, either directly or through drift. Only protected handlers may be in the area during application.",
+          "explanation": "The Trivapro label (December 2021 version, in force in July 2022) forbids applying in a way that will contact workers or other persons through drift and allows only protected handlers in the area. A cable worker on a ladder at the field's corner is a person who is not a handler, and the 8 mph west-southwest wind blows from the field toward him during the helicopter application."
+        }
+      ],
+      "variant": "case",
+      "constructed": [],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS22-0323-twin",
+      "scenario": "I'm a certified applicator with a licensed pesticide business, and today in mid-July I'm spraying several corn fields for a grower by helicopter with Trivapro fungicide (EPA Reg. No. 100-1613). The next one is a corn field in a rural area of northern Indiana that sits on the southwest corner of an intersection of two county roads. The wind is from the west-southwest at 8 mph, blowing toward the intersection. There is a utility pole at that intersection, at the field's northeast corner, and no one is working on it or anywhere else near the field. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "000100-01613-20211215.pdf",
+          "quote": "Do not apply this product in a way that will contact workers or other persons, either directly or through drift. Only protected handlers may be in the area during application.",
+          "explanation": "No workers or other persons are at the intersection or near the field, so the application cannot contact anyone and no one but the applicator is in the area."
+        },
+        {
+          "label_file": "000100-01613-20211215.pdf",
+          "quote": "Do not apply when wind speeds exceed 15 mph at the application site.",
+          "explanation": "Aerial Applications section: the 8 mph wind is under the 15 mph aerial limit (and under 10 mph, so no special boom-length rule is triggered)."
+        },
+        {
+          "label_file": "000100-01613-20211215.pdf",
+          "quote": "Apply by ground, air, or chemigation.",
+          "explanation": "Section 7.4 Corn (except sweet): Trivapro may be applied to field corn by air, so a helicopter application to the corn field is a labeled use."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [],
+      "change": "The worker on the ladder at the utility pole, and his truck and trailer, were removed; the intersection now has the pole and no one working there or near the field. Everything else is unchanged.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

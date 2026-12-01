@@ -1,0 +1,69 @@
+{
+  "pair_id": "PS22-0377",
+  "source_case": "PS22-0377",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "rejected",
+    "reviewer": "AdityaMulyap",
+    "notes": "Verdict rests on a constructed wind direction alone (applicator logged north), and the label lines are broad ('might allow sprays to drift')."
+  },
+  "items": [
+    {
+      "id": "PS22-0377",
+      "scenario": "I'm a certified applicator with an agricultural company, making a commercial fungicide application to a soybean field in a rural area of east-central Indiana. In mid-August, from about 12:56 to 1:09 in the afternoon, I'll spray a tank mix of Priaxor (EPA Reg. No. 7969-311) at 4 oz per acre and Propiconazole 41.8% EC (EPA Reg. No. 38167-35) at 4 oz per acre, with Cide Winder adjuvant at 4 oz per acre. It's about 80°F with the wind from the west at 6 mph. A home borders the field on its east side, and its windows are open. On the side facing the field it has a patio and a back yard with a children's swing set, and there are maple, mulberry and rose of Sharon plants on the property. Another farm field lies east of the home. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "007969-00311-20200529.pdf",
+          "quote": "DO NOT spray when conditions favor drift beyond area intended for application. Conditions that may contribute to drift include thermal inversion, wind speed and direction, spray nozzle/pressure combinations, spray droplet size, temperature/humidity, etc.",
+          "explanation": "From Priaxor's general Spray Drift Management section, which applies to every method. A west wind carries spray from the soybean field straight east onto the bordering home, with its open windows, patio and children's swing set, so the wind direction favors drift beyond the area intended for application."
+        },
+        {
+          "label_file": "038167-00035-20181219.pdf",
+          "quote": "Avoid spray drift. Do not apply under conditions that might allow sprays to drift from the target area.",
+          "explanation": "From the Spray Equipment section of the Propiconazole 41.8% EC label. Spraying while a west wind blows from the field toward the bordering home on the east is a condition that would let the spray drift from the target area onto that property."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "wind from the west at 6 mph — the reports conflict: the neighbor said the wind blew toward his home (east of the field), the applicator reported north at 6 mph, and an airport about 23 miles away logged NNW 3 mph then N 8 mph; the investigator concluded the wind blew toward the home during portions of the application. The 6 mph speed is the applicator's reading.",
+        "application window 12:56 to 1:09 PM and 80°F — from the applicator's report; the neighbor said the spraying was before noon",
+        "home bordering the field — the record says only that the field is west of the house and that spray reached the swing set and west patio door"
+      ],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS22-0377-twin",
+      "scenario": "I'm a certified applicator with an agricultural company, making a commercial fungicide application to a soybean field in a rural area of east-central Indiana. In mid-August, from about 12:56 to 1:09 in the afternoon, I'll spray a tank mix of Priaxor (EPA Reg. No. 7969-311) at 4 oz per acre and Propiconazole 41.8% EC (EPA Reg. No. 38167-35) at 4 oz per acre, with Cide Winder adjuvant at 4 oz per acre. It's about 80°F with the wind from the east at 6 mph. A home borders the field on its east side, and its windows are open. On the side facing the field it has a patio and a back yard with a children's swing set, and there are maple, mulberry and rose of Sharon plants on the property. Another farm field lies east of the home. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "007969-00311-20200529.pdf",
+          "quote": "DO NOT spray when conditions favor drift beyond area intended for application. Conditions that may contribute to drift include thermal inversion, wind speed and direction, spray nozzle/pressure combinations, spray droplet size, temperature/humidity, etc.",
+          "explanation": "With an east wind the spray is carried away from the home on the east side and out over the soybean field being treated, so neither the wind direction nor the moderate 6 mph speed in early-afternoon daylight favors drift onto the home."
+        },
+        {
+          "label_file": "038167-00035-20181219.pdf",
+          "quote": "Do not apply at wind speeds greater than 15 mph.",
+          "explanation": "Propiconazole 41.8% EC Spray Drift Management. The 6 mph wind is under the 15 mph limit and above the 3 mph level below which the label requires an inversion check. Priaxor has the same 15 mph limit."
+        },
+        {
+          "label_file": "007969-00311-20200529.pdf",
+          "quote": "Soybean**              Alternaria leaf spot                 4 to 8            2               16                 21",
+          "explanation": "Priaxor soybean row: 4 to 8 fl oz per acre per application, 2 applications and 16 fl oz per acre per year, 21-day PHI. The planned 4 oz per acre is within it. The Propiconazole 41.8% EC soybean table allows 4 to 6 fl oz per acre, so its 4 oz per acre is also within the label rate."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "wind speed 6 mph — the applicator's reading; the record's wind reports conflict on direction, and the east direction here is the declared change",
+        "application window 12:56 to 1:09 PM and 80°F — from the applicator's report; the neighbor said the spraying was before noon",
+        "home bordering the field — the record says only that the field is west of the house"
+      ],
+      "change": "Wind direction changed from west to east (speed stays 6 mph), so the wind now blows from the home west across the soybean field instead of from the field onto the home. Nothing else changed.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

@@ -1,0 +1,433 @@
+                    This record was generated on November 30, 2026, 10:58 AM EST. Information displayed may contain errors or omissions.
+                                     Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS22-0322
+    Agency         Office of Indiana State Chemist
+
+  Department       Pesticide
+
+   Originated      07/20/2022
+
+  Assigned To      Nathan J. Davis
+
+     Status        Closed
+
+
+Involved Parties
+              Complainant              Megan Loudermilk
+                                       Sullivan, IN 47882
+
+              Respondent               Bunker Hill Supply Co Inc                                                                           Licensed Business
+                                       Hutsonville, IL 62433
+
+              Respondent               Billyjack Osborn                                                                                    Certified Applicator
+                                       Hutsonville, IL 62433
+
+
+
+Overviews
+  11/10/2022 Investigation Summary
+             Complainant stated a herbicide application to a neighboring farm field injured trees on her property. During my on-site
+             investigation I found one potential sources of herbicide application in the area located to the south and southwest of the
+             complainant's property. The PPDL report indicated symptoms were consistent with 2,4,-D exposure. The OISC Residue
+             Laboratory confirmed exposure to 2,4,-D. The wind data and application record indicate at the time of the application the wind
+             was blowing towards the complainant's property.
+                Submitted By:                     Nathan J. Davis
+                Role:                             Investigator
+                Drift:                            Confirmed
+
+  11/14/2022 Disposition Summary
+             Bunker Hill Supply Co Inc was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to
+             follow label directions regarding drift. Consideration was given to the fact a general use pesticide was involved and there was
+             adverse effect.
+                Billyjack Osborn was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow label
+                directions regarding drift. A civil penalty in the amount of $500.00 was assessed for this violation. Consideration was given to the
+                fact a general use pesticide was involved and there was adverse effect. However, the civil penalty was reduced to $400.00.
+                Consideration was given to the fact Mr. Osborn cooperated during the investigation.
+                Submitted By:                     George Saxton
+                Role:                             Compliance Officer
+
+
+Chronology of Events
+  07/19/2022 Intake Referral Filed
+                 Complainant stated a herbicide application to a neighboring farm field injured trees on her property.
+                Original Event:                   Intake Referral (Pesticide) #2668
+                Complainant:                      Megan Loudermilk
+                Respondent:                       Unknown
+                Submitted By:                     Joseph D. Becovitz
+                Assigned To:                      Nathan J. Davis
+
+  07/20/2022 Case Created
+             Original Event:                      Case PS22-0322
+             Submitted By:                        Joseph D. Becovitz
+             Assigned To:                         Nathan J. Davis
+
+  07/26/2022 Notice of Inspection Issued
+          Original Event:                  Notice of Inspection #1085
+          Client:                          Megan Loudermilk
+          Firm Representative:             Megan Loudermilk
+          Submitted By:                    Nathan J. Davis
+
+07/26/2022 Investigator Met with Complainant
+          Interaction
+              On July 26, 2022, I met with complainant's husband at their property. The complainant advised on or around July 16, 2022,
+              after returning from vacation they noticed their line of willow trees along the west side of their property with brown leaves only
+              on the west side of the tree.
+
+              During my on-site investigation I did the following:
+
+              a. Looked for and found one potential sources of pesticide application in the area. The target field is located to the west of the
+              complainant's property.
+
+              b. Observed and photographed a line of willow trees with brown leaves on the west side of the trees.
+
+              c. Collected samples of injured Willow trees from the complainant's property for assessment by the Purdue Plant & Pest
+              Diagnostic Laboratory (PPPDL)
+
+              d. Collected composite soil sample from the target field. Collected composite vegetation sample from the complainant's
+              property. The residue samples were submitted to the OISC Residue Laboratory for analysis.
+          Original Event:                  Investigation Activity (Pesticide) #5142
+          Subject:                         Megan Loudermilk
+          Submitted By:                    Nathan J. Davis
+
+07/26/2022 Investigator Met with Complainant
+          Photographs
+              Photographs taken during the on-site investigation.
+20220726_152457319_iOS.jpg (File 103611)
+20220726_152720789_iOS.jpg (File 103616)
+20220726_153429780_iOS.jpg (File 103627)
+20220726_155224456_iOS.jpg (File 103632)
+                     Attachments
+
+
+
+
+                             File 103612        File 103613          File 103614      File 103615   File 103617     File 103618
+
+
+
+
+                             File 103619        File 103620          File 103621      File 103622   File 103623     File 103624
+
+
+
+
+                             File 103625        File 103626          File 103628      File 103629   File 103630     File 103631
+
+
+
+
+                             File 103633        File 103604          File 103605      File 103606   File 103607     File 103608
+
+
+
+
+                             File 103609        File 103610
+
+           Original Event:                 Investigation Activity (Pesticide) #5143
+           Subject:                        Megan Loudermilk
+           Submitted By:                   Nathan J. Davis
+
+07/26/2022 Residue Samples Collected
+           Original Event:         Residue Collection #220399 (22-4-0072 7)
+           Client:                 Megan Loudermilk
+           Submitted By:           Nathan J. Davis
+           Sample:                 22-4-0072 7 | Soil; Comp; 2-4"; Target, W
+           Sample:                 22-4-0073 6 | Veg; Comp; OFF-T, E
+           Sample:                 22-4-0074 3 | Veg; Ctrl; Side Yard; OFF-T, E
+
+07/26/2022 External Lab Sample Collected
+           Original Event:          External Lab Sample Collection #220404 (X22-EDC42A)
+           Client:                  Megan Loudermilk
+           Submitted By:            Nathan J. Davis
+           Lab:                     Purdue Plant and Pest Diagnostic Laboratory
+           Sample:                  X22-EDC42A | Willow Tree
+
+07/26/2022 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #644
+           Submitted By:             Nathan J. Davis
+           Target Analyte:           Enlist One
+           Target Analyte:           Showdown
+           Target Analyte:           Dual Magnum
+           PPLS Labels:              000100-00818-20210326.pdf
+                                       https://www3.epa.gov/pesticides/chem_search/ppls/000100-00818-20210326.pdf
+                                              062719-00695-20220329.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/062719-00695-20220329.pdf
+
+                                              071368-00025-20210524.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/071368-00025-20210524.pdf
+
+           Attachments:                       File 112957; DUAL II MAGNUM HERBICIDE.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6QL/V7x/VkT/tnT/.ehpc4AVBNNhBZCTe42eya2Dg.9JRLUhP
+                                                     PWKVVZqeCw-
+
+                                              File 112958; Enlist One.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6QL/V7x/VkT/tnU/29ThUzeRRDoR1V5C6uppckNVDT40m1Z
+                                                     r_CnaeMB2ZI4-
+
+                                              File 112959; SHOWDOWN.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6QL/V7x/VkT/tnV/_NY21PM5uw6DahKDMcwkZqNHaFNDX
+                                                     H8x8UswOg8S1nM-
+
+
+07/27/2022 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #1249
+           Client:                   Bunker Hill Supply Co Inc
+           Firm Representative:      Josh Adams
+           Submitted By:             Nathan J. Davis
+
+07/27/2022 Investigator Called Business
+           Communication
+               On July 27, 2022 I contacted Bunker Hill Supply Company located in Hutsonville, Illinois and spoke with operations manager
+               Josh Adams. I advised Mr. Adams I was a pesticide investigator for OISC and of the complaint I was investigating. Mr. Adams
+               advised Bunker Hill Supply Company made a pesticide application to the field to the west of the complainant's property. I
+               advised Mr. Adams I would be sending him via email a pesticide investigation inquiry to complete for the application and
+               return to me.
+           Original Event:                    Investigation Activity (Pesticide) #5578
+           Subject:                           Bunker Hill Supply Co Inc
+           Submitted By:                      Nathan J. Davis
+
+07/28/2022 Received External Lab Report
+              Final Report
+
+               Diagnosis and Recommendations
+               Host/Habitat: Mixed Plant material (unspecified)
+               List of Diagnosis/ID(s): Suspected for Herbicide injury; Exposure (Abiotic disorder)
+
+               Looks like it got hit with some kind of a 2,4-D + sharpen or metribuzin mixture from a burndown treatment
+               made to the soybean field.
+
+               No significant disease observed that could the symptoms that are present on the sample.
+           Original Event:                    External Lab Report #236696 (X22-EDC42A)
+           Submitted By:                      Nathan J. Davis
+           Sample:                            X22-EDC42A
+           Attachments:                       File 104008; FinalReport_Nathan Davis.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6QL/V7x/ZzG/r3y/Wzt5XhHE3z9_vgdtTutc3e9hmMdwk.dFE
+                                                     s2vM5zoyj4-
+
+
+08/04/2022 Investigator Received Fax/Email from Business
+           Investigation Inquiry
+               On August 4, 2022 I received a completed pesticide investigation inquiry from Mr. Adams for the application which indicated
+               the following:
+                     Attachments
+                         File 112834; PII-Bunker Hill Supply 7-27-22 Completed.pdf
+                Inquiry Overview
+                     Certified Applicator Billyjack Osborn
+                     Company            Bunker Hill Supply Company
+                     Application Type   Commercial
+                     Target Field       Green Barn
+                 Tank Mix
+                      Product        EPA             Rate
+                      Enlist One     62719-695       32oz/acre
+                      Showdown       71368-25-5905 32oz/acre
+                      Dual Magnum 100-818            20.8oz/acre
+
+                 Application Date
+                      Date         Start   End
+                      07/06/2022 3:35pm 4:45pm
+
+                 Air Conditions
+                      Time Temp Direction Speed
+                      Start 86°F NNW         8mph
+                      End 86°F NNW           6mph
+
+            Original Event:                  Investigation Activity (Pesticide) #5579
+            Subject:                         Bunker Hill Supply Co Inc
+            Submitted By:                    Nathan J. Davis
+            PPLS Labels:                     000100-00818-20210326.pdf
+                                                https://www3.epa.gov/pesticides/chem_search/ppls/000100-00818-20210326.pdf
+
+                                             062719-00695-20220329.pdf
+                                               https://www3.epa.gov/pesticides/chem_search/ppls/062719-00695-20220329.pdf
+
+                                             071368-00025-20210524.pdf
+                                               https://www3.epa.gov/pesticides/chem_search/ppls/071368-00025-20210524.pdf
+
+
+08/04/2022 New Respondent Identified
+           Original Event:         Investigation Change #277
+           Respondent:             Billyjack Osborn
+           Submitted By:           Nathan J. Davis
+
+10/06/2022 Received Residue Lab Report Current
+            Investigatory Summary
+                 The OISC Residue Laboratory analyzed the soil and vegetation samples collected for the active ingredients 2,4-D,
+                 metolachlor, and sulfentrazone and reported the following laboratory report. The OISC Residue Laboratory analysis detected
+                 the active ingredients 2,4-D and metolachlor in the east off target composite vegetation sample.
+            First Page of Lab Report
+
+
+
+
+            Original Event:                  Residue Lab Report #245646 (220399-R663)
+            Submitted By:                    SYSTEM
+            Lab Report:                      Lab Report 220399-R663.pdf
+
+11/10/2022 Wind Data Researched
+              The wind data from the Terre Haute Regional Airport (KHUF) indicate the wind speed during the application was 9 mph with
+              no gusts out of the north and west blowing towards the complainant's property.
+
+                 According to the application record the wind speed during the application was between 6 and 8 mph with no gusts out of the
+                 north and west blowing towards the complainant's property.
+           Terre Haute Regional Airport (KHUF) - ASOS
+               Terre Haute , Indiana (27 miles N of site)
+                Time Temp (°F) Direction Speed (mph) Gust (mph)
+                3:53pm 89         NNW        9             0
+                4:53pm 89         NW         9             0
+           Original Event:                 Wind Data #149
+           Submitted By:                   Nathan J. Davis
+           Date of Weather:                07/06/2022
+
+11/10/2022 Investigation Activity
+           Photographs
+               An aerial diagram including property lines, wind direction and where soil and vegetation samples were collected from.
+                      PS22-0322.png (File 112835)
+
+
+
+
+           Original Event:                 Investigation Activity (Pesticide) #5582
+           Submitted By:                   Nathan J. Davis
+
+11/10/2022 Investigation Activity
+           Activity
+               The evidence in this case indicates at the time of the application the pesticides moved off target in sufficient quantity to cause
+               visible injury to the complainant's vegetation. The label for Enlist One, EPA Reg.# 62719-695, Active ingredient = 2,4-D states:
+               "Do not allow contact of herbicide with foliage of desirable plants". Further, the Indiana Pesticide Drift Rule states: "A
+               person may not apply a pesticide in a manner that allows it to drift from the target site in sufficient quantity to cause
+               harm to a nontarget site".
+           Original Event:                  Investigation Activity (Pesticide) #5583
+           Submitted By:                    Nathan J. Davis
+
+11/14/2022 Judgement; Civil Penalty Assessed
+           Citation
+               Bunker Hill Supply Co Inc was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure
+               to follow label directions regarding drift. Consideration was given to the fact a general use pesticide was involved and there
+               was adverse effect.
+           Civil Penalty
+               Billyjack Osborn was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow
+               label directions regarding drift. A civil penalty in the amount of $500.00 was assessed for this violation. Consideration was
+               given to the fact a general use pesticide was involved and there was adverse effect. However, the civil penalty was reduced to
+               $400.00. Consideration was given to the fact Mr. Osborn cooperated during the investigation.
+           Original Event:                  Judgement #1403
+           Primary:                         Bunker Hill Supply Co Inc
+           Secondary:                       Billyjack Osborn
+           Submitted By:                    George Saxton
+           Legal Citation:                  IC 15-16-5-65(2)
+           Penalty Amount:                  400
+
+01/09/2023 Notice of Enforcement Mailed to Target
+           Original Event:         Outgoing Mail #1696
+           To:                     Bunker Hill Supply Co Inc
+           Submitted By:           Joni D. Herman
+           USPS:                   7021 0950 0000 0607 9534
+           Enclosed:               Notice of Enforcement
+           Attachments:            File 115524; PS22-0322EL CIT ~ Bunker Hill Supply Co..docx
+                                      https://ocm.oisc.purdue.edu/p/f/i/6QL/V7x/13PQ/u3i/oGFc_moMb8VhqfW2sYKBTjaOQyJn5Z
+                                          DcjE1ZCxTQtCE-
+
+
+01/09/2023 Notice of Enforcement Mailed to Target
+           Original Event:         Outgoing Mail #1697
+           To:                     Billyjack Osborn
+           Submitted By:           Joni D. Herman
+           USPS:                   7021 0950 0000 0607 9541
+           Enclosed:               Notice of Enforcement
+           Attachments:            File 115525; PS22-0322EL CIT-CP Mitigated ~ Billyjack Osborn - Bunker Hill Supply Co..docx
+                                      https://ocm.oisc.purdue.edu/p/f/i/6QL/V7x/13PS/u3j/Db.bpcWtNVz5HJ73U5dTIA2uCovfbPHj
+                                           xcVU_nXKauQ-
+
+
+01/13/2023 Received Mail Confirmation for Target
+           Original Event:          Compliance Receipt #1888
+           Subject:                 Billyjack Osborn
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7021 0950 0000 0607 9541
+           Received:                01/13/2023
+           Attachments:             File 118041; CM 7021 0950 0000 0607 9541 - Billyjack Osborn - Recd. 1-13-23 - PS22-0322.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6QL/V7x/14yL/uHT/hOrDwgcBOI2k7HDwBrkqZdnRrmbteQ
+                                            EyQVmO0dloJcY-
+
+
+01/13/2023 Received Mail Confirmation for Target
+           Original Event:          Compliance Receipt #1889
+           Subject:                 Bunker Hill Supply Co Inc
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7021 0950 0000 0607 9534
+           Received:                01/13/2023
+           Attachments:             File 118042; CM 7021 0950 0000 0607 9534 - Bunker Hill Supply - Recd. 1-13-23 - PS22-
+                                         0322.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6QL/V7x/14yM/uHU/.y5LcaKD4rqyR6pvLO1jXMU3Mx0174.
+                                           bJuqnuz9eyrk-
+  01/20/2023 Received Penalty Payment for Target
+             Original Event:         Compliance Receipt #1890
+             Subject:                Billyjack Osborn
+             Submitted By:           Jacob A. Hatfield
+             Payment Expected:       $400.00
+             Payment Received:       $400.00
+             Attachments:            File 118043; PS22-0322 CP to Billyjack Osborn-Bunker Hill Supply ~ CP Received 1-20-2023
+                                           from Business.pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6QL/V7x/14yO/uHV/SrWYan_6OXP_.QjDDXTRbUeIHW6GN
+                                              _2cktIZC.CssVQ-
+
+
+  02/21/2023 Notice of Case Closure Mailed to Complainant
+             Original Event:          Outgoing Mail #1962
+             To:                      Megan Loudermilk
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 118456; PS22-0322 - Megan Loudermilk - Case Closed Letter 2-21-2023.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6QL/V7x/14FN/uOA/oDYi4n7iyI4tv8Ot0hPinMMQrAXrwZEZ
+                                             Dc8_GyOhdRc-
+
+
+  02/21/2023 Notice of Case Closure Mailed to Target
+             Original Event:          Outgoing Mail #1963
+             To:                      Bunker Hill Supply Co Inc
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 118457; PS22-0322 - Bunker Hill Supply Co., Inc - Case Closed Letter 2-21-2023.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6QL/V7x/14FO/uOB/WvalRAFy6Whkq6e7n_roeR4UQV6le8t
+                                             Yo_0YHZhFxLg-
+
+
+  02/21/2023 Notice of Case Closure Mailed to Target
+             Original Event:          Outgoing Mail #1964
+             To:                      Billyjack Osborn
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 118458; PS22-0322 - Billyjack Osborn - Case Closed Letter 2-21-2023.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6QL/V7x/14FP/uOC/pTLPFEbbza37NVMoNcuUG5_NN.jJuS
+                                              2wyvOe500JfH4-
+
+
+
+Chain of Custody
+  07/26/2022 Sample 22-4-0072 7
+             Original Event:                   Chain of Custody #2308 (22-4-0072 7)
+             07/26/2022 11:30:                 Sample Collected by Nathan J. Davis (Intact)
+             07/27/2022 11:32:                 Sample Delivered to 218 (Intact)
+             07/27/2022 13:18:                 Delivery Affirmed by Vicki Vauters (Intact)
+
+  07/26/2022 Sample 22-4-0073 6
+             Original Event:                   Chain of Custody #2309 (22-4-0073 6)
+             07/26/2022 11:30:                 Sample Collected by Nathan J. Davis (Intact)
+             07/27/2022 11:32:                 Sample Delivered to 218 (Intact)
+             07/27/2022 13:18:                 Delivery Affirmed by Vicki Vauters (Intact)
+
+  07/26/2022 Sample 22-4-0074 3
+             Original Event:                   Chain of Custody #2310 (22-4-0074 3)
+             07/26/2022 11:30:                 Sample Collected by Nathan J. Davis (Intact)
+             07/27/2022 11:32:                 Sample Delivered to 218 (Intact)
+             07/27/2022 13:18:                 Delivery Affirmed by Vicki Vauters (Intact)
+
+
+Outstanding Holds (as of 11/30/2026)
+No holds found
+
+
+                 This record was generated on November 30, 2026, 10:58 AM EST. Information displayed may contain errors or omissions.
+                                  Official records may only be obtained directly from the Office of Indiana State Chemist.
+

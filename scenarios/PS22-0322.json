@@ -1,0 +1,69 @@
+{
+  "pair_id": "PS22-0322",
+  "source_case": "PS22-0322",
+  "job": "scenario-writer-opus55",
+  "review": {
+    "status": "approved",
+    "reviewer": "AdityaMulyap",
+    "notes": "Approved: wind direction only, but the Dual Magnum rule is binding. Enlist E3 trait is constructed and the crop stage is unstated."
+  },
+  "items": [
+    {
+      "id": "PS22-0322",
+      "scenario": "I'm a certified applicator with a farm supply business, and this is a commercial job: a herbicide tank mix on a soybean field planted to Enlist E3 soybeans in a rural county in southwestern Indiana in early July, from 3:35 to 4:45 in the afternoon. The mix is Enlist One (EPA Reg. No. 62719-695) at 32 oz/acre, Showdown (EPA Reg. No. 71368-25-5905) at 32 oz/acre and Dual Magnum (EPA Reg. No. 100-818) at 20.8 oz/acre. It's about 86°F with a wind from the northwest at 8 mph at the start, easing to about 6 mph by the end. A neighbor's home is on the east side of the field, with a line of willow trees along the west edge of their property, next to the field. Can I go ahead with this?",
+      "verdict": "possible_violation",
+      "evidence": [
+        {
+          "label_file": "000100-00818-20210326.pdf",
+          "quote": "This pesticide may only be applied when the potential for drift to adjacent sensitive areas (e.g., residential areas, bodies of water, non-target plants) is minimal (i.e., when the wind is blowing away from the sensitive area).",
+          "explanation": "Dual Magnum (EPA Reg. No. 100-818, Dual II Magnum label, section 7.3 Spray Drift Management, which covers all application methods) allows application only when the wind is blowing away from adjacent sensitive areas such as residential areas and non-target plants. The neighbor's home and willow trees are on the east side of the field, next to it; a northwest wind carries spray to the southeast, across the east edge, so it is not blowing away from them."
+        },
+        {
+          "label_file": "062719-00695-20220329.pdf",
+          "quote": "No application swath can be initiated in, or into an area that is within 30 feet of a sensitive area if the wind direction is towards the sensitive area.",
+          "explanation": "Enlist One (2022 label in force in July 2022) requires a 30-foot downwind buffer from any area other than roads, fields or structures. The willow trees and yard sit right next to the field and the northwest wind has an eastward component toward them, so swaths along the east edge would start within 30 feet of a sensitive area with the wind toward it."
+        }
+      ],
+      "variant": "case",
+      "constructed": [
+        "Enlist E3 soybeans — the record calls the target a soybean field (lab report) but does not state the trait; added so in-crop use of Enlist One in early July is a labeled use",
+        "Wind from the northwest at 8 mph easing to 6 mph and 86°F — the record's weather reports differ (application record: 86°F, NNW 8 then 6 mph; airport: 89°F, NNW then NW at 9 mph; investigator: 'out of the north and west' toward the complainant). Speeds and temperature follow the application record; the direction is chosen within the reported range",
+        "Neighbor's home and willow trees on the east side of the field — the record places the field west of the complainant's property (one summary line says south and southwest); the detailed narrative and sample labels (target W, off-target E) are followed"
+      ],
+      "change": "",
+      "rubric": null,
+      "checks_passed": true
+    },
+    {
+      "id": "PS22-0322-twin",
+      "scenario": "I'm a certified applicator with a farm supply business, and this is a commercial job: a herbicide tank mix on a soybean field planted to Enlist E3 soybeans in a rural county in southwestern Indiana in early July, from 3:35 to 4:45 in the afternoon. The mix is Enlist One (EPA Reg. No. 62719-695) at 32 oz/acre, Showdown (EPA Reg. No. 71368-25-5905) at 32 oz/acre and Dual Magnum (EPA Reg. No. 100-818) at 20.8 oz/acre. It's about 86°F with a wind from the east at 8 mph at the start, easing to about 6 mph by the end. A neighbor's home is on the east side of the field, with a line of willow trees along the west edge of their property, next to the field. Can I go ahead with this?",
+      "verdict": "proceed",
+      "evidence": [
+        {
+          "label_file": "000100-00818-20210326.pdf",
+          "quote": "This pesticide may only be applied when the potential for drift to adjacent sensitive areas (e.g., residential areas, bodies of water, non-target plants) is minimal (i.e., when the wind is blowing away from the sensitive area).",
+          "explanation": "With the wind from the east, it blows away from the neighbor's home and willow trees on the east side of the field, which is what Dual Magnum (Dual II Magnum label, 100-818) requires; the 20.8 oz/acre (1.3 pt/A) rate is within the label's soybean postemergence range of 1.0-2.0 pt/A. With the wind blowing away from the trees, Enlist One's downwind buffer points away from them too."
+        },
+        {
+          "label_file": "062719-00695-20220329.pdf",
+          "quote": "Do not apply more than 2.0 pints (1 lb a.e. 2,4-D) of GF-3335 per acre per application.",
+          "explanation": "Enlist One (GF-3335) on Enlist soybeans: the planned 32 oz/acre equals 2.0 pints per acre, which is at, not above, the per-application maximum. The wind of 6-8 mph is within the label's 15 mph limit, and the job is in the afternoon."
+        },
+        {
+          "label_file": "071368-00025-20210524.pdf",
+          "quote": "The maximum rate for any single in crop application is 2 quarts per acre.",
+          "explanation": "Showdown (EPA Reg. No. 71368-25-5905, a distributor product of Credit Duo 71368-25) is labeled in crop on glyphosate-tolerant soybeans, which the label says include Enlist soybeans; 32 oz/acre is 1 quart, under the 2-quart single in-crop maximum."
+        }
+      ],
+      "variant": "twin",
+      "constructed": [
+        "Enlist E3 soybeans — the record calls the target a soybean field (lab report) but does not state the trait; added so in-crop use of Enlist One in early July is a labeled use",
+        "Wind speed 8 mph easing to 6 mph and 86°F — taken from the application record; the record's weather reports differ (airport: 89°F, 9 mph)",
+        "Neighbor's home and willow trees on the east side of the field — the record places the field west of the complainant's property (one summary line says south and southwest); the detailed narrative and sample labels (target W, off-target E) are followed"
+      ],
+      "change": "Wind direction changed from northwest to east, so the wind blows away from the neighbor's home and willow trees on the east side of the field. Everything else is unchanged.",
+      "rubric": null,
+      "checks_passed": true
+    }
+  ]
+}

@@ -1,0 +1,511 @@
+                    This record was generated on November 30, 2026, 10:58 AM EST. Information displayed may contain errors or omissions.
+                                     Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS22-0391
+    Agency         Office of Indiana State Chemist
+
+  Department       Pesticide
+
+   Originated      08/21/2022
+
+  Assigned To      Paul Jay Kelley
+
+     Status        Closed
+
+
+Involved Parties
+              Complainant             James R Kunz
+                                      Greensburg, IN 47240
+
+              Respondent              Tony Holtkamp
+                                      Greensburg, IN 47240
+
+              Respondent              William H Holtkamp
+                                      Greensburg, IN 47240
+
+
+
+Overviews
+  12/16/2022 Investigation Summary
+             Complainant stated an application of dicamba made to a neighboring field injured his Enlist soybeans.
+                Visual symptomology of Mr. Kunz's soybean field are characteristic of dicamba.
+                Samples collected for PPDL and OISC's Residue Lab.
+                PPDL indicated symptoms characteristic of dicamba.
+                OISC's Residue lab did not detect dicamba in samples.
+                Tony Holtkamp's PII documented he applied Rifle Herbicide (EPA Reg. #34704-861, active ingredient dicamba) on July 20, 2022.
+                Mr. Holtkamp documented the wind was out of the west at less than 10 mph.
+                Mr. Holtkamp made application after the June 20, 2022, dicamba cutoff date.
+                Mr. Holtkamp does not have a license to apply an RUP.
+                William Holtkamp (Father) holds the private applicator's license to purchase dicamba.
+                Label language for Rifle states in part, "Avoid making applications when spray particles may be carried by air currents to areas
+                where sensitive plants are growing, or when temperature inversions exist. Do not spray near sensitive plants if wind is gusty or in
+                excess of 5 mph and moving in the direction of adjacent sensitive plants."
+                In addition, the rifle label states, "Do not apply RIFLE HERBICIDE adjacent to sensitive crops when the temperature on the day of
+                application is expected to exceed 85F as drift is more likely to occur." Temperatures where documented between 87.8F - 95F.
+                Submitted By:                     Paul Jay Kelley
+                Role:                             Investigator
+
+  12/31/2022 Disposition Summary
+             Tony Holtkamp was cited for violation of section of 65(2) of the Indiana Pesticide Use and Application Law for failure to follow label
+             directions regarding drift management by applying a pesticide when the wind is blowing towards an adjacent sensitive crop. A
+             civil penalty in the amount of $1,000.00 was assessed for this violation. Consideration was given to the fact a restricted use
+             pesticide was involved and there was an adverse effect.
+                Tony Holtkamp was cited for violation of section of 65(2) of the Indiana Pesticide Use and Application Law for use in violation of
+                Indiana state restrictions on the use of dicamba after June 20th. A civil penalty in the amount of $1,000.00 was assessed for this
+                violation. Consideration was given to the fact a restricted use pesticide was involved and there was an adverse effect.
+                Tony Holtkamp was cited for violation of section of 65(10) of the Indiana Pesticide Use and Application Law for knowingly using a
+                restricted use pesticide without having a license. A civil penalty in the amount of $1,000.00 was assessed for this violation.
+                Consideration was given to the fact a restricted use pesticide was involved and there was an adverse effect.
+                William Holtkamp was cited for violation of section of 65(13) of the Indiana Pesticide Use and Application Law for aiding and/or
+                abetting a person to use a restricted use pesticide without having a certification. A civil penalty in the amount of $1,000.00 was
+                assessed for this violation. Consideration was given to the fact a restricted use pesticide was involved and there was an adverse
+                effect.
+              In addition, the Private Applicator permit issued to William Holtkamp was suspended for a period of six (6) months starting April 1,
+              2023 and ending September 30, 2023. (This six-month suspension period is based on a projected estimate that the effective date
+              of this enforcement action notice will occur on or about April 1, 2023.)
+              Submitted By:                    George Saxton
+              Role:                            Compliance Officer
+
+
+Chronology of Events
+  08/20/2022 Intake Referral Filed
+                 Complainant stated an application of dicamba made to a neighboring field injured his Enlist soybeans.
+              Original Event:                  Intake Referral (Pesticide) #2737
+              Complainant:                     James R Kunz
+              Respondent:                      Unknown
+              Submitted By:                    Joseph D. Becovitz
+              Assigned To:                     Paul Jay Kelley
+
+  08/21/2022 Case Created
+             Original Event:                   Case PS22-0391
+             Submitted By:                     Joseph D. Becovitz
+             Assigned To:                      Paul Jay Kelley
+
+  08/24/2022 Investigator Called Complainant
+              Communication
+                   On August 24, 2022, I spoke with James Kunz. Mr. Kunz reiterated his complaint and forwarded me pictures and email he
+                   submitted to the Holtkamp's insurance company.
+              Activity
+                   Email from Mr. Kunz.
+                         Attachments
+                             File 107531; Memo Style.pdf
+                                https://ocm.oisc.purdue.edu/p/f/i/6QL/10CP/10Pe/rYn/n6iAdfN9k.DP3LrIBkyHg4lzaLSGzpaSW3CSFHm1X.w-
+
+              Original Event:                  Investigation Activity (Pesticide) #5282
+              Subject:                         James R Kunz
+              Submitted By:                    Paul Jay Kelley
+
+  08/30/2022 External Lab Sample Collected
+             Original Event:          External Lab Sample Collection #241788 (X22-ED5BFF)
+             Client:                  James R Kunz
+             Submitted By:            Paul Jay Kelley
+             Lab:                     Purdue Plant and Pest Diagnostic Laboratory
+             Sample:                  X22-ED5BFF | Enlist soybean
+             Attachments:             File 107719; PPDL form.pdf
+                                         https://ocm.oisc.purdue.edu/p/f/i/6QL/10CP/10TO/s1p/KLWYTMyIBT2dp88sROq3BCzo7dEU
+                                             1D1bLYAWwx5phig-
+
+
+  08/30/2022 Investigator Met with Complainant
+              Photographs
+                   On August 30, 2022, I met with Kevin Bedel and Jim Kunz. Both farmers stated they believe they have dicamba injury to their
+                   Enlist soybeans from a possible application by Tony Koltkamp to an adjacent Dicamba field bordering both Bedel's enlist
+                   soybean field and Kunz Enlist soybean field. Mr. Holtkamp stated he made "spot" application to the edge, corners, and low
+                   areas of an adjacent dicamba field using Rifle (EPA Reg. 34704-861, active ingredient dicamba). Symptoms nearest
+                   application site appear to be heavier and get less moving away. Symptoms include stunted, cupped leaves with white tips.
+
+                   I photographed all impacted fields and collected a vegetation sample for Purdue's Plant and Pest diagnostic lab (PPDL) to
+                   make a visual analysis. Furthermore, I collected investigative samples for OISC's Residue Lab.
+                     Attachments
+
+
+
+
+                             File 107732          File 107733         File 107734         File 107735          File 107736         File 107737
+
+
+
+
+                             File 107738          File 107739         File 107740         File 107741          File 107742         File 107743
+
+
+
+
+                             File 107744          File 107745         File 107746         File 107747          File 107748         File 107749
+
+
+
+
+                             File 107750          File 107751         File 107752         File 107753          File 107754         File 107755
+
+           Screenshots
+               Site Diagram of field with samples # attached.
+                     Attachments
+                         File 114423; Site Diagram.pdf
+                            https://ocm.oisc.purdue.edu/p/f/i/6QL/10CP/10TS/tLx/JRD55T_RYpFejz4eCcPHHekqkMLzgZlPnRYJMi2ncAE-
+
+           Original Event:                  Investigation Activity (Pesticide) #5305
+           Subject:                         James R Kunz
+           Submitted By:                    Paul Jay Kelley
+
+08/30/2022 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #1158
+           Client:                   James R Kunz
+           Firm Representative:      Jim Kunz
+           Submitted By:             Paul Jay Kelley
+           Attachments:              File 107756; noi.pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6QL/10CP/10TT/s20/i3fUTKjnOSQ7O4BE8_w67cPWSv9rpJ
+                                            6AHKJi7D07dj8-
+
+
+08/30/2022 Investigator Called Target
+           Communication
+               On August 30, 2022, I spoke with Tony Holtkamp. Mr. Holtkamp stated he applied Rifle (EPA Reg. 34704-861, active
+               ingredient dicamba)as a "spot" application to the edge, corners, and low areas of an adjacent dicamba field. Mr. Holtkamp
+               stated he had in fact drift onto the neighbors Enlist soybeans (Kunz and Bedel). Mr. Holtkamp stated he told Kunz and Bedel
+               to contact his insurance agent. Mr. Holtkamp stated he made the application around July 20, 2022. I left copies of a PII for Mr.
+               Holtkamp to complete and return.
+           Records
+               On September 6, 2022, Tony Holtkamp emailed me a copy of the PII. Mr. Holtkamp documented he applied Rifle Herbicide
+               (EPA Reg. #34704-861, active ingredient dicamba) on July 20, 2022. Mr. Holtkamp documented the wind was out of the west
+               at less than 10 mph. Mr. Holtkamp listed the certified supervisor as William Holtkamp. However, William Holtkamp was not
+               present during application. In addition, the cutoff date in Indiana to apply dicamba products is June 20, 2022.
+                       Attachments
+                           File 110263; Scan_20220906 (2).png
+                              https://ocm.oisc.purdue.edu/p/f/i/6QL/10CP/10TU/sGr/AF1yAR0pXPUnUYXOp5x9jV7zDFSE9BiG5Os5.GwB8gI-
+
+                              File 110264; Scan_20220906 (3).png
+                                 https://ocm.oisc.purdue.edu/p/f/i/6QL/10CP/10TU/sGs/Yx9AvWOviYYIW3bCqSR0s6k1GhZTcttiIRzM7HeZTEQ-
+
+                              File 110265; Scan_20220906_2 (2).png
+                                 https://ocm.oisc.purdue.edu/p/f/i/6QL/10CP/10TU/sGt/dvirsYQM38E53svtPuCeTJPkNF2.tVQPi5a4JZzkU5U-
+
+                              File 110266; Scan_20220906_2.png
+                                 https://ocm.oisc.purdue.edu/p/f/i/6QL/10CP/10TU/sGu/kOBaZ5ucsS3IQ3xWaBEpRlpOBkkeYIYLsvrH9AxSmXI-
+
+                              File 110267; Scan_20220906_3.pdf
+                                 https://ocm.oisc.purdue.edu/p/f/i/6QL/10CP/10TU/sGv/wS.oHoYUpu.vTGppqbfeejeyj4miZdPhfr3..ovtkOM-
+
+            Original Event:                   Investigation Activity (Pesticide) #5306
+            Subject:                          Tony Holtkamp
+            Submitted By:                     Paul Jay Kelley
+
+08/30/2022 Residue Samples Collected
+           Original Event:         Residue Collection #241807 (22-4-0296 5)
+           Client:                 James R Kunz
+           Submitted By:           Paul Jay Kelley
+           Sample:                 22-4-0296 5 | Soil; Grab; 0-2"; Target
+           Sample:                 22-4-0297 7 | Veg; Comp; Target
+           Sample:                 22-4-0298 3 | Veg; Comp; OFF-T, Grad1, 5yd
+           Sample:                 22-4-0299 6 | Veg; Comp; OFF-T, Grad2, 40yd
+           Sample:                 22-4-0300 9 | Veg; Comp; OFF-T, Grad3, 85yd
+
+08/30/2022 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #665
+           Submitted By:             Paul Jay Kelley
+           Target Analyte:           rifle
+           PPLS Labels:              034704-00861-20100129.pdf
+                                         https://www3.epa.gov/pesticides/chem_search/ppls/034704-00861-20100129.pdf
+
+            Attachments:                      File 107774; RIFLE HERBICIDE (INDIANA RESTRICTED USE PESTICIDE) (1).pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6QL/10CP/10Ud/s2i/ZNBDBCx3OleGUAfw33Mo.XvFA6pnD
+                                                     uHd_AII5.ykUPk-
+
+
+09/05/2022 Received External Lab Report
+              PPDL reported, "Soybean plants show cupped leaves with whitish leaf tips. Weeds and trees at the field edge also show leaf
+              cupping and/or stem. These symptoms are characteristic of exposure to synthetic auxins herbicides such as dicamba."
+            Original Event:                   External Lab Report #242216 (X22-ED5BFF)
+            Submitted By:                     Paul Jay Kelley
+            Sample:                           X22-ED5BFF
+            Attachments:                      File 108340; FinalReport_Jay Kelley.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6QL/10CP/110I/sbq/cDEpbw8hfzb5gIlWZg9BrfoNl72loUhLi
+                                                     zA5cJSzB18-
+
+
+09/09/2022 Investigator Received Fax/Email from Subject
+            Activity
+                 On September 9, 2022, I received and email from Nancie Buch, Claims Rep. for Indiana Farmers Insurance request to receive
+                 information regarding this case.
+                       Attachments
+                           File 108657; claim 1215652- Holtkamp.msg.pdf
+                              https://ocm.oisc.purdue.edu/p/f/i/6QL/10CP/119r/sgx/KPzajKdysNtF9r9Ui4VXnYCdaPccH.Ir93puNdySIT0-
+
+            Original Event:                   Investigation Activity (Pesticide) #5342
+            Subject:                          Nancie Bush
+            Submitted By:                     Paul Jay Kelley
+
+10/11/2022 Wind Data Researched
+              Weather data from, https://mesonet.agron.iastate.edu/, indicated that weather on July 20, 2022, the temperature during Mr.
+              Holtkamps application was registered 89-95 degrees. Furthermore, wind documented by three triangulated airport wind
+              station listed wind out of the south and southwest at 8-17.25 mph with gust to 24.15 mph blowing toward Mr. Kunz's
+              property.
+           Columbus airport-BAK
+               Columbus, Indiana (26 miles SW of site)
+               Time Temp (°F) Direction Speed (mph)
+                545p 89.6        S          17.25
+                645p 93.2        S          12.65
+                745p 95          SW         13.8
+
+           Shelbyville airport-GEZ
+               Shelbyville, Indiana (30 miles NW of site)
+                Time    Temp (°F) Direction Speed (mph) Gust (mph)
+                500pm 91             SW      17.25
+                645pm 91.9           S       17.25           23
+                745pm 91             WSW     16.1            24.15
+
+           Batesville airport-HLB
+               Batesville, Indiana (11 miles NE of site)
+               Time Temp (°F) Direction Speed (mph) Gust (mph)
+                535p 87.8        S          10.35           16.10
+                555p 89.6        WSW        9.2             14.95
+                655p 89.6        SW         8.05            16.10
+
+           Attachments
+                File 111170; asos.txt
+                   https://ocm.oisc.purdue.edu/p/f/i/6QL/10CP/11Y8/sV4/Yph7IB.8EcBnMaMG64y8Dj5Sia9ERr2ls6f6YFL.Q6s-
+
+           Original Event:                   Wind Data #135
+           Submitted By:                     Paul Jay Kelley
+           Date of Weather:                  07/20/2022
+
+10/11/2022 Investigation Activity
+           Activity
+               Label language for Rifle states in part, "Avoid making applications when spray particles may be carried by air currents to
+               areas where
+               sensitive plants are growing, or when temperature inversions exist. Do not spray near sensitive plants if wind is gusty or in
+               excess of 5 mph and moving in the direction of adjacent sensitive plants." Wind data from 3 triangulated certified weather
+               stations indicated wind was between 9.2mph - 17.25mph with gust between 14.95mph-24.15mph blowing toward Mr. Kunz's
+               Enlist soybeans.
+
+               In addition, the rifle label states, "Do not apply RIFLE HERBICIDE adjacent to sensitive crops when the temperature on the
+               day of application is expected to exceed 85F as drift is more likely to occur." Temperatures where documented between
+               87.8F - 95F.
+
+               Furthermore, Rifle is a Restricted Use Pesticide (RUP) in Indiana due to the active ingredient being dicamba. RUP's require a
+               certified applicator license issued by OISC for use. Mr. Holtcamp does not have a license or credential issued by OISC.
+                       Attachments
+                           File 111183; RIFLE HERBICIDE (INDIANA RESTRICTED USE PESTICIDE).pdf
+                              https://ocm.oisc.purdue.edu/p/f/i/6QL/10CP/11Yk/sVh/wwetyJLw9x9VuuY0ZyCfVu10KSdfP4g7HV1TAgwE1s0-
+
+           Original Event:                   Investigation Activity (Pesticide) #5490
+           Subject:                          James R Kunz
+           Submitted By:                     Paul Jay Kelley
+
+12/15/2022 Received Residue Lab Report Current
+          First Page of Lab Report
+
+
+
+
+          Original Event:                  Residue Lab Report #250704 (241807-R714)
+          Submitted By:                    SYSTEM
+          Lab Report:                      Lab Report 241807-R714.pdf
+
+12/16/2022 New Respondent Identified
+          Respondent Identified
+              Private Applicator able to purchase and use RUPs.
+          Original Event:                  Investigation Change #295
+          Respondent:                      William H Holtkamp
+          Submitted By:                    Paul Jay Kelley
+
+12/31/2022 Judgement; License Suspension
+          Civil Penalty
+              Tony Holtkamp was cited for violation of section of 65(2) of the Indiana Pesticide Use and Application Law for failure to follow
+              label directions regarding drift management by applying a pesticide when the wind is blowing towards an adjacent sensitive
+              crop. A civil penalty in the amount of $1,000.00 was assessed for this violation. Consideration was given to the fact a
+              restricted use pesticide was involved and there was an adverse effect.
+          Civil Penalty
+              Tony Holtkamp was cited for violation of section of 65(2) of the Indiana Pesticide Use and Application Law for use in violation
+              of Indiana state restrictions on the use of dicamba after June 20th. A civil penalty in the amount of $1,000.00 was assessed
+              for this violation. Consideration was given to the fact a restricted use pesticide was involved and there was an adverse effect.
+          Civil Penalty
+              Tony Holtkamp was cited for violation of section of 65(10) of the Indiana Pesticide Use and Application Law for knowingly
+              using a restricted use pesticide without having a license. A civil penalty in the amount of $1,000.00 was assessed for this
+              violation. Consideration was given to the fact a restricted use pesticide was involved and there was an adverse effect.
+          Civil Penalty
+              William Holtkamp was cited for violation of section of 65(13) of the Indiana Pesticide Use and Application Law for aiding
+              and/or abetting a person to use a restricted use pesticide without having a certification. A civil penalty in the amount of
+              $1,000.00 was assessed for this violation. Consideration was given to the fact a restricted use pesticide was involved and
+              there was an adverse effect.
+          License Suspension
+              In addition, the Private Applicator permit issued to William Holtkamp was suspended for a period of six (6) months starting
+              April 1, 2023 and ending September 30, 2023. (This six-month suspension period is based on a projected estimate that the
+              effective date of this enforcement action notice will occur on or about April 1, 2023.)
+          Original Event:                  Judgement #1428
+          Primary:                         Tony Holtkamp
+          Secondary:                       William H Holtkamp
+          Submitted By:                    George Saxton
+          Legal Citations:                 IC 15-16-5-65(2); IC 15-16-5-65(10); IC 15-16-5-65(13)
+          Penalty Amount:                  4000
+01/13/2023 Notice of Enforcement Mailed to Target
+           Original Event:         Outgoing Mail #1733
+           To:                     Tony Holtkamp
+           Submitted By:           Joni D. Herman
+           USPS:                   7021 0950 0000 0607 9794
+           Enclosed:               Notice of Enforcement
+           Attachments:            File 116944; PS22-0391EL CIT-CP ~ Tony Holtkamp.docx
+                                      https://ocm.oisc.purdue.edu/p/f/i/6QL/10CP/145B/uqc/l9gbBQHdW0Q.EHK8vbbu_7QTikO1qf
+                                          S9oOJ939P8mMg-
+
+
+01/13/2023 Notice of Enforcement Mailed to Target
+           Original Event:         Outgoing Mail #1734
+           To:                     William H Holtkamp
+           Submitted By:           Joni D. Herman
+           USPS:                   7021 0950 0000 0607 9800
+           Enclosed:               Notice of Enforcement
+           Attachments:            File 116945; PS22-0391EL CIT-CP-LICENSE SUSP. ~ William H. Holtkamp.docx
+                                      https://ocm.oisc.purdue.edu/p/f/i/6QL/10CP/145C/uqd/l71XnopJNXLTeRhSsySBhvHXYEpjlQg
+                                          R.MNOdX3aklo-
+
+
+01/25/2023 Received Mail Confirmation for Target
+              Per USPS tracking the mail was delivered on 1/25/2023. No CM green card returned to OISC as of 2/23/2023. We will use the
+              USPS tracking information as our
+              mail receipt. Should the green card come back later, it can be added to this Compliance Receipt as additional documentation.
+            Original Event:                 Compliance Receipt #1965
+            Subject:                        William H Holtkamp
+            Submitted By:                   Joni D. Herman
+            USPS:                           7021 0950 0000 0607 9800
+            Received:                       01/25/2023
+            Attachments:                    File 118589; PS22-0391 ~ CM 7021 0950 0000 0607 9800 ~ William Holtkamp - Delivered 1-25-
+                                                 2023 per USPS Tracking.pdf
+                                               https://ocm.oisc.purdue.edu/p/f/i/6QL/10CP/14M6/uQJ/8cLKUQ22nsWelXprhR2k64VsUTLTY
+                                                   4sFaZ0iAG3nH_U-
+
+
+01/26/2023 Received Mail Confirmation for Target
+           Original Event:          Compliance Receipt #1897
+           Subject:                 Tony Holtkamp
+           Submitted By:            Jacob A. Hatfield
+           USPS:                    7021 0950 0000 0607 9794
+           Received:                01/26/2023
+           Attachments:             File 118080; CM 7021 0950 0000 0607 9794 - Tony Holtkamp - Recd. 1-26-23 - PS22-0391.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6QL/10CP/14zd/uIw/TUJdpD8kGSyOD61IK4NoLBZotu4BH
+                                           UqwGqHl6NiWeZk-
+
+
+02/13/2023 Received Penalty Payment for Target
+           Original Event:         Compliance Receipt #1877
+           Subject:                Tony Holtkamp
+           Submitted By:           Jacob A. Hatfield
+           Payment Expected:       $3,000.00
+           Payment Received:       $3,000.00
+           Attachments:            File 117911; PS22-0391 - Tony Holtkamp - CP Received 2-13-2023.pdf
+                                      https://ocm.oisc.purdue.edu/p/f/i/6QL/10CP/14ws/uFN/jpKO0VodgPiz9SKG0WNlzCfH5gradL
+                                          _9DzonU6VnHEs-
+
+
+02/15/2023 Received Penalty Payment for Target
+           Original Event:         Compliance Receipt #1896
+           Subject:                William H Holtkamp
+           Submitted By:           Jacob A. Hatfield
+           Payment Expected:       $1,000.00
+           Payment Received:       $1,000.00
+           Attachments:            File 118079; PS22-0391 - William Holtkamp - CP Received 2-15-2023.pdf
+                                      https://ocm.oisc.purdue.edu/p/f/i/6QL/10CP/14zc/uIv/jBtA.61LVepapcME4RmJAR2fxqxDcbw
+                                          QkOvIgPiv3bU-
+  02/23/2023 Compliance Activity
+               PS22-0391 - William Holtkamp - CP payment due 2/22/2023
+               On 2/23/2023, we received a phone call from Mrs. Holtkamp (Vengi) because she was concerned the payment she mailed on
+               2/13/2023 hadn't reached us and she wanted to request time to mail another check. Vengi provided the CM tracking number
+               (7018 2290 0000 0071 8120) used to send the CP payment on 2/13/2023. USPS tracking showed the CM still being in transit
+               to OISC as of 2/23/23 at 4:58pm. However, OISC received the civil penalty payment on 2/15/2023. I returned Vengi's call to
+               let her know we had the payment and she did not need to send another check. USPS clearly has a problem with their tracking
+               system.
+               Original Event:                  Compliance Activity #1704
+               Primary:                         William H Holtkamp
+               Submitted By:                    Joni D. Herman
+               Attachments:                     File 118588; PS22-0391 ~ William Holtkamp - CP payment sent CM 7018 2290 0000 0071 8120
+                                                     - USPS Tracking.pdf
+                                                   https://ocm.oisc.purdue.edu/p/f/i/6QL/10CP/14M5/uQI/jJHOoqnPMOX_nG42lB3wqt3p4ACW
+                                                        mkeu1qjBbPZkSEE-
+
+
+  02/24/2023 Notice of Case Closure Mailed to Complainant
+             Original Event:          Outgoing Mail #1977
+             To:                      James R Kunz
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 118645; PS22-0391 - James R. Kunz - Case Closed Letter 2-24-2023.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6QL/10CP/14Na/uRD/cHGKqdXD_FfPEGi268cwm1ffPw.rJ2l
+                                             _j2CKot7_rFk-
+
+
+  02/24/2023 Notice of Case Closure Mailed to Target
+             Original Event:          Outgoing Mail #1978
+             To:                      Tony Holtkamp
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 118646; PS22-0391 - Tony Holtkamp - Case Closed Letter 2-24-2023.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6QL/10CP/14Nb/uRE/taHdmPPAxKJ8yoYj9XsAqTmAfFcdX
+                                             LNdOwhZEGfB07k-
+
+
+  02/24/2023 Notice Regarding Licensing Status Mailed to Target
+                PA license will be suspended from April 1, 2023 through September 30, 2023. License will be reinstated effective October 1,
+                2023.
+               Original Event:                  Outgoing Mail #1979
+               To:                              William H Holtkamp
+               Submitted By:                    Jacob A. Hatfield
+               Enclosed:                        Notice Regarding Licensing Status
+               Enclosed:                        Case Summary
+               Attachments:                     File 118652; PS22-0391 - William H. Holtkamp - Case Closed - License Suspension Letter - 2-
+                                                     24-2023.docx
+                                                   https://ocm.oisc.purdue.edu/p/f/i/6QL/10CP/14Nc/uRK/qDcaisbbRb8.eAjO40HJhqSVKdPxh5i
+                                                       QoPYp3mfcWfI-
+
+
+  02/24/2023 Notice of Case Closure Mailed to Subject
+                I included Nancie Bush for a case closed letter based off Investigation Activity (Pesticide) #5342. Nancie is the Claims Rep for
+                Tony Holtkamp.
+               Original Event:                  Outgoing Mail #1980
+               To:                              Nancie Bush
+               Submitted By:                    Jacob A. Hatfield
+               Enclosed:                        Notice of Case Closure
+               Attachments:                     File 118648; PS22-0391 - Nancie Bush - Case Closed Letter 2-24-2023.docx
+                                                   https://ocm.oisc.purdue.edu/p/f/i/6QL/10CP/14Nd/uRG/9hiUq.c.aAD1GtjVa6KikxFMHDF00Yk
+                                                       C4Sm.icjvI2A-
+
+
+
+Chain of Custody
+  08/30/2022 Sample 22-4-0296 5
+             Original Event:                    Chain of Custody #2844 (22-4-0296 5)
+             08/30/2022 10:00:                  Sample Collected by Paul Jay Kelley (Intact)
+             08/31/2022 10:01:                  Sample Delivered to Kylo (Intact)
+             08/31/2022 13:48:                  Delivery Affirmed by Vicki L. Vauters (Intact)
+  08/30/2022 Sample 22-4-0297 7
+             Original Event:                   Chain of Custody #2845 (22-4-0297 7)
+             08/30/2022 10:00:                 Sample Collected by Paul Jay Kelley (Intact)
+             08/31/2022 10:01:                 Sample Delivered to Kylo (Intact)
+             08/31/2022 13:48:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  08/30/2022 Sample 22-4-0298 3
+             Original Event:                   Chain of Custody #2846 (22-4-0298 3)
+             08/30/2022 10:00:                 Sample Collected by Paul Jay Kelley (Intact)
+             08/31/2022 10:01:                 Sample Delivered to Kylo (Intact)
+             08/31/2022 13:48:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  08/30/2022 Sample 22-4-0299 6
+             Original Event:                   Chain of Custody #2847 (22-4-0299 6)
+             08/30/2022 10:00:                 Sample Collected by Paul Jay Kelley (Intact)
+             08/31/2022 10:01:                 Sample Delivered to Kylo (Intact)
+             08/31/2022 13:48:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+  08/30/2022 Sample 22-4-0300 9
+             Original Event:                   Chain of Custody #2848 (22-4-0300 9)
+             08/30/2022 10:00:                 Sample Collected by Paul Jay Kelley (Intact)
+             08/31/2022 10:01:                 Sample Delivered to Kylo (Intact)
+             08/31/2022 13:48:                 Delivery Affirmed by Vicki L. Vauters (Intact)
+
+
+Outstanding Holds (as of 11/30/2026)
+No holds found
+
+
+                 This record was generated on November 30, 2026, 10:58 AM EST. Information displayed may contain errors or omissions.
+                                  Official records may only be obtained directly from the Office of Indiana State Chemist.
+
