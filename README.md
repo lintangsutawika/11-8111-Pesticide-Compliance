@@ -32,13 +32,33 @@ scripts/
   collect.py                 job outputs -> extractions.jsonl / scenarios.jsonl (+ scenarios/ pair files)
   summarize.py               metrics for any job
 data/
-  cases/<case_id>.txt        245 OISC case records (text)
-  annotations.jsonl          reference annotations (DeepSeek + repairs) used to score extraction
-pesticide-labels/            label PDFs (named <EPA reg no>-<date>.pdf)
+  cases/<case_id>.txt        531 OISC case records (text, `pdftotext -layout` of the case PDFs)
+  annotations.jsonl          reference annotations for 245 cases (DeepSeek + repairs), used to score extraction
+  extractions_opus.jsonl     Claude Opus 5.5 extractions for the other 286 cases (not human-reviewed)
+pesticide-labels/            label PDFs (named <EPA reg no>-<date>.pdf; gitignored, from EPA PPLS)
 scenarios/<pair_id>.json     benchmark items, one file per pair (case item + twin) with a review status
+results/                     compliance results per model (one JSONL per run)
 datasets/                    built task instances (generated, gitignored)
 jobs/                        Harbor results (generated, gitignored)
 ```
+
+## Current data
+
+| | Count |
+|---|---|
+| Case records | 531 (PS21 to PS26) |
+| Extractions | 531: 245 reference annotations, 286 by Claude Opus 5.5 |
+| Scenario pairs | 166: 136 approved, 30 rejected, 0 pending |
+| Benchmark items | 272 (the two items of each approved pair) |
+
+A case becomes a scenario target when its extraction has `application_violation: yes`, or a
+`no_violation` verdict with application details (`scenario_target` in `build_tasks.py`). 259 of
+the 531 cases are targets. The rest are licensing, registration, sales or record-keeping cases
+that a label cannot settle. Targets without a pair were skipped by the writer (no clean twin,
+or the label is missing or unreadable) or left out as duplicates.
+
+125 of the pairs were written by Claude Opus 5.5 and 41 by GPT-5.5 (`job` in each pair file).
+Every pair was reviewed by a human; only approved pairs go into the benchmark.
 
 ## Pipeline
 
@@ -49,6 +69,7 @@ python3 scripts/build_tasks.py extraction                 # --ids PS24-0270 ... 
 
 # 2. Scenario generation: seeded by extractions (reference annotations or step 1 output)
 python3 scripts/build_tasks.py scenario --extractions jobs/<extraction-job>/extractions.jsonl
+#    (for the 286 cases without a reference annotation: --extractions data/extractions_opus.jsonl)
 ./scripts/generate_scenarios.sh                           # -> jobs/<job>/scenarios.jsonl
 python3 scripts/collect.py jobs/<job> --kind scenario --pairs-only --to-dir scenarios
 # Human check: edit scenarios/<pair_id>.json and set "review": {"status": "approved", ...}
@@ -80,6 +101,41 @@ judge sees the record, extraction, labels, guidelines and rubric.
 
 `scenario` tasks get only the labels for that case's EPA numbers; `compliance` tasks get all labels,
 so the agent has to find the right one.
+
+## Results
+
+### Compliance: Claude Opus 5.5 (2026-12-01)
+
+272 items, from the 136 approved pairs. Per-item results are in `results/compliance_opus55.jsonl`.
+
+| | Right | |
+|---|---|---|
+| All items | 252 / 272 | 92.6% |
+| Expected `possible_violation` | 134 / 136 | 98.5% |
+| Expected `proceed` | 118 / 136 | 86.8% |
+| Pairs with both items right | 116 / 136 | 85.3% |
+| Items from pairs written by Opus 5.5 | 202 / 216 | 93.5% |
+| Items from pairs written by GPT-5.5 | 50 / 56 | 89.3% |
+
+18 of the 20 misses are `proceed` items answered `possible_violation`. No pair had both items
+wrong. In 248 of 272 answers every evidence quote was found in the cited label (the verifier
+reports this but does not require it for the reward).
+
+This run did not use Harbor. Claude Opus 5.5 agents in a Claude Code session
+answered the tasks built by `build_tasks.py compliance --status approved`, and each answer was
+scored with the task's own `tests/verify.py`:
+
+- Each item got a neutral id and a folder holding only its `instruction.md`. The agents could
+  read that file and the labels, not the answer key, the scenarios or the case records.
+- The two items of a pair went to different agents. Each agent answered 11 or 12 items.
+- The labels were converted to text ahead of time (`pdftotext`, with and without `-layout`).
+
+Limits of this run:
+
+- Opus 5.5 also wrote 108 of the 136 approved pairs, so it is mostly answering its own questions.
+- The rubric judge was never run on the scenarios.
+- One agent's final self-check listed other items' answer files after it had written its own
+  answers.
 
 ## Running
 
