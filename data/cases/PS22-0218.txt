@@ -1,0 +1,416 @@
+                    This record was generated on November 30, 2026, 10:58 AM EST. Information displayed may contain errors or omissions.
+                                     Official records may only be obtained directly from the Office of Indiana State Chemist.
+
+
+In Re: Case PS22-0218
+    Agency         Office of Indiana State Chemist
+
+  Department       Pesticide
+
+   Originated      06/21/2022
+
+  Assigned To      Adam Brockman
+
+     Status        Closed
+
+
+Involved Parties
+              Complainant              Adam Carr Hartley
+                                       Elwood, IN 46036
+
+              Respondent               HD Machines LLC
+                                       Meridian, MS 39301
+
+              Respondent               Michael James
+                                       Meridian, MS 39301
+
+
+
+Overviews
+  11/07/2022 Investigation Summary
+             After reviewing the lab results in this case two active ingredients were found off target, Indaziflam and Sulfometuron Methyl. These
+             products were found in quantities significantly higher than should be found off target. The label on Indaziflam states in part "Do
+             not apply or otherwise permit this product or sprays containing this product to come into contact with any non-target crop or
+             desirable plants growing outside the treatment site."
+                Submitted By:                     Adam Brockman
+                Role:                             Investigator
+
+  11/15/2022 Disposition Summary
+             HD Machines LLC was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow
+             label directions regarding drift to non-target vegetation. Consideration was given to the fact this was their first violation of similar
+             nature and no restricted use pesticides were involved.
+                Michael James was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow label
+                directions regarding drift to non-target vegetation. A civil penalty in the amount of $500.00 was assessed for this violation.
+                Consideration was given to the fact there was an adverse effect. However, the civil penalty was reduced to $400.00. Consideration
+                was given to the fact Mr. James cooperated during the investigation. Consideration was also given to the fact this was his first
+                violation of similar nature and no restricted use pesticides were involved.
+                Submitted By:                     George Saxton
+                Role:                             Compliance Officer
+
+
+Chronology of Events
+  06/20/2022 Intake Referral Filed
+                 Complainant stated drift from a right-of-way application made on June 1, 2022, when the wind was from the southwest at 10
+                 mph, injured his corn.
+                Original Event:                   Intake Referral (Pesticide) #2564
+                Complainant:                      Adam Carr Hartley
+                Respondent:                       HD Machines LLC
+                Submitted By:                     Joseph D. Becovitz
+                Assigned To:                      Adam Brockman
+                Attachments:                      File 98941; Hartley complainant_form (7).pdf
+                                                     https://ocm.oisc.purdue.edu/p/f/i/6QL/Um2/Um1/pJP/Ntf9jCSb2ATNjsHZXt7DeLz8h.BF2Q5Rt
+                                                         Dd3526aOtE-
+
+
+  06/21/2022 Case Created
+             Original Event:                      Case PS22-0218
+             Submitted By:                        Joseph D. Becovitz
+             Assigned To:                         Adam Brockman
+06/23/2022 Investigator Met with Farmer
+            Communication
+                 On June 23, 2022 I spoke with Hartley who advised that he first noticed the damage to his corn on June 8, 2022. Hartley also
+                 advised the Co-Alliance in Tipton treats his fields.
+            Original Event:                  Investigation Activity (Pesticide) #4946
+            Subject:                         Adam Carr Hartley
+            Submitted By:                    Adam Brockman
+
+06/23/2022 Notice of Inspection Issued
+              I provided Hartley with the NOI in this case.
+            Original Event:                  Notice of Inspection #999
+            Client:                          Adam Carr Hartley
+            Firm Representative:             Adam Hartley
+            Submitted By:                    Adam Brockman
+            Attachments:                     File 99339; Scan from 2022-06-23 03_21_29 PM.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6QL/Um2/Uqs/pQf/F2wrl7oqSqzRDtkTAMFp.e46Qj2WFjw8
+                                                    wc02Pdp0HLo-
+
+
+06/23/2022 External Lab Sample Collected
+           Original Event:          External Lab Sample Collection #216906 (X22-63ED3E)
+           Client:                  Adam Carr Hartley
+           Submitted By:            Adam Brockman
+           Lab:                     Purdue Plant and Pest Diagnostic Laboratory
+           Sample:                  X22-63ED3E | Various plants samples and corn collected and submitted to PPDL.
+           Attachments:             File 99340; PS22-2018 ppdl.pdf
+                                       https://ocm.oisc.purdue.edu/p/f/i/6QL/Um2/Uqu/pQg/OaYaP95k4bcEoTdK8EfdMWVBDyP4g
+                                           NsUvvdMsdudGEw-
+
+
+06/23/2022 Residue Samples Collected
+           Original Event:         Residue Collection #216964 (22-4-1247 7)
+           Client:                 Adam Carr Hartley
+           Submitted By:           Adam Brockman
+           Sample:                 22-4-1247 7 | Soil; Comp; 2-4"; Target
+           Sample:                 22-4-1248 3 | Veg; Grab; Target
+           Sample:                 22-4-1249 6 | Soil; Comp; 2-4"; OFF-T
+           Sample:                 22-4-1250 5 | Veg; Grab; OFF-T
+           Sample:                 22-4-1251 4 | Soil; Comp; 2-4"; OFF-T
+           Sample:                 22-4-1252 2 | Veg; Grab; OFF-T
+
+06/24/2022 Lab Advised of Target Analytes
+           Original Event:           Residue Collections Follow Up #618
+           Submitted By:             Adam Brockman
+           Target Analyte:           ROUNDUP PRO
+           Target Analyte:           SPYDER EXTRA
+           Target Analyte:           ESPLANADE 200 SC
+           Target Analyte:           METHOD 240SL
+           PPLS Labels:              000100-01282-20161215.pdf
+                                       https://www3.epa.gov/pesticides/chem_search/ppls/000100-01282-20161215.pdf
+
+                                             000228-00690-20181119.pdf
+                                               https://www3.epa.gov/pesticides/chem_search/ppls/000228-00690-20181119.pdf
+
+                                             000432-01516-20200615.pdf
+                                               https://www3.epa.gov/pesticides/chem_search/ppls/000432-01516-20200615.pdf
+
+                                             000432-01565-20200928.pdf
+                                               https://www3.epa.gov/pesticides/chem_search/ppls/000432-01565-20200928.pdf
+
+                                             000524-00529-20131107.pdf
+                                               https://www3.epa.gov/pesticides/chem_search/ppls/000524-00529-20131107.pdf
+
+            Attachments:                     File 112393; PII HD Machines.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6QL/Um2/Ury/teN/EaFShjoRTfnFkQGFCl0lcKhog1m4BywX
+                                                    0AEqQut5bqw-
+
+                                             File 112394; PII PS22-0218.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6QL/Um2/Ury/teO/E8FDypwIA.gfVF5DTWIO6F7JczPJmDCx
+                                                    hiSWIjlECRA-
+06/27/2022 Received External Lab Report
+              I received that PPDL lab report which stated that Corn stems of heavily affected plants are rotten inside when stems are split
+              open.
+              These symptoms are consistent with exposure to ACCase inhibiting herbicides.
+             Original Event:                 External Lab Report #217228 (X22-63ED3E)
+             Submitted By:                   Adam Brockman
+             Sample:                         X22-63ED3E
+             Attachments:                    File 99830; PS22-0218 PPDL final report.pdf
+                                                https://ocm.oisc.purdue.edu/p/f/i/6QL/Um2/UvG/pYa/zZlst3Og3Yh5EsuTfAVaANhUMQy8gk7
+                                                    UgV3PERhBfbk-
+
+
+07/05/2022 Investigator Met with Complainant
+             Photographs
+                 Photographs from 2701 S 700 E Elwood, IN 46036.
+                       Attachments
+
+
+
+
+                               File 100548         File 100549         File 100555        File 100556         File 100557         File 100558
+
+
+
+
+                               File 100559         File 100560         File 100554        File 100561         File 100562         File 100563
+
+
+
+
+                               File 100564         File 100565         File 100566        File 100567         File 100568         File 100553
+
+
+
+
+                               File 100551         File 100552
+
+             Original Event:                 Investigation Activity (Pesticide) #5022
+             Subject:                        Adam Carr Hartley
+             Submitted By:                   Adam Brockman
+
+07/05/2022 Notice of Inspection Issued
+           Original Event:           Notice of Inspection #1032
+           Client:                   Adam Carr Hartley
+           Firm Representative:      Adam Hartley
+           Submitted By:             Adam Brockman
+           Attachments:              File 100579; Scan from 2022-07-08 12_13_53 PM.pdf
+                                        https://ocm.oisc.purdue.edu/p/f/i/6QL/Um2/UM1/qaf/i9KAS9qPcLMx8F98007C8ZPFt8Jzb90k
+                                            ec5oFbnvU0Y-
+
+
+10/27/2022 Received Residue Lab Report Current
+            First Page of Lab Report
+
+
+
+
+            Original Event:                   Residue Lab Report #246962 (216964-R682)
+            Submitted By:                     SYSTEM
+            Lab Report:                       Lab Report 216964-R682.pdf
+
+10/31/2022 Wind Data Researched
+              Wind data in this case did not substantiate any violation.
+            MZZ
+                 Marion, Indiana (20 miles NNE of site)
+                  Time        Direction Speed (mph)
+                  10:00 AM SW          5
+
+            OKK
+                 Kokomo, Indiana (35 miles NNW of site)
+                 Time      Direction Speed (mph)
+                  10:00 AM SSW         11.5
+
+            AID
+                 Anderson, Indiana (20 miles SSW of site)
+                 Time      Direction Speed (mph)
+                  10:00 AM SSW         4.6
+
+            Attachments
+                  File 112667; asos anderson.txt
+                     https://ocm.oisc.purdue.edu/p/f/i/6QL/Um2/12mT/tjd/hNEjvdtPIpHfpRm7EzHlN_pvRxDgdPRWWj8DzY7NiFQ-
+
+                  File 112666; asos kokomo.txt
+                     https://ocm.oisc.purdue.edu/p/f/i/6QL/Um2/12mT/tjc/oCe4di0zJfB6_CK9BjjmUpnE8BNWhmltASan2VfSpH4-
+
+                  File 112369; asos marion.txt
+                     https://ocm.oisc.purdue.edu/p/f/i/6QL/Um2/12mT/tep/VKKZBbx4__wssGprzXURXf43As_nxntKLMT9xNob6SI-
+
+            Original Event:                   Wind Data #139
+            Submitted By:                     Adam Brockman
+            Date of Weather:                  06/01/2022
+
+11/07/2022 Investigation Activity
+            Records
+                 Diagram of sample collection and site map.
+                         Attachments
+                             File 112668; PS22-0218 diagram final.png
+                                https://ocm.oisc.purdue.edu/p/f/i/6QL/Um2/12v5/tje/Cce5qUBN_k9GKp2htiQ5N3NOjmIfoy84FVDTkfnpuKE-
+           Original Event:                  Investigation Activity (Pesticide) #5572
+           Submitted By:                    Adam Brockman
+
+11/14/2022 Investigation Activity
+           Activity
+               After reviewing the lab results in this case two active ingredients were found off target, Indaziflam and Sulfometuron Methyl.
+               These products were found in quantities significantly higher than should be found off target. The label on Indaziflam states in
+               part "Do not apply or otherwise permit this product or sprays containing this product to come into contact with any non-
+               target crop or desirable plants growing outside the treatment site."
+                      Attachments
+                          File 112961; 000432-01516-20200615.pdf
+                             https://ocm.oisc.purdue.edu/p/f/i/6QL/Um2/12BF/tnX/3n5rIKObRlhLO2W7Dz.VWaD3n8HTbYjh9qlVE2tUFko-
+
+           Original Event:                  Investigation Activity (Pesticide) #5595
+           Subject:                         HD Machines LLC
+           Submitted By:                    Adam Brockman
+
+11/14/2022 New Respondent Identified
+           Respondent Identified
+               I spoke with HD machine Manager who advised that she spoke with Michael James who advised that he was with Josh Clark
+               in the truck while this application took place.
+           Original Event:                  Investigation Change #282
+           Respondent:                      Michael James
+           Submitted By:                    Adam Brockman
+
+11/15/2022 Judgement; Civil Penalty Assessed
+           Citation
+               HD Machines LLC was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow
+               label directions regarding drift to non-target vegetation. Consideration was given to the fact this was their first violation of
+               similar nature and no restricted use pesticides were involved.
+           Civil Penalty
+               Michael James was cited for violation of section 65(2) of the Indiana Pesticide Use and Application Law for failure to follow
+               label directions regarding drift to non-target vegetation. A civil penalty in the amount of $500.00 was assessed for this
+               violation. Consideration was given to the fact there was an adverse effect. However, the civil penalty was reduced to $400.00.
+               Consideration was given to the fact Mr. James cooperated during the investigation. Consideration was also given to the fact
+               this was his first violation of similar nature and no restricted use pesticides were involved.
+           Original Event:                  Judgement #1404
+           Primary:                         HD Machines LLC
+           Secondary:                       Michael James
+           Submitted By:                    George Saxton
+           Legal Citation:                  IC 15-16-5-65(2)
+           Penalty Amount:                  400
+
+01/09/2023 Notice of Enforcement Mailed to Target
+           Original Event:         Outgoing Mail #1698
+           To:                     HD Machines LLC
+           Submitted By:           Joni D. Herman
+           USPS:                   7021 0950 0000 0607 9558
+           Enclosed:               Notice of Enforcement
+           Attachments:            File 115526; PS22-0218EL CIT ~ HD Machines LLC.docx
+                                      https://ocm.oisc.purdue.edu/p/f/i/6QL/Um2/13PW/u3k/KbdIznlEQOpgAwLZ_IcMhJcPk.XdicUf
+                                          WnJZqrlTthg-
+
+
+01/09/2023 Notice of Enforcement Mailed to Target
+           Original Event:         Outgoing Mail #1699
+           To:                     Michael James
+           Submitted By:           Joni D. Herman
+           USPS:                   7021 0950 0000 0607 9565
+           Enclosed:               Notice of Enforcement
+           Attachments:            File 115527; PS22-0218EL CIT-CP Mitigated ~ Michael James - HD Machines LLC.docx
+                                      https://ocm.oisc.purdue.edu/p/f/i/6QL/Um2/13PX/u3l/fEdOsDWVATLROibcxhwKJ.hHByUWLh
+                                          wucSFzAz9QRuo-
+
+
+02/07/2023 Received Penalty Payment for Target
+              Original Event:                 Compliance Receipt #1859
+              Subject:                        Michael James
+              Submitted By:                   Jacob A. Hatfield
+              Payment Expected:               $400.00
+              Payment Received:               $400.00
+              Attachments:                    File 117760; PS22-0218 - Michael James - CP Received 2-7-2023.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6QL/Um2/14sM/uDm/CbsRzoV6fBomSOfvgTJBCnmnZYN
+                                                     W6q6lO3T3w._ByFM-
+
+
+  02/28/2023 Mail Confirmation Assumed for Target
+                As of February 28, 2023, the green card has not been returned to OISC. According USPS tracking there was a delivery
+                attempt January 22, 2023. It is assumed to have been received because the Respondent paid the civil penalty on February 7,
+                2023.
+              Original Event:                 Compliance Receipt #1966
+              Subject:                        HD Machines LLC
+              Submitted By:                   Jacob A. Hatfield
+              USPS:                           7021 0950 0000 0607 9558
+              Attachments:                    File 118852; CM 7021 0950 0000 0607 9558 - PS22-0218 - HD Machines LLC - Assumed 2-28-
+                                                   2023.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6QL/Um2/14Rb/uUY/VILQ8ygLt_5GyhMrKpGbnfIg5mocYnn
+                                                     843My.rbhC5k-
+
+
+  02/28/2023 Mail Confirmation Assumed for Target
+                As of February 28, 2023, the green card has not been returned to OISC. According USPS tracking there was a delivery
+                attempt January 22, 2023. It is assumed to have been received because the Respondent paid the civil penalty on February 7,
+                2023.
+              Original Event:                 Compliance Receipt #1967
+              Subject:                        Michael James
+              Submitted By:                   Jacob A. Hatfield
+              USPS:                           7021 0950 0000 0607 9565
+              Attachments:                    File 118853; CM 7021 0950 0000 0607 9565 - PS22-0218 - Michael James - Assumed 2-28-
+                                                   2023.pdf
+                                                 https://ocm.oisc.purdue.edu/p/f/i/6QL/Um2/14Rc/uUZ/mdzREC3_EtiDPq4Ujxx9idXs5fLH7PP
+                                                     4MZ3yIAJHDgE-
+
+
+  02/28/2023 Notice of Case Closure Mailed to Complainant
+             Original Event:          Outgoing Mail #1990
+             To:                      Adam Carr Hartley
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 118861; PS22-0218 - Adam C. Hartley - Case Closed Letter 2-28-2023.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6QL/Um2/14Ru/uV7/lgNWBAGaiVawOCi_s10.Wb4j4jw5ObIt
+                                             ATkQIsQJdxI-
+
+
+  02/28/2023 Notice of Case Closure Mailed to Target
+             Original Event:          Outgoing Mail #1991
+             To:                      HD Machines LLC
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 118862; PS22-0218 - HD Machines LLC - Case Closed Letter 2-28-2023.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6QL/Um2/14Rv/uV8/RwOSZcNFgELXWfosndjorIRmA223IN.
+                                             VUeWerxCr3sE-
+
+
+  02/28/2023 Notice of Case Closure Mailed to Target
+             Original Event:          Outgoing Mail #1992
+             To:                      Michael James
+             Submitted By:            Jacob A. Hatfield
+             Enclosed:                Notice of Case Closure
+             Attachments:             File 118863; PS22-0218 - Michael James - Case Closed Letter 2-28-2023.docx
+                                         https://ocm.oisc.purdue.edu/p/f/i/6QL/Um2/14Rw/uV9/NQW4ebTZ.FsiLWwjBTDUeUI7nXsUP
+                                             1RAjtrFzrXtzh8-
+
+
+
+Chain of Custody
+  06/24/2022 Sample 22-4-1247 7
+             Original Event:                   Chain of Custody #1833 (22-4-1247 7)
+             06/23/2022 12:00:                 Sample Collected by Adam Brockman (Intact)
+             06/24/2022 09:27:                 Sample Delivered to Kylo (Intact)
+             06/24/2022 10:56:                 Delivery Affirmed by Vicki Vauters (Intact)
+
+  06/24/2022 Sample 22-4-1248 3
+             Original Event:                   Chain of Custody #1834 (22-4-1248 3)
+             06/23/2022 12:00:                 Sample Collected by Adam Brockman (Intact)
+             06/24/2022 09:27:                 Sample Delivered to Kylo (Intact)
+             06/24/2022 10:56:                 Delivery Affirmed by Vicki Vauters (Intact)
+
+  06/24/2022 Sample 22-4-1249 6
+             Original Event:                   Chain of Custody #1835 (22-4-1249 6)
+             06/23/2022 12:00:                 Sample Collected by Adam Brockman (Intact)
+             06/24/2022 09:27:                 Sample Delivered to Kylo (Intact)
+             06/24/2022 10:56:                 Delivery Affirmed by Vicki Vauters (Intact)
+
+  06/24/2022 Sample 22-4-1250 5
+             Original Event:                   Chain of Custody #1836 (22-4-1250 5)
+             06/23/2022 12:00:                 Sample Collected by Adam Brockman (Intact)
+             06/24/2022 09:27:                 Sample Delivered to Kylo (Intact)
+             06/24/2022 10:56:                 Delivery Affirmed by Vicki Vauters (Intact)
+
+  06/24/2022 Sample 22-4-1251 4
+             Original Event:                   Chain of Custody #1837 (22-4-1251 4)
+             06/23/2022 12:00:                 Sample Collected by Adam Brockman (Intact)
+             06/24/2022 09:27:                 Sample Delivered to Kylo (Intact)
+             06/24/2022 10:56:                 Delivery Affirmed by Vicki Vauters (Intact)
+
+  06/24/2022 Sample 22-4-1252 2
+             Original Event:                   Chain of Custody #1838 (22-4-1252 2)
+             06/23/2022 12:00:                 Sample Collected by Adam Brockman (Intact)
+             06/24/2022 09:27:                 Sample Delivered to Kylo (Intact)
+             06/24/2022 10:56:                 Delivery Affirmed by Vicki Vauters (Intact)
+
+
+Outstanding Holds (as of 11/30/2026)
+No holds found
+
+
+                 This record was generated on November 30, 2026, 10:58 AM EST. Information displayed may contain errors or omissions.
+                                  Official records may only be obtained directly from the Office of Indiana State Chemist.
+
