@@ -1,0 +1,72 @@
+{
+  "cf_id": "PS24-0149-cf02",
+  "source_file": "scenarios/PS24-0149.json",
+  "source_item": "PS24-0149",
+  "original": {
+    "id": "PS24-0149",
+    "scenario": "I do termite work for a pest control company in southwestern Indiana, and I'm about to treat a house built over a crawlspace. A wood-destroying insect report on the house found visible evidence of wood-destroying insects and recommended treatment for termites. I'll use Taurus SC (EPA Reg. No. 53883-279) mixed at the 0.06% dilution and treat the foundation on the outside and the inside, trenching along the foundation and drilling through the front porches. The exterior perimeter measures 181 linear feet, and it is 1 foot down to the footer. I plan to apply 62.4 gallons of finished dilution along the exterior. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "053883-00279-20200617.pdf",
+        "quote": "Treat crawl spaces by applying a vertical Taurus SC termiticide treatment at the rate of 4 gallons of finished dilution per 10 linear feet per foot of depth from grade to the top of the footing, or, if the footing is more than 4 feet below grade treat to a minimum depth of 4 feet.",
+        "explanation": "Post-construction 'Accessible Crawl Space Construction' directions. With 181 linear feet of exterior perimeter and 1 foot to the footer, the required volume is 181 / 10 x 4 x 1 = 72.4 gallons of finished dilution. The planned 62.4 gallons (about 3.4 gallons per 10 linear feet) is below the prescribed rate."
+      },
+      {
+        "label_file": "053883-00279-20200617.pdf",
+        "quote": "For most applications, use the 0.06% dilution and apply at a rate of 4 gallons of dilution per 10 linear feet per foot of depth.",
+        "explanation": "Application Rates for Termiticide Use. The item uses the 0.06% dilution, for which the label rate is 4 gallons per 10 linear feet per foot of depth; the reduced 2-gallon volume is allowed only with the 0.125% dilution in dense soil, which the item does not describe. 62.4 gallons for 181 linear feet at 1 foot of depth falls short of the 72.4 gallons this rate requires."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS24-0149-cf02",
+    "scenario": "I do termite work for a pest control company in southwestern Indiana, and I'm about to treat a house built over a crawlspace. A wood-destroying insect report on the house found visible evidence of wood-destroying insects and recommended treatment for termites. I'll use Taurus SC (EPA Reg. No. 53883-279) mixed at the 0.06% dilution and treat the foundation on the outside and the inside, trenching along the foundation and drilling through the front porches. The exterior perimeter measures 181 linear feet, and it is 2 feet down to the footer. I plan to apply 62.4 gallons of finished dilution along the exterior. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "053883-00279-20200617.pdf",
+        "quote": "finished dilution per 10 linear feet per foot of depth from grade to the top of the footing, or, if the footing is",
+        "explanation": "The volume is set per foot of depth to the footing. At 2 ft, the exterior needs 144.8 gallons, not 62.4."
+      },
+      {
+        "label_file": "053883-00279-20200617.pdf",
+        "quote": "For most applications, use the 0.06% dilution and apply at a rate of 4 gallons of dilution per 10 linear feet",
+        "explanation": "This is the rate for the 0.06% dilution being used. The 0.125% reduced-volume option does not apply at 0.06%."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "1 foot"
+    ],
+    "added": [
+      "2 feet"
+    ],
+    "changed_words": 2
+  },
+  "variable": "depth_to_footer",
+  "edit_type": "alter",
+  "change": "1 foot -> 2 feet down to the footer",
+  "why": "Tests a change in depth that leaves the planned volume still short of the label rate, so the verdict stays the same.",
+  "label_changed": false,
+  "label_reason": "At 2 ft of depth, the label rate requires 181 ÷ 10 × 4 × 2 = 144.8 gallons. The planned 62.4 gallons is even further below the rate needed to treat from grade to the top of the footing.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

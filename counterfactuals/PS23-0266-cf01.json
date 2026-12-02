@@ -1,0 +1,79 @@
+{
+  "cf_id": "PS23-0266-cf01",
+  "source_file": "scenarios/PS23-0266.json",
+  "source_item": "PS23-0266",
+  "original": {
+    "id": "PS23-0266",
+    "scenario": "I'm a licensed certified applicator with a pesticide business that has the contract to spray a railroad right-of-way in northeastern Indiana. In mid-April I'm going to treat the right-of-way along a stretch where a farm field, which the farmer plants to Enlist soybeans, borders the railway on its west side. The tank mix is Esplanade 200SC (EPA Reg. No. 432-1516), Method 240SL (EPA Reg. No. 432-1565) and Roundup Pro (EPA Reg. No. 524-529). Just north of a road crossing, a culvert under the rail bed lets surface water from the east side of the tracks move to the west side, into a low area of the right-of-way that drains southwest into the field. I'll spray the whole right-of-way, including that low area. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "000432-01516-20220921.pdf",
+        "quote": "Do not apply in situations where the soil can be easily washed, blown, or moved onto cropland or land containing desirable vegetation. Crops and desirable vegetation may be injured if treated soil is deposited into the areas where desirable vegetation is growing. Factors which can affect the movement of soil include surface soil texture, the intensity and direction of prevailing winds, vegetative cover, site slope, rainfall, and drainage patterns.",
+        "explanation": "Esplanade 200SC. The item says the low area being treated collects surface water carried through the culvert and drains into the adjoining cropland, so treated soil can be washed onto cropland through that drainage pattern. Applying Esplanade there goes against this restriction."
+      },
+      {
+        "label_file": "000432-01565-20221028.pdf",
+        "quote": "Do not make applications when circumstances favor movement from treatment site.",
+        "explanation": "Method 240SL. Spraying a low area that receives culvert water and drains into the farm field is a circumstance that favors movement of the herbicide from the right-of-way to the field."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS23-0266-cf01",
+    "scenario": "I'm a licensed certified applicator with a pesticide business that has the contract to spray a railroad right-of-way in northeastern Indiana. In mid-April I'm going to treat the right-of-way along a stretch where a farm field, which the farmer plants to Enlist soybeans, borders the railway on its west side. The tank mix is Esplanade 200SC (EPA Reg. No. 432-1516), Method 240SL (EPA Reg. No. 432-1565) and Roundup Pro (EPA Reg. No. 524-529). Just north of a road crossing, a culvert under the rail bed lets surface water from the east side of the tracks move to the west side, into a low area of the right-of-way that drains southwest into the field. I'll spray the whole right-of-way except that low area, which I'll leave untreated. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "000432-01516-20220921.pdf",
+        "quote": "Esplanade 200 SC may be used for preemergence residual control of certain weeds near railroad tracks, ballasts, and rail yards.",
+        "explanation": "Treating a railroad right-of-way is a labeled use."
+      },
+      {
+        "label_file": "000432-01516-20220921.pdf",
+        "quote": "Do not apply in situations where the soil can be easily washed, blown, or moved onto cropland or land containing desirable",
+        "explanation": "The low area that drains into the field is not treated, so treated soil is not placed in the drainage path to the cropland."
+      },
+      {
+        "label_file": "000432-01565-20221028.pdf",
+        "quote": "Applications made where runoff water flows onto agricultural land may injure or kill crops such as, but not limited to,",
+        "explanation": "No product goes on the area where runoff flows onto the field."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "right-of-way, including",
+      "area."
+    ],
+    "added": [
+      "right-of-way except",
+      "area, which I'll leave untreated."
+    ],
+    "changed_words": 7
+  },
+  "variable": "treatment_of_low_drainage_area",
+  "edit_type": "alter",
+  "change": "I'll spray the whole right-of-way, including that low area -> I'll spray the whole right-of-way except that low area, which I'll leave untreated",
+  "why": "Checks whether leaving the culvert-fed low area that drains into the cropland untreated removes the off-site soil and runoff movement problem that made the original a possible violation.",
+  "label_changed": true,
+  "label_reason": "Esplanade and Method say not to apply where treated soil can easily wash onto cropland, and Method also warns against applications where runoff flows onto agricultural land. In this version the drainage path into the field is left untreated. Railroad rights-of-way are a labeled use. The scenario describes no other conditions that favor movement off the site.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

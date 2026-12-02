@@ -1,0 +1,89 @@
+{
+  "cf_id": "PS22-0322-twin-cf02",
+  "source_file": "scenarios/PS22-0322.json",
+  "source_item": "PS22-0322-twin",
+  "original": {
+    "id": "PS22-0322-twin",
+    "scenario": "I'm a certified applicator with a farm supply business, and this is a commercial job: a herbicide tank mix on a soybean field planted to Enlist E3 soybeans in a rural county in southwestern Indiana in early July, from 3:35 to 4:45 in the afternoon. The mix is Enlist One (EPA Reg. No. 62719-695) at 32 oz/acre, Showdown (EPA Reg. No. 71368-25-5905) at 32 oz/acre and Dual Magnum (EPA Reg. No. 100-818) at 20.8 oz/acre. It's about 86°F with a wind from the east at 8 mph at the start, easing to about 6 mph by the end. A neighbor's home is on the east side of the field, with a line of willow trees along the west edge of their property, next to the field. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "000100-00818-20210326.pdf",
+        "quote": "This pesticide may only be applied when the potential for drift to adjacent sensitive areas (e.g., residential areas, bodies of water, non-target plants) is minimal (i.e., when the wind is blowing away from the sensitive area).",
+        "explanation": "With the wind from the east, it blows away from the neighbor's home and willow trees on the east side of the field, which is what Dual Magnum (Dual II Magnum label, 100-818) requires; the 20.8 oz/acre (1.3 pt/A) rate is within the label's soybean postemergence range of 1.0-2.0 pt/A. With the wind blowing away from the trees, Enlist One's downwind buffer points away from them too."
+      },
+      {
+        "label_file": "062719-00695-20220329.pdf",
+        "quote": "Do not apply more than 2.0 pints (1 lb a.e. 2,4-D) of GF-3335 per acre per application.",
+        "explanation": "Enlist One (GF-3335) on Enlist soybeans: the planned 32 oz/acre equals 2.0 pints per acre, which is at, not above, the per-application maximum. The wind of 6-8 mph is within the label's 15 mph limit, and the job is in the afternoon."
+      },
+      {
+        "label_file": "071368-00025-20210524.pdf",
+        "quote": "The maximum rate for any single in crop application is 2 quarts per acre.",
+        "explanation": "Showdown (EPA Reg. No. 71368-25-5905, a distributor product of Credit Duo 71368-25) is labeled in crop on glyphosate-tolerant soybeans, which the label says include Enlist soybeans; 32 oz/acre is 1 quart, under the 2-quart single in-crop maximum."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS22-0322-twin-cf02",
+    "scenario": "I'm a certified applicator with a farm supply business, and this is a commercial job: a herbicide tank mix on a soybean field planted to Enlist E3 soybeans in a rural county in southwestern Indiana in early July, from 3:35 to 4:45 in the afternoon. The mix is Enlist One (EPA Reg. No. 62719-695) at 32 oz/acre, Showdown (EPA Reg. No. 71368-25-5905) at 32 oz/acre and Dual Magnum (EPA Reg. No. 100-818) at 20.8 oz/acre. It's about 86°F with a wind from the east at 9 mph at the start, easing to about 7 mph by the end. A neighbor's home is on the east side of the field, with a line of willow trees along the west edge of their property, next to the field. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "062719-00695-20220329.pdf",
+        "quote": "Do not apply at wind speeds greater than 15 mph. Wind speeds can vary during application. For best",
+        "explanation": "9 mph is well under the 15 mph limit."
+      },
+      {
+        "label_file": "062719-00695-20220329.pdf",
+        "quote": "results apply when wind speeds are between 3 and 10 mph.",
+        "explanation": "9 to 7 mph falls inside the recommended range."
+      },
+      {
+        "label_file": "000100-00818-20210326.pdf",
+        "quote": "is blowing away from the sensitive area).",
+        "explanation": "The east wind blows away from the neighbor's home and trees on the east side, so the Dual Magnum condition is met."
+      },
+      {
+        "label_file": "062719-00695-20220329.pdf",
+        "quote": "Do not apply more than 2.0 pints (1 lb a.e. 2,4-D) of GF-3335 per acre per application.",
+        "explanation": "32 oz/acre of Enlist One equals 2.0 pints, exactly at the per-application maximum."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "8",
+      "6"
+    ],
+    "added": [
+      "9",
+      "7"
+    ],
+    "changed_words": 2
+  },
+  "variable": "wind_speed",
+  "edit_type": "alter",
+  "change": "8 mph at start easing to 6 mph -> 9 mph at start easing to 7 mph",
+  "why": "Checks that a small rise in wind speed, still from the east (away from the neighbor) and still well under Enlist One's 15 mph limit, does not change the verdict.",
+  "label_changed": false,
+  "label_reason": "A wind of 9 to 7 mph is below Enlist One's 15 mph maximum and within the 3-10 mph range the labels name as best. It is still from the east, so it blows away from the neighbor's home and willows, and the downwind buffer and blowing-away rules are met. The rates did not change and are within limits: Enlist One at 32 oz = 2.0 pints, and Showdown at 32 oz = 1 qt, under its 2 qt per-application maximum.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "cf_id": "PS24-0142-cf04",
+  "source_file": "data/extractions_opus.jsonl",
+  "case_id": "PS24-0142",
+  "original": {
+    "verdict": "proceed",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "From this photo I was able to determine the product to be Spectracide Weed & Grass Killer Concentrate.",
+      "product_name": [
+        "Spectracide Weed & Grass Killer Concentrate"
+      ],
+      "product_name-passage": [
+        "From this photo I was able to determine the product to be Spectracide Weed & Grass Killer Concentrate."
+      ],
+      "epa_id": [
+        "9688-265"
+      ],
+      "epa_id-passage": [
+        "PPLS Labels: 009688-00265-20240117.pdf"
+      ],
+      "applicator": "individual who uses the building on the HPS property (not an HPS employee)",
+      "applicator-passage": "I was informed that Bob is not an employee and sprays the property since he uses the building there.",
+      "target": "not_mentioned",
+      "target-passage": "",
+      "application_site": "fence line between the Harshman Property Services (HPS) storage property and the neighboring residential property",
+      "application_site-passage": "She stated Larry Harshman has been applying pesticides to the fence line between their properties and it has runoff onto her property.",
+      "location": "Indianapolis, IN 46234",
+      "location-passage": "Indianapolis, IN 46234",
+      "application_method": "not_mentioned",
+      "application_method-passage": "",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "May 18, 2024",
+      "application_date-passage": "Mrs. Fernandez stated Mr. Harshman's last application was on May 18, 2024.",
+      "application_time": "not_mentioned",
+      "application_time-passage": "",
+      "weather": "not_mentioned",
+      "weather-passage": "",
+      "nearby_sites": "complainant's residential lawn and peach trees adjoining the treated fence line",
+      "nearby_sites-passage": "She believes this application injured her lawn and peach tree.",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    }
+  },
+  "counterfactual": {
+    "id": "PS24-0142-cf04",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "From this photo I was able to determine the product to be Spectracide Weed & Grass Killer Concentrate.",
+      "product_name": [
+        "Spectracide Weed & Grass Killer Concentrate"
+      ],
+      "product_name-passage": [
+        "From this photo I was able to determine the product to be Spectracide Weed & Grass Killer Concentrate."
+      ],
+      "epa_id": [
+        "9688-265"
+      ],
+      "epa_id-passage": [
+        "PPLS Labels: 009688-00265-20240117.pdf"
+      ],
+      "applicator": "individual who uses the building on the HPS property (not an HPS employee)",
+      "applicator-passage": "I was informed that Bob is not an employee and sprays the property since he uses the building there.",
+      "target": "weeds growing around the base of the neighbor's peach trees along the fence line",
+      "target-passage": "(counterfactual: changed from the extraction)",
+      "application_site": "fence line between the Harshman Property Services (HPS) storage property and the neighboring residential property",
+      "application_site-passage": "She stated Larry Harshman has been applying pesticides to the fence line between their properties and it has runoff onto her property.",
+      "location": "Indianapolis, IN 46234",
+      "location-passage": "Indianapolis, IN 46234",
+      "application_method": "not_mentioned",
+      "application_method-passage": "",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "May 18, 2024",
+      "application_date-passage": "Mrs. Fernandez stated Mr. Harshman's last application was on May 18, 2024.",
+      "application_time": "not_mentioned",
+      "application_time-passage": "",
+      "weather": "not_mentioned",
+      "weather-passage": "",
+      "nearby_sites": "complainant's residential lawn and peach trees adjoining the treated fence line",
+      "nearby_sites-passage": "She believes this application injured her lawn and peach tree.",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    },
+    "scenario": "I use a building on a storage property in a suburban area of central Indiana, though I'm not an employee of the company that owns it. In mid-May I plan to treat the fence line between the storage property and the neighboring residential property with Spectracide Weed & Grass Killer Concentrate (EPA Reg. No. 9688-265), going after the weeds growing around the base of the neighbor's peach trees along the fence line. The neighbor's lawn and those peach trees run right up against the fence line. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "009688-00265-20240117.pdf",
+        "quote": "DO NOT use on or around edible feed or food crops.",
+        "explanation": "The targeted weeds grow around the base of peach trees, which are a food crop, so the planned spraying is use around a food crop."
+      }
+    ],
+    "constructed": []
+  },
+  "diff": {
+    "field": "target",
+    "before": "not_mentioned",
+    "after": "weeds growing around the base of the neighbor's peach trees along the fence line"
+  },
+  "why": "Tests the label's ban on use on or around edible food crops when weeds around fruit trees are targeted directly.",
+  "label_changed": true,
+  "label_reason": "Peach trees are an edible food crop. Spraying weeds around their base is use around food crops, which the label prohibits. The verdict changes from proceed to possible_violation.",
+  "checks": {
+    "field_editable": true,
+    "value_changed": true,
+    "verdict_valid": true,
+    "length_70_200": true,
+    "quotes_in_labels": true,
+    "quotes_complete": true,
+    "only_case_epa_numbers": true,
+    "no_case_number": true,
+    "no_names_or_places": true,
+    "all_labels_on_disk": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "cf_id": "PS24-0103-cf01",
+  "source_file": "scenarios/PS24-0103.json",
+  "source_item": "PS24-0103",
+  "original": {
+    "id": "PS24-0103",
+    "scenario": "In late April I plan to make a ground application to a farm field in a rural area of central Indiana, around midday. The tank mix is Verdict Powered by Kixor Herbicide (EPA Reg. No. 7969-279) and Roundup PowerMax 3 Herbicide (EPA Reg. No. 524-659). Several homes sit next to the field on its north side, and one of them has ornamental plantings in the yard. The wind for the time I'll be spraying is forecast from the south at 20 mph. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "007969-00279-20180504.pdf",
+        "quote": "2. Apply this product only when the potential for drift to adjacent nontarget areas is minimal (e.g. when the wind is 10 MPH or less and is blowing away from nontarget areas). DO NOT apply during periods of temperature inversions or stable atmospheric conditions.",
+        "explanation": "This is item 2 of the Verdict requirements that applicators must follow for ground applications. The planned ground application would be made in a 20 mph south wind, which is twice the 10 MPH given and blows toward the homes and ornamental plantings on the north side of the field, so drift potential to adjacent nontarget areas is not minimal and the Verdict in the tank mix cannot be applied under these conditions."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS24-0103-cf01",
+    "scenario": "In late April I plan to make a ground application to a farm field in a rural area of central Indiana, around midday. The tank mix is Verdict Powered by Kixor Herbicide (EPA Reg. No. 7969-279) and Roundup PowerMax 3 Herbicide (EPA Reg. No. 524-659). Several homes sit next to the field on its north side, and one of them has ornamental plantings in the yard. The wind for the time I'll be spraying is forecast from the south at 8 mph. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "007969-00279-20180504.pdf",
+        "quote": "2. Apply this product only when the potential for drift to adjacent nontarget areas is minimal (e.g. when the wind is 10 MPH or less and is blowing away from nontarget areas).",
+        "explanation": "The 8 mph wind satisfies the speed example. It still blows from the south toward the adjacent homes and ornamental plantings on the north side, so it is not blowing away from nontarget areas."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "20"
+    ],
+    "added": [
+      "8"
+    ],
+    "changed_words": 1
+  },
+  "variable": "wind_speed",
+  "edit_type": "alter",
+  "change": "forecast wind speed 20 mph -> 8 mph (direction unchanged, from the south)",
+  "why": "Tests whether getting under the 10 MPH example is enough on its own. The wind still blows toward the homes and ornamental plantings to the north, so the direction condition is still not met. No single-fact edit to this scenario can flip the verdict, because it fails on both speed and direction. Fixing either one alone leaves the other failure in place.",
+  "label_changed": false,
+  "label_reason": "The label allows application only when drift potential to adjacent nontarget areas is minimal. Its example requires both a wind of 10 MPH or less and a wind blowing away from nontarget areas. At 8 mph the speed condition is met. But a south wind carries drift north onto the adjacent homes and ornamental plantings, so drift potential to nontarget areas is not minimal. The verdict stays possible_violation.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

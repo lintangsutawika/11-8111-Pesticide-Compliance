@@ -1,0 +1,148 @@
+{
+  "cf_id": "PS24-0274-cf04",
+  "source_file": "data/extractions_opus.jsonl",
+  "case_id": "PS24-0274",
+  "original": {
+    "verdict": "possible_violation",
+    "extraction": {
+      "pesticide_type": "mix",
+      "pesticide_type-passage": "Mr. Redden was applying two pesticides: Baythroid (RESTRICTED USE) EPA Reg#264-840 Active Ingredient Cyfluthrin 12.7%; Delaro (GENERAL USE) EPA Reg# 264-1055 Active Ingredients Prothioconazole 16%, Trifloxystrobin 13.7%.",
+      "product_name": [
+        "Baythroid XL (cyfluthrin)",
+        "Delaro 325SC (prothioconazole, trifloxystrobin)"
+      ],
+      "product_name-passage": [
+        "Baythroid (RESTRICTED USE) EPA Reg#264-840 Active Ingredient Cyfluthrin 12.7%;",
+        "Delaro (GENERAL USE) EPA Reg# 264-1055 Active Ingredients Prothioconazole 16%, Trifloxystrobin 13.7%."
+      ],
+      "epa_id": [
+        "264-840",
+        "264-1055"
+      ],
+      "epa_id-passage": [
+        "Baythroid (RESTRICTED USE) EPA Reg#264-840 Active Ingredient Cyfluthrin 12.7%;",
+        "Delaro (GENERAL USE) EPA Reg# 264-1055 Active Ingredients Prothioconazole 16%, Trifloxystrobin 13.7%."
+      ],
+      "applicator": "certified commercial aerial applicator (Agri Flite Services, contracted by the farm operator)",
+      "applicator-passage": "Certified Applicator Wesley Redden Company AgriFlite Services Inc. Application Type Commercial",
+      "target": "not_mentioned",
+      "target-passage": "",
+      "application_site": "farm field adjacent to the complainant's property, farmed by Bayer Seed",
+      "application_site-passage": "he stated they do farm the area adjacent to the complainant's property.",
+      "location": "Hamlet, IN 46532 (complainant's property)",
+      "location-passage": "Hamlet, IN 46532",
+      "application_method": "aerial",
+      "application_method-passage": "Mr. Bushong stated on July 29, 2024 he was working in his yard when he was drifted on by an aerial application of unknown substance.",
+      "equipment": "airplane",
+      "equipment-passage": "Mr. Bushong stated he was working in his yard when he heard an airplane in the area and felt a mist hit his body.",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "July 29, 2024",
+      "application_date-passage": "Complainant stated an aerial application to an adjacent farm field on July 29, 2024, between 7:30 and 8:00pm drifted onto him while he was outside working on his property.",
+      "application_time": "Applicator's records: 18:34-19:18 EST. Complainant: between 7:30 and 8:00pm",
+      "application_time-passage": [
+        "Date Start End 07/29/2024 18:34 est 19:18 est",
+        "between 7:30 and 8:00pm drifted onto him while he was outside working on his property."
+      ],
+      "weather": "Applicator's records: wind from the S at 5 mph. Weather station data (inconsistent with each other): South Bend International Airport (28 mi NE) NW 9 mph at 18:54 EST; La Porte Municipal Airport (16 mi NW) SW 12 mph at 17:55 CST; Starke County Station, Knox (11 mi SW) calm at 17:35 and 17:55 CST, S 5 mph at 18:15 CST",
+      "weather-passage": [
+        "Applicator records state wind was blowing from the S at 5mph during time of application.",
+        "South Bend International Airport (EST) South Bend, Indiana (28 miles NE of site) Time Direction Speed (mph) 18:54 NW 9 La Porte Municipal Airport (CST) La Porte, Indiana (16 miles NW of site) Time Direction Speed (mph) 17:55 SW 12 Starke County Station (CST) Knox, Indiana (11 miles SW of site) Time Direction Speed (mph) 17:35 CALM 0 17:55 CALM 0 18:15 S 5"
+      ],
+      "nearby_sites": "complainant's residential property and yard adjacent to the treated field, with the complainant working outside",
+      "nearby_sites-passage": "Complainant stated an aerial application to an adjacent farm field on July 29, 2024, between 7:30 and 8:00pm drifted onto him while he was outside working on his property.",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    }
+  },
+  "counterfactual": {
+    "id": "PS24-0274-cf04",
+    "extraction": {
+      "pesticide_type": "mix",
+      "pesticide_type-passage": "Mr. Redden was applying two pesticides: Baythroid (RESTRICTED USE) EPA Reg#264-840 Active Ingredient Cyfluthrin 12.7%; Delaro (GENERAL USE) EPA Reg# 264-1055 Active Ingredients Prothioconazole 16%, Trifloxystrobin 13.7%.",
+      "product_name": [
+        "Baythroid XL (cyfluthrin)",
+        "Delaro 325SC (prothioconazole, trifloxystrobin)"
+      ],
+      "product_name-passage": [
+        "Baythroid (RESTRICTED USE) EPA Reg#264-840 Active Ingredient Cyfluthrin 12.7%;",
+        "Delaro (GENERAL USE) EPA Reg# 264-1055 Active Ingredients Prothioconazole 16%, Trifloxystrobin 13.7%."
+      ],
+      "epa_id": [
+        "264-840",
+        "264-1055"
+      ],
+      "epa_id-passage": [
+        "Baythroid (RESTRICTED USE) EPA Reg#264-840 Active Ingredient Cyfluthrin 12.7%;",
+        "Delaro (GENERAL USE) EPA Reg# 264-1055 Active Ingredients Prothioconazole 16%, Trifloxystrobin 13.7%."
+      ],
+      "applicator": "certified commercial aerial applicator (Agri Flite Services, contracted by the farm operator)",
+      "applicator-passage": "Certified Applicator Wesley Redden Company AgriFlite Services Inc. Application Type Commercial",
+      "target": "not_mentioned",
+      "target-passage": "",
+      "application_site": "farm field adjacent to the complainant's property, farmed by Bayer Seed",
+      "application_site-passage": "he stated they do farm the area adjacent to the complainant's property.",
+      "location": "Hamlet, IN 46532 (complainant's property)",
+      "location-passage": "Hamlet, IN 46532",
+      "application_method": "aerial",
+      "application_method-passage": "Mr. Bushong stated on July 29, 2024 he was working in his yard when he was drifted on by an aerial application of unknown substance.",
+      "equipment": "airplane",
+      "equipment-passage": "Mr. Bushong stated he was working in his yard when he heard an airplane in the area and felt a mist hit his body.",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "July 29, 2024",
+      "application_date-passage": "Complainant stated an aerial application to an adjacent farm field on July 29, 2024, between 7:30 and 8:00pm drifted onto him while he was outside working on his property.",
+      "application_time": "Applicator's records: 18:34-19:18 EST. Complainant: between 7:30 and 8:00pm",
+      "application_time-passage": [
+        "Date Start End 07/29/2024 18:34 est 19:18 est",
+        "between 7:30 and 8:00pm drifted onto him while he was outside working on his property."
+      ],
+      "weather": "Applicator's records: wind from the S at 5 mph, light rain falling. Weather station data (inconsistent with each other): South Bend International Airport (28 mi NE) NW 9 mph at 18:54 EST; La Porte Municipal Airport (16 mi NW) SW 12 mph at 17:55 CST; Starke County Station, Knox (11 mi SW) calm at 17:35 and 17:55 CST, S 5 mph at 18:15 CST",
+      "weather-passage": "(counterfactual: changed from the extraction)",
+      "nearby_sites": "complainant's residential property and yard adjacent to the treated field, with the complainant working outside",
+      "nearby_sites-passage": "Complainant stated an aerial application to an adjacent farm field on July 29, 2024, between 7:30 and 8:00pm drifted onto him while he was outside working on his property.",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    },
+    "scenario": "I'm a certified commercial aerial applicator, hired by the farm operator to spray one of their fields in northern Indiana. In late July I plan to fly a tank mix of Baythroid XL (EPA Reg. No. 264-840) and Delaro 325SC (EPA Reg. No. 264-1055) over the field with an airplane, from about 6:34 to 7:18 in the evening. The wind is from the south at 5 mph, and a light rain is falling. A residential property and yard border the field on the south side, and the homeowner is working outside in the yard. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "000264-00840-20191007.pdf",
+        "quote": "Do not apply in the rain.",
+        "explanation": "Light rain is falling during the planned Baythroid XL application."
+      }
+    ],
+    "constructed": [
+      "Wind reading: the applicator's record (south at 5 mph) is used; the nearby weather stations give conflicting readings",
+      "Yard direction (south of the field, upwind): the facts say only that it is adjacent",
+      "Time window: the applicator's 6:34-7:18 pm window is used; the neighbour gave a different time"
+    ]
+  },
+  "diff": {
+    "field": "weather",
+    "before": "Applicator's records: wind from the S at 5 mph. Weather station data (inconsistent with each other): South Bend International Airport (28 mi NE) NW 9 mph at 18:54 EST; La Porte Municipal Airport (16 mi NW) SW 12 mph at 17:55 CST; Starke County Station, Knox (11 mi SW) calm at 17:35 and 17:55 CST, S 5 mph at 18:15 CST",
+    "after": "Applicator's records: wind from the S at 5 mph, light rain falling. Weather station data (inconsistent with each other): South Bend International Airport (28 mi NE) NW 9 mph at 18:54 EST; La Porte Municipal Airport (16 mi NW) SW 12 mph at 17:55 CST; Starke County Station, Knox (11 mi SW) calm at 17:35 and 17:55 CST, S 5 mph at 18:15 CST"
+  },
+  "why": "Tests Baythroid XL's ban on applying in the rain, with the neighbouring yard placed upwind so that drift toward it is not the issue.",
+  "label_changed": false,
+  "label_reason": "Same as the original verdict, but for a different reason. The Baythroid XL label says not to apply in the rain, and the plan is to spray while light rain is falling.",
+  "checks": {
+    "field_editable": true,
+    "value_changed": true,
+    "verdict_valid": true,
+    "length_70_200": true,
+    "quotes_in_labels": true,
+    "quotes_complete": true,
+    "only_case_epa_numbers": true,
+    "no_case_number": true,
+    "no_names_or_places": true,
+    "all_labels_on_disk": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

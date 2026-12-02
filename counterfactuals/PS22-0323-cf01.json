@@ -1,0 +1,79 @@
+{
+  "cf_id": "PS22-0323-cf01",
+  "source_file": "scenarios/PS22-0323.json",
+  "source_item": "PS22-0323",
+  "original": {
+    "id": "PS22-0323",
+    "scenario": "I'm a certified applicator with a licensed pesticide business, and today in mid-July I'm spraying several corn fields for a grower by helicopter with Trivapro fungicide (EPA Reg. No. 100-1613). The next one is a corn field in a rural area of northern Indiana that sits on the southwest corner of an intersection of two county roads. The wind is from the west-southwest at 8 mph, blowing toward the intersection. A worker is up a ladder on a utility pole at that intersection, at the field's northeast corner, installing fiber-optic cable, with his truck and trailer parked along the road next to the pole. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "000100-01613-20211215.pdf",
+        "quote": "Do not apply this product in a way that will contact workers or other persons, either directly or through drift. Only protected handlers may be in the area during application.",
+        "explanation": "The Trivapro label (December 2021 version, in force in July 2022) forbids applying in a way that will contact workers or other persons through drift and allows only protected handlers in the area. A cable worker on a ladder at the field's corner is a person who is not a handler, and the 8 mph west-southwest wind blows from the field toward him during the helicopter application."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS22-0323-cf01",
+    "scenario": "I'm a certified applicator with a licensed pesticide business, and today in mid-July I'm spraying several corn fields for a grower by helicopter with Trivapro fungicide (EPA Reg. No. 100-1613). The next one is a corn field in a rural area of northern Indiana that sits on the southwest corner of an intersection of two county roads. The wind is from the west-southwest at 8 mph, blowing toward the intersection. There is a utility pole at that intersection, at the field's northeast corner, but no one is working on it or anywhere near it, and no vehicles are parked along the road. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "000100-01613-20211215.pdf",
+        "quote": "Do not apply this product in a way that will contact workers or other persons, either\ndirectly or through drift. Only protected handlers may be in the area during application.",
+        "explanation": "No workers or other persons are present downwind, so drift cannot contact anyone."
+      },
+      {
+        "label_file": "000100-01613-20211215.pdf",
+        "quote": "Do not apply when wind speeds exceed 15 mph at the application site.",
+        "explanation": "An 8 mph wind is within the limit."
+      },
+      {
+        "label_file": "000100-01613-20211215.pdf",
+        "quote": "Apply by ground, air, or\n chemigation.",
+        "explanation": "Helicopter application is allowed on corn."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "A worker",
+      "up a ladder on",
+      "installing fiber-optic cable, with his truck",
+      "trailer",
+      "road next to the pole."
+    ],
+    "added": [
+      "There",
+      "but no one is working on it or anywhere near it,",
+      "no vehicles are",
+      "road."
+    ],
+    "changed_words": 25
+  },
+  "variable": "worker_presence",
+  "edit_type": "alter",
+  "change": "A worker is up a ladder on the utility pole installing cable -> the utility pole has no one on or near it, and no vehicles are parked by it",
+  "why": "Tests whether the violation depends on a person being exposed to drift at the downwind field corner. With no one there, the no-contact rule has no one to protect.",
+  "label_changed": true,
+  "label_reason": "The label bans applications that contact workers or other persons, either directly or through drift. With no one at the downwind intersection, nobody can be contacted. The 8 mph wind is under the 15 mph limit and below the 10 mph point where boom-length limits get stricter. Aerial application is allowed for corn.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

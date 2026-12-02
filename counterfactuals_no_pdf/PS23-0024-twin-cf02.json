@@ -1,0 +1,74 @@
+{
+  "cf_id": "PS23-0024-twin-cf02",
+  "source_file": "scenarios/PS23-0024.json",
+  "source_item": "PS23-0024-twin",
+  "original": {
+    "id": "PS23-0024-twin",
+    "scenario": "I'm an applicator with a pest control company, and today in late November I'm doing seven pest control applications at homes in a residential subdivision in south-central Indiana. I'm using Tandem (EPA Reg. No. 100-1437), Bifen I/T (EPA Reg. No. 53883-118) and Bifen L/P (EPA Reg. No. 53883-124), and I carry a backpack sprayer for the job. Around 4 in the afternoon, between stops, I'll park at the end of a cul-de-sac, pour what is left in my backpack sprayer down the storm drain there, then fill my backpack sprayer with water from the 50-gallon water tank in the back of my vehicle. Is this OK under the labels?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "000100-01437-20201207.pdf",
+        "quote": "To protect the environment, do not allow pesticide to enter or run off into storm drains, drainage ditches, gutters, or surface waters.",
+        "explanation": "Pouring the leftover contents of the backpack sprayer down the storm drain puts pesticide directly into a storm drain, which this statement forbids."
+      },
+      {
+        "label_file": "053883-00118-20180222.pdf",
+        "quote": "PESTICIDE DISPOSAl: Pesticide, spray mixture or rinse water that cannot be used according to label instructions must be disposed of at or by an approved waste disposal facility.",
+        "explanation": "Leftover spray mixture must be used according to the label or taken to an approved waste disposal facility; dumping it into a storm drain is neither."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS23-0024-twin-cf02",
+    "scenario": "I'm an applicator with a pest control company, and today in late November I'm doing seven pest control applications at homes in a residential subdivision in south-central Indiana. I'm using Tandem (EPA Reg. No. 100-1437), Bifen I/T (EPA Reg. No. 53883-118) and Bifen L/P (EPA Reg. No. 53883-124), and I carry a backpack sprayer for the job. Around 4 in the afternoon, between stops, I'll park at the end of a cul-de-sac, pour what is left in my backpack sprayer into the roadside drainage ditch there, then fill my backpack sprayer with water from the 50-gallon water tank in the back of my vehicle. Is this OK under the labels?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "000100-01437-20201207.pdf",
+        "quote": "To protect the environment, do not allow pesticide to enter or run off into storm drains, drainage ditches, gutters, or surface waters.",
+        "explanation": "Pouring leftover mixture into a drainage ditch is directly prohibited."
+      },
+      {
+        "label_file": "053883-00118-20180222.pdf",
+        "quote": "PESTICIDE DISPOSAl: Pesticide, spray mixture or rinse water that cannot be used according to label instructions must be disposed of at or by an approved waste disposal facility.",
+        "explanation": "Dumping in a ditch is not disposal at or by an approved waste disposal facility."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "down",
+      "storm drain"
+    ],
+    "added": [
+      "into",
+      "roadside drainage ditch"
+    ],
+    "changed_words": 4
+  },
+  "variable": "disposal_location",
+  "edit_type": "alter",
+  "change": "down the storm drain there -> into the roadside drainage ditch there",
+  "why": "Tests whether moving the dumping spot to a different drainage feature still falls under the same prohibition.",
+  "label_changed": false,
+  "label_reason": "The verdict stays the same. The Tandem label names drainage ditches along with storm drains as places pesticide must not enter. Dumping the mixture there is also not disposal at or by an approved waste disposal facility, as the Bifen I/T label requires.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

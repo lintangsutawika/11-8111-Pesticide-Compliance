@@ -1,0 +1,72 @@
+{
+  "cf_id": "PS23-0064-twin-cf01",
+  "source_file": "scenarios/PS23-0064.json",
+  "source_item": "PS23-0064-twin",
+  "original": {
+    "id": "PS23-0064-twin",
+    "scenario": "I'm an applicator with a pest control company, and one of the accounts I service is a restaurant in central Indiana. On my next visit there I plan to hang one Nuvan ProStrips strip (EPA Reg. No. 5481-533, active ingredient dichlorvos) in the restaurant's kitchen and leave it hanging there. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "005481-00533-20080116.pdf",
+        "quote": "Do not use in kitchens restaurants or areas where food is prepared or served",
+        "explanation": "The item hangs the strip in a restaurant kitchen, a site this precautionary statement expressly prohibits."
+      },
+      {
+        "label_file": "005481-00533-20080116.pdf",
+        "quote": "Do not use in the food/feed processing or food/feed manufacturing or food/feed service establishments Non food/feed areas of these establishments where the product can be used are areas such as garbage rooms lavatories floor drains (to sewer) entries and vestibules offices locker rooms machine rooms boiler rooms utility equipment garages mop closets and product storage (after canning or bottling)",
+        "explanation": "A restaurant is a food service establishment; the label allows use only in its non-food areas (mop closets, lavatories, offices and the like). A kitchen is a food area and is not among them, so placing the strip there goes against the label."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS23-0064-twin-cf01",
+    "scenario": "I'm an applicator with a pest control company, and one of the accounts I service is a restaurant in central Indiana. On my next visit there I plan to hang one Nuvan ProStrips strip (EPA Reg. No. 5481-533, active ingredient dichlorvos) in the restaurant's dining room and leave it hanging there. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "005481-00533-20080116.pdf",
+        "quote": "Do not use in kitchens restaurants or areas where food is prepared or served",
+        "explanation": "The dining room is inside a restaurant and is an area where food is served, so this ban applies directly."
+      },
+      {
+        "label_file": "005481-00533-20080116.pdf",
+        "quote": "Do not use in the food/feed processing or food/feed manufacturing or food/feed service establishments Non food/feed areas of these establishments where the product can be used are areas such as garbage rooms lavatories floor drains (to sewer) entries and vestibules offices locker rooms machine rooms boiler rooms utility equipment garages mop closets and product storage (after canning or bottling)",
+        "explanation": "A restaurant is a food service establishment. Its dining room is not among the listed non-food areas where use is allowed."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "kitchen"
+    ],
+    "added": [
+      "dining room"
+    ],
+    "changed_words": 2
+  },
+  "variable": "room_within_restaurant",
+  "edit_type": "alter",
+  "change": "hang the strip in the restaurant's kitchen -> hang the strip in the restaurant's dining room",
+  "why": "Tests whether moving the strip from the food preparation area to the food serving area keeps the strip on the prohibited side of the label rule. The verdict should stay the same.",
+  "label_changed": false,
+  "label_reason": "The verdict does not change. The label bans use in restaurants and in areas where food is served, and a restaurant dining room is both. The other quote also bans use in food service establishments, and a dining room is not one of the non-food areas it lists.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "cf_id": "PS23-0270-cf04",
+  "source_file": "data/extractions_opus.jsonl",
+  "case_id": "PS23-0270",
+  "original": {
+    "verdict": "proceed",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "Mr. Gentry stated the county sprayed a ditch along his Plenish soybean fields and believed the application injured his soybeans. He stated he contacted the county and was told triclopyr was the product applied.",
+      "product_name": [
+        "Triclopyr 3 (triclopyr)",
+        "Liberate (drift retardant)",
+        "Lesco Tracker (dye)"
+      ],
+      "product_name-passage": [
+        "Triclopyr 3 81927-13 3%",
+        "Liberate (Drift Retardant) 1.5 pt/50 gal",
+        "Lesco Tracker (Dye) 23-30 oz/50 gal"
+      ],
+      "epa_id": [
+        "81927-13"
+      ],
+      "epa_id-passage": [
+        "Triclopyr 3 81927-13 3%"
+      ],
+      "applicator": "certified commercial applicator with a supervisor and a non-certified applicator (vegetation management contractor)",
+      "applicator-passage": "Certified Applicator James Rocke (F280284) Supervisor Jeremy Weber (F203981) Non-Certified Applicator Trevor Gress Company Davey Resource Group Application Type Commercial",
+      "target": "vegetation on the ditch bank",
+      "target-passage": "Mr. Gentry stated the county sprayed a ditch along his Plenish soybean fields and believed the application injured his soybeans.",
+      "application_site": "ditch bank of the Miller-Dillon Drain along the complainant's soybean fields",
+      "application_site-passage": "Target Field Miller-Dillon Drain",
+      "location": "Hendricks County, near Pittsboro, IN (Miller-Dillon Drain)",
+      "location-passage": "On July 24, 2023, I contacted Tiffany Dalton of the Hendricks County Surveyor's Office regarding Mr. Gentry's complaint.",
+      "application_method": "ditchbank right-of-way spraying (contracted by the county)",
+      "application_method-passage": "Complainant stated his soybeans appear to be injured from a ditchbank spray.",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "Triclopyr 3 at 3%; Liberate drift retardant 1.5 pt/50 gal; Lesco Tracker dye 23-30 oz/50 gal",
+      "application_rate-passage": "Triclopyr 3 81927-13 3% Liberate (Drift Retardant) 1.5 pt/50 gal Lesco Tracker (Dye) 23-30 oz/50 gal",
+      "application_date": "06/19/2023",
+      "application_date-passage": "06/19/2023 Mid-morning Afternoon",
+      "application_time": "mid-morning to afternoon",
+      "application_time-passage": "06/19/2023 Mid-morning Afternoon",
+      "weather": "Applicator's PII: start 74°F, wind E 5 mph; end 77°F, wind E 5 mph (wind recorded as 5-10 mph)",
+      "weather-passage": "Start 74°F E 5mph End 77°F E 5mph",
+      "nearby_sites": "complainant's Plenish soybean field along the ditch",
+      "nearby_sites-passage": "Figure 1 shows the ditch where DRG's application took place (center) and Mr. Gentry's soybean field (right).",
+      "buffer": "ditch right-of-way extends 75 feet from the top of the ditch",
+      "buffer-passage": "She confirmed the right-of-way for the ditch where DRG's application took place was 75' from the top of the ditch."
+    }
+  },
+  "counterfactual": {
+    "id": "PS23-0270-cf04",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "Mr. Gentry stated the county sprayed a ditch along his Plenish soybean fields and believed the application injured his soybeans. He stated he contacted the county and was told triclopyr was the product applied.",
+      "product_name": [
+        "Triclopyr 3 (triclopyr)",
+        "Liberate (drift retardant)",
+        "Lesco Tracker (dye)"
+      ],
+      "product_name-passage": [
+        "Triclopyr 3 81927-13 3%",
+        "Liberate (Drift Retardant) 1.5 pt/50 gal",
+        "Lesco Tracker (Dye) 23-30 oz/50 gal"
+      ],
+      "epa_id": [
+        "81927-13"
+      ],
+      "epa_id-passage": [
+        "Triclopyr 3 81927-13 3%"
+      ],
+      "applicator": "certified commercial applicator with a supervisor and a non-certified applicator (vegetation management contractor)",
+      "applicator-passage": "Certified Applicator James Rocke (F280284) Supervisor Jeremy Weber (F203981) Non-Certified Applicator Trevor Gress Company Davey Resource Group Application Type Commercial",
+      "target": "vegetation on the ditch bank",
+      "target-passage": "Mr. Gentry stated the county sprayed a ditch along his Plenish soybean fields and believed the application injured his soybeans.",
+      "application_site": "ditch bank of the Miller-Dillon Drain along the complainant's soybean fields",
+      "application_site-passage": "Target Field Miller-Dillon Drain",
+      "location": "Hendricks County, near Pittsboro, IN (Miller-Dillon Drain)",
+      "location-passage": "On July 24, 2023, I contacted Tiffany Dalton of the Hendricks County Surveyor's Office regarding Mr. Gentry's complaint.",
+      "application_method": "ditchbank right-of-way spraying (contracted by the county)",
+      "application_method-passage": "Complainant stated his soybeans appear to be injured from a ditchbank spray.",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "Triclopyr 3 at 3%; Liberate drift retardant 1.5 pt/50 gal; Lesco Tracker dye 23-30 oz/50 gal",
+      "application_rate-passage": "Triclopyr 3 81927-13 3% Liberate (Drift Retardant) 1.5 pt/50 gal Lesco Tracker (Dye) 23-30 oz/50 gal",
+      "application_date": "06/19/2023",
+      "application_date-passage": "06/19/2023 Mid-morning Afternoon",
+      "application_time": "mid-morning to afternoon",
+      "application_time-passage": "06/19/2023 Mid-morning Afternoon",
+      "weather": "Applicator's PII: start 68°F, wind E 5 mph; end 77°F, wind E 5 mph (wind recorded as 5-10 mph)",
+      "weather-passage": "(counterfactual: changed from the extraction)",
+      "nearby_sites": "complainant's Plenish soybean field along the ditch",
+      "nearby_sites-passage": "Figure 1 shows the ditch where DRG's application took place (center) and Mr. Gentry's soybean field (right).",
+      "buffer": "ditch right-of-way extends 75 feet from the top of the ditch",
+      "buffer-passage": "She confirmed the right-of-way for the ditch where DRG's application took place was 75' from the top of the ditch."
+    },
+    "scenario": "I'm a certified commercial applicator with a vegetation management contractor the county hired for ditchbank right-of-way spraying, and a supervisor and a non-certified applicator are on the crew with me. In mid-June, from mid-morning into the afternoon, we plan to spray vegetation on the bank of a county drainage ditch in a rural county in central Indiana. The mix is Triclopyr 3 (EPA Reg. No. 81927-13) at 3%, plus Liberate drift retardant at 1.5 pt/50 gal and Lesco Tracker dye at 23-30 oz/50 gal. The forecast is 68°F with an east wind at 5 mph at the start and 77°F with an east wind at 5 mph by the end, with the wind running 5-10 mph. The county right-of-way extends 75 feet from the top of the ditch. A Plenish soybean field runs along the ditch on its east side. Can we go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "081927-00013-20230627.pdf",
+        "quote": "Do not apply to ditches or canals used to transport irrigation water. It is permissible to treat non- irrigation ditch banks.",
+        "explanation": "The site is the bank of a county drainage ditch, which is a non-irrigation ditch bank, so treating it is permitted."
+      },
+      {
+        "label_file": "081927-00013-20230627.pdf",
+        "quote": "Do not make direct applications or allow spray mists to drift onto cotton; grapes; soybeans; tobacco; vegetable crops; flowers; ornamental shrubs or trees; or other desirable broadleaf plants.",
+        "explanation": "The soybean field lies east of the ditch and the wind is from the east, so the wind carries spray away from the soybeans. Nothing in the plan points to spray reaching them, and the plan meets this restriction."
+      },
+      {
+        "label_file": "081927-00013-20230627.pdf",
+        "quote": "For control of woody plants, apply Alligare Triclopyr 3 at 1 to 3 gallons per 100 gallons of spray solution.",
+        "explanation": "The 3% Triclopyr 3 mix equals 3 gallons per 100 gallons of spray solution, which is within this range."
+      }
+    ],
+    "constructed": [
+      "soybean field direction (east side of the ditch, upwind of the east wind): the facts only say the field runs along the ditch and do not give a side"
+    ]
+  },
+  "diff": {
+    "field": "weather",
+    "before": "Applicator's PII: start 74°F, wind E 5 mph; end 77°F, wind E 5 mph (wind recorded as 5-10 mph)",
+    "after": "Applicator's PII: start 68°F, wind E 5 mph; end 77°F, wind E 5 mph (wind recorded as 5-10 mph)"
+  },
+  "why": "Tests a change to a fact that doesn't decide the verdict (a lower starting temperature) while the soybean field stays upwind, so the verdict should remain proceed.",
+  "label_changed": false,
+  "label_reason": "The verdict stays proceed, as in the original. Triclopyr 3: a non-irrigation (drainage) ditch bank is a listed use site, and the label sets no binding temperature limit. The east wind of 5-10 mph blows away from the soybean field on the east side, so nothing points to spray reaching soybeans. The label's wind-speed guidance is advisory only. A 3% mix is within the label's high-volume foliage rate of 1 to 3 gallons per 100 gallons. Liberate drift retardant and Lesco Tracker dye: no labels for these are available, and the Triclopyr 3 label allows approved drift control agents. No stated fact breaks a binding requirement.",
+  "checks": {
+    "field_editable": true,
+    "value_changed": true,
+    "verdict_valid": true,
+    "length_70_200": true,
+    "quotes_in_labels": true,
+    "quotes_complete": true,
+    "only_case_epa_numbers": true,
+    "no_case_number": true,
+    "no_names_or_places": true,
+    "all_labels_on_disk": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

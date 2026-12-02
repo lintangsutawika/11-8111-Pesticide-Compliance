@@ -1,0 +1,158 @@
+{
+  "cf_id": "PS22-0139-cf01",
+  "source_file": "data/extractions_opus.jsonl",
+  "case_id": "PS22-0139",
+  "original": {
+    "verdict": "possible_violation",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "The rye grass did not show any visible symptoms of herbicide exposure.",
+      "product_name": [
+        "Valor XLT (flumioxazin and chlorimuron ethyl)",
+        "LV6",
+        "Abundit Edge"
+      ],
+      "product_name-passage": [
+        "Valor XLT (EPA Reg. # 59639-117, active ingredient of Flumioxazin and Chlorimuron ethy)",
+        "LV6 66222-220 22",
+        "Abundit Edge 352-922"
+      ],
+      "epa_id": [
+        "59639-117",
+        "66222-220",
+        "352-922"
+      ],
+      "epa_id-passage": [
+        "valor xlt 59639-117 3.5",
+        "LV6 66222-220 22",
+        "Abundit Edge 352-922"
+      ],
+      "applicator": "non-certified applicator (farm supply company) working under a certified applicator",
+      "applicator-passage": "Certified Applicator Ashley Schelle Non-Certified Applicator Daniel Stoten Company Falmouth Farm Supply",
+      "target": "not_mentioned",
+      "target-passage": "",
+      "application_site": "agricultural field south of the complainant's property (SE corner of Fox Rd and Sugar Grove)",
+      "application_site-passage": "Target Field se corner fox rd and sugar grove",
+      "location": "SE corner of Fox Rd and Sugar Grove, near Greens Fork, IN",
+      "location-passage": "Target Field se corner fox rd and sugar grove",
+      "application_method": "not_mentioned",
+      "application_method-passage": "",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "Valor XLT 3.5; LV6 22 (units not given)",
+      "application_rate-passage": "valor xlt 59639-117 3.5 LV6 66222-220 22",
+      "application_date": "May 13th, 2022",
+      "application_date-passage": "Complainant stated an application to a neighboring farm field made on May 13th, 2022, injured trees in his hardwood plantation.",
+      "application_time": "1pm-2pm",
+      "application_time-passage": "05/13/2022 1pm 2pm",
+      "weather": "Applicator's records (PII): start 80°F, wind SE 10 mph. Weather station data (Dayton 45 mi E: SE 8 mph; Ft. Wayne 75 mi N: S 8 mph then calm; Indianapolis 66 mi WSW: SSE 9 mph): comparable to the PII, wind blowing toward the complainant's property during the application",
+      "weather-passage": [
+        "Start 80°F SE 10mph",
+        "I found the wind speed and wind direction recorded on the PII to be comparable to the weather station's data, which listed the wind blowing towards the complainants property during the pesticide application to the target field."
+      ],
+      "nearby_sites": "complainant's newly planted hardwood tree plantation (about 4000 trees) bordering the field to the north",
+      "nearby_sites-passage": "The south side of the property borders an agricultural field.",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    }
+  },
+  "counterfactual": {
+    "id": "PS22-0139-cf01",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "The rye grass did not show any visible symptoms of herbicide exposure.",
+      "product_name": [
+        "Valor XLT (flumioxazin and chlorimuron ethyl)",
+        "LV6",
+        "Abundit Edge"
+      ],
+      "product_name-passage": [
+        "Valor XLT (EPA Reg. # 59639-117, active ingredient of Flumioxazin and Chlorimuron ethy)",
+        "LV6 66222-220 22",
+        "Abundit Edge 352-922"
+      ],
+      "epa_id": [
+        "59639-117",
+        "66222-220",
+        "352-922"
+      ],
+      "epa_id-passage": [
+        "valor xlt 59639-117 3.5",
+        "LV6 66222-220 22",
+        "Abundit Edge 352-922"
+      ],
+      "applicator": "non-certified applicator (farm supply company) working under a certified applicator",
+      "applicator-passage": "Certified Applicator Ashley Schelle Non-Certified Applicator Daniel Stoten Company Falmouth Farm Supply",
+      "target": "not_mentioned",
+      "target-passage": "",
+      "application_site": "agricultural field south of the complainant's property (SE corner of Fox Rd and Sugar Grove)",
+      "application_site-passage": "Target Field se corner fox rd and sugar grove",
+      "location": "SE corner of Fox Rd and Sugar Grove, near Greens Fork, IN",
+      "location-passage": "Target Field se corner fox rd and sugar grove",
+      "application_method": "not_mentioned",
+      "application_method-passage": "",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "Valor XLT 3.5; LV6 22 (units not given)",
+      "application_rate-passage": "valor xlt 59639-117 3.5 LV6 66222-220 22",
+      "application_date": "May 13th, 2022",
+      "application_date-passage": "Complainant stated an application to a neighboring farm field made on May 13th, 2022, injured trees in his hardwood plantation.",
+      "application_time": "1pm-2pm",
+      "application_time-passage": "05/13/2022 1pm 2pm",
+      "weather": "Applicator's records (PII): start 80°F, wind N 10 mph. Weather station data (Dayton 45 mi E: SE 8 mph; Ft. Wayne 75 mi N: S 8 mph then calm; Indianapolis 66 mi WSW: SSE 9 mph): comparable to the PII, wind blowing toward the complainant's property during the application",
+      "weather-passage": "(counterfactual: changed from the extraction)",
+      "nearby_sites": "complainant's newly planted hardwood tree plantation (about 4000 trees) bordering the field to the north",
+      "nearby_sites-passage": "The south side of the property borders an agricultural field.",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    },
+    "scenario": "I'm not a certified applicator. I work for a farm supply company and spray under a certified applicator. In mid-May I plan to spray an agricultural field in a rural county in east-central Indiana from about 1 to 2 in the afternoon with a tank mix of Valor XLT (EPA Reg. No. 59639-117) at 3.5, LV6 (EPA Reg. No. 66222-220) at 22, and Abundit Edge (EPA Reg. No. 352-922). Conditions at the start are about 80°F with a 10 mph wind from the north. A newly planted hardwood tree plantation of about 4,000 trees borders the field on the north side. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "059639-00117-20190307.pdf",
+        "quote": "x Do not apply when wind speeds exceed 10 miles per hour at the application site.",
+        "explanation": "Under Ground Boom Applications, Valor XLT may not be applied when wind exceeds 10 mph. The planned 10 mph does not exceed that."
+      },
+      {
+        "label_file": "066222-00220-20131211.pdf",
+        "quote": "Do not apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors on-target deposition and there are no sensitive areas (including but not limited to residential areas, bodies of water, known habitat for nontarget species, nontarget crops) within 250 feet downwind. If applying a medium spray, leave one swath unsprayed at the downwind edge of the treated field.",
+        "explanation": "LV6: the 10 mph wind is under 15 mph. A north wind carries spray south, away from the plantation on the north side, so no stated sensitive area is downwind."
+      },
+      {
+        "label_file": "000352-00922-20200501.pdf",
+        "quote": "Apply this product only when the potential for drift to adjacent sensitive areas (e.g., residential areas, bodies of water, known habitat for threatened or endangered species, non-target crops) is minimal (e.g., when wind is blowing away from the sensitive areas).",
+        "explanation": "Abundit Edge: the north wind blows away from the tree plantation to the north, so drift potential to it is minimal."
+      }
+    ],
+    "constructed": [
+      "Wind used is the applicator's on-site reading (north, 10 mph); the distant weather-station reports conflict with it and are not used"
+    ]
+  },
+  "diff": {
+    "field": "weather",
+    "before": "Applicator's records (PII): start 80°F, wind SE 10 mph. Weather station data (Dayton 45 mi E: SE 8 mph; Ft. Wayne 75 mi N: S 8 mph then calm; Indianapolis 66 mi WSW: SSE 9 mph): comparable to the PII, wind blowing toward the complainant's property during the application",
+    "after": "Applicator's records (PII): start 80°F, wind N 10 mph. Weather station data (Dayton 45 mi E: SE 8 mph; Ft. Wayne 75 mi N: S 8 mph then calm; Indianapolis 66 mi WSW: SSE 9 mph): comparable to the PII, wind blowing toward the complainant's property during the application"
+  },
+  "why": "Tests whether wind blowing away from the tree plantation (north wind, plantation to the north) and not above 10 mph makes the tank mix allowed.",
+  "label_changed": true,
+  "label_reason": "Differs from the original: the wind now blows from the plantation toward the field, away from the sensitive area. Valor XLT: 10 mph does not exceed its 10 mph ground limit, and the wind doesn't carry spray toward the plantation. LV6: 10 mph is under its 15 mph limit, the wind favours on-target deposition, and the plantation is upwind, not downwind. Abundit Edge: the wind is blowing away from the sensitive area, as its Sensitive Areas statement requires. No other stated fact breaks a binding requirement on any of the three labels.",
+  "checks": {
+    "field_editable": true,
+    "value_changed": true,
+    "verdict_valid": true,
+    "length_70_200": true,
+    "quotes_in_labels": true,
+    "quotes_complete": true,
+    "only_case_epa_numbers": true,
+    "no_case_number": true,
+    "no_names_or_places": true,
+    "all_labels_on_disk": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

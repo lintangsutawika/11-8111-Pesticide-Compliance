@@ -1,0 +1,67 @@
+{
+  "cf_id": "PS24-0069-cf01",
+  "source_file": "scenarios/PS24-0069.json",
+  "source_item": "PS24-0069",
+  "original": {
+    "id": "PS24-0069",
+    "scenario": "I'm planning a herbicide application to a field in a rural part of central Indiana in early April. The tank mix is 2,4-D LV 6 (EPA Reg. No. 42750-20) and Roundup PowerMAX (EPA Reg. No. 524-659). The forecast for that morning is temperatures in the 60s with a south-southwest wind at 13 to 14 mph. My neighbor's house and yard border the field on the north side. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "042750-00020-20111006.pdf",
+        "quote": "Do not apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors on-target deposition and are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for nontarget species, nontarget crops) within 250 feet downwind.",
+        "explanation": "Spray Drift / Wind Speed section of the 2,4-D LV6 label in force in April 2024. The forecast south-southwest wind blows from the field toward the north, where the neighbor's house and yard (a residential area) border the field, i.e. well within 250 feet downwind. The label allows application only when no sensitive area is within 250 feet downwind, so the planned spray goes against this binding restriction even though 13 to 14 mph is under the 15 mph cap."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS24-0069-cf01",
+    "scenario": "I'm planning a herbicide application to a field in a rural part of central Indiana in early April. The tank mix is 2,4-D LV 6 (EPA Reg. No. 42750-20) and Roundup PowerMAX (EPA Reg. No. 524-659). The forecast for that morning is temperatures in the 60s with a north-northeast wind at 13 to 14 mph. My neighbor's house and yard border the field on the north side. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "042750-00020-20111006.pdf",
+        "quote": "Do not apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors\non-target deposition and are not sensitive areas (including, but not limited to, residential areas, bodies of\nwater, known habitat for nontarget species, nontarget crops) within 250 feet downwind.",
+        "explanation": "The wind is under 15 mph, and the residential area is upwind, not downwind, so both conditions are met."
+      },
+      {
+        "label_file": "000524-00659-20200317.pdf",
+        "quote": "Drift potential is lowest at wind speeds of between 2 and 10 miles per hour. However, many factors,\nincluding droplet size and equipment type, determine drift potential at any given wind speed.",
+        "explanation": "This is advice, not a hard limit on wind speed, so 13-14 mph does not break it."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "south-southwest"
+    ],
+    "added": [
+      "north-northeast"
+    ],
+    "changed_words": 1
+  },
+  "variable": "wind_direction",
+  "edit_type": "alter",
+  "change": "south-southwest wind -> north-northeast wind",
+  "why": "Tests whether the 2,4-D downwind rule is still broken when the neighbor's house is upwind of the field instead of downwind.",
+  "label_changed": true,
+  "label_reason": "A north-northeast wind blows from the neighbor's side toward the field, so the house sits upwind and is not 'within 250 feet downwind'. A wind of 13-14 mph is under the 2,4-D label's 15 mph limit. The Roundup PowerMAX wind wording (lowest drift at 2-10 mph) is advice, not a rule, except for hooded sprayers, and this scenario does not describe one. No label requirement is broken.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

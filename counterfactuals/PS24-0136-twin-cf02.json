@@ -1,0 +1,72 @@
+{
+  "cf_id": "PS24-0136-twin-cf02",
+  "source_file": "scenarios/PS24-0136.json",
+  "source_item": "PS24-0136-twin",
+  "original": {
+    "id": "PS24-0136-twin",
+    "scenario": "I farm in a rural area of southwestern Indiana and hold a private applicator license. In late April I plan to spray one of our farm fields with a tank mix of Aatrex 4L (EPA Reg. No. 100-497-5905) at 1 quart per acre, AgSaver Glyphosate (EPA Reg. No. 83772-8) at 1 quart per acre and Barrage HF (EPA Reg. No. 5905-529) at 1 pint per acre. The job should run from about 11:30 to 11:45 in the morning. The forecast for that window is about 60°F with a west wind of 18 mph at the start and the same at the end. A neighbor's property, with her house, trees and native plantings, lies to the north of the field. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "005905-00529-20210421.pdf",
+        "quote": "Do not apply at wind speeds great than 15 mph.",
+        "explanation": "Barrage HF (Spray Drift Management, Wind Speed) sets a 15 mph maximum for every application method; the planned 18 mph west wind is above it, so applying the tank mix as described would go against the Barrage HF label."
+      },
+      {
+        "label_file": "000100-00497-20211110.pdf",
+        "quote": "Do not apply when wind speeds exceed 10 miles per hour at the application site.",
+        "explanation": "Aatrex 4L (Mandatory Spray Drift Management) limits ground applications to 10 mph and aerial applications to 15 mph; an 18 mph wind exceeds the limit for either method."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS24-0136-twin-cf02",
+    "scenario": "I farm in a rural area of southwestern Indiana and hold a private applicator license. In late April I plan to spray one of our farm fields with a tank mix of Aatrex 4L (EPA Reg. No. 100-497-5905) at 1 quart per acre, AgSaver Glyphosate (EPA Reg. No. 83772-8) at 1 quart per acre and Barrage HF (EPA Reg. No. 5905-529) at 1 pint per acre. The job should run from about 11:30 to 11:45 in the morning. The forecast for that window is about 60°F with a west wind of 13 mph at the start and the same at the end. A neighbor's property, with her house, trees and native plantings, lies to the north of the field. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "000100-00497-20211110.pdf",
+        "quote": "Do not apply when wind speeds exceed 10 miles per hour at the application",
+        "explanation": "13 mph is over the Aatrex 10 mph limit for ground application."
+      },
+      {
+        "label_file": "005905-00529-20210421.pdf",
+        "quote": "Do not apply at wind speeds great than 15 mph.",
+        "explanation": "Barrage HF alone would allow 13 mph, but the Aatrex limit is stricter and still applies to the tank mix."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "18"
+    ],
+    "added": [
+      "13"
+    ],
+    "changed_words": 1
+  },
+  "variable": "wind_speed",
+  "edit_type": "alter",
+  "change": "west wind of 18 mph at start and end -> west wind of 13 mph at start and end",
+  "why": "Tests the gap between the two labels' wind limits: 13 mph is allowed under Barrage HF's 15 mph limit but is over Aatrex's 10 mph ground limit.",
+  "label_changed": false,
+  "label_reason": "Barrage HF would allow 13 mph because it is under 15 mph. However, the Aatrex label prohibits ground boom and boomless ground application when wind speeds exceed 10 miles per hour. The tank mix must follow the stricter limit, so the verdict stays a violation.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

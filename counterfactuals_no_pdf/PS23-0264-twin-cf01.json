@@ -1,0 +1,72 @@
+{
+  "cf_id": "PS23-0264-twin-cf01",
+  "source_file": "scenarios/PS23-0264.json",
+  "source_item": "PS23-0264-twin",
+  "original": {
+    "id": "PS23-0264-twin",
+    "scenario": "I'm a certified applicator with my own spraying business, and I'm spraying a soybean field my family farms in central Indiana. In early July I plan to spray from about 2:50 to 3:20 in the afternoon and finish from about 5:40 to 6:13 in the evening. The tank mix is Enlist One (EPA Reg. No. 62719-695) at 1 qt/A, Parallel PCS (EPA Reg. No. 66222-86) at 1 pt/A, Intensity (EPA Reg. No. 34704-864) at 12 oz/A, Satori (EPA Reg. No. 34704-1068) at 4 oz/A, Array at 7.5 lb/100 gal and humic acid at 1 pt/A. It should be about 84°F with a west-northwest wind at 8 mph at the start, and 86°F with a northwest wind at 10 mph by the end. A neighbor's home and property with oaks and other trees borders the field on the east side, across a fencerow. I plan to leave the last 30 feet of the field along that east fencerow unsprayed. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "062719-00695-20220329.pdf",
+        "quote": "Applicator must maintain a 30 foot downwind buffer (in the direction in which the wind is blowing) from any area except:",
+        "explanation": "The east edge, toward the neighbor's property, is the downwind edge in a west-northwest to northwest wind, and the plan leaves 30 feet unsprayed along it, so the required downwind buffer is kept and no swath starts within 30 feet of the property."
+      },
+      {
+        "label_file": "062719-00695-20220329.pdf",
+        "quote": "Do not apply at wind speeds greater than 15 mph.",
+        "explanation": "8 to 10 mph is under the Enlist One limit; it is also within the 10 mph ground limit of Intensity and the 15 mph limits of Parallel PCS and Satori. The neighbor's trees are not among the crops (tomatoes and other fruiting vegetables, cucurbits, grapes, tobacco, cotton) toward which the wind may not blow at all, so the buffer is what the label requires here. No stated fact goes against any of the labels."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS23-0264-twin-cf01",
+    "scenario": "I'm a certified applicator with my own spraying business, and I'm spraying a soybean field my family farms in central Indiana. In early July I plan to spray from about 2:50 to 3:20 in the afternoon and finish from about 5:40 to 6:13 in the evening. The tank mix is Enlist One (EPA Reg. No. 62719-695) at 1 qt/A, Parallel PCS (EPA Reg. No. 66222-86) at 1 pt/A, Intensity (EPA Reg. No. 34704-864) at 12 oz/A, Satori (EPA Reg. No. 34704-1068) at 4 oz/A, Array at 7.5 lb/100 gal and humic acid at 1 pt/A. It should be about 84°F with a west-northwest wind at 8 mph at the start, and 86°F with a northwest wind at 10 mph by the end. A neighbor's home and property with oaks and other trees borders the field on the east side, across a fencerow. I plan to leave the last 15 feet of the field along that east fencerow unsprayed. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "062719-00695-20220329.pdf",
+        "quote": "Applicator must maintain a 30 foot downwind buffer (in the direction in which the wind is blowing) from any area except:",
+        "explanation": "The wind blows toward the east side, so the plan needs a 30 foot downwind buffer. Only 15 feet would be left."
+      },
+      {
+        "label_file": "062719-00695-20220329.pdf",
+        "quote": "No application swath can be initiated in, or into an area that is within 30 feet of a sensitive area if the wind direction is towards the sensitive area.",
+        "explanation": "Spraying would happen between 15 and 30 feet from the neighbor's home and trees while the wind blows toward them."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "30"
+    ],
+    "added": [
+      "15"
+    ],
+    "changed_words": 1
+  },
+  "variable": "downwind_buffer_distance",
+  "edit_type": "alter",
+  "change": "last 30 feet of the field along the east fencerow left unsprayed -> last 15 feet left unsprayed",
+  "why": "Tests whether the model applies the 30 foot downwind buffer when the wind blows toward the neighbor's home and trees and the planned unsprayed strip is shorter than 30 feet.",
+  "label_changed": true,
+  "label_reason": "A west-northwest wind and later a northwest wind blow toward the east and southeast, which is toward the neighbor's home and trees. The Enlist One label requires a 30 foot downwind buffer and does not allow a swath within 30 feet of a sensitive area when the wind blows toward it. A 15 foot unsprayed strip does not meet that requirement, so the verdict changes.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

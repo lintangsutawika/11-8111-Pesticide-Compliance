@@ -1,0 +1,139 @@
+{
+  "cf_id": "PS23-0248-cf03",
+  "source_file": "data/extractions_opus.jsonl",
+  "case_id": "PS23-0248",
+  "original": {
+    "verdict": "proceed",
+    "extraction": {
+      "pesticide_type": "unclear",
+      "pesticide_type-passage": "Target Analyte: Revus Top Target Analyte: Koverall Target Analyte: Tombstone",
+      "product_name": [
+        "Revus Top",
+        "Koverall",
+        "Tombstone"
+      ],
+      "product_name-passage": [
+        "Target Analyte: Revus Top",
+        "Target Analyte: Koverall",
+        "Target Analyte: Tombstone"
+      ],
+      "epa_id": [
+        "100-1278",
+        "34704-912"
+      ],
+      "epa_id-passage": [
+        "000100-01278-20140501.pdf",
+        "034704-00912-20141125.pdf"
+      ],
+      "applicator": "unidentified aerial applicator",
+      "applicator-passage": "OISC was not able to locate the aerial applicator/plane responsible for the drift.",
+      "target": "potatoes",
+      "target-passage": "saw a yellow airplane making what appeared to be a pesticide application to the potato field",
+      "application_site": "adjacent potato field",
+      "application_site-passage": "Complainant stated an aerial application made to an adjacent potato field drifted onto him causing tingling and numbness in his lips.",
+      "location": "Hamlet, IN 46532",
+      "location-passage": "Hamlet, IN 46532",
+      "application_method": "aerial application",
+      "application_method-passage": "Complainant stated an aerial application made to an adjacent potato field drifted onto him",
+      "equipment": "airplane",
+      "equipment-passage": "he was outside and saw a yellow airplane making what appeared to be a pesticide application to the potato field to the south and east of his property.",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "July 7, 2023",
+      "application_date-passage": "they do not show the date in question which is July 7, 2023",
+      "application_time": "not_mentioned",
+      "application_time-passage": "",
+      "weather": "not_mentioned",
+      "weather-passage": "",
+      "nearby_sites": "complainant's residence adjacent to the potato field, which lies to the south and east of the property",
+      "nearby_sites-passage": "a pesticide application to the potato field to the south and east of his property.",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    }
+  },
+  "counterfactual": {
+    "id": "PS23-0248-cf03",
+    "extraction": {
+      "pesticide_type": "unclear",
+      "pesticide_type-passage": "Target Analyte: Revus Top Target Analyte: Koverall Target Analyte: Tombstone",
+      "product_name": [
+        "Revus Top",
+        "Koverall",
+        "Tombstone"
+      ],
+      "product_name-passage": [
+        "Target Analyte: Revus Top",
+        "Target Analyte: Koverall",
+        "Target Analyte: Tombstone"
+      ],
+      "epa_id": [
+        "100-1278",
+        "34704-912"
+      ],
+      "epa_id-passage": [
+        "000100-01278-20140501.pdf",
+        "034704-00912-20141125.pdf"
+      ],
+      "applicator": "unidentified aerial applicator",
+      "applicator-passage": "OISC was not able to locate the aerial applicator/plane responsible for the drift.",
+      "target": "potatoes",
+      "target-passage": "saw a yellow airplane making what appeared to be a pesticide application to the potato field",
+      "application_site": "adjacent potato field",
+      "application_site-passage": "Complainant stated an aerial application made to an adjacent potato field drifted onto him causing tingling and numbness in his lips.",
+      "location": "Hamlet, IN 46532",
+      "location-passage": "Hamlet, IN 46532",
+      "application_method": "ultra-low volume (ULV) aerial application",
+      "application_method-passage": "(counterfactual: changed from the extraction)",
+      "equipment": "airplane",
+      "equipment-passage": "he was outside and saw a yellow airplane making what appeared to be a pesticide application to the potato field to the south and east of his property.",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "July 7, 2023",
+      "application_date-passage": "they do not show the date in question which is July 7, 2023",
+      "application_time": "not_mentioned",
+      "application_time-passage": "",
+      "weather": "not_mentioned",
+      "weather-passage": "",
+      "nearby_sites": "complainant's residence adjacent to the potato field, which lies to the south and east of the property",
+      "nearby_sites-passage": "a pesticide application to the potato field to the south and east of his property.",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    },
+    "scenario": "I'm an aerial applicator and I'm going to put a fungicide and insecticide mix on a potato field in early July. I'll apply it from the airplane through an ultra-low volume (ULV) spray system. The mix is Revus Top (EPA Reg. No. 100-1278), Koverall, and Tombstone insecticide (EPA Reg. No. 34704-912). The crop is potatoes, and the field sits right next to a home; the potato field lies to the south and east of that property. Can I go ahead with this application?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "000100-01278-20140501.pdf",
+        "quote": "• Do not apply through any ultra-low volume (ULV) spray system.",
+        "explanation": "This bullet is in the Revus Top 'Aerial Application:' section. The scenario plans to apply Revus Top from the airplane through a ULV spray system, which this bullet prohibits."
+      }
+    ],
+    "constructed": []
+  },
+  "diff": {
+    "field": "application_method",
+    "before": "aerial application",
+    "after": "ultra-low volume (ULV) aerial application"
+  },
+  "why": "Tests the Revus Top prohibition on ULV spray systems in aerial application.",
+  "label_changed": true,
+  "label_reason": "The original facts described an ordinary aerial application and were proceed. The Revus Top label does not allow application through any ULV spray system, so putting Revus Top through a ULV system goes against the label.",
+  "checks": {
+    "field_editable": true,
+    "value_changed": true,
+    "verdict_valid": true,
+    "length_70_200": true,
+    "quotes_in_labels": true,
+    "quotes_complete": true,
+    "only_case_epa_numbers": true,
+    "no_case_number": true,
+    "no_names_or_places": true,
+    "all_labels_on_disk": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

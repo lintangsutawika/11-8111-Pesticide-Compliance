@@ -1,0 +1,89 @@
+{
+  "cf_id": "PS23-0214-twin-cf02",
+  "source_file": "scenarios/PS23-0214.json",
+  "source_item": "PS23-0214-twin",
+  "original": {
+    "id": "PS23-0214-twin",
+    "scenario": "I'm with a spraying business and I'm planning to spray a farm field in a rural area of central Indiana in mid-May, around 10 in the morning. I'll be applying Low Vol 6 Ester Weed Killer (EPA Reg. No. 34704-125), Parallel PCS (EPA Reg. No. 66222-86), Metribuzin 75 (EPA Reg. No. 34704-876) and DuPont Abundit Edge Herbicide (EPA Reg. No. 352-922). The nearest weather stations are showing the wind from the west at 5.7 mph and 9.2 mph. The field borders a neighbor's property on its east side, and that property has trees and other plants on it. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "034704-00125-20100205.pdf",
+        "quote": "Do not apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for nontarget species, nontarget crops) within 250 feet downwind.",
+        "explanation": "A west wind blows Low Vol 6 Ester spray off the field onto the adjoining neighbor's property to the east, so the wind direction does not favor on-target deposition and the neighbor's trees and plants lie downwind well within 250 feet."
+      },
+      {
+        "label_file": "034704-00125-20100205.pdf",
+        "quote": "Do not apply under circumstances where spray drift may occur to food, forage, or other plantings that might be damaged or crops thereof rendered unfit for sale, use or consumption.",
+        "explanation": "The neighbor's trees and plants border the field directly downwind, so spray drift of this 2,4-D ester may occur to plantings that might be damaged."
+      },
+      {
+        "label_file": "066222-00086-20230105.pdf",
+        "quote": "Apply PARALLEL PCS only when the potential for drift to adjacent sensitive areas (e.g., non-target crops, bodies of water, residential areas, known habitat for threatened or endangered species) is minimal (e.g., when wind is blowing away from the sensitive areas).",
+        "explanation": "The wind blows toward the adjacent neighboring property rather than away from it, so the drift potential to that adjacent area is not minimal."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS23-0214-twin-cf02",
+    "scenario": "I'm with a spraying business and I'm planning to spray a farm field in a rural area of central Indiana in mid-May, around 10 in the morning. I'll be applying Low Vol 6 Ester Weed Killer (EPA Reg. No. 34704-125), Parallel PCS (EPA Reg. No. 66222-86), Metribuzin 75 (EPA Reg. No. 34704-876) and DuPont Abundit Edge Herbicide (EPA Reg. No. 352-922). The nearest weather stations are showing the wind from the west at 3.5 mph and 4.5 mph. The field borders a neighbor's property on its east side, and that property has trees and other plants on it. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "034704-00125-20100205.pdf",
+        "quote": "Do not apply at wind speeds greater than 15 mph. Only apply this product if the",
+        "explanation": "Meeting the speed limit is not enough on its own. The same rule continues with a downwind sensitive-area condition."
+      },
+      {
+        "label_file": "034704-00125-20100205.pdf",
+        "quote": "Do not spray when the wind is blowiligjojVards suSse8!i~le c,~ops or orna-",
+        "explanation": "The west wind still blows toward the neighbor's trees and plants."
+      },
+      {
+        "label_file": "000352-00922-20200501.pdf",
+        "quote": "Apply this product only when the potential for drift to adjacent sensitive areas (e.g., residential areas, bodies of water, known habitat for threatened or endangered species, non-target crops) is minimal (e.g., when wind is blowing away from the sensitive areas).",
+        "explanation": "The wind is blowing toward the adjacent sensitive vegetation, not away from it."
+      },
+      {
+        "label_file": "066222-00086-20230105.pdf",
+        "quote": "when wind is blowing away from the sensitive areas). Avoid application to humans or animals. Flagmen and",
+        "explanation": "Parallel PCS has the same requirement, and it is not met."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "5.7",
+      "9.2"
+    ],
+    "added": [
+      "3.5",
+      "4.5"
+    ],
+    "changed_words": 2
+  },
+  "variable": "wind_speed",
+  "edit_type": "alter",
+  "change": "5.7 mph and 9.2 mph -> 3.5 mph and 4.5 mph (still from the west)",
+  "why": "Tests that a lower wind speed does not fix the problem while the wind still blows toward the neighbor's vegetation.",
+  "label_changed": false,
+  "label_reason": "A lighter west wind still carries spray east toward the neighbor's trees and plants, which sit right next to the field. Low Vol 6 forbids spraying when the wind blows toward susceptible plants, or when sensitive areas are within 250 feet downwind. Parallel PCS and Abundit Edge require the wind to be blowing away from sensitive areas. The lower speed does not change any of this.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

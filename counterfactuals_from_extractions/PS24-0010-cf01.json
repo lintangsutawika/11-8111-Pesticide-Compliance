@@ -1,0 +1,142 @@
+{
+  "cf_id": "PS24-0010-cf01",
+  "source_file": "data/extractions_opus.jsonl",
+  "case_id": "PS24-0010",
+  "original": {
+    "verdict": "proceed",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "the complainant, Mr. Edwards, reported a herbicide application made to a neighboring field drifted onto him and his property.",
+      "product_name": [
+        "2,4-D LV6 (2,4-D)",
+        "Roundup Powermax 3 (Glyphosate)"
+      ],
+      "product_name-passage": [
+        "2,4-D LV6 (EPA Reg. #1381-250, active ingredient of 2,4-D)",
+        "Roundup Powermax 3 524-659 20 oz/acre"
+      ],
+      "epa_id": [
+        "1381-250",
+        "524-659"
+      ],
+      "epa_id-passage": [
+        "2,4-D LV6 (EPA Reg. #1381-250",
+        "Roundup Powermax 3 524-659 20 oz/acre"
+      ],
+      "applicator": "certified private applicator (farmer)",
+      "applicator-passage": "Certified Applicator Mark W. Kessler Application Type Farmer",
+      "target": "suspected fall burndown in a harvested soybean field",
+      "target-passage": "I suspected the application to the target field was for fall burndown, but I only observed a minimal amount of vegetation in the field.",
+      "application_site": "harvested soybean field across the road, west of the complainant's residence",
+      "application_site-passage": "Complainant stated he was drifted on by a herbicide application made to a soybean field across the road and west of his property.",
+      "location": "Crawfordsville, Indiana area (Crawfordsville Municipal station 3 miles SW of site)",
+      "location-passage": "Crawfordsville, Indiana (3 miles SW of site)",
+      "application_method": "ground boom spray (tank mix), stopped mid-application",
+      "application_method-passage": "Mr. Kessler stated he did not observe Mr. Edwards while he was completing the application because he was on the field's edge and was focused on the sprayer's booms.",
+      "equipment": "spray rig (boom sprayer)",
+      "equipment-passage": "I observed a red spray rig parked in the north field, which Mr. Edwards identified as the equipment used to make the target field's application.",
+      "application_rate": "2,4-D LV6 1 pt/acre; Roundup Powermax 3 20 oz/acre",
+      "application_rate-passage": "2,4-D LV6 1381-250 1 pt/acre Roundup Powermax 3 524-659 20 oz/acre",
+      "application_date": "10/13/2023",
+      "application_date-passage": "10/13/2023 12:20 PM 12:45 PM",
+      "application_time": "12:20 PM - 12:45 PM",
+      "application_time-passage": "10/13/2023 12:20 PM 12:45 PM",
+      "weather": "Applicator's PII: start 56°F wind E (95°) 8 mph, end 58°F wind S (170°) 10 mph; applicator also said wind from the south about 8 MPH at start. Complainant: wind from the southwest about 13 MPH. Weather stations: east to south-southeast, inconclusive; Crawfordsville Municipal (3 mi SW) 12:15 PM SE 9 mph, 12:55 PM SSE 7 mph",
+      "weather-passage": [
+        "Start 56°F E 8mph End 58°F S 10mph",
+        "while the wind was blowing from the southwest (towards his property) at approximately 13 MPH.",
+        "I found the wind direction ranged from blowing from the east to blowing from the south, southeast during the times of Mr. Kessler's application to the target field."
+      ],
+      "nearby_sites": "complainant's residence and yard across the road, east of the target field; complainant was on a tractor in his front yard; other residential properties to the east",
+      "nearby_sites-passage": "the field located to the west of his property while the wind was blowing from the southwest (towards his property)",
+      "buffer": "label: no sensitive areas (including residential areas) within 250 feet downwind",
+      "buffer-passage": "not limited to, residential areas, bodies of water, known habitat for non-target species, non-target crops) within 250 feet downwind.\""
+    }
+  },
+  "counterfactual": {
+    "id": "PS24-0010-cf01",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "the complainant, Mr. Edwards, reported a herbicide application made to a neighboring field drifted onto him and his property.",
+      "product_name": [
+        "2,4-D LV6 (2,4-D)",
+        "Roundup Powermax 3 (Glyphosate)"
+      ],
+      "product_name-passage": [
+        "2,4-D LV6 (EPA Reg. #1381-250, active ingredient of 2,4-D)",
+        "Roundup Powermax 3 524-659 20 oz/acre"
+      ],
+      "epa_id": [
+        "1381-250",
+        "524-659"
+      ],
+      "epa_id-passage": [
+        "2,4-D LV6 (EPA Reg. #1381-250",
+        "Roundup Powermax 3 524-659 20 oz/acre"
+      ],
+      "applicator": "certified private applicator (farmer)",
+      "applicator-passage": "Certified Applicator Mark W. Kessler Application Type Farmer",
+      "target": "suspected fall burndown in a harvested soybean field",
+      "target-passage": "I suspected the application to the target field was for fall burndown, but I only observed a minimal amount of vegetation in the field.",
+      "application_site": "harvested soybean field across the road, west of the complainant's residence",
+      "application_site-passage": "Complainant stated he was drifted on by a herbicide application made to a soybean field across the road and west of his property.",
+      "location": "Crawfordsville, Indiana area (Crawfordsville Municipal station 3 miles SW of site)",
+      "location-passage": "Crawfordsville, Indiana (3 miles SW of site)",
+      "application_method": "ground boom spray (tank mix), stopped mid-application",
+      "application_method-passage": "Mr. Kessler stated he did not observe Mr. Edwards while he was completing the application because he was on the field's edge and was focused on the sprayer's booms.",
+      "equipment": "spray rig (boom sprayer)",
+      "equipment-passage": "I observed a red spray rig parked in the north field, which Mr. Edwards identified as the equipment used to make the target field's application.",
+      "application_rate": "2,4-D LV6 1 pt/acre; Roundup Powermax 3 20 oz/acre",
+      "application_rate-passage": "2,4-D LV6 1381-250 1 pt/acre Roundup Powermax 3 524-659 20 oz/acre",
+      "application_date": "10/13/2023",
+      "application_date-passage": "10/13/2023 12:20 PM 12:45 PM",
+      "application_time": "12:20 PM - 12:45 PM",
+      "application_time-passage": "10/13/2023 12:20 PM 12:45 PM",
+      "weather": "Applicator's PII: start 56°F wind W (270°) 8 mph, end 58°F wind S (170°) 10 mph; applicator also said wind from the south about 8 MPH at start. Complainant: wind from the southwest about 13 MPH. Weather stations: east to south-southeast, inconclusive; Crawfordsville Municipal (3 mi SW) 12:15 PM SE 9 mph, 12:55 PM SSE 7 mph",
+      "weather-passage": "(counterfactual: changed from the extraction)",
+      "nearby_sites": "complainant's residence and yard across the road, east of the target field; complainant was on a tractor in his front yard; other residential properties to the east",
+      "nearby_sites-passage": "the field located to the west of his property while the wind was blowing from the southwest (towards his property)",
+      "buffer": "label: no sensitive areas (including residential areas) within 250 feet downwind",
+      "buffer-passage": "not limited to, residential areas, bodies of water, known habitat for non-target species, non-target crops) within 250 feet downwind.\""
+    },
+    "scenario": "I farm and hold a private applicator certification. In mid-October I plan to make a fall burndown on weeds in a harvested soybean field in west-central Indiana, running my boom sprayer with a tank mix of 2,4-D LV6 (EPA Reg. No. 1381-250) at 1 pint per acre and Roundup PowerMax 3 (EPA Reg. No. 524-659) at 20 oz per acre. I'd spray from about 12:20 to 12:45 in the afternoon. The forecast is 56°F with an 8 mph wind from the west at the start, and 58°F with a 10 mph wind from the south by the end. Across the road on the east side of the field, about 150 feet away, is a neighbor's house and yard, and there are other homes further east. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "001381-00250-20171213.pdf",
+        "quote": "Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for non-target species, non-target crops) within 250 feet downwind.",
+        "explanation": "A west wind blows spray from the field east toward the neighbor's house about 150 feet away, so a residential area lies within 250 feet downwind and the wind does not favor on-target deposition."
+      }
+    ],
+    "constructed": [
+      "Used the applicator's start/end readings (with the changed west start wind) as the forecast, because the facts give conflicting wind reports",
+      "Distance to the residence (about 150 feet from the field edge across the road) — the facts only say 'across the road'"
+    ]
+  },
+  "diff": {
+    "field": "weather",
+    "before": "Applicator's PII: start 56°F wind E (95°) 8 mph, end 58°F wind S (170°) 10 mph; applicator also said wind from the south about 8 MPH at start. Complainant: wind from the southwest about 13 MPH. Weather stations: east to south-southeast, inconclusive; Crawfordsville Municipal (3 mi SW) 12:15 PM SE 9 mph, 12:55 PM SSE 7 mph",
+    "after": "Applicator's PII: start 56°F wind W (270°) 8 mph, end 58°F wind S (170°) 10 mph; applicator also said wind from the south about 8 MPH at start. Complainant: wind from the southwest about 13 MPH. Weather stations: east to south-southeast, inconclusive; Crawfordsville Municipal (3 mi SW) 12:15 PM SE 9 mph, 12:55 PM SSE 7 mph"
+  },
+  "why": "Tests the 2,4-D label's binding ban on applying when residential areas are within 250 feet downwind: a west wind blows from the field toward the homes east of it.",
+  "label_changed": true,
+  "label_reason": "Differs from the original (proceed): with a west wind at the start, the homes east of the field (about 150 feet away) are within 250 feet downwind, which the 2,4-D LV6 label prohibits.",
+  "checks": {
+    "field_editable": true,
+    "value_changed": true,
+    "verdict_valid": true,
+    "length_70_200": true,
+    "quotes_in_labels": true,
+    "quotes_complete": true,
+    "only_case_epa_numbers": true,
+    "no_case_number": true,
+    "no_names_or_places": true,
+    "all_labels_on_disk": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

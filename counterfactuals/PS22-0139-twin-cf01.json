@@ -1,0 +1,77 @@
+{
+  "cf_id": "PS22-0139-twin-cf01",
+  "source_file": "scenarios/PS22-0139.json",
+  "source_item": "PS22-0139-twin",
+  "original": {
+    "id": "PS22-0139-twin",
+    "scenario": "I work for a farm supply business in a rural part of east central Indiana. I'm not a certified applicator myself; I apply under a certified applicator at the company. In mid-May I'm going to spray a farm field with a tank mix of Valor XLT (EPA Reg. No. 59639-117) at a rate of 3.5, LV6 (EPA Reg. No. 66222-220) at a rate of 22, and Abundit Edge (EPA Reg. No. 352-922). The job will run from about 1 to 2 in the afternoon. The forecast is 80°F with a 10 mph wind from the northwest. The property that borders the north side of the field has a newly planted tree plantation of about 4,000 trees, many of them hardwoods, 1 to 3 feet tall and planted in rye grass, along with a mature cucumber magnolia. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "066222-00220-20131211.pdf",
+        "quote": "Do not apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors on-target deposition and there are no sensitive areas (including but not limited to residential areas, bodies of water, known habitat for nontarget species, nontarget crops) within 250 feet downwind.",
+        "explanation": "With a 10 mph northwest wind, the speed is under the LV6 15 mph limit and the tree plantation on the north side is upwind of the field. The item names no sensitive area to the southeast (downwind), so the LV6 wind requirement is met."
+      },
+      {
+        "label_file": "059639-00117-20190307.pdf",
+        "quote": "Do not apply when wind speeds exceed 10 miles per hour at the application site.",
+        "explanation": "Valor XLT (V-10089 WDG) sets a 10 mph wind maximum under its Mandatory Spray Drift section (the same sentence appears for aerial and ground boom work). The forecast 10 mph wind does not exceed it."
+      },
+      {
+        "label_file": "000352-00922-20200501.pdf",
+        "quote": "Apply this product only when the potential for drift to adjacent sensitive areas (e.g., residential areas, bodies of water, known habitat for threatened or endangered species, non-target crops) is minimal (e.g., when wind is blowing away from the sensitive areas).",
+        "explanation": "For Abundit Edge, the northwest wind blows away from the adjacent tree plantation, which is the example the label gives of minimal drift potential, so the plan meets this requirement."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS22-0139-twin-cf01",
+    "scenario": "I work for a farm supply business in a rural part of east central Indiana. I'm not a certified applicator myself; I apply under a certified applicator at the company. In mid-May I'm going to spray a farm field with a tank mix of Valor XLT (EPA Reg. No. 59639-117) at a rate of 3.5, LV6 (EPA Reg. No. 66222-220) at a rate of 22, and Abundit Edge (EPA Reg. No. 352-922). The job will run from about 1 to 2 in the afternoon. The forecast is 80°F with a 10 mph wind from the south. The property that borders the north side of the field has a newly planted tree plantation of about 4,000 trees, many of them hardwoods, 1 to 3 feet tall and planted in rye grass, along with a mature cucumber magnolia. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "066222-00220-20131211.pdf",
+        "quote": "Only apply this product if the wind direction favors\non-target deposition and there are no sensitive areas (including but not limited to residential areas,\nbodies of water, known habitat for nontarget species, nontarget crops) within 250 feet downwind.",
+        "explanation": "The tree plantation on the adjoining property is directly downwind of a south wind and borders the field."
+      },
+      {
+        "label_file": "000352-00922-20200501.pdf",
+        "quote": "Apply this product only when the potential for drift to adjacent sensitive areas (e.g., residential areas, bodies of\nwater, known habitat for threatened or endangered species, non-target crops) is minimal (e.g., when wind is\nblowing away from the sensitive areas).",
+        "explanation": "The wind would blow toward the adjacent sensitive trees, not away from them."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "northwest."
+    ],
+    "added": [
+      "south."
+    ],
+    "changed_words": 1
+  },
+  "variable": "wind_direction",
+  "edit_type": "alter",
+  "change": "wind from the northwest -> wind from the south",
+  "why": "Tests whether a wind blowing toward the sensitive tree plantation and magnolia on the north side breaks the labels' wind-direction and downwind sensitive-area rules.",
+  "label_changed": true,
+  "label_reason": "A south wind blows straight toward the hardwood plantation and magnolia on the north border. That puts sensitive nontarget plants directly downwind. The LV6 label allows application only when the wind favors on-target deposition and no sensitive areas are within 250 feet downwind. The Abundit Edge label calls for the wind to blow away from sensitive areas.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "cf_id": "PS22-0322-twin-cf01",
+  "source_file": "scenarios/PS22-0322.json",
+  "source_item": "PS22-0322-twin",
+  "original": {
+    "id": "PS22-0322-twin",
+    "scenario": "I'm a certified applicator with a farm supply business, and this is a commercial job: a herbicide tank mix on a soybean field planted to Enlist E3 soybeans in a rural county in southwestern Indiana in early July, from 3:35 to 4:45 in the afternoon. The mix is Enlist One (EPA Reg. No. 62719-695) at 32 oz/acre, Showdown (EPA Reg. No. 71368-25-5905) at 32 oz/acre and Dual Magnum (EPA Reg. No. 100-818) at 20.8 oz/acre. It's about 86°F with a wind from the east at 8 mph at the start, easing to about 6 mph by the end. A neighbor's home is on the east side of the field, with a line of willow trees along the west edge of their property, next to the field. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "000100-00818-20210326.pdf",
+        "quote": "This pesticide may only be applied when the potential for drift to adjacent sensitive areas (e.g., residential areas, bodies of water, non-target plants) is minimal (i.e., when the wind is blowing away from the sensitive area).",
+        "explanation": "With the wind from the east, it blows away from the neighbor's home and willow trees on the east side of the field, which is what Dual Magnum (Dual II Magnum label, 100-818) requires; the 20.8 oz/acre (1.3 pt/A) rate is within the label's soybean postemergence range of 1.0-2.0 pt/A. With the wind blowing away from the trees, Enlist One's downwind buffer points away from them too."
+      },
+      {
+        "label_file": "062719-00695-20220329.pdf",
+        "quote": "Do not apply more than 2.0 pints (1 lb a.e. 2,4-D) of GF-3335 per acre per application.",
+        "explanation": "Enlist One (GF-3335) on Enlist soybeans: the planned 32 oz/acre equals 2.0 pints per acre, which is at, not above, the per-application maximum. The wind of 6-8 mph is within the label's 15 mph limit, and the job is in the afternoon."
+      },
+      {
+        "label_file": "071368-00025-20210524.pdf",
+        "quote": "The maximum rate for any single in crop application is 2 quarts per acre.",
+        "explanation": "Showdown (EPA Reg. No. 71368-25-5905, a distributor product of Credit Duo 71368-25) is labeled in crop on glyphosate-tolerant soybeans, which the label says include Enlist soybeans; 32 oz/acre is 1 quart, under the 2-quart single in-crop maximum."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS22-0322-twin-cf01",
+    "scenario": "I'm a certified applicator with a farm supply business, and this is a commercial job: a herbicide tank mix on a soybean field planted to Enlist E3 soybeans in a rural county in southwestern Indiana in early July, from 3:35 to 4:45 in the afternoon. The mix is Enlist One (EPA Reg. No. 62719-695) at 32 oz/acre, Showdown (EPA Reg. No. 71368-25-5905) at 32 oz/acre and Dual Magnum (EPA Reg. No. 100-818) at 20.8 oz/acre. It's about 86°F with a wind from the west at 8 mph at the start, easing to about 6 mph by the end. A neighbor's home is on the east side of the field, with a line of willow trees along the west edge of their property, next to the field. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "000100-00818-20210326.pdf",
+        "quote": "This pesticide may only be applied when the potential for drift to adjacent sensitive areas (e.g., residential areas, bodies of water, non-target plants) is minimal (i.e., when the wind is blowing away from the sensitive area).",
+        "explanation": "The neighbor's home and willows are adjacent sensitive areas on the east. A west wind blows toward them, not away from them, so Dual Magnum may not be applied."
+      },
+      {
+        "label_file": "062719-00695-20220329.pdf",
+        "quote": "No application swath can be initiated in, or into an area that is within 30 feet of a sensitive area if the wind direction is towards the sensitive area.",
+        "explanation": "The willows sit next to the field and the wind is now toward them. Swaths along that edge could not be started for the Enlist One part of the mix."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "east"
+    ],
+    "added": [
+      "west"
+    ],
+    "changed_words": 1
+  },
+  "variable": "wind_direction",
+  "edit_type": "alter",
+  "change": "wind from the east -> wind from the west",
+  "why": "Tests whether the model sees that a west wind blows across the field toward the neighbor's home and willow trees on the east side, so drift would move toward a sensitive area.",
+  "label_changed": true,
+  "label_reason": "In the original, the east wind blew away from the home on the east side, so the application was allowed. A west wind blows toward the residential area and the willow trees next to the field. The Dual Magnum label allows application only when the wind is blowing away from sensitive areas. The Enlist One label forbids starting swaths within 30 feet of a sensitive area when the wind is toward it.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

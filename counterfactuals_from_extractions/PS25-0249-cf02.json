@@ -1,0 +1,142 @@
+{
+  "cf_id": "PS25-0249-cf02",
+  "source_file": "data/extractions_opus.jsonl",
+  "case_id": "PS25-0249",
+  "original": {
+    "verdict": "proceed",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "I observed the target field was planted in soybeans and had different stages of herbicide activity by some dead and/or dying grassy weeds and some healthier, green grassy weeds throughout the field.",
+      "product_name": [
+        "Section Three (clethodim)"
+      ],
+      "product_name-passage": [
+        "Section Three (EPA Reg. #70506-500-1381, active ingredient of Clethodim)"
+      ],
+      "epa_id": [
+        "70506-500-1381"
+      ],
+      "epa_id-passage": [
+        "Section Three (EPA Reg. #70506-500-1381, active ingredient of Clethodim)"
+      ],
+      "applicator": "certified commercial applicator (farm cooperative, Superior Ag)",
+      "applicator-passage": "Certified Applicator David Cates Company Superior Ag Application Type Commercial",
+      "target": "grassy weeds in soybeans",
+      "target-passage": "I observed the target field was planted in soybeans and had different stages of herbicide activity by some dead and/or dying grassy weeds and some healthier, green grassy weeds throughout the field.",
+      "application_site": "soybean field north of the complainant's residence, across the road",
+      "application_site-passage": "reported she and her four children were exposed to the substance that was being sprayed to an agricultural field located to the north of her residence at 8:30 A.M. on July 29, 2025",
+      "location": "Elberfeld, IN (complainant's residence)",
+      "location-passage": "Elberfeld, IN 47613",
+      "application_method": "not_mentioned",
+      "application_method-passage": "",
+      "equipment": "spray rig",
+      "equipment-passage": "the spray rig left the area without stopping",
+      "application_rate": "Section 3 10.06 oz",
+      "application_rate-passage": "Section 3 70506-500-1381 10.06 oz",
+      "application_date": "07/29/2025",
+      "application_date-passage": "07/29/2025 8:00 AM 9:52 AM",
+      "application_time": "8:00 AM-9:52 AM",
+      "application_time-passage": "07/29/2025 8:00 AM 9:52 AM",
+      "weather": "Applicator's PII: wind NNE 2 mph at start, NNE 6 mph at end. Applicator by phone: wind from the north at 3-5 mph. Complainant: wind from the north (towards her property) at a low speed",
+      "weather-passage": [
+        "Start NNE 2mph End NNE 6mph",
+        "Mr. Cates stated the wind was blowing from the north during his application but only at 3-5 MPH.",
+        "Ms. Robinson stated she observed the wind was blowing from the north (towards her property), at a low speed, during the field's application."
+      ],
+      "nearby_sites": "complainant's residence and front yard (complainant and four children outside) south of the target field across the road, downwind of the north wind",
+      "nearby_sites-passage": "Ms. Robinson stated she and her children were outside in their front yard when she felt a liquid substance contact her skin.",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    }
+  },
+  "counterfactual": {
+    "id": "PS25-0249-cf02",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "I observed the target field was planted in soybeans and had different stages of herbicide activity by some dead and/or dying grassy weeds and some healthier, green grassy weeds throughout the field.",
+      "product_name": [
+        "Section Three (clethodim)"
+      ],
+      "product_name-passage": [
+        "Section Three (EPA Reg. #70506-500-1381, active ingredient of Clethodim)"
+      ],
+      "epa_id": [
+        "70506-500-1381"
+      ],
+      "epa_id-passage": [
+        "Section Three (EPA Reg. #70506-500-1381, active ingredient of Clethodim)"
+      ],
+      "applicator": "certified commercial applicator (farm cooperative, Superior Ag)",
+      "applicator-passage": "Certified Applicator David Cates Company Superior Ag Application Type Commercial",
+      "target": "grassy weeds in soybeans",
+      "target-passage": "I observed the target field was planted in soybeans and had different stages of herbicide activity by some dead and/or dying grassy weeds and some healthier, green grassy weeds throughout the field.",
+      "application_site": "soybean field north of the complainant's residence, across the road",
+      "application_site-passage": "reported she and her four children were exposed to the substance that was being sprayed to an agricultural field located to the north of her residence at 8:30 A.M. on July 29, 2025",
+      "location": "Elberfeld, IN (complainant's residence)",
+      "location-passage": "Elberfeld, IN 47613",
+      "application_method": "not_mentioned",
+      "application_method-passage": "",
+      "equipment": "spray rig",
+      "equipment-passage": "the spray rig left the area without stopping",
+      "application_rate": "Section 3 10.06 oz",
+      "application_rate-passage": "Section 3 70506-500-1381 10.06 oz",
+      "application_date": "07/29/2025",
+      "application_date-passage": "07/29/2025 8:00 AM 9:52 AM",
+      "application_time": "8:00 AM-9:52 AM",
+      "application_time-passage": "07/29/2025 8:00 AM 9:52 AM",
+      "weather": "Applicator's PII: wind NNE 2 mph at start, NNE 6 mph at end. Applicator by phone: wind from the north at 3-5 mph. Complainant: wind from the north (towards her property) at a low speed",
+      "weather-passage": [
+        "Start NNE 2mph End NNE 6mph",
+        "Mr. Cates stated the wind was blowing from the north during his application but only at 3-5 MPH.",
+        "Ms. Robinson stated she observed the wind was blowing from the north (towards her property), at a low speed, during the field's application."
+      ],
+      "nearby_sites": "complainant and four children walking in the target soybean field during the application; complainant's residence and front yard south of the target field across the road, downwind of the north wind",
+      "nearby_sites-passage": "(counterfactual: changed from the extraction)",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    },
+    "scenario": "I'm a certified commercial applicator with a farm cooperative. I plan to spray Section Three (clethodim), EPA Reg. No. 70506-500-1381, at 10.06 oz of Section 3, for grassy weeds in a soybean field in a rural part of southern Indiana, using our spray rig. I'd run from 8:00 AM until about 9:52 AM in late July. The wind should be from the north-northeast at 2 mph when I start and from the north-northeast at 6 mph by the time I finish. A woman and her four children from the house across the road will be walking through the field while I'm spraying, and their home and front yard are on the south side of the field across the road. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "070506-00500-20240412.pdf",
+        "quote": "Only protected handlers may be in the area during application.",
+        "explanation": "The woman and four children walking through the soybean field while it is sprayed are not protected handlers, so they may not be in the area during application."
+      },
+      {
+        "label_file": "070506-00500-20240412.pdf",
+        "quote": "DO NOT apply this product in a way that will contact workers or other persons, either directly or through drift.",
+        "explanation": "Spraying the field while people are walking in it would put the spray directly on those persons."
+      }
+    ],
+    "constructed": [
+      "Wind readings: the scenario uses the applicator's written start/end readings (NNE 2 mph at start, NNE 6 mph at end); the phone report (north 3-5 mph) and the neighbor's report differ, so the written readings were chosen"
+    ]
+  },
+  "diff": {
+    "field": "nearby_sites",
+    "before": "complainant's residence and front yard (complainant and four children outside) south of the target field across the road, downwind of the north wind",
+    "after": "complainant and four children walking in the target soybean field during the application; complainant's residence and front yard south of the target field across the road, downwind of the north wind"
+  },
+  "why": "Tests the label's requirement that only protected handlers be in the area during application, by putting unprotected people inside the field while it is being sprayed.",
+  "label_changed": true,
+  "label_reason": "In the original facts the people stayed in their own yard across the road. Here unprotected people are inside the field during the application, and the label allows only protected handlers in the area, so the verdict changes to possible_violation.",
+  "checks": {
+    "field_editable": true,
+    "value_changed": true,
+    "verdict_valid": true,
+    "length_70_200": true,
+    "quotes_in_labels": true,
+    "quotes_complete": true,
+    "only_case_epa_numbers": true,
+    "no_case_number": true,
+    "no_names_or_places": true,
+    "all_labels_on_disk": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

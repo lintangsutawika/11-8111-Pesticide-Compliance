@@ -1,0 +1,135 @@
+{
+  "cf_id": "PS25-0241-cf03",
+  "source_file": "data/extractions_opus.jsonl",
+  "case_id": "PS25-0241",
+  "original": {
+    "verdict": "proceed",
+    "extraction": {
+      "pesticide_type": "mix",
+      "pesticide_type-passage": "application of Delaro Complete (EPA Reg. #264-1207, active ingredients prothioconzole, trifloxystrobin, and fluopyram) and Tundra EC (EPA Reg. #1381-196, active ingredient bifenthrin)",
+      "product_name": [
+        "Delaro Complete (prothioconazole, trifloxystrobin, fluopyram)",
+        "Tundra EC (bifenthrin)"
+      ],
+      "product_name-passage": [
+        "Delaro Complete (EPA Reg. #264-1207, active ingredients prothioconzole, trifloxystrobin, and fluopyram)",
+        "Tundra EC (EPA Reg. #1381-196, active ingredient bifenthrin)"
+      ],
+      "epa_id": [
+        "264-1207",
+        "1381-196"
+      ],
+      "epa_id-passage": [
+        "Delaro Complete (EPA Reg. #264-1207, active ingredients prothioconzole, trifloxystrobin, and fluopyram)",
+        "Tundra EC (EPA Reg. #1381-196, active ingredient bifenthrin)"
+      ],
+      "applicator": "commercial aerial applicator (Wallin Agri Aviation)",
+      "applicator-passage": "showing Michael Hayman of Wallin Agri Aviation made and application of Delaro Complete",
+      "target": "corn",
+      "target-passage": "Complainant alleged she was sprayed by an aerial application to a corn field adjacent to her property.",
+      "application_site": "corn field east of the complainant's property, farmed by Knies Farms",
+      "application_site-passage": "Aerial applicator provided documentation of an application on July 24, 2025, to a corn field east of Mrs. Winings' property.",
+      "location": "Birdseye, Indiana",
+      "location-passage": "Mrs. Winings stated an aerial application took on July 24, 2025, to a corn field east of her property in Birdseye, Indiana.",
+      "application_method": "aerial",
+      "application_method-passage": "Complainant alleged she was sprayed by an aerial application to a corn field adjacent to her property.",
+      "equipment": "airplane (yellow plane)",
+      "equipment-passage": "Mrs. Winings stated she was in her yard when a yellow plane came over the field to the east, making an application, that she stated drifted onto her and her property.",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "July 24, 2025",
+      "application_date-passage": "Aerial applicator provided documentation of an application on July 24, 2025, to a corn field east of Mrs. Winings' property.",
+      "application_time": "not_mentioned",
+      "application_time-passage": "",
+      "weather": "Applicator's documentation: wind out of the south, south west, blowing away from the complainant's property",
+      "weather-passage": "Wind was documented as out of the south, south west, blowing away from the Winings property.",
+      "nearby_sites": "complainant's residence and yard adjacent to the corn field on its west; plane reportedly banked over her property; pump house 26 yards from the field",
+      "nearby_sites-passage": "Mrs. Winings stated the plane flew east to west, banking over her property than turning back toward the corn field.",
+      "buffer": "pump house window 26 yards from the corn field (sample location)",
+      "buffer-passage": "OISC's Residue Lab did detect the A. I.'s of Delaro Complete or Tundra EC on a pump house window 26 yards from filed at atmospheric levels."
+    }
+  },
+  "counterfactual": {
+    "id": "PS25-0241-cf03",
+    "extraction": {
+      "pesticide_type": "mix",
+      "pesticide_type-passage": "application of Delaro Complete (EPA Reg. #264-1207, active ingredients prothioconzole, trifloxystrobin, and fluopyram) and Tundra EC (EPA Reg. #1381-196, active ingredient bifenthrin)",
+      "product_name": [
+        "Delaro Complete (prothioconazole, trifloxystrobin, fluopyram)",
+        "Tundra EC (bifenthrin)"
+      ],
+      "product_name-passage": [
+        "Delaro Complete (EPA Reg. #264-1207, active ingredients prothioconzole, trifloxystrobin, and fluopyram)",
+        "Tundra EC (EPA Reg. #1381-196, active ingredient bifenthrin)"
+      ],
+      "epa_id": [
+        "264-1207",
+        "1381-196"
+      ],
+      "epa_id-passage": [
+        "Delaro Complete (EPA Reg. #264-1207, active ingredients prothioconzole, trifloxystrobin, and fluopyram)",
+        "Tundra EC (EPA Reg. #1381-196, active ingredient bifenthrin)"
+      ],
+      "applicator": "commercial aerial applicator (Wallin Agri Aviation)",
+      "applicator-passage": "showing Michael Hayman of Wallin Agri Aviation made and application of Delaro Complete",
+      "target": "corn",
+      "target-passage": "Complainant alleged she was sprayed by an aerial application to a corn field adjacent to her property.",
+      "application_site": "corn field east of the complainant's property, farmed by Knies Farms",
+      "application_site-passage": "Aerial applicator provided documentation of an application on July 24, 2025, to a corn field east of Mrs. Winings' property.",
+      "location": "Birdseye, Indiana",
+      "location-passage": "Mrs. Winings stated an aerial application took on July 24, 2025, to a corn field east of her property in Birdseye, Indiana.",
+      "application_method": "ultra low volume (ULV) aerial",
+      "application_method-passage": "(counterfactual: changed from the extraction)",
+      "equipment": "airplane (yellow plane)",
+      "equipment-passage": "Mrs. Winings stated she was in her yard when a yellow plane came over the field to the east, making an application, that she stated drifted onto her and her property.",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "July 24, 2025",
+      "application_date-passage": "Aerial applicator provided documentation of an application on July 24, 2025, to a corn field east of Mrs. Winings' property.",
+      "application_time": "not_mentioned",
+      "application_time-passage": "",
+      "weather": "Applicator's documentation: wind out of the south, south west, blowing away from the complainant's property",
+      "weather-passage": "Wind was documented as out of the south, south west, blowing away from the Winings property.",
+      "nearby_sites": "complainant's residence and yard adjacent to the corn field on its west; plane reportedly banked over her property; pump house 26 yards from the field",
+      "nearby_sites-passage": "Mrs. Winings stated the plane flew east to west, banking over her property than turning back toward the corn field.",
+      "buffer": "pump house window 26 yards from the corn field (sample location)",
+      "buffer-passage": "OISC's Residue Lab did detect the A. I.'s of Delaro Complete or Tundra EC on a pump house window 26 yards from filed at atmospheric levels."
+    },
+    "scenario": "I'm a commercial aerial applicator, and in late July I plan to fly a tank mix of Delaro Complete (EPA Reg. No. 264-1207) and Tundra EC (EPA Reg. No. 1381-196) over a corn field in a rural part of southern Indiana, treating the corn with an airplane set up for ultra low volume (ULV) application. The wind is out of the south-southwest, blowing away from the house next door. A residence and its yard border the corn field on the field's west side, and a pump house sits 26 yards from the field. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "001381-00196-20150630.pdf",
+        "quote": "Use of ultra low volume (ULV) application on corn is prohibited.",
+        "explanation": "This restriction in the corn section applies to the planned ULV aerial application of Tundra EC to the corn field."
+      }
+    ],
+    "constructed": []
+  },
+  "diff": {
+    "field": "application_method",
+    "before": "aerial",
+    "after": "ultra low volume (ULV) aerial"
+  },
+  "why": "Tests the Tundra EC ban on ULV application to corn.",
+  "label_changed": true,
+  "label_reason": "The original was a standard aerial application (proceed). The Tundra EC label prohibits ULV application on corn.",
+  "checks": {
+    "field_editable": true,
+    "value_changed": true,
+    "verdict_valid": true,
+    "length_70_200": true,
+    "quotes_in_labels": true,
+    "quotes_complete": true,
+    "only_case_epa_numbers": true,
+    "no_case_number": true,
+    "no_names_or_places": true,
+    "all_labels_on_disk": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

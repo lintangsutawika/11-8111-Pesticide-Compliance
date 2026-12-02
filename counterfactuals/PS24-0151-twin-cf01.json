@@ -1,0 +1,79 @@
+{
+  "cf_id": "PS24-0151-twin-cf01",
+  "source_file": "scenarios/PS24-0151.json",
+  "source_item": "PS24-0151-twin",
+  "original": {
+    "id": "PS24-0151-twin",
+    "scenario": "I'm a certified applicator working for a family farm business in a rural area of west central Indiana. In late May I plan to make a ground application to one of our fields before it is planted to soybeans, from 12:29 until 3:10 in the afternoon. The tank mix is Verdict (EPA Reg. No. 7969-279) at 10 oz per acre and Roundup PowerMax 3 (EPA Reg. No. 524-659) at 19 oz per acre. The field wraps around the south and east sides of a neighbor's home, so the home borders the field along its north and west edges; the yard has a vegetable garden with tomato plants, ornamental plants, and oak and maple trees. The forecast is 83.4°F with a northwest wind at 7.9 mph when I start, and 85.7°F with a northwest wind at 7.7 mph by the time I finish. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "007969-00279-20180504.pdf",
+        "quote": "2. Apply this product only when the potential for drift to adjacent nontarget areas is minimal (e.g. when the wind is 10 MPH or less and is blowing away from nontarget areas). DO NOT apply during periods of temperature inversions or stable atmospheric conditions.",
+        "explanation": "Verdict ground-application drift requirement. A northwest wind of 7.7 to 7.9 mph is under 10 MPH and blows toward the southeast, away from the neighbor's home, garden and trees on the field's north and west edges, which is the label's example of minimal drift potential. The Roundup PowerMax 3 ground-application directions set no wind speed limit."
+      },
+      {
+        "label_file": "007969-00279-20180504.pdf",
+        "quote": "For early preplant enhanced burndown broadleaf weed control, apply Verdict at 7.5 or 10.0 fl ozs/A.",
+        "explanation": "From the Verdict soybean Spring Application directions: the planned 10 oz per acre on a field not yet planted to soybeans is a listed early preplant burndown rate, so the stated rate and timing fit the label (the planting interval depends on soil and planting date, which the item does not state). The 19 oz per acre of Roundup PowerMax 3 is a low glyphosate burndown rate, and no other stated fact (temperature, the neighbor's location, time of day) meets a binding restriction on either label."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS24-0151-twin-cf01",
+    "scenario": "I'm a certified applicator working for a family farm business in a rural area of west central Indiana. In late May I plan to make a ground application to one of our fields before it is planted to soybeans, from 12:29 until 3:10 in the afternoon. The tank mix is Verdict (EPA Reg. No. 7969-279) at 10 oz per acre and Roundup PowerMax 3 (EPA Reg. No. 524-659) at 19 oz per acre. The field wraps around the south and east sides of a neighbor's home, so the home borders the field along its north and west edges; the yard has a vegetable garden with tomato plants, ornamental plants, and oak and maple trees. The forecast is 83.4°F with a southeast wind at 7.9 mph when I start, and 85.7°F with a southeast wind at 7.7 mph by the time I finish. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "007969-00279-20180504.pdf",
+        "quote": "adjacent nontarget areas is minimal (e.g. when the wind",
+        "explanation": "This is the start of the Verdict drift rule. The full sentence allows application only when drift potential to adjacent nontarget areas is minimal."
+      },
+      {
+        "label_file": "007969-00279-20180504.pdf",
+        "quote": "is 10 MPH or less and is blowing away from nontar-",
+        "explanation": "The label example requires the wind to blow away from nontarget areas. Here the wind blows toward the neighbor's garden and plants."
+      },
+      {
+        "label_file": "000524-00659-20200317.pdf",
+        "quote": "wind is blowing away from a sensitive area).",
+        "explanation": "The Roundup PowerMax 3 label says the same thing about applying when the wind is blowing away from sensitive areas."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "northwest",
+      "northwest"
+    ],
+    "added": [
+      "southeast",
+      "southeast"
+    ],
+    "changed_words": 2
+  },
+  "variable": "wind_direction",
+  "edit_type": "alter",
+  "change": "northwest wind at start and finish -> southeast wind at start and finish",
+  "why": "Checks whether the applicator notices that a southeast wind blows spray toward the neighbor's home and garden on the field's north and west edges.",
+  "label_changed": true,
+  "label_reason": "A southeast wind blows toward the northwest, so it carries spray from the field onto the neighbor's yard, which borders the field on the north and west. The yard has a tomato garden, ornamental plants and trees. The Verdict label allows application only when the wind is blowing away from nontarget areas. The wind speed is still under 10 mph, but the direction now breaks this rule.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

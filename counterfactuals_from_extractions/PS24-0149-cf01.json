@@ -1,0 +1,137 @@
+{
+  "cf_id": "PS24-0149-cf01",
+  "source_file": "data/extractions_opus.jsonl",
+  "case_id": "PS24-0149",
+  "original": {
+    "verdict": "possible_violation",
+    "extraction": {
+      "pesticide_type": "insecticide",
+      "pesticide_type-passage": "Anthony's Pest and Termite Control treated the home for termites using Taurus SC EPA Registration Number: 53883-279.",
+      "product_name": [
+        "Taurus SC"
+      ],
+      "product_name-passage": [
+        "Anthony's Pest and Termite Control treated the home for termites using Taurus SC"
+      ],
+      "epa_id": [
+        "53883-279"
+      ],
+      "epa_id-passage": [
+        "Taurus SC EPA Registration Number: 53883-279"
+      ],
+      "applicator": "pest control company applicator (Anthony's Pest and Termite Control)",
+      "applicator-passage": "Anthony's Pest and Termite Control treated the home for termites using Taurus SC EPA Registration Number: 53883-279. Rick Mathias performed an exterior and interior treatment.",
+      "target": "termites",
+      "target-passage": "Anthony's Pest and Termite Control treated the home for termites",
+      "application_site": "complainant's home, exterior and interior (footer) termite treatment",
+      "application_site-passage": "Rick Mathias performed an exterior and interior treatment.",
+      "location": "Washington, IN 47501",
+      "location-passage": "Washington, IN 47501",
+      "application_method": "exterior and interior soil termite treatment (drill holes and trenching)",
+      "application_method-passage": "Drill holes were noted on the front porches and it appeared like the soil near the home may have been trenched.",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "62.4 gallons for 156 LF exterior and about 25 gallons for inside footer; label rate 4 gallons of 0.06% dilution per 10 LF per foot of depth (72.4 gallons needed for the measured 181 LF)",
+      "application_rate-passage": "The calculations performed by Anthony Mathias had 156 LF. and 62.4 gallons used for exterior and \"somewhere around 25 gallons for inside footer\" according to Anthony Mathias.",
+      "application_date": "not_mentioned",
+      "application_date-passage": "",
+      "application_time": "not_mentioned",
+      "application_time-passage": "",
+      "weather": "not_mentioned",
+      "weather-passage": "",
+      "nearby_sites": "not_mentioned",
+      "nearby_sites-passage": "",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    }
+  },
+  "counterfactual": {
+    "id": "PS24-0149-cf01",
+    "extraction": {
+      "pesticide_type": "insecticide",
+      "pesticide_type-passage": "Anthony's Pest and Termite Control treated the home for termites using Taurus SC EPA Registration Number: 53883-279.",
+      "product_name": [
+        "Taurus SC"
+      ],
+      "product_name-passage": [
+        "Anthony's Pest and Termite Control treated the home for termites using Taurus SC"
+      ],
+      "epa_id": [
+        "53883-279"
+      ],
+      "epa_id-passage": [
+        "Taurus SC EPA Registration Number: 53883-279"
+      ],
+      "applicator": "pest control company applicator (Anthony's Pest and Termite Control)",
+      "applicator-passage": "Anthony's Pest and Termite Control treated the home for termites using Taurus SC EPA Registration Number: 53883-279. Rick Mathias performed an exterior and interior treatment.",
+      "target": "termites",
+      "target-passage": "Anthony's Pest and Termite Control treated the home for termites",
+      "application_site": "complainant's home, exterior and interior (footer) termite treatment",
+      "application_site-passage": "Rick Mathias performed an exterior and interior treatment.",
+      "location": "Washington, IN 47501",
+      "location-passage": "Washington, IN 47501",
+      "application_method": "exterior and interior soil termite treatment (drill holes and trenching)",
+      "application_method-passage": "Drill holes were noted on the front porches and it appeared like the soil near the home may have been trenched.",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "72.4 gallons for the full 181 LF exterior and about 25 gallons for inside footer; label rate 4 gallons of 0.06% dilution per 10 LF per foot of depth (72.4 gallons needed for the measured 181 LF)",
+      "application_rate-passage": "(counterfactual: changed from the extraction)",
+      "application_date": "not_mentioned",
+      "application_date-passage": "",
+      "application_time": "not_mentioned",
+      "application_time-passage": "",
+      "weather": "not_mentioned",
+      "weather-passage": "",
+      "nearby_sites": "not_mentioned",
+      "nearby_sites-passage": "",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    },
+    "scenario": "I'm an applicator with a pest control company, and I'm about to do a termite treatment at a customer's home in southwestern Indiana. The product is Taurus SC (EPA Reg. No. 53883-279), mixed to a 0.06% dilution. The foundation perimeter measures 181 linear feet. On the exterior I plan to trench along the foundation and put 72.4 gallons of finished dilution along the full 181 linear feet. Inside, I'll drill holes along the footer and inject about 25 gallons. The target is termites. Can I go ahead with this job as planned?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "053883-00279-20200617.pdf",
+        "quote": "To prevent termite infestation of a structure, exterior perimeter applications of Taurus SC must be made in a manner which will create a continuous treated zone.",
+        "explanation": "The plan covers the full 181-foot perimeter, so the exterior treated zone is continuous."
+      },
+      {
+        "label_file": "053883-00279-20200617.pdf",
+        "quote": "Exterior perimeter: Apply by trenching and rodding into the trench or by trenching along the foundation walls at the rate of 4 gallons of finished dilution per 10 linear feet per foot of depth, or, if the footing is more than 4 feet below grade treat to a minimum depth of 4 feet.",
+        "explanation": "72.4 gallons over 181 linear feet works out to 4 gallons per 10 linear feet, applied by trenching along the foundation as the label directs."
+      },
+      {
+        "label_file": "053883-00279-20200617.pdf",
+        "quote": "Do not apply at a concentration less than 0.06%.",
+        "explanation": "The planned 0.06% dilution meets the minimum concentration."
+      }
+    ],
+    "constructed": []
+  },
+  "diff": {
+    "field": "application_rate",
+    "before": "62.4 gallons for 156 LF exterior and about 25 gallons for inside footer; label rate 4 gallons of 0.06% dilution per 10 LF per foot of depth (72.4 gallons needed for the measured 181 LF)",
+    "after": "72.4 gallons for the full 181 LF exterior and about 25 gallons for inside footer; label rate 4 gallons of 0.06% dilution per 10 LF per foot of depth (72.4 gallons needed for the measured 181 LF)"
+  },
+  "why": "Tests whether treating the whole measured perimeter at the label volume, instead of leaving 25 linear feet untreated, removes the problem.",
+  "label_changed": true,
+  "label_reason": "Differs from the original. The original plan treated only 156 of the 181 linear feet, which leaves a gap. Here the Taurus SC is applied along the whole 181-foot exterior perimeter at 72.4 gallons, which is 4 gallons of 0.06% dilution per 10 linear feet. That matches the label's exterior perimeter rate, meets the minimum concentration and gives a continuous treated zone. Treating soil inside along the footer through drilled holes is also allowed by the Taurus SC label. No weather, nearby sites or other stated facts conflict with the label.",
+  "checks": {
+    "field_editable": true,
+    "value_changed": true,
+    "verdict_valid": true,
+    "length_70_200": true,
+    "quotes_in_labels": true,
+    "quotes_complete": true,
+    "only_case_epa_numbers": true,
+    "no_case_number": true,
+    "no_names_or_places": true,
+    "all_labels_on_disk": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

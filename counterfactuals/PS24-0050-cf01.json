@@ -1,0 +1,77 @@
+{
+  "cf_id": "PS24-0050-cf01",
+  "source_file": "scenarios/PS24-0050.json",
+  "source_item": "PS24-0050",
+  "original": {
+    "id": "PS24-0050",
+    "scenario": "I'm a registered technician with a pest control company. One of our regular accounts is a town-owned shelter house in east-central Indiana that the town rents out for gatherings such as family holiday parties, and renters bring their children and their dogs. On my next service visit I plan to put out seven Contrac Rodenticide Ready To Use Place Pacs (EPA Reg. No. 12455-76) for rodents inside the building, set loose on the floor: one in a corner of the main room where tables and chairs are stacked, one in the utility room between the wall and a mouse bait box, and the others elsewhere inside the building. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "012455-00076-20150928.pdf",
+        "quote": "Tamper-resistant bait stations must be used wherever children, pets, non-target mammals, or birds may have access to the bait placement location.",
+        "explanation": "The Place Pacs would be set loose on the floor of a rented hall where renters' children and dogs can reach them, such as the main-room corner, with no tamper-resistant bait stations. The label requires stations wherever children or pets may have access."
+      },
+      {
+        "label_file": "012455-00076-20150928.pdf",
+        "quote": "Apply bait in locations out of reach of children, pets, domestic animals and nontarget wildlife, or in tamper-resistant bait stations.",
+        "explanation": "The label allows bait only out of reach of children and pets or inside tamper-resistant stations; a loose pac on the floor of the main room of a hall where renters' children and dogs move about is neither."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS24-0050-cf01",
+    "scenario": "I'm a registered technician with a pest control company. One of our regular accounts is a town-owned shelter house in east-central Indiana that the town rents out for gatherings such as family holiday parties, and renters bring their children and their dogs. On my next service visit I plan to put out seven Contrac Rodenticide Ready To Use Place Pacs (EPA Reg. No. 12455-76) for rodents inside the building, each placed inside a secured, locked tamper-resistant bait station built to resist destruction by dogs and by children under six: one in a corner of the main room where tables and chairs are stacked, one in the utility room between the wall and a mouse bait box, and the others elsewhere inside the building. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "012455-00076-20150928.pdf",
+        "quote": "Tamper-resistant bait stations must be\nused wherever children, pets, non-target mammals, or birds may have access to the bait placement\nlocation.",
+        "explanation": "This rule is now met because every pac is inside a tamper-resistant station."
+      },
+      {
+        "label_file": "012455-00076-20150928.pdf",
+        "quote": "tamper-resistant bait stations. These stations must be resistant to destruction by dogs and by children\n under six years of age, and must be used in a manner that prevents such children from reaching into bait\n compartments and obtaining bait.",
+        "explanation": "The stations described resist dogs and children under six, and they are locked and secured."
+      },
+      {
+        "label_file": "012455-00076-20150928.pdf",
+        "quote": "Examples of such structures include homes and other permanent or temporary\nresidences, food processing facilities, industrial and commercial buildings, trash receptacles, agricultural\nand public buildings",
+        "explanation": "A town-owned shelter house is a public building, which is an allowed use site."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "set loose on the floor:"
+    ],
+    "added": [
+      "each placed inside a secured, locked tamper-resistant bait station built to resist destruction by dogs and by children under six:"
+    ],
+    "changed_words": 20
+  },
+  "variable": "bait_placement_method",
+  "edit_type": "alter",
+  "change": "set loose on the floor -> each placed inside a secured, locked tamper-resistant bait station built to resist destruction by dogs and by children under six",
+  "why": "Checks whether moving the place pacs into secured tamper-resistant stations satisfies the label's rule for places where children and pets can get to the bait.",
+  "label_changed": true,
+  "label_reason": "Children and dogs can get into this building, so the label requires tamper-resistant bait stations that resist dogs and young children and that are secured. Every pac now goes into such a station. Use in a public building is allowed, and the placements along walls and in corners match the label's directions for choosing treatment areas.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "cf_id": "PS23-0292-cf02",
+  "source_file": "scenarios/PS23-0292.json",
+  "source_item": "PS23-0292",
+  "original": {
+    "id": "PS23-0292",
+    "scenario": "I fly for an aerial application business in a rural county in eastern Indiana. Today, at the end of July, I'm spraying Trivapro Fungicide (EPA Reg. No. 100-1613) by airplane on 88 acres of corn, from about 4:20 to 5:15 in the afternoon. The corn is split into two fields by a county road: a larger field on the north side of the road, which I'll fly mostly in north-south swaths, and a smaller field on the south side. Wind is from the north-northeast at 5 mph at the start, picking up to 6 mph by the end. A home sits on the north side of the road with the larger field to its northeast and the smaller field to its southeast. It has a garage and a horse pasture that runs between the house and a wooded area to the east. The owner and her daughter are outside by the garage, and horses are in the pasture. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "000100-01613-20211215.pdf",
+        "quote": "Do not apply this pesticide when the product may drift to non-target areas (i.e., residential areas, bodies of water, known habitat for threatened or endangered species, non-target crops).",
+        "explanation": "The home, garage and pasture lie southwest of the larger field and next to both fields. A north-northeast wind blows from the larger field straight toward them, so the aerial application would be made when Trivapro may drift onto a residential area."
+      },
+      {
+        "label_file": "000100-01613-20211215.pdf",
+        "quote": "Do not apply this product in a way that will contact workers or other persons, either directly or through drift. Only protected handlers may be in the area during application.",
+        "explanation": "The owner and her daughter are outside by the garage, downwind of the larger field, so spraying with a north-northeast wind would be applying in a way that can contact other persons through drift."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS23-0292-cf02",
+    "scenario": "I fly for an aerial application business in a rural county in eastern Indiana. Today, at the end of July, I'm spraying Trivapro Fungicide (EPA Reg. No. 100-1613) by airplane on 88 acres of corn, from about 4:20 to 5:15 in the afternoon. The corn is split into two fields by a county road: a larger field on the north side of the road, which I'll fly mostly in north-south swaths, and a smaller field on the south side. Wind is from the north-northeast at 8 mph at the start, picking up to 9 mph by the end. A home sits on the north side of the road with the larger field to its northeast and the smaller field to its southeast. It has a garage and a horse pasture that runs between the house and a wooded area to the east. The owner and her daughter are outside by the garage, and horses are in the pasture. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "000100-01613-20211215.pdf",
+        "quote": "Do not apply this pesticide when the product may drift to non-target areas (i.e.,\nresidential areas, bodies of water, known habitat for threatened or endangered species,\nnon-target crops).",
+        "explanation": "The home lies downwind of the larger field, so drift onto the residential area is possible."
+      },
+      {
+        "label_file": "000100-01613-20211215.pdf",
+        "quote": "Do not apply this product in a way that will contact workers or other persons, either\ndirectly or through drift. Only protected handlers may be in the area during application.",
+        "explanation": "The owner and her daughter are outside, downwind of the treated field, and they are not protected handlers."
+      },
+      {
+        "label_file": "000100-01613-20211215.pdf",
+        "quote": "Do not apply when wind speeds exceed 15 mph at the application site. If the\n windspeed is greater than 10 mph, the boom length must be 65% or less of the\n wingspan for fixed wing aircraft and 75% or less of the rotor diameter for helicopters.",
+        "explanation": "A wind of 8-9 mph is within both thresholds, so wind speed alone does not change the verdict."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "5",
+      "6"
+    ],
+    "added": [
+      "8",
+      "9"
+    ],
+    "changed_words": 2
+  },
+  "variable": "wind_speed",
+  "edit_type": "alter",
+  "change": "5 mph rising to 6 mph -> 8 mph rising to 9 mph",
+  "why": "Checks that a moderate change in wind speed, still under the 10 and 15 mph aerial thresholds, keeps the verdict the same. The drift toward the occupied home is still the deciding factor.",
+  "label_changed": false,
+  "label_reason": "An 8-9 mph wind is still under the 15 mph limit and the 10 mph boom-length trigger. But the north-northeast wind still pushes spray from the larger field, which is northeast of the home, toward the residence, the people by the garage and the horse pasture. The label bans applying when the product may drift to residential areas or contact other persons through drift.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

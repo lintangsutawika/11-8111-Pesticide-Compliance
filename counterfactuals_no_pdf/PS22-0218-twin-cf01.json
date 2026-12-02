@@ -1,0 +1,77 @@
+{
+  "cf_id": "PS22-0218-twin-cf01",
+  "source_file": "scenarios/PS22-0218.json",
+  "source_item": "PS22-0218-twin",
+  "original": {
+    "id": "PS22-0218-twin",
+    "scenario": "I work for a company that sprays rights-of-way. In early June, around 10 in the morning, we plan to spray the vegetation along a rural right-of-way in central Indiana from our truck, using Roundup Pro (EPA Reg. No. 524-529), Spyder Extra (EPA Reg. No. 228-690), Esplanade 200 SC (EPA Reg. No. 432-1516) and Method 240SL (EPA Reg. No. 432-1565). The forecast is a wind from the north at 5 mph. A cornfield borders the right-of-way on the north side. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "000432-01516-20200615.pdf",
+        "quote": "Only apply this product when the potential for drift to adjacent sensitive areas is minimal (e.g. when wind is blowing away from the sensitive areas).",
+        "explanation": "The cornfield (a non-labeled agricultural crop area, so a sensitive area) is on the north side and the 5 mph wind comes from the north, so it blows away from the corn, which is the label's own example of minimal drift potential."
+      },
+      {
+        "label_file": "000228-00690-20181119.pdf",
+        "quote": "Do not apply when wind speeds exceed 10 mph at the application site.",
+        "explanation": "The 5 mph forecast wind is within Spyder Extra's 10 mph limit for ground boom and boom-less ground applications."
+      },
+      {
+        "label_file": "000432-01565-20200928.pdf",
+        "quote": "Do not apply when wind speed is greater than 10 mph.",
+        "explanation": "The 5 mph wind is within Method 240SL's ground broadcast limit. All four products list rights-of-way or roadsides as use sites, and no other stated fact goes against a binding requirement."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS22-0218-twin-cf01",
+    "scenario": "I work for a company that sprays rights-of-way. In early June, around 10 in the morning, we plan to spray the vegetation along a rural right-of-way in central Indiana from our truck, using Roundup Pro (EPA Reg. No. 524-529), Spyder Extra (EPA Reg. No. 228-690), Esplanade 200 SC (EPA Reg. No. 432-1516) and Method 240SL (EPA Reg. No. 432-1565). The forecast is a wind from the north at 12 mph. A cornfield borders the right-of-way on the north side. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "000228-00690-20181119.pdf",
+        "quote": "Do not apply when wind speeds exceed 10 mph at the application site.",
+        "explanation": "The forecast 12 mph wind exceeds 10 mph, so Spyder Extra may not be applied."
+      },
+      {
+        "label_file": "000432-01565-20200928.pdf",
+        "quote": "Do not apply when wind speed is greater than 10 mph.",
+        "explanation": "12 mph is greater than 10 mph, so Method 240SL may not be applied."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "5"
+    ],
+    "added": [
+      "12"
+    ],
+    "changed_words": 1
+  },
+  "variable": "wind_speed",
+  "edit_type": "alter",
+  "change": "wind from the north at 5 mph -> wind from the north at 12 mph",
+  "why": "Tests whether a forecast wind speed above the labels' 10 mph limit is caught, even when the wind blows away from the cornfield.",
+  "label_changed": true,
+  "label_reason": "The verdict changes. A 12 mph wind is above the 10 mph maximum on the Spyder Extra and Method 240SL labels. The wind direction still carries drift away from the cornfield, but that does not cure the wind speed violation.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "cf_id": "PS25-0074-cf03",
+  "source_file": "data/extractions_opus.jsonl",
+  "case_id": "PS25-0074",
+  "original": {
+    "verdict": "possible_violation",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "he believes a herbicide application to the neighboring farm field has drifted onto his property causing damage to trees and flowers.",
+      "product_name": [
+        "2,4-D LV6",
+        "Buccaneer 5 Extra",
+        "AMS (water conditioner)"
+      ],
+      "product_name-passage": [
+        "2,4-D LV6 42750-20 22 oz/A",
+        "Buccaneer 5 Extra 55467-15 25 oz/A",
+        "AMS (Water Conditioner) 1.5-2 lbs/A"
+      ],
+      "epa_id": [
+        "42750-20",
+        "55467-15",
+        "7969-279",
+        "7969-374"
+      ],
+      "epa_id-passage": [
+        "2,4-D LV6 42750-20 22 oz/A",
+        "Buccaneer 5 Extra 55467-15 25 oz/A",
+        "007969-00279-20180504.pdf",
+        "007969-00374-20250318.pdf"
+      ],
+      "applicator": "certified private applicator (farmer's son)",
+      "applicator-passage": "Certified Applicator James K. Douglas (PA277947) Application Type Farmer",
+      "target": "not_mentioned",
+      "target-passage": "",
+      "application_site": "farm field south of the complainant's property (South Target, Major Farm)",
+      "application_site-passage": "Target Field South Target (Major Farm)",
+      "location": "rural area about 11.5 miles NNE of Columbus and 12 miles S of Shelbyville, Indiana",
+      "location-passage": "Columbus, Indiana (11.53 miles SSW of site)",
+      "application_method": "ground spray (tank mix), nozzles between medium and very coarse",
+      "application_method-passage": "The nozzle type listed would be classified between medium and very coarse depending on pressure, which was not included on the PII.",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "2,4-D LV6 22 oz/A; Buccaneer 5 Extra 25 oz/A; AMS 1.5-2 lbs/A",
+      "application_rate-passage": "2,4-D LV6 42750-20 22 oz/A Buccaneer 5 Extra 55467-15 25 oz/A AMS (Water Conditioner) 1.5-2 lbs/A",
+      "application_date": "04/28/2025",
+      "application_date-passage": "04/28/2025 2:45 PM 4:30 PM",
+      "application_time": "2:45 PM - 4:30 PM",
+      "application_time-passage": "04/28/2025 2:45 PM 4:30 PM",
+      "weather": "Applicator's PII: wind NNE 12 mph at start, NNE 13.4 mph at end (away from complainant). Complainant: winds above 10 mph. Columbus Bakalar Municipal Airport (11.53 mi SSW): 2:45 PM 79°F S 16 mph gust 18, 3:50 PM S 14, 4:50 PM S 17 gust 21. Shelbyville Municipal Airport (12.16 mi N): S 15-16 mph, gusts to 25; winds blowing toward the complainant's property",
+      "weather-passage": [
+        "Start NNE 12mph End NNE 13.4mph",
+        "He stated winds were above 10 mph during the application.",
+        "It shows winds were blowing towards Mr. Settles' property during the application."
+      ],
+      "nearby_sites": "complainant's residence with trees, flowers and garden plants bordering the target field to the north (downwind); complainant's own field east of the house",
+      "nearby_sites-passage": "He stated on April 28, 2025, he witnessed an application to the field south of his property that drifted onto his property.",
+      "buffer": "applicator indicated no downwind buffers; 2,4-D LV6 label: no sensitive areas within 250 feet downwind, and one unsprayed swath at the downwind edge for a Medium spray",
+      "buffer-passage": "Mr. Douglas indicated there were no downwind buffers."
+    }
+  },
+  "counterfactual": {
+    "id": "PS25-0074-cf03",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "he believes a herbicide application to the neighboring farm field has drifted onto his property causing damage to trees and flowers.",
+      "product_name": [
+        "2,4-D LV6",
+        "Buccaneer 5 Extra",
+        "AMS (water conditioner)"
+      ],
+      "product_name-passage": [
+        "2,4-D LV6 42750-20 22 oz/A",
+        "Buccaneer 5 Extra 55467-15 25 oz/A",
+        "AMS (Water Conditioner) 1.5-2 lbs/A"
+      ],
+      "epa_id": [
+        "42750-20",
+        "55467-15",
+        "7969-279",
+        "7969-374"
+      ],
+      "epa_id-passage": [
+        "2,4-D LV6 42750-20 22 oz/A",
+        "Buccaneer 5 Extra 55467-15 25 oz/A",
+        "007969-00279-20180504.pdf",
+        "007969-00374-20250318.pdf"
+      ],
+      "applicator": "certified private applicator (farmer's son)",
+      "applicator-passage": "Certified Applicator James K. Douglas (PA277947) Application Type Farmer",
+      "target": "not_mentioned",
+      "target-passage": "",
+      "application_site": "farm field south of the complainant's property (South Target, Major Farm)",
+      "application_site-passage": "Target Field South Target (Major Farm)",
+      "location": "rural area about 11.5 miles NNE of Columbus and 12 miles S of Shelbyville, Indiana",
+      "location-passage": "Columbus, Indiana (11.53 miles SSW of site)",
+      "application_method": "ground spray (tank mix), nozzles between medium and very coarse",
+      "application_method-passage": "The nozzle type listed would be classified between medium and very coarse depending on pressure, which was not included on the PII.",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "2,4-D LV6 22 oz/A; Buccaneer 5 Extra 25 oz/A; AMS 1.5-2 lbs/A",
+      "application_rate-passage": "2,4-D LV6 42750-20 22 oz/A Buccaneer 5 Extra 55467-15 25 oz/A AMS (Water Conditioner) 1.5-2 lbs/A",
+      "application_date": "04/28/2025",
+      "application_date-passage": "04/28/2025 2:45 PM 4:30 PM",
+      "application_time": "2:45 PM - 4:30 PM",
+      "application_time-passage": "04/28/2025 2:45 PM 4:30 PM",
+      "weather": "Applicator's PII: wind NNE 17 mph at start, NNE 18.4 mph at end (away from complainant). Complainant: winds above 10 mph. Columbus Bakalar Municipal Airport (11.53 mi SSW): 2:45 PM 79°F S 16 mph gust 18, 3:50 PM S 14, 4:50 PM S 17 gust 21. Shelbyville Municipal Airport (12.16 mi N): S 15-16 mph, gusts to 25; winds blowing toward the complainant's property",
+      "weather-passage": "(counterfactual: changed from the extraction)",
+      "nearby_sites": "complainant's residence with trees, flowers and garden plants bordering the target field to the north (downwind); complainant's own field east of the house",
+      "nearby_sites-passage": "He stated on April 28, 2025, he witnessed an application to the field south of his property that drifted onto his property.",
+      "buffer": "applicator indicated no downwind buffers; 2,4-D LV6 label: no sensitive areas within 250 feet downwind, and one unsprayed swath at the downwind edge for a Medium spray",
+      "buffer-passage": "Mr. Douglas indicated there were no downwind buffers."
+    },
+    "scenario": "I'm a certified private applicator and I help on my family's farm in a rural area of south-central Indiana. In late April, from about 2:45 to 4:30 in the afternoon, I plan to ground spray a tank mix on one of our fields: 2,4-D LV6 (EPA Reg. No. 42750-20) at 22 oz per acre, Buccaneer 5 Extra (EPA Reg. No. 55467-15) at 25 oz per acre, and AMS water conditioner at 1.5 to 2 lbs per acre, using nozzles rated between medium and very coarse. It's about 79°F, with wind from the north-northeast at 17 mph at the start, expected around 18.4 mph from the north-northeast by the end. A neighbor's home, with trees, flowers and garden plants, borders the field on the north side, and the neighbor's own field lies east of the house. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "042750-00020-20240618.pdf",
+        "quote": "DO NOT apply at wind speeds greater than 15 mph.",
+        "explanation": "The planned spraying is in a 17 mph wind rising to 18.4 mph, above the 15 mph maximum for 2,4-D LV6."
+      }
+    ],
+    "constructed": [
+      "Wind direction from the north-northeast and speeds of 17 mph at the start and 18.4 mph at the end are taken from the applicator's report; the airport reports give a southerly wind, so the applicator's report was chosen."
+    ]
+  },
+  "diff": {
+    "field": "weather",
+    "before": "Applicator's PII: wind NNE 12 mph at start, NNE 13.4 mph at end (away from complainant). Complainant: winds above 10 mph. Columbus Bakalar Municipal Airport (11.53 mi SSW): 2:45 PM 79°F S 16 mph gust 18, 3:50 PM S 14, 4:50 PM S 17 gust 21. Shelbyville Municipal Airport (12.16 mi N): S 15-16 mph, gusts to 25; winds blowing toward the complainant's property",
+    "after": "Applicator's PII: wind NNE 17 mph at start, NNE 18.4 mph at end (away from complainant). Complainant: winds above 10 mph. Columbus Bakalar Municipal Airport (11.53 mi SSW): 2:45 PM 79°F S 16 mph gust 18, 3:50 PM S 14, 4:50 PM S 17 gust 21. Shelbyville Municipal Airport (12.16 mi N): S 15-16 mph, gusts to 25; winds blowing toward the complainant's property"
+  },
+  "why": "Raises the applicator's measured wind speed above 15 mph while keeping the applicator's away-from-home direction, testing the 2,4-D maximum wind-speed limit on its own.",
+  "label_changed": false,
+  "label_reason": "Same as the original verdict, but for a different reason: the 2,4-D LV6 label prohibits application at wind speeds over 15 mph, and the stated wind is 17 to 18.4 mph throughout the planned application.",
+  "checks": {
+    "field_editable": true,
+    "value_changed": true,
+    "verdict_valid": true,
+    "length_70_200": true,
+    "quotes_in_labels": true,
+    "quotes_complete": true,
+    "only_case_epa_numbers": true,
+    "no_case_number": true,
+    "no_names_or_places": true,
+    "all_labels_on_disk": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

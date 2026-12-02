@@ -1,0 +1,72 @@
+{
+  "cf_id": "PS23-0064-cf01",
+  "source_file": "scenarios/PS23-0064.json",
+  "source_item": "PS23-0064",
+  "original": {
+    "id": "PS23-0064",
+    "scenario": "I'm an applicator with a pest control company, and one of the accounts I service is a restaurant in central Indiana. On my next visit there I plan to hang one Nuvan ProStrips strip (EPA Reg. No. 5481-533, active ingredient dichlorvos) in the restaurant's mop room and leave it hanging there. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "005481-00533-20080116.pdf",
+        "quote": "Do not use in the food/feed processing or food/feed manufacturing or food/feed service establishments Non food/feed areas of these establishments where the product can be used are areas such as garbage rooms lavatories floor drains (to sewer) entries and vestibules offices locker rooms machine rooms boiler rooms utility equipment garages mop closets and product storage (after canning or bottling)",
+        "explanation": "Directions for Use: a restaurant is a food service establishment, and the label names mop closets among the non-food areas of these establishments where the product can be used. The item places one strip in the restaurant's mop room, which is a listed use site."
+      },
+      {
+        "label_file": "005481-00533-20080116.pdf",
+        "quote": "Do not use in kitchens restaurants or areas where food is prepared or served",
+        "explanation": "Precautionary statement barring the kitchen and the food preparation and serving areas of a restaurant. The mop room is not a kitchen or an area where food is prepared or served, and the Directions for Use expressly allow mop closets in food service establishments, so the planned placement stays within the label."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS23-0064-cf01",
+    "scenario": "I'm an applicator with a pest control company, and one of the accounts I service is a restaurant in central Indiana. On my next visit there I plan to hang one Nuvan ProStrips strip (EPA Reg. No. 5481-533, active ingredient dichlorvos) in the restaurant's kitchen and leave it hanging there. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "005481-00533-20080116.pdf",
+        "quote": "Do not use in kitchens restaurants or areas where food is prepared or served",
+        "explanation": "The kitchen is where the restaurant prepares food, so the label bars use there."
+      },
+      {
+        "label_file": "005481-00533-20080116.pdf",
+        "quote": "food/feed service establishments Non-food/feed areas of these establishments where the product can be",
+        "explanation": "In food service establishments, the label allows use only in non-food/feed areas. A kitchen is not one of them."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "mop room"
+    ],
+    "added": [
+      "kitchen"
+    ],
+    "changed_words": 2
+  },
+  "variable": "placement_location",
+  "edit_type": "alter",
+  "change": "restaurant's mop room -> restaurant's kitchen",
+  "why": "Checks whether moving the strip from a listed non-food area into the food preparation area changes the verdict.",
+  "label_changed": true,
+  "label_reason": "A mop closet is one of the non-food/feed areas the label allows. A restaurant kitchen is a place where food is prepared, and the label says not to use the product in kitchens, restaurants, or areas where food is prepared or served.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "cf_id": "PS23-0183-twin-cf02",
+  "source_file": "scenarios/PS23-0183.json",
+  "source_item": "PS23-0183-twin",
+  "original": {
+    "id": "PS23-0183-twin",
+    "scenario": "I farm a field in a rural county in southern Indiana, and I'm getting ready to spray it with Gramoxone 3LB (EPA Reg. No. 100-1652) to burn the field down ahead of planting. I hold a private applicator license, and I do all of the spraying on this field myself. I plan to go out in late May, between 10 and 11 in the morning. The wind is forecast out of the northeast at about 3 mph. My neighbor's bee hives sit just northeast of my field, over the property line. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "000100-01652-20220824.pdf",
+        "quote": "TO BE USED BY CERTIFIED APPLICATORS ONLY – NOT TO BE USED BY UNCERTIFIED PERSONS WORKING UNDER THE SUPERVISION OF A CERTIFIED APPLICATOR, EXCEPT THAT UNCERTIFIED PERSONS MAY TRANSPORT CONTAINERS AS PROVIDED UNDER DIRECTIONS FOR USE.",
+        "explanation": "The speaker now holds a private applicator license, so he is a certified applicator and satisfies this requirement limiting Gramoxone 3LB use to certified applicators. The product is labeled for preplant field applications, and the stated 3 mph wind is below the label's 10 mph limit at the application site, so nothing else in the plan goes against a binding label requirement."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS23-0183-twin-cf02",
+    "scenario": "I farm a field in a rural county in southern Indiana, and I'm getting ready to spray it with Gramoxone 3LB (EPA Reg. No. 100-1652) to burn the field down ahead of planting. I hold a commercial applicator license, and I do all of the spraying on this field myself. I plan to go out in late May, between 10 and 11 in the morning. The wind is forecast out of the northeast at about 3 mph. My neighbor's bee hives sit just northeast of my field, over the property line. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "000100-01652-20220824.pdf",
+        "quote": "TO BE USED BY CERTIFIED APPLICATORS ONLY",
+        "explanation": "A commercial applicator license holder who does the spraying personally is a certified applicator using the product, which satisfies this restriction."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "private"
+    ],
+    "added": [
+      "commercial"
+    ],
+    "changed_words": 1
+  },
+  "variable": "license_type",
+  "edit_type": "alter",
+  "change": "private applicator license -> commercial applicator license",
+  "why": "Tests that the verdict stays the same when the certification type changes but the person applying is still certified and does the spraying personally.",
+  "label_changed": false,
+  "label_reason": "The verdict does not change. The applicator is still certified and personally makes the application. Nothing in the saved label quotes is violated.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

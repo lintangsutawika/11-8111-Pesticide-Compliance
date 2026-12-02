@@ -1,0 +1,147 @@
+{
+  "cf_id": "PS24-0283-cf01",
+  "source_file": "data/extractions_opus.jsonl",
+  "case_id": "PS24-0283",
+  "original": {
+    "verdict": "possible_violation",
+    "extraction": {
+      "pesticide_type": "mix",
+      "pesticide_type-passage": "applied Lambda Cy EC (EPA reg: 70506-121, lambda-Cyhalothrin) and Veltyma (EPA reg:7969-409, AI: Pyraclostrobin and Mefentrifluconazole)",
+      "product_name": [
+        "Lambda Cy EC (lambda-cyhalothrin)",
+        "Veltyma (pyraclostrobin and mefentrifluconazole)"
+      ],
+      "product_name-passage": [
+        "Lambda Cy EC (EPA reg: 70506-121, lambda-Cyhalothrin)",
+        "Veltyma (EPA reg:7969-409, AI: Pyraclostrobin and Mefentrifluconazole)"
+      ],
+      "epa_id": [
+        "70506-121",
+        "7969-409"
+      ],
+      "epa_id-passage": [
+        "Lambda Cy EC (EPA reg: 70506-121, lambda-Cyhalothrin)",
+        "Veltyma (EPA reg:7969-409, AI: Pyraclostrobin and Mefentrifluconazole)"
+      ],
+      "applicator": "certified commercial applicator (aerial applicator, Parrish Aerial Services LLC)",
+      "applicator-passage": "Certified Applicator Stephen Ruark Application Type Commercial",
+      "target": "corn",
+      "target-passage": "making an application to the corn field adjacent to her property.",
+      "application_site": "corn field adjacent to the complainant's property (north, east and west of the residence)",
+      "application_site-passage": "The corn field in question was north, east, and west of the Dotson residence.",
+      "location": "Kewanna, IN 46939",
+      "location-passage": "Kewanna, IN 46939",
+      "application_method": "aerial (non-ULV)",
+      "application_method-passage": "Complainant stated an aerial application made to a field adjacent to their property on August 3rd or 4th, 2024, caused a fish kill in their pond.",
+      "equipment": "airplane",
+      "equipment-passage": "she saw a yellow plane with blue stripes making an application to the corn field adjacent to her property.",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "August 3, 2024",
+      "application_date-passage": "on August 3, between 9:30 and 10:30 AM",
+      "application_time": "9:30-10:30 AM",
+      "application_time-passage": "on August 3, between 9:30 and 10:30 AM",
+      "weather": "Applicator's records: wind 5 mph out of the southwest, partially toward the complainant's property",
+      "weather-passage": "The paperwork listed the wind was blowing 5 miles per hour out the southwest meaning the wind was only partially blowing toward the complainant's property.",
+      "nearby_sites": "complainant's quarter-acre farm pond about 15 feet from the edge of the treated corn field; complainant's residence surrounded by the field on the north, east and west",
+      "nearby_sites-passage": "The edge of the corn field was approximately 15 feet away from the pond's edge. Mrs. Dotson stated the pond was a quarter acre in size and only 15 feet deep.",
+      "buffer": "pond edge about 15 feet from the corn field edge; label requires no aerial application within 150 feet of aquatic habitats; applicator did not report leaving a buffer near the pond",
+      "buffer-passage": "The farm pond in question was only 15 feet away from the edge of the corn field."
+    }
+  },
+  "counterfactual": {
+    "id": "PS24-0283-cf01",
+    "extraction": {
+      "pesticide_type": "mix",
+      "pesticide_type-passage": "applied Lambda Cy EC (EPA reg: 70506-121, lambda-Cyhalothrin) and Veltyma (EPA reg:7969-409, AI: Pyraclostrobin and Mefentrifluconazole)",
+      "product_name": [
+        "Lambda Cy EC (lambda-cyhalothrin)",
+        "Veltyma (pyraclostrobin and mefentrifluconazole)"
+      ],
+      "product_name-passage": [
+        "Lambda Cy EC (EPA reg: 70506-121, lambda-Cyhalothrin)",
+        "Veltyma (EPA reg:7969-409, AI: Pyraclostrobin and Mefentrifluconazole)"
+      ],
+      "epa_id": [
+        "70506-121",
+        "7969-409"
+      ],
+      "epa_id-passage": [
+        "Lambda Cy EC (EPA reg: 70506-121, lambda-Cyhalothrin)",
+        "Veltyma (EPA reg:7969-409, AI: Pyraclostrobin and Mefentrifluconazole)"
+      ],
+      "applicator": "certified commercial applicator (aerial applicator, Parrish Aerial Services LLC)",
+      "applicator-passage": "Certified Applicator Stephen Ruark Application Type Commercial",
+      "target": "corn",
+      "target-passage": "making an application to the corn field adjacent to her property.",
+      "application_site": "corn field adjacent to the complainant's property (north, east and west of the residence)",
+      "application_site-passage": "The corn field in question was north, east, and west of the Dotson residence.",
+      "location": "Kewanna, IN 46939",
+      "location-passage": "Kewanna, IN 46939",
+      "application_method": "aerial (non-ULV)",
+      "application_method-passage": "Complainant stated an aerial application made to a field adjacent to their property on August 3rd or 4th, 2024, caused a fish kill in their pond.",
+      "equipment": "airplane",
+      "equipment-passage": "she saw a yellow plane with blue stripes making an application to the corn field adjacent to her property.",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "August 3, 2024",
+      "application_date-passage": "on August 3, between 9:30 and 10:30 AM",
+      "application_time": "9:30-10:30 AM",
+      "application_time-passage": "on August 3, between 9:30 and 10:30 AM",
+      "weather": "Applicator's records: wind 5 mph out of the southwest, partially toward the complainant's property",
+      "weather-passage": "The paperwork listed the wind was blowing 5 miles per hour out the southwest meaning the wind was only partially blowing toward the complainant's property.",
+      "nearby_sites": "complainant's quarter-acre farm pond about 15 feet from the edge of the treated corn field; complainant's residence surrounded by the field on the north, east and west",
+      "nearby_sites-passage": "The edge of the corn field was approximately 15 feet away from the pond's edge. Mrs. Dotson stated the pond was a quarter acre in size and only 15 feet deep.",
+      "buffer": "pond edge about 15 feet from the corn field edge; label requires no aerial application within 150 feet of aquatic habitats; applicator leaves an unsprayed buffer of 160 feet next to the pond",
+      "buffer-passage": "(counterfactual: changed from the extraction)"
+    },
+    "scenario": "I'm a certified commercial aerial applicator, and in early August I plan to fly a tank mix of Lambda Cy EC (EPA Reg. No. 70506-121) and Veltyma (EPA Reg. No. 7969-409) over a corn field in a rural part of northern Indiana. This is a conventional (non-ULV) aerial application from the airplane, running from about 9:30 to 10:30 in the morning. The forecast is a 5 mph wind out of the southwest. A neighboring home sits with the corn field wrapped around it on the north, east and west sides. The neighbor has a quarter-acre farm pond along the southwest edge of the field, about 15 feet from the field edge, and I'll leave a 160-foot strip of the field next to the pond unsprayed. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "070506-00121-20220214.pdf",
+        "quote": "Do not apply within 150 feet of aquatic habitats (such as, but not limited to, lakes, reservoirs, rivers, permanent streams, marshes, natural ponds, estuaries, and commercial fish ponds).",
+        "explanation": "This sentence is under 'Buffer Zone for Non-ULV Aerial Application'. The plan leaves 160 feet unsprayed next to the farm pond, so the non-ULV aerial application stays outside the 150-foot buffer."
+      },
+      {
+        "label_file": "070506-00121-20220214.pdf",
+        "quote": "Do not apply when the wind velocity exceeds 15 mph.",
+        "explanation": "The 5 mph southwest wind is within the Lambda Cy EC wind limit."
+      },
+      {
+        "label_file": "007969-00409-20201112.pdf",
+        "quote": "DO NOT apply if wind speed is 15 mph or more.",
+        "explanation": "The 5 mph wind is below the Veltyma 15 mph limit."
+      }
+    ],
+    "constructed": [
+      "pond location along the southwest edge of the field (upwind of a southwest wind) — the facts give only its distance from the field edge, not its direction"
+    ]
+  },
+  "diff": {
+    "field": "buffer",
+    "before": "pond edge about 15 feet from the corn field edge; label requires no aerial application within 150 feet of aquatic habitats; applicator did not report leaving a buffer near the pond",
+    "after": "pond edge about 15 feet from the corn field edge; label requires no aerial application within 150 feet of aquatic habitats; applicator leaves an unsprayed buffer of 160 feet next to the pond"
+  },
+  "why": "Tests whether leaving more than the 150-foot non-ULV aerial buffer next to the pond makes the aerial tank mix allowed, with the wind blowing from the pond toward the field.",
+  "label_changed": true,
+  "label_reason": "Differs from the original: the only binding problem in the original facts was spraying within 150 feet of the pond. Lambda Cy EC: the spray stays more than 150 feet from the pond, which meets its non-ULV aerial buffer; a 5 mph wind is under its 15 mph limit, and a southwest wind carries spray from the pond side toward the field. Veltyma: 5 mph is under its 15 mph limit, and its only aerial aquatic setback applies in New York State. Corn is a listed crop on both labels, and no rate is stated that could go over a maximum.",
+  "checks": {
+    "field_editable": true,
+    "value_changed": true,
+    "verdict_valid": true,
+    "length_70_200": true,
+    "quotes_in_labels": true,
+    "quotes_complete": true,
+    "only_case_epa_numbers": true,
+    "no_case_number": true,
+    "no_names_or_places": true,
+    "all_labels_on_disk": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

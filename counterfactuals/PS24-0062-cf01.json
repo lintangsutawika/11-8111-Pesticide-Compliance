@@ -1,0 +1,75 @@
+{
+  "cf_id": "PS24-0062-cf01",
+  "source_file": "scenarios/PS24-0062.json",
+  "source_item": "PS24-0062",
+  "original": {
+    "id": "PS24-0062",
+    "scenario": "I'm an applicator with a tree service company, working under a certified supervisor. In early April a utility right-of-way is being cleared for new high-power electrical lines through a residential neighborhood in a city in northern Indiana. I plan to do a cut-stump treatment on the stumps of the trees cut in the right-of-way, using a custom blend of Garlon 4 Ultra (EPA Reg. No. 62719-527), Milestone 6 (EPA Reg. No. 62719-519) and Stalker (EPA Reg. No. 241-398). The utility has marked the right-of-way boundaries. Homes sit across the street from the right-of-way, and there is a creek with wetlands beside it and a public park in the area. Is this OK under the labels?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "062719-00527-20190923.pdf",
+        "quote": "Individual plant treatments such as basal bark and cut surface applications may be used on any use site listed on this label at a maximum use rate of 8 quarts of GF-1529 (8 lb ae of triclopyr) per acre.",
+        "explanation": "Garlon 4 Ultra (GF-1529) lists electrical power and utility rights-of-way among its use sites, so a cut-surface (cut-stump) treatment in the stated utility right-of-way is allowed; no rate is stated that could exceed the maximum."
+      },
+      {
+        "label_file": "062719-00519-20210204.pdf",
+        "quote": "Apply Milestone as a 10% dilution v/v in water, by spraying or painting all the exposed cambium layer on the freshly cut surface.",
+        "explanation": "Milestone's directions include a cut-stump treatment, and its listed non-crop sites include electric power and utility rights-of-way, matching the planned treatment of cut stumps in the utility right-of-way."
+      },
+      {
+        "label_file": "000241-00398-20110428.pdf",
+        "quote": "Spray or brush the Stalker solution onto the cambium area of the freshly cut stump surface.",
+        "explanation": "Stalker is directed for cut-stump treatments, may be mixed with Garlon 4 for them, and lists utility rights-of-way among its noncropland sites. Nothing stated places the stumps in water, and the label's wind limits apply to aerial and ground boom sprays, not to this treatment."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS24-0062-cf01",
+    "scenario": "I'm an applicator with a tree service company, working under a certified supervisor. In early April a utility right-of-way is being cleared for new high-power electrical lines through a residential neighborhood in a city in northern Indiana. I plan to do a cut-stump treatment on the stumps of the trees cut in the right-of-way, using a custom blend of Garlon 4 Ultra (EPA Reg. No. 62719-527), Milestone 6 (EPA Reg. No. 62719-519) and Stalker (EPA Reg. No. 241-398). The utility has marked the right-of-way boundaries. Homes sit across the street from the right-of-way, and there is a creek with wetlands beside it and a public park in the area. Some of the stumps I plan to treat are in the wetland, which has standing water around them right now. Is this OK under the labels?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "062719-00527-20190923.pdf",
+        "quote": "This pesticide is toxic to fish. Do not apply directly to water, to areas where surface water is present, or to",
+        "explanation": "The wetland stumps have surface water around them, so the Garlon 4 Ultra part of the blend would be applied where surface water is present."
+      },
+      {
+        "label_file": "000241-00398-20110428.pdf",
+        "quote": "also permissible to treat marshes, swamps, and bogs after",
+        "explanation": "Stalker allows wetland treatment only after the water has receded (the label goes on with 'water has receded'). This wetland still has standing water."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [],
+    "added": [
+      "Some of the stumps I plan to treat are in the wetland, which has standing water around them right now."
+    ],
+    "changed_words": 20
+  },
+  "variable": "stumps_in_standing_water",
+  "edit_type": "add",
+  "change": "creek and wetlands beside the right-of-way -> some of the stumps to be treated are in the wetland, which currently has standing water around them",
+  "why": "Tests whether the planned cut-stump treatment is in an area where surface water is present, which the Garlon 4 Ultra and Stalker labels prohibit.",
+  "label_changed": true,
+  "label_reason": "Treating stumps that sit in standing wetland water means applying to an area where surface water is present. Garlon 4 Ultra and Stalker both prohibit that. Stalker allows treatment of marshes, swamps and bogs only after the water has receded.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

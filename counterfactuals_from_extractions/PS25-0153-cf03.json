@@ -1,0 +1,140 @@
+{
+  "cf_id": "PS25-0153-cf03",
+  "source_file": "data/extractions_opus.jsonl",
+  "case_id": "PS25-0153",
+  "original": {
+    "verdict": "proceed",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "I responded to a complaint of possible herbicide drift from an application to an agricultural field to the garden on the property of James Griffith.",
+      "product_name": [
+        "Paraquat 43.2% SL (paraquat)",
+        "Strategy (clomazone and ethalfluralin)"
+      ],
+      "product_name-passage": [
+        "Paraquat 43.2% SL EPA Reg#85678-58, active ingredient paraquat",
+        "Strategy EPA Reg#34704-836, active ingredients clomazone and ethalfluralin"
+      ],
+      "epa_id": [
+        "85678-58",
+        "34704-836"
+      ],
+      "epa_id-passage": [
+        "Paraquat 43.2% SL EPA Reg#85678-58",
+        "Strategy EPA Reg#34704-836"
+      ],
+      "applicator": "farmer who farms the adjacent field",
+      "applicator-passage": "He confirmed he farms the field adjacent to the Griffith garden and he sprayed it the first week of June with Gramoxone and Strategy when pumpkins were planted.",
+      "target": "pumpkins (weeds in the field at planting)",
+      "target-passage": "I obtained application information from Dean Stumler who confirmed he sprayed the field when pumpkins were planted.",
+      "application_site": "agricultural field planted to pumpkins, adjacent to and west of the complainant's garden",
+      "application_site-passage": "The large target field bordered the Griffith property and garden to the west; a strip of standing rye was left along the edge of the field.",
+      "location": "south side of SR150 east of Hardinsburg, Washington County",
+      "location-passage": "I later met him at the garden plot on the south side of SR150 east of Hardinsburg in Washington County.",
+      "application_method": "not_mentioned",
+      "application_method-passage": "",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "June 4",
+      "application_date-passage": "The information indicated Mr. Stumler sprayed the field adjacent to the garden on June 4 with a tank mix containing the following:",
+      "application_time": "6pm-10pm; around 9-9:30pm near the garden",
+      "application_time-passage": "The application time was reportedly from 6pm-10pm. Multiple large fields were sprayed during that time frame. Since that was a 4-hour window, I contacted Mr. Stumler to ask approximately what time he was spraying near the adjacent garden. He replied it was around 9-930pm.",
+      "weather": "wind from the southeast, blowing away from the garden, at 4 mph at the start of the application",
+      "weather-passage": "Winds were reportedly from the southeast, blowing away from the garden, at 4mph at the start of the application.",
+      "nearby_sites": "complainant's vegetable garden (tomatoes, eggplant, potato, green bean, zucchini) adjacent to and east of the field",
+      "nearby_sites-passage": "The large target field bordered the Griffith property and garden to the west",
+      "buffer": "applicator stated he left a 10-foot buffer, including standing rye, along the field edge next to the garden",
+      "buffer-passage": "Mr. Stumler reported he left a 10-foot buffer, which included standing rye, along the edge of the field and that he made the application when winds were blowing away from the garden."
+    }
+  },
+  "counterfactual": {
+    "id": "PS25-0153-cf03",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "I responded to a complaint of possible herbicide drift from an application to an agricultural field to the garden on the property of James Griffith.",
+      "product_name": [
+        "Paraquat 43.2% SL (paraquat)",
+        "Strategy (clomazone and ethalfluralin)"
+      ],
+      "product_name-passage": [
+        "Paraquat 43.2% SL EPA Reg#85678-58, active ingredient paraquat",
+        "Strategy EPA Reg#34704-836, active ingredients clomazone and ethalfluralin"
+      ],
+      "epa_id": [
+        "85678-58",
+        "34704-836"
+      ],
+      "epa_id-passage": [
+        "Paraquat 43.2% SL EPA Reg#85678-58",
+        "Strategy EPA Reg#34704-836"
+      ],
+      "applicator": "farmer who farms the adjacent field",
+      "applicator-passage": "He confirmed he farms the field adjacent to the Griffith garden and he sprayed it the first week of June with Gramoxone and Strategy when pumpkins were planted.",
+      "target": "pumpkins (weeds in the field at planting)",
+      "target-passage": "I obtained application information from Dean Stumler who confirmed he sprayed the field when pumpkins were planted.",
+      "application_site": "agricultural field planted to pumpkins, adjacent to and west of the complainant's garden",
+      "application_site-passage": "The large target field bordered the Griffith property and garden to the west; a strip of standing rye was left along the edge of the field.",
+      "location": "south side of SR150 east of Hardinsburg, Washington County",
+      "location-passage": "I later met him at the garden plot on the south side of SR150 east of Hardinsburg in Washington County.",
+      "application_method": "not_mentioned",
+      "application_method-passage": "",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "June 4",
+      "application_date-passage": "The information indicated Mr. Stumler sprayed the field adjacent to the garden on June 4 with a tank mix containing the following:",
+      "application_time": "6pm-10pm; around 9-9:30pm near the garden",
+      "application_time-passage": "The application time was reportedly from 6pm-10pm. Multiple large fields were sprayed during that time frame. Since that was a 4-hour window, I contacted Mr. Stumler to ask approximately what time he was spraying near the adjacent garden. He replied it was around 9-930pm.",
+      "weather": "wind from the southeast, blowing away from the garden, at 14 mph at the start of the application",
+      "weather-passage": "(counterfactual: changed from the extraction)",
+      "nearby_sites": "complainant's vegetable garden (tomatoes, eggplant, potato, green bean, zucchini) adjacent to and east of the field",
+      "nearby_sites-passage": "The large target field bordered the Griffith property and garden to the west",
+      "buffer": "applicator stated he left a 10-foot buffer, including standing rye, along the field edge next to the garden",
+      "buffer-passage": "Mr. Stumler reported he left a 10-foot buffer, which included standing rye, along the edge of the field and that he made the application when winds were blowing away from the garden."
+    },
+    "scenario": "I farm the field next to my neighbor's place along a state highway in a rural part of southern Indiana, and I'm getting my pumpkin field planted in early June. At planting I plan to spray for weeds with Paraquat 43.2% SL (EPA Reg. No. 85678-58) and Strategy (EPA Reg. No. 34704-836). I'll be spraying from about 6 pm until 10 pm, and I expect to reach the part of the field next to the garden around 9 to 9:30 pm. The wind is from the southeast at about 14 mph, blowing away from the garden. My neighbor's vegetable garden, with tomatoes, eggplant, potato, green beans and zucchini, is right next to the field on its east side. Along that edge I'm leaving a 10-foot buffer that includes standing rye. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "034704-00836-20240927.pdf",
+        "quote": "Do not apply when wind speeds exceed 10 miles per hour at the application site.",
+        "explanation": "This statement is in Strategy's Mandatory Spray Drift Management section for ground boom applications. The planned 14 mph wind exceeds the limit."
+      },
+      {
+        "label_file": "085678-00058-20220824.pdf",
+        "quote": "Do not apply when wind speeds exceed 10 miles per hour at the application site.",
+        "explanation": "This statement is in Paraquat's ground boom mandatory drift section, and the label's aerial section sets the same 10 mph limit. The planned 14 mph wind exceeds it."
+      }
+    ],
+    "constructed": []
+  },
+  "diff": {
+    "field": "weather",
+    "before": "wind from the southeast, blowing away from the garden, at 4 mph at the start of the application",
+    "after": "wind from the southeast, blowing away from the garden, at 14 mph at the start of the application"
+  },
+  "why": "Tests the binding 10 mph maximum wind speed on both labels.",
+  "label_changed": true,
+  "label_reason": "A 14 mph wind is above the 10 mph maximum on both labels, so the verdict changes from proceed to possible_violation even though the wind blows away from the garden. Strategy may not be applied aerially, so its application here is a ground application. Paraquat sets the same 10 mph limit for both aerial and ground boom application.",
+  "checks": {
+    "field_editable": true,
+    "value_changed": true,
+    "verdict_valid": true,
+    "length_70_200": true,
+    "quotes_in_labels": true,
+    "quotes_complete": true,
+    "only_case_epa_numbers": true,
+    "no_case_number": true,
+    "no_names_or_places": true,
+    "all_labels_on_disk": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "cf_id": "PS23-0184-cf02",
+  "source_file": "data/extractions_opus.jsonl",
+  "case_id": "PS23-0184",
+  "original": {
+    "verdict": "possible_violation",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "I responded to a complaint of off-target herbicide movement from a roadside right-of-way application to soybean fields farmed by Brad Logue.",
+      "product_name": [
+        "Method 240SL (aminocyclopyrachlor)",
+        "Escort (metsulfuron methyl)"
+      ],
+      "product_name-passage": [
+        "Method 240SL (EPA Reg#432-1565), active ingredient aminocyclopyrachlor",
+        "Escort (EPA Reg#432-1549), active ingredient metsulfuron methyl"
+      ],
+      "epa_id": [
+        "432-1565",
+        "432-1549",
+        "62719-519"
+      ],
+      "epa_id-passage": [
+        "Method 240SL (EPA Reg#432-1565)",
+        "Escort (EPA Reg#432-1549)",
+        "062719-00519-20210204.pdf"
+      ],
+      "applicator": "certified commercial applicator (roadside contractor for INDOT)",
+      "applicator-passage": "I received the application records which indicated Certified Applicator Joseph Hicks sprayed the roadsides adjacent to the Logue fields",
+      "target": "roadside vegetation on the right-of-way",
+      "target-passage": "Mr. Kraushar who confirmed Deangelo Contracting Services (DCS) was contracted for roadside herbicide applications for INDOT.",
+      "application_site": "roadside right-of-way shoulders along US Highway 27 adjacent to soybean fields",
+      "application_site-passage": "sprayed the roadsides adjacent to the Logue fields in the afternoon of May 3",
+      "location": "US Highway 27 between Salem Road and Sanford Road, Union County",
+      "location-passage": "we met at the fields along US Highway 27 between Salem Road and Sanford Road in Union County.",
+      "application_method": "right-of-way spraying (tank mix)",
+      "application_method-passage": "I responded to a complaint of off-target herbicide movement from a roadside right-of-way application",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "May 3 (2023)",
+      "application_date-passage": "He indicated the roadsides at the site were sprayed May 3",
+      "application_time": "afternoon",
+      "application_time-passage": "in the afternoon of May 3",
+      "weather": "not_mentioned",
+      "weather-passage": "",
+      "nearby_sites": "complainant's soybean fields on both sides of the highway, adjacent to the roadside shoulders, with low areas that receive runoff from the road",
+      "nearby_sites-passage": "We looked at the two fields, one on each side of the road, in which he reported having runoff issues previously.",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    }
+  },
+  "counterfactual": {
+    "id": "PS23-0184-cf02",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "I responded to a complaint of off-target herbicide movement from a roadside right-of-way application to soybean fields farmed by Brad Logue.",
+      "product_name": [
+        "Method 240SL (aminocyclopyrachlor)",
+        "Escort (metsulfuron methyl)"
+      ],
+      "product_name-passage": [
+        "Method 240SL (EPA Reg#432-1565), active ingredient aminocyclopyrachlor",
+        "Escort (EPA Reg#432-1549), active ingredient metsulfuron methyl"
+      ],
+      "epa_id": [
+        "432-1565",
+        "432-1549",
+        "62719-519"
+      ],
+      "epa_id-passage": [
+        "Method 240SL (EPA Reg#432-1565)",
+        "Escort (EPA Reg#432-1549)",
+        "062719-00519-20210204.pdf"
+      ],
+      "applicator": "certified commercial applicator (roadside contractor for INDOT)",
+      "applicator-passage": "I received the application records which indicated Certified Applicator Joseph Hicks sprayed the roadsides adjacent to the Logue fields",
+      "target": "roadside vegetation on the right-of-way",
+      "target-passage": "Mr. Kraushar who confirmed Deangelo Contracting Services (DCS) was contracted for roadside herbicide applications for INDOT.",
+      "application_site": "roadside right-of-way shoulders along US Highway 27 adjacent to soybean fields",
+      "application_site-passage": "sprayed the roadsides adjacent to the Logue fields in the afternoon of May 3",
+      "location": "US Highway 27 between Salem Road and Sanford Road, Union County",
+      "location-passage": "we met at the fields along US Highway 27 between Salem Road and Sanford Road in Union County.",
+      "application_method": "right-of-way spraying (tank mix)",
+      "application_method-passage": "I responded to a complaint of off-target herbicide movement from a roadside right-of-way application",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "May 3 (2023)",
+      "application_date-passage": "He indicated the roadsides at the site were sprayed May 3",
+      "application_time": "afternoon",
+      "application_time-passage": "in the afternoon of May 3",
+      "weather": "wind 15 mph",
+      "weather-passage": "(counterfactual: changed from the extraction)",
+      "nearby_sites": "complainant's soybean fields on both sides of the highway, adjacent to the roadside shoulders, with low areas that receive runoff from the road",
+      "nearby_sites-passage": "We looked at the two fields, one on each side of the road, in which he reported having runoff issues previously.",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    },
+    "scenario": "I'm a certified commercial applicator working as a roadside contractor for the state highway department. This afternoon in early May I plan to spray a tank mix of Method 240SL (EPA Reg. No. 432-1565) and Escort (EPA Reg. No. 432-1549) on roadside vegetation along the right-of-way shoulders of a U.S. highway in a rural county in eastern Indiana. The wind is forecast at 15 mph this afternoon. This stretch of highway runs north–south, and soybean fields border the shoulders on both the east and west sides, with low areas in the fields that take runoff from the road. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "000432-01549-20210224.pdf",
+        "quote": "Do not apply when wind speeds exceed 10 miles per hour at the application site.",
+        "explanation": "This bullet appears under Escort XP's Aerial, Ground Boom and Boom-less Ground application headings. Whatever equipment is used, the planned 15 mph wind is above the limit."
+      },
+      {
+        "label_file": "000432-01565-20221028.pdf",
+        "quote": "Do not make applications when circumstances favor movement from treatment site.",
+        "explanation": "The soybean fields next to the shoulders have low areas that take runoff from the road, so circumstances favor Method 240SL moving off the treated shoulders onto the crop."
+      }
+    ],
+    "constructed": [
+      "Highway runs north–south so the soybean fields lie east and west of the shoulders — the facts say only 'both sides of the highway'"
+    ]
+  },
+  "diff": {
+    "field": "weather",
+    "before": "not_mentioned",
+    "after": "wind 15 mph"
+  },
+  "why": "Tests the binding 10 mph wind-speed limit while keeping the original soybean-field surroundings.",
+  "label_changed": false,
+  "label_reason": "Same as the original verdict. A 15 mph wind is above the 10 mph maximum that Escort XP sets under each of its application methods. The Method 240SL label sets the same 10 mph limit for ground broadcast applications. On top of this, the soybean fields with low areas taking road runoff are a situation in which Method forbids application.",
+  "checks": {
+    "field_editable": true,
+    "value_changed": true,
+    "verdict_valid": true,
+    "length_70_200": true,
+    "quotes_in_labels": true,
+    "quotes_complete": true,
+    "only_case_epa_numbers": true,
+    "no_case_number": true,
+    "no_names_or_places": true,
+    "all_labels_on_disk": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

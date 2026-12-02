@@ -1,0 +1,67 @@
+{
+  "cf_id": "PS24-0035-twin-cf02",
+  "source_file": "scenarios/PS24-0035.json",
+  "source_item": "PS24-0035-twin",
+  "original": {
+    "id": "PS24-0035-twin",
+    "scenario": "I farm in central Indiana and hold a private applicator license. In late May I'm going to spray one of our farm fields with a tank mix of Helmet Maxx (EPA Reg. No. 74530-99) at 2 qts/acre and Credit 5.4 (EPA Reg. No. 71368-126) at 32 oz/acre, with 3 Pointer at 1 qt per 100 gallons and In the Trenches at 8 oz/acre. I plan to spray from 5:30 to 7:00 in the evening. The forecast is 80°F with a 5 mph north wind at the start and the same at the end. The neighbor's property along the south side of the field has a commercial garden with tomatoes, beets and strawberries. Is this OK under the labels?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "074530-00099-20230126.pdf",
+        "quote": "Apply this product only when the potential for drift to adjacent sensitive areas (e.g., residential areas, bodies of water, known habitat for threatened or endangered species, non-target crops) is minimal (e.g., when wind is blowing away from the sensitive areas).",
+        "explanation": "Helmet Maxx may be applied only when drift potential to adjacent sensitive areas is minimal, as when the wind blows away from them. A north wind blows from the field directly toward the neighbor's commercial garden of tomatoes, beets and strawberries along the south side, an adjacent non-target crop, so the condition is not met."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS24-0035-twin-cf02",
+    "scenario": "I farm in central Indiana and hold a private applicator license. In late May I'm going to spray one of our farm fields with a tank mix of Helmet Maxx (EPA Reg. No. 74530-99) at 2 qts/acre and Credit 5.4 (EPA Reg. No. 71368-126) at 32 oz/acre, with 3 Pointer at 1 qt per 100 gallons and In the Trenches at 8 oz/acre. I plan to spray from 5:30 to 7:00 in the evening. The forecast is 80°F with a 8 mph north wind at the start and the same at the end. The neighbor's property along the south side of the field has a commercial garden with tomatoes, beets and strawberries. Is this OK under the labels?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "074530-00099-20230126.pdf",
+        "quote": "Apply this product only when the potential for drift to adjacent sensitive areas (e.g., residential areas,",
+        "explanation": "The wind blows toward the non-target garden crops, which goes against this rule."
+      },
+      {
+        "label_file": "074530-00099-20230126.pdf",
+        "quote": "x Avoid drift onto adjacent crops and non-target areas.",
+        "explanation": "The adjacent tomatoes, beets and strawberries are downwind."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "5"
+    ],
+    "added": [
+      "8"
+    ],
+    "changed_words": 1
+  },
+  "variable": "wind_speed",
+  "edit_type": "alter",
+  "change": "5 mph north wind -> 8 mph north wind",
+  "why": "Changes the wind speed but keeps it under the 10 mph cap. The wind still blows toward the garden, so the verdict stays the same.",
+  "label_changed": false,
+  "label_reason": "8 mph does not break the 10 mph limit. But a north wind still carries spray south toward the commercial garden, so drift potential to the sensitive non-target crops is not minimal.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

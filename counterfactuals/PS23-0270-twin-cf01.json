@@ -1,0 +1,84 @@
+{
+  "cf_id": "PS23-0270-twin-cf01",
+  "source_file": "scenarios/PS23-0270.json",
+  "source_item": "PS23-0270-twin",
+  "original": {
+    "id": "PS23-0270-twin",
+    "scenario": "I'm a certified applicator with a commercial vegetation management company, and the county has contracted us to spray weeds on the banks of a county drainage ditch in a rural part of central Indiana. The county right-of-way runs 75 feet from the top of the ditch. The mix is Triclopyr 3 (EPA Reg. No. 81927-13) at 3%, with Liberate drift retardant at 1.5 pt per 50 gallons and Lesco Tracker dye at 23 to 30 oz per 50 gallons. We'll spray in mid-June from mid-morning into the afternoon. The forecast is 74°F with a 5 mph north wind at the start and 77°F with a 5 mph north wind by the end. The ditch runs east to west, and a field of Plenish soybeans lies along its south side. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "081927-00013-20230627.pdf",
+        "quote": "Do not make direct applications or allow spray mists to drift onto cotton; grapes; soybeans; tobacco; vegetable crops; flowers; ornamental shrubs or trees; or other desirable broadleaf plants.",
+        "explanation": "This is a Use Restriction on the Triclopyr 3 label. A north wind carries spray mist from the ditch bank directly onto the soybean field that lies along the south side of the ditch, so spraying in that wind would allow mist to drift onto soybeans, which the label prohibits."
+      },
+      {
+        "label_file": "081927-00013-20230627.pdf",
+        "quote": "Sensitive Areas: The pesticide should only be applied when the potential for drift to adjacent sensitive areas (e.g., residential areas, bodies of water, known habitat for threatened or endangered species, nontarget crops) is minimal (e.g., when wind is blowing away from the sensitive areas).",
+        "explanation": "The label's spray drift section confirms how the restriction is read: drift potential to an adjacent nontarget crop is minimal when the wind blows away from it. Here the wind blows toward the adjacent soybeans, the opposite case."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS23-0270-twin-cf01",
+    "scenario": "I'm a certified applicator with a commercial vegetation management company, and the county has contracted us to spray weeds on the banks of a county drainage ditch in a rural part of central Indiana. The county right-of-way runs 75 feet from the top of the ditch. The mix is Triclopyr 3 (EPA Reg. No. 81927-13) at 3%, with Liberate drift retardant at 1.5 pt per 50 gallons and Lesco Tracker dye at 23 to 30 oz per 50 gallons. We'll spray in mid-June from mid-morning into the afternoon. The forecast is 74°F with a 5 mph south wind at the start and 77°F with a 5 mph south wind by the end. The ditch runs east to west, and a field of Plenish soybeans lies along its south side. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "081927-00013-20230627.pdf",
+        "quote": "It is permissible to treat non-irrigation ditch banks, seasonally dry wetlands (such as flood plains, deltas, marshes, swamps, or bogs) and transitional areas between upland and lowland sites.",
+        "explanation": "The label covers the site, a county drainage ditch bank."
+      },
+      {
+        "label_file": "081927-00013-20230627.pdf",
+        "quote": "Sensitive Areas: The pesticide should only be applied when the potential for drift to adjacent sensitive areas (e.g., residential areas, bodies of water, known habitat for threatened or endangered species, non-",
+        "explanation": "The soybeans are a nontarget crop. With a south wind blowing away from them, drift potential is minimal."
+      },
+      {
+        "label_file": "081927-00013-20230627.pdf",
+        "quote": "Wind: Drift potential is lowest between wind speeds of 2-10 mph.",
+        "explanation": "5 mph is inside the label's preferred wind range."
+      },
+      {
+        "label_file": "081927-00013-20230627.pdf",
+        "quote": "For control of woody plants, apply Alligare Triclopyr 3 at 1 to 3 gallons per 100 gallons of spray solution.",
+        "explanation": "A 3% mix is within the labeled concentration."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "north",
+      "north"
+    ],
+    "added": [
+      "south",
+      "south"
+    ],
+    "changed_words": 2
+  },
+  "variable": "wind_direction",
+  "edit_type": "alter",
+  "change": "5 mph north wind at start and end -> 5 mph south wind at start and end (blowing north, away from the soybean field on the south side)",
+  "why": "Checks whether the verdict depends on wind carrying spray toward the soybeans. A south wind pushes drift away from the soybeans, which the label gives as its example of minimal drift potential.",
+  "label_changed": true,
+  "label_reason": "The label allows treating non-irrigation ditch banks. The soybean restriction is about direct application or drift. A south wind blows away from the soybeans to the south, and the label's Sensitive Areas guidance names wind blowing away from sensitive areas as its example of minimal drift potential. At 5 mph the wind is inside the label's preferred 2-10 mph range. The 3% mix is within the label's high-volume foliage rate of 1 to 3 gallons per 100 gallons.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

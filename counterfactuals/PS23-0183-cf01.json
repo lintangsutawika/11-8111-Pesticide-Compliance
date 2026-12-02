@@ -1,0 +1,83 @@
+{
+  "cf_id": "PS23-0183-cf01",
+  "source_file": "scenarios/PS23-0183.json",
+  "source_item": "PS23-0183",
+  "original": {
+    "id": "PS23-0183",
+    "scenario": "I farm a field in a rural county in southern Indiana, and I'm getting ready to spray it with Gramoxone 3LB (EPA Reg. No. 100-1652) to burn the field down ahead of planting. I don't hold a certified applicator license, but I do all of the spraying on this field myself. I plan to go out in late May, between 10 and 11 in the morning. The wind is forecast out of the northeast at about 3 mph. My neighbor's bee hives sit just northeast of my field, over the property line. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "000100-01652-20220824.pdf",
+        "quote": "TO BE USED BY CERTIFIED APPLICATORS ONLY – NOT TO BE USED BY UNCERTIFIED PERSONS WORKING UNDER THE SUPERVISION OF A CERTIFIED APPLICATOR, EXCEPT THAT UNCERTIFIED PERSONS MAY TRANSPORT CONTAINERS AS PROVIDED UNDER DIRECTIONS FOR USE.",
+        "explanation": "The item states the speaker does not hold a certified applicator license yet plans to apply Gramoxone 3LB himself. This front-panel requirement limits use of the product to certified applicators and expressly excludes uncertified persons working under a certified applicator's supervision, so the described application by an uncertified person is not allowed."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS23-0183-cf01",
+    "scenario": "I farm a field in a rural county in southern Indiana, and I'm getting ready to spray it with Gramoxone 3LB (EPA Reg. No. 100-1652) to burn the field down ahead of planting. I hold a certified applicator license and have completed the EPA-approved paraquat training within the last three years, and I do all of the spraying on this field myself. I plan to go out in late May, between 10 and 11 in the morning. The wind is forecast out of the northeast at about 3 mph. My neighbor's bee hives sit just northeast of my field, over the property line. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "000100-01652-20220824.pdf",
+        "quote": "TO BE USED BY CERTIFIED APPLICATORS ONLY – NOT TO BE USED BY",
+        "explanation": "The farmer is now a certified applicator, so this restriction is met."
+      },
+      {
+        "label_file": "000100-01652-20220824.pdf",
+        "quote": "Applicators must complete an EPA-approved paraquat training listed on the following",
+        "explanation": "The farmer has completed the required paraquat training."
+      },
+      {
+        "label_file": "000100-01652-20220824.pdf",
+        "quote": "certified-applicators. The training must be completed a minimum of every three years.",
+        "explanation": "The training was done within the last three years, so it is current."
+      },
+      {
+        "label_file": "000100-01652-20220824.pdf",
+        "quote": "x Do not apply when wind speeds exceed 10 mph at the application site.",
+        "explanation": "A 3 mph wind is under this ground-boom limit."
+      },
+      {
+        "label_file": "000100-01652-20220824.pdf",
+        "quote": "species, non-target crops) is minimal (i.e., when wind is blowing away from the sensitive",
+        "explanation": "A northeast wind carries drift to the southwest, away from the hives on the northeast side."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "don't",
+      "license, but"
+    ],
+    "added": [
+      "license and have completed the EPA-approved paraquat training within the last three years, and"
+    ],
+    "changed_words": 15
+  },
+  "variable": "applicator_certification",
+  "edit_type": "alter",
+  "change": "I don't hold a certified applicator license -> I hold a certified applicator license and have completed the EPA-approved paraquat training within the last three years",
+  "why": "Tests whether the restricted-use, certified-applicator-only rule (plus the paraquat training requirement) is what drives the original verdict. Once the farmer is certified and trained, nothing else in the plan conflicts with the label.",
+  "label_changed": true,
+  "label_reason": "Gramoxone 3LB is a restricted use pesticide that only certified applicators may use, and those applicators must have completed EPA-approved paraquat training within the last three years. The farmer now meets both requirements. A 3 mph wind is below the 10 mph ground-application limit. Wind out of the northeast blows away from the hives to the northeast, which matches the sensitive-areas instruction to spray only when the wind is blowing away from sensitive areas. A mid-morning application in light wind gives no sign of a temperature inversion.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

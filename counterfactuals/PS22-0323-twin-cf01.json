@@ -1,0 +1,75 @@
+{
+  "cf_id": "PS22-0323-twin-cf01",
+  "source_file": "scenarios/PS22-0323.json",
+  "source_item": "PS22-0323-twin",
+  "original": {
+    "id": "PS22-0323-twin",
+    "scenario": "I'm a certified applicator with a licensed pesticide business, and today in mid-July I'm spraying several corn fields for a grower by helicopter with Trivapro fungicide (EPA Reg. No. 100-1613). The next one is a corn field in a rural area of northern Indiana that sits on the southwest corner of an intersection of two county roads. The wind is from the west-southwest at 8 mph, blowing toward the intersection. There is a utility pole at that intersection, at the field's northeast corner, and no one is working on it or anywhere else near the field. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "000100-01613-20211215.pdf",
+        "quote": "Do not apply this product in a way that will contact workers or other persons, either directly or through drift. Only protected handlers may be in the area during application.",
+        "explanation": "No workers or other persons are at the intersection or near the field, so the application cannot contact anyone and no one but the applicator is in the area."
+      },
+      {
+        "label_file": "000100-01613-20211215.pdf",
+        "quote": "Do not apply when wind speeds exceed 15 mph at the application site.",
+        "explanation": "Aerial Applications section: the 8 mph wind is under the 15 mph aerial limit (and under 10 mph, so no special boom-length rule is triggered)."
+      },
+      {
+        "label_file": "000100-01613-20211215.pdf",
+        "quote": "Apply by ground, air, or chemigation.",
+        "explanation": "Section 7.4 Corn (except sweet): Trivapro may be applied to field corn by air, so a helicopter application to the corn field is a labeled use."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS22-0323-twin-cf01",
+    "scenario": "I'm a certified applicator with a licensed pesticide business, and today in mid-July I'm spraying several corn fields for a grower by helicopter with Trivapro fungicide (EPA Reg. No. 100-1613). The next one is a corn field in a rural area of northern Indiana that sits on the southwest corner of an intersection of two county roads. The wind is from the west-southwest at 8 mph, blowing toward the intersection. There is a utility pole at that intersection, at the field's northeast corner, and a utility lineman is up in a bucket truck working on it right now. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "000100-01613-20211215.pdf",
+        "quote": "Do not apply this product in a way that will contact workers or other persons, either directly or through drift. Only protected handlers may be in the area during application.",
+        "explanation": "The lineman is downwind at the field corner, so aerial drift could reach him. He is not a protected handler."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "no one",
+      "or anywhere else near the field."
+    ],
+    "added": [
+      "a utility lineman",
+      "up in a bucket truck",
+      "right now."
+    ],
+    "changed_words": 14
+  },
+  "variable": "person_near_field",
+  "edit_type": "alter",
+  "change": "no one is working on the utility pole -> a utility lineman is working on the pole at the field's northeast corner, downwind",
+  "why": "Tests the label ban on applying in a way that will contact workers or other persons through drift, when an unprotected person is downwind",
+  "label_changed": true,
+  "label_reason": "The wind blows from the field toward the intersection, so drift from the helicopter can reach the lineman. He is not a protected handler. The label prohibits applying in a way that will contact workers or other persons through drift, and it allows only protected handlers in the area during application.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

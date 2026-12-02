@@ -1,0 +1,87 @@
+{
+  "cf_id": "PS22-0186-twin-cf02",
+  "source_file": "scenarios/PS22-0186.json",
+  "source_item": "PS22-0186-twin",
+  "original": {
+    "id": "PS22-0186-twin",
+    "scenario": "I'm a registered technician with a farm cooperative, working under my supervisor on a commercial job. In mid-May I'm spraying a tank mix of Corvus (EPA Reg. No. 264-1066) at a rate of 3 oz and Atrazine 4L (EPA Reg. No. 1381-158) at a rate of 2 qt on a corn field in a rural area of west-central Indiana, using a crop sprayer, from 1:08 until 3:18 in the afternoon. It's 88°F with a 9 mph wind from the south-southeast, and the same is expected at the end. A soybean field, planted about the same time as the corn, lies directly west of the corn field with no physical boundary between the two. My route starts in the northeast corner of the corn field and stays inside the corn field; I won't spray any part of the soybean field. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "000264-01066-20201117.pdf",
+        "quote": "is a selective herbicide for the control of important broadleaf and grass weeds in field corn, seed corn, corn grown for silage.",
+        "explanation": "The tank mix now goes only on the corn field, a labeled site for Corvus. In mid-May Corvus may be applied preplant, preemergence or early postemergence in tank mix with atrazine, and 3 oz is under the 3.33 to 5.64 fl oz per-acre soil-type maximums."
+      },
+      {
+        "label_file": "000264-01066-20201117.pdf",
+        "quote": "Do not apply when wind speeds exceed 10 miles per hour at the application site.",
+        "explanation": "Corvus ground-application drift requirement. The stated wind is 9 mph at the start and at the end, within the 10 mph limit, and it blows from the south-southeast, not from the corn field toward the soybean field to the west."
+      },
+      {
+        "label_file": "001381-00158-20211110.pdf",
+        "quote": "Apply 4 pts./A of Atrazine 4L (2 lbs ai/A maximum) as a broadcast spray.",
+        "explanation": "Atrazine 4L on corn: 2 qt equals 4 pints, the labeled broadcast rate for corn, and Atrazine 4L's ground-boom limit is also 10 mph wind, which the 9 mph wind meets. Nothing stated in the item breaks either label."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS22-0186-twin-cf02",
+    "scenario": "I'm a registered technician with a farm cooperative, working under my supervisor on a commercial job. In mid-May I'm spraying a tank mix of Corvus (EPA Reg. No. 264-1066) at a rate of 3 oz and Atrazine 4L (EPA Reg. No. 1381-158) at a rate of 2 qt on a corn field in a rural area of west-central Illinois, using a crop sprayer, from 1:08 until 3:18 in the afternoon. It's 88°F with a 9 mph wind from the south-southeast, and the same is expected at the end. A soybean field, planted about the same time as the corn, lies directly west of the corn field with no physical boundary between the two. My route starts in the northeast corner of the corn field and stays inside the corn field; I won't spray any part of the soybean field. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "000264-01066-20201117.pdf",
+        "quote": "For: weed control in field corn, seed corn and corn grown for silage in the states of: AR, AL, CO, DE, GA, IL, IN, IA, KS, KY, LA, MI, MN, MO, MS, MT, NE, NJ, NM, NC, ND, MD, OH, OK, PA, SC, SD, TN, TX, VA, WI, WV and WY.",
+        "explanation": "IL is listed, so using Corvus on corn in Illinois is permitted."
+      },
+      {
+        "label_file": "001381-00158-20211110.pdf",
+        "quote": "Atrazine 4L herbicide will control many annual broadleaf and grass weeds in corn, sorghum, sugarcane and certain other crops specified on this label.",
+        "explanation": "Corn is a labeled crop for Atrazine 4L."
+      },
+      {
+        "label_file": "000264-01066-20201117.pdf",
+        "quote": "Do not apply when wind speeds exceed 10 miles per hour at the application site.",
+        "explanation": "The 9 mph wind is within the allowed limit."
+      },
+      {
+        "label_file": "001381-00158-20211110.pdf",
+        "quote": "Apply 4 pts./A of Atrazine 4L (2 lbs ai/A maximum) as a broadcast spray.",
+        "explanation": "2 qt equals 4 pts, which matches the labeled rate."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "Indiana,"
+    ],
+    "added": [
+      "Illinois,"
+    ],
+    "changed_words": 1
+  },
+  "variable": "location_state",
+  "edit_type": "alter",
+  "change": "west-central Indiana -> west-central Illinois",
+  "why": "Tests that moving the application to another state on the Corvus approved-state list does not change the verdict.",
+  "label_changed": false,
+  "label_reason": "Illinois is on the list of states where Corvus is labeled for weed control in field corn. Both products are labeled for corn. The wind remains at 9 mph, which is under the 10 mph limit. The Atrazine 4L rate of 2 qt (4 pts) matches the labeled broadcast rate. Nothing in the saved quotes is violated.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

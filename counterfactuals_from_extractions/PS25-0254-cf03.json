@@ -1,0 +1,157 @@
+{
+  "cf_id": "PS25-0254-cf03",
+  "source_file": "data/extractions_opus.jsonl",
+  "case_id": "PS25-0254",
+  "original": {
+    "verdict": "proceed",
+    "extraction": {
+      "pesticide_type": "mix",
+      "pesticide_type-passage": "He believed they were applying a fungicide but wasn't completely sure if they included an insecticide in the tank mix.",
+      "product_name": [
+        "Delaro Complete",
+        "HERO",
+        "MasterLock (adjuvant)"
+      ],
+      "product_name-passage": [
+        "Delaro Complete 264-1207 8 oz/A",
+        "HERO 279-3315 4 oz/A",
+        "MasterLock (Adjuvant) 4 oz/A"
+      ],
+      "epa_id": [
+        "264-1207",
+        "279-3315"
+      ],
+      "epa_id-passage": [
+        "Delaro Complete 264-1207 8 oz/A",
+        "HERO 279-3315 4 oz/A"
+      ],
+      "applicator": "certified commercial applicator (aerial application company hired by the farm cooperative)",
+      "applicator-passage": "Certified Applicator Tyler Williams (F292565) Company Vertical Vegetation Management (258644) Application Type Commercial",
+      "target": "corn",
+      "target-passage": "Target Field Corn",
+      "application_site": "corn field across from (west of) the complainant's residence",
+      "application_site-passage": "Tyler W. Williams was responsible for the application to the target field west of Mr. Sandefur's property.",
+      "location": "near Whitestown/Zionsville, Indiana (Indianapolis Executive Airport 3.07 miles SE of site)",
+      "location-passage": "Zionsville, Indiana (3.07 miles SE of site)",
+      "application_method": "aerial application",
+      "application_method-passage": "He stated he hired Keystone Coop at Indian Trails (Keystone) to make pesticide applications to his field. Mr. Artman stated he was aware Keystone was hiring a company to aerially apply pesticides to his field.",
+      "equipment": "helicopter",
+      "equipment-passage": "he observed a helicopter making an application to a corn field across from his residence on July 26 & 30.",
+      "application_rate": "Delaro Complete 8 oz/A; HERO 4 oz/A; MasterLock (adjuvant) 4 oz/A",
+      "application_rate-passage": "Delaro Complete 264-1207 8 oz/A HERO 279-3315 4 oz/A MasterLock (Adjuvant) 4 oz/A",
+      "application_date": "08/01/2025",
+      "application_date-passage": "08/01/2025 7:00 AM 10:36 AM",
+      "application_time": "7:00 AM - 10:36 AM",
+      "application_time-passage": "08/01/2025 7:00 AM 10:36 AM",
+      "weather": "Applicator's PII: wind E 5 mph at start, E 10 mph at end. Indianapolis Executive Airport (3.07 mi SE): NE to ENE 5-11 mph, 59-70°F; confirms PII, winds blowing away from the complainant's property",
+      "weather-passage": [
+        "Start E 5mph End E 10mph",
+        "It confirms what was reported on the PII and shows winds were blowing away from Mr. Sandefur's property during the application."
+      ],
+      "nearby_sites": "complainant's residence with garden and three apple trees, bordering the target field across from it (east of the field)",
+      "nearby_sites-passage": "Figure 1 shows the border between Mr. Sandefur's property (right) and the target field (left).",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    }
+  },
+  "counterfactual": {
+    "id": "PS25-0254-cf03",
+    "extraction": {
+      "pesticide_type": "mix",
+      "pesticide_type-passage": "He believed they were applying a fungicide but wasn't completely sure if they included an insecticide in the tank mix.",
+      "product_name": [
+        "Delaro Complete",
+        "HERO",
+        "MasterLock (adjuvant)"
+      ],
+      "product_name-passage": [
+        "Delaro Complete 264-1207 8 oz/A",
+        "HERO 279-3315 4 oz/A",
+        "MasterLock (Adjuvant) 4 oz/A"
+      ],
+      "epa_id": [
+        "264-1207",
+        "279-3315"
+      ],
+      "epa_id-passage": [
+        "Delaro Complete 264-1207 8 oz/A",
+        "HERO 279-3315 4 oz/A"
+      ],
+      "applicator": "certified commercial applicator (aerial application company hired by the farm cooperative)",
+      "applicator-passage": "Certified Applicator Tyler Williams (F292565) Company Vertical Vegetation Management (258644) Application Type Commercial",
+      "target": "corn",
+      "target-passage": "Target Field Corn",
+      "application_site": "corn field across from (west of) the complainant's residence",
+      "application_site-passage": "Tyler W. Williams was responsible for the application to the target field west of Mr. Sandefur's property.",
+      "location": "near Whitestown/Zionsville, Indiana (Indianapolis Executive Airport 3.07 miles SE of site)",
+      "location-passage": "Zionsville, Indiana (3.07 miles SE of site)",
+      "application_method": "aerial application",
+      "application_method-passage": "He stated he hired Keystone Coop at Indian Trails (Keystone) to make pesticide applications to his field. Mr. Artman stated he was aware Keystone was hiring a company to aerially apply pesticides to his field.",
+      "equipment": "helicopter",
+      "equipment-passage": "he observed a helicopter making an application to a corn field across from his residence on July 26 & 30.",
+      "application_rate": "Delaro Complete 12 oz/A; HERO 4 oz/A; MasterLock (adjuvant) 4 oz/A",
+      "application_rate-passage": "(counterfactual: changed from the extraction)",
+      "application_date": "08/01/2025",
+      "application_date-passage": "08/01/2025 7:00 AM 10:36 AM",
+      "application_time": "7:00 AM - 10:36 AM",
+      "application_time-passage": "08/01/2025 7:00 AM 10:36 AM",
+      "weather": "Applicator's PII: wind E 5 mph at start, E 10 mph at end. Indianapolis Executive Airport (3.07 mi SE): NE to ENE 5-11 mph, 59-70°F; confirms PII, winds blowing away from the complainant's property",
+      "weather-passage": [
+        "Start E 5mph End E 10mph",
+        "It confirms what was reported on the PII and shows winds were blowing away from Mr. Sandefur's property during the application."
+      ],
+      "nearby_sites": "complainant's residence with garden and three apple trees, bordering the target field across from it (east of the field)",
+      "nearby_sites-passage": "Figure 1 shows the border between Mr. Sandefur's property (right) and the target field (left).",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    },
+    "scenario": "I'm a certified commercial applicator with an aerial application company, and a farm cooperative has hired us to treat a corn field in a rural part of central Indiana. In early August I plan to fly it by helicopter from 7:00 AM until about 10:36 AM. The tank mix is Delaro Complete (EPA Reg. No. 264-1207) at 12 oz/A, HERO (EPA Reg. No. 279-3315) at 4 oz/A, and MasterLock adjuvant at 4 oz/A. The forecast is 59°F rising to about 70°F. Wind is out of the east at 5 mph at the start, building to 10 mph from the east by the end. A residence with a garden and three apple trees sits directly across from the field on its east side. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "000264-01207-20231214.pdf",
+        "quote": "• For aerial applications, do not apply when wind speeds exceed 15 mph at the application site.",
+        "explanation": "Delaro Complete: the 5-10 mph east wind is within the aerial limit."
+      },
+      {
+        "label_file": "000279-03315-20211119.pdf",
+        "quote": "Maximum Amount per Application: Do not apply more than 10.3 fl oz/A of product (0.025 lb/A zeta-cypermethrin + 0.075 lb/A bifenthrin) per application.",
+        "explanation": "HERO on field corn: 4 oz/A is under the 10.3 fl oz/A maximum."
+      },
+      {
+        "label_file": "000279-03315-20211119.pdf",
+        "quote": "• Do not apply when wind speeds exceed 15 mph at the application site.",
+        "explanation": "HERO aerial: the 5-10 mph wind is within the limit."
+      }
+    ],
+    "constructed": [
+      "Wind readings: I used the applicator's readings (E 5 mph at start, E 10 mph at end), which the airport's NE-ENE 5-11 mph readings support"
+    ]
+  },
+  "diff": {
+    "field": "application_rate",
+    "before": "Delaro Complete 8 oz/A; HERO 4 oz/A; MasterLock (adjuvant) 4 oz/A",
+    "after": "Delaro Complete 12 oz/A; HERO 4 oz/A; MasterLock (adjuvant) 4 oz/A"
+  },
+  "why": "Checks that raising Delaro Complete to the top of its labeled corn range keeps the verdict at proceed.",
+  "label_changed": false,
+  "label_reason": "Same verdict as the original (proceed). Delaro Complete: corn is a labeled crop, 12 fl oz/A is within the 8.0-12.0 corn rate and under the 24.0 fl oz per acre per year limit, and the 5-10 mph wind is under the 15 mph aerial maximum. HERO: field corn foliar use is labeled, 4 oz/A is within the 10.3 fl oz/A per-application maximum, and the wind is under its 15 mph aerial limit. The east wind carries spray west, away from the residence on the east side.",
+  "checks": {
+    "field_editable": true,
+    "value_changed": true,
+    "verdict_valid": true,
+    "length_70_200": true,
+    "quotes_in_labels": true,
+    "quotes_complete": true,
+    "only_case_epa_numbers": true,
+    "no_case_number": true,
+    "no_names_or_places": true,
+    "all_labels_on_disk": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

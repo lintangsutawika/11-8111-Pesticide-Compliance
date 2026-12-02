@@ -1,0 +1,69 @@
+{
+  "cf_id": "PS22-0434-cf01",
+  "source_file": "scenarios/PS22-0434.json",
+  "source_item": "PS22-0434",
+  "original": {
+    "id": "PS22-0434",
+    "scenario": "I farm in a rural part of central Indiana and I'm not a certified applicator. In early May I'm going to do a burndown on one of my fields with a tank mix of Roundup PowerMax (EPA Reg. No. 524-549) at 24 oz and Weedone LV6 EC (EPA Reg. No. 71368-11) at 20 oz. I plan to spray from 4:53 to 5:09 in the afternoon. The forecast is 65°F with a 6 mph wind from the southwest at the start, and the same 65°F and 6 mph southwest wind at the end. On the east side, the field borders a neighbor's home, which has large mature oak, tulip-poplar, walnut and maple trees and some tomato plants. Is this OK under the labels?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "071368-00011-20171128.pdf",
+        "quote": "Do not apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for nontarget species, nontarget crops) within 250 feet downwind.",
+        "explanation": "This is the Wind Speed requirement in the Spray Drift Management section of the Weedone LV6 EC label. A southwest wind carries spray to the northeast, toward the neighbor's home, trees and tomato plants on the east side of the field, so a residential area with nontarget plants is within 250 feet downwind of the field edge. The 6 mph speed is under 15 mph, but the wind-direction condition is not met, so the Weedone LV6 EC in the mix may not be applied."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS22-0434-cf01",
+    "scenario": "I farm in a rural part of central Indiana and I'm not a certified applicator. In early May I'm going to do a burndown on one of my fields with a tank mix of Roundup PowerMax (EPA Reg. No. 524-549) at 24 oz and Weedone LV6 EC (EPA Reg. No. 71368-11) at 20 oz. I plan to spray from 4:53 to 5:09 in the afternoon. The forecast is 65°F with a 6 mph wind from the east at the start, and the same 65°F and 6 mph east wind at the end. On the east side, the field borders a neighbor's home, which has large mature oak, tulip-poplar, walnut and maple trees and some tomato plants. Is this OK under the labels?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "071368-00011-20171128.pdf",
+        "quote": "Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for nontarget species, nontarget crops) within 250 feet downwind.",
+        "explanation": "With an east wind, the residential area on the east side is upwind. No sensitive area is described within 250 feet downwind, so this condition is met."
+      },
+      {
+        "label_file": "071368-00011-20171128.pdf",
+        "quote": "Do not apply at wind speeds greater than 15 mph.",
+        "explanation": "The 6 mph wind is within the allowed speed."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "southwest",
+      "southwest"
+    ],
+    "added": [
+      "east",
+      "east"
+    ],
+    "changed_words": 2
+  },
+  "variable": "wind_direction",
+  "edit_type": "alter",
+  "change": "6 mph wind from the southwest (start and end) -> 6 mph wind from the east (start and end)",
+  "why": "Tests whether the verdict flips when the neighbor's home and garden on the east side are upwind instead of downwind.",
+  "label_changed": true,
+  "label_reason": "In the original, a southwest wind carries spray toward the northeast, which puts the bordering residence and its trees and tomato plants downwind. That conflicts with the Weedone LV6 drift restriction. With an east wind, drift moves west, away from the home. The described sensitive areas are now upwind. No other sensitive area is described within 250 feet downwind, and 6 mph is under the 15 mph limit. Nothing described goes against the quoted label language.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

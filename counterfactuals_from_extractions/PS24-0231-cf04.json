@@ -1,0 +1,135 @@
+{
+  "cf_id": "PS24-0231-cf04",
+  "source_file": "data/extractions_opus.jsonl",
+  "case_id": "PS24-0231",
+  "original": {
+    "verdict": "possible_violation",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "Complainant stated a herbicide application made to an adjacent harvested wheat field killed his lawn and injured trees along his property line.",
+      "product_name": [
+        "AGSAVER GLYPHOSATE 53.8% (glyphosate)"
+      ],
+      "product_name-passage": [
+        "AGSAVER GLYPHOSATE 53.8% (EPA Reg. #83772-12, active ingredient glyphosate)"
+      ],
+      "epa_id": [
+        "83772-12"
+      ],
+      "epa_id-passage": [
+        "AGSAVER GLYPHOSATE 53.8% (EPA Reg. #83772-12, active ingredient glyphosate)"
+      ],
+      "applicator": "field owner applying to assist the farmer (certification not stated)",
+      "applicator-passage": "Mr. Campbell stated he and the field owner, Richard Strab, surveyed the damage to the turf in Mr. Kiesel's property.",
+      "target": "vegetation along the property line (fence row)",
+      "target-passage": "Mr. Straub stated he applied a Roundup type product to the property line to assist the farmer.",
+      "application_site": "property line (fence row) of a harvested wheat field adjacent to the complainant's yard",
+      "application_site-passage": "Mr. Straub stated he applied a Roundup type product to the property line to assist the farmer.",
+      "location": "Haubstadt, Indiana",
+      "location-passage": "On July 2, 2024, I met with Ed Kiesel at his property in Haubstadt, Indiana.",
+      "application_method": "fence row application with horizontal fan nozzles; applicator intended to use only the rear nozzle spraying back toward the field, but two nozzles were stuck open",
+      "application_method-passage": "Mr. Straub stated he attempted to use only one nozzle to spray back toward the farm field away from the Kiesel's property. Mr. Straub stated he did not realized all three nozzles were spraying until he made the pass next to the Kiesel property. Mr. Straub stated 2 of the nozzles were stuck open.",
+      "equipment": "fence-row sprayer: large tank with 3 nozzles pulled behind a tractor (left and right nozzles about 4 feet off the ground spraying about 10 feet out horizontally, center nozzle spraying back); two nozzles stuck open",
+      "equipment-passage": "The equipment is a large tank with 3 nozzles pulled behind a tractor. The left and right nozzles are approximately 4 feet off the ground. The nozzles spray either facing left or right in a horizontal fan configuration approximately 10 feet out.",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "not_mentioned",
+      "application_date-passage": "",
+      "application_time": "not_mentioned",
+      "application_time-passage": "",
+      "weather": "not_mentioned",
+      "weather-passage": "",
+      "nearby_sites": "complainant's yard (turf and trees, including sassafras) directly adjacent to the farm field along the property line",
+      "nearby_sites-passage": "I observed a 10-15 foot swath of dead turf in Mr. Kiesel's yard directly adjacent to the farm field owned by Richard Straub.",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    }
+  },
+  "counterfactual": {
+    "id": "PS24-0231-cf04",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "Complainant stated a herbicide application made to an adjacent harvested wheat field killed his lawn and injured trees along his property line.",
+      "product_name": [
+        "AGSAVER GLYPHOSATE 53.8% (glyphosate)"
+      ],
+      "product_name-passage": [
+        "AGSAVER GLYPHOSATE 53.8% (EPA Reg. #83772-12, active ingredient glyphosate)"
+      ],
+      "epa_id": [
+        "83772-12"
+      ],
+      "epa_id-passage": [
+        "AGSAVER GLYPHOSATE 53.8% (EPA Reg. #83772-12, active ingredient glyphosate)"
+      ],
+      "applicator": "field owner applying to assist the farmer (certification not stated)",
+      "applicator-passage": "Mr. Campbell stated he and the field owner, Richard Strab, surveyed the damage to the turf in Mr. Kiesel's property.",
+      "target": "vegetation along the property line (fence row)",
+      "target-passage": "Mr. Straub stated he applied a Roundup type product to the property line to assist the farmer.",
+      "application_site": "property line (fence row) of a harvested wheat field adjacent to the complainant's yard",
+      "application_site-passage": "Mr. Straub stated he applied a Roundup type product to the property line to assist the farmer.",
+      "location": "Haubstadt, Indiana",
+      "location-passage": "On July 2, 2024, I met with Ed Kiesel at his property in Haubstadt, Indiana.",
+      "application_method": "fence row application with horizontal fan nozzles; applicator intended to use only the rear nozzle spraying back toward the field, but two nozzles were stuck open",
+      "application_method-passage": "Mr. Straub stated he attempted to use only one nozzle to spray back toward the farm field away from the Kiesel's property. Mr. Straub stated he did not realized all three nozzles were spraying until he made the pass next to the Kiesel property. Mr. Straub stated 2 of the nozzles were stuck open.",
+      "equipment": "fence-row sprayer: large tank with 3 nozzles pulled behind a tractor (left and right nozzles about 4 feet off the ground spraying about 10 feet out horizontally, center nozzle spraying back); two nozzles stuck open",
+      "equipment-passage": "The equipment is a large tank with 3 nozzles pulled behind a tractor. The left and right nozzles are approximately 4 feet off the ground. The nozzles spray either facing left or right in a horizontal fan configuration approximately 10 feet out.",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "not_mentioned",
+      "application_date-passage": "",
+      "application_time": "not_mentioned",
+      "application_time-passage": "",
+      "weather": "not_mentioned",
+      "weather-passage": "",
+      "nearby_sites": "complainant's yard (turf and trees, including sassafras) directly adjacent to the farm field along the property line",
+      "nearby_sites-passage": "I observed a 10-15 foot swath of dead turf in Mr. Kiesel's yard directly adjacent to the farm field owned by Richard Straub.",
+      "buffer": "spray path kept 15 feet inside the field from the property line",
+      "buffer-passage": "(counterfactual: changed from the extraction)"
+    },
+    "scenario": "I own a harvested wheat field in a rural part of southwestern Indiana. I'm helping the farmer who works it by spraying the vegetation along the fence row on the property line with AGSAVER GLYPHOSATE 53.8% (EPA Reg. No. 83772-12). I'll use a fence-row sprayer pulled behind my tractor. It has a large tank and three horizontal fan nozzles. The left and right nozzles sit about 4 feet off the ground and spray about 10 feet out sideways, and the center nozzle sprays back. I meant to run only the rear nozzle, spraying back toward the field. But the two side nozzles are stuck open, so they will be spraying 10 feet out to each side. I'll drive a path 15 feet inside the field from the property line. My neighbour's yard, with turf and trees including sassafras, borders the fence row directly along the property line on the east side. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "083772-00012-20191231.pdf",
+        "quote": "AVOID DRIFT. EXTREME CARE MUST BE USED WHEN APPLYING THIS PRODUCT TO PREVENT INJURY TO DESIRABLE PLANTS AND CROPS. DO NOT APPLY WHEN WINDS ARE GUSTY OR UNDER ANY OTHER CONDITIONS WHICH WILL ALLOW DRIFT. DRIFT MAY CAUSE DAMAGE TO ANY VEGETATION CONTACTED TO WHICH TREATMENT IS NOT INTENDED. TO PREVENT INJURY TO ADJACENT DESIRABLE VEGETATION, APPROPRIATE BUFFER ZONES MUST BE MAINTAINED.",
+        "explanation": "The 15-foot spray path is wider than the nozzles' 10-foot sideways reach, so a buffer stays between the spray and the yard's turf and trees. No gusty wind is stated."
+      },
+      {
+        "label_file": "083772-00012-20191231.pdf",
+        "quote": "Do not allow the herbicide solution to mist, drip, drift, or splash onto desirable vegetation since minute quantities of this product can cause severe damage or destruction to the crop, plants, or other areas on which treatment was not intended.",
+        "explanation": "The sideways spray stops about 5 feet short of the property line, so it does not reach the neighbour's yard vegetation."
+      }
+    ],
+    "constructed": [
+      "neighbour's yard direction (east of the fence row): the facts give no compass direction",
+      "the two stuck-open nozzles are the left and right side nozzles: the facts say only that two nozzles were stuck open"
+    ]
+  },
+  "diff": {
+    "field": "buffer",
+    "before": "not_mentioned",
+    "after": "spray path kept 15 feet inside the field from the property line"
+  },
+  "why": "Tests whether a buffer wider than the 10-foot sideways reach of the stuck-open nozzles keeps the spray off the neighbour's yard.",
+  "label_changed": true,
+  "label_reason": "Different from the original verdict. The only product is AGSAVER GLYPHOSATE 53.8%. Its label allows fence-row use with ground equipment and requires buffer zones next to desirable vegetation. Driving 15 feet inside the line with a sideways reach of about 10 feet leaves a 5-foot buffer, so no stated fact puts spray on the neighbour's yard. No stated wind, rate or timing breaks a label limit.",
+  "checks": {
+    "field_editable": true,
+    "value_changed": true,
+    "verdict_valid": true,
+    "length_70_200": true,
+    "quotes_in_labels": true,
+    "quotes_complete": true,
+    "only_case_epa_numbers": true,
+    "no_case_number": true,
+    "no_names_or_places": true,
+    "all_labels_on_disk": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

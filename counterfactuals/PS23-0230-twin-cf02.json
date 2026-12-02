@@ -1,0 +1,77 @@
+{
+  "cf_id": "PS23-0230-twin-cf02",
+  "source_file": "scenarios/PS23-0230.json",
+  "source_item": "PS23-0230-twin",
+  "original": {
+    "id": "PS23-0230-twin",
+    "scenario": "I'm a certified applicator with a farm cooperative doing a commercial application in southwestern Indiana. In late June, from 8:06 to 10:37 in the morning, I'll spray weeds in a customer's Enlist E3 soybean field with a ground sprayer, using a tank mix of Enlist One (EPA Reg. No. 62719-695) at 1 qt per acre, Zidua SC (EPA Reg. No. 7969-374) at 2 oz per acre and Cornerstone Plus (EPA Reg. No. 524-454-1381) at 40 oz per acre. A neighbor's home sits at the southeast corner of the field, so the field runs along the west and north sides of the property. The neighbors have a vegetable garden with tomatoes near the field edge, plus berry plants and fruit trees. I'll spray right up to the field edge next to their property. It's 78°F with a 7 mph wind from the east at the start, expected to reach 9 mph from the east by the end. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "062719-00695-20220329.pdf",
+        "quote": "No application swath can be initiated in, or into an area that is within 30 feet of a sensitive area if the wind direction is towards the sensitive area.",
+        "explanation": "With an east wind, the neighbor's property at the southeast corner is upwind of the field edges it borders, so swaths next to it are not started while the wind blows toward it; the Enlist One 30-foot buffer is required only on the downwind side. The 7 to 9 mph wind is also under the Enlist One 15 mph maximum."
+      },
+      {
+        "label_file": "007969-00374-20211116.pdf",
+        "quote": "DO NOT apply when wind speeds exceed 10 miles per hour at the application site.",
+        "explanation": "Zidua SC, Ground Applications: the wind stays at 7 to 9 mph, which does not exceed 10 mph. Zidua SC at 2 oz per acre is within the soybean early postemergence rates, and Cornerstone Plus at 40 oz per acre is within its 2 quart per acre single in-crop maximum for glyphosate-tolerant soybeans."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS23-0230-twin-cf02",
+    "scenario": "I'm a certified applicator with a farm cooperative doing a commercial application in southwestern Indiana. In late June, from 8:06 to 10:37 in the morning, I'll spray weeds in a customer's Enlist E3 soybean field with a ground sprayer, using a tank mix of Enlist One (EPA Reg. No. 62719-695) at 1 qt per acre, Zidua SC (EPA Reg. No. 7969-374) at 2 oz per acre and Cornerstone Plus (EPA Reg. No. 524-454-1381) at 40 oz per acre. A neighbor's home sits at the southeast corner of the field, so the field runs along the west and north sides of the property. The neighbors have a vegetable garden with tomatoes near the field edge, plus berry plants and fruit trees. I'll spray right up to the field edge next to their property. It's 78°F with a 7 mph wind from the east at the start, expected to reach 10 mph from the east by the end. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "007969-00374-20211116.pdf",
+        "quote": "DO NOT apply when wind speeds exceed 10 miles",
+        "explanation": "10 mph does not exceed 10 mph."
+      },
+      {
+        "label_file": "062719-00695-20220329.pdf",
+        "quote": "Do not apply at wind speeds greater than 15 mph.",
+        "explanation": "10 mph is within the Enlist One limit."
+      },
+      {
+        "label_file": "062719-00695-20220329.pdf",
+        "quote": "the wind direction is towards the sensitive area.",
+        "explanation": "An east wind blows west, away from the neighbor's property, so the buffer restriction does not apply."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "9"
+    ],
+    "added": [
+      "10"
+    ],
+    "changed_words": 1
+  },
+  "variable": "wind_speed_end",
+  "edit_type": "alter",
+  "change": "9 mph from the east by the end -> 10 mph from the east by the end",
+  "why": "Tests the boundary of the Zidua SC wind-speed limit, which bars application only when wind speeds exceed 10 mph. Wind at exactly 10 mph is still allowed.",
+  "label_changed": false,
+  "label_reason": "The Zidua SC label bars application only when wind exceeds 10 mph, so 10 mph is allowed. Enlist One sets a 15 mph limit. The east wind still blows away from the neighbor's property, so the downwind-buffer rule does not apply.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

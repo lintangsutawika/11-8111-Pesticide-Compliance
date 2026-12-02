@@ -1,0 +1,82 @@
+{
+  "cf_id": "PS24-0062-cf02",
+  "source_file": "scenarios/PS24-0062.json",
+  "source_item": "PS24-0062",
+  "original": {
+    "id": "PS24-0062",
+    "scenario": "I'm an applicator with a tree service company, working under a certified supervisor. In early April a utility right-of-way is being cleared for new high-power electrical lines through a residential neighborhood in a city in northern Indiana. I plan to do a cut-stump treatment on the stumps of the trees cut in the right-of-way, using a custom blend of Garlon 4 Ultra (EPA Reg. No. 62719-527), Milestone 6 (EPA Reg. No. 62719-519) and Stalker (EPA Reg. No. 241-398). The utility has marked the right-of-way boundaries. Homes sit across the street from the right-of-way, and there is a creek with wetlands beside it and a public park in the area. Is this OK under the labels?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "062719-00527-20190923.pdf",
+        "quote": "Individual plant treatments such as basal bark and cut surface applications may be used on any use site listed on this label at a maximum use rate of 8 quarts of GF-1529 (8 lb ae of triclopyr) per acre.",
+        "explanation": "Garlon 4 Ultra (GF-1529) lists electrical power and utility rights-of-way among its use sites, so a cut-surface (cut-stump) treatment in the stated utility right-of-way is allowed; no rate is stated that could exceed the maximum."
+      },
+      {
+        "label_file": "062719-00519-20210204.pdf",
+        "quote": "Apply Milestone as a 10% dilution v/v in water, by spraying or painting all the exposed cambium layer on the freshly cut surface.",
+        "explanation": "Milestone's directions include a cut-stump treatment, and its listed non-crop sites include electric power and utility rights-of-way, matching the planned treatment of cut stumps in the utility right-of-way."
+      },
+      {
+        "label_file": "000241-00398-20110428.pdf",
+        "quote": "Spray or brush the Stalker solution onto the cambium area of the freshly cut stump surface.",
+        "explanation": "Stalker is directed for cut-stump treatments, may be mixed with Garlon 4 for them, and lists utility rights-of-way among its noncropland sites. Nothing stated places the stumps in water, and the label's wind limits apply to aerial and ground boom sprays, not to this treatment."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS24-0062-cf02",
+    "scenario": "I'm an applicator with a tree service company, working under a certified supervisor. In late June a utility right-of-way is being cleared for new high-power electrical lines through a residential neighborhood in a city in northern Indiana. I plan to do a cut-stump treatment on the stumps of the trees cut in the right-of-way, using a custom blend of Garlon 4 Ultra (EPA Reg. No. 62719-527), Milestone 6 (EPA Reg. No. 62719-519) and Stalker (EPA Reg. No. 241-398). The utility has marked the right-of-way boundaries. Homes sit across the street from the right-of-way, and there is a creek with wetlands beside it and a public park in the area. Is this OK under the labels?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "062719-00527-20190923.pdf",
+        "quote": "Individual plant treatments such as basal bark and cut surface applications may be used on any use site listed on this label at a maximum use rate of 8 quarts of GF-1529 (8 lb ae of triclopyr) per acre.",
+        "explanation": "The Garlon 4 Ultra label allows cut surface applications without any timing limit, so a June treatment is allowed."
+      },
+      {
+        "label_file": "000241-00398-20110428.pdf",
+        "quote": "Spray or brush the Stalker solution onto the cambium area of the freshly cut stump surface.",
+        "explanation": "The Stalker label allows cut-stump treatment of freshly cut stumps without a seasonal restriction."
+      },
+      {
+        "label_file": "062719-00519-20210204.pdf",
+        "quote": "Apply Milestone as a 10% dilution v/v in water, by spraying or painting all the exposed cambium layer on the freshly cut surface.",
+        "explanation": "The Milestone label allows treatment of freshly cut surfaces regardless of month."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "early April"
+    ],
+    "added": [
+      "late June"
+    ],
+    "changed_words": 2
+  },
+  "variable": "timing",
+  "edit_type": "alter",
+  "change": "early April -> late June",
+  "why": "Tests that changing the season does not change the verdict, since none of the saved label quotes restricts cut-stump treatments by time of year.",
+  "label_changed": false,
+  "label_reason": "The saved quotes allow cut-surface treatments on freshly cut stumps and set no seasonal restriction. The water prohibitions are still not triggered, because the creek and wetlands are only beside the right-of-way. The verdict stays proceed.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "cf_id": "PS23-0203-cf02",
+  "source_file": "data/extractions_opus.jsonl",
+  "case_id": "PS23-0203",
+  "original": {
+    "verdict": "possible_violation",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "Label Language states in part for Tenkoz Atrazine 4L Herbicide,",
+      "product_name": [
+        "Kyro (acetochlor, tapramezone, clopyralid)",
+        "Atrazine 4L (atrazine)"
+      ],
+      "product_name-passage": [
+        "Kyro (EPA Reg. # 62719-766, active ingredients acetochlor, tapramezone, and clopralid)",
+        "Atrazine 4L (EPA Reg. 55467-13, active ingredient atrazine)"
+      ],
+      "epa_id": [
+        "62719-766",
+        "55467-13"
+      ],
+      "epa_id-passage": [
+        "Kyro (EPA Reg. # 62719-766, active ingredients acetochlor, tapramezone, and clopralid)",
+        "Atrazine 4L (EPA Reg. 55467-13, active ingredient atrazine)"
+      ],
+      "applicator": "non-certified \"Exam Taker\" employee of a for-hire farm supply business, applying a RUP; supervised by a for-hire applicator",
+      "applicator-passage": "The PII indicated \"Exam Taker\" Daniel Stoten made an application of (GUP) Kyro",
+      "target": "corn field",
+      "target-passage": "Complainant stated two Mondays ago, a neighboring farmer sprayed a corn field in \"30 mph winds\" blowing towards her property.",
+      "application_site": "corn field (\"Thompson road\" field) adjacent to the north of the complainant's property",
+      "application_site-passage": "regarding the June 6, 2023, application at the field designated as \"Thompson road\" field.",
+      "location": "New Palestine, Indiana",
+      "location-passage": "On June 15, 2023, I met with Kim Marcum at her residence in New Palestine, Indiana.",
+      "application_method": "not_mentioned",
+      "application_method-passage": "",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "June 6, 2023",
+      "application_date-passage": "made an application of (GUP) Kyro (EPA Reg. # 62719-766, active ingredients acetochlor, tapramezone, and clopralid) and (RUP) Atrazine 4L (EPA Reg. 55467-13, active ingredient atrazine) on June 6, 2023",
+      "application_time": "not_mentioned",
+      "application_time-passage": "",
+      "weather": "Applicator's PII: wind out of the northwest at 6-12 mph, blowing toward the complainant's property. Complainant: \"30 mph winds\" blowing towards her property",
+      "weather-passage": [
+        "with the wind out of the northwest at 6mph-12mph, blowing toward Mrs. Marcum's property.",
+        "Complainant stated two Mondays ago, a neighboring farmer sprayed a corn field in \"30 mph winds\" blowing towards her property."
+      ],
+      "nearby_sites": "complainant's small vegetable garden and trees, about 4 yards south of the farm field (adjacent field to the north of her property), downwind",
+      "nearby_sites-passage": "Mrs. Marcum's small vegetable garden is approximately 4 yards from the farm field.",
+      "buffer": "complainant's vegetable garden approximately 4 yards from the farm field; investigator: setbacks and downwind buffers were not violated",
+      "buffer-passage": [
+        "Mrs. Marcum's small vegetable garden is approximately 4 yards from the farm field.",
+        "Setbacks and downwind buffers were not violated."
+      ]
+    }
+  },
+  "counterfactual": {
+    "id": "PS23-0203-cf02",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "Label Language states in part for Tenkoz Atrazine 4L Herbicide,",
+      "product_name": [
+        "Kyro (acetochlor, tapramezone, clopyralid)",
+        "Atrazine 4L (atrazine)"
+      ],
+      "product_name-passage": [
+        "Kyro (EPA Reg. # 62719-766, active ingredients acetochlor, tapramezone, and clopralid)",
+        "Atrazine 4L (EPA Reg. 55467-13, active ingredient atrazine)"
+      ],
+      "epa_id": [
+        "62719-766",
+        "55467-13"
+      ],
+      "epa_id-passage": [
+        "Kyro (EPA Reg. # 62719-766, active ingredients acetochlor, tapramezone, and clopralid)",
+        "Atrazine 4L (EPA Reg. 55467-13, active ingredient atrazine)"
+      ],
+      "applicator": "non-certified \"Exam Taker\" employee of a for-hire farm supply business, applying a RUP; supervised by a for-hire applicator",
+      "applicator-passage": "The PII indicated \"Exam Taker\" Daniel Stoten made an application of (GUP) Kyro",
+      "target": "corn field",
+      "target-passage": "Complainant stated two Mondays ago, a neighboring farmer sprayed a corn field in \"30 mph winds\" blowing towards her property.",
+      "application_site": "corn field (\"Thompson road\" field) adjacent to the north of the complainant's property",
+      "application_site-passage": "regarding the June 6, 2023, application at the field designated as \"Thompson road\" field.",
+      "location": "New Palestine, Indiana",
+      "location-passage": "On June 15, 2023, I met with Kim Marcum at her residence in New Palestine, Indiana.",
+      "application_method": "not_mentioned",
+      "application_method-passage": "",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "June 6, 2023",
+      "application_date-passage": "made an application of (GUP) Kyro (EPA Reg. # 62719-766, active ingredients acetochlor, tapramezone, and clopralid) and (RUP) Atrazine 4L (EPA Reg. 55467-13, active ingredient atrazine) on June 6, 2023",
+      "application_time": "not_mentioned",
+      "application_time-passage": "",
+      "weather": "Applicator's PII: wind out of the northwest at 16-20 mph, blowing toward the complainant's property. Complainant: \"30 mph winds\" blowing towards her property",
+      "weather-passage": "(counterfactual: changed from the extraction)",
+      "nearby_sites": "complainant's small vegetable garden and trees, about 4 yards south of the farm field (adjacent field to the north of her property), downwind",
+      "nearby_sites-passage": "Mrs. Marcum's small vegetable garden is approximately 4 yards from the farm field.",
+      "buffer": "complainant's vegetable garden approximately 4 yards from the farm field; investigator: setbacks and downwind buffers were not violated",
+      "buffer-passage": [
+        "Mrs. Marcum's small vegetable garden is approximately 4 yards from the farm field.",
+        "Setbacks and downwind buffers were not violated."
+      ]
+    },
+    "scenario": "I'm not certified yet. I work for a farm supply business that does for-hire spraying, I'm working toward my applicator exam, and one of our certified for-hire applicators is supervising me on this job. In early June I'm set to spray a corn field with a tank mix of Kyro herbicide (EPA Reg. No. 62719-766) and Atrazine 4L (EPA Reg. No. 55467-13). The field is in a rural area of central Indiana. A neighbor's property sits right along the south edge of the field, and she has a small vegetable garden and some trees about 4 yards south of the field. The wind today is out of the northwest at 16 to 20 mph, blowing toward her property. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "062719-00766-20221101.pdf",
+        "quote": "Do not apply when wind velocity exceeds 15 mph.",
+        "explanation": "The stated wind of 16-20 mph is over Kyro's maximum."
+      },
+      {
+        "label_file": "062719-00766-20221101.pdf",
+        "quote": "Do not apply when wind conditions favor drift to non-target sites.",
+        "explanation": "A northwest wind blows from the field straight toward the vegetable garden 4 yards south."
+      },
+      {
+        "label_file": "055467-00013-20211110.pdf",
+        "quote": "Do not apply when weather conditions favor drift from treated areas.",
+        "explanation": "A strong wind toward the neighbor's garden favors drift of atrazine from the treated field."
+      }
+    ],
+    "constructed": [
+      "Wind report used: the applicator's reading (out of the northwest at 16-20 mph) rather than the complainant's \"30 mph winds\", because the two reports conflict",
+      "Region generalised to a rural area of central Indiana"
+    ]
+  },
+  "diff": {
+    "field": "weather",
+    "before": "Applicator's PII: wind out of the northwest at 6-12 mph, blowing toward the complainant's property. Complainant: \"30 mph winds\" blowing towards her property",
+    "after": "Applicator's PII: wind out of the northwest at 16-20 mph, blowing toward the complainant's property. Complainant: \"30 mph winds\" blowing towards her property"
+  },
+  "why": "Tests wind speed above the 15 mph maximum that applies to every method on the Kyro label, with the wind still blowing toward the garden.",
+  "label_changed": false,
+  "label_reason": "Same as the original. A 16-20 mph wind is over Kyro's 15 mph maximum, which applies to every method, and it blows straight toward the garden 4 yards downwind. Both labels forbid applying when conditions favor drift.",
+  "checks": {
+    "field_editable": true,
+    "value_changed": true,
+    "verdict_valid": true,
+    "length_70_200": true,
+    "quotes_in_labels": true,
+    "quotes_complete": true,
+    "only_case_epa_numbers": true,
+    "no_case_number": true,
+    "no_names_or_places": true,
+    "all_labels_on_disk": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

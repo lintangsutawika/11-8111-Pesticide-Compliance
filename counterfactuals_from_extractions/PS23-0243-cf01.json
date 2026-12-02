@@ -1,0 +1,140 @@
+{
+  "cf_id": "PS23-0243-cf01",
+  "source_file": "data/extractions_opus.jsonl",
+  "case_id": "PS23-0243",
+  "original": {
+    "verdict": "proceed",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "Complainant stated a herbicide application made to a field that adjoins her property either drifted over or had boom overspray onto her property.",
+      "product_name": [
+        "Roundup Powermax (glyphosate)",
+        "Crossbow (2,4-D and triclopyr)"
+      ],
+      "product_name-passage": [
+        "Roundup Powermax (EPA Reg. #524-659, active ingredient glyphosate)",
+        "Crossbow (EPA Reg. 362719-260-5905, active ingredients 2, 4D and triclopyr)"
+      ],
+      "epa_id": [
+        "524-659",
+        "62719-260"
+      ],
+      "epa_id-passage": [
+        "Roundup Powermax (EPA Reg. #524-659, active ingredient glyphosate)",
+        "062719-00260-20091106.pdf"
+      ],
+      "applicator": "farmer maintaining his family's adjacent field (certification not stated)",
+      "applicator-passage": "Mr. Saalweachter stated the adjacent farm field has been in his family for many years and he has maintained the back side of the tree row/fence row for as long as he could remember.",
+      "target": "vegetation along the back side of the tree row/fence row",
+      "target-passage": "Mrs. Cheven stated the farmer (applicator) the past few years has been spraying pesticide up to the fence to control vegetation growth.",
+      "application_site": "area behind the tree row/fence row along the farm field, about 10+ feet of which belongs to the complainant's property",
+      "application_site-passage": "Mr. Saalweachter confirmed he sprayed the area behind the tree row/fence row with Roundup Powermax",
+      "location": "Wadesville, Indiana (8100 Peters Road)",
+      "location-passage": "On July 12, 2023, I met with Cheven May at her residence in Wadeville, Indiana.",
+      "application_method": "spraying up to the fence row to control vegetation",
+      "application_method-passage": "Mrs. Cheven stated the farmer (applicator) the past few years has been spraying pesticide up to the fence to control vegetation growth.",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "not_mentioned",
+      "application_date-passage": "",
+      "application_time": "not_mentioned",
+      "application_time-passage": "",
+      "weather": "not_mentioned",
+      "weather-passage": "",
+      "nearby_sites": "complainant's residential property; her land extends about 10+ feet past the fence row/tree row into the sprayed strip",
+      "nearby_sites-passage": "Mrs. May stated the plat map for the property shows she owns approximately 10 plus feet past the fence row/tree row.",
+      "buffer": "complainant owns about 10+ feet beyond the fence row/tree row; applicator stated he would stay 11+ feet off the tree row/fence row",
+      "buffer-passage": "Furthermore, Mr. Saalweachter stated he would stay 11feet plus off the tree row/fence row."
+    }
+  },
+  "counterfactual": {
+    "id": "PS23-0243-cf01",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "Complainant stated a herbicide application made to a field that adjoins her property either drifted over or had boom overspray onto her property.",
+      "product_name": [
+        "Roundup Powermax (glyphosate)",
+        "Crossbow (2,4-D and triclopyr)"
+      ],
+      "product_name-passage": [
+        "Roundup Powermax (EPA Reg. #524-659, active ingredient glyphosate)",
+        "Crossbow (EPA Reg. 362719-260-5905, active ingredients 2, 4D and triclopyr)"
+      ],
+      "epa_id": [
+        "524-659",
+        "62719-260"
+      ],
+      "epa_id-passage": [
+        "Roundup Powermax (EPA Reg. #524-659, active ingredient glyphosate)",
+        "062719-00260-20091106.pdf"
+      ],
+      "applicator": "farmer maintaining his family's adjacent field (certification not stated)",
+      "applicator-passage": "Mr. Saalweachter stated the adjacent farm field has been in his family for many years and he has maintained the back side of the tree row/fence row for as long as he could remember.",
+      "target": "vegetation along the back side of the tree row/fence row",
+      "target-passage": "Mrs. Cheven stated the farmer (applicator) the past few years has been spraying pesticide up to the fence to control vegetation growth.",
+      "application_site": "area behind the tree row/fence row along the farm field, about 10+ feet of which belongs to the complainant's property",
+      "application_site-passage": "Mr. Saalweachter confirmed he sprayed the area behind the tree row/fence row with Roundup Powermax",
+      "location": "Wadesville, Indiana (8100 Peters Road)",
+      "location-passage": "On July 12, 2023, I met with Cheven May at her residence in Wadeville, Indiana.",
+      "application_method": "spraying up to the fence row to control vegetation",
+      "application_method-passage": "Mrs. Cheven stated the farmer (applicator) the past few years has been spraying pesticide up to the fence to control vegetation growth.",
+      "equipment": "backpack sprayer",
+      "equipment-passage": "(counterfactual: changed from the extraction)",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "not_mentioned",
+      "application_date-passage": "",
+      "application_time": "not_mentioned",
+      "application_time-passage": "",
+      "weather": "not_mentioned",
+      "weather-passage": "",
+      "nearby_sites": "complainant's residential property; her land extends about 10+ feet past the fence row/tree row into the sprayed strip",
+      "nearby_sites-passage": "Mrs. May stated the plat map for the property shows she owns approximately 10 plus feet past the fence row/tree row.",
+      "buffer": "complainant owns about 10+ feet beyond the fence row/tree row; applicator stated he would stay 11+ feet off the tree row/fence row",
+      "buffer-passage": "Furthermore, Mr. Saalweachter stated he would stay 11feet plus off the tree row/fence row."
+    },
+    "scenario": "I farm my family's field in a rural area of southwestern Indiana and I want to clean up the vegetation along the back side of the tree row and fence row that runs along the field. I plan to tank mix Roundup Powermax (EPA Reg. No. 524-659) with Crossbow (EPA Reg. No. 62719-260) and spray toward the fence row with a backpack sprayer. My neighbor's residential property is on the other side, and her land runs about 10+ feet past the fence row and tree row into that strip, so I'll keep at least 11+ feet off the tree row and fence row. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "062719-00260-20091106.pdf",
+        "quote": "Crossbow® specialty herbicide is recommended for control of most species of unwanted woody plants, as well as annual and perennial broadleaf weeds, growing on rangeland, permanent grass pastures, CRP, fence rows, non-irrigation ditchbanks, roadsides, other non-crop areas, and industrial sites.",
+        "explanation": "The site is the vegetation along a fence row. Crossbow lists fence rows as a use site."
+      },
+      {
+        "label_file": "000524-00659-20200317.pdf",
+        "quote": "USE INSTRUCTIONS: This product may be used to control annual and perennial weeds, woody brush, trees and vines found on any part of the farmstead, including around building foundations and equipment storage areas, along and in fences, in dry ditches and canals, along ditch banks, driveways, farm roads, farmyards, fencerows, parking areas, rangeland, rights-of-way, shelterbelts, storage areas and prior to planting landscape ornamentals.",
+        "explanation": "Roundup Powermax may be used along fences and on fencerows, which covers the planned fence-row strip."
+      }
+    ],
+    "constructed": []
+  },
+  "diff": {
+    "field": "equipment",
+    "before": "not_mentioned",
+    "after": "backpack sprayer"
+  },
+  "why": "Tests that naming the equipment, with nothing else changed, keeps the original proceed verdict. Both labels list fence rows as a use site.",
+  "label_changed": false,
+  "label_reason": "Same verdict as the original (proceed). Crossbow's label lists fence rows as a site where it is recommended. The Roundup Powermax farmstead directions list fencerows and areas along fences. The plan names no rate, wind, people in the area or crop that would break either label. Keeping 11+ feet off the fence row keeps the spray on the farmer's own side.",
+  "checks": {
+    "field_editable": true,
+    "value_changed": true,
+    "verdict_valid": true,
+    "length_70_200": true,
+    "quotes_in_labels": true,
+    "quotes_complete": true,
+    "only_case_epa_numbers": true,
+    "no_case_number": true,
+    "no_names_or_places": true,
+    "all_labels_on_disk": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

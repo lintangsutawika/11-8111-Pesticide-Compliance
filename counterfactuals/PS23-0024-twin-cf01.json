@@ -1,0 +1,82 @@
+{
+  "cf_id": "PS23-0024-twin-cf01",
+  "source_file": "scenarios/PS23-0024.json",
+  "source_item": "PS23-0024-twin",
+  "original": {
+    "id": "PS23-0024-twin",
+    "scenario": "I'm an applicator with a pest control company, and today in late November I'm doing seven pest control applications at homes in a residential subdivision in south-central Indiana. I'm using Tandem (EPA Reg. No. 100-1437), Bifen I/T (EPA Reg. No. 53883-118) and Bifen L/P (EPA Reg. No. 53883-124), and I carry a backpack sprayer for the job. Around 4 in the afternoon, between stops, I'll park at the end of a cul-de-sac, pour what is left in my backpack sprayer down the storm drain there, then fill my backpack sprayer with water from the 50-gallon water tank in the back of my vehicle. Is this OK under the labels?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "000100-01437-20201207.pdf",
+        "quote": "To protect the environment, do not allow pesticide to enter or run off into storm drains, drainage ditches, gutters, or surface waters.",
+        "explanation": "Pouring the leftover contents of the backpack sprayer down the storm drain puts pesticide directly into a storm drain, which this statement forbids."
+      },
+      {
+        "label_file": "053883-00118-20180222.pdf",
+        "quote": "PESTICIDE DISPOSAl: Pesticide, spray mixture or rinse water that cannot be used according to label instructions must be disposed of at or by an approved waste disposal facility.",
+        "explanation": "Leftover spray mixture must be used according to the label or taken to an approved waste disposal facility; dumping it into a storm drain is neither."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS23-0024-twin-cf01",
+    "scenario": "I'm an applicator with a pest control company, and today in late November I'm doing seven pest control applications at homes in a residential subdivision in south-central Indiana. I'm using Tandem (EPA Reg. No. 100-1437), Bifen I/T (EPA Reg. No. 53883-118) and Bifen L/P (EPA Reg. No. 53883-124), and I carry a backpack sprayer for the job. Around 4 in the afternoon, between stops, I'll use up what is left in my backpack sprayer by applying it at the label rate to the mulch beds I already treated at the home I just finished, then park at the end of a cul-de-sac and fill my backpack sprayer with water from the 50-gallon water tank in the back of my vehicle. Is this OK under the labels?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "000100-01437-20201207.pdf",
+        "quote": "If these wastes cannot be disposed of by use\naccording to label instructions, contact your State Pesticide or Environmental Control",
+        "explanation": "This wording treats disposal by use according to label instructions as the expected way to handle excess spray mixture. The applicator is using up the leftover on a labeled site at the label rate."
+      },
+      {
+        "label_file": "053883-00118-20180222.pdf",
+        "quote": "Pesticide, spray mixture or rinse water that cannot be used according to label\ninstructions must be disposed of at or by an approved waste disposal facility.",
+        "explanation": "A waste disposal facility is required only for mixture that cannot be used according to label instructions. Here the mixture is used up according to label instructions."
+      },
+      {
+        "label_file": "053883-00118-20180222.pdf",
+        "quote": "Rinsing application equipment over the treated\narea will help avoid run off to water bodies or drainage systems.",
+        "explanation": "The label recommends handling equipment residues over the treated area, and that is where the leftover goes in this version."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "park at the end of a cul-de-sac, pour",
+      "down",
+      "storm drain there,"
+    ],
+    "added": [
+      "use up",
+      "by applying it at",
+      "label rate to the mulch beds I already treated at the home I just finished,",
+      "park at the end of a cul-de-sac and"
+    ],
+    "changed_words": 35
+  },
+  "variable": "leftover_disposal_method",
+  "edit_type": "alter",
+  "change": "pour leftover backpack contents down the storm drain at the cul-de-sac -> use up leftover by applying it at label rates to the mulch beds already treated at the home just serviced, then park at the cul-de-sac and refill with water",
+  "why": "Tests whether getting rid of leftover spray mixture by using it up according to label directions on an already-treated site, instead of dumping it into a storm drain, turns the plan into one the labels allow.",
+  "label_changed": true,
+  "label_reason": "Neither label bans leftover spray mixture as such. They ban improper disposal and letting pesticide reach storm drains. Using up the leftover at the label rate on a site that was already being treated counts as disposal by use according to label instructions. The labels also say rinsing equipment over the treated area helps avoid runoff. Nothing goes into a drain, so the plan fits the labels.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": false,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": false,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

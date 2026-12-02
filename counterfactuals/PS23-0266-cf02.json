@@ -1,0 +1,77 @@
+{
+  "cf_id": "PS23-0266-cf02",
+  "source_file": "scenarios/PS23-0266.json",
+  "source_item": "PS23-0266",
+  "original": {
+    "id": "PS23-0266",
+    "scenario": "I'm a licensed certified applicator with a pesticide business that has the contract to spray a railroad right-of-way in northeastern Indiana. In mid-April I'm going to treat the right-of-way along a stretch where a farm field, which the farmer plants to Enlist soybeans, borders the railway on its west side. The tank mix is Esplanade 200SC (EPA Reg. No. 432-1516), Method 240SL (EPA Reg. No. 432-1565) and Roundup Pro (EPA Reg. No. 524-529). Just north of a road crossing, a culvert under the rail bed lets surface water from the east side of the tracks move to the west side, into a low area of the right-of-way that drains southwest into the field. I'll spray the whole right-of-way, including that low area. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "000432-01516-20220921.pdf",
+        "quote": "Do not apply in situations where the soil can be easily washed, blown, or moved onto cropland or land containing desirable vegetation. Crops and desirable vegetation may be injured if treated soil is deposited into the areas where desirable vegetation is growing. Factors which can affect the movement of soil include surface soil texture, the intensity and direction of prevailing winds, vegetative cover, site slope, rainfall, and drainage patterns.",
+        "explanation": "Esplanade 200SC. The item says the low area being treated collects surface water carried through the culvert and drains into the adjoining cropland, so treated soil can be washed onto cropland through that drainage pattern. Applying Esplanade there goes against this restriction."
+      },
+      {
+        "label_file": "000432-01565-20221028.pdf",
+        "quote": "Do not make applications when circumstances favor movement from treatment site.",
+        "explanation": "Method 240SL. Spraying a low area that receives culvert water and drains into the farm field is a circumstance that favors movement of the herbicide from the right-of-way to the field."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS23-0266-cf02",
+    "scenario": "I'm a licensed certified applicator with a pesticide business that has the contract to spray a railroad right-of-way in northeastern Indiana. In mid-April I'm going to treat the right-of-way along a stretch where a farm field, which the farmer plants to corn, borders the railway on its west side. The tank mix is Esplanade 200SC (EPA Reg. No. 432-1516), Method 240SL (EPA Reg. No. 432-1565) and Roundup Pro (EPA Reg. No. 524-529). Just north of a road crossing, a culvert under the rail bed lets surface water from the east side of the tracks move to the west side, into a low area of the right-of-way that drains southwest into the field. I'll spray the whole right-of-way, including that low area. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "000432-01516-20220921.pdf",
+        "quote": "Do not apply in situations where the soil can be easily washed, blown, or moved onto cropland or land containing desirable",
+        "explanation": "The corn field is cropland, and the treated low area drains into it."
+      },
+      {
+        "label_file": "000432-01516-20220921.pdf",
+        "quote": "winds, vegetative cover, site slope, rainfall, and drainage patterns.",
+        "explanation": "The label lists drainage patterns, like the culvert flow into the field, as a factor in soil movement."
+      },
+      {
+        "label_file": "000432-01565-20221028.pdf",
+        "quote": "Do not make applications when circumstances favor movement from treatment site.",
+        "explanation": "A drainage path from the treated area into the field favors movement off the site."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "Enlist soybeans,"
+    ],
+    "added": [
+      "corn,"
+    ],
+    "changed_words": 2
+  },
+  "variable": "adjacent_crop",
+  "edit_type": "alter",
+  "change": "Enlist soybeans -> corn",
+  "why": "Checks that the verdict comes from soil and runoff moving onto any cropland, not from soybeans in particular.",
+  "label_changed": false,
+  "label_reason": "The Esplanade restriction covers any cropland, and drainage patterns are listed as a factor in soil movement. The Method restriction against applying when circumstances favor movement off the treatment site also applies whatever the crop. Treating the low area that drains into the corn field still goes against these rules.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

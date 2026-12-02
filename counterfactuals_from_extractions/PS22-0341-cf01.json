@@ -1,0 +1,137 @@
+{
+  "cf_id": "PS22-0341-cf01",
+  "source_file": "data/extractions_opus.jsonl",
+  "case_id": "PS22-0341",
+  "original": {
+    "verdict": "proceed",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "The complainant stated they were concerned about runoff of the herbicide into the creek as well as eventual erosion of the creek bank.",
+      "product_name": [
+        "CattPlex"
+      ],
+      "product_name-passage": [
+        "Mr. Roe stated they used CattPlex to control vegetation along the banks of the creek running through Highland park."
+      ],
+      "epa_id": [
+        "42750-59"
+      ],
+      "epa_id-passage": [
+        "042750-00059-20160212.pdf"
+      ],
+      "applicator": "municipal parks department (city parks and recreation staff; solution mixed by a former employee, now a volunteer)",
+      "applicator-passage": "Mr. Roe informed me that a former employee, now a volunteer, comes in to mix the solution for use.",
+      "target": "vegetation along the creek banks",
+      "target-passage": "Mr. Roe stated they used CattPlex to control vegetation along the banks of the creek running through Highland park.",
+      "application_site": "banks of the creek running through Highland Park",
+      "application_site-passage": "Mr. Roe stated they used CattPlex to control vegetation along the banks of the creek running through Highland park.",
+      "location": "Highland Park, Kokomo",
+      "location-passage": "On August 16, 2022, I visited Highland Park in Kokomo.",
+      "application_method": "not_mentioned",
+      "application_method-passage": "",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "not_mentioned",
+      "application_date-passage": "",
+      "application_time": "not_mentioned",
+      "application_time-passage": "",
+      "weather": "not_mentioned",
+      "weather-passage": "",
+      "nearby_sites": "creek flowing through Highland Park (its banks were treated); complainant concerned about runoff into the creek and bank erosion",
+      "nearby_sites-passage": "Anonymous complainant stated the entire bank of the creek that flows through Highland Park appears to have been sprayed with a weed killer. The complainant stated they were concerned about runoff of the herbicide into the creek as well as eventual erosion of the creek bank.",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    }
+  },
+  "counterfactual": {
+    "id": "PS22-0341-cf01",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "The complainant stated they were concerned about runoff of the herbicide into the creek as well as eventual erosion of the creek bank.",
+      "product_name": [
+        "CattPlex"
+      ],
+      "product_name-passage": [
+        "Mr. Roe stated they used CattPlex to control vegetation along the banks of the creek running through Highland park."
+      ],
+      "epa_id": [
+        "42750-59"
+      ],
+      "epa_id-passage": [
+        "042750-00059-20160212.pdf"
+      ],
+      "applicator": "municipal parks department (city parks and recreation staff; solution mixed by a former employee, now a volunteer)",
+      "applicator-passage": "Mr. Roe informed me that a former employee, now a volunteer, comes in to mix the solution for use.",
+      "target": "vegetation along the creek banks",
+      "target-passage": "Mr. Roe stated they used CattPlex to control vegetation along the banks of the creek running through Highland park.",
+      "application_site": "banks of the creek running through Highland Park",
+      "application_site-passage": "Mr. Roe stated they used CattPlex to control vegetation along the banks of the creek running through Highland park.",
+      "location": "Highland Park, Kokomo",
+      "location-passage": "On August 16, 2022, I visited Highland Park in Kokomo.",
+      "application_method": "not_mentioned",
+      "application_method-passage": "",
+      "equipment": "backpack sprayers",
+      "equipment-passage": "(counterfactual: changed from the extraction)",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "not_mentioned",
+      "application_date-passage": "",
+      "application_time": "not_mentioned",
+      "application_time-passage": "",
+      "weather": "not_mentioned",
+      "weather-passage": "",
+      "nearby_sites": "creek flowing through Highland Park (its banks were treated); complainant concerned about runoff into the creek and bank erosion",
+      "nearby_sites-passage": "Anonymous complainant stated the entire bank of the creek that flows through Highland Park appears to have been sprayed with a weed killer. The complainant stated they were concerned about runoff of the herbicide into the creek as well as eventual erosion of the creek bank.",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    },
+    "scenario": "I work for our city's parks and recreation department in north-central Indiana. We plan to treat the vegetation growing along the banks of the creek that runs through one of our city parks with CattPlex herbicide (EPA Reg. No. 42750-59). The spray solution is being mixed for us by a former department employee who now helps out as a volunteer. Our staff will apply it with backpack sprayers along the creek banks. The creek itself flows through the park right beside the treated banks. Can we go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "042750-00059-20160212.pdf",
+        "quote": "This product may be used to control the listed weeds in terrestrial noncrop sites and/or in aquatic sites within these areas.",
+        "explanation": "This sentence introduces the 'Other Noncrop Type Sites' list, and Parks is on that list. So vegetation on the park's creek banks and in the creek area is a labeled site."
+      },
+      {
+        "label_file": "042750-00059-20160212.pdf",
+        "quote": "Aquatic Sites – This product may be applied to emerged weeds in all bodies of fresh and brackish water which may be flowing, nonflowing or transient.",
+        "explanation": "The creek is flowing fresh water, so treating emerged vegetation along it is allowed."
+      },
+      {
+        "label_file": "042750-00059-20160212.pdf",
+        "quote": "For control of weeds listed in this section using knapsack sprayers or high-volume spraying equipment utilizing handguns or other suitable nozzle arrangements – Prepare a ¾ to 2 percent solution of this product in water, add a nonionic surfactant and apply to foliage of vegetation to be controlled.",
+        "explanation": "The plan uses backpack (knapsack) sprayers, which are listed equipment for these aquatic and noncrop sites."
+      }
+    ],
+    "constructed": []
+  },
+  "diff": {
+    "field": "equipment",
+    "before": "not_mentioned",
+    "after": "backpack sprayers"
+  },
+  "why": "Keeps the original proceed verdict: it states the equipment, which is listed for this product, for a park creek-bank job that the label allows.",
+  "label_changed": false,
+  "label_reason": "Same as the original verdict (proceed). The 42750-59 label lists parks among the noncrop sites, including aquatic sites within them. It allows treatment of emerged weeds in and along flowing water such as streams, and it lists knapsack (backpack) sprayers as application equipment. No stated fact breaks a binding requirement: no rate, wind or water intake is stated.",
+  "checks": {
+    "field_editable": true,
+    "value_changed": true,
+    "verdict_valid": true,
+    "length_70_200": true,
+    "quotes_in_labels": true,
+    "quotes_complete": true,
+    "only_case_epa_numbers": true,
+    "no_case_number": true,
+    "no_names_or_places": true,
+    "all_labels_on_disk": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

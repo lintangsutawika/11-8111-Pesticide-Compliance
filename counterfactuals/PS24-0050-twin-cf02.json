@@ -1,0 +1,77 @@
+{
+  "cf_id": "PS24-0050-twin-cf02",
+  "source_file": "scenarios/PS24-0050.json",
+  "source_item": "PS24-0050-twin",
+  "original": {
+    "id": "PS24-0050-twin",
+    "scenario": "I'm a registered technician with a pest control company. One of our regular accounts is a town-owned shelter house in east-central Indiana that the town rents out for gatherings such as family holiday parties, and renters bring their children and their dogs. On my next service visit I plan to put out seven Contrac Rodenticide Ready To Use Place Pacs (EPA Reg. No. 12455-76) for rodents inside the building, each inside a tamper-resistant bait station secured in place: one in a corner of the main room where tables and chairs are stacked, one in the utility room between the wall and a mouse bait box, and the others elsewhere inside the building. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "012455-00076-20150928.pdf",
+        "quote": "Tamper-resistant bait stations must be used wherever children, pets, non-target mammals, or birds may have access to the bait placement location.",
+        "explanation": "Every Place Pac would be inside a secured tamper-resistant bait station, which is what the label requires where children and pets may have access."
+      },
+      {
+        "label_file": "012455-00076-20150928.pdf",
+        "quote": "This product must be used in and within 100 feet of man-made structures constructed in a manner so as to be vulnerable to commensal rodent invasions and/or to harboring or attracting rodent infestations.",
+        "explanation": "The baits go inside a public building, a site the label lists ('agricultural and public buildings'), for rodent control, so the site and use are on the label."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS24-0050-twin-cf02",
+    "scenario": "I'm a registered technician with a pest control company. One of our regular accounts is a town-owned shelter house in east-central Indiana that the town rents out for gatherings such as family holiday parties, and renters bring their children and their dogs. On my next service visit I plan to put out four Contrac Rodenticide Ready To Use Place Pacs (EPA Reg. No. 12455-76) for rodents inside the building, each inside a tamper-resistant bait station secured in place: one in a corner of the main room where tables and chairs are stacked, one in the utility room between the wall and a mouse bait box, and the others elsewhere inside the building. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "012455-00076-20150928.pdf",
+        "quote": "Tamper-resistant bait stations must be\nused wherever children, pets, non-target mammals, or birds may have access to the bait placement\nlocation.",
+        "explanation": "Each pac is still in a tamper-resistant station, so this requirement is met."
+      },
+      {
+        "label_file": "012455-00076-20150928.pdf",
+        "quote": "This product must be used in and within 100 feet of man-made structures\nconstructed in a manner so as to be vulnerable to commensal rodent invasions and/or to harboring or\nattracting rodent infestations.",
+        "explanation": "All placements are inside the shelter house, which is a structure covered by this use site."
+      },
+      {
+        "label_file": "012455-00076-20150928.pdf",
+        "quote": "MICE AND MEADOW VOLES*: Place 1 Place Pac at 8 to 12 foot intervals in infested areas.",
+        "explanation": "Using fewer pacs at individual placements still fits the label's directions for placement."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "seven"
+    ],
+    "added": [
+      "four"
+    ],
+    "changed_words": 1
+  },
+  "variable": "number_of_place_pacs",
+  "edit_type": "alter",
+  "change": "seven Place Pacs -> four Place Pacs",
+  "why": "Tests that a change in the number of placements, still inside tamper-resistant stations indoors, does not change compliance.",
+  "label_changed": false,
+  "label_reason": "The verdict stays the same. Every pac is still inside a tamper-resistant station, inside a public building. The label allows corners and wall areas as placement sites. For mice it directs 1 Place Pac at 8 to 12 foot intervals and sets no minimum number per building.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "cf_id": "PS22-0434-cf02",
+  "source_file": "scenarios/PS22-0434.json",
+  "source_item": "PS22-0434",
+  "original": {
+    "id": "PS22-0434",
+    "scenario": "I farm in a rural part of central Indiana and I'm not a certified applicator. In early May I'm going to do a burndown on one of my fields with a tank mix of Roundup PowerMax (EPA Reg. No. 524-549) at 24 oz and Weedone LV6 EC (EPA Reg. No. 71368-11) at 20 oz. I plan to spray from 4:53 to 5:09 in the afternoon. The forecast is 65°F with a 6 mph wind from the southwest at the start, and the same 65°F and 6 mph southwest wind at the end. On the east side, the field borders a neighbor's home, which has large mature oak, tulip-poplar, walnut and maple trees and some tomato plants. Is this OK under the labels?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "071368-00011-20171128.pdf",
+        "quote": "Do not apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for nontarget species, nontarget crops) within 250 feet downwind.",
+        "explanation": "This is the Wind Speed requirement in the Spray Drift Management section of the Weedone LV6 EC label. A southwest wind carries spray to the northeast, toward the neighbor's home, trees and tomato plants on the east side of the field, so a residential area with nontarget plants is within 250 feet downwind of the field edge. The 6 mph speed is under 15 mph, but the wind-direction condition is not met, so the Weedone LV6 EC in the mix may not be applied."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS22-0434-cf02",
+    "scenario": "I farm in a rural part of central Indiana and I'm not a certified applicator. In early May I'm going to do a burndown on one of my fields with a tank mix of Roundup PowerMax (EPA Reg. No. 524-549) at 24 oz and Weedone LV6 EC (EPA Reg. No. 71368-11) at 20 oz. I plan to spray from 4:53 to 5:09 in the afternoon. The forecast is 65°F with a 6 mph wind from the west at the start, and the same 65°F and 6 mph west wind at the end. On the east side, the field borders a neighbor's home, which has large mature oak, tulip-poplar, walnut and maple trees and some tomato plants. Is this OK under the labels?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "071368-00011-20171128.pdf",
+        "quote": "Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for nontarget species, nontarget crops) within 250 feet downwind.",
+        "explanation": "The neighbor's home borders the field directly downwind of a west wind."
+      },
+      {
+        "label_file": "071368-00011-20171128.pdf",
+        "quote": "not limited to, cotton, okra, flowers, grapes (in growing stage), fruit trees (foliage), soybeans (vegetative",
+        "explanation": "This line continues the label's list of susceptible crops. The next line of that list names tomatoes, which grow at the downwind home."
+      },
+      {
+        "label_file": "071368-00011-20171128.pdf",
+        "quote": "stage), ornamentals, sunflowers, tomatoes, beans, and other vegetables, or tobacco. Small amounts of",
+        "explanation": "Tomatoes are named as susceptible to 2,4-D drift."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "southwest",
+      "southwest"
+    ],
+    "added": [
+      "west",
+      "west"
+    ],
+    "changed_words": 2
+  },
+  "variable": "wind_direction",
+  "edit_type": "alter",
+  "change": "6 mph wind from the southwest -> 6 mph wind from the west",
+  "why": "Changes the wind direction but keeps the neighbor's home downwind. A west wind blows straight toward the east-side residence, so the verdict should stay the same.",
+  "label_changed": false,
+  "label_reason": "A west wind carries spray east, straight toward the neighbor's home and tomato plants, which are next to the field and so within 250 feet downwind. The label prohibits applying with a residential area or nontarget crop within 250 feet downwind. It also prohibits applying where drift may reach susceptible plants, and it lists tomatoes as one.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

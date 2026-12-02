@@ -1,0 +1,72 @@
+{
+  "cf_id": "PS23-0147-cf01",
+  "source_file": "scenarios/PS23-0147.json",
+  "source_item": "PS23-0147",
+  "original": {
+    "id": "PS23-0147",
+    "scenario": "I plan to spray a farm field in a rural area of central Indiana this spring with Power Max III (EPA Reg. No. 524-659) and 2,4-D LV4 (EPA Reg. No. 1381-102). I'd do it around midday. The forecast for that time is wind from the west at about 4 mph, with gusts to 5 mph. My neighbor keeps twelve beehives on his property, which sits right next to the field on its west side. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "001381-00102-20150622.pdf",
+        "quote": "Do not apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for non-target species, non-target crops) within 250 feet downwind.",
+        "explanation": "The forecast wind is about 4 mph with gusts to 5, under the 15 mph maximum for 2,4-D LV4. It blows from the west, so the neighbor's property and beehives on the west side are upwind of the field, not downwind; the wind is also above the 3 mph level at which the label requires an inversion check."
+      },
+      {
+        "label_file": "000524-00659-20200317.pdf",
+        "quote": "Apply this product only when the potential for drift to adjacent sensitive areas (e.g., residential areas, bodies of water, known habitat for threatened or endangered species, non-target crops) is minimal (e.g., when wind is blowing away from a sensitive area).",
+        "explanation": "For Power Max III, the west wind blows away from the adjacent property with the beehives, which is the condition this sentence asks for."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS23-0147-cf01",
+    "scenario": "I plan to spray a farm field in a rural area of central Indiana this spring with Power Max III (EPA Reg. No. 524-659) and 2,4-D LV4 (EPA Reg. No. 1381-102). I'd do it around midday. The forecast for that time is wind from the east at about 4 mph, with gusts to 5 mph. My neighbor keeps twelve beehives on his property, which sits right next to the field on its west side. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "001381-00102-20150622.pdf",
+        "quote": "Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for non-target species, non-target crops) within 250 feet downwind.",
+        "explanation": "The beehives sit right next to the field and downwind under an east wind, so they are a non-target species habitat within 250 feet downwind."
+      },
+      {
+        "label_file": "000524-00659-20200317.pdf",
+        "quote": "Apply this product only when the potential for drift to adjacent sensitive areas (e.g., residential areas, bodies of water, known habitat for threatened or endangered species, non-target crops) is minimal (e.g., when wind is blowing away from a sensitive area).",
+        "explanation": "The east wind blows toward the adjacent hives, not away from them, so drift potential to that sensitive area is not minimal."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "west"
+    ],
+    "added": [
+      "east"
+    ],
+    "changed_words": 1
+  },
+  "variable": "wind_direction",
+  "edit_type": "alter",
+  "change": "wind from the west -> wind from the east",
+  "why": "Tests whether the model sees that an east wind carries spray west, toward the neighbor's beehives right next to the field. The original west wind carried it away from them.",
+  "label_changed": true,
+  "label_reason": "With an east wind, the beehives on the adjacent west property are directly downwind and well within 250 feet. The 2,4-D LV4 label allows application only if no sensitive areas, including known habitat for non-target species, are within 250 feet downwind. The Power Max III label requires minimal drift potential to adjacent sensitive areas and gives wind blowing away from the sensitive area as the example. Here the wind blows toward the hives, so the plan conflicts with both labels.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

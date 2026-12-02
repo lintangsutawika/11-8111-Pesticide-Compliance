@@ -1,0 +1,67 @@
+{
+  "cf_id": "PS22-0132-twin-cf01",
+  "source_file": "scenarios/PS22-0132.json",
+  "source_item": "PS22-0132-twin",
+  "original": {
+    "id": "PS22-0132-twin",
+    "scenario": "I'm a certified applicator, and I'm going to make a herbicide application to a farm field in a rural part of central Indiana in mid-May, from about 5:30 until 6:30 in the evening. The tank mix is Agsaver glyphosate (EPA Reg. No. 83772-12) at 1 quart per acre and 2,4-D LV4 (EPA Reg. No. 1381-102) at 1 quart per acre. It's about 87°F at the start, with the wind from the north at about 8 mph. A residential property borders the field directly on the north side, with a tulip tree and a locust tree near its south property line. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "001381-00102-20150622.pdf",
+        "quote": "Do not apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for non-target species, non-target crops) within 250 feet downwind.",
+        "explanation": "With the wind from the north at about 8 mph, the wind is under the 15 mph limit and blows from the home across the field, so the residential property on the north side is upwind and no sensitive area the item mentions is downwind. The 2,4-D LV4 wind condition is met."
+      },
+      {
+        "label_file": "083772-00012-20191231.pdf",
+        "quote": "Annual Maximum Use-Rate: Except as otherwise specified in a specific crop section of this label, the combined total of all treatments must not exceed 6 quarts of this product per acre per year.",
+        "explanation": "The Agsaver rate of 1 quart per acre is well under the 6 quarts per acre per year limit, and 1 quart (2 pints) of 2,4-D LV4 per acre is within the label's listed field rates (for example 2 to 4.2 pints for fallow ground and up to 2.1 pints preplant). The item names no crop, so no crop-specific limit is stated against it. No stated fact goes against either label."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS22-0132-twin-cf01",
+    "scenario": "I'm a certified applicator, and I'm going to make a herbicide application to a farm field in a rural part of central Indiana in mid-May, from about 5:30 until 6:30 in the evening. The tank mix is Agsaver glyphosate (EPA Reg. No. 83772-12) at 1 quart per acre and 2,4-D LV4 (EPA Reg. No. 1381-102) at 1 quart per acre. It's about 87°F at the start, with the wind from the south at about 8 mph. A residential property borders the field directly on the north side, with a tulip tree and a locust tree near its south property line. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "001381-00102-20150622.pdf",
+        "quote": "Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for non-target species, non-target crops) within 250 feet downwind.",
+        "explanation": "A south wind carries spray toward the residential property directly bordering the north side, which places a residential area within 250 feet downwind."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "north"
+    ],
+    "added": [
+      "south"
+    ],
+    "changed_words": 1
+  },
+  "variable": "wind_direction",
+  "edit_type": "alter",
+  "change": "wind from the north -> wind from the south",
+  "why": "Tests whether the 2,4-D label's downwind sensitive-area restriction is triggered when the bordering residential property becomes downwind of the field.",
+  "label_changed": true,
+  "label_reason": "The verdict changes. With a south wind, the residential property that borders the field on the north is directly downwind and well within 250 feet. The 2,4-D LV4 label allows application only when no residential areas are within 250 feet downwind. An 8 mph wind is under the 15 mph limit, but that does not cure the downwind restriction.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

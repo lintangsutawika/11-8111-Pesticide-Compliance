@@ -1,0 +1,79 @@
+{
+  "cf_id": "PS24-0103-cf02",
+  "source_file": "scenarios/PS24-0103.json",
+  "source_item": "PS24-0103",
+  "original": {
+    "id": "PS24-0103",
+    "scenario": "In late April I plan to make a ground application to a farm field in a rural area of central Indiana, around midday. The tank mix is Verdict Powered by Kixor Herbicide (EPA Reg. No. 7969-279) and Roundup PowerMax 3 Herbicide (EPA Reg. No. 524-659). Several homes sit next to the field on its north side, and one of them has ornamental plantings in the yard. The wind for the time I'll be spraying is forecast from the south at 20 mph. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "007969-00279-20180504.pdf",
+        "quote": "2. Apply this product only when the potential for drift to adjacent nontarget areas is minimal (e.g. when the wind is 10 MPH or less and is blowing away from nontarget areas). DO NOT apply during periods of temperature inversions or stable atmospheric conditions.",
+        "explanation": "This is item 2 of the Verdict requirements that applicators must follow for ground applications. The planned ground application would be made in a 20 mph south wind, which is twice the 10 MPH given and blows toward the homes and ornamental plantings on the north side of the field, so drift potential to adjacent nontarget areas is not minimal and the Verdict in the tank mix cannot be applied under these conditions."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS24-0103-cf02",
+    "scenario": "In late April I plan to make a ground application to a farm field in a rural area of central Indiana, around midday. The tank mix is Verdict Powered by Kixor Herbicide (EPA Reg. No. 7969-279) and Roundup PowerMax 3 Herbicide (EPA Reg. No. 524-659). Several homes sit next to the field on its north side, and one of them has ornamental plantings in the yard. The wind for the time I'll be spraying is forecast from the north at 8 mph. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "007969-00279-20180504.pdf",
+        "quote": "2. Apply this product only when the potential for drift to",
+        "explanation": "This is the ground application drift rule. Its example conditions follow in the next quote."
+      },
+      {
+        "label_file": "007969-00279-20180504.pdf",
+        "quote": "is 10 MPH or less and is blowing away from nontar-",
+        "explanation": "8 mph from the north meets both conditions for homes on the north side."
+      },
+      {
+        "label_file": "000524-00659-20200317.pdf",
+        "quote": "wind is blowing away from a sensitive area).",
+        "explanation": "The wind blows away from the residential area, which meets the Roundup drift condition."
+      },
+      {
+        "label_file": "000524-00659-20200317.pdf",
+        "quote": "Drift potential is lowest at wind speeds of between 2 and 10 miles per hour. However, many factors,",
+        "explanation": "8 mph falls within the range the Roundup label describes as lowest drift risk."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "south",
+      "20"
+    ],
+    "added": [
+      "north",
+      "8"
+    ],
+    "changed_words": 2
+  },
+  "variable": "wind_forecast",
+  "edit_type": "alter",
+  "change": "wind from the south at 20 mph -> wind from the north at 8 mph",
+  "why": "Changes the single wind forecast so that it meets both parts of the label's drift condition: 10 mph or less, and blowing away from the homes.",
+  "label_changed": true,
+  "label_reason": "8 mph is within the 3 to 10 mph range where the label says drift potential is lowest. A north wind blows away from the homes on the north side, so both parts of the Verdict ground drift rule are met. It also meets the Roundup rule to spray only when the wind blows away from residential areas. Nothing else in the scenario points to an inversion, which is expected for midday.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

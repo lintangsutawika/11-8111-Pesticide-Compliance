@@ -1,0 +1,157 @@
+{
+  "cf_id": "PS22-0322-cf04",
+  "source_file": "data/extractions_opus.jsonl",
+  "case_id": "PS22-0322",
+  "original": {
+    "verdict": "possible_violation",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "Complainant stated a herbicide application to a neighboring farm field injured trees on her property.",
+      "product_name": [
+        "Enlist One (2,4-D)",
+        "Showdown",
+        "Dual Magnum"
+      ],
+      "product_name-passage": [
+        "The label for Enlist One, EPA Reg.# 62719-695, Active ingredient = 2,4-D",
+        "Showdown 71368-25-5905 32oz/acre",
+        "Dual Magnum 100-818 20.8oz/acre"
+      ],
+      "epa_id": [
+        "62719-695",
+        "71368-25-5905",
+        "100-818"
+      ],
+      "epa_id-passage": [
+        "Enlist One 62719-695 32oz/acre",
+        "Showdown 71368-25-5905 32oz/acre",
+        "Dual Magnum 100-818 20.8oz/acre"
+      ],
+      "applicator": "certified commercial applicator (licensed business, Bunker Hill Supply Company)",
+      "applicator-passage": "Certified Applicator Billyjack Osborn Company Bunker Hill Supply Company Application Type Commercial",
+      "target": "not_mentioned",
+      "target-passage": "",
+      "application_site": "farm field (Target Field \"Green Barn\") to the west of the complainant's property",
+      "application_site-passage": "Mr. Adams advised Bunker Hill Supply Company made a pesticide application to the field to the west of the complainant's property.",
+      "location": "Sullivan, IN 47882 (complainant's property)",
+      "location-passage": "Sullivan, IN 47882",
+      "application_method": "not_mentioned",
+      "application_method-passage": "",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "Enlist One 32 oz/acre; Showdown 32 oz/acre; Dual Magnum 20.8 oz/acre",
+      "application_rate-passage": "Enlist One 62719-695 32oz/acre Showdown 71368-25-5905 32oz/acre Dual Magnum 100-818 20.8oz/acre",
+      "application_date": "07/06/2022",
+      "application_date-passage": "Application Date Date Start End 07/06/2022 3:35pm 4:45pm",
+      "application_time": "3:35pm - 4:45pm",
+      "application_time-passage": "07/06/2022 3:35pm 4:45pm",
+      "weather": "Applicator's records: start 86°F, wind NNW 8 mph; end 86°F, wind NNW 6 mph. Terre Haute Regional Airport (KHUF) ASOS (27 miles N of site): 3:53pm 89°F NNW 9 mph, 4:53pm 89°F NW 9 mph, no gusts; wind blowing towards the complainant's property",
+      "weather-passage": [
+        "Air Conditions Time Temp Direction Speed Start 86°F NNW 8mph End 86°F NNW 6mph",
+        "The wind data from the Terre Haute Regional Airport (KHUF) indicate the wind speed during the application was 9 mph with no gusts out of the north and west blowing towards the complainant's property."
+      ],
+      "nearby_sites": "complainant's line of willow trees along the west side of her property, adjacent to the target field to the west (downwind)",
+      "nearby_sites-passage": "they noticed their line of willow trees along the west side of their property with brown leaves only on the west side of the tree.",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    }
+  },
+  "counterfactual": {
+    "id": "PS22-0322-cf04",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "Complainant stated a herbicide application to a neighboring farm field injured trees on her property.",
+      "product_name": [
+        "Enlist One (2,4-D)",
+        "Showdown",
+        "Dual Magnum"
+      ],
+      "product_name-passage": [
+        "The label for Enlist One, EPA Reg.# 62719-695, Active ingredient = 2,4-D",
+        "Showdown 71368-25-5905 32oz/acre",
+        "Dual Magnum 100-818 20.8oz/acre"
+      ],
+      "epa_id": [
+        "62719-695",
+        "71368-25-5905",
+        "100-818"
+      ],
+      "epa_id-passage": [
+        "Enlist One 62719-695 32oz/acre",
+        "Showdown 71368-25-5905 32oz/acre",
+        "Dual Magnum 100-818 20.8oz/acre"
+      ],
+      "applicator": "certified commercial applicator (licensed business, Bunker Hill Supply Company)",
+      "applicator-passage": "Certified Applicator Billyjack Osborn Company Bunker Hill Supply Company Application Type Commercial",
+      "target": "not_mentioned",
+      "target-passage": "",
+      "application_site": "farm field (Target Field \"Green Barn\") to the west of the complainant's property",
+      "application_site-passage": "Mr. Adams advised Bunker Hill Supply Company made a pesticide application to the field to the west of the complainant's property.",
+      "location": "Sullivan, IN 47882 (complainant's property)",
+      "location-passage": "Sullivan, IN 47882",
+      "application_method": "not_mentioned",
+      "application_method-passage": "",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "Enlist One 48 oz/acre; Showdown 32 oz/acre; Dual Magnum 20.8 oz/acre",
+      "application_rate-passage": "(counterfactual: changed from the extraction)",
+      "application_date": "07/06/2022",
+      "application_date-passage": "Application Date Date Start End 07/06/2022 3:35pm 4:45pm",
+      "application_time": "3:35pm - 4:45pm",
+      "application_time-passage": "07/06/2022 3:35pm 4:45pm",
+      "weather": "Applicator's records: start 86°F, wind NNW 8 mph; end 86°F, wind NNW 6 mph. Terre Haute Regional Airport (KHUF) ASOS (27 miles N of site): 3:53pm 89°F NNW 9 mph, 4:53pm 89°F NW 9 mph, no gusts; wind blowing towards the complainant's property",
+      "weather-passage": [
+        "Air Conditions Time Temp Direction Speed Start 86°F NNW 8mph End 86°F NNW 6mph",
+        "The wind data from the Terre Haute Regional Airport (KHUF) indicate the wind speed during the application was 9 mph with no gusts out of the north and west blowing towards the complainant's property."
+      ],
+      "nearby_sites": "complainant's line of willow trees along the west side of her property, adjacent to the target field to the west (downwind)",
+      "nearby_sites-passage": "they noticed their line of willow trees along the west side of their property with brown leaves only on the west side of the tree.",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    },
+    "scenario": "I'm a certified commercial applicator with a licensed farm supply business, and I'm planning to spray a farm field in a rural county in southwestern Indiana this afternoon in early July, from about 3:35 to 4:45 pm. The tank mix is Enlist One (EPA Reg. No. 62719-695) at 48 oz/acre, Showdown (EPA Reg. No. 71368-25-5905) at 32 oz/acre and Dual Magnum (EPA Reg. No. 100-818) at 20.8 oz/acre. Conditions at the start are 86°F with an 8 mph wind out of the north-northwest, and I expect it to still be 86°F with a 6 mph north-northwest wind by the time I finish. A neighbor's line of willow trees runs right along the southeast edge of the field. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "062719-00695-20220329.pdf",
+        "quote": "Do not apply more than 2.0 pints (1 lb a.e. 2,4-D) of GF-3335 per acre per application.",
+        "explanation": "48 oz/acre equals 3 pints per acre, more than the 2.0 pint per-application maximum for Enlist One."
+      },
+      {
+        "label_file": "000100-00818-20210326.pdf",
+        "quote": "This pesticide may only be applied when the potential for drift to adjacent sensitive areas (e.g., residential areas, bodies of water, non-target plants) is minimal (i.e., when the wind is blowing away from the sensitive area).",
+        "explanation": "The north-northwest wind is blowing toward the willow trees on the field's southeast edge."
+      }
+    ],
+    "constructed": [
+      "Willow trees placed on the field's southeast side, downwind of the north-northwest wind — the facts say they adjoin the field and are downwind but do not give the compass side",
+      "Used the applicator's own wind readings (NNW 8 mph at start, NNW 6 mph at end, 86°F) rather than the airport station readings"
+    ]
+  },
+  "diff": {
+    "field": "application_rate",
+    "before": "Enlist One 32 oz/acre; Showdown 32 oz/acre; Dual Magnum 20.8 oz/acre",
+    "after": "Enlist One 48 oz/acre; Showdown 32 oz/acre; Dual Magnum 20.8 oz/acre"
+  },
+  "why": "Tests the Enlist One per-application rate maximum (2.0 pints = 32 oz/acre); 48 oz/acre is 3 pints. The downwind-trees fact also remains.",
+  "label_changed": false,
+  "label_reason": "Same as the original verdict. 48 oz/acre of Enlist One is 3 pints per acre, above the 2.0 pint per-application maximum that every Enlist One crop use states, and the wind also blows toward the downwind willow trees, which Dual Magnum forbids.",
+  "checks": {
+    "field_editable": true,
+    "value_changed": true,
+    "verdict_valid": true,
+    "length_70_200": true,
+    "quotes_in_labels": true,
+    "quotes_complete": true,
+    "only_case_epa_numbers": true,
+    "no_case_number": true,
+    "no_names_or_places": true,
+    "all_labels_on_disk": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

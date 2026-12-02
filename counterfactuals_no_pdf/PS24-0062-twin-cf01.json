@@ -1,0 +1,79 @@
+{
+  "cf_id": "PS24-0062-twin-cf01",
+  "source_file": "scenarios/PS24-0062.json",
+  "source_item": "PS24-0062-twin",
+  "original": {
+    "id": "PS24-0062-twin",
+    "scenario": "I'm an applicator with a tree service company, working under a certified supervisor. In early April a utility right-of-way is being cleared for new high-power electrical lines through a residential neighborhood in a city in northern Indiana. I plan to do a cut-stump treatment on the stumps of the trees cut in the right-of-way, using a custom blend of Garlon 4 Ultra (EPA Reg. No. 62719-527), Milestone 6 (EPA Reg. No. 62719-519) and Stalker (EPA Reg. No. 241-398). The utility has marked the right-of-way boundaries. Homes sit across the street from the right-of-way, and the stumps are in the wetland beside a creek, with water standing around them; a public park is in the area. Is this OK under the labels?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "062719-00527-20190923.pdf",
+        "quote": "This pesticide is toxic to fish. Do not apply directly to water, to areas where surface water is present, or to intertidal areas below the mean high water mark.",
+        "explanation": "The stumps stand in water in the wetland, an area where surface water is present, so Garlon 4 Ultra may not be applied there."
+      },
+      {
+        "label_file": "000241-00398-20110428.pdf",
+        "quote": "DO NOT apply directly to water, or to areas where surface water is present, or to intertidal areas below the mean high water mark.",
+        "explanation": "The same prohibition on the Stalker label applies to treating stumps with water standing around them."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS24-0062-twin-cf01",
+    "scenario": "I'm an applicator with a tree service company, working under a certified supervisor. In early April a utility right-of-way is being cleared for new high-power electrical lines through a residential neighborhood in a city in northern Indiana. I plan to do a cut-stump treatment on the stumps of the trees cut in the right-of-way, using a custom blend of Garlon 4 Ultra (EPA Reg. No. 62719-527), Milestone 6 (EPA Reg. No. 62719-519) and Stalker (EPA Reg. No. 241-398). The utility has marked the right-of-way boundaries. Homes sit across the street from the right-of-way, and the stumps are on dry upland ground well away from the creek, with no water standing around them; a public park is in the area. Is this OK under the labels?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "062719-00527-20190923.pdf",
+        "quote": "Individual plant treatments such as basal bark and cut surface applications may be used on any use site listed on this label at a maximum use rate of 8 quarts of GF-1529 (8 lb ae of triclopyr) per acre.",
+        "explanation": "The Garlon 4 Ultra label allows cut-surface treatment as an individual plant treatment."
+      },
+      {
+        "label_file": "000241-00398-20110428.pdf",
+        "quote": "Spray or brush the Stalker solution onto the cambium area of the freshly cut stump surface.",
+        "explanation": "The Stalker label allows spraying or brushing the cambium of freshly cut stumps, which matches the planned method."
+      },
+      {
+        "label_file": "062719-00527-20190923.pdf",
+        "quote": "This pesticide is toxic to fish. Do not apply directly to water, to areas where surface water is present, or to intertidal areas below the mean high water mark.",
+        "explanation": "No surface water is present at the stumps now, so this prohibition is not triggered."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "in",
+      "wetland beside a"
+    ],
+    "added": [
+      "on dry upland ground well away from",
+      "no"
+    ],
+    "changed_words": 11
+  },
+  "variable": "surface_water_at_stumps",
+  "edit_type": "alter",
+  "change": "stumps are in the wetland beside a creek, with water standing around them -> stumps are on dry upland ground well away from the creek, with no water standing around them",
+  "why": "Tests whether the verdict depends on surface water being present at the treatment site. Removing the standing water and the wetland location should remove the only label conflict in the scenario.",
+  "label_changed": true,
+  "label_reason": "The Garlon 4 Ultra and Stalker labels prohibit applying to areas where surface water is present. With the stumps on dry ground and no standing water, that restriction no longer applies. The saved quotes allow cut-surface treatment by spraying or painting the freshly cut stump, so nothing described goes against the quoted label text.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

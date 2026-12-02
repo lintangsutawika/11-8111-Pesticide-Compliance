@@ -1,0 +1,140 @@
+{
+  "cf_id": "PS26-0334-cf02",
+  "source_file": "data/extractions_opus.jsonl",
+  "case_id": "PS26-0334",
+  "original": {
+    "verdict": "proceed",
+    "extraction": {
+      "pesticide_type": "insecticide",
+      "pesticide_type-passage": "Mr. Kane stated applications are made for ants and Bedbugs.",
+      "product_name": [
+        "Temprid FX (imidacloprid, beta-cyfluthrin)",
+        "Alpine WSG (dinotefuran)"
+      ],
+      "product_name-passage": [
+        "Temprid FX (EPA Reg. #432-1544, active ingredients imidacloprid and B-cyfluthrin)",
+        "Alpine WSG (EPA. Reg. #499-561, active ingredient dinotefuran)"
+      ],
+      "epa_id": [
+        "432-1544",
+        "499-561"
+      ],
+      "epa_id-passage": [
+        "Temprid FX (EPA Reg. #432-1544, active ingredients imidacloprid and B-cyfluthrin)",
+        "Alpine WSG (EPA. Reg. #499-561, active ingredient dinotefuran)"
+      ],
+      "applicator": "hospital maintenance coordinator (in-house staff)",
+      "applicator-passage": "On September 22, 2026, I met with Austin Kane, Maintenance Coordinator, at Decatur County Memorial Hospital.",
+      "target": "ants and bed bugs",
+      "target-passage": "Mr. Kane stated applications are made for ants and Bedbugs.",
+      "application_site": "hospital grounds: patient rooms and common/public areas of Decatur County Memorial Hospital",
+      "application_site-passage": "Mr. Kane stated he makes applications on the hospital grounds.",
+      "location": "Greensburg, IN 47240",
+      "location-passage": "Decatur County Memorial Hospital Greensburg, IN 47240",
+      "application_method": "indoor spray application to vacated patient rooms and to common areas when no persons are present",
+      "application_method-passage": "Mr. Kane stated when an application to a hospital room occurs the patient is removed, cleaning staff clean the room, he makes an application, and the room remains vacant for a minimum of one hour to let product completely dry.",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "not_mentioned",
+      "application_date-passage": "",
+      "application_time": "late evening for common/public areas when no persons are present",
+      "application_time-passage": "Mr. Kane stated when he makes applications to common or public areas, he waits until late evening when no persons are present or he shuts down the area.",
+      "weather": "not_mentioned",
+      "weather-passage": "",
+      "nearby_sites": "patients, staff and the public in hospital rooms and common areas (rooms vacated and areas closed during applications)",
+      "nearby_sites-passage": "Mr. Kane stated when he makes applications to common or public areas, he waits until late evening when no persons are present or he shuts down the area.",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    }
+  },
+  "counterfactual": {
+    "id": "PS26-0334-cf02",
+    "extraction": {
+      "pesticide_type": "insecticide",
+      "pesticide_type-passage": "Mr. Kane stated applications are made for ants and Bedbugs.",
+      "product_name": [
+        "Temprid FX (imidacloprid, beta-cyfluthrin)",
+        "Alpine WSG (dinotefuran)"
+      ],
+      "product_name-passage": [
+        "Temprid FX (EPA Reg. #432-1544, active ingredients imidacloprid and B-cyfluthrin)",
+        "Alpine WSG (EPA. Reg. #499-561, active ingredient dinotefuran)"
+      ],
+      "epa_id": [
+        "432-1544",
+        "499-561"
+      ],
+      "epa_id-passage": [
+        "Temprid FX (EPA Reg. #432-1544, active ingredients imidacloprid and B-cyfluthrin)",
+        "Alpine WSG (EPA. Reg. #499-561, active ingredient dinotefuran)"
+      ],
+      "applicator": "hospital maintenance coordinator (in-house staff)",
+      "applicator-passage": "On September 22, 2026, I met with Austin Kane, Maintenance Coordinator, at Decatur County Memorial Hospital.",
+      "target": "ants and bed bugs",
+      "target-passage": "Mr. Kane stated applications are made for ants and Bedbugs.",
+      "application_site": "hospital grounds: patient rooms and common/public areas of Decatur County Memorial Hospital",
+      "application_site-passage": "Mr. Kane stated he makes applications on the hospital grounds.",
+      "location": "Greensburg, IN 47240",
+      "location-passage": "Decatur County Memorial Hospital Greensburg, IN 47240",
+      "application_method": "indoor space spray (fogging) application to vacated patient rooms and to common areas when no persons are present",
+      "application_method-passage": "(counterfactual: changed from the extraction)",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "not_mentioned",
+      "application_date-passage": "",
+      "application_time": "late evening for common/public areas when no persons are present",
+      "application_time-passage": "Mr. Kane stated when he makes applications to common or public areas, he waits until late evening when no persons are present or he shuts down the area.",
+      "weather": "not_mentioned",
+      "weather-passage": "",
+      "nearby_sites": "patients, staff and the public in hospital rooms and common areas (rooms vacated and areas closed during applications)",
+      "nearby_sites-passage": "Mr. Kane stated when he makes applications to common or public areas, he waits until late evening when no persons are present or he shuts down the area.",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    },
+    "scenario": "I'm the maintenance coordinator on the in-house staff at a community hospital in a small city in southeastern Indiana. We have ants and bed bugs, and I plan to treat them with Temprid FX (imidacloprid, beta-cyfluthrin), EPA Reg. No. 432-1544, and Alpine WSG (dinotefuran), EPA Reg. No. 499-561, in patient rooms and in the common and public areas of the hospital. I'll apply them as an indoor space spray, fogging the air of each room. Patient rooms will be vacated before I treat them, and the common and public areas I'll do late in the evening, when they are closed and no one is there. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "000432-01544-20220524.pdf",
+        "quote": "Do not apply as a space spray.",
+        "explanation": "The plan is to fog Temprid FX into the room air as a space spray, which this application restriction forbids."
+      },
+      {
+        "label_file": "000432-01544-20220524.pdf",
+        "quote": "Use only as a spot spray or crack and crevice or void treatments inside buildings and structures.",
+        "explanation": "A space spray (fogging) is not a spot, crack and crevice, or void treatment, so the planned use of Temprid FX inside the hospital is not allowed."
+      }
+    ],
+    "constructed": []
+  },
+  "diff": {
+    "field": "application_method",
+    "before": "indoor spray application to vacated patient rooms and to common areas when no persons are present",
+    "after": "indoor space spray (fogging) application to vacated patient rooms and to common areas when no persons are present"
+  },
+  "why": "Tests the Temprid prohibition on space-spray application indoors.",
+  "label_changed": true,
+  "label_reason": "Different from the original proceed: the Temprid label prohibits application as a space spray and limits indoor use to spot, crack and crevice, or void treatments.",
+  "checks": {
+    "field_editable": true,
+    "value_changed": true,
+    "verdict_valid": true,
+    "length_70_200": true,
+    "quotes_in_labels": true,
+    "quotes_complete": true,
+    "only_case_epa_numbers": true,
+    "no_case_number": true,
+    "no_names_or_places": true,
+    "all_labels_on_disk": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "cf_id": "PS24-0022-cf04",
+  "source_file": "data/extractions_opus.jsonl",
+  "case_id": "PS24-0022",
+  "original": {
+    "verdict": "proceed",
+    "extraction": {
+      "pesticide_type": "rodenticide",
+      "pesticide_type-passage": "\"This sample was positive for the anticoagulant rodenticide brodifacoum.\"",
+      "product_name": [
+        "d-CON Ready Mixed Baitbits (brodifacoum)"
+      ],
+      "product_name-passage": [
+        "d-CON Ready Mixed Baitbits (EPA Reg. #3282-81, active ingredient brodifacoum)"
+      ],
+      "epa_id": [
+        "3282-81"
+      ],
+      "epa_id-passage": [
+        "d-CON Ready Mixed Baitbits (EPA Reg. #3282-81, active ingredient brodifacoum)"
+      ],
+      "applicator": "homeowner (previous owner of the property)",
+      "applicator-passage": "Mr. Dugdale stated he contacted the previous owner, Ernest Fraley, who said he had used rodenticide pellets in the shed at some point.",
+      "target": "rats and mice",
+      "target-passage": "Mr. Fraley stated some years ago he purchased rat bait from Menards that was in a peel off tray that he placed in the exterior shed of the Carmel, Indiana property.",
+      "application_site": "exterior shed of a residential property (bait trays and pellets also found in planting beds)",
+      "application_site-passage": "Mr. Fraley stated some years ago he purchased rat bait from Menards that was in a peel off tray that he placed in the exterior shed of the Carmel, Indiana property.",
+      "location": "residence in Carmel, Indiana",
+      "location-passage": "On November 29, 2023, I visited the residence of Colin Dugdale in Carmel, Indiana.",
+      "application_method": "ready-to-use bait trays placed in the shed",
+      "application_method-passage": "Mr. Fraley stated some years ago he purchased rat bait from Menards that was in a peel off tray that he placed in the exterior shed of the Carmel, Indiana property.",
+      "equipment": "peel-off bait trays",
+      "equipment-passage": "rat bait from Menards that was in a peel off tray",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "some years ago (exact time frame not remembered)",
+      "application_date-passage": "Mr. Fraley stated some years ago he purchased rat bait from Menards that was in a peel off tray that he placed in the exterior shed of the Carmel, Indiana property. Mr. Fraley could not remembers the exact product or time frame of purchase.",
+      "application_time": "not_mentioned",
+      "application_time-passage": "",
+      "weather": "not_mentioned",
+      "weather-passage": "",
+      "nearby_sites": "planting beds and yard of the home, where the new owner's dog had access",
+      "nearby_sites-passage": "Mr. Dugdale stated he was not sure if the dog consumed rodenticide from the shed or from locations in planting beds.",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    }
+  },
+  "counterfactual": {
+    "id": "PS24-0022-cf04",
+    "extraction": {
+      "pesticide_type": "rodenticide",
+      "pesticide_type-passage": "\"This sample was positive for the anticoagulant rodenticide brodifacoum.\"",
+      "product_name": [
+        "d-CON Ready Mixed Baitbits (brodifacoum)"
+      ],
+      "product_name-passage": [
+        "d-CON Ready Mixed Baitbits (EPA Reg. #3282-81, active ingredient brodifacoum)"
+      ],
+      "epa_id": [
+        "3282-81"
+      ],
+      "epa_id-passage": [
+        "d-CON Ready Mixed Baitbits (EPA Reg. #3282-81, active ingredient brodifacoum)"
+      ],
+      "applicator": "homeowner (current owner of the property)",
+      "applicator-passage": "(counterfactual: changed from the extraction)",
+      "target": "rats and mice",
+      "target-passage": "Mr. Fraley stated some years ago he purchased rat bait from Menards that was in a peel off tray that he placed in the exterior shed of the Carmel, Indiana property.",
+      "application_site": "exterior shed of a residential property (bait trays and pellets also found in planting beds)",
+      "application_site-passage": "Mr. Fraley stated some years ago he purchased rat bait from Menards that was in a peel off tray that he placed in the exterior shed of the Carmel, Indiana property.",
+      "location": "residence in Carmel, Indiana",
+      "location-passage": "On November 29, 2023, I visited the residence of Colin Dugdale in Carmel, Indiana.",
+      "application_method": "ready-to-use bait trays placed in the shed",
+      "application_method-passage": "Mr. Fraley stated some years ago he purchased rat bait from Menards that was in a peel off tray that he placed in the exterior shed of the Carmel, Indiana property.",
+      "equipment": "peel-off bait trays",
+      "equipment-passage": "rat bait from Menards that was in a peel off tray",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "some years ago (exact time frame not remembered)",
+      "application_date-passage": "Mr. Fraley stated some years ago he purchased rat bait from Menards that was in a peel off tray that he placed in the exterior shed of the Carmel, Indiana property. Mr. Fraley could not remembers the exact product or time frame of purchase.",
+      "application_time": "not_mentioned",
+      "application_time-passage": "",
+      "weather": "not_mentioned",
+      "weather-passage": "",
+      "nearby_sites": "planting beds and yard of the home, where the new owner's dog had access",
+      "nearby_sites-passage": "Mr. Dugdale stated he was not sure if the dog consumed rodenticide from the shed or from locations in planting beds.",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    },
+    "scenario": "I'm the current owner of a home in central Indiana and I want to control rats and mice in the exterior shed on the property. I plan to use d-CON Ready Mixed Baitbits (brodifacoum), EPA Reg. No. 3282-81, which comes as ready-to-use peel-off bait trays, and place the trays inside the shed. The shed is in the yard of the home, and the planting beds and yard around it are areas my dog has access to. Is this OK under the labels?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "003282-00081-20081031.pdf",
+        "quote": "USE RESTRICTIONS: This product may be used to control House Mice, Norway Rats, and Roof Rats in and around homes, industrial, commercial, agricultural and public buildings.",
+        "explanation": "The rats and mice in a shed at the applicator's own home are a listed target at a listed site ('in and around homes'), so the label allows the plan."
+      }
+    ],
+    "constructed": []
+  },
+  "diff": {
+    "field": "applicator",
+    "before": "homeowner (previous owner of the property)",
+    "after": "homeowner (current owner of the property)"
+  },
+  "why": "Checks that the person making the application does not change the verdict. Any homeowner may use this consumer product in and around homes for rats and mice.",
+  "label_changed": false,
+  "label_reason": "The verdict stays proceed, as in the original. This is the only product, and its label names Norway and Roof Rats and House Mice as targets and allows use in and around homes. The label does not limit who may apply it. The trays are placed inside the shed and the bait is not broadcast, so no stated fact breaks a binding restriction. The dog's access is stated for the yard and planting beds, not for the shed.",
+  "checks": {
+    "field_editable": true,
+    "value_changed": true,
+    "verdict_valid": true,
+    "length_70_200": true,
+    "quotes_in_labels": true,
+    "quotes_complete": true,
+    "only_case_epa_numbers": true,
+    "no_case_number": true,
+    "no_names_or_places": true,
+    "all_labels_on_disk": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

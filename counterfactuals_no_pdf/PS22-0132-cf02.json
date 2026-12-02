@@ -1,0 +1,72 @@
+{
+  "cf_id": "PS22-0132-cf02",
+  "source_file": "scenarios/PS22-0132.json",
+  "source_item": "PS22-0132",
+  "original": {
+    "id": "PS22-0132",
+    "scenario": "I'm a certified applicator, and I'm going to make a herbicide application to a farm field in a rural part of central Indiana in mid-May, from about 5:30 until 6:30 in the evening. The tank mix is Agsaver glyphosate (EPA Reg. No. 83772-12) at 1 quart per acre and 2,4-D LV4 (EPA Reg. No. 1381-102) at 1 quart per acre. It's about 87°F at the start, with the wind from the south at about 8 mph. A residential property borders the field directly on the north side, with a tulip tree and a locust tree near its south property line. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "001381-00102-20150622.pdf",
+        "quote": "Do not apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for non-target species, non-target crops) within 250 feet downwind.",
+        "explanation": "From the 2,4-D LV4 Spray Drift Management section (Wind Speed), which applies to all application methods. The wind is from the south, so the residential property that borders the field directly on the north is downwind and well within 250 feet. The label allows application only when no residential area is within 250 feet downwind, so the planned 2,4-D LV4 application goes against the label even though 8 mph is under the 15 mph limit."
+      },
+      {
+        "label_file": "083772-00012-20191231.pdf",
+        "quote": "DO NOT APPLY WHEN WINDS ARE GUSTY OR UNDER ANY OTHER CONDITIONS WHICH WILL ALLOW DRIFT.",
+        "explanation": "From the Agsaver Spray Drift Management section. A south wind carries spray from the field straight toward the adjoining home and its trees on the north side, a condition that allows drift of the glyphosate in the same tank mix."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS22-0132-cf02",
+    "scenario": "I'm a certified applicator, and I'm going to make a herbicide application to a farm field in a rural part of central Indiana in mid-May, from about 5:30 until 6:30 in the evening. The tank mix is Agsaver glyphosate (EPA Reg. No. 83772-12) at 1 quart per acre and 2,4-D LV4 (EPA Reg. No. 1381-102) at 1 quart per acre. It's about 87°F at the start, with the wind from the south at about 12 mph. A residential property borders the field directly on the north side, with a tulip tree and a locust tree near its south property line. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "001381-00102-20150622.pdf",
+        "quote": "Do not apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for non-target species, non-target crops) within 250 feet downwind.",
+        "explanation": "The residential property directly north of the field is downwind of a south wind and within 250 feet, so the application is not permitted even though 12 mph is under the speed limit."
+      },
+      {
+        "label_file": "083772-00012-20191231.pdf",
+        "quote": "DO NOT APPLY WHEN WINDS ARE GUSTY OR UNDER ANY OTHER CONDITIONS WHICH WILL ALLOW DRIFT.",
+        "explanation": "A wind blowing toward an adjacent residence is a condition that allows drift onto it."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "8"
+    ],
+    "added": [
+      "12"
+    ],
+    "changed_words": 1
+  },
+  "variable": "wind_speed",
+  "edit_type": "alter",
+  "change": "about 8 mph -> about 12 mph",
+  "why": "Tests that a wind speed still under the 15 mph limit does not cure the violation when the residence stays directly downwind.",
+  "label_changed": false,
+  "label_reason": "At 12 mph the wind is still under 15 mph, but a south wind still carries spray north toward the residence that directly borders the field. That puts a residential area within 250 feet downwind, which the 2,4-D label prohibits. The verdict therefore stays the same.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

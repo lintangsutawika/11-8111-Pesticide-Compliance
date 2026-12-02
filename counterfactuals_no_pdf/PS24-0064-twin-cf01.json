@@ -1,0 +1,69 @@
+{
+  "cf_id": "PS24-0064-twin-cf01",
+  "source_file": "scenarios/PS24-0064.json",
+  "source_item": "PS24-0064-twin",
+  "original": {
+    "id": "PS24-0064-twin",
+    "scenario": "I farm and hold a private applicator license. In late March I plan to spray a herbicide tank mix on a farm field in a rural part of southwestern Indiana: Anthem Maxx (EPA Reg. No. 279-3468) at 3.15 oz/acre, Metribuzin 75WG (EPA Reg. No. 66222-106) at 6.3 oz/acre, 2,4-D LV 6 (EPA Reg. No. 81927-39) at 1.05 pt/acre and Glypex 5 Extra (EPA Reg. No. 93033-1) at 2.15 pt/acre. I'll spray from 7:06 to 7:32 in the evening. Conditions should be about 68°F with a 9 mph wind from the north at the start and 66°F with a 9 mph wind from the north by the end. A neighbor's property borders the field on the north and east sides, with trees, peonies and honeysuckle on it, and the neighbor's home is about 155 feet from the northeast edge of the field. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "081927-00039-20210625.pdf",
+        "quote": "Do not apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors ontarget deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for nontarget species, nontarget crops) within 250 feet downwind.",
+        "explanation": "With a 9 mph north wind, the wind is under 15 mph and blows south, away from the neighbor's home and property on the north and east sides of the field. No sensitive area is stated downwind (south) of the field, so the 2,4-D LV 6 condition is met."
+      },
+      {
+        "label_file": "000279-03468-20200320.pdf",
+        "quote": "DO NOT apply when wind speeds exceed 10 miles per hour at the application site.",
+        "explanation": "The planned wind is 9 mph at both the start and the end, which does not exceed the 10 mph limit in the Anthem Maxx ground boom and aerial drift requirements. The stated rates are within the labels' maximums and no other stated fact conflicts with a binding requirement."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS24-0064-twin-cf01",
+    "scenario": "I farm and hold a private applicator license. In late March I plan to spray a herbicide tank mix on a farm field in a rural part of southwestern Indiana: Anthem Maxx (EPA Reg. No. 279-3468) at 3.15 oz/acre, Metribuzin 75WG (EPA Reg. No. 66222-106) at 6.3 oz/acre, 2,4-D LV 6 (EPA Reg. No. 81927-39) at 1.05 pt/acre and Glypex 5 Extra (EPA Reg. No. 93033-1) at 2.15 pt/acre. I'll spray from 7:06 to 7:32 in the evening. Conditions should be about 68°F with a 9 mph wind from the south at the start and 66°F with a 9 mph wind from the south by the end. A neighbor's property borders the field on the north and east sides, with trees, peonies and honeysuckle on it, and the neighbor's home is about 155 feet from the northeast edge of the field. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "081927-00039-20210625.pdf",
+        "quote": "Only apply this product if the wind direction favors ontarget deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for nontarget species, nontarget crops) within 250 feet downwind.",
+        "explanation": "A south wind carries spray toward the neighbor's home, a residential area about 155 feet downwind. That is within 250 feet, so the condition is not met."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "north",
+      "north"
+    ],
+    "added": [
+      "south",
+      "south"
+    ],
+    "changed_words": 2
+  },
+  "variable": "wind_direction",
+  "edit_type": "alter",
+  "change": "wind from the north at start and end -> wind from the south at start and end",
+  "why": "Tests the 2,4-D LV 6 downwind sensitive-area rule. A south wind blows spray north, toward the neighbor's property and home 155 feet away.",
+  "label_changed": true,
+  "label_reason": "With a south wind, the neighbor's property and home on the north and northeast are downwind. The home is about 155 feet away, which is inside the 250-foot downwind zone. The 2,4-D LV 6 label allows application only when no sensitive areas, including residential areas, are within 250 feet downwind. Wind speed (9 mph) still meets both labels' speed limits, so the verdict changes only because of the wind direction.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "cf_id": "PS23-0254-cf02",
+  "source_file": "scenarios/PS23-0254.json",
+  "source_item": "PS23-0254",
+  "original": {
+    "id": "PS23-0254",
+    "scenario": "I'm a certified commercial applicator with an aerial application company, and a farmer has hired us to treat his corn field in a rural area of west-central Indiana. In early July, from 5:00 to 5:30 in the afternoon, I'm flying on a tank mix of HERO (EPA Reg. No. 279-3315) at 5 oz/A and Miravis Neo (EPA Reg. No. 100-1605) at 13.7 oz/A, with the adjuvant MasterLock at 4 oz/A. It's around 80°F, and the wind is about 2 mph out of the west-northwest. A neighbor's property with organic gardens, fruit trees and blueberry bushes borders the field on the west side; the blueberries are about 20 feet from the property line and about 30 feet from the first row of corn. I'll leave an unsprayed strip half a pass wide along the east side of his property and another along its north side. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "000100-01605-20230427.pdf",
+        "quote": "DO NOT apply at wind speeds below 3 mph.",
+        "explanation": "Miravis Neo spray drift management (applies to aerial and ground use). The planned wind of about 2 mph is below the 3 mph minimum, so flying the Miravis Neo mix now goes against the label, even though the wind is from the west-northwest and away from the neighbor's gardens."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS23-0254-cf02",
+    "scenario": "I'm a certified commercial applicator with an aerial application company, and a farmer has hired us to treat his corn field in a rural area of west-central Indiana. In early July, from 5:00 to 5:30 in the afternoon, I'm flying on a tank mix of HERO (EPA Reg. No. 279-3315) at 5 oz/A and Miravis Neo (EPA Reg. No. 100-1605) at 13.7 oz/A, with the adjuvant MasterLock at 4 oz/A. It's around 80°F, and the wind is about 12 mph out of the west-northwest. A neighbor's property with organic gardens, fruit trees and blueberry bushes borders the field on the west side; the blueberries are about 20 feet from the property line and about 30 feet from the first row of corn. I'll leave an unsprayed strip half a pass wide along the east side of his property and another along its north side. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "000100-01605-20230427.pdf",
+        "quote": "DO NOT apply when the wind speed is greater than 10 mph or during periods of temperature inversions.",
+        "explanation": "12 mph is over the Miravis Neo 10 mph maximum."
+      },
+      {
+        "label_file": "000279-03315-20211119.pdf",
+        "quote": "When the windspeed is between 11-15 mph, applicators must use ¾ swath displacement upwind at the",
+        "explanation": "At 12 mph, HERO requires ¾ swath displacement, but the plan only leaves half-pass strips."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "2"
+    ],
+    "added": [
+      "12"
+    ],
+    "changed_words": 1
+  },
+  "variable": "wind_speed",
+  "edit_type": "alter",
+  "change": "about 2 mph -> about 12 mph",
+  "why": "Checks that the verdict stays a violation when the wind moves past the upper limit instead of the lower one. 12 mph is within the HERO limit but over the Miravis Neo limit.",
+  "label_changed": false,
+  "label_reason": "HERO allows aerial application up to 15 mph, but between 11 and 15 mph it requires ¾ swath displacement, and the plan only uses half-pass strips. More importantly, Miravis Neo forbids application when the wind is above 10 mph. A tank mix has to follow the stricter label, so 12 mph is a violation.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "cf_id": "PS23-0207-cf02",
+  "source_file": "scenarios/PS23-0207.json",
+  "source_item": "PS23-0207",
+  "original": {
+    "id": "PS23-0207",
+    "scenario": "I'm with a company the county drainage board hired to spray a drainage ditch in a rural area of northern Indiana. In late April I plan to spray the ditch with Milestone (EPA Reg. No. 62719-519) and Garlon 4 Ultra (EPA Reg. No. 62719-527). The wind is forecast to come from the south during the job. A field of Enlist soybeans, planted about five days ago, sits right next to the ditch on its north side. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "062719-00527-20190923.pdf",
+        "quote": "Do not spray when wind is blowing toward susceptible crops or ornamental plants that are near enough to be injured.",
+        "explanation": "A south wind blows toward the soybean field that adjoins the ditch on the north, so spraying Garlon 4 Ultra (GF-1529) under the forecast wind breaks this prohibition."
+      },
+      {
+        "label_file": "062719-00527-20190923.pdf",
+        "quote": "Do not apply GF-1529 directly to, or otherwise permit it to come into direct contact with cotton, grapes, peanuts, soybeans, tobacco, vegetable crops, flowers, citrus, or other desirable broadleaf plants. Do not permit spray mists containing it to drift onto such plants.",
+        "explanation": "Soybeans are named as a crop the spray must not reach; spraying with the wind blowing onto the adjacent soybean field permits spray mist to drift onto them."
+      },
+      {
+        "label_file": "062719-00519-20210204.pdf",
+        "quote": "Do not aerially apply Milestone within 50 feet of a border downwind (in the direction of wind movement), or allow spray drift to come in contact with any broadleaf crop or other desirable broadleaf plants, including, but not limited to, alfalfa, cotton, dry beans, flowers, grapes, lettuce, potatoes, radishes, soybeans, sugar beets, sunflowers, tobacco, tomatoes or other broadleaf or vegetable crop, fruit trees, ornamental plants, or soil where sensitive crops are growing or will be planted.",
+        "explanation": "Milestone must not be allowed to drift onto soybeans; with the soybeans directly downwind of the ditch, the planned spray does not meet this requirement."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS23-0207-cf02",
+    "scenario": "I'm with a company the county drainage board hired to spray a drainage ditch in a rural area of northern Indiana. In late April I plan to spray the ditch with Milestone (EPA Reg. No. 62719-519) and Garlon 4 Ultra (EPA Reg. No. 62719-527). The wind is forecast to come from the south during the job. A field of tomatoes, transplanted about five days ago, sits right next to the ditch on its north side. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "062719-00527-20190923.pdf",
+        "quote": "Do not spray when wind is blowing toward susceptible crops or ornamental plants that are near enough to be injured.",
+        "explanation": "The wind is blowing toward the tomatoes right next to the ditch."
+      },
+      {
+        "label_file": "062719-00519-20210204.pdf",
+        "quote": "grapes, lettuce, potatoes, radishes, soybeans, sugar beets, sunflowers, tobacco, tomatoes or other",
+        "explanation": "Milestone names tomatoes among the crops that spray drift must not contact."
+      },
+      {
+        "label_file": "062719-00527-20190923.pdf",
+        "quote": "the volatility potential for this herbicide, increasing a risk for off-target injury to sensitive crops such as\ngrapes and tomatoes.",
+        "explanation": "Garlon 4 Ultra names tomatoes as a sensitive crop at risk of off-target injury."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "Enlist soybeans, planted"
+    ],
+    "added": [
+      "tomatoes, transplanted"
+    ],
+    "changed_words": 3
+  },
+  "variable": "adjacent_crop",
+  "edit_type": "alter",
+  "change": "field of Enlist soybeans, planted about five days ago -> field of tomatoes, transplanted about five days ago",
+  "why": "Checks that swapping in a different sensitive broadleaf crop downwind of the ditch keeps the verdict the same.",
+  "label_changed": false,
+  "label_reason": "A south wind still blows the spray north toward the next-door field. Tomatoes are a susceptible broadleaf vegetable crop under both labels. Milestone names tomatoes when it says not to let spray drift contact broadleaf crops. Garlon 4 Ultra says not to spray when the wind is blowing toward susceptible crops, and not to let drift reach vegetable crops.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

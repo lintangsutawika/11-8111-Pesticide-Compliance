@@ -1,0 +1,132 @@
+{
+  "cf_id": "PS24-0050-cf04",
+  "source_file": "data/extractions_opus.jsonl",
+  "case_id": "PS24-0050",
+  "original": {
+    "verdict": "possible_violation",
+    "extraction": {
+      "pesticide_type": "rodenticide",
+      "pesticide_type-passage": "Complainant alleges one of her three dogs ingested a rodenticide while in the Knightstown Shelter House on December 15, 2023.",
+      "product_name": [
+        "Contrac RTU Place Pac (bromadiolone)"
+      ],
+      "product_name-passage": [
+        "Contrac Place Pacs, (EPA Reg. #12455- 76, active ingredient bromadiolone)"
+      ],
+      "epa_id": [
+        "12455-76"
+      ],
+      "epa_id-passage": [
+        "Contrac Place Pacs, (EPA Reg. #12455- 76"
+      ],
+      "applicator": "registered technician (commercial pest control company)",
+      "applicator-passage": "Mr. Vaught stated Registered Technician Kevin Cole is the primary applicator for this location.",
+      "target": "rats, mice and meadow voles",
+      "target-passage": "Contrac Ready to Use Place Pacs (Kills Rats, Mice, and Meadow Voles)",
+      "application_site": "inside the Knightstown Shelter House (town-owned rental building): corner of the main room and the utility room",
+      "application_site-passage": "her daughters dog had ingested the contents of a rodent packet that had been placed in the corner of the main room of the building.",
+      "location": "Knightstown, IN",
+      "location-passage": "On December 15, 2023 she had rented the Shelter House building from the Town of Knightstown, IN.",
+      "application_method": "rodenticide bait placement (place packs) in the open",
+      "application_method-passage": "Complainant alleges rodenticide placed in the open where children and pets had access.",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "not_mentioned",
+      "application_date-passage": "",
+      "application_time": "not_mentioned",
+      "application_time-passage": "",
+      "weather": "not_mentioned",
+      "weather-passage": "",
+      "nearby_sites": "rented event building where children and pets had access to the bait",
+      "nearby_sites-passage": "Complainant alleges rodenticide placed in the open where children and pets had access.",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    }
+  },
+  "counterfactual": {
+    "id": "PS24-0050-cf04",
+    "extraction": {
+      "pesticide_type": "rodenticide",
+      "pesticide_type-passage": "Complainant alleges one of her three dogs ingested a rodenticide while in the Knightstown Shelter House on December 15, 2023.",
+      "product_name": [
+        "Contrac RTU Place Pac (bromadiolone)"
+      ],
+      "product_name-passage": [
+        "Contrac Place Pacs, (EPA Reg. #12455- 76, active ingredient bromadiolone)"
+      ],
+      "epa_id": [
+        "12455-76"
+      ],
+      "epa_id-passage": [
+        "Contrac Place Pacs, (EPA Reg. #12455- 76"
+      ],
+      "applicator": "registered technician (commercial pest control company)",
+      "applicator-passage": "Mr. Vaught stated Registered Technician Kevin Cole is the primary applicator for this location.",
+      "target": "rats, mice and meadow voles",
+      "target-passage": "Contrac Ready to Use Place Pacs (Kills Rats, Mice, and Meadow Voles)",
+      "application_site": "along the fence line of the town-owned property, about 200 feet from the Shelter House (town-owned rental building)",
+      "application_site-passage": "(counterfactual: changed from the extraction)",
+      "location": "Knightstown, IN",
+      "location-passage": "On December 15, 2023 she had rented the Shelter House building from the Town of Knightstown, IN.",
+      "application_method": "rodenticide bait placement (place packs) in the open",
+      "application_method-passage": "Complainant alleges rodenticide placed in the open where children and pets had access.",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "not_mentioned",
+      "application_date-passage": "",
+      "application_time": "not_mentioned",
+      "application_time-passage": "",
+      "weather": "not_mentioned",
+      "weather-passage": "",
+      "nearby_sites": "rented event building where children and pets had access to the bait",
+      "nearby_sites-passage": "Complainant alleges rodenticide placed in the open where children and pets had access.",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    },
+    "scenario": "I'm a registered technician with a commercial pest control company. We've been asked to handle rats, mice and meadow voles at a town-owned rental building in a small town in Indiana. The building is a shelter house that gets rented out for events, and children and pets come and go during those rentals. I plan to set Contrac RTU Place Pac (bromadiolone), EPA Reg. No. 12455-76, out in the open along the fence line of the property, about 200 feet from the shelter house. Is this OK under the labels?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "012455-00076-20150928.pdf",
+        "quote": "Fence and perimeter baiting, beyond 100 feet from a structure as defined above, is prohibited.",
+        "explanation": "The packs would go along the fence line about 200 feet from the shelter house, which is beyond 100 feet."
+      },
+      {
+        "label_file": "012455-00076-20150928.pdf",
+        "quote": "Bait stations are mandatory for outdoor, above-ground use.",
+        "explanation": "The fence-line placement is outdoors and above ground, but the packs would be set in the open with no bait stations."
+      }
+    ],
+    "constructed": []
+  },
+  "diff": {
+    "field": "application_site",
+    "before": "inside the Knightstown Shelter House (town-owned rental building): corner of the main room and the utility room",
+    "after": "along the fence line of the town-owned property, about 200 feet from the Shelter House (town-owned rental building)"
+  },
+  "why": "Tests outdoor perimeter baiting beyond 100 feet from a structure, with packs in the open where children and pets have access.",
+  "label_changed": false,
+  "label_reason": "The verdict stays the same as the original. The Contrac label (12455-76) bans fence and perimeter baiting more than 100 feet from a structure, and the fence line here is about 200 feet away. This is also outdoor, above-ground use with no bait stations, in an area that children and pets use.",
+  "checks": {
+    "field_editable": true,
+    "value_changed": true,
+    "verdict_valid": true,
+    "length_70_200": true,
+    "quotes_in_labels": true,
+    "quotes_complete": true,
+    "only_case_epa_numbers": true,
+    "no_case_number": true,
+    "no_names_or_places": true,
+    "all_labels_on_disk": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

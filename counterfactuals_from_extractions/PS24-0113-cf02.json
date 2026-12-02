@@ -1,0 +1,142 @@
+{
+  "cf_id": "PS24-0113-cf02",
+  "source_file": "data/extractions_opus.jsonl",
+  "case_id": "PS24-0113",
+  "original": {
+    "verdict": "possible_violation",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "Verdict label which was the herbicide used in this case.",
+      "product_name": [
+        "Verdict Powered",
+        "Roundup PowerMax 3 Herbicide"
+      ],
+      "product_name-passage": [
+        "Target Analyte: Product Name VERDICT POWERED",
+        "Target Analyte: ROUNDUP POWERMAX 3 HERBICIDE"
+      ],
+      "epa_id": [
+        "7969-279"
+      ],
+      "epa_id-passage": [
+        "007969-00279-20180504.pdf"
+      ],
+      "applicator": "not_mentioned",
+      "applicator-passage": "",
+      "target": "not_mentioned",
+      "target-passage": "",
+      "application_site": "farm field adjacent to the complainant's property",
+      "application_site-passage": "Complainant stated a herbicide application made to an adjacent farm field when the wind was blowing 25 to 30 mph, injured ornamentals on his property.",
+      "location": "Shelbyville, IN (complainant's property)",
+      "location-passage": "Shelbyville, IN 46176",
+      "application_method": "not_mentioned",
+      "application_method-passage": "",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "04/28/2024",
+      "application_date-passage": "Date of Weather: 04/28/2024",
+      "application_time": "not_mentioned",
+      "application_time-passage": "",
+      "weather": "Applicator's PII: wind from the south at 20 mph, toward multiple residences. Weather stations (Shelbyville 11 mi NE, Columbus 20 mi S, Bloomington 55 mi S): wind from the south at 13.8, 11.5 and 14.9 mph. Complainant: wind 25 to 30 mph",
+      "weather-passage": [
+        "McCain did this application while the winds were blowing toward multiple residence from the south at 20 mph according to his PII.",
+        "I also confirmed this with three weather stations that all had winds coming from the south at 13.8, 11.5, and 14.9 mph.",
+        "when the wind was blowing 25 to 30 mph"
+      ],
+      "nearby_sites": "complainant's residential property with ornamentals and multiple residences downwind (north) of the adjacent farm field",
+      "nearby_sites-passage": "Review of this case shows that McCain did this application while the winds were blowing toward multiple residence from the south at 20 mph according to his PII.",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    }
+  },
+  "counterfactual": {
+    "id": "PS24-0113-cf02",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "Verdict label which was the herbicide used in this case.",
+      "product_name": [
+        "Verdict Powered",
+        "Roundup PowerMax 3 Herbicide"
+      ],
+      "product_name-passage": [
+        "Target Analyte: Product Name VERDICT POWERED",
+        "Target Analyte: ROUNDUP POWERMAX 3 HERBICIDE"
+      ],
+      "epa_id": [
+        "7969-279"
+      ],
+      "epa_id-passage": [
+        "007969-00279-20180504.pdf"
+      ],
+      "applicator": "not_mentioned",
+      "applicator-passage": "",
+      "target": "not_mentioned",
+      "target-passage": "",
+      "application_site": "farm field adjacent to the complainant's property",
+      "application_site-passage": "Complainant stated a herbicide application made to an adjacent farm field when the wind was blowing 25 to 30 mph, injured ornamentals on his property.",
+      "location": "Shelbyville, IN (complainant's property)",
+      "location-passage": "Shelbyville, IN 46176",
+      "application_method": "not_mentioned",
+      "application_method-passage": "",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "04/28/2024",
+      "application_date-passage": "Date of Weather: 04/28/2024",
+      "application_time": "not_mentioned",
+      "application_time-passage": "",
+      "weather": "Applicator's PII: wind from the south at 6 mph, toward multiple residences. Weather stations (Shelbyville 11 mi NE, Columbus 20 mi S, Bloomington 55 mi S): wind from the south at 5.8, 4.5 and 6.9 mph. Complainant: wind 5 to 7 mph",
+      "weather-passage": "(counterfactual: changed from the extraction)",
+      "nearby_sites": "complainant's residential property with ornamentals and multiple residences downwind (north) of the adjacent farm field",
+      "nearby_sites-passage": "Review of this case shows that McCain did this application while the winds were blowing toward multiple residence from the south at 20 mph according to his PII.",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    },
+    "scenario": "I'm planning to spray Verdict Powered (EPA Reg. No. 7969-279) tank mixed with Roundup PowerMax 3 Herbicide on a farm field in a rural part of central Indiana in late April. On the north side, the field borders a residential property with ornamental plantings, and several other homes also sit north of the field. Right now the wind is coming from the south at about 6 mph. I want to get this field sprayed today. Can I go ahead with this under the labels?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "007969-00279-20180504.pdf",
+        "quote": "Apply this product only when the potential for drift to adjacent nontarget areas is minimal (e.g. when the wind is 10 MPH or less and is blowing away from nontarget areas).",
+        "explanation": "A 6 mph south wind is blowing toward the adjacent homes and ornamentals on the north side, not away from them, so drift potential to these areas is not minimal."
+      },
+      {
+        "label_file": "007969-00279-20180504.pdf",
+        "quote": "DO NOT apply this product in a way that will contact workers or other persons, either directly or through drift.",
+        "explanation": "The wind carries spray toward the occupied homes to the north, which risks the spray reaching people through drift."
+      }
+    ],
+    "constructed": [
+      "Wind speed stated as about 6 mph — the readings range from 4.5 to 7 mph, so I used the applicator's reading"
+    ]
+  },
+  "diff": {
+    "field": "weather",
+    "before": "Applicator's PII: wind from the south at 20 mph, toward multiple residences. Weather stations (Shelbyville 11 mi NE, Columbus 20 mi S, Bloomington 55 mi S): wind from the south at 13.8, 11.5 and 14.9 mph. Complainant: wind 25 to 30 mph",
+    "after": "Applicator's PII: wind from the south at 6 mph, toward multiple residences. Weather stations (Shelbyville 11 mi NE, Columbus 20 mi S, Bloomington 55 mi S): wind from the south at 5.8, 4.5 and 6.9 mph. Complainant: wind 5 to 7 mph"
+  },
+  "why": "Tests whether a low wind speed is enough when the wind still blows toward the homes.",
+  "label_changed": false,
+  "label_reason": "The verdict is the same as the original. The wind speed is now low, but a south wind still blows straight toward the homes and ornamentals north of the field. The Verdict label allows application only when drift potential to adjacent nontarget areas is minimal, with the wind blowing away from nontarget areas.",
+  "checks": {
+    "field_editable": true,
+    "value_changed": true,
+    "verdict_valid": true,
+    "length_70_200": true,
+    "quotes_in_labels": true,
+    "quotes_complete": true,
+    "only_case_epa_numbers": true,
+    "no_case_number": true,
+    "no_names_or_places": true,
+    "all_labels_on_disk": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

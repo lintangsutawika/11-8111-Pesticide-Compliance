@@ -1,0 +1,149 @@
+{
+  "cf_id": "PS22-0132-cf03",
+  "source_file": "data/extractions_opus.jsonl",
+  "case_id": "PS22-0132",
+  "original": {
+    "verdict": "possible_violation",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "Mr. Arthur was able to confirm that he did make a herbicide application to the field directly south of the complainants property.",
+      "product_name": [
+        "Agsaver (glyphosate)",
+        "2,4-D LV4 (2,4-D)"
+      ],
+      "product_name-passage": [
+        "Agsaver 83772-12 1qt/ac",
+        "2,4-D LV4 1381-102 1qt/ac"
+      ],
+      "epa_id": [
+        "83772-12",
+        "1381-102",
+        "1381-250"
+      ],
+      "epa_id-passage": [
+        "Agsaver 83772-12 1qt/ac",
+        "2,4-D LV4 1381-102 1qt/ac",
+        "2,4-D LV6 (EPA Reg. #1381-250, active ingredient of 2,4-D)"
+      ],
+      "applicator": "certified applicator",
+      "applicator-passage": "Certified Applicator Lloyd Arthur",
+      "target": "weeds in the farm field (herbicide burndown)",
+      "target-passage": "Mr. Arthur was able to confirm that he did make a herbicide application to the field directly south of the complainants property.",
+      "application_site": "agricultural field adjacent, directly south of the complainant's property",
+      "application_site-passage": "Mr. Stalets believed that the drift had come from an agricultural field that is adjacent, directly south of his property.",
+      "location": "1083 W Creek Ridge Dr. Fountaintown, IN (complainant's property)",
+      "location-passage": "ON 5-26-2022 I met with Mr. Stalets at 1083 W Creek Ridge Dr. Fountaintown, IN.",
+      "application_method": "field herbicide application (tank mix)",
+      "application_method-passage": "Mr. Arthur was able to confirm that he did make a herbicide application to the field directly south of the complainants property.",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "Agsaver 1 qt/ac; 2,4-D LV4 1 qt/ac",
+      "application_rate-passage": "Agsaver 83772-12 1qt/ac 2,4-D LV4 1381-102 1qt/ac",
+      "application_date": "05/13/2022",
+      "application_date-passage": "05/13/2022 1730 1830",
+      "application_time": "1730–1830",
+      "application_time-passage": "05/13/2022 1730 1830",
+      "weather": "Applicator's PII: start 87°F, wind NE. Weather station data: Indianapolis International Airport (25 miles W of site) 1754 SSE 6 mph; Cincinnati International Airport (80 miles SE) 1730 SE 9 mph; Shelbyville Municipal Station (13 miles SSE) 1753 ESE 10 mph; Delaware County Station (41 miles NE) 1753 S 8 mph; all four stations show wind blowing toward the complainant's property",
+      "weather-passage": [
+        "Air Conditions Time Temp Direction Start 87°F NE",
+        "I found the wind speed and wind direction recorded on the PII is contradictory to the weather station's data. The four weather stations data reviewed all listed the wind blowing towards the complainants property during Mr. Arthur's application."
+      ],
+      "nearby_sites": "complainant's residential property adjacent, directly north of the treated field, with tulip and locust trees near the south property line",
+      "nearby_sites-passage": "Mr. Stalets believed that the drift had come from an agricultural field that is adjacent, directly south of his property. A tulip tree and a locust tree that are near the south property line presented the most noticeable signs of injury.",
+      "buffer": "label: no sensitive areas (including residential areas) within 250 feet downwind of the application",
+      "buffer-passage": "there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for non-target species, non-target crops) within 250 feet downwind."
+    }
+  },
+  "counterfactual": {
+    "id": "PS22-0132-cf03",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "Mr. Arthur was able to confirm that he did make a herbicide application to the field directly south of the complainants property.",
+      "product_name": [
+        "Agsaver (glyphosate)",
+        "2,4-D LV4 (2,4-D)"
+      ],
+      "product_name-passage": [
+        "Agsaver 83772-12 1qt/ac",
+        "2,4-D LV4 1381-102 1qt/ac"
+      ],
+      "epa_id": [
+        "83772-12",
+        "1381-102",
+        "1381-250"
+      ],
+      "epa_id-passage": [
+        "Agsaver 83772-12 1qt/ac",
+        "2,4-D LV4 1381-102 1qt/ac",
+        "2,4-D LV6 (EPA Reg. #1381-250, active ingredient of 2,4-D)"
+      ],
+      "applicator": "certified applicator",
+      "applicator-passage": "Certified Applicator Lloyd Arthur",
+      "target": "weeds in the farm field (herbicide burndown)",
+      "target-passage": "Mr. Arthur was able to confirm that he did make a herbicide application to the field directly south of the complainants property.",
+      "application_site": "agricultural field adjacent, directly south of the complainant's property",
+      "application_site-passage": "Mr. Stalets believed that the drift had come from an agricultural field that is adjacent, directly south of his property.",
+      "location": "1083 W Creek Ridge Dr. Fountaintown, IN (complainant's property)",
+      "location-passage": "ON 5-26-2022 I met with Mr. Stalets at 1083 W Creek Ridge Dr. Fountaintown, IN.",
+      "application_method": "field herbicide application (tank mix)",
+      "application_method-passage": "Mr. Arthur was able to confirm that he did make a herbicide application to the field directly south of the complainants property.",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "Agsaver 1 qt/ac; 2,4-D LV4 1 qt/ac",
+      "application_rate-passage": "Agsaver 83772-12 1qt/ac 2,4-D LV4 1381-102 1qt/ac",
+      "application_date": "05/13/2022",
+      "application_date-passage": "05/13/2022 1730 1830",
+      "application_time": "1730–1830",
+      "application_time-passage": "05/13/2022 1730 1830",
+      "weather": "Applicator's PII: start 87°F, wind NE. Weather station data: Indianapolis International Airport (25 miles W of site) 1754 SSE 18 mph; Cincinnati International Airport (80 miles SE) 1730 SE 18 mph; Shelbyville Municipal Station (13 miles SSE) 1753 ESE 18 mph; Delaware County Station (41 miles NE) 1753 S 18 mph; all four stations show wind blowing toward the complainant's property",
+      "weather-passage": "(counterfactual: changed from the extraction)",
+      "nearby_sites": "complainant's residential property adjacent, directly north of the treated field, with tulip and locust trees near the south property line",
+      "nearby_sites-passage": "Mr. Stalets believed that the drift had come from an agricultural field that is adjacent, directly south of his property. A tulip tree and a locust tree that are near the south property line presented the most noticeable signs of injury.",
+      "buffer": "label: no sensitive areas (including residential areas) within 250 feet downwind of the application",
+      "buffer-passage": "there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for non-target species, non-target crops) within 250 feet downwind."
+    },
+    "scenario": "I'm a certified applicator planning a herbicide burndown on an agricultural field in a rural area of central Indiana this mid-May evening, from about 5:30 to 6:30 p.m. I'll apply a tank mix of Agsaver glyphosate (EPA Reg. No. 83772-12) at 1 qt/ac and 2,4-D LV4 (EPA Reg. No. 1381-102) at 1 qt/ac to control weeds in the field. It's about 87°F at the start, with the wind out of the south-southeast at about 18 mph. A residential property borders the field directly to the north, with tulip and locust trees near its south property line. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "001381-00102-20150622.pdf",
+        "quote": "Do not apply at wind speeds greater than 15 mph.",
+        "explanation": "The stated wind of about 18 mph is above the maximum."
+      },
+      {
+        "label_file": "001381-00102-20150622.pdf",
+        "quote": "Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for non-target species, non-target crops) within 250 feet downwind.",
+        "explanation": "The adjoining residential property to the north lies downwind of the SSE wind, within 250 feet."
+      }
+    ],
+    "constructed": [
+      "Wind out of the south-southeast — the applicator reported NE while the station reports (SSE, SE, ESE, S) conflict with it; the Indianapolis station direction was used"
+    ]
+  },
+  "diff": {
+    "field": "weather",
+    "before": "Applicator's PII: start 87°F, wind NE. Weather station data: Indianapolis International Airport (25 miles W of site) 1754 SSE 6 mph; Cincinnati International Airport (80 miles SE) 1730 SE 9 mph; Shelbyville Municipal Station (13 miles SSE) 1753 ESE 10 mph; Delaware County Station (41 miles NE) 1753 S 8 mph; all four stations show wind blowing toward the complainant's property",
+    "after": "Applicator's PII: start 87°F, wind NE. Weather station data: Indianapolis International Airport (25 miles W of site) 1754 SSE 18 mph; Cincinnati International Airport (80 miles SE) 1730 SE 18 mph; Shelbyville Municipal Station (13 miles SSE) 1753 ESE 18 mph; Delaware County Station (41 miles NE) 1753 S 18 mph; all four stations show wind blowing toward the complainant's property"
+  },
+  "why": "Tests a wind speed above the 2,4-D label's 15 mph maximum together with the wind toward the residence.",
+  "label_changed": false,
+  "label_reason": "Same as the original verdict. The 18 mph wind exceeds the 2,4-D LV4 15 mph limit, and the SSE wind blows toward the residence directly north, within 250 feet downwind.",
+  "checks": {
+    "field_editable": true,
+    "value_changed": true,
+    "verdict_valid": true,
+    "length_70_200": true,
+    "quotes_in_labels": true,
+    "quotes_complete": true,
+    "only_case_epa_numbers": true,
+    "no_case_number": true,
+    "no_names_or_places": true,
+    "all_labels_on_disk": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "cf_id": "PS23-0203-twin-cf02",
+  "source_file": "scenarios/PS23-0203.json",
+  "source_item": "PS23-0203-twin",
+  "original": {
+    "id": "PS23-0203-twin",
+    "scenario": "I do for-hire spraying for a farm supply business in a rural part of central Indiana. I'm a certified applicator. In early June I'm going to spray a corn field with Kyro (EPA Reg. No. 62719-766) and Atrazine 4L (EPA Reg. No. 55467-13). The forecast is a south wind of 6 to 9 mph. On the south side, the field borders a neighbor's home. Their small vegetable garden, with cucumbers, peppers and tomatoes, is about 4 yards from the edge of the field, and they have trees on the property as well. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "055467-00013-20211110.pdf",
+        "quote": "Do not apply when wind speeds exceed 10 mph at the application site.",
+        "explanation": "The forecast wind tops out at 9 mph, within the Atrazine 4L 10 mph maximum for ground applications (the aerial maximum is higher, 15 mph)."
+      },
+      {
+        "label_file": "062719-00766-20221101.pdf",
+        "quote": "Do not apply when wind conditions favor drift to non-target sites.",
+        "explanation": "With a south wind, the neighbor's home and vegetable garden on the south side are upwind of the corn field, so the wind carries spray away from them and does not favor drift to a non-target site. At 6 to 9 mph the wind is also under the Kyro 10 mph ground boom limit and its 15 mph overall limit."
+      },
+      {
+        "label_file": "055467-00013-20211110.pdf",
+        "quote": "FOR RETAIL SALE TO AND USE ONLY BY CERTIFIED APPLICATORS OR PERSONS UNDER THEIR DIRECT SUPERVISION, AND ONLY FOR THOSE USES COVERED BY THE CERTIFIED APPLICATOR’S CERTIFICATION.",
+        "explanation": "The person applying the restricted use Atrazine 4L is now a certified applicator, so the restricted use requirement is met."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS23-0203-twin-cf02",
+    "scenario": "I do for-hire spraying for a farm supply business in a rural part of central Indiana. I'm a certified applicator. In early June I'm going to spray a corn field with Kyro (EPA Reg. No. 62719-766) and Atrazine 4L (EPA Reg. No. 55467-13). The forecast is a south wind of 3 to 5 mph. On the south side, the field borders a neighbor's home. Their small vegetable garden, with cucumbers, peppers and tomatoes, is about 4 yards from the edge of the field, and they have trees on the property as well. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "055467-00013-20211110.pdf",
+        "quote": "Do not apply when wind speeds exceed 10 mph at the application site.",
+        "explanation": "A 3 to 5 mph wind is below the 10 mph maximum."
+      },
+      {
+        "label_file": "062719-00766-20221101.pdf",
+        "quote": "Do not apply when wind conditions favor drift to non-target sites.",
+        "explanation": "A south wind moves drift north, away from the neighbor's garden and trees on the south border."
+      },
+      {
+        "label_file": "055467-00013-20211110.pdf",
+        "quote": "FOR RETAIL SALE TO AND USE ONLY BY CERTIFIED APPLICATORS OR PERSONS UNDER THEIR DIRECT SUPERVISION, AND ONLY FOR THOSE USES COVERED BY THE CERTIFIED APPLICATOR’S CERTIFICATION.",
+        "explanation": "The person spraying is a certified applicator, so this requirement is satisfied."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "6",
+      "9"
+    ],
+    "added": [
+      "3",
+      "5"
+    ],
+    "changed_words": 2
+  },
+  "variable": "wind_speed",
+  "edit_type": "alter",
+  "change": "6 to 9 mph -> 3 to 5 mph",
+  "why": "Changes the wind speed while keeping it under the 10 mph limit and keeping the south wind blowing away from the neighbor. The verdict should not change.",
+  "label_changed": false,
+  "label_reason": "A wind of 3 to 5 mph does not exceed the Atrazine 4L limit of 10 mph. The south wind still carries spray away from the neighbor's property on the south side, so the wind conditions do not favor drift to non-target sites. The applicator is certified, which meets the restricted-use requirement. Nothing in the quoted labels is violated.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

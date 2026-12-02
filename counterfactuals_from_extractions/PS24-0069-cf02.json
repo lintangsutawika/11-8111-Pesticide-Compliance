@@ -1,0 +1,154 @@
+{
+  "cf_id": "PS24-0069-cf02",
+  "source_file": "data/extractions_opus.jsonl",
+  "case_id": "PS24-0069",
+  "original": {
+    "verdict": "possible_violation",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "Complainant stated Jim Douglas made a herbicide application to an adjacent field on a windy day.",
+      "product_name": [
+        "2,4-D LV 6",
+        "Roundup Power Max Herbicide"
+      ],
+      "product_name-passage": [
+        "Target Analyte: 2,4-D LV 6",
+        "Target Analyte: ROUNDUP POWER MAX HERBICIDE"
+      ],
+      "epa_id": [
+        "42750-20",
+        "524-659"
+      ],
+      "epa_id-passage": [
+        "042750-00020-20111006.pdf",
+        "000524-00659-20200317.pdf"
+      ],
+      "applicator": "not_mentioned",
+      "applicator-passage": "",
+      "target": "not_mentioned",
+      "target-passage": "",
+      "application_site": "adjacent field",
+      "application_site-passage": "Complainant stated Jim Douglas made a herbicide application to an adjacent field on a windy day.",
+      "location": "not_mentioned",
+      "location-passage": "",
+      "application_method": "not_mentioned",
+      "application_method-passage": "",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "04/09/2024",
+      "application_date-passage": "Date of Weather: 04/09/2024",
+      "application_time": "not_mentioned",
+      "application_time-passage": "",
+      "weather": "Applicator's PII and wind data: wind over 10 mph from the SSW toward the complainant's property. Weather stations: Shelbyville Municipal (13 mi NNE) 8:13 60°F SSW 13 mph; Columbus Municipal (16 mi SSW) 7:45 68°F SSW 14 mph; Batesville Municipal (33 mi SSE) 7:55 68°F SSW 8 mph",
+      "weather-passage": [
+        "Wind data as well as Douglas' PII confirm that the wind was blowing over 10 mph toward the complainants property from the SSW,",
+        "Shelbyville Municipal Shelbyville, Indiana (13 miles NNE of site) Time Temp (°F) Direction Speed (mph) 8:13 60 SSW 13 Columbus Municipal Columbus, Indiana (16 miles SSW of site) Time Temp (°F) Direction Speed (mph) 7:45 68 SSW 14 Batesville Municipal Batesville, Indiana (33 miles SSE of site) Time Temp (°F) Direction Speed (mph) 7:55 68 SSW 8"
+      ],
+      "nearby_sites": "complainant's property adjacent to the field, downwind (north) of the application",
+      "nearby_sites-passage": "Wind data confirms what the applicator reported wind was blowing directly towards the complainants property.",
+      "buffer": "label: no sensitive areas within 250 feet downwind of the application",
+      "buffer-passage": "Only apply this product if the wind direction favors on-target deposition and are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for nontarget species, nontarget crops) within 250 feet downwind."
+    }
+  },
+  "counterfactual": {
+    "id": "PS24-0069-cf02",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "Complainant stated Jim Douglas made a herbicide application to an adjacent field on a windy day.",
+      "product_name": [
+        "2,4-D LV 6",
+        "Roundup Power Max Herbicide"
+      ],
+      "product_name-passage": [
+        "Target Analyte: 2,4-D LV 6",
+        "Target Analyte: ROUNDUP POWER MAX HERBICIDE"
+      ],
+      "epa_id": [
+        "42750-20",
+        "524-659"
+      ],
+      "epa_id-passage": [
+        "042750-00020-20111006.pdf",
+        "000524-00659-20200317.pdf"
+      ],
+      "applicator": "not_mentioned",
+      "applicator-passage": "",
+      "target": "not_mentioned",
+      "target-passage": "",
+      "application_site": "adjacent field",
+      "application_site-passage": "Complainant stated Jim Douglas made a herbicide application to an adjacent field on a windy day.",
+      "location": "not_mentioned",
+      "location-passage": "",
+      "application_method": "not_mentioned",
+      "application_method-passage": "",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "04/09/2024",
+      "application_date-passage": "Date of Weather: 04/09/2024",
+      "application_time": "not_mentioned",
+      "application_time-passage": "",
+      "weather": "Applicator's PII and wind data: wind over 10 mph from the SSW toward the complainant's property. Weather stations: Shelbyville Municipal (13 mi NNE) 8:13 60°F SSW 13 mph; Columbus Municipal (16 mi SSW) 7:45 68°F SSW 14 mph; Batesville Municipal (33 mi SSE) 7:55 68°F SSW 8 mph",
+      "weather-passage": [
+        "Wind data as well as Douglas' PII confirm that the wind was blowing over 10 mph toward the complainants property from the SSW,",
+        "Shelbyville Municipal Shelbyville, Indiana (13 miles NNE of site) Time Temp (°F) Direction Speed (mph) 8:13 60 SSW 13 Columbus Municipal Columbus, Indiana (16 miles SSW of site) Time Temp (°F) Direction Speed (mph) 7:45 68 SSW 14 Batesville Municipal Batesville, Indiana (33 miles SSE of site) Time Temp (°F) Direction Speed (mph) 7:55 68 SSW 8"
+      ],
+      "nearby_sites": "complainant's property adjacent to the field, upwind (south) of the application",
+      "nearby_sites-passage": "(counterfactual: changed from the extraction)",
+      "buffer": "label: no sensitive areas within 250 feet downwind of the application",
+      "buffer-passage": "Only apply this product if the wind direction favors on-target deposition and are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for nontarget species, nontarget crops) within 250 feet downwind."
+    },
+    "scenario": "In early April I'm planning to spray 2,4-D LV 6 (EPA Reg. No. 42750-20) and Roundup Power Max Herbicide (EPA Reg. No. 524-659) on a field. Right now it's about 60°F with wind of about 13 mph out of the south-southwest. My neighbor's residential property, with their home, sits right next to the field and borders it on the south side. Nothing else around the field is a concern that I know of, and I'd like to get the spraying done today while I have the time. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "042750-00020-20111006.pdf",
+        "quote": "Do not apply at wind speeds greater than 15 mph.",
+        "explanation": "The 13 mph wind is within the 2,4-D LV 6 maximum."
+      },
+      {
+        "label_file": "042750-00020-20111006.pdf",
+        "quote": "Only apply this product if the wind direction favors on-target deposition and are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for nontarget species, nontarget crops) within 250 feet downwind.",
+        "explanation": "With a south-southwest wind, the residential property on the south side is upwind. Nothing sensitive is within 250 feet downwind."
+      },
+      {
+        "label_file": "000524-00659-20200317.pdf",
+        "quote": "Apply this product only when the potential for drift to adjacent sensitive areas (e.g., residential areas, bodies of water, known habitat for threatened or endangered species, non-target crops) is minimal (e.g., when wind is blowing away from a sensitive area).",
+        "explanation": "For Roundup Power Max, the wind blows away from the neighbouring home on the south side, so drift potential to it is minimal."
+      }
+    ],
+    "constructed": [
+      "Wind speed and temperature taken from the Shelbyville report (13 mph, 60°F); the reports differ (8–14 mph, 60–68°F)",
+      "The neighbouring property is described as a residential property with a home; the facts say only 'complainant's property'"
+    ]
+  },
+  "diff": {
+    "field": "nearby_sites",
+    "before": "complainant's property adjacent to the field, downwind (north) of the application",
+    "after": "complainant's property adjacent to the field, upwind (south) of the application"
+  },
+  "why": "Tests whether moving the neighbouring property to the upwind (south) side, with the same SSW wind, makes the plan compliant.",
+  "label_changed": true,
+  "label_reason": "Different from the original. 2,4-D LV 6: the 13 mph wind is under the 15 mph maximum, and because it blows from the south-southwest, the home on the south side is upwind, so no sensitive area lies within 250 feet downwind. Roundup Power Max: no method is stated, and the wind blows away from the home, so its drift instruction for sensitive areas is met. No stated fact breaks a binding requirement on either label.",
+  "checks": {
+    "field_editable": true,
+    "value_changed": true,
+    "verdict_valid": true,
+    "length_70_200": true,
+    "quotes_in_labels": true,
+    "quotes_complete": true,
+    "only_case_epa_numbers": true,
+    "no_case_number": true,
+    "no_names_or_places": true,
+    "all_labels_on_disk": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

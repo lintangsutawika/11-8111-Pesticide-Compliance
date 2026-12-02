@@ -1,0 +1,147 @@
+{
+  "cf_id": "PS23-0294-cf02",
+  "source_file": "data/extractions_opus.jsonl",
+  "case_id": "PS23-0294",
+  "original": {
+    "verdict": "possible_violation",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "He stated the application took place the previous week and consisted of a broadleaf herbicide.",
+      "product_name": [
+        "Garlon XRT",
+        "Escort XP"
+      ],
+      "product_name-passage": [
+        "Garlon XRT 62719-553 1 qt/100 gal",
+        "Escort XP 432-1549 2 oz/100 gal"
+      ],
+      "epa_id": [
+        "62719-553",
+        "432-1549"
+      ],
+      "epa_id-passage": [
+        "Garlon XRT 62719-553 1 qt/100 gal",
+        "Escort XP 432-1549 2 oz/100 gal"
+      ],
+      "applicator": "certified commercial applicator (vegetation control contractor hired by the county)",
+      "applicator-passage": "Certified Applicator Jeffery Hamilton (F24926) Company The Daltons Inc Application Type Commercial",
+      "target": "vegetation (broadleaf weeds and brush) in the ditch right-of-way",
+      "target-passage": "The Carroll County Surveyors Office contracted The Daltons Inc to perform a vegetation control application.",
+      "application_site": "county-maintained ditch right-of-way (Ball-Brookie #100) on the complainant's property",
+      "application_site-passage": "The ditch on Mrs. Browns property where the application took place, is a ditch maintained by Carroll County.",
+      "location": "Carroll County (complainant's property, Cutler, IN)",
+      "location-passage": "The ditch on Mrs. Browns property where the application took place, is a ditch maintained by Carroll County.",
+      "application_method": "ditch right-of-way vegetation control spraying",
+      "application_method-passage": "The Carroll County Surveyors Office contracted The Daltons Inc to perform a vegetation control application.",
+      "equipment": "tractor pulling a tank attachment",
+      "equipment-passage": "Complainant stated she photographed the application made on July 30, 2023, by a tractor pulling a tank attachment.",
+      "application_rate": "Garlon XRT 1 qt/100 gal; Escort XP 2 oz/100 gal; Improve surfactant 1 pt/100 gal; Control drift retardant 3 oz/100 gal",
+      "application_rate-passage": "Garlon XRT 62719-553 1 qt/100 gal Escort XP 432-1549 2 oz/100 gal IMPROVE (Surfactant) 1 pt/100 gal CONTROL (Drift Retardant) 3 oz/100 gal",
+      "application_date": "July 30, 2023",
+      "application_date-passage": "She stated she witnessed the application on July 30, 2023.",
+      "application_time": "7:00 AM-6:00 PM",
+      "application_time-passage": "07/30/2023 7:00 AM 6:00 PM",
+      "weather": "Applicator's records: start 69°F WNW 3 mph, end 84°F WNW 14 mph (blowing away from the complainant's property). Purdue University Airport (20.02 mi W): calm in the morning, then W/WNW/NW 3-13 mph, N 8-11 mph late afternoon, 65-83°F (confirms PII)",
+      "weather-passage": [
+        "Air Conditions Time Temp Direction Speed Start 69°F WNW 3mph End 84°F WNW 14mph",
+        "This weather data shows conditions during the application start and end times listed on the PII. It confirms what was reported on the PII and that winds were blowing away from Mrs. Brown's property."
+      ],
+      "nearby_sites": "complainant's small trees and blackberry bushes along the waterway/ditch on her property, within the right-of-way; adjacent farm field",
+      "nearby_sites-passage": "She stated her small trees along with blackberries were affected by the application.",
+      "buffer": "ditch right-of-way extends 75 feet from the top of the ditch bank",
+      "buffer-passage": "He confirmed the application right-of-way was 75 feet from the top of the ditch bank."
+    }
+  },
+  "counterfactual": {
+    "id": "PS23-0294-cf02",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "He stated the application took place the previous week and consisted of a broadleaf herbicide.",
+      "product_name": [
+        "Garlon XRT",
+        "Escort XP"
+      ],
+      "product_name-passage": [
+        "Garlon XRT 62719-553 1 qt/100 gal",
+        "Escort XP 432-1549 2 oz/100 gal"
+      ],
+      "epa_id": [
+        "62719-553",
+        "432-1549"
+      ],
+      "epa_id-passage": [
+        "Garlon XRT 62719-553 1 qt/100 gal",
+        "Escort XP 432-1549 2 oz/100 gal"
+      ],
+      "applicator": "certified commercial applicator (vegetation control contractor hired by the county)",
+      "applicator-passage": "Certified Applicator Jeffery Hamilton (F24926) Company The Daltons Inc Application Type Commercial",
+      "target": "vegetation (broadleaf weeds and brush) in the ditch right-of-way",
+      "target-passage": "The Carroll County Surveyors Office contracted The Daltons Inc to perform a vegetation control application.",
+      "application_site": "county-maintained ditch right-of-way (Ball-Brookie #100) on the complainant's property",
+      "application_site-passage": "The ditch on Mrs. Browns property where the application took place, is a ditch maintained by Carroll County.",
+      "location": "Carroll County (complainant's property, Cutler, IN)",
+      "location-passage": "The ditch on Mrs. Browns property where the application took place, is a ditch maintained by Carroll County.",
+      "application_method": "ditch right-of-way vegetation control spraying",
+      "application_method-passage": "The Carroll County Surveyors Office contracted The Daltons Inc to perform a vegetation control application.",
+      "equipment": "tractor pulling a tank attachment",
+      "equipment-passage": "Complainant stated she photographed the application made on July 30, 2023, by a tractor pulling a tank attachment.",
+      "application_rate": "Garlon XRT 1 qt/100 gal; Escort XP 2 oz/100 gal; Improve surfactant 1 pt/100 gal; Control drift retardant 3 oz/100 gal",
+      "application_rate-passage": "Garlon XRT 62719-553 1 qt/100 gal Escort XP 432-1549 2 oz/100 gal IMPROVE (Surfactant) 1 pt/100 gal CONTROL (Drift Retardant) 3 oz/100 gal",
+      "application_date": "July 30, 2023",
+      "application_date-passage": "She stated she witnessed the application on July 30, 2023.",
+      "application_time": "7:00 AM-6:00 PM",
+      "application_time-passage": "07/30/2023 7:00 AM 6:00 PM",
+      "weather": "Applicator's records: start 69°F ESE 3 mph, end 84°F ESE 14 mph (blowing toward the complainant's property). Purdue University Airport (20.02 mi W): calm in the morning, then W/WNW/NW 3-13 mph, N 8-11 mph late afternoon, 65-83°F (confirms PII)",
+      "weather-passage": "(counterfactual: changed from the extraction)",
+      "nearby_sites": "complainant's small trees and blackberry bushes along the waterway/ditch on her property, within the right-of-way; adjacent farm field",
+      "nearby_sites-passage": "She stated her small trees along with blackberries were affected by the application.",
+      "buffer": "ditch right-of-way extends 75 feet from the top of the ditch bank",
+      "buffer-passage": "He confirmed the application right-of-way was 75 feet from the top of the ditch bank."
+    },
+    "scenario": "I'm a certified commercial applicator with a vegetation control contractor hired by the county, and I'm planning to spray broadleaf weeds and brush on a county-maintained ditch right-of-way that runs across a private landowner's property in a rural county in north-central Indiana. The right-of-way extends 75 feet from the top of the ditch bank. I'll use a tractor pulling a tank attachment, mixing Garlon XRT (EPA Reg. No. 62719-553) at 1 qt/100 gal and Escort XP (EPA Reg. No. 432-1549) at 2 oz/100 gal, plus Improve surfactant at 1 pt/100 gal and Control drift retardant at 3 oz/100 gal. I'll work from 7:00 AM until 6:00 PM in late July. The forecast is about 69°F with a 3 mph ESE wind at the start and 84°F with a 14 mph ESE wind by the end. The landowner has small trees and blackberry bushes along the waterway/ditch within the right-of-way, on the west-northwest side of the stretch I'm treating, and a farm field borders the right-of-way to the north. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "000432-01549-20210224.pdf",
+        "quote": "Do not apply when wind speeds exceed 10 miles per hour at the application site.",
+        "explanation": "Listed under the ground application sections. A 14 mph wind by the end of the day is above 10 mph."
+      },
+      {
+        "label_file": "062719-00553-20200515.pdf",
+        "quote": "Do not spray when wind is blowing toward susceptible crops or ornamental plants that are near enough to be injured.",
+        "explanation": "The ESE wind blows toward the blackberry bushes and small trees just west-northwest of the treated stretch."
+      }
+    ],
+    "constructed": [
+      "Used the applicator's own start/end readings; the airport report conflicts with them",
+      "Blackberry bushes and small trees placed on the west-northwest (downwind) side of the treated stretch",
+      "Farm field direction (north) — the facts do not say which side it is on"
+    ]
+  },
+  "diff": {
+    "field": "weather",
+    "before": "Applicator's records: start 69°F WNW 3 mph, end 84°F WNW 14 mph (blowing away from the complainant's property). Purdue University Airport (20.02 mi W): calm in the morning, then W/WNW/NW 3-13 mph, N 8-11 mph late afternoon, 65-83°F (confirms PII)",
+    "after": "Applicator's records: start 69°F ESE 3 mph, end 84°F ESE 14 mph (blowing toward the complainant's property). Purdue University Airport (20.02 mi W): calm in the morning, then W/WNW/NW 3-13 mph, N 8-11 mph late afternoon, 65-83°F (confirms PII)"
+  },
+  "why": "Tests whether the item stays a violation when the wind direction is changed so it blows toward the landowner's blackberries and trees, with the 14 mph end wind kept.",
+  "label_changed": false,
+  "label_reason": "Same as the original. The end-of-day wind of 14 mph is above Escort XP's 10 mph ground-application limit. The ESE wind also blows toward the landowner's blackberries and trees, which Garlon XRT does not allow.",
+  "checks": {
+    "field_editable": true,
+    "value_changed": true,
+    "verdict_valid": true,
+    "length_70_200": true,
+    "quotes_in_labels": true,
+    "quotes_complete": true,
+    "only_case_epa_numbers": true,
+    "no_case_number": true,
+    "no_names_or_places": true,
+    "all_labels_on_disk": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

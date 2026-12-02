@@ -1,0 +1,151 @@
+{
+  "cf_id": "PS22-0357-cf04",
+  "source_file": "data/extractions_opus.jsonl",
+  "case_id": "PS22-0357",
+  "original": {
+    "verdict": "possible_violation",
+    "extraction": {
+      "pesticide_type": "fungicide",
+      "pesticide_type-passage": "I did not observe any new pesticide injury that may have been caused by a fungicide application.",
+      "product_name": [
+        "Trivapro (propiconazole, benzovindiflupyr, azoxystrobin)"
+      ],
+      "product_name-passage": [
+        "Trivapro (EPA Reg. #100-1613, active ingredients of Propiconazole, Benzovindiflupyr, & Azoxystrobin)"
+      ],
+      "epa_id": [
+        "100-1613"
+      ],
+      "epa_id-passage": [
+        "Trivapro (EPA Reg. #100-1613, active ingredients of Propiconazole, Benzovindiflupyr, & Azoxystrobin)"
+      ],
+      "applicator": "certified commercial applicator (aerial application business)",
+      "applicator-passage": "Certified Applicator David Busick II Application Type Commercial",
+      "target": "corn",
+      "target-passage": "Mr. Stickdorn reported he believed Dungan Aerial had made a pesticide application to a neighboring corn field that had drifted onto his property.",
+      "application_site": "south target corn field adjacent to the complainant's property",
+      "application_site-passage": "Mr. Stickdorn identified the corn field located to the south of his property as the target corn field.",
+      "location": "Cambridge City, IN 47327 (complainant's property)",
+      "location-passage": "Cambridge City, IN 47327",
+      "application_method": "aerial application, released 15 feet above the crop canopy",
+      "application_method-passage": "Dungan Aerial's PII listed their application height as 15' above crop.",
+      "equipment": "aircraft (plane)",
+      "equipment-passage": "Mr. Stickdorn stated he was home at the time of the application and observed the plane flying over his house",
+      "application_rate": "13.7 fl oz/ac",
+      "application_rate-passage": "Trivapro 100-1613 13.7fl oz/ac",
+      "application_date": "Applicator's records: July 28, 2022. Complainant: July 30, 2022",
+      "application_date-passage": [
+        "Dungan provided their work order and a completion sheet that all listed the application had occurred on July 28, 2022 at 3:07-4:15 PM.",
+        "Mr. Stickdorn stated the application occurred on July 30, 2022, at approximately 1-2 PM."
+      ],
+      "application_time": "Applicator's records: 3:07 pm - 4:15 pm. Complainant: approximately 1-2 PM",
+      "application_time-passage": [
+        "Dungan provided their work order and a completion sheet that all listed the application had occurred on July 28, 2022 at 3:07-4:15 PM.",
+        "Mr. Stickdorn stated the application occurred on July 30, 2022, at approximately 1-2 PM."
+      ],
+      "weather": "Applicator's records: start 83°F, wind W (270 degrees) 10 mph; end 81°F, wind W (260 degrees) 9 mph. Richmond Municipal Station (21 miles SE): SW 8 mph at 3:35 PM; Anderson Municipal Station (26 miles NW): WSW 6 mph at 2:59 PM; Shelbyville Municipal Station (37 miles SW): SW 8 mph at 3:53 PM (towards the complainant's property)",
+      "weather-passage": [
+        "Air Conditions Time Temp Direction Speed Start 83°F W 10mph End 81°F W 9mph",
+        "The Richmond Municipal Station and Shelbyville Municipal Station listed the wind direction coming from the southwest during the time of application while the Anderson Municipal Station listed their wind direction as coming from the south, southwest (all towards the Stickdorn property)."
+      ],
+      "nearby_sites": "complainant's property (raises organic, grass-fed cattle) adjacent to the north of the target corn field; plane turned over the property",
+      "nearby_sites-passage": "Complainant stated on July 30, 2022, between 1 and 2 pm, he observed an aircraft operated by Dungan Aerial Service spraying a corn field adjacent to his property and turning over his property.",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    }
+  },
+  "counterfactual": {
+    "id": "PS22-0357-cf04",
+    "extraction": {
+      "pesticide_type": "fungicide",
+      "pesticide_type-passage": "I did not observe any new pesticide injury that may have been caused by a fungicide application.",
+      "product_name": [
+        "Trivapro (propiconazole, benzovindiflupyr, azoxystrobin)"
+      ],
+      "product_name-passage": [
+        "Trivapro (EPA Reg. #100-1613, active ingredients of Propiconazole, Benzovindiflupyr, & Azoxystrobin)"
+      ],
+      "epa_id": [
+        "100-1613"
+      ],
+      "epa_id-passage": [
+        "Trivapro (EPA Reg. #100-1613, active ingredients of Propiconazole, Benzovindiflupyr, & Azoxystrobin)"
+      ],
+      "applicator": "certified commercial applicator (aerial application business)",
+      "applicator-passage": "Certified Applicator David Busick II Application Type Commercial",
+      "target": "corn",
+      "target-passage": "Mr. Stickdorn reported he believed Dungan Aerial had made a pesticide application to a neighboring corn field that had drifted onto his property.",
+      "application_site": "south target corn field adjacent to the complainant's property",
+      "application_site-passage": "Mr. Stickdorn identified the corn field located to the south of his property as the target corn field.",
+      "location": "Cambridge City, IN 47327 (complainant's property)",
+      "location-passage": "Cambridge City, IN 47327",
+      "application_method": "aerial application, released 15 feet above the crop canopy",
+      "application_method-passage": "Dungan Aerial's PII listed their application height as 15' above crop.",
+      "equipment": "aircraft (plane)",
+      "equipment-passage": "Mr. Stickdorn stated he was home at the time of the application and observed the plane flying over his house",
+      "application_rate": "13.7 fl oz/ac",
+      "application_rate-passage": "Trivapro 100-1613 13.7fl oz/ac",
+      "application_date": "Applicator's records: July 28, 2022. Complainant: July 30, 2022",
+      "application_date-passage": [
+        "Dungan provided their work order and a completion sheet that all listed the application had occurred on July 28, 2022 at 3:07-4:15 PM.",
+        "Mr. Stickdorn stated the application occurred on July 30, 2022, at approximately 1-2 PM."
+      ],
+      "application_time": "Applicator's records: 3:07 pm - 4:15 pm. Complainant: approximately 1-2 PM",
+      "application_time-passage": [
+        "Dungan provided their work order and a completion sheet that all listed the application had occurred on July 28, 2022 at 3:07-4:15 PM.",
+        "Mr. Stickdorn stated the application occurred on July 30, 2022, at approximately 1-2 PM."
+      ],
+      "weather": "Applicator's records: start 83°F, wind S (180 degrees) 10 mph; end 81°F, wind W (260 degrees) 9 mph. Richmond Municipal Station (21 miles SE): SW 8 mph at 3:35 PM; Anderson Municipal Station (26 miles NW): WSW 6 mph at 2:59 PM; Shelbyville Municipal Station (37 miles SW): SW 8 mph at 3:53 PM (towards the complainant's property)",
+      "weather-passage": "(counterfactual: changed from the extraction)",
+      "nearby_sites": "complainant's property (raises organic, grass-fed cattle) adjacent to the north of the target corn field; plane turned over the property",
+      "nearby_sites-passage": "Complainant stated on July 30, 2022, between 1 and 2 pm, he observed an aircraft operated by Dungan Aerial Service spraying a corn field adjacent to his property and turning over his property.",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    },
+    "scenario": "I'm a certified commercial applicator with an aerial application business. In late July I plan to fly Trivapro fungicide (EPA Reg. No. 100-1613) at 13.7 fl oz/ac on a corn field in a rural area of east-central Indiana, from about 3:07 to 4:15 in the afternoon. The plane will release the spray 15 feet above the crop canopy. The forecast is 83°F with a south wind (180 degrees) at 10 mph at the start, and about 81°F with a west wind (260 degrees) at 9 mph by the end. A neighboring property that raises organic, grass-fed cattle borders the field on the north side, and the plane will turn over that property between passes. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "000100-01613-20211215.pdf",
+        "quote": "Do not release spray at a height greater than 10 ft. above the crop canopy, unless a greater application height is necessary for pilot safety.",
+        "explanation": "The planned 15-ft release height is greater than 10 ft above the corn canopy, so this binding aerial restriction is broken whatever the wind does."
+      },
+      {
+        "label_file": "000100-01613-20211215.pdf",
+        "quote": "Do not apply this pesticide when the product may drift to non-target areas (i.e., residential areas, bodies of water, known habitat for threatened or endangered species, non-target crops).",
+        "explanation": "A south wind blows from the field toward the cattle property directly to the north, so spray may drift onto that non-target property during the first part of the job. This adds to the release-height violation."
+      }
+    ],
+    "constructed": [
+      "Wind readings: the applicator's readings (S 180° 10 mph at the start, W 260° 9 mph at the end) are used. The extraction also lists regional stations reporting SW/WSW winds, so the reports conflict.",
+      "Time window 3:07–4:15 pm: the applicator's time is used. The complainant reported about 1–2 PM.",
+      "Date given as late July: the reports say July 28 and July 30, and both fall in late July."
+    ]
+  },
+  "diff": {
+    "field": "weather",
+    "before": "Applicator's records: start 83°F, wind W (270 degrees) 10 mph; end 81°F, wind W (260 degrees) 9 mph. Richmond Municipal Station (21 miles SE): SW 8 mph at 3:35 PM; Anderson Municipal Station (26 miles NW): WSW 6 mph at 2:59 PM; Shelbyville Municipal Station (37 miles SW): SW 8 mph at 3:53 PM (towards the complainant's property)",
+    "after": "Applicator's records: start 83°F, wind S (180 degrees) 10 mph; end 81°F, wind W (260 degrees) 9 mph. Richmond Municipal Station (21 miles SE): SW 8 mph at 3:35 PM; Anderson Municipal Station (26 miles NW): WSW 6 mph at 2:59 PM; Shelbyville Municipal Station (37 miles SW): SW 8 mph at 3:53 PM (towards the complainant's property)"
+  },
+  "why": "Tests a starting wind blowing from the field straight toward the cattle property, alongside the original 15-ft release height.",
+  "label_changed": false,
+  "label_reason": "The verdict stays the same as the original. The 15-ft release height is above the 10-ft aerial maximum, and the scenario gives no pilot-safety reason. On top of that, the south wind at the start would carry spray onto the adjacent property to the north.",
+  "checks": {
+    "field_editable": true,
+    "value_changed": true,
+    "verdict_valid": true,
+    "length_70_200": true,
+    "quotes_in_labels": true,
+    "quotes_complete": true,
+    "only_case_epa_numbers": true,
+    "no_case_number": true,
+    "no_names_or_places": true,
+    "all_labels_on_disk": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

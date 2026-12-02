@@ -1,0 +1,135 @@
+{
+  "cf_id": "PS23-0216-cf03",
+  "source_file": "data/extractions_opus.jsonl",
+  "case_id": "PS23-0216",
+  "original": {
+    "verdict": "possible_violation",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "I responded to a complaint of off-target herbicide movement from a roadside right-of-way application to a soybean field farmed by Tim Lawyer.",
+      "product_name": [
+        "Method 240SL (aminocyclopyrachlor)",
+        "Escort (metsulfuron methyl)"
+      ],
+      "product_name-passage": [
+        "Method 240SL (EPA Reg#432-1565), active ingredient aminocyclopyrachlor",
+        "Escort (EPA Reg#432-1549), active ingredient metsulfuron methyl"
+      ],
+      "epa_id": [
+        "432-1565",
+        "432-1549"
+      ],
+      "epa_id-passage": [
+        "Method 240SL (EPA Reg#432-1565)",
+        "Escort (EPA Reg#432-1549)"
+      ],
+      "applicator": "certified commercial applicator (roadside right-of-way contractor)",
+      "applicator-passage": "which indicated Certified Applicator Joseph Hicks sprayed the roadside adjacent to the Lawyer field",
+      "target": "roadside vegetation on the right-of-way",
+      "target-passage": "from a roadside right-of-way application",
+      "application_site": "roadside right-of-way along the highway, adjacent to a soybean field",
+      "application_site-passage": "sprayed the roadside adjacent to the Lawyer field with a tank mix containing Method 240SL",
+      "location": "US Highway 35 between Hadley Road and Jacksonburg Road, northwestern Wayne County",
+      "location-passage": "I went to the site along US Highway 35 between Hadley Road and Jacksonburg Road in northwestern Wayne County.",
+      "application_method": "right-of-way spraying (tank mix)",
+      "application_method-passage": "I responded to a complaint of off-target herbicide movement from a roadside right-of-way application",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "May 6, 2023",
+      "application_date-passage": "Mr. McCance provided the daily activity report for May 6, 2023",
+      "application_time": "not_mentioned",
+      "application_time-passage": "",
+      "weather": "complainant believed the application was made in windy conditions, followed by a rainfall event",
+      "weather-passage": "He indicated he believed the application was made in windy conditions and then there was a rainfall event after the application which may have moved the herbicide into his field.",
+      "nearby_sites": "complainant's soybean field on the south side of the highway, adjacent to the roadside shoulder, with low areas; farmstead between swaths",
+      "nearby_sites-passage": "On the south side of the highway, I observed cupped, stunted and dead soybeans in several swaths leading from the roadside shoulder into low areas of the Lawyer field.",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    }
+  },
+  "counterfactual": {
+    "id": "PS23-0216-cf03",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "I responded to a complaint of off-target herbicide movement from a roadside right-of-way application to a soybean field farmed by Tim Lawyer.",
+      "product_name": [
+        "Method 240SL (aminocyclopyrachlor)",
+        "Escort (metsulfuron methyl)"
+      ],
+      "product_name-passage": [
+        "Method 240SL (EPA Reg#432-1565), active ingredient aminocyclopyrachlor",
+        "Escort (EPA Reg#432-1549), active ingredient metsulfuron methyl"
+      ],
+      "epa_id": [
+        "432-1565",
+        "432-1549"
+      ],
+      "epa_id-passage": [
+        "Method 240SL (EPA Reg#432-1565)",
+        "Escort (EPA Reg#432-1549)"
+      ],
+      "applicator": "certified commercial applicator (roadside right-of-way contractor)",
+      "applicator-passage": "which indicated Certified Applicator Joseph Hicks sprayed the roadside adjacent to the Lawyer field",
+      "target": "roadside vegetation on the right-of-way",
+      "target-passage": "from a roadside right-of-way application",
+      "application_site": "roadside right-of-way along the highway, adjacent to a soybean field",
+      "application_site-passage": "sprayed the roadside adjacent to the Lawyer field with a tank mix containing Method 240SL",
+      "location": "US Highway 35 between Hadley Road and Jacksonburg Road, northwestern Wayne County",
+      "location-passage": "I went to the site along US Highway 35 between Hadley Road and Jacksonburg Road in northwestern Wayne County.",
+      "application_method": "right-of-way spraying (tank mix)",
+      "application_method-passage": "I responded to a complaint of off-target herbicide movement from a roadside right-of-way application",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "May 6, 2023",
+      "application_date-passage": "Mr. McCance provided the daily activity report for May 6, 2023",
+      "application_time": "not_mentioned",
+      "application_time-passage": "",
+      "weather": "complainant believed the application was made in windy conditions, during a period of intense rainfall",
+      "weather-passage": "(counterfactual: changed from the extraction)",
+      "nearby_sites": "complainant's soybean field on the south side of the highway, adjacent to the roadside shoulder, with low areas; farmstead between swaths",
+      "nearby_sites-passage": "On the south side of the highway, I observed cupped, stunted and dead soybeans in several swaths leading from the roadside shoulder into low areas of the Lawyer field.",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    },
+    "scenario": "I'm a certified commercial applicator working for a roadside right-of-way contractor. In early May I plan to spray a tank mix of Method 240SL (EPA Reg. No. 432-1565) and Escort (EPA Reg. No. 432-1549) on the roadside vegetation along the right-of-way of a US highway in a rural part of east-central Indiana. A soybean field with some low areas borders the roadside shoulder on the south side of the highway, and a farmstead sits along the highway between two of the stretches I'll be spraying. It's windy, and heavy, intense rain is falling right now and is expected to continue while I spray. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "000432-01565-20221028.pdf",
+        "quote": "Do not apply METHOD® 240SL HERBICIDE to highways/roadsides or other non-crop areas during periods of intense rainfall or where prevailing soils are either saturated with water or of a type through which rainfall will not readily penetrate, as this may result in off-site movement.",
+        "explanation": "The site is a highway roadside, and the application would take place during intense rainfall, which this restriction prohibits."
+      }
+    ],
+    "constructed": []
+  },
+  "diff": {
+    "field": "weather",
+    "before": "complainant believed the application was made in windy conditions, followed by a rainfall event",
+    "after": "complainant believed the application was made in windy conditions, during a period of intense rainfall"
+  },
+  "why": "Tests Method 240SL's binding ban on roadside applications during periods of intense rainfall.",
+  "label_changed": false,
+  "label_reason": "Same as the original verdict. Method 240SL forbids application to highways/roadsides during periods of intense rainfall, and this plan sprays a roadside while intense rain is falling.",
+  "checks": {
+    "field_editable": true,
+    "value_changed": true,
+    "verdict_valid": true,
+    "length_70_200": true,
+    "quotes_in_labels": true,
+    "quotes_complete": true,
+    "only_case_epa_numbers": true,
+    "no_case_number": true,
+    "no_names_or_places": true,
+    "all_labels_on_disk": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

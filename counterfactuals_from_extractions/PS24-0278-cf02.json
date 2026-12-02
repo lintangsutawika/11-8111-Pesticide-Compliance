@@ -1,0 +1,145 @@
+{
+  "cf_id": "PS24-0278-cf02",
+  "source_file": "data/extractions_opus.jsonl",
+  "case_id": "PS24-0278",
+  "original": {
+    "verdict": "possible_violation",
+    "extraction": {
+      "pesticide_type": "mix",
+      "pesticide_type-passage": "Wallin Agri Aviation was contracted to apply (RUP)Tundra EC (EPA Reg. #1381-196, active ingredient bifenthrin) and (GUP)Trivapro (EPA Reg. #100-1613, active ingredients benzovindiflupyr, azoxystrobin, and propiconazole) to a nearby corn field.",
+      "product_name": [
+        "Tundra EC (bifenthrin)",
+        "Trivapro (benzovindiflupyr, azoxystrobin, propiconazole)"
+      ],
+      "product_name-passage": [
+        "(RUP)Tundra EC (EPA Reg. #1381-196, active ingredient bifenthrin)",
+        "(GUP)Trivapro (EPA Reg. #100-1613, active ingredients benzovindiflupyr, azoxystrobin, and propiconazole)"
+      ],
+      "epa_id": [
+        "1381-196",
+        "100-1613"
+      ],
+      "epa_id-passage": [
+        "(RUP)Tundra EC (EPA Reg. #1381-196, active ingredient bifenthrin)",
+        "(GUP)Trivapro (EPA Reg. #100-1613, active ingredients benzovindiflupyr, azoxystrobin, and propiconazole)"
+      ],
+      "applicator": "aerial applicator for an aviation company (Wallin Agri Aviation) hired by a farm cooperative (Superior Ag)",
+      "applicator-passage": "On August 5, 2024, I received documentation from Superior Ag indicating Michael Hayman of Wallin Agri Aviation was the aerial applicator for the August 1, 2024, application near Mr. Vance's property.",
+      "target": "corn",
+      "target-passage": "to a nearby corn field",
+      "application_site": "corn field approximately a quarter mile south of the complainant's property",
+      "application_site-passage": "Mr. Vance stated the plane was traveling south to north making an application to a corn field approximately a quarter mile south of his property.",
+      "location": "Dale, Indiana",
+      "location-passage": "On August 5, 2024, I met with Mr. Vance at his residence in Dale, Indiana.",
+      "application_method": "aerial application; plane flying north and south, banking over the complainant's property as it turned",
+      "application_method-passage": "Complainant advised that plane was flying north and south, banking over his property as in turned.",
+      "equipment": "airplane",
+      "equipment-passage": "Mr. Vance stated on August 1, 2024, an aerial applicator was \"buzzing\" his house.",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "August 1, 2024",
+      "application_date-passage": "Complainant stated an aerial application made to a corn field to the south of his property on August 1, 2024, about 8:30am drifted onto his property.",
+      "application_time": "about 8:30am",
+      "application_time-passage": "on August 1, 2024, about 8:30am",
+      "weather": "Applicator's \"Job Applied\" log: wind out of the southwest at 6.9 mph, blowing toward the complainant's property",
+      "weather-passage": "The \"Job applied\" log documented the wind out of the southwest at 6.9 mph, blowing toward Mr. Vance's property.",
+      "nearby_sites": "complainant's residence about a quarter mile north of the corn field, downwind (southwest wind); plane banked over the property while turning",
+      "nearby_sites-passage": "Mr. Vance stated the plane was traveling south to north making an application to a corn field approximately a quarter mile south of his property.",
+      "buffer": "complainant's property approximately a quarter mile north of the target corn field",
+      "buffer-passage": "making an application to a corn field approximately a quarter mile south of his property"
+    }
+  },
+  "counterfactual": {
+    "id": "PS24-0278-cf02",
+    "extraction": {
+      "pesticide_type": "mix",
+      "pesticide_type-passage": "Wallin Agri Aviation was contracted to apply (RUP)Tundra EC (EPA Reg. #1381-196, active ingredient bifenthrin) and (GUP)Trivapro (EPA Reg. #100-1613, active ingredients benzovindiflupyr, azoxystrobin, and propiconazole) to a nearby corn field.",
+      "product_name": [
+        "Tundra EC (bifenthrin)",
+        "Trivapro (benzovindiflupyr, azoxystrobin, propiconazole)"
+      ],
+      "product_name-passage": [
+        "(RUP)Tundra EC (EPA Reg. #1381-196, active ingredient bifenthrin)",
+        "(GUP)Trivapro (EPA Reg. #100-1613, active ingredients benzovindiflupyr, azoxystrobin, and propiconazole)"
+      ],
+      "epa_id": [
+        "1381-196",
+        "100-1613"
+      ],
+      "epa_id-passage": [
+        "(RUP)Tundra EC (EPA Reg. #1381-196, active ingredient bifenthrin)",
+        "(GUP)Trivapro (EPA Reg. #100-1613, active ingredients benzovindiflupyr, azoxystrobin, and propiconazole)"
+      ],
+      "applicator": "aerial applicator for an aviation company (Wallin Agri Aviation) hired by a farm cooperative (Superior Ag)",
+      "applicator-passage": "On August 5, 2024, I received documentation from Superior Ag indicating Michael Hayman of Wallin Agri Aviation was the aerial applicator for the August 1, 2024, application near Mr. Vance's property.",
+      "target": "corn",
+      "target-passage": "to a nearby corn field",
+      "application_site": "corn field approximately a quarter mile south of the complainant's property",
+      "application_site-passage": "Mr. Vance stated the plane was traveling south to north making an application to a corn field approximately a quarter mile south of his property.",
+      "location": "Dale, Indiana",
+      "location-passage": "On August 5, 2024, I met with Mr. Vance at his residence in Dale, Indiana.",
+      "application_method": "aerial application; plane flying north and south, banking over the complainant's property as it turned",
+      "application_method-passage": "Complainant advised that plane was flying north and south, banking over his property as in turned.",
+      "equipment": "airplane",
+      "equipment-passage": "Mr. Vance stated on August 1, 2024, an aerial applicator was \"buzzing\" his house.",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "August 1, 2024",
+      "application_date-passage": "Complainant stated an aerial application made to a corn field to the south of his property on August 1, 2024, about 8:30am drifted onto his property.",
+      "application_time": "about 8:30am",
+      "application_time-passage": "on August 1, 2024, about 8:30am",
+      "weather": "Applicator's \"Job Applied\" log: wind out of the southwest at 16 mph, blowing toward the complainant's property",
+      "weather-passage": "(counterfactual: changed from the extraction)",
+      "nearby_sites": "complainant's residence about a quarter mile north of the corn field, downwind (southwest wind); plane banked over the property while turning",
+      "nearby_sites-passage": "Mr. Vance stated the plane was traveling south to north making an application to a corn field approximately a quarter mile south of his property.",
+      "buffer": "complainant's property approximately a quarter mile north of the target corn field",
+      "buffer-passage": "making an application to a corn field approximately a quarter mile south of his property"
+    },
+    "scenario": "I'm an aerial applicator with an aviation company, and a farm cooperative has hired us to spray a corn field in a rural area of southern Indiana. The tank mix is Tundra EC (bifenthrin, EPA Reg. No. 1381-196) plus Trivapro fungicide (EPA Reg. No. 100-1613), applied by airplane. I plan to start at about 8:30 in the morning in early August. Conditions are a 16 mph wind out of the southwest. There's a residence about a quarter mile north of the field. I'll fly passes north and south, and the plane banks over that residential property as it turns at the end of each pass. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "001381-00196-20150630.pdf",
+        "quote": "Do not apply when the wind velocity exceeds 15 mph.",
+        "explanation": "The 16 mph wind is above the Tundra EC limit."
+      },
+      {
+        "label_file": "000100-01613-20211215.pdf",
+        "quote": "Do not apply when wind speeds exceed 15 mph at the application site.",
+        "explanation": "This is Trivapro's aerial limit, and the 16 mph wind is above it."
+      },
+      {
+        "label_file": "000100-01613-20211215.pdf",
+        "quote": "Do not apply this pesticide when the product may drift to non-target areas (i.e., residential areas, bodies of water, known habitat for threatened or endangered species, non-target crops).",
+        "explanation": "A southwest wind carries spray north-northeast toward the residence a quarter mile north."
+      }
+    ],
+    "constructed": []
+  },
+  "diff": {
+    "field": "weather",
+    "before": "Applicator's \"Job Applied\" log: wind out of the southwest at 6.9 mph, blowing toward the complainant's property",
+    "after": "Applicator's \"Job Applied\" log: wind out of the southwest at 16 mph, blowing toward the complainant's property"
+  },
+  "why": "Keeps the original verdict and adds a second violation: wind speed above both labels' 15 mph aerial maximum.",
+  "label_changed": false,
+  "label_reason": "Same as the original. The 16 mph wind is above both labels' 15 mph maximum, and a southwest wind blows toward the residence north of the field.",
+  "checks": {
+    "field_editable": true,
+    "value_changed": true,
+    "verdict_valid": true,
+    "length_70_200": true,
+    "quotes_in_labels": true,
+    "quotes_complete": true,
+    "only_case_epa_numbers": true,
+    "no_case_number": true,
+    "no_names_or_places": true,
+    "all_labels_on_disk": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

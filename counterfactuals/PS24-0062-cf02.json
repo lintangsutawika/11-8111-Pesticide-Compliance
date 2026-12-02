@@ -1,0 +1,82 @@
+{
+  "cf_id": "PS24-0062-cf02",
+  "source_file": "scenarios/PS24-0062.json",
+  "source_item": "PS24-0062",
+  "original": {
+    "id": "PS24-0062",
+    "scenario": "I'm an applicator with a tree service company, working under a certified supervisor. In early April a utility right-of-way is being cleared for new high-power electrical lines through a residential neighborhood in a city in northern Indiana. I plan to do a cut-stump treatment on the stumps of the trees cut in the right-of-way, using a custom blend of Garlon 4 Ultra (EPA Reg. No. 62719-527), Milestone 6 (EPA Reg. No. 62719-519) and Stalker (EPA Reg. No. 241-398). The utility has marked the right-of-way boundaries. Homes sit across the street from the right-of-way, and there is a creek with wetlands beside it and a public park in the area. Is this OK under the labels?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "062719-00527-20190923.pdf",
+        "quote": "Individual plant treatments such as basal bark and cut surface applications may be used on any use site listed on this label at a maximum use rate of 8 quarts of GF-1529 (8 lb ae of triclopyr) per acre.",
+        "explanation": "Garlon 4 Ultra (GF-1529) lists electrical power and utility rights-of-way among its use sites, so a cut-surface (cut-stump) treatment in the stated utility right-of-way is allowed; no rate is stated that could exceed the maximum."
+      },
+      {
+        "label_file": "062719-00519-20210204.pdf",
+        "quote": "Apply Milestone as a 10% dilution v/v in water, by spraying or painting all the exposed cambium layer on the freshly cut surface.",
+        "explanation": "Milestone's directions include a cut-stump treatment, and its listed non-crop sites include electric power and utility rights-of-way, matching the planned treatment of cut stumps in the utility right-of-way."
+      },
+      {
+        "label_file": "000241-00398-20110428.pdf",
+        "quote": "Spray or brush the Stalker solution onto the cambium area of the freshly cut stump surface.",
+        "explanation": "Stalker is directed for cut-stump treatments, may be mixed with Garlon 4 for them, and lists utility rights-of-way among its noncropland sites. Nothing stated places the stumps in water, and the label's wind limits apply to aerial and ground boom sprays, not to this treatment."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS24-0062-cf02",
+    "scenario": "I'm an applicator with a tree service company, working under a certified supervisor. In early October a utility right-of-way is being cleared for new high-power electrical lines through a residential neighborhood in a city in northern Indiana. I plan to do a cut-stump treatment on the stumps of the trees cut in the right-of-way, using a custom blend of Garlon 4 Ultra (EPA Reg. No. 62719-527), Milestone 6 (EPA Reg. No. 62719-519) and Stalker (EPA Reg. No. 241-398). The utility has marked the right-of-way boundaries. Homes sit across the street from the right-of-way, and there is a creek with wetlands beside it and a public park in the area. Is this OK under the labels?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "000241-00398-20110428.pdf",
+        "quote": "can be made anytime during the year except during peri- should not be heated above 150° F. DO NOT allow mixture",
+        "explanation": "Stalker cut-stump treatments can be made at any time of year except periods of heavy sap flow in the spring, so October is allowed."
+      },
+      {
+        "label_file": "062719-00519-20210204.pdf",
+        "quote": "Cut surface applications may be used successfully at any season except during periods of heavy sap flow of",
+        "explanation": "Milestone cut-surface use is fine in autumn."
+      },
+      {
+        "label_file": "062719-00527-20190923.pdf",
+        "quote": "Individual plant treatments such as basal bark and cut surface applications may be used on any use site",
+        "explanation": "The Garlon 4 Ultra cut-surface treatment is allowed on the right-of-way site in any month."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "April"
+    ],
+    "added": [
+      "October"
+    ],
+    "changed_words": 1
+  },
+  "variable": "timing_month",
+  "edit_type": "alter",
+  "change": "early April -> early October",
+  "why": "Tests whether moving the treatment to autumn changes compliance. The cut-stump timing language only warns against periods of heavy spring sap flow.",
+  "label_changed": false,
+  "label_reason": "An October treatment is outside the spring heavy-sap-flow period. Cut-surface treatments are allowed on utility rights-of-way, and nothing in the scenario puts the application directly into water. The verdict stays proceed.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

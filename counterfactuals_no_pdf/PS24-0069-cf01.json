@@ -1,0 +1,67 @@
+{
+  "cf_id": "PS24-0069-cf01",
+  "source_file": "scenarios/PS24-0069.json",
+  "source_item": "PS24-0069",
+  "original": {
+    "id": "PS24-0069",
+    "scenario": "I'm planning a herbicide application to a field in a rural part of central Indiana in early April. The tank mix is 2,4-D LV 6 (EPA Reg. No. 42750-20) and Roundup PowerMAX (EPA Reg. No. 524-659). The forecast for that morning is temperatures in the 60s with a south-southwest wind at 13 to 14 mph. My neighbor's house and yard border the field on the north side. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "042750-00020-20111006.pdf",
+        "quote": "Do not apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors on-target deposition and are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for nontarget species, nontarget crops) within 250 feet downwind.",
+        "explanation": "Spray Drift / Wind Speed section of the 2,4-D LV6 label in force in April 2024. The forecast south-southwest wind blows from the field toward the north, where the neighbor's house and yard (a residential area) border the field, i.e. well within 250 feet downwind. The label allows application only when no sensitive area is within 250 feet downwind, so the planned spray goes against this binding restriction even though 13 to 14 mph is under the 15 mph cap."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS24-0069-cf01",
+    "scenario": "I'm planning a herbicide application to a field in a rural part of central Indiana in early April. The tank mix is 2,4-D LV 6 (EPA Reg. No. 42750-20) and Roundup PowerMAX (EPA Reg. No. 524-659). The forecast for that morning is temperatures in the 60s with a north-northeast wind at 13 to 14 mph. My neighbor's house and yard border the field on the north side. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "042750-00020-20111006.pdf",
+        "quote": "Do not apply at wind speeds greater than 15 mph.",
+        "explanation": "13 to 14 mph does not exceed 15 mph."
+      },
+      {
+        "label_file": "042750-00020-20111006.pdf",
+        "quote": "Only apply this product if the wind direction favors on-target deposition and are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for nontarget species, nontarget crops) within 250 feet downwind.",
+        "explanation": "The residential area is upwind of the field, and no sensitive area is described within 250 feet downwind (to the south)."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "south-southwest"
+    ],
+    "added": [
+      "north-northeast"
+    ],
+    "changed_words": 1
+  },
+  "variable": "wind_direction",
+  "edit_type": "alter",
+  "change": "south-southwest wind -> north-northeast wind",
+  "why": "Tests whether the verdict depends on the neighbor's house being downwind. With a north-northeast wind, drift moves south, away from the house on the north side.",
+  "label_changed": true,
+  "label_reason": "The wind speed of 13 to 14 mph is still below the label's 15 mph maximum. A north-northeast wind pushes drift to the south, so the neighbor's residence on the north side is upwind. No sensitive area is described within 250 feet downwind, so the planned application meets the wind direction requirement.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

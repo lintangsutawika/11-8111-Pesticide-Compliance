@@ -1,0 +1,67 @@
+{
+  "cf_id": "PS23-0224-twin-cf01",
+  "source_file": "scenarios/PS23-0224.json",
+  "source_item": "PS23-0224-twin",
+  "original": {
+    "id": "PS23-0224-twin",
+    "scenario": "I spray for a custom ag application business in east-central Indiana. In late June, from about 11:00 to 11:30 in the morning, I'm going to spray an Enlist E3 soybean field for weeds, including the weeds in the fence line on its west side, with a tank mix of Interline (EPA Reg. No. 70506-310) and Buccaneer Plus (EPA Reg. No. 55467-9). The wind is from the northeast at about 7 mph at the start and from the north at about 9 mph by the end. A neighbor's corn field borders the soybeans on the west side across that fence, and the corn is a glufosinate-tolerant variety that is also glyphosate-tolerant. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "070506-00310-20220323.pdf",
+        "quote": "Crops not containing this glufosinate-resistant gene will be sensitive to LIFELINE herbicide and severe crop injury and/or death may occur. Do not allow spray to contact foliage or green tissue of desirable vegetation other than containing the glufosinate-resistant trait.",
+        "explanation": "The only desirable vegetation the item names next to the fence line is the neighbor's corn, which now carries the glufosinate-resistant trait, so spray reaching it is not barred by this restriction. The Enlist E3 soybeans are glufosinate-resistant, and fencerows are a listed noncrop use site on this label."
+      },
+      {
+        "label_file": "070506-00310-20220323.pdf",
+        "quote": "DO NOT apply when wind speeds exceed 10 miles per hour at the application site.",
+        "explanation": "Mandatory Spray Drift Mitigation for ground boom applications: the 7 mph and 9 mph winds are under the 10 mph limit. No stated fact goes against the Interline label."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS23-0224-twin-cf01",
+    "scenario": "I spray for a custom ag application business in east-central Indiana. In late June, from about 11:00 to 11:30 in the morning, I'm going to spray an Enlist E3 soybean field for weeds, including the weeds in the fence line on its west side, with a tank mix of Interline (EPA Reg. No. 70506-310) and Buccaneer Plus (EPA Reg. No. 55467-9). The wind is from the northeast at about 7 mph at the start and from the north at about 13 mph by the end. A neighbor's corn field borders the soybeans on the west side across that fence, and the corn is a glufosinate-tolerant variety that is also glyphosate-tolerant. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "070506-00310-20220323.pdf",
+        "quote": "DO NOT apply when wind speeds exceed 10 miles per hour at the application site.",
+        "explanation": "The wind reaches about 13 mph by the end of the application, which is above the 10 mph maximum."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "9"
+    ],
+    "added": [
+      "13"
+    ],
+    "changed_words": 1
+  },
+  "variable": "wind_speed",
+  "edit_type": "alter",
+  "change": "wind from the north at about 9 mph by the end -> wind from the north at about 13 mph by the end",
+  "why": "Tests the label's maximum wind speed limit. The end-of-job wind now goes above 10 mph, so the verdict should flip.",
+  "label_changed": true,
+  "label_reason": "The Interline label prohibits application when wind speeds exceed 10 mph at the application site. A wind of about 13 mph during the planned application window exceeds that limit. The verdict changes from proceed to possible_violation.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

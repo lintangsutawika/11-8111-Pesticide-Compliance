@@ -1,0 +1,77 @@
+{
+  "cf_id": "PS23-0276-twin-cf01",
+  "source_file": "scenarios/PS23-0276.json",
+  "source_item": "PS23-0276-twin",
+  "original": {
+    "id": "PS23-0276-twin",
+    "scenario": "I'm a certified applicator flying for an aerial application business, and a farm cooperative has hired us to treat a corn field in north-central Indiana in late July. It's an aerial fungicide and insecticide pass with Delaro 325 SC (EPA Reg. No. 264-1055) at 8 oz/ac and Grizzly Too (EPA Reg. No. 100-1295-1381) at 1.6 oz/ac. I plan to fly it from 1:42 to 2:04 in the afternoon. The forecast is 84°F with a 17 mph wind from the south-southwest at the start and the end. A residence with landscape plants sits at the southeast corner of the field, at a crossroads, so the field runs along the north and west sides of that property. County roads run along the south and east sides of the corner, and there are other corn fields to the south, southeast and east of the residence. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "000100-01295-20141113.pdf",
+        "quote": "Do not apply when the wind velocity exceeds 15 mph.",
+        "explanation": "Grizzly Too's spray drift requirements forbid application when wind exceeds 15 mph; the planned 17 mph wind is above it."
+      },
+      {
+        "label_file": "000264-01055-20221027.pdf",
+        "quote": "For aerial applications, DO NOT apply when wind speeds exceed 15 mph at the application site.",
+        "explanation": "The pass is aerial and the wind would be 17 mph, above Delaro 325 SC's 15 mph aerial limit."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS23-0276-twin-cf01",
+    "scenario": "I'm a certified applicator flying for an aerial application business, and a farm cooperative has hired us to treat a corn field in north-central Indiana in late July. It's an aerial fungicide and insecticide pass with Delaro 325 SC (EPA Reg. No. 264-1055) at 8 oz/ac and Grizzly Too (EPA Reg. No. 100-1295-1381) at 1.6 oz/ac. I plan to fly it from 1:42 to 2:04 in the afternoon. The forecast is 84°F with a 12 mph wind from the south-southwest at the start and the end. A residence with landscape plants sits at the southeast corner of the field, at a crossroads, so the field runs along the north and west sides of that property. County roads run along the south and east sides of the corner, and there are other corn fields to the south, southeast and east of the residence. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "000264-01055-20221027.pdf",
+        "quote": "For aerial applications, DO NOT apply when wind speeds exceed 15 mph at the application site.",
+        "explanation": "12 mph is below the 15 mph aerial limit for Delaro 325 SC."
+      },
+      {
+        "label_file": "000100-01295-20141113.pdf",
+        "quote": "Do not apply when the wind velocity exceeds 15 mph.",
+        "explanation": "12 mph is below the 15 mph limit for Grizzly Too."
+      },
+      {
+        "label_file": "000100-01295-20141113.pdf",
+        "quote": "Only apply this product if the wind direction favors on-target deposition.",
+        "explanation": "A SSW wind moves drift away from the residence at the field's southeast corner, so the wind direction favors on-target deposition."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "17"
+    ],
+    "added": [
+      "12"
+    ],
+    "changed_words": 1
+  },
+  "variable": "wind_speed",
+  "edit_type": "alter",
+  "change": "17 mph wind -> 12 mph wind",
+  "why": "Tests whether the verdict flips to proceed when wind speed drops below the 15 mph aerial limit on both labels, with all other facts unchanged.",
+  "label_changed": true,
+  "label_reason": "A 12 mph wind does not exceed the 15 mph limit on either label. A south-southwest wind carries drift toward the north-northeast. The residence is southeast of the field, so it sits upwind or crosswind and the wind direction favors on-target deposition. No quoted label requirement is broken.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "cf_id": "PS24-0136-twin-cf02",
+  "source_file": "scenarios/PS24-0136.json",
+  "source_item": "PS24-0136-twin",
+  "original": {
+    "id": "PS24-0136-twin",
+    "scenario": "I farm in a rural area of southwestern Indiana and hold a private applicator license. In late April I plan to spray one of our farm fields with a tank mix of Aatrex 4L (EPA Reg. No. 100-497-5905) at 1 quart per acre, AgSaver Glyphosate (EPA Reg. No. 83772-8) at 1 quart per acre and Barrage HF (EPA Reg. No. 5905-529) at 1 pint per acre. The job should run from about 11:30 to 11:45 in the morning. The forecast for that window is about 60°F with a west wind of 18 mph at the start and the same at the end. A neighbor's property, with her house, trees and native plantings, lies to the north of the field. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "005905-00529-20210421.pdf",
+        "quote": "Do not apply at wind speeds great than 15 mph.",
+        "explanation": "Barrage HF (Spray Drift Management, Wind Speed) sets a 15 mph maximum for every application method; the planned 18 mph west wind is above it, so applying the tank mix as described would go against the Barrage HF label."
+      },
+      {
+        "label_file": "000100-00497-20211110.pdf",
+        "quote": "Do not apply when wind speeds exceed 10 miles per hour at the application site.",
+        "explanation": "Aatrex 4L (Mandatory Spray Drift Management) limits ground applications to 10 mph and aerial applications to 15 mph; an 18 mph wind exceeds the limit for either method."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS24-0136-twin-cf02",
+    "scenario": "I farm in a rural area of southwestern Indiana and hold a private applicator license. In late April I plan to spray one of our farm fields with a tank mix of Aatrex 4L (EPA Reg. No. 100-497-5905) at 1 quart per acre, AgSaver Glyphosate (EPA Reg. No. 83772-8) at 1 quart per acre and Barrage HF (EPA Reg. No. 5905-529) at 1 pint per acre. The job should run from about 11:30 to 11:45 in the morning. The forecast for that window is about 60°F with a west wind of 12 mph at the start and the same at the end. A neighbor's property, with her house, trees and native plantings, lies to the north of the field. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "000100-00497-20211110.pdf",
+        "quote": "Do not apply when wind speeds exceed 10 miles per hour at the application site.",
+        "explanation": "A 12 mph wind exceeds the 10 mph maximum for Aatrex 4L."
+      },
+      {
+        "label_file": "005905-00529-20210421.pdf",
+        "quote": "Do not apply at wind speeds great than 15 mph.",
+        "explanation": "12 mph is acceptable for Barrage HF, but that does not cure the Aatrex 4L violation."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "18"
+    ],
+    "added": [
+      "12"
+    ],
+    "changed_words": 1
+  },
+  "variable": "wind_speed",
+  "edit_type": "alter",
+  "change": "west wind of 18 mph at start and end -> west wind of 12 mph at start and end",
+  "why": "Tests a wind speed between the two label limits. It is allowed for Barrage HF (15 mph) but not for Aatrex 4L (10 mph), so the stricter label in the tank mix still controls the verdict.",
+  "label_changed": false,
+  "label_reason": "12 mph is within the Barrage HF limit of 15 mph. It still exceeds the Aatrex 4L limit of 10 mph. Because Aatrex 4L is in the tank mix, the application would go against that label, so the verdict stays possible_violation.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

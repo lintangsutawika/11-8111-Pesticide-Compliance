@@ -1,0 +1,151 @@
+{
+  "cf_id": "PS23-0338-cf03",
+  "source_file": "data/extractions_opus.jsonl",
+  "case_id": "PS23-0338",
+  "original": {
+    "verdict": "possible_violation",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "On September 29, I responded to a complaint of possible herbicide drift from a ditch application to vegetation on the property of Heidi King.",
+      "product_name": [
+        "Milestone (aminopyralid)",
+        "Platoon (2,4-D)"
+      ],
+      "product_name-passage": [
+        "Milestone (EPA Reg#62719-519), active ingredient aminopyralid",
+        "Platoon (EPA Reg#228-145), active ingredient 2,4-D"
+      ],
+      "epa_id": [
+        "62719-519",
+        "228-145"
+      ],
+      "epa_id-passage": [
+        "Milestone (EPA Reg#62719-519), active ingredient aminopyralid",
+        "Platoon (EPA Reg#228-145), active ingredient 2,4-D"
+      ],
+      "applicator": "registered technicians (right-of-way management company contracted by the county), under a certified supervisor",
+      "applicator-passage": "The information provided by Right of Way Management did not list a certified supervisor for the application. In a subsequent correspondence, Mr. Baker indicated he was the certified supervisor.",
+      "target": "woody vegetation / small brush in the county ditch",
+      "target-passage": "I obtained application records from Right of Way Management which was contracted to control woody vegetation in the adjacent county ditch.",
+      "application_site": "vegetative county ditch in a 130-foot-wide easement between the complainant's property and County Road 36",
+      "application_site-passage": "The target area was a vegetative ditch which ran down the center of a 130-foot wide, east-west county easement between the King property and County Road 36.",
+      "location": "Goshen, IN 46526 (Elkhart County)",
+      "location-passage": "Heidi King Goshen, IN 46526",
+      "application_method": "ditch spraying of small brush (tank mix)",
+      "application_method-passage": "Registered Technicians Marc Smith and Chris Heffley sprayed the small brush within the ditch, starting at 120pm on August 24.",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "August 24, 2023",
+      "application_date-passage": "Complainant stated a herbicide application made to a county ditch on August 24, 2023, drifted onto her garden injuring raspberries, asparagus and other plants.",
+      "application_time": "starting at 1:20pm",
+      "application_time-passage": "sprayed the small brush within the ditch, starting at 120pm on August 24.",
+      "weather": "Applicator's records: wind from the southwest at 10 mph (toward the complainant's property), 88°F. Weather station data (Elkhart Municipal Airport, 12 miles NW of site): wind from the southwest, 8-15 mph. Complainant: wind from a southerly direction, toward her property",
+      "weather-passage": [
+        "Winds were reported as blowing from the southwest at 10mph during the application; the temperature was listed as 88 degrees. Winds from a southwesterly direction would have been blowing toward the King property.",
+        "A check of recorded wind data at the closest official weather station (Elkhart Municipal Airport), which is 12 miles northwest of the site, confirmed winds were from the southwest, ranging from 8-15mph, during the reported time of the application.",
+        "The wind was reportedly blowing from a southerly direction, toward her property, at the time."
+      ],
+      "nearby_sites": "complainant's residential property and organic garden directly north of the ditch (open to the ditch except a couple of mature mulberry trees), with raspberry patch, asparagus, fig and ornamental beds; downwind with a southwest wind",
+      "nearby_sites-passage": "The property was open to the ditch (south) except for a couple of mature mulberry trees along the property line near the garden.",
+      "buffer": "label: no sensitive areas (including residential areas) within 250 feet downwind; target sample area on the ditch bank was approximately 40 feet from the garden",
+      "buffer-passage": "I also collected foliage from a cluster of browned trees and soil from the base of those trees in the target area along the ditch bank. That sample area was approximately 40 feet from the garden."
+    }
+  },
+  "counterfactual": {
+    "id": "PS23-0338-cf03",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "On September 29, I responded to a complaint of possible herbicide drift from a ditch application to vegetation on the property of Heidi King.",
+      "product_name": [
+        "Milestone (aminopyralid)",
+        "Platoon (2,4-D)"
+      ],
+      "product_name-passage": [
+        "Milestone (EPA Reg#62719-519), active ingredient aminopyralid",
+        "Platoon (EPA Reg#228-145), active ingredient 2,4-D"
+      ],
+      "epa_id": [
+        "62719-519",
+        "228-145"
+      ],
+      "epa_id-passage": [
+        "Milestone (EPA Reg#62719-519), active ingredient aminopyralid",
+        "Platoon (EPA Reg#228-145), active ingredient 2,4-D"
+      ],
+      "applicator": "registered technicians (right-of-way management company contracted by the county), under a certified supervisor",
+      "applicator-passage": "The information provided by Right of Way Management did not list a certified supervisor for the application. In a subsequent correspondence, Mr. Baker indicated he was the certified supervisor.",
+      "target": "woody vegetation / small brush in the county ditch",
+      "target-passage": "I obtained application records from Right of Way Management which was contracted to control woody vegetation in the adjacent county ditch.",
+      "application_site": "vegetative county ditch in a 130-foot-wide easement between the complainant's property and County Road 36",
+      "application_site-passage": "The target area was a vegetative ditch which ran down the center of a 130-foot wide, east-west county easement between the King property and County Road 36.",
+      "location": "Goshen, IN 46526 (Elkhart County)",
+      "location-passage": "Heidi King Goshen, IN 46526",
+      "application_method": "ditch spraying of small brush (tank mix)",
+      "application_method-passage": "Registered Technicians Marc Smith and Chris Heffley sprayed the small brush within the ditch, starting at 120pm on August 24.",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "August 24, 2023",
+      "application_date-passage": "Complainant stated a herbicide application made to a county ditch on August 24, 2023, drifted onto her garden injuring raspberries, asparagus and other plants.",
+      "application_time": "starting at 1:20pm",
+      "application_time-passage": "sprayed the small brush within the ditch, starting at 120pm on August 24.",
+      "weather": "Applicator's records: wind from the southwest at 10 mph (toward the complainant's property), 88°F. Weather station data (Elkhart Municipal Airport, 12 miles NW of site): wind from the southwest, 8-15 mph. Complainant: wind from a southerly direction, toward her property",
+      "weather-passage": [
+        "Winds were reported as blowing from the southwest at 10mph during the application; the temperature was listed as 88 degrees. Winds from a southwesterly direction would have been blowing toward the King property.",
+        "A check of recorded wind data at the closest official weather station (Elkhart Municipal Airport), which is 12 miles northwest of the site, confirmed winds were from the southwest, ranging from 8-15mph, during the reported time of the application.",
+        "The wind was reportedly blowing from a southerly direction, toward her property, at the time."
+      ],
+      "nearby_sites": "complainant's residential property and organic garden directly south of the ditch (open to the ditch except a couple of mature mulberry trees), with raspberry patch, asparagus, fig and ornamental beds; upwind with a southwest wind",
+      "nearby_sites-passage": "(counterfactual: changed from the extraction)",
+      "buffer": "label: no sensitive areas (including residential areas) within 250 feet downwind; target sample area on the ditch bank was approximately 40 feet from the garden",
+      "buffer-passage": "I also collected foliage from a cluster of browned trees and soil from the base of those trees in the target area along the ditch bank. That sample area was approximately 40 feet from the garden."
+    },
+    "scenario": "I'm a registered technician with a right-of-way management company contracted by the county, working under a certified supervisor. In late August, starting about 1:20 in the afternoon, we plan to spray small brush and woody vegetation in a vegetated county ditch with a tank mix of Milestone (EPA Reg. No. 62719-519) and Platoon (EPA Reg. No. 228-145). The ditch sits in a 130-foot-wide easement in a rural county in northern Indiana, with a county road on the north side. Directly south of the ditch is a home with an organic garden — raspberries, asparagus, a fig and ornamental beds — open to the ditch apart from a couple of mature mulberry trees, about 40 feet from the ditch bank we're treating. It's about 88°F with the wind from the southwest at about 10 mph. Can we go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "000228-00145-20150730.pdf",
+        "quote": "Do not apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for nontarget species, nontarget crops) within 250 feet downwind.",
+        "explanation": "With a southwest wind the downwind side is north/northeast toward the road; the home and garden south of the ditch are upwind, so the requirement is met at 10 mph."
+      },
+      {
+        "label_file": "062719-00519-20210204.pdf",
+        "quote": "Do not apply when wind is gusting or wind speed exceeds 15 mph as uneven spray coverage and drift may result.",
+        "explanation": "The stated 10 mph wind is within Milestone's limit."
+      }
+    ],
+    "constructed": [
+      "Wind speed of about 10 mph taken from the applicator's reading; the airport station gave 8-15 mph",
+      "County road on the north side of the easement — since the easement lies between the property and the road, the road is opposite the property"
+    ]
+  },
+  "diff": {
+    "field": "nearby_sites",
+    "before": "complainant's residential property and organic garden directly north of the ditch (open to the ditch except a couple of mature mulberry trees), with raspberry patch, asparagus, fig and ornamental beds; downwind with a southwest wind",
+    "after": "complainant's residential property and organic garden directly south of the ditch (open to the ditch except a couple of mature mulberry trees), with raspberry patch, asparagus, fig and ornamental beds; upwind with a southwest wind"
+  },
+  "why": "Tests whether moving the home and garden to the upwind side of the ditch removes the downwind sensitive-area violation.",
+  "label_changed": true,
+  "label_reason": "Differs from the original. Platoon (228-145): a southwest wind carries spray northeast toward the road, so the home and garden directly south are upwind and nothing sensitive is within 250 feet downwind; 10 mph is within the 15 mph limit; ditches/right-of-way are listed non-cropland. Milestone (62719-519): non-irrigation ditch banks and roadsides are listed sites, and the 10 mph wind is under its 15 mph limit.",
+  "checks": {
+    "field_editable": true,
+    "value_changed": true,
+    "verdict_valid": true,
+    "length_70_200": true,
+    "quotes_in_labels": true,
+    "quotes_complete": true,
+    "only_case_epa_numbers": true,
+    "no_case_number": true,
+    "no_names_or_places": true,
+    "all_labels_on_disk": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

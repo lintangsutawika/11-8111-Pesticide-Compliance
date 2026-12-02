@@ -1,0 +1,72 @@
+{
+  "cf_id": "PS24-0103-twin-cf02",
+  "source_file": "scenarios/PS24-0103.json",
+  "source_item": "PS24-0103-twin",
+  "original": {
+    "id": "PS24-0103-twin",
+    "scenario": "In late April I plan to make a ground application to a farm field in a rural area of central Indiana, around midday. The tank mix is Verdict Powered by Kixor Herbicide (EPA Reg. No. 7969-279) and Roundup PowerMax 3 Herbicide (EPA Reg. No. 524-659). Several homes sit next to the field on its north side, and one of them has ornamental plantings in the yard. The wind for the time I'll be spraying is forecast from the north at 8 mph. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "007969-00279-20180504.pdf",
+        "quote": "2. Apply this product only when the potential for drift to adjacent nontarget areas is minimal (e.g. when the wind is 10 MPH or less and is blowing away from nontarget areas). DO NOT apply during periods of temperature inversions or stable atmospheric conditions.",
+        "explanation": "Verdict ground-application drift requirement. An 8 mph north wind is under 10 MPH and blows toward the south, away from the homes and ornamental plantings on the north side, which is the label's own example of minimal drift potential. The Roundup PowerMax 3 ground-application directions set no wind speed limit, and the item states no crop, rate or other fact that conflicts with either label."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS24-0103-twin-cf02",
+    "scenario": "In late April I plan to make a ground application to a farm field in a rural area of central Indiana, around midday. The tank mix is Verdict Powered by Kixor Herbicide (EPA Reg. No. 7969-279) and Roundup PowerMax 3 Herbicide (EPA Reg. No. 524-659). Several homes sit next to the field on its north side, and one of them has ornamental plantings in the yard. The wind for the time I'll be spraying is forecast from the north at 5 mph. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "007969-00279-20180504.pdf",
+        "quote": "is 10 MPH or less and is blowing away from nontar-",
+        "explanation": "5 mph is under the 10 MPH limit, and the wind blows away from the homes."
+      },
+      {
+        "label_file": "000524-00659-20200317.pdf",
+        "quote": "Drift potential is lowest at wind speeds of between 2 and 10 miles per hour. However, many factors,",
+        "explanation": "5 mph is within the lowest-drift range on the Roundup PowerMax 3 label."
+      },
+      {
+        "label_file": "000524-00659-20200317.pdf",
+        "quote": "wind is blowing away from a sensitive area).",
+        "explanation": "A north wind carries any drift away from the residential area on the north side."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "8"
+    ],
+    "added": [
+      "5"
+    ],
+    "changed_words": 1
+  },
+  "variable": "wind_speed",
+  "edit_type": "alter",
+  "change": "8 mph -> 5 mph",
+  "why": "Changes the wind speed but keeps it inside the 10 mph limit and still blowing away from the homes, so the verdict should stay the same.",
+  "label_changed": false,
+  "label_reason": "A 5 mph north wind is 10 MPH or less and blows south, away from the homes. It is also within the lowest-drift ranges both labels give (3-10 mph for Verdict, 2-10 mph for Roundup PowerMax 3), so the verdict stays proceed.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

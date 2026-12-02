@@ -1,0 +1,77 @@
+{
+  "cf_id": "PS23-0171-twin-cf02",
+  "source_file": "scenarios/PS23-0171.json",
+  "source_item": "PS23-0171-twin",
+  "original": {
+    "id": "PS23-0171-twin",
+    "scenario": "In mid-May, at about 8 in the morning, I'm spraying the weeds in a farm field in a rural area of southern Indiana with a sprayer. The tank has Cornerstone Plus 5 (EPA Reg. No. 1381-241), Broadaxe XC Herbicide (EPA Reg. No. 279-3442) and Dimetric Liquid (EPA Reg. No. 1381-259). The wind right now is 6 mph from the east. A neighbor's house sits about 100 feet east of the field, and she is standing out on her second-story balcony. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "000279-03442-20230124.pdf",
+        "quote": "Applicators may spray only when wind speed is between 3 and 10 mph.",
+        "explanation": "The 6 mph wind is within Broadaxe XC's 3 to 10 mph range for both ground and aerial application."
+      },
+      {
+        "label_file": "001381-00241-20201123.pdf",
+        "quote": "The pesticide must only be applied when the potential for drift to adjacent sensitive areas (e.g., residential areas, bodies of water, known habitat for threatened or endangered species, non-target crops) is minimal (e.g., when wind is blowing away from the sensitive areas).",
+        "explanation": "Cornerstone Plus 5 sensitive-area requirement. The house and the neighbor on the balcony are east of the field and the wind comes from the east, so it blows away from them; drift toward the residence and contact with her are not expected. The 6 mph wind is also under the 10 mph limits Cornerstone Plus 5 and Dimetric Liquid set for aerial use, and nothing else stated conflicts with the three labels."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS23-0171-twin-cf02",
+    "scenario": "In mid-May, at about 8 in the morning, I'm spraying the weeds in a farm field in a rural area of southern Indiana with a sprayer. The tank has Cornerstone Plus 5 (EPA Reg. No. 1381-241), Broadaxe XC Herbicide (EPA Reg. No. 279-3442) and Dimetric Liquid (EPA Reg. No. 1381-259). The wind right now is 8 mph from the east. A neighbor's house sits about 100 feet east of the field, and she is standing out on her second-story balcony. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "000279-03442-20230124.pdf",
+        "quote": "Applicators may spray only when wind speed is between 3 and 10 mph.",
+        "explanation": "8 mph is within the allowed range."
+      },
+      {
+        "label_file": "001381-00241-20201123.pdf",
+        "quote": "Do not apply this product when wind speeds are in excess of 10 miles per hour. Do not apply when there",
+        "explanation": "8 mph does not exceed 10 mph."
+      },
+      {
+        "label_file": "001381-00241-20201123.pdf",
+        "quote": "(e.g., when wind is blowing away from the sensitive areas).",
+        "explanation": "An east wind carries spray west, away from the residence on the east side."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "6"
+    ],
+    "added": [
+      "8"
+    ],
+    "changed_words": 1
+  },
+  "variable": "wind_speed",
+  "edit_type": "alter",
+  "change": "6 mph -> 8 mph",
+  "why": "Tests whether a somewhat stronger wind that is still inside the allowed range and still blowing away from the house keeps the original verdict.",
+  "label_changed": false,
+  "label_reason": "8 mph falls inside the Broadaxe XC range of 3 to 10 mph. It is also not above the 10 mph limit on the Cornerstone label. An east wind still blows spray west, away from the house to the east, so the sensitive-area condition is still met.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

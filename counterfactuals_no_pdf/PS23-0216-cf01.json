@@ -1,0 +1,79 @@
+{
+  "cf_id": "PS23-0216-cf01",
+  "source_file": "scenarios/PS23-0216.json",
+  "source_item": "PS23-0216",
+  "original": {
+    "id": "PS23-0216",
+    "scenario": "I'm a certified applicator with a contracting company that sprays highway right-of-way. In early May I'm spraying the roadside along a stretch of U.S. highway in a rural part of east-central Indiana with a tank mix of Method 240SL (EPA Reg. No. 432-1565) and Escort (EPA Reg. No. 432-1549). On the south side of the highway a soybean field runs right up to the roadside shoulder, with a farmstead partway along it. Along this stretch the shoulder slopes down into low areas of the soybean field, so water coming off the shoulder runs into the field. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "000432-01565-20221028.pdf",
+        "quote": "Do not apply this product if site-specific characteristics and conditions exist that could contribute to movement and unintended root zone exposure to desirable trees or vegetation, unless injury or loss can be tolerated.",
+        "explanation": "Method 240SL Important Restrictions. The shoulder drains into low areas of the neighboring soybean field, a site characteristic that can carry the herbicide off the right-of-way to the soybean crop; a farmer's soybeans are not vegetation whose loss can be tolerated, so this application is not allowed."
+      },
+      {
+        "label_file": "000432-01565-20221028.pdf",
+        "quote": "Do not make applications when circumstances favor movement from treatment site.",
+        "explanation": "Runoff from the treated shoulder flowing straight into the soybean field is a circumstance that favors movement from the treatment site."
+      },
+      {
+        "label_file": "000432-01549-20210224.pdf",
+        "quote": "If prevailing local conditions may be expected to result in off-site movement and cause damage to neighboring desirable vegetation or agricultural crops, do not apply ESCORT® XP HERBICIDE.",
+        "explanation": "The Escort label requires a site-specific evaluation of slope and drainage patterns; here the drainage from the shoulder into the adjoining soybean field can be expected to move the product onto a crop it is not labeled for, so Escort must not be applied."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS23-0216-cf01",
+    "scenario": "I'm a certified applicator with a contracting company that sprays highway right-of-way. In early May I'm spraying the roadside along a stretch of U.S. highway in a rural part of east-central Indiana with a tank mix of Method 240SL (EPA Reg. No. 432-1565) and Escort (EPA Reg. No. 432-1549). On the south side of the highway a soybean field runs right up to the roadside shoulder, with a farmstead partway along it. Along this stretch the shoulder slopes down into a roadside ditch that carries water away from the soybean field, so water coming off the shoulder does not reach the field. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "000432-01565-20221028.pdf",
+        "quote": "Do not apply this product if site-specific characteristics and conditions exist that could contribute to movement and unintended root zone exposure to desirable trees or vegetation, unless injury or loss can be tolerated.",
+        "explanation": "Water from the shoulder no longer flows into the soybean field. The site characteristic that could carry product to crop roots is gone."
+      },
+      {
+        "label_file": "000432-01549-20210224.pdf",
+        "quote": "If prevailing local conditions may be expected to result in off-site movement and cause damage to neighboring desirable vegetation or agricultural crops, do not apply ESCORT® XP HERBICIDE.",
+        "explanation": "The described conditions no longer point toward off-site movement into the neighboring crop."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "low areas of",
+      "runs into"
+    ],
+    "added": [
+      "a roadside ditch that carries water away from",
+      "does not reach"
+    ],
+    "changed_words": 11
+  },
+  "variable": "runoff_direction",
+  "edit_type": "alter",
+  "change": "shoulder slopes down into low areas of the soybean field, so water runs into the field -> shoulder slopes down into a roadside ditch that carries water away from the soybean field, so water coming off the shoulder does not reach the field",
+  "why": "Tests whether the possible violation depends on the site-specific runoff path that carries product into the adjacent crop.",
+  "label_changed": true,
+  "label_reason": "The quoted label restrictions apply when site conditions could move product off-site to desirable vegetation or crops. Here runoff drains away from the soybean field. Nothing described favors movement into the crop, so the restriction is not triggered. This assumes the application itself does not contact the field.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

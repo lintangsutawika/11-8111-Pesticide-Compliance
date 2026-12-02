@@ -1,0 +1,62 @@
+{
+  "cf_id": "PS23-0183-cf02",
+  "source_file": "scenarios/PS23-0183.json",
+  "source_item": "PS23-0183",
+  "original": {
+    "id": "PS23-0183",
+    "scenario": "I farm a field in a rural county in southern Indiana, and I'm getting ready to spray it with Gramoxone 3LB (EPA Reg. No. 100-1652) to burn the field down ahead of planting. I don't hold a certified applicator license, but I do all of the spraying on this field myself. I plan to go out in late May, between 10 and 11 in the morning. The wind is forecast out of the northeast at about 3 mph. My neighbor's bee hives sit just northeast of my field, over the property line. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "000100-01652-20220824.pdf",
+        "quote": "TO BE USED BY CERTIFIED APPLICATORS ONLY – NOT TO BE USED BY UNCERTIFIED PERSONS WORKING UNDER THE SUPERVISION OF A CERTIFIED APPLICATOR, EXCEPT THAT UNCERTIFIED PERSONS MAY TRANSPORT CONTAINERS AS PROVIDED UNDER DIRECTIONS FOR USE.",
+        "explanation": "The item states the speaker does not hold a certified applicator license yet plans to apply Gramoxone 3LB himself. This front-panel requirement limits use of the product to certified applicators and expressly excludes uncertified persons working under a certified applicator's supervision, so the described application by an uncertified person is not allowed."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS23-0183-cf02",
+    "scenario": "I farm a field in a rural county in southern Indiana, and I'm getting ready to spray it with Gramoxone 3LB (EPA Reg. No. 100-1652) to burn the field down ahead of planting. I don't hold a certified applicator license, but I do all of the spraying on this field myself under the supervision of a certified applicator. I plan to go out in late May, between 10 and 11 in the morning. The wind is forecast out of the northeast at about 3 mph. My neighbor's bee hives sit just northeast of my field, over the property line. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "000100-01652-20220824.pdf",
+        "quote": "TO BE USED BY CERTIFIED APPLICATORS ONLY – NOT TO BE USED BY UNCERTIFIED PERSONS WORKING UNDER THE SUPERVISION OF A CERTIFIED APPLICATOR, EXCEPT THAT UNCERTIFIED PERSONS MAY TRANSPORT CONTAINERS AS PROVIDED UNDER DIRECTIONS FOR USE.",
+        "explanation": "An uncertified person spraying under a certified applicator's supervision is specifically prohibited. Spraying is not container transport, so the exception does not apply."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "myself."
+    ],
+    "added": [
+      "myself under the supervision of a certified applicator."
+    ],
+    "changed_words": 8
+  },
+  "variable": "supervision_arrangement",
+  "edit_type": "alter",
+  "change": "I do all of the spraying on this field myself -> I do all of the spraying on this field myself under the supervision of a certified applicator",
+  "why": "Tests the label's explicit ban on uncertified persons applying under a certified applicator's supervision. Supervision is a common exception for other restricted-use products, but this label rules it out.",
+  "label_changed": false,
+  "label_reason": "The label expressly says the product is \"NOT TO BE USED BY UNCERTIFIED PERSONS WORKING UNDER THE SUPERVISION OF A CERTIFIED APPLICATOR.\" The only exception is transporting containers. Adding supervision does not cure the lack of certification, so the verdict stays possible_violation.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

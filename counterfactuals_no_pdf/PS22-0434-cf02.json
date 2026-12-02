@@ -1,0 +1,69 @@
+{
+  "cf_id": "PS22-0434-cf02",
+  "source_file": "scenarios/PS22-0434.json",
+  "source_item": "PS22-0434",
+  "original": {
+    "id": "PS22-0434",
+    "scenario": "I farm in a rural part of central Indiana and I'm not a certified applicator. In early May I'm going to do a burndown on one of my fields with a tank mix of Roundup PowerMax (EPA Reg. No. 524-549) at 24 oz and Weedone LV6 EC (EPA Reg. No. 71368-11) at 20 oz. I plan to spray from 4:53 to 5:09 in the afternoon. The forecast is 65°F with a 6 mph wind from the southwest at the start, and the same 65°F and 6 mph southwest wind at the end. On the east side, the field borders a neighbor's home, which has large mature oak, tulip-poplar, walnut and maple trees and some tomato plants. Is this OK under the labels?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "071368-00011-20171128.pdf",
+        "quote": "Do not apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for nontarget species, nontarget crops) within 250 feet downwind.",
+        "explanation": "This is the Wind Speed requirement in the Spray Drift Management section of the Weedone LV6 EC label. A southwest wind carries spray to the northeast, toward the neighbor's home, trees and tomato plants on the east side of the field, so a residential area with nontarget plants is within 250 feet downwind of the field edge. The 6 mph speed is under 15 mph, but the wind-direction condition is not met, so the Weedone LV6 EC in the mix may not be applied."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS22-0434-cf02",
+    "scenario": "I farm in a rural part of central Indiana and I'm not a certified applicator. In early May I'm going to do a burndown on one of my fields with a tank mix of Roundup PowerMax (EPA Reg. No. 524-549) at 24 oz and Weedone LV6 EC (EPA Reg. No. 71368-11) at 20 oz. I plan to spray from 4:53 to 5:09 in the afternoon. The forecast is 65°F with a 10 mph wind from the southwest at the start, and the same 65°F and 10 mph southwest wind at the end. On the east side, the field borders a neighbor's home, which has large mature oak, tulip-poplar, walnut and maple trees and some tomato plants. Is this OK under the labels?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "071368-00011-20171128.pdf",
+        "quote": "Do not apply at wind speeds greater than 15 mph.",
+        "explanation": "10 mph does not exceed the speed limit."
+      },
+      {
+        "label_file": "071368-00011-20171128.pdf",
+        "quote": "Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for nontarget species, nontarget crops) within 250 feet downwind.",
+        "explanation": "The bordering residence, with its trees and tomato plants, lies downwind of the southwest wind and within 250 feet. Application is not allowed under these conditions."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "6",
+      "6"
+    ],
+    "added": [
+      "10",
+      "10"
+    ],
+    "changed_words": 2
+  },
+  "variable": "wind_speed",
+  "edit_type": "alter",
+  "change": "6 mph southwest wind (start and end) -> 10 mph southwest wind (start and end)",
+  "why": "Tests that the verdict stays the same when wind speed rises but stays under 15 mph. The downwind residential problem is unchanged.",
+  "label_changed": false,
+  "label_reason": "A 10 mph wind is still under the 15 mph limit, so the speed itself is not the issue. The southwest wind still carries spray toward the neighbor's home and garden on the bordering east side. That is a residential area within 250 feet downwind, which the Weedone LV6 label prohibits. The verdict does not change.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

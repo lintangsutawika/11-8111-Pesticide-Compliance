@@ -1,0 +1,87 @@
+{
+  "cf_id": "PS22-0296-cf01",
+  "source_file": "scenarios/PS22-0296.json",
+  "source_item": "PS22-0296",
+  "original": {
+    "id": "PS22-0296",
+    "scenario": "I farm in northeastern Indiana and hold a private applicator permit. In mid-June, from about 9:45 to 10:50 in the morning, I'm going to spray a field I farm for weeds with a tank mix of Engenia (EPA Reg. No. 7969-472) and Farm General 41% Glyphosate Grass & Weed Killer (EPA Reg. No. 84009-12), with no other adjuvants in the tank. I plan to spray the whole field out to its edges. The wind is from the north at 8 mph. A field of soybeans that are not dicamba-tolerant borders my field on the east side, two homes on a shared driveway sit between the north ends of the two fields, and there is a wooded area at the south end of my field. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "007969-00472-20220315.pdf",
+        "quote": "For EVERY application of Engenia® herbicide an approved pH Buffering Adjuvant must be included in the spray mixture.",
+        "explanation": "The tank holds only Engenia and the glyphosate product, with no other adjuvants, so the required pH buffering adjuvant is missing from the planned spray mixture."
+      },
+      {
+        "label_file": "007969-00472-20220315.pdf",
+        "quote": "Spray Buffer Requirement: Applicator must always maintain a 240 foot buffer when applying this product from the downwind outer edges of the field (see Hooded Spray Booms section).",
+        "explanation": "With the wind from the north, the south end of the field is the downwind edge. Spraying the whole field out to its edges leaves no 240-foot buffer there, and a wooded area is not among the label's Nonsensitive Crops and Areas (roads, mowed grass, prepared or bare ground, corn and other dicamba-approved crops, building footprints) that may be counted toward the buffer."
+      },
+      {
+        "label_file": "007969-00472-20220315.pdf",
+        "quote": "Apply Engenia only when there is low ­potential for drift to sensitive areas (see ­Definitions). Only apply when the wind is blowing away from adjacent sensitive areas.",
+        "explanation": "The label defines Sensitive Areas as bodies of water and nonresidential, uncultivated areas that may harbor sensitive plant species. The north wind blows straight toward the adjoining wooded area at the south end of the field, not away from it."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS22-0296-cf01",
+    "scenario": "I farm in northeastern Indiana and hold a private applicator permit. In mid-June, from about 9:45 to 10:50 in the morning, I'm going to spray a field I farm for weeds with a tank mix of Engenia (EPA Reg. No. 7969-472) and Farm General 41% Glyphosate Grass & Weed Killer (EPA Reg. No. 84009-12), with no other adjuvants in the tank. I plan to spray the whole field out to its edges. The wind is from the west at 8 mph. A field of soybeans that are not dicamba-tolerant borders my field on the east side, two homes on a shared driveway sit between the north ends of the two fields, and there is a wooded area at the south end of my field. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "007969-00472-20220315.pdf",
+        "quote": "DO NOT apply when wind is blowing in the direction of adjacent sensitive crops or residential areas.",
+        "explanation": "A west wind blows directly toward the adjacent non-dicamba-tolerant soybean field on the east side."
+      },
+      {
+        "label_file": "007969-00472-20220315.pdf",
+        "quote": "Only apply when the wind is blowing away from adjacent sensitive areas.",
+        "explanation": "The wind is blowing toward a sensitive area, not away from it."
+      },
+      {
+        "label_file": "007969-00472-20220315.pdf",
+        "quote": "For EVERY application of Engenia® herbicide an approved pH Buffering Adjuvant must be included in the spray mixture.",
+        "explanation": "The tank has no other adjuvants, so the required pH Buffering Adjuvant is missing."
+      },
+      {
+        "label_file": "007969-00472-20220315.pdf",
+        "quote": "Spray Buffer Requirement: Applicator must always maintain a 240 foot buffer when applying this product from the downwind outer edges of the field (see Hooded Spray Booms section).",
+        "explanation": "Spraying the whole field out to its edges leaves no 240 foot buffer at the downwind east edge."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "north"
+    ],
+    "added": [
+      "west"
+    ],
+    "changed_words": 1
+  },
+  "variable": "wind_direction",
+  "edit_type": "alter",
+  "change": "wind from the north at 8 mph -> wind from the west at 8 mph",
+  "why": "Tests whether a wind shift toward the adjacent non-dicamba-tolerant soybeans adds a third violation while the verdict stays the same. A single-fact change that flips this item to 'proceed' is not possible: the original scenario already has two independent violations (no pH Buffering Adjuvant and no 240 foot downwind buffer), and one edit can fix at most one of them. Both counterfactuals therefore keep the verdict.",
+  "label_changed": false,
+  "label_reason": "The verdict does not change. A west wind blows toward the adjacent non-dicamba-tolerant soybeans to the east, which the label prohibits. The original violations also remain: there is no approved pH Buffering Adjuvant in the tank, and spraying out to the field edges leaves no 240 foot buffer at the downwind (east) edge.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

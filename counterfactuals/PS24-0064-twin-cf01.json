@@ -1,0 +1,74 @@
+{
+  "cf_id": "PS24-0064-twin-cf01",
+  "source_file": "scenarios/PS24-0064.json",
+  "source_item": "PS24-0064-twin",
+  "original": {
+    "id": "PS24-0064-twin",
+    "scenario": "I farm and hold a private applicator license. In late March I plan to spray a herbicide tank mix on a farm field in a rural part of southwestern Indiana: Anthem Maxx (EPA Reg. No. 279-3468) at 3.15 oz/acre, Metribuzin 75WG (EPA Reg. No. 66222-106) at 6.3 oz/acre, 2,4-D LV 6 (EPA Reg. No. 81927-39) at 1.05 pt/acre and Glypex 5 Extra (EPA Reg. No. 93033-1) at 2.15 pt/acre. I'll spray from 7:06 to 7:32 in the evening. Conditions should be about 68°F with a 9 mph wind from the north at the start and 66°F with a 9 mph wind from the north by the end. A neighbor's property borders the field on the north and east sides, with trees, peonies and honeysuckle on it, and the neighbor's home is about 155 feet from the northeast edge of the field. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "081927-00039-20210625.pdf",
+        "quote": "Do not apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors ontarget deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for nontarget species, nontarget crops) within 250 feet downwind.",
+        "explanation": "With a 9 mph north wind, the wind is under 15 mph and blows south, away from the neighbor's home and property on the north and east sides of the field. No sensitive area is stated downwind (south) of the field, so the 2,4-D LV 6 condition is met."
+      },
+      {
+        "label_file": "000279-03468-20200320.pdf",
+        "quote": "DO NOT apply when wind speeds exceed 10 miles per hour at the application site.",
+        "explanation": "The planned wind is 9 mph at both the start and the end, which does not exceed the 10 mph limit in the Anthem Maxx ground boom and aerial drift requirements. The stated rates are within the labels' maximums and no other stated fact conflicts with a binding requirement."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS24-0064-twin-cf01",
+    "scenario": "I farm and hold a private applicator license. In late March I plan to spray a herbicide tank mix on a farm field in a rural part of southwestern Indiana: Anthem Maxx (EPA Reg. No. 279-3468) at 3.15 oz/acre, Metribuzin 75WG (EPA Reg. No. 66222-106) at 6.3 oz/acre, 2,4-D LV 6 (EPA Reg. No. 81927-39) at 1.05 pt/acre and Glypex 5 Extra (EPA Reg. No. 93033-1) at 2.15 pt/acre. I'll spray from 7:06 to 7:32 in the evening. Conditions should be about 68°F with a 12 mph wind from the north at the start and 66°F with a 12 mph wind from the north by the end. A neighbor's property borders the field on the north and east sides, with trees, peonies and honeysuckle on it, and the neighbor's home is about 155 feet from the northeast edge of the field. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "000279-03468-20200320.pdf",
+        "quote": "DO NOT apply when wind speeds exceed 10 miles per hour at the application site.",
+        "explanation": "A 12 mph wind for the whole application is over the 10 mph maximum."
+      },
+      {
+        "label_file": "081927-00039-20210625.pdf",
+        "quote": "Do not apply at wind speeds greater than 15 mph.",
+        "explanation": "The 2,4-D label alone would allow 12 mph, but every product in a tank mix has to be followed, so the stricter Anthem Maxx limit applies."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "9",
+      "9"
+    ],
+    "added": [
+      "12",
+      "12"
+    ],
+    "changed_words": 2
+  },
+  "variable": "wind_speed",
+  "edit_type": "alter",
+  "change": "9 mph wind at start and end -> 12 mph wind at start and end",
+  "why": "Tests the Anthem Maxx 10 mph maximum wind speed, which is stricter than the 15 mph limit on the 2,4-D LV 6 label",
+  "label_changed": true,
+  "label_reason": "A 12 mph wind is still within the 2,4-D LV 6 limit of 15 mph, but it is over the Anthem Maxx limit, which bans application when wind speeds exceed 10 mph. The wind direction still carries spray away from the neighbor.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

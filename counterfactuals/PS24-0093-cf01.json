@@ -1,0 +1,77 @@
+{
+  "cf_id": "PS24-0093-cf01",
+  "source_file": "scenarios/PS24-0093.json",
+  "source_item": "PS24-0093",
+  "original": {
+    "id": "PS24-0093",
+    "scenario": "I'm the applicator for a farm field in a rural area of southern Indiana, and I'm getting ready to make a herbicide application on it in late April. The products going on are Alligare 2,4-D LV 6 (EPA Reg. No. 81927-39), Aquesta FR (EPA Reg. No. 91234-41) and AgSaver Bifenthrin 2EC (EPA Reg. No. 83772-2). The wind for the application is 10 to 12 mph out of the south. A neighbor's home, with ornamental trees and plantings in the yard, borders the field on the north side. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "081927-00039-20210625.pdf",
+        "quote": "Do not apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for nontarget species, nontarget crops) within 250 feet downwind.",
+        "explanation": "Spray Drift Management, Wind Speed section of the 2,4-D label. The 10-12 mph wind is under the 15 mph maximum, but a south wind blows from the field toward the neighbor's home, which borders the field on the north. A residential area with ornamental plantings directly adjacent and downwind is a sensitive area within 250 feet downwind, so the application as described goes against this binding 'only apply' condition."
+      },
+      {
+        "label_file": "081927-00039-20210625.pdf",
+        "quote": "Do not apply under circumstances where spray drift may occur to food, forage, or other plantings that might be damaged or crops thereof rendered unfit for sale, use or consumption. Susceptible crops include, but are not limited to, cotton, okra, flowers, grapes (in growing stage), fruit trees (foliage), soybeans (vegetative stage), ornamentals, sunflowers, tomatoes, beans, and other vegetables, or tobacco.",
+        "explanation": "Susceptible Plants section of the 2,4-D label. Ornamentals are listed as susceptible; with a 10-12 mph wind blowing straight from the field toward the neighbor's ornamental trees and plantings on the north side, spray drift onto them may occur."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS24-0093-cf01",
+    "scenario": "I'm the applicator for a farm field in a rural area of southern Indiana, and I'm getting ready to make a herbicide application on it in late April. The products going on are Alligare 2,4-D LV 6 (EPA Reg. No. 81927-39), Aquesta FR (EPA Reg. No. 91234-41) and AgSaver Bifenthrin 2EC (EPA Reg. No. 83772-2). The wind for the application is 10 to 12 mph out of the north. A neighbor's home, with ornamental trees and plantings in the yard, borders the field on the north side. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "081927-00039-20210625.pdf",
+        "quote": "Do not apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors on-",
+        "explanation": "10 to 12 mph is within the limit, and a north wind moves spray away from the neighbor's home."
+      },
+      {
+        "label_file": "081927-00039-20210625.pdf",
+        "quote": "of water, known habitat for nontarget species, nontarget crops) within 250 feet downwind. If applying a",
+        "explanation": "The residence is now upwind, not downwind, so this restriction does not apply."
+      },
+      {
+        "label_file": "083772-00002-20100127.pdf",
+        "quote": "(approximately 3 to 10 mph). Do not apply when wind velocity exceeds 15 mph. Avoid applications when",
+        "explanation": "The bifenthrin hard limit is 15 mph, and 10 to 12 mph is under it."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "south."
+    ],
+    "added": [
+      "north."
+    ],
+    "changed_words": 1
+  },
+  "variable": "wind_direction",
+  "edit_type": "alter",
+  "change": "wind out of the south -> wind out of the north",
+  "why": "Tests whether the violation depends on the neighbor's home and ornamentals being downwind. With a north wind the home is upwind, so the 250-foot downwind sensitive-area rule and the drift-to-ornamentals rule are no longer triggered.",
+  "label_changed": true,
+  "label_reason": "The 2,4-D label prohibits application only when sensitive areas such as residential areas are within 250 feet downwind or when the wind direction does not favor on-target deposition. A north wind carries spray away from the home on the north side, so the home is upwind. 10 to 12 mph is under both labels' 15 mph limit. The bifenthrin label's 3 to 10 mph range is described as approximate, and its hard limit is 15 mph. Nothing in the scenario puts a sensitive area to the south.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}
