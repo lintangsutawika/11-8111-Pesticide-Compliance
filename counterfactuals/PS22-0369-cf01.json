@@ -1,0 +1,84 @@
+{
+  "cf_id": "PS22-0369-cf01",
+  "source_file": "scenarios/PS22-0369.json",
+  "source_item": "PS22-0369",
+  "original": {
+    "id": "PS22-0369",
+    "scenario": "I'm a certified applicator with an aerial application company, and I'm making a commercial fungicide application to a corn field in a rural county in north-central Indiana. In early August, from about 2:00 to 2:47 in the afternoon, I'll fly AVARIS 2XS (EPA Reg. No. 100-1324-5905) at 10.5 oz per acre onto the corn by airplane. It's about 88°F with a southwest wind at 10 mph at the start, and about 89°F with a west-southwest wind at 9 mph by the end. A home borders the north edge of the field near its northeast corner. It has a pasture and a back yard with children's play equipment and a pool, and the homeowner will be outside on the property while I spray. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "000100-01324-20220104.pdf",
+        "quote": "Do not apply this product in a way that will contact workers or other persons, either directly or through drift.",
+        "explanation": "From the Directions for Use of the Quilt Xcel label (EPA Reg. No. 100-1324, distributed as AVARIS 2XS 100-1324-5905). The plane sprays with a southwest to west-southwest wind, which carries spray north-east from the field straight onto the bordering home where the homeowner is outside, so the application would contact a person through drift."
+      },
+      {
+        "label_file": "000100-01324-20220104.pdf",
+        "quote": "Do not apply in a manner that will result in exposure to humans or animals.",
+        "explanation": "From the Application Instructions. Spraying by air into a wind that blows onto an occupied home yard with play equipment and a pool exposes the person there, which this binding statement forbids."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS22-0369-cf01",
+    "scenario": "I'm a certified applicator with an aerial application company, and I'm making a commercial fungicide application to a corn field in a rural county in north-central Indiana. In early August, from about 2:00 to 2:47 in the afternoon, I'll fly AVARIS 2XS (EPA Reg. No. 100-1324-5905) at 10.5 oz per acre onto the corn by airplane. It's about 88°F with a north wind at 10 mph at the start, and about 89°F with a north-northeast wind at 9 mph by the end. A home borders the north edge of the field near its northeast corner. It has a pasture and a back yard with children's play equipment and a pool, and the homeowner will be outside on the property while I spray. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "000100-01324-20220104.pdf",
+        "quote": "Do not apply this product in a way that will contact workers or other persons, either directly or through drift.",
+        "explanation": "The home is upwind, so drift is not carried toward the homeowner."
+      },
+      {
+        "label_file": "000100-01324-20220104.pdf",
+        "quote": "Do not apply when wind speeds exceed 15 mph at the application site.",
+        "explanation": "Winds of 9-10 mph are below the limit."
+      },
+      {
+        "label_file": "000100-01324-20220104.pdf",
+        "quote": "Drift potential increases at wind speeds. Do not apply at wind speeds below 3",
+        "explanation": "Winds are above the 3 mph minimum."
+      },
+      {
+        "label_file": "000100-01324-20220104.pdf",
+        "quote": "2) Do not apply more than 14 fl oz/A/application of Quilt Xcel Fungicide.",
+        "explanation": "10.5 oz/A is within the per-application cap for corn."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "southwest",
+      "west-southwest"
+    ],
+    "added": [
+      "north",
+      "north-northeast"
+    ],
+    "changed_words": 2
+  },
+  "variable": "wind_direction",
+  "edit_type": "alter",
+  "change": "southwest wind at start / west-southwest wind at end (blowing toward the home on the north edge) -> north wind at start / north-northeast wind at end (blowing away from the home)",
+  "why": "Tests whether the drift and contact concern depends on the wind carrying spray toward the occupied home on the north edge of the field. With winds from the north, drift moves south, away from the house, and every other label condition is still met.",
+  "label_changed": true,
+  "label_reason": "In the original, the southwest wind carried drift north toward the homeowner outside, which conflicts with the bans on contacting persons through drift and on exposing humans. With a north or north-northeast wind, the home is upwind, so drift is not expected to reach the person. Wind speed (9-10 mph) is within the 3-15 mph range. 10.5 fl oz/A is within the 10.5-14 fl oz/A corn rate and the 14 fl oz/A per-application cap. Aerial application is allowed on corn.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

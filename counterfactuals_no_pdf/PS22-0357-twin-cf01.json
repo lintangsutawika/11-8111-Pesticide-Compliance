@@ -1,0 +1,72 @@
+{
+  "cf_id": "PS22-0357-twin-cf01",
+  "source_file": "scenarios/PS22-0357.json",
+  "source_item": "PS22-0357-twin",
+  "original": {
+    "id": "PS22-0357-twin",
+    "scenario": "I'm a certified applicator with an aerial application business, and this is a commercial job: Trivapro (EPA Reg. No. 100-1613) at 13.7 fl oz/acre by aircraft on a corn field in a rural area of east-central Indiana in late July, from 3:07 to 4:15 in the afternoon. I plan to release the spray at 10 feet above the corn canopy. It's about 83°F with a west wind at 10 mph at the start, and 81°F with a west wind at 9 mph by the end. A neighbor's property, with his house and the organic, grass-fed cattle he raises, borders the field on the north side. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "000100-01613-20211215.pdf",
+        "quote": "Do not release spray at a height greater than 10 ft. above the crop canopy, unless a greater application height is necessary for pilot safety.",
+        "explanation": "A 10-foot release height is not greater than the 10 ft limit above the crop canopy for aerial application."
+      },
+      {
+        "label_file": "000100-01613-20211215.pdf",
+        "quote": "Do not apply when wind speeds exceed 15 mph at the application site.",
+        "explanation": "Aerial Applications section: the 10 mph and 9 mph winds are under the 15 mph limit (and not greater than 10 mph, so the stricter boom-length rule does not apply). A west wind blows parallel to the neighbor's property on the north side, not toward it."
+      },
+      {
+        "label_file": "000100-01613-20211215.pdf",
+        "quote": "Maximum Single Application Rate: 13.7 fl oz/A",
+        "explanation": "Section 7.4 Corn (except sweet), which allows application by air: 13.7 fl oz/acre is at the maximum single application rate, not above it."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS22-0357-twin-cf01",
+    "scenario": "I'm a certified applicator with an aerial application business, and this is a commercial job: Trivapro (EPA Reg. No. 100-1613) at 13.7 fl oz/acre by aircraft on a corn field in a rural area of east-central Indiana in late July, from 3:07 to 4:15 in the afternoon. I plan to release the spray at 14 feet above the corn canopy. It's about 83°F with a west wind at 10 mph at the start, and 81°F with a west wind at 9 mph by the end. A neighbor's property, with his house and the organic, grass-fed cattle he raises, borders the field on the north side. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "000100-01613-20211215.pdf",
+        "quote": "Do not release spray at a height greater than 10 ft. above the crop canopy, unless a greater application height is necessary for pilot safety.",
+        "explanation": "The planned 14 ft release height is greater than 10 ft, and the scenario states no pilot-safety need."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "10"
+    ],
+    "added": [
+      "14"
+    ],
+    "changed_words": 1
+  },
+  "variable": "release_height",
+  "edit_type": "alter",
+  "change": "release height 10 feet above the corn canopy -> 14 feet above the corn canopy",
+  "why": "Tests the label's maximum aerial release height. The new height exceeds the 10 ft limit, and the scenario gives no pilot-safety reason that would permit a greater height.",
+  "label_changed": true,
+  "label_reason": "The verdict changes. The label prohibits releasing spray more than 10 ft above the crop canopy unless a greater height is necessary for pilot safety. A 14 ft release height exceeds that limit, and no pilot-safety need is described. The rate (13.7 fl oz/A) and the winds (10 and 9 mph) still comply.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

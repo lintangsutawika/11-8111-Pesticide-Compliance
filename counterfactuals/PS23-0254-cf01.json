@@ -1,0 +1,77 @@
+{
+  "cf_id": "PS23-0254-cf01",
+  "source_file": "scenarios/PS23-0254.json",
+  "source_item": "PS23-0254",
+  "original": {
+    "id": "PS23-0254",
+    "scenario": "I'm a certified commercial applicator with an aerial application company, and a farmer has hired us to treat his corn field in a rural area of west-central Indiana. In early July, from 5:00 to 5:30 in the afternoon, I'm flying on a tank mix of HERO (EPA Reg. No. 279-3315) at 5 oz/A and Miravis Neo (EPA Reg. No. 100-1605) at 13.7 oz/A, with the adjuvant MasterLock at 4 oz/A. It's around 80°F, and the wind is about 2 mph out of the west-northwest. A neighbor's property with organic gardens, fruit trees and blueberry bushes borders the field on the west side; the blueberries are about 20 feet from the property line and about 30 feet from the first row of corn. I'll leave an unsprayed strip half a pass wide along the east side of his property and another along its north side. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "000100-01605-20230427.pdf",
+        "quote": "DO NOT apply at wind speeds below 3 mph.",
+        "explanation": "Miravis Neo spray drift management (applies to aerial and ground use). The planned wind of about 2 mph is below the 3 mph minimum, so flying the Miravis Neo mix now goes against the label, even though the wind is from the west-northwest and away from the neighbor's gardens."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS23-0254-cf01",
+    "scenario": "I'm a certified commercial applicator with an aerial application company, and a farmer has hired us to treat his corn field in a rural area of west-central Indiana. In early July, from 5:00 to 5:30 in the afternoon, I'm flying on a tank mix of HERO (EPA Reg. No. 279-3315) at 5 oz/A and Miravis Neo (EPA Reg. No. 100-1605) at 13.7 oz/A, with the adjuvant MasterLock at 4 oz/A. It's around 80°F, and the wind is about 6 mph out of the west-northwest. A neighbor's property with organic gardens, fruit trees and blueberry bushes borders the field on the west side; the blueberries are about 20 feet from the property line and about 30 feet from the first row of corn. I'll leave an unsprayed strip half a pass wide along the east side of his property and another along its north side. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "000100-01605-20230427.pdf",
+        "quote": "DO NOT apply at wind speeds below 3 mph.",
+        "explanation": "6 mph is above the minimum wind speed."
+      },
+      {
+        "label_file": "000100-01605-20230427.pdf",
+        "quote": "DO NOT apply when the wind speed is greater than 10 mph or during periods of temperature inversions.",
+        "explanation": "6 mph is under the 10 mph maximum."
+      },
+      {
+        "label_file": "000279-03315-20211119.pdf",
+        "quote": "Do not apply when wind speeds exceed 15 mph at the application site.",
+        "explanation": "6 mph is well under the HERO maximum."
+      },
+      {
+        "label_file": "000279-03315-20211119.pdf",
+        "quote": "If the wind speed is 10 mph or less, applicators must use ½ swath displacement upwind at the downwind edge of the",
+        "explanation": "The half-pass unsprayed strips appear to meet the ½ swath displacement requirement."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "2"
+    ],
+    "added": [
+      "6"
+    ],
+    "changed_words": 1
+  },
+  "variable": "wind_speed",
+  "edit_type": "alter",
+  "change": "about 2 mph -> about 6 mph",
+  "why": "Checks whether moving the wind speed into the allowed range for both labels (at least 3 mph and no more than 10 mph) clears the only problem in the original scenario. A west-northwest wind blows away from the neighbor's property to the west.",
+  "label_changed": true,
+  "label_reason": "At 6 mph the wind is above the Miravis Neo aerial minimum of 3 mph and below both the Miravis Neo 10 mph maximum and the HERO 15 mph maximum. At 10 mph or less, HERO and Miravis Neo both require ½ swath displacement at the downwind edge, and the planned half-pass unsprayed strips appear to cover that. A west-northwest wind carries spray east, away from the neighbor's gardens and blueberries to the west. A late-afternoon application in a 6 mph wind does not suggest a temperature inversion.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

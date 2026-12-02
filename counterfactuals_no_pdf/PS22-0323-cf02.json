@@ -1,0 +1,67 @@
+{
+  "cf_id": "PS22-0323-cf02",
+  "source_file": "scenarios/PS22-0323.json",
+  "source_item": "PS22-0323",
+  "original": {
+    "id": "PS22-0323",
+    "scenario": "I'm a certified applicator with a licensed pesticide business, and today in mid-July I'm spraying several corn fields for a grower by helicopter with Trivapro fungicide (EPA Reg. No. 100-1613). The next one is a corn field in a rural area of northern Indiana that sits on the southwest corner of an intersection of two county roads. The wind is from the west-southwest at 8 mph, blowing toward the intersection. A worker is up a ladder on a utility pole at that intersection, at the field's northeast corner, installing fiber-optic cable, with his truck and trailer parked along the road next to the pole. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "000100-01613-20211215.pdf",
+        "quote": "Do not apply this product in a way that will contact workers or other persons, either directly or through drift. Only protected handlers may be in the area during application.",
+        "explanation": "The Trivapro label (December 2021 version, in force in July 2022) forbids applying in a way that will contact workers or other persons through drift and allows only protected handlers in the area. A cable worker on a ladder at the field's corner is a person who is not a handler, and the 8 mph west-southwest wind blows from the field toward him during the helicopter application."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS22-0323-cf02",
+    "scenario": "I'm a certified applicator with a licensed pesticide business, and today in mid-July I'm spraying several corn fields for a grower by helicopter with Trivapro fungicide (EPA Reg. No. 100-1613). The next one is a corn field in a rural area of northern Indiana that sits on the southwest corner of an intersection of two county roads. The wind is from the west-southwest at 12 mph, blowing toward the intersection. A worker is up a ladder on a utility pole at that intersection, at the field's northeast corner, installing fiber-optic cable, with his truck and trailer parked along the road next to the pole. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "000100-01613-20211215.pdf",
+        "quote": "Do not apply this product in a way that will contact workers or other persons, either directly or through drift. Only protected handlers may be in the area during application.",
+        "explanation": "The wind carries spray toward the unprotected utility worker at the field's northeast corner, so drift could contact him."
+      },
+      {
+        "label_file": "000100-01613-20211215.pdf",
+        "quote": "Do not apply when wind speeds exceed 15 mph at the application site.",
+        "explanation": "12 mph does not exceed the limit, so wind speed alone is not the problem. The violation stems from drift toward the worker."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "8"
+    ],
+    "added": [
+      "12"
+    ],
+    "changed_words": 1
+  },
+  "variable": "wind_speed",
+  "edit_type": "alter",
+  "change": "8 mph -> 12 mph",
+  "why": "Tests that a higher wind speed that is still under the 15 mph limit does not change the verdict, because the violation comes from drift toward the worker, not from the wind-speed cap.",
+  "label_changed": false,
+  "label_reason": "The 12 mph wind is still within the 15 mph limit, but it is blowing directly toward the worker at the field's corner. Drift could contact him, and he is not a protected handler, so the label's drift and worker-contact restriction is still at issue.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

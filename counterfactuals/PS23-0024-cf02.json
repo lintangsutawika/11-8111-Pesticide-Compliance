@@ -1,0 +1,74 @@
+{
+  "cf_id": "PS23-0024-cf02",
+  "source_file": "scenarios/PS23-0024.json",
+  "source_item": "PS23-0024",
+  "original": {
+    "id": "PS23-0024",
+    "scenario": "I'm an applicator with a pest control company, and today in late November I'm doing seven pest control applications at homes in a residential subdivision in south-central Indiana. I'm using Tandem (EPA Reg. No. 100-1437), Bifen I/T (EPA Reg. No. 53883-118) and Bifen L/P (EPA Reg. No. 53883-124), and I carry a backpack sprayer for the job. Around 4 in the afternoon, between stops, I'll park at the end of a cul-de-sac, rinse out my drinking cup with water and pour that rinse water down the storm drain there, then fill my backpack sprayer with water from the 50-gallon water tank in the back of my vehicle. Is this OK under the labels?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "000100-01437-20201207.pdf",
+        "quote": "To protect the environment, do not allow pesticide to enter or run off into storm drains, drainage ditches, gutters, or surface waters.",
+        "explanation": "The only thing poured into the storm drain is the water used to rinse a drinking cup; no Tandem, spray mixture or rinsate from the sprayer goes into the drain, so this prohibition is not broken. Filling the backpack sprayer with plain water from the vehicle tank puts nothing in the drain."
+      },
+      {
+        "label_file": "053883-00118-20180222.pdf",
+        "quote": "PESTICIDE DISPOSAl: Pesticide, spray mixture or rinse water that cannot be used according to label instructions must be disposed of at or by an approved waste disposal facility.",
+        "explanation": "The plan disposes of no Bifen I/T, spray mixture or sprayer rinse water at the storm drain, so the disposal requirement is not engaged."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS23-0024-cf02",
+    "scenario": "I'm an applicator with a pest control company, and today in late November I'm doing seven pest control applications at homes in a residential subdivision in south-central Indiana. I'm using Tandem (EPA Reg. No. 100-1437), Bifen I/T (EPA Reg. No. 53883-118) and Bifen L/P (EPA Reg. No. 53883-124), and I carry a backpack sprayer for the job. Around 4 in the afternoon, between stops, I'll park at the end of a cul-de-sac, rinse out my drinking cup with water and pour that rinse water into the curbside gutter there, then fill my backpack sprayer with water from the 50-gallon water tank in the back of my vehicle. Is this OK under the labels?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "000100-01437-20201207.pdf",
+        "quote": "To protect the environment, do not allow pesticide to enter or run off into storm drains,\ndrainage ditches, gutters, or surface waters.",
+        "explanation": "This rule applies to pesticide. Rinse water from a drinking cup is not pesticide."
+      },
+      {
+        "label_file": "053883-00118-20180222.pdf",
+        "quote": "PESTICIDE DISPOSAl: Pesticide, spray mixture or rinse water that cannot be used according to label\ninstructions must be disposed of at or by an approved waste disposal facility.",
+        "explanation": "This disposal rule covers pesticide, spray mixture and equipment rinse water. It does not cover water rinsed from a personal drinking cup."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "down",
+      "storm drain"
+    ],
+    "added": [
+      "into",
+      "curbside gutter"
+    ],
+    "changed_words": 3
+  },
+  "variable": "disposal_location",
+  "edit_type": "alter",
+  "change": "pour that rinse water down the storm drain -> pour that rinse water into the curbside gutter",
+  "why": "Tests that dumping plain water from a drinking cup into a gutter is still not covered by the pesticide drain and gutter rules, because the water has no pesticide in it.",
+  "label_changed": false,
+  "label_reason": "The labels only bar pesticide from entering gutters and storm drains. Rinse water from a drinking cup has no pesticide in it, so the rule is not triggered. Filling the sprayer with clean water from the vehicle tank also breaks no rule.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

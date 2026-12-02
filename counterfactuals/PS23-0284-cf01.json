@@ -1,0 +1,82 @@
+{
+  "cf_id": "PS23-0284-cf01",
+  "source_file": "scenarios/PS23-0284.json",
+  "source_item": "PS23-0284",
+  "original": {
+    "id": "PS23-0284",
+    "scenario": "In mid-July, around 1 in the afternoon, I'm spraying the weeds in a soybean field in a rural area of central Indiana. The tank mix is Roundup PowerMax 3 (EPA Reg. No. 524-659), Enlist Duo (EPA Reg. No. 62719-649), Warrant Herbicide (EPA Reg. No. 524-591) and Section Three Herbicide (EPA Reg. No. 66330-414), and the soybeans are an Enlist variety. The wind is about 5 mph from the north-northwest. A neighbor's property with fruit trees, flowers and garden plants borders the field on the north side. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "062719-00649-20220329.pdf",
+        "quote": "Do not apply at wind speeds greater than 15 mph. Wind speeds can vary during application. For best results apply when wind speeds are between 3 and 10 mph.",
+        "explanation": "Enlist Duo, the most restrictive product in the mix, allows up to 15 mph; the stated 5 mph wind is within that and inside the advised 3 to 10 mph range."
+      },
+      {
+        "label_file": "062719-00649-20220329.pdf",
+        "quote": "No application swath can be initiated in, or into an area that is within 30 feet of a sensitive area if the wind direction is towards the sensitive area.",
+        "explanation": "Part of Enlist Duo's 30 foot downwind buffer requirement. The wind blows from the north-northwest, from the neighbor's property toward the field, so the property with the fruit trees and garden is upwind and the downwind buffer requirement does not apply toward it."
+      },
+      {
+        "label_file": "062719-00649-20220329.pdf",
+        "quote": "These directions are for use with soybeans containing the Enlist trait.",
+        "explanation": "The soybeans are an Enlist variety, so in-crop Enlist Duo use in the soybean field is a labeled use; Roundup PowerMax 3, Warrant and Section Three are soybean herbicides, and nothing else stated breaks any of the four labels."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS23-0284-cf01",
+    "scenario": "In mid-July, around 1 in the afternoon, I'm spraying the weeds in a soybean field in a rural area of central Indiana. The tank mix is Roundup PowerMax 3 (EPA Reg. No. 524-659), Enlist Duo (EPA Reg. No. 62719-649), Warrant Herbicide (EPA Reg. No. 524-591) and Section Three Herbicide (EPA Reg. No. 66330-414), and the soybeans are an Enlist variety. The wind is about 5 mph from the south-southeast. A neighbor's property with fruit trees, flowers and garden plants borders the field on the north side. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "062719-00649-20220329.pdf",
+        "quote": "Applicator must maintain a 30 foot downwind in field buffer (in the direction in which the wind is blowing)",
+        "explanation": "The neighbor's property is now downwind, so a 30 ft in-field buffer is required next to it."
+      },
+      {
+        "label_file": "062719-00649-20220329.pdf",
+        "quote": "No application swath can be initiated in, or into an area that is within 30 feet of a sensitive area if",
+        "explanation": "Swaths near the north border cannot be started while the wind blows toward the neighbor's garden and fruit trees."
+      },
+      {
+        "label_file": "062719-00649-20220329.pdf",
+        "quote": "the wind direction is towards the sensitive area.",
+        "explanation": "This condition is now met, because the wind blows north toward the neighbor."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "north-northwest."
+    ],
+    "added": [
+      "south-southeast."
+    ],
+    "changed_words": 1
+  },
+  "variable": "wind_direction",
+  "edit_type": "alter",
+  "change": "wind from the north-northwest -> wind from the south-southeast",
+  "why": "Tests whether the applicator notices that the wind now blows toward the neighbor's fruit trees, flowers and garden plants on the north side, which brings in the Enlist Duo 30-foot downwind buffer requirement.",
+  "label_changed": true,
+  "label_reason": "A wind from the south-southeast blows north, toward the neighbor's residential property. That property is a sensitive area and none of the listed exceptions (roads, planted ag fields, prepared fields, structures) covers it. Enlist Duo requires a 30 foot downwind in-field buffer and does not allow a swath to start within 30 feet of a sensitive area when the wind is blowing toward it. The scenario mentions no buffer, so spraying up to the north border would go against the label.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

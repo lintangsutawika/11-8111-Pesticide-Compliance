@@ -1,0 +1,77 @@
+{
+  "cf_id": "PS24-0136-cf02",
+  "source_file": "scenarios/PS24-0136.json",
+  "source_item": "PS24-0136",
+  "original": {
+    "id": "PS24-0136",
+    "scenario": "I farm in a rural area of southwestern Indiana and hold a private applicator license. In late April I plan to spray one of our farm fields with a tank mix of Aatrex 4L (EPA Reg. No. 100-497-5905) at 1 quart per acre, AgSaver Glyphosate (EPA Reg. No. 83772-8) at 1 quart per acre and Barrage HF (EPA Reg. No. 5905-529) at 1 pint per acre. The job should run from about 11:30 to 11:45 in the morning. The forecast for that window is about 60°F with a west wind of 3 mph at the start and the same at the end. A neighbor's property, with her house, trees and native plantings, lies to the north of the field. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "005905-00529-20210421.pdf",
+        "quote": "Do not apply at wind speeds great than 15 mph. Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for nontarget species, nontarget crops) within 250 feed downwind.",
+        "explanation": "Barrage HF (Spray Drift Management, Wind Speed): the planned 3 mph wind is under the 15 mph maximum, and a west wind carries spray east, so the neighbor's house, trees and native plantings to the north of the field are not downwind. The wind requirement for Barrage HF is met."
+      },
+      {
+        "label_file": "000100-00497-20211110.pdf",
+        "quote": "Do not apply when wind speeds exceed 10 miles per hour at the application site.",
+        "explanation": "Aatrex 4L (Mandatory Spray Drift Management, ground boom and boomless ground applications; the aerial limit is 15 mph): the planned 3 mph wind is within even the stricter ground limit, so the Aatrex wind limit is met. The stated rates (1 quart per acre of Aatrex 4L and AgSaver, 1 pint per acre of Barrage HF) are ordinary use rates and no other stated fact goes against a binding requirement."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS24-0136-cf02",
+    "scenario": "I farm in a rural area of southwestern Indiana and hold a private applicator license. In late April I plan to spray one of our farm fields with a tank mix of Aatrex 4L (EPA Reg. No. 100-497-5905) at 1 quart per acre, AgSaver Glyphosate (EPA Reg. No. 83772-8) at 1 quart per acre and Barrage HF (EPA Reg. No. 5905-529) at 1 pint per acre. The job should run from about 11:30 to 11:45 in the morning. The forecast for that window is about 60°F with a west wind of 6 mph at the start and the same at the end. A neighbor's property, with her house, trees and native plantings, lies to the north of the field. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "000100-00497-20211110.pdf",
+        "quote": "Do not apply when wind speeds exceed 10 miles per hour at the application\n site.",
+        "explanation": "6 mph does not exceed 10 mph."
+      },
+      {
+        "label_file": "005905-00529-20210421.pdf",
+        "quote": "Do not apply at wind speeds great than 15 mph.",
+        "explanation": "6 mph is well under 15 mph."
+      },
+      {
+        "label_file": "005905-00529-20210421.pdf",
+        "quote": "If applying at wind speeds less than 3 mph, the applicator must determine if: a) conditions of temperature inversion exist,\nor b) stable atmospheric conditions exist at or below nozzle height.",
+        "explanation": "At 6 mph, the wind is not below the 3 mph point that requires an inversion check."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "3"
+    ],
+    "added": [
+      "6"
+    ],
+    "changed_words": 1
+  },
+  "variable": "wind_speed",
+  "edit_type": "alter",
+  "change": "west wind of 3 mph -> west wind of 6 mph",
+  "why": "Tests whether a moderate increase in wind speed still stays within every label's wind limit, with the wind still blowing away from the neighbor.",
+  "label_changed": false,
+  "label_reason": "6 mph is below the Aatrex ground-application limit of 10 mph and the Barrage HF limit of 15 mph. It is also at least 3 mph, so the Barrage HF temperature-inversion check is not triggered. A west wind blows east, so the neighbor to the north is not downwind.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

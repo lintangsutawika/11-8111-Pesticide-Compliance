@@ -1,0 +1,77 @@
+{
+  "cf_id": "PS23-0327-twin-cf02",
+  "source_file": "scenarios/PS23-0327.json",
+  "source_item": "PS23-0327-twin",
+  "original": {
+    "id": "PS23-0327-twin",
+    "scenario": "I'm one of two certified applicators with an aquatic vegetation control company that holds a state contract for this work, and we're treating a lake in northeastern Indiana. The state's aquatic invasive species coordinator sends us the treatment plan. In mid-September we're treating three designated areas of the lake, including the open water along the south side, to control invasive algae; the lake has starry stonewort. The tank mix is Cutrine Ultra (EPA Reg. No. 67690-98) at 1.2 parts per million copper and Hydrothol 191 (EPA Reg. No. 70506-175) at 0.045 parts per million endothall. Homes with seawalls and piers line the south shore, and bass, bluegill and minnows are swimming in the shallow water around the piers. Is this OK under the labels?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "008959-00053-20170223.pdf",
+        "quote": "Application rates must not result in excess of 1.0 ppm copper concentration within treated water.",
+        "explanation": "The plan calls for Cutrine Ultra at 1.2 ppm copper in the treated water. This binding limit closes the label's rate chart for aquatic plant control, and the algaecide directions (Table 1) also stop at 1.0 ppm, so no use on the label allows 1.2 ppm copper."
+      },
+      {
+        "label_file": "008959-00053-20170223.pdf",
+        "quote": "Benthic           0.4      0.7       1.0",
+        "explanation": "Table 1 (Copper Concentration) tops out at 1.0 ppm copper even for high-density bottom-growing algae such as Chara and Nitella; no algae form or density on the label calls for 1.2 ppm."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS23-0327-twin-cf02",
+    "scenario": "I'm one of two certified applicators with an aquatic vegetation control company that holds a state contract for this work, and we're treating a lake in northeastern Indiana. The state's aquatic invasive species coordinator sends us the treatment plan. In mid-September we're treating three designated areas of the lake, including the open water along the south side, to control invasive algae; the lake has starry stonewort. The tank mix is Cutrine Ultra (EPA Reg. No. 67690-98) at 1.2 parts per million copper and Hydrothol 191 (EPA Reg. No. 70506-175) at 0.2 parts per million endothall. Homes with seawalls and piers line the south shore, and bass, bluegill and minnows are swimming in the shallow water around the piers. Is this OK under the labels?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "008959-00053-20170223.pdf",
+        "quote": "Application rates must not result in excess of 1.0 ppm copper concentration within treated water.",
+        "explanation": "1.2 ppm copper goes over the 1.0 ppm maximum."
+      },
+      {
+        "label_file": "070506-00175-20221018.pdf",
+        "quote": "Generally, rates of 0.05 to 0.3 ppm",
+        "explanation": "0.2 ppm endothall is within the usual algae rate range, so the Hydrothol part of the plan is allowed."
+      },
+      {
+        "label_file": "070506-00175-20221018.pdf",
+        "quote": "Do not treat more than 10% of the area at one time with doses in excess of 1 ppm in slow moving or quiescent waters.",
+        "explanation": "0.2 ppm endothall is below 1 ppm, so this area limit does not apply."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "0.045"
+    ],
+    "added": [
+      "0.2"
+    ],
+    "changed_words": 1
+  },
+  "variable": "endothall_concentration",
+  "edit_type": "alter",
+  "change": "Hydrothol 191 at 0.045 parts per million endothall -> 0.2 parts per million endothall",
+  "why": "Changes the endothall rate but keeps it inside Hydrothol's normal algae range. The verdict should stay the same because the copper rate is still too high.",
+  "label_changed": false,
+  "label_reason": "Endothall at 0.2 ppm is within Hydrothol's usual algae range of 0.05 to 0.3 ppm. It is also below the 1 ppm level that triggers the 10%-area limit, so the endothall part is allowed. The Cutrine-Ultra rate is still 1.2 ppm copper, which goes over the label's 1.0 ppm maximum in treated water, so the verdict stays a possible violation.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

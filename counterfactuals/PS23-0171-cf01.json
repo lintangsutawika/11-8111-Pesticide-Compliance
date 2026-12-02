@@ -1,0 +1,84 @@
+{
+  "cf_id": "PS23-0171-cf01",
+  "source_file": "scenarios/PS23-0171.json",
+  "source_item": "PS23-0171",
+  "original": {
+    "id": "PS23-0171",
+    "scenario": "In mid-May, at about 8 in the morning, I'm spraying the weeds in a farm field in a rural area of southern Indiana with a sprayer. The tank has Cornerstone Plus 5 (EPA Reg. No. 1381-241), Broadaxe XC Herbicide (EPA Reg. No. 279-3442) and Dimetric Liquid (EPA Reg. No. 1381-259). The air is calm right now, with a wind speed of 0 mph. A neighbor's house sits about 100 feet east of the field, and she is standing out on her second-story balcony. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "000279-03442-20230124.pdf",
+        "quote": "Applicators may spray only when wind speed is between 3 and 10 mph.",
+        "explanation": "This Broadaxe XC requirement appears under both the Aerial and the Ground Boom mandatory spray drift sections, so it applies whatever sprayer is used. The wind at the planned time is 0 mph, below the 3 mph minimum, so spraying Broadaxe XC now goes against its label."
+      },
+      {
+        "label_file": "000279-03442-20230124.pdf",
+        "quote": "Do not apply this product in a way that will contact workers or other persons, either directly or through drift.",
+        "explanation": "In calm air the spray can hang and move in any direction, and the neighbor is outside on her balcony only about 100 feet from the field, so the planned spraying also risks contacting a person through drift."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS23-0171-cf01",
+    "scenario": "In mid-May, at about 8 in the morning, I'm spraying the weeds in a farm field in a rural area of southern Indiana with a sprayer. The tank has Cornerstone Plus 5 (EPA Reg. No. 1381-241), Broadaxe XC Herbicide (EPA Reg. No. 279-3442) and Dimetric Liquid (EPA Reg. No. 1381-259). There's a steady breeze right now, with a wind speed of 6 mph blowing from the east toward the west, away from the house. A neighbor's house sits about 100 feet east of the field, and she is standing out on her second-story balcony. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "000279-03442-20230124.pdf",
+        "quote": "Applicators may spray only when wind speed is between 3 and 10 mph.",
+        "explanation": "6 mph is within the allowed range."
+      },
+      {
+        "label_file": "001381-00241-20201123.pdf",
+        "quote": "Drift potential is lowest between wind speeds of 2 to 10 mph.",
+        "explanation": "6 mph is in the low-drift range and above the 2 mph minimum."
+      },
+      {
+        "label_file": "001381-00241-20201123.pdf",
+        "quote": "The pesticide must only be applied when the potential for drift to adjacent sensitive areas (e.g., residential areas, bodies of water, known habitat for threatened or endangered species, non-target crops) is minimal (e.g., when wind is blowing away from the sensitive areas).",
+        "explanation": "The wind blows west, away from the house to the east."
+      },
+      {
+        "label_file": "000279-03442-20230124.pdf",
+        "quote": "Do not apply this product in a way that will contact workers or other persons, either directly or through drift.",
+        "explanation": "Because the wind carries drift away from the neighbor, she is not expected to be contacted."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "The air is calm",
+      "0 mph."
+    ],
+    "added": [
+      "There's a steady breeze",
+      "6 mph blowing from the east toward the west, away from the house."
+    ],
+    "changed_words": 17
+  },
+  "variable": "wind",
+  "edit_type": "alter",
+  "change": "calm air, wind speed 0 mph -> steady breeze of 6 mph blowing from the east toward the west, away from the neighbor's house",
+  "why": "Tests whether a wind speed inside the label's allowed range, blowing away from the residence, removes the drift violation. Calm air is below Broadaxe XC's 3 mph minimum and Cornerstone Plus's 2 mph minimum.",
+  "label_changed": true,
+  "label_reason": "At 6 mph the wind is within Broadaxe XC's required 3-10 mph range and Cornerstone Plus's 2-10 mph range. It blows away from the residential area to the east, which is the label's own example of minimal drift potential to sensitive areas. Spray should not reach the neighbor, so the rule against contacting other persons is met. Nothing else described goes against the labels.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

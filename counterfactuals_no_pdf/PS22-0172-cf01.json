@@ -1,0 +1,77 @@
+{
+  "cf_id": "PS22-0172-cf01",
+  "source_file": "scenarios/PS22-0172.json",
+  "source_item": "PS22-0172",
+  "original": {
+    "id": "PS22-0172",
+    "scenario": "I'm a registered technician with a farm cooperative, doing a commercial application under my supervisor. In mid-May I'm making a burndown application to a farm field in west-central Indiana that is going to field corn, to kill the existing vegetation. The tank mix per acre is 1.5 qts Resicore (EPA Reg. No. 62719-693), 1 qt Atrazine 4L (EPA Reg. No. 1381-158), 12.8 oz 2,4-D LV6 (EPA Reg. No. 1381-250) and 30 oz Roundup PowerMax 3 (EPA Reg. No. 524-659). I'll spray part of the field one evening from 7:53 to 8:20 PM, with 84°F and an 8 mph wind from the east-southeast, and finish it the next morning from 8:00 to 8:53 AM, with 73°F and an 8 mph wind from the southeast. A woodlot with many kinds of trees borders the field on the south side, along the property line. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "001381-00250-20171213.pdf",
+        "quote": "Do not apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for non-target species, non-target crops) within 250 feet downwind.",
+        "explanation": "Both sessions are at 8 mph, under the 2,4-D LV6 limit of 15 mph. The wind is from the east-southeast and then the southeast, so it carries spray toward the west-northwest and northwest, away from the woodlot on the south side; nothing sensitive is stated downwind."
+      },
+      {
+        "label_file": "001381-00158-20211110.pdf",
+        "quote": "Do not apply when wind speeds exceed 10 miles per hour at the application site.",
+        "explanation": "Atrazine 4L's strictest wind limit (ground boom and boomless ground) is 10 mph; the stated 8 mph wind in both sessions is within it, and within the 15 mph aerial limit as well. Resicore's 15 mph limit is also met."
+      },
+      {
+        "label_file": "001381-00250-20171213.pdf",
+        "quote": "Maximum of 1.42 pts. (1 lb. ae) per acre per application.",
+        "explanation": "For a preplant application ahead of field corn, 2,4-D LV6 allows up to 1.42 pints per acre per application; the planned 12.8 oz (0.8 pint) per acre is within it. Resicore at 1.5 qts is under its 3.25 quarts per acre limit, and the field is going to field corn, the crop Resicore is labeled for."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS22-0172-cf01",
+    "scenario": "I'm a registered technician with a farm cooperative, doing a commercial application under my supervisor. In mid-May I'm making a burndown application to a farm field in west-central Indiana that is going to field corn, to kill the existing vegetation. The tank mix per acre is 1.5 qts Resicore (EPA Reg. No. 62719-693), 1 qt Atrazine 4L (EPA Reg. No. 1381-158), 12.8 oz 2,4-D LV6 (EPA Reg. No. 1381-250) and 30 oz Roundup PowerMax 3 (EPA Reg. No. 524-659). I'll spray part of the field one evening from 7:53 to 8:20 PM, with 84°F and an 8 mph wind from the east-southeast, and finish it the next morning from 8:00 to 8:53 AM, with 73°F and a 12 mph wind from the southeast. A woodlot with many kinds of trees borders the field on the south side, along the property line. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "001381-00158-20211110.pdf",
+        "quote": "Do not apply when wind speeds exceed 10 miles per hour at the application site.",
+        "explanation": "The morning application at 12 mph is above the 10 mph limit for the atrazine in the tank mix."
+      },
+      {
+        "label_file": "062719-00693-20170524.pdf",
+        "quote": "Do not apply when wind velocity exceeds 15 mph.",
+        "explanation": "12 mph meets Resicore's limit. The stricter atrazine limit still controls the tank mix."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "an 8"
+    ],
+    "added": [
+      "a 12"
+    ],
+    "changed_words": 2
+  },
+  "variable": "wind_speed",
+  "edit_type": "alter",
+  "change": "Morning wind speed: 8 mph -> 12 mph",
+  "why": "Tests whether the model applies the strictest wind limit in the mix. 12 mph is within the 15 mph limits on several labels but above the 10 mph limit on the Atrazine 4L label.",
+  "label_changed": true,
+  "label_reason": "The Atrazine 4L label says not to apply when wind speeds exceed 10 mph at the application site. The morning wind of 12 mph is above that limit, even though it is below the 15 mph limits on the Resicore and 2,4-D LV6 labels.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

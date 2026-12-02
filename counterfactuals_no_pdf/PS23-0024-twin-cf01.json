@@ -1,0 +1,72 @@
+{
+  "cf_id": "PS23-0024-twin-cf01",
+  "source_file": "scenarios/PS23-0024.json",
+  "source_item": "PS23-0024-twin",
+  "original": {
+    "id": "PS23-0024-twin",
+    "scenario": "I'm an applicator with a pest control company, and today in late November I'm doing seven pest control applications at homes in a residential subdivision in south-central Indiana. I'm using Tandem (EPA Reg. No. 100-1437), Bifen I/T (EPA Reg. No. 53883-118) and Bifen L/P (EPA Reg. No. 53883-124), and I carry a backpack sprayer for the job. Around 4 in the afternoon, between stops, I'll park at the end of a cul-de-sac, pour what is left in my backpack sprayer down the storm drain there, then fill my backpack sprayer with water from the 50-gallon water tank in the back of my vehicle. Is this OK under the labels?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "000100-01437-20201207.pdf",
+        "quote": "To protect the environment, do not allow pesticide to enter or run off into storm drains, drainage ditches, gutters, or surface waters.",
+        "explanation": "Pouring the leftover contents of the backpack sprayer down the storm drain puts pesticide directly into a storm drain, which this statement forbids."
+      },
+      {
+        "label_file": "053883-00118-20180222.pdf",
+        "quote": "PESTICIDE DISPOSAl: Pesticide, spray mixture or rinse water that cannot be used according to label instructions must be disposed of at or by an approved waste disposal facility.",
+        "explanation": "Leftover spray mixture must be used according to the label or taken to an approved waste disposal facility; dumping it into a storm drain is neither."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS23-0024-twin-cf01",
+    "scenario": "I'm an applicator with a pest control company, and today in late November I'm doing seven pest control applications at homes in a residential subdivision in south-central Indiana. I'm using Tandem (EPA Reg. No. 100-1437), Bifen I/T (EPA Reg. No. 53883-118) and Bifen L/P (EPA Reg. No. 53883-124), and I carry a backpack sprayer for the job. Around 4 in the afternoon, between stops, I'll park at the end of a cul-de-sac, pour what is left in my backpack sprayer into a sealed, labeled container to take to an approved waste disposal facility, then fill my backpack sprayer with water from the 50-gallon water tank in the back of my vehicle. Is this OK under the labels?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "053883-00118-20180222.pdf",
+        "quote": "PESTICIDE DISPOSAl: Pesticide, spray mixture or rinse water that cannot be used according to label instructions must be disposed of at or by an approved waste disposal facility.",
+        "explanation": "The leftover spray mixture is collected and taken to an approved waste disposal facility, which matches this requirement."
+      },
+      {
+        "label_file": "000100-01437-20201207.pdf",
+        "quote": "To protect the environment, do not allow pesticide to enter or run off into storm drains, drainage ditches, gutters, or surface waters.",
+        "explanation": "The mixture is kept in a sealed container and does not enter the storm drain, so this restriction is met."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "down the storm drain there,"
+    ],
+    "added": [
+      "into a sealed, labeled container to take to an approved waste disposal facility,"
+    ],
+    "changed_words": 13
+  },
+  "variable": "disposal_method",
+  "edit_type": "alter",
+  "change": "pour what is left in my backpack sprayer down the storm drain there -> pour what is left in my backpack sprayer into a sealed, labeled container to take to an approved waste disposal facility",
+  "why": "Tests whether the violation comes from where the leftover spray mixture goes. Keeping it out of the storm drain and sending it to an approved waste disposal facility follows the disposal instructions.",
+  "label_changed": true,
+  "label_reason": "The verdict changes. The Bifen I/T label requires spray mixture that cannot be used according to label instructions to be disposed of at or by an approved waste disposal facility, and the new plan does that. No pesticide enters a storm drain, so the Tandem prohibition is not violated.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

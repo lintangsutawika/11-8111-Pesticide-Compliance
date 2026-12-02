@@ -1,0 +1,77 @@
+{
+  "cf_id": "PS22-0369-cf02",
+  "source_file": "scenarios/PS22-0369.json",
+  "source_item": "PS22-0369",
+  "original": {
+    "id": "PS22-0369",
+    "scenario": "I'm a certified applicator with an aerial application company, and I'm making a commercial fungicide application to a corn field in a rural county in north-central Indiana. In early August, from about 2:00 to 2:47 in the afternoon, I'll fly AVARIS 2XS (EPA Reg. No. 100-1324-5905) at 10.5 oz per acre onto the corn by airplane. It's about 88°F with a southwest wind at 10 mph at the start, and about 89°F with a west-southwest wind at 9 mph by the end. A home borders the north edge of the field near its northeast corner. It has a pasture and a back yard with children's play equipment and a pool, and the homeowner will be outside on the property while I spray. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "000100-01324-20220104.pdf",
+        "quote": "Do not apply this product in a way that will contact workers or other persons, either directly or through drift.",
+        "explanation": "From the Directions for Use of the Quilt Xcel label (EPA Reg. No. 100-1324, distributed as AVARIS 2XS 100-1324-5905). The plane sprays with a southwest to west-southwest wind, which carries spray north-east from the field straight onto the bordering home where the homeowner is outside, so the application would contact a person through drift."
+      },
+      {
+        "label_file": "000100-01324-20220104.pdf",
+        "quote": "Do not apply in a manner that will result in exposure to humans or animals.",
+        "explanation": "From the Application Instructions. Spraying by air into a wind that blows onto an occupied home yard with play equipment and a pool exposes the person there, which this binding statement forbids."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS22-0369-cf02",
+    "scenario": "I'm a certified applicator with an aerial application company, and I'm making a commercial fungicide application to a corn field in a rural county in north-central Indiana. In early August, from about 2:00 to 2:47 in the afternoon, I'll fly AVARIS 2XS (EPA Reg. No. 100-1324-5905) at 10.5 oz per acre onto the corn by airplane. It's about 88°F with a southwest wind at 13 mph at the start, and about 89°F with a west-southwest wind at 9 mph by the end. A home borders the north edge of the field near its northeast corner. It has a pasture and a back yard with children's play equipment and a pool, and the homeowner will be outside on the property while I spray. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "000100-01324-20220104.pdf",
+        "quote": "Do not apply this product in a way that will contact workers or other persons, either directly or through drift.",
+        "explanation": "Downwind drift could reach the homeowner, who will be outside on the adjacent property."
+      },
+      {
+        "label_file": "000100-01324-20220104.pdf",
+        "quote": "Do not apply in a manner that will result in exposure to humans or animals.",
+        "explanation": "The downwind home has a person outdoors and a pasture, so exposure to humans or animals is possible."
+      },
+      {
+        "label_file": "000100-01324-20220104.pdf",
+        "quote": "Do not apply when wind speeds exceed 15 mph at the application site.",
+        "explanation": "A 13 mph wind does not exceed this limit, so the verdict rests on the drift restrictions."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "10"
+    ],
+    "added": [
+      "13"
+    ],
+    "changed_words": 1
+  },
+  "variable": "wind_speed",
+  "edit_type": "alter",
+  "change": "southwest wind at 10 mph at start -> southwest wind at 13 mph at start",
+  "why": "Tests that raising the wind speed while staying under the 15 mph cap does not cure the problem. The wind still carries drift toward the occupied home.",
+  "label_changed": false,
+  "label_reason": "A 13 mph wind is still under the 15 mph limit, so the wind-speed rule is not the issue. However, southwest and west-southwest winds still carry aerial drift toward the home on the north edge near the northeast corner. The homeowner is outside and there is a pasture, which risks contact with a person or animals through drift.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

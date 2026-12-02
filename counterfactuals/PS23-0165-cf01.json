@@ -1,0 +1,87 @@
+{
+  "cf_id": "PS23-0165-cf01",
+  "source_file": "scenarios/PS23-0165.json",
+  "source_item": "PS23-0165",
+  "original": {
+    "id": "PS23-0165",
+    "scenario": "I'm a farmer and a certified applicator. In early May, from 6:00 to 6:35 in the evening, I plan to spray one of our farm fields in a rural area of northwest Indiana with a tank mix of Degree Extra (EPA Reg. No. 524-511), Incinerate (EPA Reg. No. 100-1131-1381), 2,4-D LV6 (EPA Reg. No. 1381-250) and Roundup Powermax (EPA Reg. No. 524-659), with AMS, Interlock and Superb Crop Oil added. The wind is forecast from the north at 3 mph at the start and 5 mph by the end. Across the street on the south side of the field there is a house with a front yard and ornamental plants. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "000100-01131-20180313.pdf",
+        "quote": "The pesticide must only be applied when the potential for drift to adjacent sensitive areas (e.g., residential areas, bodies of water, known habitat for threatened or endangered species, non-target crops) is minimal (e.g. when wind is blowing away from the sensitive areas).",
+        "explanation": "The Incinerate label (mesotrione; Callisto label text) allows application only when drift potential to adjacent residential areas is minimal. A north wind blows from the field straight toward the house and yard across the street to the south, so the potential for drift to that residence is not minimal."
+      },
+      {
+        "label_file": "000524-00511-20211110.pdf",
+        "quote": "Do not apply when winds are gusty or in excess of 5 miles per hour or when other conditions, including lesser wind velocities, will allow drift to occur.",
+        "explanation": "This governs Degree Extra tank mixes with Roundup and 2,4-D for emerged weeds, which is the stated mix. Even at 3 to 5 mph, a wind blowing from the field toward the house and ornamentals is a condition that will allow drift to occur."
+      },
+      {
+        "label_file": "001381-00250-20171213.pdf",
+        "quote": "Do not apply under circumstances where spray drift may occur to food, forage, or other plantings that might be damaged or crops thereof rendered unfit for sale, use or consumption.",
+        "explanation": "The ornamental plants across the street lie directly downwind of the field in a north wind, so spray drift of the 2,4-D LV6 may occur to plantings that might be damaged (the label lists ornamentals among susceptible plants)."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS23-0165-cf01",
+    "scenario": "I'm a farmer and a certified applicator. In early May, from 6:00 to 6:35 in the evening, I plan to spray one of our farm fields in a rural area of northwest Indiana with a tank mix of Degree Extra (EPA Reg. No. 524-511), Incinerate (EPA Reg. No. 100-1131-1381), 2,4-D LV6 (EPA Reg. No. 1381-250) and Roundup Powermax (EPA Reg. No. 524-659), with AMS, Interlock and Superb Crop Oil added. The wind is forecast from the south at 3 mph at the start and 5 mph by the end. Across the street on the south side of the field there is a house with a front yard and ornamental plants. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "000100-01131-20180313.pdf",
+        "quote": "The pesticide must only be applied when the potential for drift to adjacent sensitive areas (e.g., residential areas, bodies of water, known habitat for threatened or endangered species, non-target crops) is minimal (e.g. when wind is blowing away from the sensitive areas).",
+        "explanation": "A south wind blows away from the house on the south side, which is the label's own example of minimal drift potential."
+      },
+      {
+        "label_file": "001381-00250-20171213.pdf",
+        "quote": "Do not apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for non-target species, non-target crops) within 250 feet downwind.",
+        "explanation": "The residential area is now upwind, not downwind, and 3-5 mph is under 15 mph."
+      },
+      {
+        "label_file": "000524-00511-20211110.pdf",
+        "quote": "Do not apply when winds are gusty or in excess of 5 miles per hour or when other conditions, including lesser wind velocities, will allow drift to occur.",
+        "explanation": "The wind peaks at 5 mph, which is not in excess of 5 mph, and it carries spray away from the ornamentals."
+      },
+      {
+        "label_file": "000524-00511-20211110.pdf",
+        "quote": "Do not apply when wind speeds exceed 10 miles per hour at the application site.",
+        "explanation": "The wind stays at or under 5 mph, below this 10 mph limit."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "north"
+    ],
+    "added": [
+      "south"
+    ],
+    "changed_words": 1
+  },
+  "variable": "wind_direction",
+  "edit_type": "alter",
+  "change": "wind forecast from the north -> wind forecast from the south",
+  "why": "Checks whether the verdict flips when the wind blows away from the house and ornamental plants, so the sensitive area is upwind and not downwind.",
+  "label_changed": true,
+  "label_reason": "With a south wind, the spray drifts north, away from the house and ornamentals on the south side. The labels name the wind blowing away from sensitive areas as an acceptable condition. The wind stays between 3 and 5 mph. That is at or under every speed limit: the 5 mph limit on the Roundup-labeled tank mix, the 10 mph limit on Degree Extra and Incinerate, and the 15 mph limit on 2,4-D. It is also at least 3 mph, so the 2,4-D label's inversion check for winds under 3 mph does not apply. The scenario names no sensitive area within 250 feet downwind to the north. Spraying at 6:00-6:35 pm in early May is well before sunset, when the labels say inversions begin to form.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

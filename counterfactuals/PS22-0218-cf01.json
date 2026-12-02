@@ -1,0 +1,82 @@
+{
+  "cf_id": "PS22-0218-cf01",
+  "source_file": "scenarios/PS22-0218.json",
+  "source_item": "PS22-0218",
+  "original": {
+    "id": "PS22-0218",
+    "scenario": "I work for a company that sprays rights-of-way. In early June, around 10 in the morning, we plan to spray the vegetation along a rural right-of-way in central Indiana from our truck, using Roundup Pro (EPA Reg. No. 524-529), Spyder Extra (EPA Reg. No. 228-690), Esplanade 200 SC (EPA Reg. No. 432-1516) and Method 240SL (EPA Reg. No. 432-1565). The forecast is a wind from the south-southwest at 11.5 mph. A cornfield borders the right-of-way on the north side. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "000432-01516-20200615.pdf",
+        "quote": "Only apply this product when the potential for drift to adjacent sensitive areas is minimal (e.g. when wind is blowing away from the sensitive areas).",
+        "explanation": "Under 'Sensitive Areas' the Esplanade 200 SC label defines sensitive areas to include non-labeled agricultural crop areas. The cornfield borders the right-of-way on the north side and the 11.5 mph south-southwest wind blows from the right-of-way straight toward it, so drift potential to the adjacent sensitive area is not minimal and the label does not allow the application."
+      },
+      {
+        "label_file": "000228-00690-20181119.pdf",
+        "quote": "Do not apply when wind speeds exceed 10 mph at the application site.",
+        "explanation": "Spyder Extra's Mandatory Spray Drift section sets this limit for ground boom applications, and the same 10 mph limit for boom-less ground applications. Spraying from the truck in an 11.5 mph wind exceeds it."
+      },
+      {
+        "label_file": "000432-01565-20200928.pdf",
+        "quote": "Do not apply when wind speed is greater than 10 mph.",
+        "explanation": "This sentence is in Method 240SL's 'Ground Applications - Broadcast' directions. A broadcast spray of the right-of-way from the truck in an 11.5 mph wind is above the limit."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS22-0218-cf01",
+    "scenario": "I work for a company that sprays rights-of-way. In early June, around 10 in the morning, we plan to spray the vegetation along a rural right-of-way in central Indiana from our truck, using Roundup Pro (EPA Reg. No. 524-529), Spyder Extra (EPA Reg. No. 228-690), Esplanade 200 SC (EPA Reg. No. 432-1516) and Method 240SL (EPA Reg. No. 432-1565). The forecast is a wind from the south-southwest at 7 mph. A cornfield borders the right-of-way on the north side. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "000432-01516-20200615.pdf",
+        "quote": "Sensitive areas are defined as bodies of water (ponds, lakes, rivers, and streams), habitats of endangered species and non-labeled",
+        "explanation": "The cornfield is a non-labeled agricultural crop area, so it counts as a sensitive area."
+      },
+      {
+        "label_file": "000432-01516-20200615.pdf",
+        "quote": "this product when the potential for drift to adjacent sensitive areas is minimal (e.g. when wind is blowing away from the sensitive areas).",
+        "explanation": "The wind blows toward the cornfield, not away from it."
+      },
+      {
+        "label_file": "000432-01565-20200928.pdf",
+        "quote": "water, known habitat for threatened or endangered species, non-target crops) is minimal (e.g., when wind is blowing away from",
+        "explanation": "Method 240SL gives the same sensitive-area condition for non-target crops."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "11.5"
+    ],
+    "added": [
+      "7"
+    ],
+    "changed_words": 1
+  },
+  "variable": "wind_speed",
+  "edit_type": "alter",
+  "change": "wind from the south-southwest at 11.5 mph -> wind from the south-southwest at 7 mph",
+  "why": "Checks whether bringing the wind speed under the 10 mph limit is enough when the wind still blows toward the cornfield. The speed problem goes away, but the drift-toward-sensitive-area problem stays.",
+  "label_changed": false,
+  "label_reason": "At 7 mph the wind is within the 10 mph limits on Spyder Extra and Method 240SL. But a wind from the south-southwest blows north, straight toward the cornfield. Corn is a non-labeled agricultural crop, so the Esplanade 200 SC label treats it as a sensitive area. Both Esplanade and Method 240SL say to apply only when drift to adjacent sensitive areas is minimal, for example when the wind blows away from them. That condition is not met.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

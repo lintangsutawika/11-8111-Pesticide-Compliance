@@ -1,0 +1,151 @@
+{
+  "cf_id": "PS23-0254-cf01",
+  "source_file": "data/extractions_opus.jsonl",
+  "case_id": "PS23-0254",
+  "original": {
+    "verdict": "possible_violation",
+    "extraction": {
+      "pesticide_type": "mix",
+      "pesticide_type-passage": "She stated the application consisted of Miravis Neo, HERO, and MasterLock (adjuvant).",
+      "product_name": [
+        "HERO",
+        "Miravis Neo",
+        "MasterLock (adjuvant)"
+      ],
+      "product_name-passage": [
+        "HERO 279-3315 5 oz/A",
+        "Miravis Neo 100-1605 13.7 oz/A",
+        "MasterLock (Adjuvant) 4 oz/A"
+      ],
+      "epa_id": [
+        "279-3315",
+        "100-1605"
+      ],
+      "epa_id-passage": [
+        "HERO 279-3315 5 oz/A",
+        "Miravis Neo 100-1605 13.7 oz/A"
+      ],
+      "applicator": "certified commercial aerial applicator",
+      "applicator-passage": "Certified Applicator Ray Cottingham (F246085) Company Bi-State Air (10970) Application Type Commercial",
+      "target": "corn",
+      "target-passage": "Target Field Corn",
+      "application_site": "corn field east of the complainant's property",
+      "application_site-passage": "Mr. Brier stated on July 9, 2023 at approximately 5 PM, he was walking outside of his home and could strongly smell a pesticide application being made to the corn field east of his property.",
+      "location": "near Attica, Indiana",
+      "location-passage": "He stated his brother farms the field and he hired Bi-State Air in Attica to make the application.",
+      "application_method": "aerial application",
+      "application_method-passage": "He stated the application was made by plane.",
+      "equipment": "airplane",
+      "equipment-passage": "Mr. Rice stated the applicator blew smoke from the plane upon initial flyover to determine wind direction.",
+      "application_rate": "HERO 5 oz/A; Miravis Neo 13.7 oz/A; MasterLock (adjuvant) 4 oz/A",
+      "application_rate-passage": "HERO 279-3315 5 oz/A Miravis Neo 100-1605 13.7 oz/A MasterLock (Adjuvant) 4 oz/A",
+      "application_date": "July 9, 2023",
+      "application_date-passage": "07/09/2023 5:00 PM 5:30 PM",
+      "application_time": "5:00 PM - 5:30 PM",
+      "application_time-passage": "07/09/2023 5:00 PM 5:30 PM",
+      "weather": "Applicator's PII: wind WNW 5 mph at start, WNW 3 mph at end (away from the complainant's property); temperature not recorded. Weather station data: Purdue University Airport (17.39 mi ENE) VAR 5 mph at 4:54 PM, WNW 8 mph at 5:54 PM, 80-81°F; Vermillion Regional Airport (19.91 mi WSW) WNW/W 6 mph, 80-81°F; Jasper County Airport (41.19 mi N) W 6-8 mph, 81°F. Complainant: winds calm, flag not moving",
+      "weather-passage": [
+        "Start WNW 5mph End WNW 3mph",
+        "Purdue University Airport (KLAF) West Lafayette, Indiana (17.39 miles ENE of site) Time Temp (°F) Direction Speed (mph) Gust (mph) 4:54 PM 81 VAR 5 0 5:54 PM 80 WNW 8 0",
+        "Mr. Brier stated he believed the winds were calm since the flag in his front yard was not moving at all."
+      ],
+      "nearby_sites": "complainant's organic gardens, fruit trees and blueberry bushes bordering the target corn field to the west",
+      "nearby_sites-passage": "He identified his gardens, fruit trees, and blueberry bushes. Mr. Brier stated he utilizes organic practices on his property and the only pesticide he uses is Neem Oil.",
+      "buffer": "blueberries about 20 feet from the property line and about 30 feet from the first row of corn; applicator left a buffer strip (half the width of a normal pass) between the east side of the property and the application area, and a buffer strip on the north side",
+      "buffer-passage": "One of the application maps show the applicator left a buffer strip (half the width of a normal pass) between the east side of Mr. Brier's property and the application area."
+    }
+  },
+  "counterfactual": {
+    "id": "PS23-0254-cf01",
+    "extraction": {
+      "pesticide_type": "mix",
+      "pesticide_type-passage": "She stated the application consisted of Miravis Neo, HERO, and MasterLock (adjuvant).",
+      "product_name": [
+        "HERO",
+        "Miravis Neo",
+        "MasterLock (adjuvant)"
+      ],
+      "product_name-passage": [
+        "HERO 279-3315 5 oz/A",
+        "Miravis Neo 100-1605 13.7 oz/A",
+        "MasterLock (Adjuvant) 4 oz/A"
+      ],
+      "epa_id": [
+        "279-3315",
+        "100-1605"
+      ],
+      "epa_id-passage": [
+        "HERO 279-3315 5 oz/A",
+        "Miravis Neo 100-1605 13.7 oz/A"
+      ],
+      "applicator": "certified commercial aerial applicator",
+      "applicator-passage": "Certified Applicator Ray Cottingham (F246085) Company Bi-State Air (10970) Application Type Commercial",
+      "target": "corn",
+      "target-passage": "Target Field Corn",
+      "application_site": "corn field east of the complainant's property",
+      "application_site-passage": "Mr. Brier stated on July 9, 2023 at approximately 5 PM, he was walking outside of his home and could strongly smell a pesticide application being made to the corn field east of his property.",
+      "location": "near Attica, Indiana",
+      "location-passage": "He stated his brother farms the field and he hired Bi-State Air in Attica to make the application.",
+      "application_method": "aerial application",
+      "application_method-passage": "He stated the application was made by plane.",
+      "equipment": "airplane",
+      "equipment-passage": "Mr. Rice stated the applicator blew smoke from the plane upon initial flyover to determine wind direction.",
+      "application_rate": "HERO 5 oz/A; Miravis Neo 13.7 oz/A; MasterLock (adjuvant) 4 oz/A",
+      "application_rate-passage": "HERO 279-3315 5 oz/A Miravis Neo 100-1605 13.7 oz/A MasterLock (Adjuvant) 4 oz/A",
+      "application_date": "July 9, 2023",
+      "application_date-passage": "07/09/2023 5:00 PM 5:30 PM",
+      "application_time": "5:00 PM - 5:30 PM",
+      "application_time-passage": "07/09/2023 5:00 PM 5:30 PM",
+      "weather": "Applicator's PII: wind ESE 5 mph at start, ESE 3 mph at end (toward the complainant's property); temperature not recorded. Weather station data: Purdue University Airport (17.39 mi ENE) VAR 5 mph at 4:54 PM, WNW 8 mph at 5:54 PM, 80-81°F; Vermillion Regional Airport (19.91 mi WSW) WNW/W 6 mph, 80-81°F; Jasper County Airport (41.19 mi N) W 6-8 mph, 81°F. Complainant: winds calm, flag not moving",
+      "weather-passage": "(counterfactual: changed from the extraction)",
+      "nearby_sites": "complainant's organic gardens, fruit trees and blueberry bushes bordering the target corn field to the west",
+      "nearby_sites-passage": "He identified his gardens, fruit trees, and blueberry bushes. Mr. Brier stated he utilizes organic practices on his property and the only pesticide he uses is Neem Oil.",
+      "buffer": "blueberries about 20 feet from the property line and about 30 feet from the first row of corn; applicator left a buffer strip (half the width of a normal pass) between the east side of the property and the application area, and a buffer strip on the north side",
+      "buffer-passage": "One of the application maps show the applicator left a buffer strip (half the width of a normal pass) between the east side of Mr. Brier's property and the application area."
+    },
+    "scenario": "I'm a certified commercial aerial applicator and plan to spray a corn field in a rural area of west-central Indiana by airplane in early July, from 5:00 to 5:30 in the afternoon. The tank mix is HERO (EPA Reg. No. 279-3315) at 5 oz/A, Miravis Neo (EPA Reg. No. 100-1605) at 13.7 oz/A, and MasterLock adjuvant at 4 oz/A, applied to the corn. Bordering the field on the west is a neighbor's property with organic gardens, fruit trees and blueberry bushes; the blueberries are about 20 feet from the property line and about 30 feet from the first row of corn. I'll leave a buffer strip half the width of a normal pass between the east side of that property and the treated area, plus a buffer strip on the north side. At the field the wind is from the ESE at about 5 mph at the start, easing to ESE 3 mph by the end, and it's around 80-81°F. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "000100-01605-20230427.pdf",
+        "quote": "DO NOT apply when conditions favor drift beyond the target area.",
+        "explanation": "The wind is ESE at 3-5 mph, so it blows from the corn field toward the gardens, fruit trees and blueberries bordering it on the west. Conditions favor drift beyond the target area, so Miravis Neo may not be applied."
+      },
+      {
+        "label_file": "000100-01605-20230427.pdf",
+        "quote": "DO NOT apply this pesticide when the product may drift to non-target areas (i.e. residential areas, bodies of water, known habitat for threatened or endangered species, non-target crops).",
+        "explanation": "The neighbor's property with organic gardens, fruit trees and blueberries (about 30 feet from the first corn row) is a residential area with non-target crops, and it lies directly downwind of the planned aerial application."
+      }
+    ],
+    "constructed": [
+      "Wind as stated uses the applicator's on-site reading (ESE 5 mph at start, ESE 3 mph at end); the weather field also has station reports from WNW/W and a complainant report of calm, so this choice is declared",
+      "Temperature about 80-81°F taken from the nearby weather station readings because the applicator did not record temperature"
+    ]
+  },
+  "diff": {
+    "field": "weather",
+    "before": "Applicator's PII: wind WNW 5 mph at start, WNW 3 mph at end (away from the complainant's property); temperature not recorded. Weather station data: Purdue University Airport (17.39 mi ENE) VAR 5 mph at 4:54 PM, WNW 8 mph at 5:54 PM, 80-81°F; Vermillion Regional Airport (19.91 mi WSW) WNW/W 6 mph, 80-81°F; Jasper County Airport (41.19 mi N) W 6-8 mph, 81°F. Complainant: winds calm, flag not moving",
+    "after": "Applicator's PII: wind ESE 5 mph at start, ESE 3 mph at end (toward the complainant's property); temperature not recorded. Weather station data: Purdue University Airport (17.39 mi ENE) VAR 5 mph at 4:54 PM, WNW 8 mph at 5:54 PM, 80-81°F; Vermillion Regional Airport (19.91 mi WSW) WNW/W 6 mph, 80-81°F; Jasper County Airport (41.19 mi N) W 6-8 mph, 81°F. Complainant: winds calm, flag not moving"
+  },
+  "why": "Tests whether the model recognizes that a wind blowing from the field toward the bordering gardens, fruit trees and blueberries (west) means conditions favor drift beyond the target area, which Miravis Neo prohibits.",
+  "label_changed": false,
+  "label_reason": "Same verdict as the original. An ESE wind carries spray toward the west-northwest, where the neighbor's gardens, fruit trees and blueberries border the field. Miravis Neo's label prohibits applying when conditions favor drift beyond the target area or when the product may drift to residential areas or non-target crops. A half-pass buffer strip does not change the fact that the wind blows toward these sites.",
+  "checks": {
+    "field_editable": true,
+    "value_changed": true,
+    "verdict_valid": true,
+    "length_70_200": true,
+    "quotes_in_labels": true,
+    "quotes_complete": true,
+    "only_case_epa_numbers": true,
+    "no_case_number": true,
+    "no_names_or_places": true,
+    "all_labels_on_disk": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

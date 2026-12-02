@@ -1,0 +1,82 @@
+{
+  "cf_id": "PS23-0018-cf02",
+  "source_file": "scenarios/PS23-0018.json",
+  "source_item": "PS23-0018",
+  "original": {
+    "id": "PS23-0018",
+    "scenario": "I do property management work around a mobile home community in northeastern Indiana for the company that manages it. I don't have a pesticide applicator license. One of the mobile homes has cockroaches, and I'm going to treat the kitchen with Lambdastar Urban Cap (EPA Reg. No. 71532-33), mixed at 0.4 fl oz of product per gallon of water, using a hand pump sprayer. I plan to spray behind the microwave and around the range vent hood. The two people who live there know I'm coming and will leave or wait in their car while I'm spraying. Is this OK under the label?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "071532-00033-20201202.pdf",
+        "quote": "For cockroaches, the recommended rate for maintenance treatments is 0.015% and for clean-out treatments is 0.03%. In addition, more frequent applications may be necessary on concrete surfaces. For control of severe infestations, use 0.06% rate.",
+        "explanation": "Rates for Premise Pests (hand application equipment): cockroaches are listed at 0.2 to 0.4 fl oz per gallon (0.015-0.03% AI), and up to 0.8 fl oz per gallon (0.06%) for severe infestations. The planned 0.4 fl oz per gallon (0.03%) is within the labeled rate for cockroaches, and a hand pump sprayer is hand application equipment."
+      },
+      {
+        "label_file": "071532-00033-20201202.pdf",
+        "quote": "Cockroaches, Crickets, Earwigs, Firebrats, Silverfish, and Spiders: Apply as a coarse, low pressure spray to areas where these pests hide, such as baseboards, corners, storage areas, closets, around water pipes, doors and windows, attics and eaves, cabinets, behind and under refrigerators, sinks, furnaces and stoves, the underside of shelves, drawers and similar areas.",
+        "explanation": "Specific use directions for cockroaches. Spraying behind the microwave and around the range vent hood is treatment of hiding spots of the same kind as behind stoves and cabinets. Houses and trailers are listed use sites for indoor treatment."
+      },
+      {
+        "label_file": "071532-00033-20201202.pdf",
+        "quote": "LET TREATED SURFACES DRY BEFORE ALLOWING HUMANS AND PETS TO CONTACT SURFACES.",
+        "explanation": "The residents will be out of the home or in their car during spraying, so no one is in the treated kitchen while the spray is applied."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS23-0018-cf02",
+    "scenario": "I do property management work around a mobile home community in northeastern Indiana for the company that manages it. I don't have a pesticide applicator license. One of the mobile homes has cockroaches, and I'm going to treat the kitchen with Lambdastar Urban Cap (EPA Reg. No. 71532-33), mixed at 0.4 fl oz of product per gallon of water, using a hand pump sprayer. I plan to spray behind and under the refrigerator and under the sink. The two people who live there know I'm coming and will leave or wait in their car while I'm spraying. Is this OK under the label?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "071532-00033-20201202.pdf",
+        "quote": "Cockroaches, Crickets, Earwigs, Firebrats, Silverfish, and Spiders: Apply as a coarse, low pressure spray to areas where these pests hide, such as baseboards, corners, storage areas, closets, around water pipes, doors and windows, attics and eaves, cabinets, behind and under refrigerators, sinks, furnaces and stoves, the underside of shelves, drawers and similar areas.",
+        "explanation": "The new sites, behind and under the refrigerator and under the sink, are listed areas for cockroach treatment."
+      },
+      {
+        "label_file": "071532-00033-20201202.pdf",
+        "quote": "LET TREATED SURFACES DRY BEFORE ALLOWING HUMANS AND PETS TO CONTACT SURFACES.",
+        "explanation": "The residents are out of the home during spraying, which is consistent with this requirement."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "microwave",
+      "around",
+      "range vent hood."
+    ],
+    "added": [
+      "and under",
+      "refrigerator",
+      "under",
+      "sink."
+    ],
+    "changed_words": 7
+  },
+  "variable": "application_sites",
+  "edit_type": "alter",
+  "change": "behind the microwave and around the range vent hood -> behind and under the refrigerator and under the sink",
+  "why": "Tests a change of treatment sites that stays within the label's listed cockroach harborage areas, so the verdict should stay the same.",
+  "label_changed": false,
+  "label_reason": "The label names areas behind and under refrigerators and sinks as places to treat for cockroaches. The hand pump sprayer fits the coarse, low pressure spray method. The residents stay away during the application.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

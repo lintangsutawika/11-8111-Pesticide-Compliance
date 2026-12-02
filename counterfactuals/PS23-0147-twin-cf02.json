@@ -1,0 +1,72 @@
+{
+  "cf_id": "PS23-0147-twin-cf02",
+  "source_file": "scenarios/PS23-0147.json",
+  "source_item": "PS23-0147-twin",
+  "original": {
+    "id": "PS23-0147-twin",
+    "scenario": "I plan to spray a farm field in a rural area of central Indiana this spring with Power Max III (EPA Reg. No. 524-659) and 2,4-D LV4 (EPA Reg. No. 1381-102). I'd do it around midday. The forecast for that time is wind from the west at about 18 mph, with gusts to 22 mph. My neighbor keeps twelve beehives on his property, which sits right next to the field on its west side. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "001381-00102-20150622.pdf",
+        "quote": "Do not apply at wind speeds greater than 15 mph.",
+        "explanation": "The forecast wind of about 18 mph (gusts to 22) is above the 15 mph maximum for 2,4-D LV4, so spraying under that forecast goes against the label even though the beehives are upwind."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS23-0147-twin-cf02",
+    "scenario": "I plan to spray a farm field in a rural area of central Indiana this spring with Power Max III (EPA Reg. No. 524-659) and 2,4-D LV4 (EPA Reg. No. 1381-102). I'd do it around midday. The forecast for that time is wind from the east at about 18 mph, with gusts to 22 mph. My neighbor keeps twelve beehives on his property, which sits right next to the field on its west side. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "001381-00102-20150622.pdf",
+        "quote": "Do not apply at wind speeds greater than 15 mph.",
+        "explanation": "An 18 mph wind with gusts to 22 mph is over the limit."
+      },
+      {
+        "label_file": "001381-00102-20150622.pdf",
+        "quote": "there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for non-target",
+        "explanation": "The beehives right next to the field are downwind of an east wind and well within 250 feet."
+      },
+      {
+        "label_file": "000524-00659-20200317.pdf",
+        "quote": "wind is blowing away from a sensitive area).",
+        "explanation": "Here the wind blows toward the neighboring hives, the opposite of the label's example of minimal drift potential."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "west"
+    ],
+    "added": [
+      "east"
+    ],
+    "changed_words": 1
+  },
+  "variable": "wind_direction",
+  "edit_type": "alter",
+  "change": "wind from the west -> wind from the east",
+  "why": "Tests a change that keeps the verdict. The wind now blows toward the beehives, and it is still over 15 mph.",
+  "label_changed": false,
+  "label_reason": "The wind is still 18 mph with gusts to 22 mph, over the 2,4-D LV4 15 mph limit. An east wind also carries the spray west toward the adjacent beehives. The hives are arguably known habitat for non-target species and sit well within 250 feet downwind. For Power Max III, the wind is now blowing toward a sensitive area rather than away from it, so drift potential is not minimal.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

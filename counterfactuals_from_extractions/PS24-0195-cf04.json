@@ -1,0 +1,137 @@
+{
+  "cf_id": "PS24-0195-cf04",
+  "source_file": "data/extractions_opus.jsonl",
+  "case_id": "PS24-0195",
+  "original": {
+    "verdict": "proceed",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "Complainant stated he observed an individual applying a herbicide to the sand at Saxony Beach before a heavy rain.",
+      "product_name": [
+        "Roundup Custom For Aquatic & Terrestrial Use"
+      ],
+      "product_name-passage": [
+        "they used Roundup Custom For Aquatic & Terrestrial Use (EPA Reg. #524-343)"
+      ],
+      "epa_id": [
+        "524-343"
+      ],
+      "epa_id-passage": [
+        "Roundup Custom For Aquatic & Terrestrial Use (EPA Reg. #524-343)"
+      ],
+      "applicator": "private (not for hire) applicator for the property management company",
+      "applicator-passage": "this was a private (not for hire) application of a legal general use pesticide.",
+      "target": "vegetation on the beach and fences",
+      "target-passage": "SMC was using pesticides to control vegetation on their property.",
+      "application_site": "sand and fences at Saxony Beach on Saxony Lake",
+      "application_site-passage": "She stated there is a person that spot sprays the fences and beach.",
+      "location": "Saxony Beach, Fishers, IN",
+      "location-passage": "Fishers, IN 46038",
+      "application_method": "spot spraying",
+      "application_method-passage": "She stated there is a person that spot sprays the fences and beach.",
+      "equipment": "John Deere ATV sprayer",
+      "equipment-passage": "He stated he observed two people using a John Deere ATV to spray the beach of Saxony Lake on June 4, 2024.",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "June 4, 2024",
+      "application_date-passage": "He stated he observed two people using a John Deere ATV to spray the beach of Saxony Lake on June 4, 2024.",
+      "application_time": "not_mentioned",
+      "application_time-passage": "",
+      "weather": "heavy rain after the application (complainant)",
+      "weather-passage": "Complainant stated he observed an individual applying a herbicide to the sand at Saxony Beach before a heavy rain.",
+      "nearby_sites": "Saxony Lake next to the treated beach; beach closed to the public; geese feeding on the sprayed vegetation",
+      "nearby_sites-passage": "Mr. Justice stated he observed geese eating the vegetation that was sprayed.",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    }
+  },
+  "counterfactual": {
+    "id": "PS24-0195-cf04",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "Complainant stated he observed an individual applying a herbicide to the sand at Saxony Beach before a heavy rain.",
+      "product_name": [
+        "Roundup Custom For Aquatic & Terrestrial Use"
+      ],
+      "product_name-passage": [
+        "they used Roundup Custom For Aquatic & Terrestrial Use (EPA Reg. #524-343)"
+      ],
+      "epa_id": [
+        "524-343"
+      ],
+      "epa_id-passage": [
+        "Roundup Custom For Aquatic & Terrestrial Use (EPA Reg. #524-343)"
+      ],
+      "applicator": "private (not for hire) applicator for the property management company",
+      "applicator-passage": "this was a private (not for hire) application of a legal general use pesticide.",
+      "target": "vegetation on the beach and fences",
+      "target-passage": "SMC was using pesticides to control vegetation on their property.",
+      "application_site": "sand and fences at Saxony Beach on Saxony Lake",
+      "application_site-passage": "She stated there is a person that spot sprays the fences and beach.",
+      "location": "Saxony Beach, Fishers, IN",
+      "location-passage": "Fishers, IN 46038",
+      "application_method": "spot spraying",
+      "application_method-passage": "She stated there is a person that spot sprays the fences and beach.",
+      "equipment": "John Deere ATV sprayer",
+      "equipment-passage": "He stated he observed two people using a John Deere ATV to spray the beach of Saxony Lake on June 4, 2024.",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "June 4, 2024",
+      "application_date-passage": "He stated he observed two people using a John Deere ATV to spray the beach of Saxony Lake on June 4, 2024.",
+      "application_time": "early morning, around 7 a.m.",
+      "application_time-passage": "(counterfactual: changed from the extraction)",
+      "weather": "heavy rain after the application (complainant)",
+      "weather-passage": "Complainant stated he observed an individual applying a herbicide to the sand at Saxony Beach before a heavy rain.",
+      "nearby_sites": "Saxony Lake next to the treated beach; beach closed to the public; geese feeding on the sprayed vegetation",
+      "nearby_sites-passage": "Mr. Justice stated he observed geese eating the vegetation that was sprayed.",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    },
+    "scenario": "I'm a private, not-for-hire applicator for the property management company that looks after a lakeside community beach in central Indiana. In early June, starting around 7 in the morning, I plan to spot spray Roundup Custom For Aquatic & Terrestrial Use (EPA Reg. No. 524-343) on the vegetation growing in the sand and along the fences at the beach, using our John Deere ATV sprayer. The lake sits right next to the beach, and the beach will be closed to the public while I work. Geese often feed on the vegetation there. Heavy rain is in the forecast for after I finish. Is this OK under the labels?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "000524-00343-20161018.pdf",
+        "quote": "All applications of this product described on this label may be used on commercial, residential and recreational areas, including parks, schools and athletic fields, using any method of application described on this label, including spot treatment of unwanted vegetation, trim-and-edge application around trees, fences, walking paths, buildings, sidewalks, nature trails and other objects in these areas, to eliminate unwanted weeds growing in established shrub and ornamental beds, for turf management and renovation, and to eliminate vegetation from a site prior to development, including prior to planting an area to ornamentals, flowers or turfgrass (sod or seed), or beginning construction projects.",
+        "explanation": "The community beach is a recreational area. The planned spot spraying of vegetation in the sand and along the fences is spot treatment and trim-and-edge application around fences, which this sentence allows."
+      },
+      {
+        "label_file": "000524-00343-20161018.pdf",
+        "quote": "This product may also be used to control weeds in intertidal areas below the mean high-water mark and on terrestrial sites where bodies of water may be present and a buffer that will ensure no overspray of the water cannot be maintained.",
+        "explanation": "The beach lies right next to the lake. This aquatic-and-terrestrial product may be used on terrestrial sites where a body of water is present, so the lake next to the beach does not make the plan go against the label."
+      },
+      {
+        "label_file": "000524-00343-20161018.pdf",
+        "quote": "Rainfall or submersion of aquatic weeds by wave action within 4 hours of application could wash this product off of the foliage and a second application might be needed for acceptable weed control.",
+        "explanation": "The forecast of heavy rain after the application is covered only by this advice about weed-control performance. It is not a prohibition, so it does not make the plan a violation."
+      }
+    ],
+    "constructed": []
+  },
+  "diff": {
+    "field": "application_time",
+    "before": "not_mentioned",
+    "after": "early morning, around 7 a.m."
+  },
+  "why": "Keeps the original proceed verdict. It checks that spot spraying a closed recreational beach and its fences next to a lake is allowed, and that a forecast of heavy rain afterward meets only the label's rainfastness advice, which is not binding.",
+  "label_changed": false,
+  "label_reason": "Same as the original proceed verdict. Roundup Custom For Aquatic & Terrestrial Use (524-343) is the only product. Its label allows spot treatment of unwanted vegetation, and use along and in fences, in recreational areas. It also allows use on terrestrial sites where water is present nearby. The beach is closed, so no people are in the area. No rate is stated, so no maximum is exceeded. A ground ATV sprayer is listed ground equipment. The heavy rain forecast meets only the advisory rainfastness note ('could wash this product off'), not a prohibition. The label has no binding restriction on wild geese feeding on treated vegetation, and the 7 a.m. start time breaks no requirement.",
+  "checks": {
+    "field_editable": true,
+    "value_changed": true,
+    "verdict_valid": true,
+    "length_70_200": true,
+    "quotes_in_labels": true,
+    "quotes_complete": true,
+    "only_case_epa_numbers": true,
+    "no_case_number": true,
+    "no_names_or_places": true,
+    "all_labels_on_disk": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

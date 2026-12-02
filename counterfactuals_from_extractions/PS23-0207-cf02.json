@@ -1,0 +1,145 @@
+{
+  "cf_id": "PS23-0207-cf02",
+  "source_file": "data/extractions_opus.jsonl",
+  "case_id": "PS23-0207",
+  "original": {
+    "verdict": "possible_violation",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "Mr. Parker stated he believed an adjacent herbicide application made to the ditch area may have drifted or runoff onto his soybean field.",
+      "product_name": [
+        "Milestone",
+        "Garlon 4 Ultra (triclopyr)"
+      ],
+      "product_name-passage": [
+        "Target Analyte: Milestone",
+        "Target Analyte: Garlon 4 Ultra"
+      ],
+      "epa_id": [
+        "62719-519",
+        "62719-527"
+      ],
+      "epa_id-passage": [
+        "062719-00519-20210204.pdf",
+        "062719-00527-20190923.pdf"
+      ],
+      "applicator": "company hired by the county drainage board to spray the ditch (applicator for hire)",
+      "applicator-passage": "Complainant stated the LaPorte County Drainage Board hired a company to spray the ditch",
+      "target": "vegetation in the drainage ditch",
+      "target-passage": "Complainant stated the LaPorte County Drainage Board hired a company to spray the ditch",
+      "application_site": "ditch adjacent to the complainant's soybean field",
+      "application_site-passage": "Mr. Parker stated he believed an adjacent herbicide application made to the ditch area may have drifted or runoff onto his soybean field.",
+      "location": "Laporte, IN 46350 (complainant); LaPorte County drainage ditch",
+      "location-passage": "Complainant stated the LaPorte County Drainage Board hired a company to spray the ditch and now the complainant has 'several acres of beans' adversely affected.",
+      "application_method": "ditch spraying",
+      "application_method-passage": "he saw someone spraying the ditch adjacent to his Enlist soybeans on or about April 25th, 2023.",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "on or about April 25th, 2023",
+      "application_date-passage": "he saw someone spraying the ditch adjacent to his Enlist soybeans on or about April 25th, 2023.",
+      "application_time": "not_mentioned",
+      "application_time-passage": "",
+      "weather": "Applicator's PII: wind blowing from the South, toward the complainant's soybean field",
+      "weather-passage": "~The Pesticide Investigation Inquiry states the wind was blowing from the South, which is toward the complainant's susceptible crop.",
+      "nearby_sites": "complainant's Enlist soybean field adjacent to the ditch (planted April 20, 2023), downwind with a south wind",
+      "nearby_sites-passage": "he saw someone spraying the ditch adjacent to his Enlist soybeans on or about April 25th, 2023. Mr. Parker stated he planted his soybeans on April 20th, 2023.",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    }
+  },
+  "counterfactual": {
+    "id": "PS23-0207-cf02",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "Mr. Parker stated he believed an adjacent herbicide application made to the ditch area may have drifted or runoff onto his soybean field.",
+      "product_name": [
+        "Milestone",
+        "Garlon 4 Ultra (triclopyr)"
+      ],
+      "product_name-passage": [
+        "Target Analyte: Milestone",
+        "Target Analyte: Garlon 4 Ultra"
+      ],
+      "epa_id": [
+        "62719-519",
+        "62719-527"
+      ],
+      "epa_id-passage": [
+        "062719-00519-20210204.pdf",
+        "062719-00527-20190923.pdf"
+      ],
+      "applicator": "company hired by the county drainage board to spray the ditch (applicator for hire)",
+      "applicator-passage": "Complainant stated the LaPorte County Drainage Board hired a company to spray the ditch",
+      "target": "vegetation in the drainage ditch",
+      "target-passage": "Complainant stated the LaPorte County Drainage Board hired a company to spray the ditch",
+      "application_site": "ditch adjacent to the complainant's soybean field",
+      "application_site-passage": "Mr. Parker stated he believed an adjacent herbicide application made to the ditch area may have drifted or runoff onto his soybean field.",
+      "location": "Laporte, IN 46350 (complainant); LaPorte County drainage ditch",
+      "location-passage": "Complainant stated the LaPorte County Drainage Board hired a company to spray the ditch and now the complainant has 'several acres of beans' adversely affected.",
+      "application_method": "ditch spraying",
+      "application_method-passage": "he saw someone spraying the ditch adjacent to his Enlist soybeans on or about April 25th, 2023.",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "on or about April 25th, 2023",
+      "application_date-passage": "he saw someone spraying the ditch adjacent to his Enlist soybeans on or about April 25th, 2023.",
+      "application_time": "not_mentioned",
+      "application_time-passage": "",
+      "weather": "Applicator's PII: wind blowing from the South, toward the complainant's soybean field",
+      "weather-passage": "~The Pesticide Investigation Inquiry states the wind was blowing from the South, which is toward the complainant's susceptible crop.",
+      "nearby_sites": "complainant's Enlist soybean field adjacent to the ditch (planted April 20, 2023), on the south side, upwind with a south wind",
+      "nearby_sites-passage": "(counterfactual: changed from the extraction)",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    },
+    "scenario": "I'm with a company the county drainage board has hired to spray vegetation in a drainage ditch in a rural county in northern Indiana, and we're doing the job for hire. In late April I plan to spray the ditch with a mix of Milestone (EPA Reg. No. 62719-519) and Garlon 4 Ultra (triclopyr, EPA Reg. No. 62719-527). The wind today is blowing from the south. Right next to the ditch on its south side is a field of Enlist soybeans that was planted five days ago. Nothing else borders that stretch of ditch that I know of. Can I go ahead with spraying the ditch today?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "062719-00527-20190923.pdf",
+        "quote": "Do not spray when wind is blowing toward susceptible crops or ornamental plants that are near enough to be injured.",
+        "explanation": "The soybean field is south of the ditch and the wind is from the south, so the wind blows away from the field. The Garlon 4 Ultra prohibition does not apply."
+      },
+      {
+        "label_file": "062719-00527-20190923.pdf",
+        "quote": "It is permissible to treat non-irrigation ditch banks, seasonally dry wetlands (such as flood plains, deltas, marshes, swamps, or bogs) and transitional areas between upland and lowland sites where surface water is not present except in isolated pockets due to uneven or unlevel conditions.",
+        "explanation": "A county drainage ditch is a non-irrigation ditch, a permitted site for Garlon 4 Ultra."
+      },
+      {
+        "label_file": "062719-00519-20210204.pdf",
+        "quote": "Do not aerially apply Milestone within 50 feet of a border downwind (in the direction of wind movement), or allow spray drift to come in contact with any broadleaf crop or other desirable broadleaf plants, including, but not limited to, alfalfa, cotton, dry beans, flowers, grapes, lettuce, potatoes, radishes, soybeans, sugar beets, sunflowers, tobacco, tomatoes or other broadleaf or vegetable crop, fruit trees, ornamental plants, or soil where sensitive crops are growing or will be planted.",
+        "explanation": "Because the soybeans are upwind, Milestone drift would not be carried onto them, so the plan follows this restriction."
+      }
+    ],
+    "constructed": []
+  },
+  "diff": {
+    "field": "nearby_sites",
+    "before": "complainant's Enlist soybean field adjacent to the ditch (planted April 20, 2023), downwind with a south wind",
+    "after": "complainant's Enlist soybean field adjacent to the ditch (planted April 20, 2023), on the south side, upwind with a south wind"
+  },
+  "why": "Tests whether moving the soybean field to the upwind side of the ditch removes the violation while the south wind stays the same.",
+  "label_changed": true,
+  "label_reason": "Differs from the original. A south wind blows north, away from a soybean field on the south side of the ditch. Garlon 4 Ultra's label forbids spraying only when the wind blows toward susceptible crops, and it permits non-irrigation ditch banks. Milestone's label forbids letting drift contact soybeans, which an upwind field avoids. No other stated fact breaks either label.",
+  "checks": {
+    "field_editable": true,
+    "value_changed": true,
+    "verdict_valid": true,
+    "length_70_200": true,
+    "quotes_in_labels": true,
+    "quotes_complete": true,
+    "only_case_epa_numbers": true,
+    "no_case_number": true,
+    "no_names_or_places": true,
+    "all_labels_on_disk": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

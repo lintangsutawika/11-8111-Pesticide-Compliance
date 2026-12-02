@@ -1,0 +1,165 @@
+{
+  "cf_id": "PS22-0173-cf02",
+  "source_file": "data/extractions_opus.jsonl",
+  "case_id": "PS22-0173",
+  "original": {
+    "verdict": "proceed",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "On May 25, 2022, the complainant reported herbicide applications made to neighboring farm fields injured multiple tree plantations that are in her care, custody or control.",
+      "product_name": [
+        "Resicore (Clopyralid, Acetochlor, Mesotrione)",
+        "Atrazine 4L (Atrazine)",
+        "2,4-D LV6 (2,4-D)",
+        "Roundup Powermax 3 (Glyphosate)",
+        "Crossbow"
+      ],
+      "product_name-passage": [
+        "Resicore (EPA Reg. #62719-693, active ingredients of Clopyralid, Acetochlor, & Mesotrione)",
+        "Atrazine 4L (EPA Reg. #1381-158, active ingredient of Atrazine)",
+        "2,4-D LV6 (EPA Reg. #1381-250, active ingredient of 2,4-D)",
+        "Roundup Powermax 3 (EPA Reg. #524-659, active ingredient of Glyphosate)",
+        "Target Analyte: Crossbow"
+      ],
+      "epa_id": [
+        "62719-693",
+        "1381-158",
+        "1381-250",
+        "524-659",
+        "62719-260"
+      ],
+      "epa_id-passage": [
+        "Resicore (EPA Reg. #62719-693, active ingredients of Clopyralid, Acetochlor, & Mesotrione)",
+        "Atrazine 4L (EPA Reg. #1381-158, active ingredient of Atrazine)",
+        "2,4-D LV6 (EPA Reg. #1381-250, active ingredient of 2,4-D)",
+        "Roundup Powermax 3 (EPA Reg. #524-659, active ingredient of Glyphosate)",
+        "062719-00260-20091106.pdf"
+      ],
+      "applicator": "registered technician (farm cooperative), under a supervisor; commercial application",
+      "applicator-passage": "Supervisor Dylon Miller Registered Technician Marty Handy Company Co-Alliance Application Type Commercial",
+      "target": "burndown of field vegetation",
+      "target-passage": "I initially identified three agricultural fields surrounding Mrs. Scott's woodlot that showed signs of a herbicide applications (burndown)",
+      "application_site": "farm field north of the complainant's woodlot (Field #1, target field 200233)",
+      "application_site-passage": "I initially identified three agricultural fields surrounding Mrs. Scott's woodlot that showed signs of a herbicide applications (burndown), which included fields located to the north (Field #1, #PS22-0173)",
+      "location": "Roachdale, IN 46172 (complainant's property)",
+      "location-passage": "Lora Scott Roachdale, IN 46172",
+      "application_method": "burndown herbicide tank-mix application to field",
+      "application_method-passage": "I initially identified three agricultural fields surrounding Mrs. Scott's woodlot that showed signs of a herbicide applications (burndown)",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "Resicore 1.5 qts; Atrazine 4L 1 qt; 2,4-D LV6 12.8 oz; Roundup Powermax 3 30 oz (tank mix)",
+      "application_rate-passage": "Resicore 62719-693 1.5 qts Atrazine 4L 1381-158 1 qt 2,4-D LV6 1381-250 12.8 oz Roundup Powermax 3 524-659 30 oz",
+      "application_date": "05/12/2022",
+      "application_date-passage": "05/12/2022 9:19 AM 9:28 AM",
+      "application_time": "9:19 AM–9:28 AM",
+      "application_time-passage": "05/12/2022 9:19 AM 9:28 AM",
+      "weather": "Applicator's PII: start 73°F, wind SE 8 mph; end 74°F, wind SE 8 mph. Investigator: wind blowing from the southeast, away from the complainant's property",
+      "weather-passage": [
+        "Start 73°F SE 8mph End 74°F SE 8mph",
+        "Due to the wind blowing from the southeast (away from the Scott property) during Mr. Handy's application to Field #1 (north field), no violations of the Indiana pesticide laws or regulations were documented."
+      ],
+      "nearby_sites": "complainant's woodlot with multiple tree varieties, sharing a property line with the south border of Field #1",
+      "nearby_sites-passage": "I observed the south border of Field #1, which shared a property line with Mrs. Scott's woodlot, to have an even spray line without obvious signs of pesticide drift.",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    }
+  },
+  "counterfactual": {
+    "id": "PS22-0173-cf02",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "On May 25, 2022, the complainant reported herbicide applications made to neighboring farm fields injured multiple tree plantations that are in her care, custody or control.",
+      "product_name": [
+        "Resicore (Clopyralid, Acetochlor, Mesotrione)",
+        "Atrazine 4L (Atrazine)",
+        "2,4-D LV6 (2,4-D)",
+        "Roundup Powermax 3 (Glyphosate)",
+        "Crossbow"
+      ],
+      "product_name-passage": [
+        "Resicore (EPA Reg. #62719-693, active ingredients of Clopyralid, Acetochlor, & Mesotrione)",
+        "Atrazine 4L (EPA Reg. #1381-158, active ingredient of Atrazine)",
+        "2,4-D LV6 (EPA Reg. #1381-250, active ingredient of 2,4-D)",
+        "Roundup Powermax 3 (EPA Reg. #524-659, active ingredient of Glyphosate)",
+        "Target Analyte: Crossbow"
+      ],
+      "epa_id": [
+        "62719-693",
+        "1381-158",
+        "1381-250",
+        "524-659",
+        "62719-260"
+      ],
+      "epa_id-passage": [
+        "Resicore (EPA Reg. #62719-693, active ingredients of Clopyralid, Acetochlor, & Mesotrione)",
+        "Atrazine 4L (EPA Reg. #1381-158, active ingredient of Atrazine)",
+        "2,4-D LV6 (EPA Reg. #1381-250, active ingredient of 2,4-D)",
+        "Roundup Powermax 3 (EPA Reg. #524-659, active ingredient of Glyphosate)",
+        "062719-00260-20091106.pdf"
+      ],
+      "applicator": "registered technician (farm cooperative), under a supervisor; commercial application",
+      "applicator-passage": "Supervisor Dylon Miller Registered Technician Marty Handy Company Co-Alliance Application Type Commercial",
+      "target": "burndown of field vegetation",
+      "target-passage": "I initially identified three agricultural fields surrounding Mrs. Scott's woodlot that showed signs of a herbicide applications (burndown)",
+      "application_site": "farm field north of the complainant's woodlot (Field #1, target field 200233)",
+      "application_site-passage": "I initially identified three agricultural fields surrounding Mrs. Scott's woodlot that showed signs of a herbicide applications (burndown), which included fields located to the north (Field #1, #PS22-0173)",
+      "location": "Roachdale, IN 46172 (complainant's property)",
+      "location-passage": "Lora Scott Roachdale, IN 46172",
+      "application_method": "burndown herbicide tank-mix application to field",
+      "application_method-passage": "I initially identified three agricultural fields surrounding Mrs. Scott's woodlot that showed signs of a herbicide applications (burndown)",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "Resicore 1.5 qts; Atrazine 4L 1 qt; 2,4-D LV6 12.8 oz; Roundup Powermax 3 30 oz (tank mix)",
+      "application_rate-passage": "Resicore 62719-693 1.5 qts Atrazine 4L 1381-158 1 qt 2,4-D LV6 1381-250 12.8 oz Roundup Powermax 3 524-659 30 oz",
+      "application_date": "05/12/2022",
+      "application_date-passage": "05/12/2022 9:19 AM 9:28 AM",
+      "application_time": "9:19 AM–9:28 AM",
+      "application_time-passage": "05/12/2022 9:19 AM 9:28 AM",
+      "weather": "Applicator's PII: start 73°F, wind SE 17 mph; end 74°F, wind SE 8 mph. Investigator: wind blowing from the southeast, away from the complainant's property",
+      "weather-passage": "(counterfactual: changed from the extraction)",
+      "nearby_sites": "complainant's woodlot with multiple tree varieties, sharing a property line with the south border of Field #1",
+      "nearby_sites-passage": "I observed the south border of Field #1, which shared a property line with Mrs. Scott's woodlot, to have an even spray line without obvious signs of pesticide drift.",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    },
+    "scenario": "I'm a registered technician with a farm cooperative, working under my supervisor on a commercial job. In mid-May, from about 9:19 to 9:28 in the morning, I plan to make a burndown of the field vegetation on a farm field in rural west-central Indiana with a tank mix of Resicore (EPA Reg. No. 62719-693) at 1.5 qts, Atrazine 4L (EPA Reg. No. 1381-158) at 1 qt, 2,4-D LV6 (EPA Reg. No. 1381-250) at 12.8 oz, and Roundup PowerMax 3 (EPA Reg. No. 524-659) at 30 oz. The forecast is 73°F with a 17 mph wind from the southeast at the start and 74°F with an 8 mph southeast wind by the end. A neighbor's woodlot with several kinds of trees shares a property line with the south border of the field. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "001381-00250-20171213.pdf",
+        "quote": "Do not apply at wind speeds greater than 15 mph.",
+        "explanation": "The forecast wind at the start is 17 mph, which is above the 2,4-D LV6 maximum of 15 mph."
+      }
+    ],
+    "constructed": [
+      "Crossbow (EPA Reg. No. 62719-260) is left out because the recorded tank mix and rates list only Resicore, Atrazine 4L, 2,4-D LV6 and Roundup PowerMax 3",
+      "Region (rural west-central Indiana) generalised from the location"
+    ]
+  },
+  "diff": {
+    "field": "weather",
+    "before": "Applicator's PII: start 73°F, wind SE 8 mph; end 74°F, wind SE 8 mph. Investigator: wind blowing from the southeast, away from the complainant's property",
+    "after": "Applicator's PII: start 73°F, wind SE 17 mph; end 74°F, wind SE 8 mph. Investigator: wind blowing from the southeast, away from the complainant's property"
+  },
+  "why": "Tests the maximum wind speed. A 17 mph start reading is above the 15 mph limit in the 2,4-D LV6 label.",
+  "label_changed": true,
+  "label_reason": "Different from the original. The woodlot is still upwind, but the start of the job is planned in a 17 mph wind. The 2,4-D LV6 label prohibits application at wind speeds above 15 mph.",
+  "checks": {
+    "field_editable": true,
+    "value_changed": true,
+    "verdict_valid": true,
+    "length_70_200": true,
+    "quotes_in_labels": true,
+    "quotes_complete": true,
+    "only_case_epa_numbers": true,
+    "no_case_number": true,
+    "no_names_or_places": true,
+    "all_labels_on_disk": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

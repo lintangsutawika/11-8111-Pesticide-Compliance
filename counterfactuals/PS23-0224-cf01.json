@@ -1,0 +1,75 @@
+{
+  "cf_id": "PS23-0224-cf01",
+  "source_file": "scenarios/PS23-0224.json",
+  "source_item": "PS23-0224",
+  "original": {
+    "id": "PS23-0224",
+    "scenario": "I spray for a custom ag application business in east-central Indiana. In late June, from about 11:00 to 11:30 in the morning, I'm going to spray an Enlist E3 soybean field for weeds, including the weeds in the fence line on its west side, with a tank mix of Interline (EPA Reg. No. 70506-310) and Buccaneer Plus (EPA Reg. No. 55467-9). The wind is from the northeast at about 7 mph at the start and from the north at about 9 mph by the end. A neighbor's corn field borders the soybeans on the west side across that fence, and the corn is not a glufosinate-tolerant variety. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "070506-00310-20220323.pdf",
+        "quote": "Crops not containing this glufosinate-resistant gene will be sensitive to LIFELINE herbicide and severe crop injury and/or death may occur. Do not allow spray to contact foliage or green tissue of desirable vegetation other than containing the glufosinate-resistant trait.",
+        "explanation": "Interline is sold under this registration (70506-310, label text names it LIFELINE). The plan sprays the fence-line weeds directly between the soybeans and the neighbor's corn, with a northeast wind blowing across the fence toward the corn, and the corn does not carry the glufosinate-resistant trait. Spraying the fence line in that wind puts the spray onto the corn foliage, which the label forbids."
+      },
+      {
+        "label_file": "070506-00310-20220323.pdf",
+        "quote": "Post emergence row crop applications of LIFELINE herbicide may be made only to crops resistant to glufosinate.",
+        "explanation": "The corn is growing (late June) and is not glufosinate-resistant, so the label does not allow any post-emergence application of this product to reach it; only the Enlist E3 soybeans are a crop it may be applied over."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS23-0224-cf01",
+    "scenario": "I spray for a custom ag application business in east-central Indiana. In late June, from about 11:00 to 11:30 in the morning, I'm going to spray an Enlist E3 soybean field for weeds, including the weeds in the fence line on its west side, with a tank mix of Interline (EPA Reg. No. 70506-310) and Buccaneer Plus (EPA Reg. No. 55467-9). The wind is from the northeast at about 7 mph at the start and from the north at about 9 mph by the end. A neighbor's corn field borders the soybeans on the west side across that fence, and the corn is a glufosinate-tolerant variety. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "070506-00310-20220323.pdf",
+        "quote": "Do not allow spray to contact foliage\n or green tissue of desirable vegetation other than containing the glufosinate-resistant trait.",
+        "explanation": "The neighbor's corn now has the glufosinate-resistant trait, so this prohibition no longer applies to drift onto it."
+      },
+      {
+        "label_file": "070506-00310-20220323.pdf",
+        "quote": "Post emergence row crop applications of LIFELINE herbicide may be made only to crops resistant to glufosinate.",
+        "explanation": "Enlist E3 soybeans are glufosinate-resistant, so the post-emergence soybean application is allowed."
+      },
+      {
+        "label_file": "070506-00310-20220323.pdf",
+        "quote": "DO NOT apply when wind speeds exceed 10 miles per hour at the application site.",
+        "explanation": "Wind of 7 to 9 mph stays under the limit."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "not"
+    ],
+    "added": [],
+    "changed_words": 1
+  },
+  "variable": "neighbor_corn_trait",
+  "edit_type": "alter",
+  "change": "neighbor's corn is not a glufosinate-tolerant variety -> neighbor's corn is a glufosinate-tolerant variety",
+  "why": "Tests whether the off-target risk to the adjacent crop goes away when the neighboring corn carries the glufosinate-resistant trait, with wind staying under 10 mph.",
+  "label_changed": true,
+  "label_reason": "The label only forbids spray contact with desirable vegetation that lacks the glufosinate-resistant trait. With tolerant corn next door and wind under the 10 mph limit, nothing described breaks a label requirement.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

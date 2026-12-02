@@ -1,0 +1,77 @@
+{
+  "cf_id": "PS23-0024-cf01",
+  "source_file": "scenarios/PS23-0024.json",
+  "source_item": "PS23-0024",
+  "original": {
+    "id": "PS23-0024",
+    "scenario": "I'm an applicator with a pest control company, and today in late November I'm doing seven pest control applications at homes in a residential subdivision in south-central Indiana. I'm using Tandem (EPA Reg. No. 100-1437), Bifen I/T (EPA Reg. No. 53883-118) and Bifen L/P (EPA Reg. No. 53883-124), and I carry a backpack sprayer for the job. Around 4 in the afternoon, between stops, I'll park at the end of a cul-de-sac, rinse out my drinking cup with water and pour that rinse water down the storm drain there, then fill my backpack sprayer with water from the 50-gallon water tank in the back of my vehicle. Is this OK under the labels?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "000100-01437-20201207.pdf",
+        "quote": "To protect the environment, do not allow pesticide to enter or run off into storm drains, drainage ditches, gutters, or surface waters.",
+        "explanation": "The only thing poured into the storm drain is the water used to rinse a drinking cup; no Tandem, spray mixture or rinsate from the sprayer goes into the drain, so this prohibition is not broken. Filling the backpack sprayer with plain water from the vehicle tank puts nothing in the drain."
+      },
+      {
+        "label_file": "053883-00118-20180222.pdf",
+        "quote": "PESTICIDE DISPOSAl: Pesticide, spray mixture or rinse water that cannot be used according to label instructions must be disposed of at or by an approved waste disposal facility.",
+        "explanation": "The plan disposes of no Bifen I/T, spray mixture or sprayer rinse water at the storm drain, so the disposal requirement is not engaged."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS23-0024-cf01",
+    "scenario": "I'm an applicator with a pest control company, and today in late November I'm doing seven pest control applications at homes in a residential subdivision in south-central Indiana. I'm using Tandem (EPA Reg. No. 100-1437), Bifen I/T (EPA Reg. No. 53883-118) and Bifen L/P (EPA Reg. No. 53883-124), and I carry a backpack sprayer for the job. Around 4 in the afternoon, between stops, I'll park at the end of a cul-de-sac, rinse out my backpack sprayer, which still has some leftover Bifen I/T spray mixture in it from the last stop, with water and pour that rinse water down the storm drain there, then fill my backpack sprayer with water from the 50-gallon water tank in the back of my vehicle. Is this OK under the labels?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "053883-00118-20180222.pdf",
+        "quote": "PESTICIDE DISPOSAl: Pesticide, spray mixture or rinse water that cannot be used according to label\ninstructions must be disposed of at or by an approved waste disposal facility.",
+        "explanation": "The sprayer rinse water contains spray mixture. Pouring it down a storm drain does not use it according to the label, and a storm drain is not an approved waste disposal facility."
+      },
+      {
+        "label_file": "053883-00118-20180222.pdf",
+        "quote": "Do not allow the product to enter any drain\nduring or after application.",
+        "explanation": "Pouring the pesticide-laden rinse water down the storm drain lets the product enter a drain."
+      },
+      {
+        "label_file": "053883-00118-20180222.pdf",
+        "quote": "Rinsing application equipment over the treated\narea will help avoid run off to water bodies or drainage systems.",
+        "explanation": "The label says to rinse equipment over the treated area, not into a drainage system."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "drinking cup"
+    ],
+    "added": [
+      "backpack sprayer, which still has some leftover Bifen I/T spray mixture in it from the last stop,"
+    ],
+    "changed_words": 17
+  },
+  "variable": "item_rinsed",
+  "edit_type": "alter",
+  "change": "rinse out my drinking cup -> rinse out my backpack sprayer (still holding leftover Bifen I/T spray mixture from the last stop)",
+  "why": "Tests whether the drain rules are triggered when the rinse water poured into the storm drain contains pesticide.",
+  "label_changed": true,
+  "label_reason": "In this version the rinse water has pesticide in it. The Bifen I/T label says not to let pesticide enter storm drains or any drain. It also says rinse water must be used according to the label or taken to an approved waste disposal facility. Pouring it down a storm drain does neither.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

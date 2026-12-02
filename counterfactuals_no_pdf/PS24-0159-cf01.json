@@ -1,0 +1,72 @@
+{
+  "cf_id": "PS24-0159-cf01",
+  "source_file": "scenarios/PS24-0159.json",
+  "source_item": "PS24-0159",
+  "original": {
+    "id": "PS24-0159",
+    "scenario": "I'm a certified applicator employed by the farm that operates a field in a rural county in central Indiana, and I'm about to make a pre-plant herbicide application to that field for weeds. The tank mix per acre is Gramoxone SL 3.0 (EPA Reg. No. 100-1652) at 2.7 pt, TRICOR 4F (EPA Reg. No. 70506-68) at 6 oz, Roundup WeatherMAX (EPA Reg. No. 524-537) at 32 oz and AUTHORITY SUPREME (EPA Reg. No. 279-3601) at 7 oz, plus Fulltec adjuvant at 2 oz and EXCAVATOR additive at 12.8 oz. I plan to spray from 12:48 to 1:40 in the afternoon in late May. Conditions are 82°F with a southwest wind at 8.125 mph at the start and 86°F with a south-southwest wind at 5.625 mph by the end. A home with a lawn, trees and flowers sits across the road on the north side of the field. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "000100-01652-20220824.pdf",
+        "quote": "This pesticide may only be applied when the potential for drift to adjacent sensitive areas (e.g., residential areas, bodies of water, non-target plants) is minimal (i.e., when the wind is blowing away from the sensitive area).",
+        "explanation": "From Gramoxone's Mandatory Spray Drift Management section. A southwest wind at the start and a south-southwest wind at the end both blow from the field toward the home, lawn, trees and flowers across the road on the north side. The wind is blowing toward a residential area, not away from it, so the Gramoxone SL 3.0 in the mix may not be applied."
+      },
+      {
+        "label_file": "000279-03601-20180109.pdf",
+        "quote": "Sensitive Areas – F9314-3 must only be applied when the potential for drift to adjacent sensitive areas (e.g. residential areas, bodies of water, known habitats for threatened or endangered species and non-target crops) is minimal.(e.g. when wind is blowing away from the sensitive areas).",
+        "explanation": "The label for EPA Reg. No. 279-3601 (AUTHORITY SUPREME, named by its development code F9314-3 on this label version) has the same binding sensitive-area requirement. The south-southwest to southwest wind carries spray toward the home on the north side."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS24-0159-cf01",
+    "scenario": "I'm a certified applicator employed by the farm that operates a field in a rural county in central Indiana, and I'm about to make a pre-plant herbicide application to that field for weeds. The tank mix per acre is Gramoxone SL 3.0 (EPA Reg. No. 100-1652) at 2.7 pt, TRICOR 4F (EPA Reg. No. 70506-68) at 6 oz, Roundup WeatherMAX (EPA Reg. No. 524-537) at 32 oz and AUTHORITY SUPREME (EPA Reg. No. 279-3601) at 7 oz, plus Fulltec adjuvant at 2 oz and EXCAVATOR additive at 12.8 oz. I plan to spray from 12:48 to 1:40 in the afternoon in late May. Conditions are 82°F with a southwest wind at 8.125 mph at the start and 86°F with a south-southwest wind at 5.625 mph by the end. A home with a lawn, trees and flowers sits across the road on the south side of the field. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "000100-01652-20220824.pdf",
+        "quote": "This pesticide may only be applied when the potential for drift to adjacent sensitive areas (e.g., residential areas, bodies of water, non-target plants) is minimal (i.e., when the wind is blowing away from the sensitive area).",
+        "explanation": "The residential area is now south of the field, and the SW/SSW winds carry drift north, away from it. This meets the Gramoxone condition."
+      },
+      {
+        "label_file": "000279-03601-20180109.pdf",
+        "quote": "Sensitive Areas – F9314-3 must only be applied when the potential for drift to adjacent sensitive areas (e.g. residential areas, bodies of water, known habitats for threatened or endangered species and non-target crops) is minimal.(e.g. when wind is blowing away from the sensitive areas).",
+        "explanation": "The wind blows away from the residence to the south, so drift potential to it is minimal for the Authority Supreme component."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "north"
+    ],
+    "added": [
+      "south"
+    ],
+    "changed_words": 1
+  },
+  "variable": "sensitive_area_location",
+  "edit_type": "alter",
+  "change": "home across the road on the north side of the field -> home across the road on the south side of the field",
+  "why": "Tests whether the verdict depends on the wind blowing toward or away from the residential area. A southwest wind (start) and a south-southwest wind (end) both blow toward the north and northeast, so they blow away from a home on the south side.",
+  "label_changed": true,
+  "label_reason": "Both labels allow application only when drift potential to adjacent sensitive areas is minimal, for example when the wind is blowing away from them. With the home now south of the field, the southwest and south-southwest winds blow away from it for the whole application window. Nothing in the saved quotes is violated, so the verdict changes from possible_violation to proceed.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

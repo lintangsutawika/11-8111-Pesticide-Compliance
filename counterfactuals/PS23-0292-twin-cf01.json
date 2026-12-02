@@ -1,0 +1,77 @@
+{
+  "cf_id": "PS23-0292-twin-cf01",
+  "source_file": "scenarios/PS23-0292.json",
+  "source_item": "PS23-0292-twin",
+  "original": {
+    "id": "PS23-0292-twin",
+    "scenario": "I fly for an aerial application business in a rural county in eastern Indiana. Today, at the end of July, I'm spraying Trivapro Fungicide (EPA Reg. No. 100-1613) by airplane on 88 acres of corn, from about 4:20 to 5:15 in the afternoon. The corn is split into two fields by a county road: a larger field on the north side of the road, which I'll fly mostly in north-south swaths, and a smaller field on the south side. Wind is from the west at 5 mph at the start, picking up to 6 mph by the end. A home sits on the north side of the road with the larger field to its northeast and the smaller field to its southeast. It has a garage and a horse pasture that runs between the house and a wooded area to the east. The owner and her daughter are outside by the garage, and horses are in the pasture. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "000100-01613-20211215.pdf",
+        "quote": "Do not apply this pesticide when the product may drift to non-target areas (i.e., residential areas, bodies of water, known habitat for threatened or endangered species, non-target crops).",
+        "explanation": "With a west wind, the home, garage and pasture are upwind of both corn fields, which lie to their northeast and southeast, so the spray drifts east, away from the residential area."
+      },
+      {
+        "label_file": "000100-01613-20211215.pdf",
+        "quote": "Do not apply this product in a way that will contact workers or other persons, either directly or through drift. Only protected handlers may be in the area during application.",
+        "explanation": "The owner and her daughter are outside the treated fields and upwind of them, so the west wind carries drift away from them. Nobody is in the corn being treated."
+      },
+      {
+        "label_file": "000100-01613-20211215.pdf",
+        "quote": "Do not apply when wind speeds exceed 15 mph at the application site. If the windspeed is greater than 10 mph, the boom length must be 65% or less of the wingspan for fixed wing aircraft and 75% or less of the rotor diameter for helicopters.",
+        "explanation": "Aerial Applications section: the 5-6 mph wind is under the 15 mph maximum and the 10 mph threshold. Field corn is a listed crop that may be treated by air."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS23-0292-twin-cf01",
+    "scenario": "I fly for an aerial application business in a rural county in eastern Indiana. Today, at the end of July, I'm spraying Trivapro Fungicide (EPA Reg. No. 100-1613) by airplane on 88 acres of corn, from about 4:20 to 5:15 in the afternoon. The corn is split into two fields by a county road: a larger field on the north side of the road, which I'll fly mostly in north-south swaths, and a smaller field on the south side. Wind is from the east at 5 mph at the start, picking up to 6 mph by the end. A home sits on the north side of the road with the larger field to its northeast and the smaller field to its southeast. It has a garage and a horse pasture that runs between the house and a wooded area to the east. The owner and her daughter are outside by the garage, and horses are in the pasture. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "000100-01613-20211215.pdf",
+        "quote": "Do not apply this pesticide when the product may drift to non-target areas (i.e.,\nresidential areas, bodies of water, known habitat for threatened or endangered species,\nnon-target crops).",
+        "explanation": "The home lies downwind, to the west of the fields, so drift could reach this residential area."
+      },
+      {
+        "label_file": "000100-01613-20211215.pdf",
+        "quote": "Do not apply this product in a way that will contact workers or other persons, either\ndirectly or through drift. Only protected handlers may be in the area during application.",
+        "explanation": "The owner and her daughter are outside by the garage, downwind of the application."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "west"
+    ],
+    "added": [
+      "east"
+    ],
+    "changed_words": 1
+  },
+  "variable": "wind_direction",
+  "edit_type": "alter",
+  "change": "Wind from the west -> wind from the east",
+  "why": "The home, the people by the garage and the horse pasture lie west of both fields. An east wind would carry drift from the fields toward them.",
+  "label_changed": true,
+  "label_reason": "With an east wind, the residence and the two people outside are directly downwind of both fields. The label bans applying when the product may drift to residential areas, and it bans applying in a way that will contact other persons through drift.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

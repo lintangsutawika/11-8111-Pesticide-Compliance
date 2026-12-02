@@ -1,0 +1,77 @@
+{
+  "cf_id": "PS23-0230-cf02",
+  "source_file": "scenarios/PS23-0230.json",
+  "source_item": "PS23-0230",
+  "original": {
+    "id": "PS23-0230",
+    "scenario": "I'm a certified applicator with a farm cooperative doing a commercial application in southwestern Indiana. In late June, from 8:06 to 10:37 in the morning, I'll spray weeds in a customer's Enlist E3 soybean field with a ground sprayer, using a tank mix of Enlist One (EPA Reg. No. 62719-695) at 1 qt per acre, Zidua SC (EPA Reg. No. 7969-374) at 2 oz per acre and Cornerstone Plus (EPA Reg. No. 524-454-1381) at 40 oz per acre. A neighbor's home sits at the southeast corner of the field, so the field runs along the west and north sides of the property. The neighbors have a vegetable garden with tomatoes near the field edge, plus berry plants and fruit trees. I'll spray right up to the field edge next to their property. It's 78°F with a 7 mph wind from the west at the start, expected to reach 12.5 mph from the west by the end. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "062719-00695-20220329.pdf",
+        "quote": "No application swath can be initiated in, or into an area that is within 30 feet of a sensitive area if the wind direction is towards the sensitive area.",
+        "explanation": "Enlist One, Protection of Sensitive Areas: the applicator must maintain a 30-foot downwind buffer from any area except roads, planted agricultural fields (other than susceptible crops), fields prepared for planting and building footprints. A west wind blows from the field toward the neighbor's home, garden, berry plants and fruit trees on the east side, and the item says the spraying goes right up to the field edge next to that property, so swaths are started within 30 feet of it while the wind blows toward it."
+      },
+      {
+        "label_file": "007969-00374-20211116.pdf",
+        "quote": "DO NOT apply when wind speeds exceed 10 miles per hour at the application site.",
+        "explanation": "Zidua SC, Ground Applications. The wind is expected to reach 12.5 mph by the end of the job, which exceeds the 10 mph maximum for ground application of Zidua SC."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS23-0230-cf02",
+    "scenario": "I'm a certified applicator with a farm cooperative doing a commercial application in southwestern Indiana. In late June, from 8:06 to 10:37 in the morning, I'll spray weeds in a customer's Enlist E3 soybean field with a ground sprayer, using a tank mix of Enlist One (EPA Reg. No. 62719-695) at 1 qt per acre, Zidua SC (EPA Reg. No. 7969-374) at 2 oz per acre and Cornerstone Plus (EPA Reg. No. 524-454-1381) at 40 oz per acre. A neighbor's home sits at the southeast corner of the field, so the field runs along the west and north sides of the property. The neighbors have a vegetable garden with tomatoes near the field edge, plus berry plants and fruit trees. I'll spray right up to the field edge next to their property. It's 78°F with a 7 mph wind from the west at the start, expected to reach 9.5 mph from the west by the end. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "062719-00695-20220329.pdf",
+        "quote": "Applicator must maintain a 30 foot downwind buffer (in the direction in which the wind is blowing) from",
+        "explanation": "The neighbor's yard and garden are downwind of the field, so a 30-foot buffer is required. Spraying up to the edge leaves no buffer."
+      },
+      {
+        "label_file": "062719-00695-20220329.pdf",
+        "quote": "No application swath can be initiated in, or into an area that is within 30 feet of a sensitive area if",
+        "explanation": "The wind is blowing toward the sensitive area, so swaths within 30 feet of it are not allowed."
+      },
+      {
+        "label_file": "007969-00374-20211116.pdf",
+        "quote": "DO NOT apply when wind speeds exceed 10 miles",
+        "explanation": "A wind of 9.5 mph now meets Zidua SC's limit, but the Enlist One buffer violation remains."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "12.5"
+    ],
+    "added": [
+      "9.5"
+    ],
+    "changed_words": 1
+  },
+  "variable": "wind_speed_end",
+  "edit_type": "alter",
+  "change": "expected to reach 12.5 mph -> expected to reach 9.5 mph (still from the west)",
+  "why": "Tests that fixing the Zidua SC wind-speed problem is not enough, because the west wind still blows toward the neighbor's property.",
+  "label_changed": false,
+  "label_reason": "The wind now stays under Zidua SC's 10 mph limit. However, a west wind blows east, toward the neighbor's home and garden next to the west part of the field. Spraying right up to that edge means starting swaths within 30 feet of a sensitive area while the wind blows toward it. Enlist One prohibits this.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

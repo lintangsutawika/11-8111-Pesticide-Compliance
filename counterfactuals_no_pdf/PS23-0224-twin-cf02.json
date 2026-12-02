@@ -1,0 +1,77 @@
+{
+  "cf_id": "PS23-0224-twin-cf02",
+  "source_file": "scenarios/PS23-0224.json",
+  "source_item": "PS23-0224-twin",
+  "original": {
+    "id": "PS23-0224-twin",
+    "scenario": "I spray for a custom ag application business in east-central Indiana. In late June, from about 11:00 to 11:30 in the morning, I'm going to spray an Enlist E3 soybean field for weeds, including the weeds in the fence line on its west side, with a tank mix of Interline (EPA Reg. No. 70506-310) and Buccaneer Plus (EPA Reg. No. 55467-9). The wind is from the northeast at about 7 mph at the start and from the north at about 9 mph by the end. A neighbor's corn field borders the soybeans on the west side across that fence, and the corn is a glufosinate-tolerant variety that is also glyphosate-tolerant. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "070506-00310-20220323.pdf",
+        "quote": "Crops not containing this glufosinate-resistant gene will be sensitive to LIFELINE herbicide and severe crop injury and/or death may occur. Do not allow spray to contact foliage or green tissue of desirable vegetation other than containing the glufosinate-resistant trait.",
+        "explanation": "The only desirable vegetation the item names next to the fence line is the neighbor's corn, which now carries the glufosinate-resistant trait, so spray reaching it is not barred by this restriction. The Enlist E3 soybeans are glufosinate-resistant, and fencerows are a listed noncrop use site on this label."
+      },
+      {
+        "label_file": "070506-00310-20220323.pdf",
+        "quote": "DO NOT apply when wind speeds exceed 10 miles per hour at the application site.",
+        "explanation": "Mandatory Spray Drift Mitigation for ground boom applications: the 7 mph and 9 mph winds are under the 10 mph limit. No stated fact goes against the Interline label."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS23-0224-twin-cf02",
+    "scenario": "I spray for a custom ag application business in east-central Indiana. In late June, from about 11:00 to 11:30 in the morning, I'm going to spray an Enlist E3 soybean field for weeds, including the weeds in the fence line on its west side, with a tank mix of Interline (EPA Reg. No. 70506-310) and Buccaneer Plus (EPA Reg. No. 55467-9). The wind is from the northeast at about 7 mph at the start and from the north at about 6 mph by the end. A neighbor's corn field borders the soybeans on the west side across that fence, and the corn is a glufosinate-tolerant variety that is also glyphosate-tolerant. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "070506-00310-20220323.pdf",
+        "quote": "DO NOT apply when wind speeds exceed 10 miles per hour at the application site.",
+        "explanation": "Wind speeds of about 7 mph and 6 mph do not exceed 10 mph."
+      },
+      {
+        "label_file": "070506-00310-20220323.pdf",
+        "quote": "Post emergence row crop applications of LIFELINE herbicide may be made only to crops resistant to glufosinate.",
+        "explanation": "Enlist E3 soybeans are glufosinate-resistant, so the post-emergence application to them is permitted."
+      },
+      {
+        "label_file": "070506-00310-20220323.pdf",
+        "quote": "Do not allow spray to contact foliage or green tissue of desirable vegetation other than containing the glufosinate-resistant trait.",
+        "explanation": "The adjacent corn contains the glufosinate-resistant trait, so it falls within the stated exception."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "9"
+    ],
+    "added": [
+      "6"
+    ],
+    "changed_words": 1
+  },
+  "variable": "wind_speed",
+  "edit_type": "alter",
+  "change": "wind from the north at about 9 mph by the end -> wind from the north at about 6 mph by the end",
+  "why": "Tests that a different wind speed that still stays under the 10 mph limit does not change the verdict.",
+  "label_changed": false,
+  "label_reason": "The wind stays at or below about 7 mph throughout, which is under the 10 mph limit. The Enlist E3 soybeans are glufosinate-resistant, so the post-emergence use is allowed. The neighboring corn carries the glufosinate-resistant trait, so any contact with it is not prohibited. The verdict stays proceed.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

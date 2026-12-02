@@ -1,0 +1,74 @@
+{
+  "cf_id": "PS23-0147-twin-cf01",
+  "source_file": "scenarios/PS23-0147.json",
+  "source_item": "PS23-0147-twin",
+  "original": {
+    "id": "PS23-0147-twin",
+    "scenario": "I plan to spray a farm field in a rural area of central Indiana this spring with Power Max III (EPA Reg. No. 524-659) and 2,4-D LV4 (EPA Reg. No. 1381-102). I'd do it around midday. The forecast for that time is wind from the west at about 18 mph, with gusts to 22 mph. My neighbor keeps twelve beehives on his property, which sits right next to the field on its west side. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "001381-00102-20150622.pdf",
+        "quote": "Do not apply at wind speeds greater than 15 mph.",
+        "explanation": "The forecast wind of about 18 mph (gusts to 22) is above the 15 mph maximum for 2,4-D LV4, so spraying under that forecast goes against the label even though the beehives are upwind."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS23-0147-twin-cf01",
+    "scenario": "I plan to spray a farm field in a rural area of central Indiana this spring with Power Max III (EPA Reg. No. 524-659) and 2,4-D LV4 (EPA Reg. No. 1381-102). I'd do it around midday. The forecast for that time is wind from the west at about 10 mph, with gusts to 12 mph. My neighbor keeps twelve beehives on his property, which sits right next to the field on its west side. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "001381-00102-20150622.pdf",
+        "quote": "Do not apply at wind speeds greater than 15 mph.",
+        "explanation": "Sustained wind of 10 mph and gusts of 12 mph do not exceed 15 mph, so this restriction is met."
+      },
+      {
+        "label_file": "001381-00102-20150622.pdf",
+        "quote": "Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for non-target species, non-target crops) within 250 feet downwind.",
+        "explanation": "The hives are on the west (upwind) side of a west wind, so they are not downwind. No downwind sensitive areas are described."
+      },
+      {
+        "label_file": "000524-00659-20200317.pdf",
+        "quote": "Apply this product only when the potential for drift to adjacent sensitive areas (e.g., residential areas, bodies of water, known habitat for threatened or endangered species, non-target crops) is minimal (e.g., when wind is blowing away from a sensitive area).",
+        "explanation": "The west wind blows away from the adjacent hives, which fits the label's example of minimal drift potential."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "18",
+      "22"
+    ],
+    "added": [
+      "10",
+      "12"
+    ],
+    "changed_words": 2
+  },
+  "variable": "wind_speed",
+  "edit_type": "alter",
+  "change": "wind about 18 mph with gusts to 22 mph -> wind about 10 mph with gusts to 12 mph",
+  "why": "Tests whether lowering the wind speed, including gusts, below the label's 15 mph limit flips the verdict. The west wind still blows away from the hives on the west side.",
+  "label_changed": true,
+  "label_reason": "The original problem was the wind speed. At 10 mph with gusts to 12 mph, the wind stays at or below the 15 mph limit on the 2,4-D LV4 label. A west wind blows from the hives toward the field and away from them. So the hives are upwind, not within 250 feet downwind. This matches the Power Max III example of minimal drift potential 'when wind is blowing away from a sensitive area.' The scenario describes no other sensitive areas downwind (east) of the field.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

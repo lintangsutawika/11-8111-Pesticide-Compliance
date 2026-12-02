@@ -1,0 +1,69 @@
+{
+  "cf_id": "PS22-0434-twin-cf02",
+  "source_file": "scenarios/PS22-0434.json",
+  "source_item": "PS22-0434-twin",
+  "original": {
+    "id": "PS22-0434-twin",
+    "scenario": "I farm in a rural part of central Indiana and I'm not a certified applicator. In early May I'm going to do a burndown on one of my fields with a tank mix of Roundup PowerMax (EPA Reg. No. 524-549) at 24 oz and Weedone LV6 EC (EPA Reg. No. 71368-11) at 20 oz. I plan to spray from 4:53 to 5:09 in the afternoon. The forecast is 65°F with a 6 mph wind from the northeast at the start, and the same 65°F and 6 mph northeast wind at the end. On the east side, the field borders a neighbor's home, which has large mature oak, tulip-poplar, walnut and maple trees and some tomato plants. Is this OK under the labels?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "071368-00011-20171128.pdf",
+        "quote": "Do not apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for nontarget species, nontarget crops) within 250 feet downwind.",
+        "explanation": "With a 6 mph northeast wind, the speed is under 15 mph and the neighbor's home, trees and tomato plants on the east side are upwind of the field. The item names no sensitive area to the southwest (downwind), so the Weedone LV6 EC wind requirement is met."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS22-0434-twin-cf02",
+    "scenario": "I farm in a rural part of central Indiana and I'm not a certified applicator. In early May I'm going to do a burndown on one of my fields with a tank mix of Roundup PowerMax (EPA Reg. No. 524-549) at 24 oz and Weedone LV6 EC (EPA Reg. No. 71368-11) at 20 oz. I plan to spray from 4:53 to 5:09 in the afternoon. The forecast is 65°F with a 12 mph wind from the northeast at the start, and the same 65°F and 12 mph northeast wind at the end. On the east side, the field borders a neighbor's home, which has large mature oak, tulip-poplar, walnut and maple trees and some tomato plants. Is this OK under the labels?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "071368-00011-20171128.pdf",
+        "quote": "Do not apply at wind speeds greater than 15 mph.",
+        "explanation": "The forecast 12 mph wind is below the 15 mph limit."
+      },
+      {
+        "label_file": "071368-00011-20171128.pdf",
+        "quote": "Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for nontarget species, nontarget crops) within 250 feet downwind.",
+        "explanation": "The northeast wind blows away from the residential area on the east side, so that area is upwind, not downwind."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "6",
+      "6"
+    ],
+    "added": [
+      "12",
+      "12"
+    ],
+    "changed_words": 2
+  },
+  "variable": "wind_speed",
+  "edit_type": "alter",
+  "change": "6 mph at start and end -> 12 mph at start and end",
+  "why": "Tests that a higher wind speed which is still at or below the 15 mph limit, with the wind still blowing away from the home, does not change the verdict.",
+  "label_changed": false,
+  "label_reason": "12 mph does not exceed the 15 mph maximum. A northeast wind carries drift toward the southwest, away from the home on the east side, so no sensitive area is downwind. Neither condition in the label quote is violated.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

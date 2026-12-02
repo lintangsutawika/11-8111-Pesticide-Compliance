@@ -1,0 +1,82 @@
+{
+  "cf_id": "PS23-0165-twin-cf01",
+  "source_file": "scenarios/PS23-0165.json",
+  "source_item": "PS23-0165-twin",
+  "original": {
+    "id": "PS23-0165-twin",
+    "scenario": "I'm a farmer and a certified applicator. In early May, from 6:00 to 6:35 in the evening, I plan to spray one of our farm fields in a rural area of northwest Indiana with a tank mix of Degree Extra (EPA Reg. No. 524-511), Incinerate (EPA Reg. No. 100-1131-1381), 2,4-D LV6 (EPA Reg. No. 1381-250) and Roundup Powermax (EPA Reg. No. 524-659), with AMS, Interlock and Superb Crop Oil added. The wind is forecast from the south at 3 mph at the start and 5 mph by the end. Across the street on the south side of the field there is a house with a front yard and ornamental plants. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "000100-01131-20180313.pdf",
+        "quote": "The pesticide must only be applied when the potential for drift to adjacent sensitive areas (e.g., residential areas, bodies of water, known habitat for threatened or endangered species, non-target crops) is minimal (e.g. when wind is blowing away from the sensitive areas).",
+        "explanation": "With a south wind, the wind blows away from the house across the street on the south side, which is the label's own example of minimal drift potential; 3 to 5 mph is also under Incinerate's 10 mph ground limit."
+      },
+      {
+        "label_file": "000524-00511-20211110.pdf",
+        "quote": "Do not apply when winds are gusty or in excess of 5 miles per hour or when other conditions, including lesser wind velocities, will allow drift to occur.",
+        "explanation": "The stated wind for the Degree Extra plus Roundup and 2,4-D mix is 3 mph rising to 5 mph, not in excess of 5 mph, and it blows away from the only stated non-target site, so no stated condition allows drift to it."
+      },
+      {
+        "label_file": "001381-00250-20171213.pdf",
+        "quote": "Do not apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for non-target species, non-target crops) within 250 feet downwind.",
+        "explanation": "For the 2,4-D LV6, 3 to 5 mph is under 15 mph, and with a south wind the house and ornamentals are upwind; no sensitive area is stated downwind (north) of the field."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS23-0165-twin-cf01",
+    "scenario": "I'm a farmer and a certified applicator. In early May, from 6:00 to 6:35 in the evening, I plan to spray one of our farm fields in a rural area of northwest Indiana with a tank mix of Degree Extra (EPA Reg. No. 524-511), Incinerate (EPA Reg. No. 100-1131-1381), 2,4-D LV6 (EPA Reg. No. 1381-250) and Roundup Powermax (EPA Reg. No. 524-659), with AMS, Interlock and Superb Crop Oil added. The wind is forecast from the north at 3 mph at the start and 5 mph by the end. Across the street on the south side of the field there is a house with a front yard and ornamental plants. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "001381-00250-20171213.pdf",
+        "quote": "Only apply this product if the wind direction favors on-target deposition and\nthere are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for non-target\nspecies, non-target crops) within 250 feet downwind.",
+        "explanation": "The house across the street is a residential area directly downwind of a north wind, and it is within 250 feet."
+      },
+      {
+        "label_file": "000100-01131-20180313.pdf",
+        "quote": "The pesticide must only be applied when the potential for drift to adjacent sensitive\nareas (e.g., residential areas, bodies of water, known habitat for threatened or\nendangered species, non-target crops) is minimal (e.g. when wind is blowing away from\nthe sensitive areas).",
+        "explanation": "The wind would be blowing toward the adjacent residential area, not away from it."
+      },
+      {
+        "label_file": "001381-00250-20171213.pdf",
+        "quote": "Do not apply under circumstances where spray drift may occur to food, forage, or other plantings that might be damaged or crops thereof rendered unfit for sale, use or consumption.",
+        "explanation": "The ornamental plants downwind could be damaged by drift of the 2,4-D."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "south"
+    ],
+    "added": [
+      "north"
+    ],
+    "changed_words": 1
+  },
+  "variable": "wind_direction",
+  "edit_type": "alter",
+  "change": "wind from the south -> wind from the north",
+  "why": "Checks whether a wind blowing toward the house and ornamental plants across the street, which are downwind and well within 250 feet, breaks the labels' downwind sensitive-area and drift rules.",
+  "label_changed": true,
+  "label_reason": "A north wind blows the spray south, toward the house. The house is a residential area with ornamental plants, and it sits across the street, so it is within 250 feet downwind. The 2,4-D LV6 label only allows application when no sensitive areas are within 250 feet downwind. The Incinerate label requires the wind to blow away from sensitive areas. The 2,4-D label also forbids spraying where drift may reach plantings that could be damaged.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

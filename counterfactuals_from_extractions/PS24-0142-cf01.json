@@ -1,0 +1,132 @@
+{
+  "cf_id": "PS24-0142-cf01",
+  "source_file": "data/extractions_opus.jsonl",
+  "case_id": "PS24-0142",
+  "original": {
+    "verdict": "proceed",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "From this photo I was able to determine the product to be Spectracide Weed & Grass Killer Concentrate.",
+      "product_name": [
+        "Spectracide Weed & Grass Killer Concentrate"
+      ],
+      "product_name-passage": [
+        "From this photo I was able to determine the product to be Spectracide Weed & Grass Killer Concentrate."
+      ],
+      "epa_id": [
+        "9688-265"
+      ],
+      "epa_id-passage": [
+        "PPLS Labels: 009688-00265-20240117.pdf"
+      ],
+      "applicator": "individual who uses the building on the HPS property (not an HPS employee)",
+      "applicator-passage": "I was informed that Bob is not an employee and sprays the property since he uses the building there.",
+      "target": "not_mentioned",
+      "target-passage": "",
+      "application_site": "fence line between the Harshman Property Services (HPS) storage property and the neighboring residential property",
+      "application_site-passage": "She stated Larry Harshman has been applying pesticides to the fence line between their properties and it has runoff onto her property.",
+      "location": "Indianapolis, IN 46234",
+      "location-passage": "Indianapolis, IN 46234",
+      "application_method": "not_mentioned",
+      "application_method-passage": "",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "May 18, 2024",
+      "application_date-passage": "Mrs. Fernandez stated Mr. Harshman's last application was on May 18, 2024.",
+      "application_time": "not_mentioned",
+      "application_time-passage": "",
+      "weather": "not_mentioned",
+      "weather-passage": "",
+      "nearby_sites": "complainant's residential lawn and peach trees adjoining the treated fence line",
+      "nearby_sites-passage": "She believes this application injured her lawn and peach tree.",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    }
+  },
+  "counterfactual": {
+    "id": "PS24-0142-cf01",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "From this photo I was able to determine the product to be Spectracide Weed & Grass Killer Concentrate.",
+      "product_name": [
+        "Spectracide Weed & Grass Killer Concentrate"
+      ],
+      "product_name-passage": [
+        "From this photo I was able to determine the product to be Spectracide Weed & Grass Killer Concentrate."
+      ],
+      "epa_id": [
+        "9688-265"
+      ],
+      "epa_id-passage": [
+        "PPLS Labels: 009688-00265-20240117.pdf"
+      ],
+      "applicator": "individual who uses the building on the HPS property (not an HPS employee)",
+      "applicator-passage": "I was informed that Bob is not an employee and sprays the property since he uses the building there.",
+      "target": "not_mentioned",
+      "target-passage": "",
+      "application_site": "fence line between the Harshman Property Services (HPS) storage property and the neighboring residential property",
+      "application_site-passage": "She stated Larry Harshman has been applying pesticides to the fence line between their properties and it has runoff onto her property.",
+      "location": "Indianapolis, IN 46234",
+      "location-passage": "Indianapolis, IN 46234",
+      "application_method": "not_mentioned",
+      "application_method-passage": "",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "10 fl oz of product per gallon of water for each 300 sq ft",
+      "application_rate-passage": "(counterfactual: changed from the extraction)",
+      "application_date": "May 18, 2024",
+      "application_date-passage": "Mrs. Fernandez stated Mr. Harshman's last application was on May 18, 2024.",
+      "application_time": "not_mentioned",
+      "application_time-passage": "",
+      "weather": "not_mentioned",
+      "weather-passage": "",
+      "nearby_sites": "complainant's residential lawn and peach trees adjoining the treated fence line",
+      "nearby_sites-passage": "She believes this application injured her lawn and peach tree.",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    },
+    "scenario": "I use a building on a storage property in a suburban area of central Indiana, though I'm not an employee of the company that owns it. In mid-May I plan to treat the fence line between the storage property and the neighboring residential property with Spectracide Weed & Grass Killer Concentrate (EPA Reg. No. 9688-265), mixed at 10 fl oz of product per gallon of water for each 300 sq ft. On the other side of the fence, the neighbor's lawn and peach trees run right up against the fence line. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "009688-00265-20240117.pdf",
+        "quote": "The single max use rate is 23.31 fl. oz. of product per 1,000 sq ft (equivalent to 0.037 lbs. diquat dibromide, 0.017 lbs. fluazifop- p-butyl, 0.010 lbs. and 0.010 lbs. dicamba acid equivalent, per 1,000 sq ft).",
+        "explanation": "10 fl oz per 300 sq ft works out to about 33.3 fl oz per 1,000 sq ft, which is more than the 23.31 fl oz per 1,000 sq ft single maximum."
+      },
+      {
+        "label_file": "009688-00265-20240117.pdf",
+        "quote": "7 fl oz of product per 300 sq ft is the same as 23.31 fl. oz. of product per 1,000 sq ft (equivalent to 0.037 lbs. diquat dibromide, 0.017 lbs. fluazifop-p-butyl, 0.010 lbs. and dicamba acid equivalent, per 1,000 sq ft).",
+        "explanation": "This confirms that the maximum is 7 fl oz per 300 sq ft. The planned 10 fl oz per 300 sq ft is higher."
+      }
+    ],
+    "constructed": []
+  },
+  "diff": {
+    "field": "application_rate",
+    "before": "not_mentioned",
+    "after": "10 fl oz of product per gallon of water for each 300 sq ft"
+  },
+  "why": "Tests the label's maximum single use rate (7 fl oz per 300 sq ft, i.e. 23.31 fl oz per 1,000 sq ft).",
+  "label_changed": true,
+  "label_reason": "The planned mix of 10 fl oz per 300 sq ft is above the label's stated maximum single use rate of 7 fl oz per 300 sq ft (23.31 fl oz per 1,000 sq ft). That changes the original proceed verdict to possible_violation.",
+  "checks": {
+    "field_editable": true,
+    "value_changed": true,
+    "verdict_valid": true,
+    "length_70_200": true,
+    "quotes_in_labels": true,
+    "quotes_complete": true,
+    "only_case_epa_numbers": true,
+    "no_case_number": true,
+    "no_names_or_places": true,
+    "all_labels_on_disk": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

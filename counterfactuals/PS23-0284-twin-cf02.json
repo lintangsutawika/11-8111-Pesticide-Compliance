@@ -1,0 +1,77 @@
+{
+  "cf_id": "PS23-0284-twin-cf02",
+  "source_file": "scenarios/PS23-0284.json",
+  "source_item": "PS23-0284-twin",
+  "original": {
+    "id": "PS23-0284-twin",
+    "scenario": "In mid-July, around 1 in the afternoon, I'm spraying the weeds in a soybean field in a rural area of central Indiana. The tank mix is Roundup PowerMax 3 (EPA Reg. No. 524-659), Enlist Duo (EPA Reg. No. 62719-649), Warrant Herbicide (EPA Reg. No. 524-591) and Section Three Herbicide (EPA Reg. No. 66330-414), and the soybeans are an Enlist variety. The wind is about 18 mph from the north-northwest. A neighbor's property with fruit trees, flowers and garden plants borders the field on the north side. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "062719-00649-20220329.pdf",
+        "quote": "Do not apply at wind speeds greater than 15 mph. Wind speeds can vary during application. For best results apply when wind speeds are between 3 and 10 mph.",
+        "explanation": "Enlist Duo must not be applied at wind speeds above 15 mph; the stated 18 mph wind exceeds that, so spraying the Enlist Duo mix now goes against the label even though the wind blows away from the neighbor's property."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS23-0284-twin-cf02",
+    "scenario": "In mid-July, around 1 in the afternoon, I'm spraying the weeds in a soybean field in a rural area of central Indiana. The tank mix is Roundup PowerMax 3 (EPA Reg. No. 524-659), Enlist Duo (EPA Reg. No. 62719-649), Warrant Herbicide (EPA Reg. No. 524-591) and Section Three Herbicide (EPA Reg. No. 66330-414), and the soybeans are an Enlist variety. The wind is about 18 mph from the south-southeast. A neighbor's property with fruit trees, flowers and garden plants borders the field on the north side. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "062719-00649-20220329.pdf",
+        "quote": "Do not apply at wind speeds greater than 15 mph.",
+        "explanation": "18 mph is over the limit."
+      },
+      {
+        "label_file": "062719-00649-20220329.pdf",
+        "quote": "Applicator must maintain a 30 foot downwind in field buffer (in the direction in which the wind is blowing)",
+        "explanation": "The wind is now blowing toward the neighbor's property, which is not one of the exempt areas listed, so a 30-foot buffer would be required."
+      },
+      {
+        "label_file": "062719-00649-20220329.pdf",
+        "quote": "No application swath can be initiated in, or into an area that is within 30 feet of a sensitive area if the wind direction is towards the sensitive area.",
+        "explanation": "The wind is directed toward the sensitive area on the north side."
+      },
+      {
+        "label_file": "062719-00649-20220329.pdf",
+        "quote": "Do not apply under circumstances where spray drift may occur to food, forage, or other plantings that",
+        "explanation": "Strong wind blowing toward fruit trees and garden plants creates the drift situation this sentence prohibits."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "north-northwest."
+    ],
+    "added": [
+      "south-southeast."
+    ],
+    "changed_words": 1
+  },
+  "variable": "wind_direction",
+  "edit_type": "alter",
+  "change": "wind from the north-northwest -> from the south-southeast",
+  "why": "Moves the wind so it blows toward the neighbor's sensitive plantings while the speed stays at 18 mph. The verdict stays a violation, and now two label rules are broken instead of one.",
+  "label_changed": false,
+  "label_reason": "18 mph is still over the Enlist Duo 15 mph limit. The wind now blows toward the neighbor's fruit trees and garden plants on the north side. So the label also requires a 30-foot downwind in-field buffer, bans starting a swath toward that area, and bans spraying where drift may reach susceptible plantings.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

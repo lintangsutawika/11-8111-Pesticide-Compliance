@@ -1,0 +1,77 @@
+{
+  "cf_id": "PS23-0064-twin-cf02",
+  "source_file": "scenarios/PS23-0064.json",
+  "source_item": "PS23-0064-twin",
+  "original": {
+    "id": "PS23-0064-twin",
+    "scenario": "I'm an applicator with a pest control company, and one of the accounts I service is a restaurant in central Indiana. On my next visit there I plan to hang one Nuvan ProStrips strip (EPA Reg. No. 5481-533, active ingredient dichlorvos) in the restaurant's kitchen and leave it hanging there. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "005481-00533-20080116.pdf",
+        "quote": "Do not use in kitchens restaurants or areas where food is prepared or served",
+        "explanation": "The item hangs the strip in a restaurant kitchen, a site this precautionary statement expressly prohibits."
+      },
+      {
+        "label_file": "005481-00533-20080116.pdf",
+        "quote": "Do not use in the food/feed processing or food/feed manufacturing or food/feed service establishments Non food/feed areas of these establishments where the product can be used are areas such as garbage rooms lavatories floor drains (to sewer) entries and vestibules offices locker rooms machine rooms boiler rooms utility equipment garages mop closets and product storage (after canning or bottling)",
+        "explanation": "A restaurant is a food service establishment; the label allows use only in its non-food areas (mop closets, lavatories, offices and the like). A kitchen is a food area and is not among them, so placing the strip there goes against the label."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS23-0064-twin-cf02",
+    "scenario": "I'm an applicator with a pest control company, and one of the accounts I service is a restaurant in central Indiana. On my next visit there I plan to hang one Nuvan ProStrips strip (EPA Reg. No. 5481-533, active ingredient dichlorvos) in the restaurant's dining room and leave it hanging there. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "005481-00533-20080116.pdf",
+        "quote": "emergency areas Do not use in kitchens restaurants or areas where food is prepared or served Not to be",
+        "explanation": "Restaurants and areas where food is served are named as prohibited sites."
+      },
+      {
+        "label_file": "005481-00533-20080116.pdf",
+        "quote": "or when effectiveness diminishes Do not use in food/feed processing or food/feed manufacturing or",
+        "explanation": "Together with the next line, this bans use in food/feed service establishments such as restaurants."
+      },
+      {
+        "label_file": "005481-00533-20080116.pdf",
+        "quote": "food/feed service establishments Non-food/feed areas of these establishments where the product can be",
+        "explanation": "Only the listed non-food/feed areas (garbage rooms, lavatories, offices and similar) are allowed. A dining room is not one of them."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "kitchen"
+    ],
+    "added": [
+      "dining room"
+    ],
+    "changed_words": 2
+  },
+  "variable": "placement_site",
+  "edit_type": "alter",
+  "change": "restaurant's kitchen -> restaurant's dining room",
+  "why": "Tests that moving the strip from where food is prepared to where food is served still breaks the same restriction.",
+  "label_changed": false,
+  "label_reason": "The dining room is an area where food is served, inside a restaurant and a food service establishment. The label bans use in all of these. A dining room is also not one of the listed non-food/feed areas, and it is occupied for long periods.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

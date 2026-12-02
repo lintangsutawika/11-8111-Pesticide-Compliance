@@ -1,0 +1,72 @@
+{
+  "cf_id": "PS24-0035-twin-cf01",
+  "source_file": "scenarios/PS24-0035.json",
+  "source_item": "PS24-0035-twin",
+  "original": {
+    "id": "PS24-0035-twin",
+    "scenario": "I farm in central Indiana and hold a private applicator license. In late May I'm going to spray one of our farm fields with a tank mix of Helmet Maxx (EPA Reg. No. 74530-99) at 2 qts/acre and Credit 5.4 (EPA Reg. No. 71368-126) at 32 oz/acre, with 3 Pointer at 1 qt per 100 gallons and In the Trenches at 8 oz/acre. I plan to spray from 5:30 to 7:00 in the evening. The forecast is 80°F with a 5 mph north wind at the start and the same at the end. The neighbor's property along the south side of the field has a commercial garden with tomatoes, beets and strawberries. Is this OK under the labels?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "074530-00099-20230126.pdf",
+        "quote": "Apply this product only when the potential for drift to adjacent sensitive areas (e.g., residential areas, bodies of water, known habitat for threatened or endangered species, non-target crops) is minimal (e.g., when wind is blowing away from the sensitive areas).",
+        "explanation": "Helmet Maxx may be applied only when drift potential to adjacent sensitive areas is minimal, as when the wind blows away from them. A north wind blows from the field directly toward the neighbor's commercial garden of tomatoes, beets and strawberries along the south side, an adjacent non-target crop, so the condition is not met."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS24-0035-twin-cf01",
+    "scenario": "I farm in central Indiana and hold a private applicator license. In late May I'm going to spray one of our farm fields with a tank mix of Helmet Maxx (EPA Reg. No. 74530-99) at 2 qts/acre and Credit 5.4 (EPA Reg. No. 71368-126) at 32 oz/acre, with 3 Pointer at 1 qt per 100 gallons and In the Trenches at 8 oz/acre. I plan to spray from 5:30 to 7:00 in the evening. The forecast is 80°F with a 5 mph south wind at the start and the same at the end. The neighbor's property along the south side of the field has a commercial garden with tomatoes, beets and strawberries. Is this OK under the labels?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "074530-00099-20230126.pdf",
+        "quote": "Apply this product only when the potential for drift to adjacent sensitive areas (e.g., residential areas, bodies of water, known habitat for threatened or endangered species, non-target crops) is minimal (e.g., when wind is blowing away from the sensitive areas).",
+        "explanation": "The garden's tomatoes, beets and strawberries are non-target crops on the south side. A south wind blows away from them, which meets the label's example of minimal drift potential."
+      },
+      {
+        "label_file": "074530-00099-20230126.pdf",
+        "quote": "DO NOT apply when wind speeds exceed 10 miles per hour at the application site.",
+        "explanation": "The 5 mph wind does not exceed 10 mph."
+      },
+      {
+        "label_file": "074530-00099-20230126.pdf",
+        "quote": "MAXIMUM SINGLE APPLICATION RATE: 3.0 qts./product/A (1.3 lbs. metolachlor AI/A, 0.16 lbs. mesotrione AI/A, and 1.25 lbs. atrazine AI/A)",
+        "explanation": "The 2 qts/acre rate of Helmet Maxx is within the 3.0 qts/A maximum."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "north"
+    ],
+    "added": [
+      "south"
+    ],
+    "changed_words": 1
+  },
+  "variable": "wind_direction",
+  "edit_type": "alter",
+  "change": "5 mph north wind at the start and the same at the end -> 5 mph south wind at the start and the same at the end",
+  "why": "Tests whether the drift-to-sensitive-areas restriction is the only problem. A south wind blows from the garden toward the field, so the drift moves away from the commercial garden.",
+  "label_changed": true,
+  "label_reason": "The verdict flips. With a south wind, the wind blows away from the non-target crops on the south side, so drift potential to that sensitive area is minimal, as the label requires. The wind speed of 5 mph is under the 10 mph limit. The rate of 2 qts/acre is under the 3.0 qts/A maximum. No saved label quote is violated.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

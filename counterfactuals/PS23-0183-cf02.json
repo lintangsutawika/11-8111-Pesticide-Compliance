@@ -1,0 +1,67 @@
+{
+  "cf_id": "PS23-0183-cf02",
+  "source_file": "scenarios/PS23-0183.json",
+  "source_item": "PS23-0183",
+  "original": {
+    "id": "PS23-0183",
+    "scenario": "I farm a field in a rural county in southern Indiana, and I'm getting ready to spray it with Gramoxone 3LB (EPA Reg. No. 100-1652) to burn the field down ahead of planting. I don't hold a certified applicator license, but I do all of the spraying on this field myself. I plan to go out in late May, between 10 and 11 in the morning. The wind is forecast out of the northeast at about 3 mph. My neighbor's bee hives sit just northeast of my field, over the property line. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "000100-01652-20220824.pdf",
+        "quote": "TO BE USED BY CERTIFIED APPLICATORS ONLY – NOT TO BE USED BY UNCERTIFIED PERSONS WORKING UNDER THE SUPERVISION OF A CERTIFIED APPLICATOR, EXCEPT THAT UNCERTIFIED PERSONS MAY TRANSPORT CONTAINERS AS PROVIDED UNDER DIRECTIONS FOR USE.",
+        "explanation": "The item states the speaker does not hold a certified applicator license yet plans to apply Gramoxone 3LB himself. This front-panel requirement limits use of the product to certified applicators and expressly excludes uncertified persons working under a certified applicator's supervision, so the described application by an uncertified person is not allowed."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS23-0183-cf02",
+    "scenario": "I farm a field in a rural county in southern Indiana, and I'm getting ready to spray it with Gramoxone 3LB (EPA Reg. No. 100-1652) to burn the field down ahead of planting. I don't hold a certified applicator license, but I do all of the spraying on this field myself. I plan to go out in late May, between 10 and 11 in the morning. The wind is forecast out of the northeast at about 6 mph. My neighbor's bee hives sit just northeast of my field, over the property line. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "000100-01652-20220824.pdf",
+        "quote": "TO BE USED BY CERTIFIED APPLICATORS ONLY – NOT TO BE USED BY UNCERTIFIED PERSONS WORKING UNDER THE SUPERVISION OF A CERTIFIED APPLICATOR, EXCEPT THAT UNCERTIFIED PERSONS MAY TRANSPORT CONTAINERS AS PROVIDED UNDER DIRECTIONS FOR USE.",
+        "explanation": "The farmer is uncertified and plans to spray the product personally, which the label forbids."
+      },
+      {
+        "label_file": "000100-01652-20220824.pdf",
+        "quote": "x Do not apply when wind speeds exceed 10 mph at the application site.",
+        "explanation": "A 6 mph wind is within the limit, so changing the wind speed does not alter the verdict."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "3"
+    ],
+    "added": [
+      "6"
+    ],
+    "changed_words": 1
+  },
+  "variable": "wind_speed",
+  "edit_type": "alter",
+  "change": "about 3 mph -> about 6 mph",
+  "why": "Changes a weather fact but keeps it within the label's wind limit, so the uncertified-applicator problem still decides the verdict.",
+  "label_changed": false,
+  "label_reason": "A 6 mph wind is still below the 10 mph limit and still blows away from the hives. However, the farmer is still not certified, and the label allows only certified applicators to use this restricted use product. Uncertified people may not apply it even under supervision; they may only transport containers.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "cf_id": "PS24-0151-cf04",
+  "source_file": "data/extractions_opus.jsonl",
+  "case_id": "PS24-0151",
+  "original": {
+    "verdict": "possible_violation",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "On May 28, 2025, the complainant, Mr. Servies, stated a herbicide application made to an adjacent farm field injured and killed tomato plants on his property.",
+      "product_name": [
+        "Verdict (saflufenacil, dimethenamid-P)",
+        "Roundup Powermax 3 (glyphosate)"
+      ],
+      "product_name-passage": [
+        "Verdict (EPA Reg. #7969-279, active ingredients of Saflufenacil & Dimethenamid-P)",
+        "Roundup Powermax 3 (EPA Reg. #524-659, active ingredient of Glyphosate)"
+      ],
+      "epa_id": [
+        "7969-279",
+        "524-659"
+      ],
+      "epa_id-passage": [
+        "Verdict (EPA Reg. #7969-279, active ingredients of Saflufenacil & Dimethenamid-P)",
+        "Roundup Powermax 3 (EPA Reg. #524-659, active ingredient of Glyphosate)"
+      ],
+      "applicator": "certified commercial applicator (WCI Family Farms)",
+      "applicator-passage": "Certified Applicator Kegan Smith Company WCI Family Farms Application Type Commercial",
+      "target": "soybeans",
+      "target-passage": "I observed Field #1 & #2 to be planted in soybeans and were at approximately the same growth stage.",
+      "application_site": "soybean field (Field #1) to the south and east of the complainant's property",
+      "application_site-passage": "I observed two fields that directly neighbored Mr. Servies' property, which included a field located to the east and south (Field #1) and a field located to the north (Field #2). I observed Field #1 & #2 to be planted in soybeans and were at approximately the same growth stage.",
+      "location": "Crawfordsville, IN 47933",
+      "location-passage": "Crawfordsville, IN 47933",
+      "application_method": "not_mentioned",
+      "application_method-passage": "",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "Verdict 10 oz/acre; Roundup Powermax 3 19 oz/acre",
+      "application_rate-passage": "Verdict 7969-279 10oz/Ac Roundup Powermax 3 524-659 19oz/Ac",
+      "application_date": "May 21, 2024",
+      "application_date-passage": "listed Kegan Smith had completed his application to Field #1 on May 21, 2024, while the wind was blowing from the south (towards the complainant's property).",
+      "application_time": "12:29 PM-3:10 PM",
+      "application_time-passage": "Date Start End 05/21/2024 12:29 PM 3:10 PM",
+      "weather": "Applicator's records: wind S 15.9 mph at start and 15.7 mph at end, 83.4-85.7°F, blowing towards the complainant's property. Complainant: winds above 15 mph with 30 mph gusts",
+      "weather-passage": [
+        "Time Temp Direction Speed Start 83.4°F S 15.9mph End 85.7°F S 15.7mph",
+        "while the winds were above 15 MPH with 30 MPH gusts."
+      ],
+      "nearby_sites": "complainant's residential property (house, vegetable garden with tomato plants, ornamentals, oak and maple trees) directly adjoining the field to the north and west, downwind of the south wind",
+      "nearby_sites-passage": "Mr. Servies' property is comprised of two lots, the west lot, which holds his house, garden, and ornamental plants, and the east lot, which was mostly mowed grasses.",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    }
+  },
+  "counterfactual": {
+    "id": "PS24-0151-cf04",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "On May 28, 2025, the complainant, Mr. Servies, stated a herbicide application made to an adjacent farm field injured and killed tomato plants on his property.",
+      "product_name": [
+        "Verdict (saflufenacil, dimethenamid-P)",
+        "Roundup Powermax 3 (glyphosate)"
+      ],
+      "product_name-passage": [
+        "Verdict (EPA Reg. #7969-279, active ingredients of Saflufenacil & Dimethenamid-P)",
+        "Roundup Powermax 3 (EPA Reg. #524-659, active ingredient of Glyphosate)"
+      ],
+      "epa_id": [
+        "7969-279",
+        "524-659"
+      ],
+      "epa_id-passage": [
+        "Verdict (EPA Reg. #7969-279, active ingredients of Saflufenacil & Dimethenamid-P)",
+        "Roundup Powermax 3 (EPA Reg. #524-659, active ingredient of Glyphosate)"
+      ],
+      "applicator": "certified commercial applicator (WCI Family Farms)",
+      "applicator-passage": "Certified Applicator Kegan Smith Company WCI Family Farms Application Type Commercial",
+      "target": "soybeans",
+      "target-passage": "I observed Field #1 & #2 to be planted in soybeans and were at approximately the same growth stage.",
+      "application_site": "soybean field (Field #1) to the south and east of the complainant's property",
+      "application_site-passage": "I observed two fields that directly neighbored Mr. Servies' property, which included a field located to the east and south (Field #1) and a field located to the north (Field #2). I observed Field #1 & #2 to be planted in soybeans and were at approximately the same growth stage.",
+      "location": "Crawfordsville, IN 47933",
+      "location-passage": "Crawfordsville, IN 47933",
+      "application_method": "aerial",
+      "application_method-passage": "(counterfactual: changed from the extraction)",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "Verdict 10 oz/acre; Roundup Powermax 3 19 oz/acre",
+      "application_rate-passage": "Verdict 7969-279 10oz/Ac Roundup Powermax 3 524-659 19oz/Ac",
+      "application_date": "May 21, 2024",
+      "application_date-passage": "listed Kegan Smith had completed his application to Field #1 on May 21, 2024, while the wind was blowing from the south (towards the complainant's property).",
+      "application_time": "12:29 PM-3:10 PM",
+      "application_time-passage": "Date Start End 05/21/2024 12:29 PM 3:10 PM",
+      "weather": "Applicator's records: wind S 15.9 mph at start and 15.7 mph at end, 83.4-85.7°F, blowing towards the complainant's property. Complainant: winds above 15 mph with 30 mph gusts",
+      "weather-passage": [
+        "Time Temp Direction Speed Start 83.4°F S 15.9mph End 85.7°F S 15.7mph",
+        "while the winds were above 15 MPH with 30 MPH gusts."
+      ],
+      "nearby_sites": "complainant's residential property (house, vegetable garden with tomato plants, ornamentals, oak and maple trees) directly adjoining the field to the north and west, downwind of the south wind",
+      "nearby_sites-passage": "Mr. Servies' property is comprised of two lots, the west lot, which holds his house, garden, and ornamental plants, and the east lot, which was mostly mowed grasses.",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    },
+    "scenario": "I'm a certified commercial applicator spraying for a family farm in west-central Indiana. In late May, from about 12:30 until 3:10 in the afternoon, I plan to apply a tank mix of Verdict (EPA Reg. No. 7969-279) at 10 oz/acre and Roundup Powermax 3 (EPA Reg. No. 524-659) at 19 oz/acre by air to a field going into soybeans. The field hasn't been planted yet. The forecast is about 83.4°F at the start rising to 85.7°F, with a south wind of 15.9 mph at the start and 15.7 mph by the end. A residential property directly adjoins the field on the north and west sides. It has a house, a vegetable garden with tomato plants, ornamentals, and oak and maple trees. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "000524-00659-20200317.pdf",
+        "quote": "Apply this product only when the potential for drift to adjacent sensitive areas (e.g., residential areas, bodies of water, known habitat for threatened or endangered species, non-target crops) is minimal (e.g., when wind is blowing away from a sensitive area).",
+        "explanation": "This is from Roundup's aerial application section. The adjoining house and garden on the north side are a residential sensitive area, and the 15.9 mph south wind blows toward them, so drift potential is not minimal."
+      },
+      {
+        "label_file": "000524-00659-20200317.pdf",
+        "quote": "Do not allow the herbicide solution to mist, drip, drift, or splash onto desirable vegetation, as small quantities of this product can cause severe damage or destruction to the crop, plants or other vegetation on which application was not intended.",
+        "explanation": "The wind carries the spray onto the neighbour's tomato garden, ornamentals and oak and maple trees."
+      }
+    ],
+    "constructed": [
+      "Wind readings taken from the applicator's records (south, 15.9 mph at start, 15.7 mph at end) and not from the complainant's conflicting report",
+      "The field is not yet planted to soybeans (preplant timing); the facts do not give the crop stage",
+      "Region generalised to west-central Indiana"
+    ]
+  },
+  "diff": {
+    "field": "application_method",
+    "before": "not_mentioned",
+    "after": "aerial"
+  },
+  "why": "Tests the same south wind toward the residence when the mix is applied by air. Roundup's aerial drift section allows application only when drift potential to residential areas is minimal.",
+  "label_changed": false,
+  "label_reason": "Same as the original verdict. Roundup Powermax 3's aerial spray drift section allows application only when drift potential to residential areas is minimal, for example when the wind blows away from them. Here the south wind blows directly toward the adjoining residence.",
+  "checks": {
+    "field_editable": true,
+    "value_changed": true,
+    "verdict_valid": true,
+    "length_70_200": true,
+    "quotes_in_labels": true,
+    "quotes_complete": true,
+    "only_case_epa_numbers": true,
+    "no_case_number": true,
+    "no_names_or_places": true,
+    "all_labels_on_disk": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

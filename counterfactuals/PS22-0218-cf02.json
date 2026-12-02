@@ -1,0 +1,84 @@
+{
+  "cf_id": "PS22-0218-cf02",
+  "source_file": "scenarios/PS22-0218.json",
+  "source_item": "PS22-0218",
+  "original": {
+    "id": "PS22-0218",
+    "scenario": "I work for a company that sprays rights-of-way. In early June, around 10 in the morning, we plan to spray the vegetation along a rural right-of-way in central Indiana from our truck, using Roundup Pro (EPA Reg. No. 524-529), Spyder Extra (EPA Reg. No. 228-690), Esplanade 200 SC (EPA Reg. No. 432-1516) and Method 240SL (EPA Reg. No. 432-1565). The forecast is a wind from the south-southwest at 11.5 mph. A cornfield borders the right-of-way on the north side. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "000432-01516-20200615.pdf",
+        "quote": "Only apply this product when the potential for drift to adjacent sensitive areas is minimal (e.g. when wind is blowing away from the sensitive areas).",
+        "explanation": "Under 'Sensitive Areas' the Esplanade 200 SC label defines sensitive areas to include non-labeled agricultural crop areas. The cornfield borders the right-of-way on the north side and the 11.5 mph south-southwest wind blows from the right-of-way straight toward it, so drift potential to the adjacent sensitive area is not minimal and the label does not allow the application."
+      },
+      {
+        "label_file": "000228-00690-20181119.pdf",
+        "quote": "Do not apply when wind speeds exceed 10 mph at the application site.",
+        "explanation": "Spyder Extra's Mandatory Spray Drift section sets this limit for ground boom applications, and the same 10 mph limit for boom-less ground applications. Spraying from the truck in an 11.5 mph wind exceeds it."
+      },
+      {
+        "label_file": "000432-01565-20200928.pdf",
+        "quote": "Do not apply when wind speed is greater than 10 mph.",
+        "explanation": "This sentence is in Method 240SL's 'Ground Applications - Broadcast' directions. A broadcast spray of the right-of-way from the truck in an 11.5 mph wind is above the limit."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS22-0218-cf02",
+    "scenario": "I work for a company that sprays rights-of-way. In early June, around 10 in the morning, we plan to spray the vegetation along a rural right-of-way in central Indiana from our truck, using Roundup Pro (EPA Reg. No. 524-529), Spyder Extra (EPA Reg. No. 228-690), Esplanade 200 SC (EPA Reg. No. 432-1516) and Method 240SL (EPA Reg. No. 432-1565). The forecast is a wind from the north-northeast at 7 mph. A cornfield borders the right-of-way on the north side. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "000228-00690-20181119.pdf",
+        "quote": "Do not apply when wind speeds exceed 10 mph at the application site.",
+        "explanation": "7 mph does not exceed 10 mph."
+      },
+      {
+        "label_file": "000432-01565-20200928.pdf",
+        "quote": "not apply when wind speed is greater than 10 mph. Apply 10 gallons or more of spray per acre; use spray pressures no greater",
+        "explanation": "Method 240SL's ground-application wind limit is met at 7 mph."
+      },
+      {
+        "label_file": "000432-01516-20200615.pdf",
+        "quote": "this product when the potential for drift to adjacent sensitive areas is minimal (e.g. when wind is blowing away from the sensitive areas).",
+        "explanation": "The wind now blows south, away from the cornfield."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "south-southwest",
+      "11.5"
+    ],
+    "added": [
+      "north-northeast",
+      "7"
+    ],
+    "changed_words": 2
+  },
+  "variable": "wind_forecast",
+  "edit_type": "alter",
+  "change": "wind from the south-southwest at 11.5 mph -> wind from the north-northeast at 7 mph",
+  "why": "Checks the case where the forecast wind is under 10 mph and blows away from the cornfield, so both drift problems are gone. Direction and speed are changed together as one forecast because the original violates on both, and changing either alone would not flip the verdict.",
+  "label_changed": true,
+  "label_reason": "At 7 mph the wind is within the 10 mph ground-application limits on Spyder Extra and Method 240SL. It is also above the 2 to 3 mph range where the labels warn of inversion potential. A wind from the north-northeast blows south, away from the cornfield on the north side, which is the example the labels give of minimal drift to sensitive areas. Nothing else in the scenario conflicts with the labels.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

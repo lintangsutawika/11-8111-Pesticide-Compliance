@@ -1,0 +1,127 @@
+{
+  "cf_id": "PS24-0195-cf01",
+  "source_file": "data/extractions_opus.jsonl",
+  "case_id": "PS24-0195",
+  "original": {
+    "verdict": "proceed",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "Complainant stated he observed an individual applying a herbicide to the sand at Saxony Beach before a heavy rain.",
+      "product_name": [
+        "Roundup Custom For Aquatic & Terrestrial Use"
+      ],
+      "product_name-passage": [
+        "they used Roundup Custom For Aquatic & Terrestrial Use (EPA Reg. #524-343)"
+      ],
+      "epa_id": [
+        "524-343"
+      ],
+      "epa_id-passage": [
+        "Roundup Custom For Aquatic & Terrestrial Use (EPA Reg. #524-343)"
+      ],
+      "applicator": "private (not for hire) applicator for the property management company",
+      "applicator-passage": "this was a private (not for hire) application of a legal general use pesticide.",
+      "target": "vegetation on the beach and fences",
+      "target-passage": "SMC was using pesticides to control vegetation on their property.",
+      "application_site": "sand and fences at Saxony Beach on Saxony Lake",
+      "application_site-passage": "She stated there is a person that spot sprays the fences and beach.",
+      "location": "Saxony Beach, Fishers, IN",
+      "location-passage": "Fishers, IN 46038",
+      "application_method": "spot spraying",
+      "application_method-passage": "She stated there is a person that spot sprays the fences and beach.",
+      "equipment": "John Deere ATV sprayer",
+      "equipment-passage": "He stated he observed two people using a John Deere ATV to spray the beach of Saxony Lake on June 4, 2024.",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "June 4, 2024",
+      "application_date-passage": "He stated he observed two people using a John Deere ATV to spray the beach of Saxony Lake on June 4, 2024.",
+      "application_time": "not_mentioned",
+      "application_time-passage": "",
+      "weather": "heavy rain after the application (complainant)",
+      "weather-passage": "Complainant stated he observed an individual applying a herbicide to the sand at Saxony Beach before a heavy rain.",
+      "nearby_sites": "Saxony Lake next to the treated beach; beach closed to the public; geese feeding on the sprayed vegetation",
+      "nearby_sites-passage": "Mr. Justice stated he observed geese eating the vegetation that was sprayed.",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    }
+  },
+  "counterfactual": {
+    "id": "PS24-0195-cf01",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "Complainant stated he observed an individual applying a herbicide to the sand at Saxony Beach before a heavy rain.",
+      "product_name": [
+        "Roundup Custom For Aquatic & Terrestrial Use"
+      ],
+      "product_name-passage": [
+        "they used Roundup Custom For Aquatic & Terrestrial Use (EPA Reg. #524-343)"
+      ],
+      "epa_id": [
+        "524-343"
+      ],
+      "epa_id-passage": [
+        "Roundup Custom For Aquatic & Terrestrial Use (EPA Reg. #524-343)"
+      ],
+      "applicator": "private (not for hire) applicator for the property management company",
+      "applicator-passage": "this was a private (not for hire) application of a legal general use pesticide.",
+      "target": "vegetation on the beach and fences",
+      "target-passage": "SMC was using pesticides to control vegetation on their property.",
+      "application_site": "sand and fences at Saxony Beach on Saxony Lake",
+      "application_site-passage": "She stated there is a person that spot sprays the fences and beach.",
+      "location": "Saxony Beach, Fishers, IN",
+      "location-passage": "Fishers, IN 46038",
+      "application_method": "spot spraying",
+      "application_method-passage": "She stated there is a person that spot sprays the fences and beach.",
+      "equipment": "John Deere ATV sprayer",
+      "equipment-passage": "He stated he observed two people using a John Deere ATV to spray the beach of Saxony Lake on June 4, 2024.",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "June 4, 2024",
+      "application_date-passage": "He stated he observed two people using a John Deere ATV to spray the beach of Saxony Lake on June 4, 2024.",
+      "application_time": "not_mentioned",
+      "application_time-passage": "",
+      "weather": "heavy rain after the application (complainant)",
+      "weather-passage": "Complainant stated he observed an individual applying a herbicide to the sand at Saxony Beach before a heavy rain.",
+      "nearby_sites": "Saxony Lake next to the treated beach; beach open to the public with swimmers and sunbathers on the sand during the application; geese feeding on the sprayed vegetation",
+      "nearby_sites-passage": "(counterfactual: changed from the extraction)",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    },
+    "scenario": "I'm a private, not-for-hire applicator for the property management company that looks after a lakeside community beach in central Indiana. In early June I plan to spot spray Roundup Custom For Aquatic & Terrestrial Use (EPA Reg. No. 524-343) on the vegetation growing in the sand and along the fences at the beach, using our John Deere ATV sprayer. The lake sits right next to the beach. The beach will be open to the public while I work, and people will be swimming and sunbathing on the sand. Geese often feed on the vegetation there. Heavy rain is in the forecast for after I finish. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "000524-00343-20161018.pdf",
+        "quote": "Do not apply this product in a way that will contact workers or other persons, either directly or through drift. Only protected handlers may be in the area during application.",
+        "explanation": "The person spraying plans to treat the beach sand and fences while members of the public are swimming and sunbathing on the sand. These people are not protected handlers, and they will be in the treated area during the application. Because the plan puts them in the area being sprayed, it breaks this binding requirement."
+      }
+    ],
+    "constructed": []
+  },
+  "diff": {
+    "field": "nearby_sites",
+    "before": "Saxony Lake next to the treated beach; beach closed to the public; geese feeding on the sprayed vegetation",
+    "after": "Saxony Lake next to the treated beach; beach open to the public with swimmers and sunbathers on the sand during the application; geese feeding on the sprayed vegetation"
+  },
+  "why": "Tests the label's binding ban on applying in a way that contacts other persons, and its rule that only protected handlers may be in the area during application, when the public beach is open and in use.",
+  "label_changed": true,
+  "label_reason": "Differs from the original proceed verdict. The beach stays open, so swimmers and sunbathers are on the sand being spot sprayed. The label forbids applying in a way that will contact other persons and allows only protected handlers in the area during application. The site, the fences and the use near the lake are otherwise allowed.",
+  "checks": {
+    "field_editable": true,
+    "value_changed": true,
+    "verdict_valid": true,
+    "length_70_200": true,
+    "quotes_in_labels": true,
+    "quotes_complete": true,
+    "only_case_epa_numbers": true,
+    "no_case_number": true,
+    "no_names_or_places": true,
+    "all_labels_on_disk": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

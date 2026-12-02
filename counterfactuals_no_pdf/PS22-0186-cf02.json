@@ -1,0 +1,82 @@
+{
+  "cf_id": "PS22-0186-cf02",
+  "source_file": "scenarios/PS22-0186.json",
+  "source_item": "PS22-0186",
+  "original": {
+    "id": "PS22-0186",
+    "scenario": "I'm a registered technician with a farm cooperative, working under my supervisor on a commercial job. In mid-May I'm spraying a tank mix of Corvus (EPA Reg. No. 264-1066) at a rate of 3 oz and Atrazine 4L (EPA Reg. No. 1381-158) at a rate of 2 qt on a corn field in a rural area of west-central Indiana, using a crop sprayer, from 1:08 until 3:18 in the afternoon. It's 88°F with a 9 mph wind from the south-southeast, and the same is expected at the end. A soybean field, planted about the same time as the corn, lies directly west of the corn field with no physical boundary between the two. My route starts in the northeast corner of the corn field, makes one pass around the north, west and south edges of the soybean field, and then goes back into the corn field to finish it. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "000264-01066-20201117.pdf",
+        "quote": "For: weed control in field corn, seed corn and corn grown for silage in the states of: AR, AL, CO, DE, GA, IL, IN, IA, KS, KY, LA, MI, MN, MO, MS, MT, NE, NJ, NM, NC, ND, MD, OH, OK, PA, SC, SD, TN, TX, VA, WI, WV and WY.",
+        "explanation": "Corvus is labeled only for field corn, seed corn and silage corn. The planned route sprays the north, west and south edges of a planted soybean field, a site the Corvus label does not list, so that part of the application is off-label."
+      },
+      {
+        "label_file": "000264-01066-20201117.pdf",
+        "quote": "It is a violation of Federal law to use this product in a manner inconsistent with its labeling.",
+        "explanation": "Applying Corvus to the soybean field, which is not a labeled crop (the label's rotational table even keeps soybeans out of a treated field for 9 months), is use inconsistent with the labeling."
+      },
+      {
+        "label_file": "001381-00158-20211110.pdf",
+        "quote": "Atrazine 4L herbicide will control many annual broadleaf and grass weeds in corn, sorghum, sugarcane and certain other crops specified on this label.",
+        "explanation": "Atrazine 4L is for corn, sorghum, sugarcane and the other crops specified on its label; soybeans are not among them (the label's rotational section even warns against planting crops other than corn or sorghum on treated land until the following year), so the tank mix applied to the soybean field edges is also outside the Atrazine 4L label."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS22-0186-cf02",
+    "scenario": "I'm a registered technician with a farm cooperative, working under my supervisor on a commercial job. In mid-May I'm spraying a tank mix of Corvus (EPA Reg. No. 264-1066) at a rate of 3 oz and Atrazine 4L (EPA Reg. No. 1381-158) at a rate of 2 qt on a corn field in a rural area of west-central Indiana, using a crop sprayer, from 1:08 until 3:18 in the afternoon. It's 88°F with a 7 mph wind from the south-southeast, and the same is expected at the end. A soybean field, planted about the same time as the corn, lies directly west of the corn field with no physical boundary between the two. My route starts in the northeast corner of the corn field, makes one pass around the north, west and south edges of the soybean field, and then goes back into the corn field to finish it. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "000264-01066-20201117.pdf",
+        "quote": "is a selective herbicide for the control of important broadleaf and grass weeds in field corn, seed corn, corn grown for silage.",
+        "explanation": "Soybeans are not a labeled site for Corvus."
+      },
+      {
+        "label_file": "000264-01066-20201117.pdf",
+        "quote": "It is a violation of Federal law to use this product in a manner inconsistent with its labeling.",
+        "explanation": "Spraying the soybean field edges is a use inconsistent with the labeling."
+      },
+      {
+        "label_file": "000264-01066-20201117.pdf",
+        "quote": "Do not apply when wind speeds exceed 10 miles per hour at the application site.",
+        "explanation": "A 7 mph wind complies, so the verdict still rests on the soybean application."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "9"
+    ],
+    "added": [
+      "7"
+    ],
+    "changed_words": 1
+  },
+  "variable": "wind_speed",
+  "edit_type": "alter",
+  "change": "9 mph wind -> 7 mph wind",
+  "why": "Tests that a wind change that stays under the 10 mph limit does not cure the off-label application to the soybean field.",
+  "label_changed": false,
+  "label_reason": "The wind remains under the 10 mph limit, both before and after the change. The route still sprays around the soybean field. Corvus is labeled only for field corn, seed corn and silage corn, and using it in a manner inconsistent with its labeling is a violation of Federal law.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

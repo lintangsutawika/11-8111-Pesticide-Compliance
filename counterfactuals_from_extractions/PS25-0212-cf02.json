@@ -1,0 +1,135 @@
+{
+  "cf_id": "PS25-0212-cf02",
+  "source_file": "data/extractions_opus.jsonl",
+  "case_id": "PS25-0212",
+  "original": {
+    "verdict": "proceed",
+    "extraction": {
+      "pesticide_type": "insecticide",
+      "pesticide_type-passage": "Mr. Colwell confirmed Mosquito Joe makes application to the grass and foliage around the building to control mosquitoes, fleas, and ticks due to employee animals that use the area.",
+      "product_name": [
+        "Bifen I/T (bifenthrin)",
+        "Tekko Pro (pyriproxyfen and novaluron)"
+      ],
+      "product_name-passage": [
+        "Bifen I/T (EPA Reg. #53883-118, active ingredient bifenthrin)",
+        "Tekko Pro (EPA Reg. #53883-335, active ingredients pyriproxyfen and novaluron)"
+      ],
+      "epa_id": [
+        "53883-118",
+        "53883-335"
+      ],
+      "epa_id-passage": [
+        "Bifen I/T (EPA Reg. #53883-118, active ingredient bifenthrin)",
+        "Tekko Pro (EPA Reg. #53883-335, active ingredients pyriproxyfen and novaluron)"
+      ],
+      "applicator": "registered technician (head RT, pest control business)",
+      "applicator-passage": "Austin Colwell (RT) stated he makes applications to the surrounding vegetation to keep the pest population down due to staff animals at the business.",
+      "target": "mosquitoes, fleas, and ticks",
+      "target-passage": "to control mosquitoes, fleas, and ticks due to employee animals that use the area.",
+      "application_site": "grass and foliage/vegetation behind the Mosquito Joe business building",
+      "application_site-passage": "Mr. Colwell stated he applies Bifen I/T (EPA Reg. #53883-118, active ingredient bifenthrin)and Tekko Pro (EPA Reg. #53883-335, active ingredients pyriproxyfen and novaluron) to the vegetation behind the business.",
+      "location": "New Albany, Indiana",
+      "location-passage": "On July 14, 2025, I conducted a site investigation at Mosquito Joe in New Albany, Indiana.",
+      "application_method": "not_mentioned",
+      "application_method-passage": "",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "not_mentioned",
+      "application_date-passage": "",
+      "application_time": "not_mentioned",
+      "application_time-passage": "",
+      "weather": "not_mentioned",
+      "weather-passage": "",
+      "nearby_sites": "not_mentioned",
+      "nearby_sites-passage": "",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    }
+  },
+  "counterfactual": {
+    "id": "PS25-0212-cf02",
+    "extraction": {
+      "pesticide_type": "insecticide",
+      "pesticide_type-passage": "Mr. Colwell confirmed Mosquito Joe makes application to the grass and foliage around the building to control mosquitoes, fleas, and ticks due to employee animals that use the area.",
+      "product_name": [
+        "Bifen I/T (bifenthrin)",
+        "Tekko Pro (pyriproxyfen and novaluron)"
+      ],
+      "product_name-passage": [
+        "Bifen I/T (EPA Reg. #53883-118, active ingredient bifenthrin)",
+        "Tekko Pro (EPA Reg. #53883-335, active ingredients pyriproxyfen and novaluron)"
+      ],
+      "epa_id": [
+        "53883-118",
+        "53883-335"
+      ],
+      "epa_id-passage": [
+        "Bifen I/T (EPA Reg. #53883-118, active ingredient bifenthrin)",
+        "Tekko Pro (EPA Reg. #53883-335, active ingredients pyriproxyfen and novaluron)"
+      ],
+      "applicator": "registered technician (head RT, pest control business)",
+      "applicator-passage": "Austin Colwell (RT) stated he makes applications to the surrounding vegetation to keep the pest population down due to staff animals at the business.",
+      "target": "mosquitoes, fleas, and ticks",
+      "target-passage": "to control mosquitoes, fleas, and ticks due to employee animals that use the area.",
+      "application_site": "grass and foliage/vegetation behind the Mosquito Joe business building",
+      "application_site-passage": "Mr. Colwell stated he applies Bifen I/T (EPA Reg. #53883-118, active ingredient bifenthrin)and Tekko Pro (EPA Reg. #53883-335, active ingredients pyriproxyfen and novaluron) to the vegetation behind the business.",
+      "location": "New Albany, Indiana",
+      "location-passage": "On July 14, 2025, I conducted a site investigation at Mosquito Joe in New Albany, Indiana.",
+      "application_method": "not_mentioned",
+      "application_method-passage": "",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "Bifen I/T at 2 fl. oz. per 1,000 sq. ft.",
+      "application_rate-passage": "(counterfactual: changed from the extraction)",
+      "application_date": "not_mentioned",
+      "application_date-passage": "",
+      "application_time": "not_mentioned",
+      "application_time-passage": "",
+      "weather": "not_mentioned",
+      "weather-passage": "",
+      "nearby_sites": "not_mentioned",
+      "nearby_sites-passage": "",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    },
+    "scenario": "I'm the head registered technician at a pest control business in a small city in southern Indiana. I'm about to treat the grass and the foliage and vegetation behind our own business building for mosquitoes, fleas, and ticks. I'll be using Bifen I/T (EPA Reg. No. 53883-118) at 2 fl. oz. per 1,000 sq. ft., together with Tekko Pro (EPA Reg. No. 53883-335). I want strong, long-lasting control back there. Is this OK under the labels?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "053883-00118-20180222.pdf",
+        "quote": "Bifenthrin TC may, however, be applied at up to 1 fl. oz. per 1000 square feet at the discretion of the applicator.",
+        "explanation": "This sentence is in the Lawn Application Rates section of the Bifen I/T label (Bifenthrin TC, alternate name Bifen I/T, EPA Reg. No. 53883-118). It caps grass applications at 1 fl. oz. per 1000 square feet. The planned 2 fl. oz. per 1,000 sq. ft. is over that cap."
+      }
+    ],
+    "constructed": []
+  },
+  "diff": {
+    "field": "application_rate",
+    "before": "not_mentioned",
+    "after": "Bifen I/T at 2 fl. oz. per 1,000 sq. ft."
+  },
+  "why": "Tests the Bifen I/T maximum lawn rate of 1 fl. oz. per 1,000 sq. ft.",
+  "label_changed": true,
+  "label_reason": "The original facts gave no rate. The new rate for Bifen I/T on grass is 2 fl. oz. per 1,000 sq. ft., which is twice the label's stated maximum of 1 fl. oz. per 1,000 sq. ft. That makes the verdict possible_violation.",
+  "checks": {
+    "field_editable": true,
+    "value_changed": true,
+    "verdict_valid": true,
+    "length_70_200": true,
+    "quotes_in_labels": true,
+    "quotes_complete": true,
+    "only_case_epa_numbers": true,
+    "no_case_number": true,
+    "no_names_or_places": true,
+    "all_labels_on_disk": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

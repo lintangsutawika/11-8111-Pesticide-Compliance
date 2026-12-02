@@ -1,0 +1,77 @@
+{
+  "cf_id": "PS23-0276-twin-cf01",
+  "source_file": "scenarios/PS23-0276.json",
+  "source_item": "PS23-0276-twin",
+  "original": {
+    "id": "PS23-0276-twin",
+    "scenario": "I'm a certified applicator flying for an aerial application business, and a farm cooperative has hired us to treat a corn field in north-central Indiana in late July. It's an aerial fungicide and insecticide pass with Delaro 325 SC (EPA Reg. No. 264-1055) at 8 oz/ac and Grizzly Too (EPA Reg. No. 100-1295-1381) at 1.6 oz/ac. I plan to fly it from 1:42 to 2:04 in the afternoon. The forecast is 84°F with a 17 mph wind from the south-southwest at the start and the end. A residence with landscape plants sits at the southeast corner of the field, at a crossroads, so the field runs along the north and west sides of that property. County roads run along the south and east sides of the corner, and there are other corn fields to the south, southeast and east of the residence. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "000100-01295-20141113.pdf",
+        "quote": "Do not apply when the wind velocity exceeds 15 mph.",
+        "explanation": "Grizzly Too's spray drift requirements forbid application when wind exceeds 15 mph; the planned 17 mph wind is above it."
+      },
+      {
+        "label_file": "000264-01055-20221027.pdf",
+        "quote": "For aerial applications, DO NOT apply when wind speeds exceed 15 mph at the application site.",
+        "explanation": "The pass is aerial and the wind would be 17 mph, above Delaro 325 SC's 15 mph aerial limit."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS23-0276-twin-cf01",
+    "scenario": "I'm a certified applicator flying for an aerial application business, and a farm cooperative has hired us to treat a corn field in north-central Indiana in late July. It's an aerial fungicide and insecticide pass with Delaro 325 SC (EPA Reg. No. 264-1055) at 8 oz/ac and Grizzly Too (EPA Reg. No. 100-1295-1381) at 1.6 oz/ac. I plan to fly it from 1:42 to 2:04 in the afternoon. The forecast is 84°F with a 9 mph wind from the south-southwest at the start and the end. A residence with landscape plants sits at the southeast corner of the field, at a crossroads, so the field runs along the north and west sides of that property. County roads run along the south and east sides of the corner, and there are other corn fields to the south, southeast and east of the residence. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "000264-01055-20221027.pdf",
+        "quote": "For aerial applications, DO NOT apply when wind speeds exceed 15 mph at the application site.",
+        "explanation": "9 mph is below the 15 mph aerial limit."
+      },
+      {
+        "label_file": "000100-01295-20141113.pdf",
+        "quote": "Do not apply when the wind velocity exceeds 15 mph.",
+        "explanation": "9 mph is below the limit."
+      },
+      {
+        "label_file": "000100-01295-20141113.pdf",
+        "quote": "Only apply this product if the wind direction favors on-target deposition.",
+        "explanation": "A south-southwest wind carries drift north-northeast, away from the residence at the field's southeast corner."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "17"
+    ],
+    "added": [
+      "9"
+    ],
+    "changed_words": 1
+  },
+  "variable": "wind_speed",
+  "edit_type": "alter",
+  "change": "17 mph wind -> 9 mph wind (direction unchanged, south-southwest)",
+  "why": "Tests whether the verdict flips once the wind speed falls below the 15 mph aerial limit on both labels, with the south-southwest wind still blowing spray away from the residence, which sits southeast of the field.",
+  "label_changed": true,
+  "label_reason": "At 9 mph the wind is below both labels' 15 mph aerial limit. It is also at or below 10 mph, so Delaro's stricter boom-length rule for winds over 10 mph does not apply. A south-southwest wind carries spray to the north-northeast, away from the residence at the southeast corner and onto the field, so the wind direction favors on-target deposition. The rates fit the labels: 8 fl oz/acre is within Delaro's corn range of 8.0–12.0 fl oz/acre, and 1.6 oz/ac is within the corn foliar range of 0.96–1.60 fl oz on the 100-1295 label.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

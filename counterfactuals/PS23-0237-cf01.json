@@ -1,0 +1,75 @@
+{
+  "cf_id": "PS23-0237-cf01",
+  "source_file": "scenarios/PS23-0237.json",
+  "source_item": "PS23-0237",
+  "original": {
+    "id": "PS23-0237",
+    "scenario": "I'm an applicator with a farm co-op. In early summer I'm spraying a farm field that runs along a county road in east-central Indiana with Total (EPA Reg. No. 70506-310-1381), Zidua SC (EPA Reg. No. 7969-374) and Volunteer (EPA Reg. No. 42750-72-55467), using the sprayer's booms. Between the field and the county road there is a ditch where the landowner, who leases the field to another farmer, has been trying to grow grass to stop erosion. On the pass along that edge I plan to extend the spray boom out over the ditch. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "042750-00072-20200520.pdf",
+        "quote": "DO NOT allow CLETHODIM 2E to contact desirable grass crops including corn, rice, sorghum, small grains, or turf, as these and other grass crops will be injured or killed.",
+        "explanation": "Volunteer is the clethodim product (Clethodim 2E label, 42750-72). Extending the boom out over the ditch sprays the grass the landowner is growing there for erosion control, so the product would directly contact desirable grass, which this prohibits."
+      },
+      {
+        "label_file": "070506-00310-20220323.pdf",
+        "quote": "Do not allow spray to contact foliage or green tissue of desirable vegetation other than containing the glufosinate-resistant trait.",
+        "explanation": "Total is the glufosinate product (Lifeline label, 70506-310). The ditch grass is desirable vegetation without the glufosinate-resistant trait, and the plan sprays it directly."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS23-0237-cf01",
+    "scenario": "I'm an applicator with a farm co-op. In early summer I'm spraying a farm field that runs along a county road in east-central Indiana with Total (EPA Reg. No. 70506-310-1381), Zidua SC (EPA Reg. No. 7969-374) and Volunteer (EPA Reg. No. 42750-72-55467), using the sprayer's booms. Between the field and the county road there is a ditch where the landowner, who leases the field to another farmer, has been trying to grow grass to stop erosion. On the pass along that edge I plan to shut off the outer boom section so that no spray goes out over the ditch. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "070506-00310-20220323.pdf",
+        "quote": "Do not allow spray to contact foliage or green tissue of desirable vegetation other than containing the glufosinate-resistant trait.",
+        "explanation": "Shutting off the boom over the ditch keeps the glufosinate spray off the desirable grass."
+      },
+      {
+        "label_file": "042750-00072-20200520.pdf",
+        "quote": "DO NOT allow CLETHODIM 2E to contact desirable grass crops including corn, rice, sorghum, small grains,",
+        "explanation": "The clethodim mix is not sprayed onto the grass the landowner wants in the ditch."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "extend",
+      "boom"
+    ],
+    "added": [
+      "shut off",
+      "outer boom section so that no",
+      "goes"
+    ],
+    "changed_words": 9
+  },
+  "variable": "boom_extent_over_ditch",
+  "edit_type": "alter",
+  "change": "plan to extend the spray boom out over the ditch -> plan to shut off the outer boom section so no spray goes over the ditch",
+  "why": "Tests whether keeping the boom and spray inside the field, off the grass in the ditch, removes the conflict with the rules against contacting desirable vegetation and desirable grass.",
+  "label_changed": true,
+  "label_reason": "The violation came from spraying straight onto the grass the landowner wants in the ditch. With the outer boom section shut off, the spray stays in the field and does not hit that grass on purpose. The labels still tell the applicator to control drift, but nothing in the scenario shows a breach of those rules.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

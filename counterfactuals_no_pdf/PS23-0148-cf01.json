@@ -1,0 +1,87 @@
+{
+  "cf_id": "PS23-0148-cf01",
+  "source_file": "scenarios/PS23-0148.json",
+  "source_item": "PS23-0148",
+  "original": {
+    "id": "PS23-0148",
+    "scenario": "I'm a certified applicator with a farm cooperative, doing a commercial application. In mid-April I'm spraying a no-till field in central Indiana that is going to soybeans, ahead of planting, for weed control. The tank mix per acre is 1.75 pt Boundary 6.5 EC (EPA Reg. No. 100-1162), 20 oz Roundup PowerMax 3 (EPA Reg. No. 524-659) and 0.75 pt 2,4-D LV6 (EPA Reg. No. 1381-250). I plan to spray from 10:00 AM to 12:00 PM. The forecast is 80°F with a 5 mph wind from the south at the start and the end of the job. The field wraps around a neighbor's home: it runs along the east and south sides of the property, which has oak and poplar trees, a grapevine, a vegetable garden and flowers. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "001381-00250-20171213.pdf",
+        "quote": "Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for non-target species, non-target crops) within 250 feet downwind.",
+        "explanation": "A south wind carries the 2,4-D LV6 spray north, straight onto the neighbor's home, trees and garden, which border the field's south section on the north side. A residential area right next to the field is within 250 feet downwind and the wind does not favor on-target deposition."
+      },
+      {
+        "label_file": "000100-01162-20221214.pdf",
+        "quote": "This pesticide may only be applied when the potential for drift to adjacent sensitive areas (e.g., residential areas, bodies of water, non-target plants) is minimal (i.e., when the wind is blowing away from the sensitive area).",
+        "explanation": "Boundary 6.5 EC may only be applied when the wind blows away from adjacent residential areas and non-target plants; the south wind blows toward the bordering home and its trees, garden and flowers."
+      },
+      {
+        "label_file": "000524-00659-20200317.pdf",
+        "quote": "Apply this product only when the potential for drift to adjacent sensitive areas (e.g., residential areas, bodies of water, known habitat for threatened or endangered species, non-target crops) is minimal (e.g., when wind is blowing away from a sensitive area).",
+        "explanation": "Roundup PowerMax 3 carries the same restriction; the planned south wind blows toward the adjacent residence."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS23-0148-cf01",
+    "scenario": "I'm a certified applicator with a farm cooperative, doing a commercial application. In mid-April I'm spraying a no-till field in central Indiana that is going to soybeans, ahead of planting, for weed control. The tank mix per acre is 1.75 pt Boundary 6.5 EC (EPA Reg. No. 100-1162), 20 oz Roundup PowerMax 3 (EPA Reg. No. 524-659) and 0.75 pt 2,4-D LV6 (EPA Reg. No. 1381-250). I plan to spray from 10:00 AM to 12:00 PM. The forecast is 80°F with a 5 mph wind from the northwest at the start and the end of the job. The field wraps around a neighbor's home: it runs along the east and south sides of the property, which has oak and poplar trees, a grapevine, a vegetable garden and flowers. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "000100-01162-20221214.pdf",
+        "quote": "This pesticide may only be applied when the potential for drift to adjacent sensitive areas (e.g., residential areas, bodies of water, non-target plants) is minimal (i.e., when the wind is blowing away from the sensitive area).",
+        "explanation": "A northwest wind blows away from the neighbor's property for both field sides, so Boundary's drift condition is satisfied."
+      },
+      {
+        "label_file": "000524-00659-20200317.pdf",
+        "quote": "Apply this product only when the potential for drift to adjacent sensitive areas (e.g., residential areas, bodies of water, known habitat for threatened or endangered species, non-target crops) is minimal (e.g., when wind is blowing away from a sensitive area).",
+        "explanation": "The wind is blowing away from the residential area, so Roundup PowerMax 3's condition is met."
+      },
+      {
+        "label_file": "001381-00250-20171213.pdf",
+        "quote": "Do not apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for non-target species, non-target crops) within 250 feet downwind.",
+        "explanation": "The 5 mph wind is below 15 mph. With a northwest wind the home and garden are upwind, not within 250 feet downwind."
+      },
+      {
+        "label_file": "001381-00250-20171213.pdf",
+        "quote": "Maximum of 1.43 pints (1 lb. ae) per preplant application.",
+        "explanation": "The 0.75 pt/acre 2,4-D LV6 rate is within the preplant maximum."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "south"
+    ],
+    "added": [
+      "northwest"
+    ],
+    "changed_words": 1
+  },
+  "variable": "wind_direction",
+  "edit_type": "alter",
+  "change": "wind from the south -> wind from the northwest",
+  "why": "Tests whether moving the wind so it blows away from the neighbor's property (southeast, away from both the east and south field edges) clears the downwind sensitive-area restriction shared by all three labels.",
+  "label_changed": true,
+  "label_reason": "A northwest wind blows toward the southeast. That carries drift away from the residence, trees, grapevine and garden on both the east and south field edges. The labels' condition is met: the wind is blowing away from the sensitive area, and no sensitive area is downwind. The 5 mph wind is under the 15 mph limit. The 0.75 pt 2,4-D LV6 rate is under the 1.43 pint preplant maximum. Nothing in the saved quotes is violated.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

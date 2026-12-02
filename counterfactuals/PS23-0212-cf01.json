@@ -1,0 +1,89 @@
+{
+  "cf_id": "PS23-0212-cf01",
+  "source_file": "scenarios/PS23-0212.json",
+  "source_item": "PS23-0212",
+  "original": {
+    "id": "PS23-0212",
+    "scenario": "I'm a certified applicator with a farm cooperative, making a commercial ground application in mid-May to a field in north-central Indiana that has weeds and a cover crop on it. The field is going to Enlist soybeans, which have not come up yet. The tank mix per acre is Enlist One (EPA Reg. No. 62719-695) at 32 oz/A, Roundup PowerMAX 3 (EPA Reg. No. 524-659) at 32 oz/A, Zidua SC (EPA Reg. No. 7969-374) at 3.2 oz/A and Dimetric EXT (EPA Reg. No. 1381-197) at 6 oz/A. I plan to spray from 9:05 to 11:20 in the morning. The forecast is 50°F with a 9 mph wind from the east at the start and 51°F with a 9 mph east wind at the end. A home borders the field on the west side; the yard has pawpaw, redbud and maple trees and grapevines. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "062719-00695-20220329.pdf",
+        "quote": "No application swath can be initiated in, or into an area that is within 30 feet of a sensitive area if the wind direction is towards the sensitive area.",
+        "explanation": "The home and its trees and grapevines border the field on the west, and an east wind blows toward them. Under the Enlist One label, a residential yard is not one of the areas exempt from the 30 foot downwind buffer, so swaths along that edge may not be sprayed while the wind blows toward the home, and the plan is to spray the field in an east wind throughout."
+      },
+      {
+        "label_file": "000524-00659-20200317.pdf",
+        "quote": "Apply this product only when the potential for drift to adjacent sensitive areas (e.g., residential areas, bodies of water, known habitat for threatened or endangered species, non-target crops) is minimal (e.g., when wind is blowing away from a sensitive area).",
+        "explanation": "Roundup PowerMAX 3 may be applied only when drift potential to an adjacent residential area is minimal, e.g. when the wind blows away from it; here a 9 mph wind blows from the field straight toward the bordering home."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS23-0212-cf01",
+    "scenario": "I'm a certified applicator with a farm cooperative, making a commercial ground application in mid-May to a field in north-central Indiana that has weeds and a cover crop on it. The field is going to Enlist soybeans, which have not come up yet. The tank mix per acre is Enlist One (EPA Reg. No. 62719-695) at 32 oz/A, Roundup PowerMAX 3 (EPA Reg. No. 524-659) at 32 oz/A, Zidua SC (EPA Reg. No. 7969-374) at 3.2 oz/A and Dimetric EXT (EPA Reg. No. 1381-197) at 6 oz/A. I plan to spray from 9:05 to 11:20 in the morning. The forecast is 50°F with a 9 mph wind from the west at the start and 51°F with a 9 mph west wind at the end. A home borders the field on the west side; the yard has pawpaw, redbud and maple trees and grapevines. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "062719-00695-20220329.pdf",
+        "quote": "No application swath can be initiated in, or into an area that is within 30 feet of a sensitive area if\n the wind direction is towards the sensitive area.",
+        "explanation": "The wind now blows east, away from the yard on the west side, so the downwind buffer rule is met."
+      },
+      {
+        "label_file": "000524-00659-20200317.pdf",
+        "quote": "Apply this product only when the potential for drift to adjacent sensitive areas (e.g., residential areas, bodies\nof water, known habitat for threatened or endangered species, non-target crops) is minimal (e.g., when\nwind is blowing away from a sensitive area).",
+        "explanation": "The wind is blowing away from the residential area, which is the example the label gives."
+      },
+      {
+        "label_file": "007969-00374-20211116.pdf",
+        "quote": "DO NOT apply when wind speeds exceed 10 miles",
+        "explanation": "9 mph does not exceed 10 mph."
+      },
+      {
+        "label_file": "062719-00695-20220329.pdf",
+        "quote": "Do not apply at wind speeds greater than 15 mph.",
+        "explanation": "9 mph is within the Enlist One wind limit."
+      },
+      {
+        "label_file": "062719-00695-20220329.pdf",
+        "quote": "Make a single application of 1.5 to 2.0 pints of GF-3335 per acre.",
+        "explanation": "32 oz/A equals 2.0 pints/A, which is within the preemergence rate range."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "east",
+      "east"
+    ],
+    "added": [
+      "west",
+      "west"
+    ],
+    "changed_words": 2
+  },
+  "variable": "wind_direction",
+  "edit_type": "alter",
+  "change": "9 mph wind from the east at start and end -> 9 mph wind from the west at start and end (blowing east, away from the home on the west side)",
+  "why": "Tests whether the violation depends on the wind blowing toward the residential yard on the west side. With a west wind the drift goes away from the home, and 9 mph is still at or under every speed limit on the labels.",
+  "label_changed": true,
+  "label_reason": "The original problem was the east wind blowing toward the residential yard to the west. With a west wind, the wind blows away from the home. That meets the Enlist One rule against starting swaths within 30 ft of a sensitive area when the wind blows toward it, and the Roundup sensitive-area rule. The 9 mph wind is also under the Zidua SC 10 mph limit and the Enlist One 15 mph limit. The Enlist One rate of 32 oz (2 pints) is inside the 1.5 to 2.0 pint preplant-through-preemergence range for Enlist crops.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

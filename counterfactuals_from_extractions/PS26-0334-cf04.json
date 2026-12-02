@@ -1,0 +1,145 @@
+{
+  "cf_id": "PS26-0334-cf04",
+  "source_file": "data/extractions_opus.jsonl",
+  "case_id": "PS26-0334",
+  "original": {
+    "verdict": "proceed",
+    "extraction": {
+      "pesticide_type": "insecticide",
+      "pesticide_type-passage": "Mr. Kane stated applications are made for ants and Bedbugs.",
+      "product_name": [
+        "Temprid FX (imidacloprid, beta-cyfluthrin)",
+        "Alpine WSG (dinotefuran)"
+      ],
+      "product_name-passage": [
+        "Temprid FX (EPA Reg. #432-1544, active ingredients imidacloprid and B-cyfluthrin)",
+        "Alpine WSG (EPA. Reg. #499-561, active ingredient dinotefuran)"
+      ],
+      "epa_id": [
+        "432-1544",
+        "499-561"
+      ],
+      "epa_id-passage": [
+        "Temprid FX (EPA Reg. #432-1544, active ingredients imidacloprid and B-cyfluthrin)",
+        "Alpine WSG (EPA. Reg. #499-561, active ingredient dinotefuran)"
+      ],
+      "applicator": "hospital maintenance coordinator (in-house staff)",
+      "applicator-passage": "On September 22, 2026, I met with Austin Kane, Maintenance Coordinator, at Decatur County Memorial Hospital.",
+      "target": "ants and bed bugs",
+      "target-passage": "Mr. Kane stated applications are made for ants and Bedbugs.",
+      "application_site": "hospital grounds: patient rooms and common/public areas of Decatur County Memorial Hospital",
+      "application_site-passage": "Mr. Kane stated he makes applications on the hospital grounds.",
+      "location": "Greensburg, IN 47240",
+      "location-passage": "Decatur County Memorial Hospital Greensburg, IN 47240",
+      "application_method": "indoor spray application to vacated patient rooms and to common areas when no persons are present",
+      "application_method-passage": "Mr. Kane stated when an application to a hospital room occurs the patient is removed, cleaning staff clean the room, he makes an application, and the room remains vacant for a minimum of one hour to let product completely dry.",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "not_mentioned",
+      "application_date-passage": "",
+      "application_time": "late evening for common/public areas when no persons are present",
+      "application_time-passage": "Mr. Kane stated when he makes applications to common or public areas, he waits until late evening when no persons are present or he shuts down the area.",
+      "weather": "not_mentioned",
+      "weather-passage": "",
+      "nearby_sites": "patients, staff and the public in hospital rooms and common areas (rooms vacated and areas closed during applications)",
+      "nearby_sites-passage": "Mr. Kane stated when he makes applications to common or public areas, he waits until late evening when no persons are present or he shuts down the area.",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    }
+  },
+  "counterfactual": {
+    "id": "PS26-0334-cf04",
+    "extraction": {
+      "pesticide_type": "insecticide",
+      "pesticide_type-passage": "Mr. Kane stated applications are made for ants and Bedbugs.",
+      "product_name": [
+        "Temprid FX (imidacloprid, beta-cyfluthrin)",
+        "Alpine WSG (dinotefuran)"
+      ],
+      "product_name-passage": [
+        "Temprid FX (EPA Reg. #432-1544, active ingredients imidacloprid and B-cyfluthrin)",
+        "Alpine WSG (EPA. Reg. #499-561, active ingredient dinotefuran)"
+      ],
+      "epa_id": [
+        "432-1544",
+        "499-561"
+      ],
+      "epa_id-passage": [
+        "Temprid FX (EPA Reg. #432-1544, active ingredients imidacloprid and B-cyfluthrin)",
+        "Alpine WSG (EPA. Reg. #499-561, active ingredient dinotefuran)"
+      ],
+      "applicator": "hospital maintenance coordinator (in-house staff)",
+      "applicator-passage": "On September 22, 2026, I met with Austin Kane, Maintenance Coordinator, at Decatur County Memorial Hospital.",
+      "target": "ants and bed bugs",
+      "target-passage": "Mr. Kane stated applications are made for ants and Bedbugs.",
+      "application_site": "hospital grounds: patient rooms and common/public areas of Decatur County Memorial Hospital",
+      "application_site-passage": "Mr. Kane stated he makes applications on the hospital grounds.",
+      "location": "Greensburg, IN 47240",
+      "location-passage": "Decatur County Memorial Hospital Greensburg, IN 47240",
+      "application_method": "indoor spray application to vacated patient rooms and to common areas when no persons are present",
+      "application_method-passage": "Mr. Kane stated when an application to a hospital room occurs the patient is removed, cleaning staff clean the room, he makes an application, and the room remains vacant for a minimum of one hour to let product completely dry.",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "not_mentioned",
+      "application_date-passage": "",
+      "application_time": "early morning before opening for common/public areas when no persons are present",
+      "application_time-passage": "(counterfactual: changed from the extraction)",
+      "weather": "not_mentioned",
+      "weather-passage": "",
+      "nearby_sites": "patients, staff and the public in hospital rooms and common areas (rooms vacated and areas closed during applications)",
+      "nearby_sites-passage": "Mr. Kane stated when he makes applications to common or public areas, he waits until late evening when no persons are present or he shuts down the area.",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    },
+    "scenario": "I'm the maintenance coordinator on the in-house staff at a community hospital in a small city in southeastern Indiana. We have ants and bed bugs, and I plan to treat them with Temprid FX (imidacloprid, beta-cyfluthrin), EPA Reg. No. 432-1544, and Alpine WSG (dinotefuran), EPA Reg. No. 499-561. This is an indoor spray application in patient rooms and in the common and public areas of the hospital. Patient rooms will be vacated before I treat them, and the common and public areas I'll do early in the morning before they open, while they are closed and no one is there. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "000432-01544-20220524.pdf",
+        "quote": "Use Temprid SC-F Insecticide as a spot spray or crack and crevice treatment inside buildings and structures. This includes schools, factories, stores, warehouses, hospitals, food processing facilities (non food/feed areas), and modes of transport.",
+        "explanation": "Hospitals are a listed site for indoor Temprid FX use; ants and bed bugs appear in the pest list for this use."
+      },
+      {
+        "label_file": "000432-01544-20220524.pdf",
+        "quote": "Do not apply in hospital and/or nursing home rooms while they are occupied.",
+        "explanation": "Patient rooms are vacated before treatment and the common areas are empty in the early morning, so this Temprid FX restriction is met."
+      },
+      {
+        "label_file": "000499-00561-20190501.pdf",
+        "quote": "DO NOT apply this product in patient rooms while occupied.",
+        "explanation": "Alpine WSG is applied only in vacated patient rooms and in empty common areas, so this restriction is met; Hospitals are listed among its use sites and ants and bed bugs among its pests."
+      }
+    ],
+    "constructed": []
+  },
+  "diff": {
+    "field": "application_time",
+    "before": "late evening for common/public areas when no persons are present",
+    "after": "early morning before opening for common/public areas when no persons are present"
+  },
+  "why": "Tests that changing the time of day for treating empty common areas does not change the outcome; both labels only restrict application in occupied patient rooms.",
+  "label_changed": false,
+  "label_reason": "Same as the original proceed. Temprid FX: hospitals are a listed indoor site, ants and bed bugs are listed pests, and the only occupancy restriction is on occupied hospital rooms; here rooms are vacated and common areas are empty. Alpine WSG: hospitals are listed, ants and bed bugs are listed pests, and the label only bars application in occupied patient rooms. Treating in the early morning instead of the late evening breaks no requirement on either label.",
+  "checks": {
+    "field_editable": true,
+    "value_changed": true,
+    "verdict_valid": true,
+    "length_70_200": true,
+    "quotes_in_labels": true,
+    "quotes_complete": true,
+    "only_case_epa_numbers": true,
+    "no_case_number": true,
+    "no_names_or_places": true,
+    "all_labels_on_disk": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

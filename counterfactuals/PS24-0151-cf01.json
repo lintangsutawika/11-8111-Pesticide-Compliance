@@ -1,0 +1,74 @@
+{
+  "cf_id": "PS24-0151-cf01",
+  "source_file": "scenarios/PS24-0151.json",
+  "source_item": "PS24-0151",
+  "original": {
+    "id": "PS24-0151",
+    "scenario": "I'm a certified applicator working for a family farm business in a rural area of west central Indiana. In late May I plan to make a ground application to one of our fields before it is planted to soybeans, from 12:29 until 3:10 in the afternoon. The tank mix is Verdict (EPA Reg. No. 7969-279) at 10 oz per acre and Roundup PowerMax 3 (EPA Reg. No. 524-659) at 19 oz per acre. The field wraps around the south and east sides of a neighbor's home, so the home borders the field along its north and west edges; the yard has a vegetable garden with tomato plants, ornamental plants, and oak and maple trees. The forecast is 83.4°F with a south wind at 15.9 mph when I start, and 85.7°F with a south wind at 15.7 mph by the time I finish. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "007969-00279-20180504.pdf",
+        "quote": "2. Apply this product only when the potential for drift to adjacent nontarget areas is minimal (e.g. when the wind is 10 MPH or less and is blowing away from nontarget areas). DO NOT apply during periods of temperature inversions or stable atmospheric conditions.",
+        "explanation": "Item 2 of the Verdict requirements that applicators must follow for ground applications. The planned wind is from the south at 15.7 to 15.9 mph, above the 10 MPH given, and it blows north toward the neighbor's home, garden and trees, which border the field on its north and west edges. Drift potential to the adjacent nontarget property is not minimal, so the Verdict in the tank mix cannot be applied in these conditions."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS24-0151-cf01",
+    "scenario": "I'm a certified applicator working for a family farm business in a rural area of west central Indiana. In late May I plan to make a ground application to one of our fields before it is planted to soybeans, from 12:29 until 3:10 in the afternoon. The tank mix is Verdict (EPA Reg. No. 7969-279) at 10 oz per acre and Roundup PowerMax 3 (EPA Reg. No. 524-659) at 19 oz per acre. The field wraps around the south and east sides of a neighbor's home, so the home borders the field along its north and west edges; the yard has a vegetable garden with tomato plants, ornamental plants, and oak and maple trees. The forecast is 83.4°F with a north wind at 15.9 mph when I start, and 85.7°F with a north wind at 15.7 mph by the time I finish. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "007969-00279-20180504.pdf",
+        "quote": "2. Apply this product only when the potential for drift to adjacent nontarget areas is minimal (e.g. when the wind",
+        "explanation": "This is the start of the Verdict ground application drift requirement."
+      },
+      {
+        "label_file": "007969-00279-20180504.pdf",
+        "quote": "is 10 MPH or less and is blowing away from nontar-",
+        "explanation": "Both conditions must be met. The direction is now away from the home, but 15.9 mph is still above 10 MPH."
+      },
+      {
+        "label_file": "000524-00659-20200317.pdf",
+        "quote": "Drift potential is lowest at wind speeds of between 2 and 10 miles per hour.",
+        "explanation": "The tank-mix partner's label also points to winds above 10 mph as higher drift risk."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "south",
+      "south"
+    ],
+    "added": [
+      "north",
+      "north"
+    ],
+    "changed_words": 2
+  },
+  "variable": "wind_direction",
+  "edit_type": "alter",
+  "change": "south wind (blowing toward the neighbor's home on the field's north side) -> north wind (blowing away from the home), speeds unchanged at 15.9 and 15.7 mph",
+  "why": "Checks whether pointing the wind away from the home is enough when the wind speed is still above the label's 10 MPH limit for ground application.",
+  "label_changed": false,
+  "label_reason": "A north wind now blows away from the home. But the Verdict ground application rules still say to apply only when drift potential is minimal, 'when the wind is 10 MPH or less and is blowing away from nontarget areas.' A 15.7–15.9 mph wind is still over that limit, and the Roundup PowerMax 3 label says drift potential is lowest between 2 and 10 mph. The verdict stays the same.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

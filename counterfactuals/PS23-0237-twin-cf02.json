@@ -1,0 +1,75 @@
+{
+  "cf_id": "PS23-0237-twin-cf02",
+  "source_file": "scenarios/PS23-0237.json",
+  "source_item": "PS23-0237-twin",
+  "original": {
+    "id": "PS23-0237-twin",
+    "scenario": "I'm an applicator with a farm co-op. In early summer I'm spraying a farm field that runs along a county road in east-central Indiana with Total (EPA Reg. No. 70506-310-1381), Zidua SC (EPA Reg. No. 7969-374) and Volunteer (EPA Reg. No. 42750-72-55467), using the sprayer's booms. Between the field and the county road there is a ditch where the landowner, who leases the field to another farmer, has been trying to grow grass to stop erosion. On the pass along that edge I plan to keep the spray boom over the field and not extend it out over the ditch. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "042750-00072-20200520.pdf",
+        "quote": "DO NOT allow CLETHODIM 2E to contact desirable grass crops including corn, rice, sorghum, small grains, or turf, as these and other grass crops will be injured or killed.",
+        "explanation": "With the boom kept over the field and not extended over the ditch, the plan does not put Volunteer on the ditch grass, so it meets this restriction."
+      },
+      {
+        "label_file": "070506-00310-20220323.pdf",
+        "quote": "Do not allow spray to contact foliage or green tissue of desirable vegetation other than containing the glufosinate-resistant trait.",
+        "explanation": "The plan no longer sprays the ditch grass, so Total is not directed onto desirable vegetation; nothing else stated in the item (site, timing, equipment) goes against the Total, Zidua SC or Volunteer labels."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS23-0237-twin-cf02",
+    "scenario": "I'm an applicator with a farm co-op. In early summer I'm spraying a farm field that runs along a county road in east-central Indiana with Total (EPA Reg. No. 70506-310-1381), Zidua SC (EPA Reg. No. 7969-374) and Volunteer (EPA Reg. No. 42750-72-55467), using the sprayer's booms. Between the field and the county road there is a ditch where the landowner, who leases the field to another farmer, has been trying to grow grass to stop erosion. The wind is a steady 5 mph blowing from the ditch toward the field. On the pass along that edge I plan to keep the spray boom over the field and not extend it out over the ditch. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "070506-00310-20220323.pdf",
+        "quote": "- DO NOT apply when wind speeds exceed 10 miles per hour at the application site.",
+        "explanation": "5 mph is under the limit."
+      },
+      {
+        "label_file": "042750-00072-20200520.pdf",
+        "quote": "x DO NOT apply when wind speeds exceed 10 miles per hour at the application site.",
+        "explanation": "5 mph is under the limit, and the wind direction keeps drift away from the ditch grass."
+      },
+      {
+        "label_file": "070506-00310-20220323.pdf",
+        "quote": "Do not allow spray to contact foliage or green tissue of desirable vegetation other than containing the glufosinate-resistant trait.",
+        "explanation": "With the boom over the field and the wind blowing toward the field, the spray should not contact the ditch grass."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [],
+    "added": [
+      "The wind is a steady 5 mph blowing from the ditch toward the field."
+    ],
+    "changed_words": 14
+  },
+  "variable": "wind_conditions",
+  "edit_type": "add",
+  "change": "no wind stated -> a steady 5 mph wind blowing from the ditch toward the field",
+  "why": "Adds a wind condition that is within the label limits and blows drift away from the ditch, so the verdict should stay proceed.",
+  "label_changed": false,
+  "label_reason": "A steady 5 mph wind is under the 10 mph limit on the labels and is not gusty or calm. Because it blows from the ditch toward the field, drift moves away from the desirable grass. The boom stays over the field, so the spray should not reach the ditch vegetation.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

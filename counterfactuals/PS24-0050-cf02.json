@@ -1,0 +1,72 @@
+{
+  "cf_id": "PS24-0050-cf02",
+  "source_file": "scenarios/PS24-0050.json",
+  "source_item": "PS24-0050",
+  "original": {
+    "id": "PS24-0050",
+    "scenario": "I'm a registered technician with a pest control company. One of our regular accounts is a town-owned shelter house in east-central Indiana that the town rents out for gatherings such as family holiday parties, and renters bring their children and their dogs. On my next service visit I plan to put out seven Contrac Rodenticide Ready To Use Place Pacs (EPA Reg. No. 12455-76) for rodents inside the building, set loose on the floor: one in a corner of the main room where tables and chairs are stacked, one in the utility room between the wall and a mouse bait box, and the others elsewhere inside the building. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "012455-00076-20150928.pdf",
+        "quote": "Tamper-resistant bait stations must be used wherever children, pets, non-target mammals, or birds may have access to the bait placement location.",
+        "explanation": "The Place Pacs would be set loose on the floor of a rented hall where renters' children and dogs can reach them, such as the main-room corner, with no tamper-resistant bait stations. The label requires stations wherever children or pets may have access."
+      },
+      {
+        "label_file": "012455-00076-20150928.pdf",
+        "quote": "Apply bait in locations out of reach of children, pets, domestic animals and nontarget wildlife, or in tamper-resistant bait stations.",
+        "explanation": "The label allows bait only out of reach of children and pets or inside tamper-resistant stations; a loose pac on the floor of the main room of a hall where renters' children and dogs move about is neither."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS24-0050-cf02",
+    "scenario": "I'm a registered technician with a pest control company. One of our regular accounts is a town-owned shelter house in east-central Indiana that the town rents out for gatherings such as family holiday parties, and renters bring their children but pets are not allowed. On my next service visit I plan to put out seven Contrac Rodenticide Ready To Use Place Pacs (EPA Reg. No. 12455-76) for rodents inside the building, set loose on the floor: one in a corner of the main room where tables and chairs are stacked, one in the utility room between the wall and a mouse bait box, and the others elsewhere inside the building. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "012455-00076-20150928.pdf",
+        "quote": "Apply bait in locations out of reach of children, pets, domestic animals and nontarget wildlife, or in\n tamper-resistant bait stations.",
+        "explanation": "Loose pacs on the floor are neither out of children's reach nor inside stations."
+      },
+      {
+        "label_file": "012455-00076-20150928.pdf",
+        "quote": "Tamper-resistant bait stations must be\nused wherever children, pets, non-target mammals, or birds may have access to the bait placement\nlocation.",
+        "explanation": "Children can reach these floor placements, so stations are required."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "and their dogs."
+    ],
+    "added": [
+      "but pets are not allowed."
+    ],
+    "changed_words": 5
+  },
+  "variable": "pets_allowed",
+  "edit_type": "alter",
+  "change": "renters bring their children and their dogs -> renters bring their children but pets are not allowed",
+  "why": "Checks that taking pets out of the scenario does not change the verdict, because children can still reach bait set loose on the floor.",
+  "label_changed": false,
+  "label_reason": "Even with no dogs, children still use the building. Pacs set loose on the floor are within children's reach and are not in tamper-resistant stations. The label requires bait to be placed out of reach of children or in tamper-resistant stations wherever children may have access.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

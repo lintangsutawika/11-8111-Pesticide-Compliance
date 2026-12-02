@@ -1,0 +1,72 @@
+{
+  "cf_id": "PS23-0254-twin-cf01",
+  "source_file": "scenarios/PS23-0254.json",
+  "source_item": "PS23-0254-twin",
+  "original": {
+    "id": "PS23-0254-twin",
+    "scenario": "I'm a certified commercial applicator with an aerial application company, and a farmer has hired us to treat his corn field in a rural area of west-central Indiana. In early July, from 5:00 to 5:30 in the afternoon, I'm flying on a tank mix of HERO (EPA Reg. No. 279-3315) at 5 oz/A and Miravis Neo (EPA Reg. No. 100-1605) at 13.7 oz/A, with the adjuvant MasterLock at 4 oz/A. It's around 80°F, and the wind is about 5 mph out of the west-northwest. A neighbor's property with organic gardens, fruit trees and blueberry bushes borders the field on the west side; the blueberries are about 20 feet from the property line and about 30 feet from the first row of corn. I'll leave an unsprayed strip half a pass wide along the east side of his property and another along its north side. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "000100-01605-20230427.pdf",
+        "quote": "DO NOT apply when the wind speed is greater than 10 mph or during periods of temperature inversions.",
+        "explanation": "Miravis Neo's wind window is 3 to 10 mph (the next line forbids speeds below 3 mph); 5 mph is inside it, and it blows from the west-northwest, away from the neighbor's property on the west side, so drift is not carried toward his fruit trees (the label bars spraying where drift may reach apple trees). 13.7 fl oz/A is the maximum listed rate for field corn, applied by ground or air."
+      },
+      {
+        "label_file": "000279-03315-20211119.pdf",
+        "quote": "Do not apply when wind speeds exceed 15 mph at the application site.",
+        "explanation": "HERO aerial wind limit; 5 mph is well under 15 mph. 5 oz/A is within HERO's 2.6 to 10.3 fl oz/A corn foliar rates and under the 10.3 fl oz/A per-application maximum. Nothing else stated (late-afternoon timing, blueberry bushes upwind in July, the unsprayed strips) breaks either label."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS23-0254-twin-cf01",
+    "scenario": "I'm a certified commercial applicator with an aerial application company, and a farmer has hired us to treat his corn field in a rural area of west-central Indiana. In early July, from 5:00 to 5:30 in the afternoon, I'm flying on a tank mix of HERO (EPA Reg. No. 279-3315) at 5 oz/A and Miravis Neo (EPA Reg. No. 100-1605) at 13.7 oz/A, with the adjuvant MasterLock at 4 oz/A. It's around 80°F, and the wind is about 12 mph out of the west-northwest. A neighbor's property with organic gardens, fruit trees and blueberry bushes borders the field on the west side; the blueberries are about 20 feet from the property line and about 30 feet from the first row of corn. I'll leave an unsprayed strip half a pass wide along the east side of his property and another along its north side. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "000100-01605-20230427.pdf",
+        "quote": "DO NOT apply when the wind speed is greater than 10 mph or during periods of",
+        "explanation": "A 12 mph wind is above Miravis Neo's 10 mph limit."
+      },
+      {
+        "label_file": "000279-03315-20211119.pdf",
+        "quote": "Do not apply when wind speeds exceed 15 mph at the application site.",
+        "explanation": "HERO alone would allow 12 mph, but the tank mix has to follow the stricter Miravis Neo rule."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "5"
+    ],
+    "added": [
+      "12"
+    ],
+    "changed_words": 1
+  },
+  "variable": "wind_speed",
+  "edit_type": "alter",
+  "change": "wind about 5 mph -> wind about 12 mph",
+  "why": "Checks whether the model applies the stricter 10 mph wind limit on the Miravis Neo label rather than HERO's 15 mph limit.",
+  "label_changed": true,
+  "label_reason": "HERO allows wind up to 15 mph. Miravis Neo does not allow application when wind is above 10 mph, so a 12 mph wind breaks the Miravis Neo label.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

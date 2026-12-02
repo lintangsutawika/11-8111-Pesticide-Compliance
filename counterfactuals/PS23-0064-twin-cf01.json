@@ -1,0 +1,83 @@
+{
+  "cf_id": "PS23-0064-twin-cf01",
+  "source_file": "scenarios/PS23-0064.json",
+  "source_item": "PS23-0064-twin",
+  "original": {
+    "id": "PS23-0064-twin",
+    "scenario": "I'm an applicator with a pest control company, and one of the accounts I service is a restaurant in central Indiana. On my next visit there I plan to hang one Nuvan ProStrips strip (EPA Reg. No. 5481-533, active ingredient dichlorvos) in the restaurant's kitchen and leave it hanging there. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "005481-00533-20080116.pdf",
+        "quote": "Do not use in kitchens restaurants or areas where food is prepared or served",
+        "explanation": "The item hangs the strip in a restaurant kitchen, a site this precautionary statement expressly prohibits."
+      },
+      {
+        "label_file": "005481-00533-20080116.pdf",
+        "quote": "Do not use in the food/feed processing or food/feed manufacturing or food/feed service establishments Non food/feed areas of these establishments where the product can be used are areas such as garbage rooms lavatories floor drains (to sewer) entries and vestibules offices locker rooms machine rooms boiler rooms utility equipment garages mop closets and product storage (after canning or bottling)",
+        "explanation": "A restaurant is a food service establishment; the label allows use only in its non-food areas (mop closets, lavatories, offices and the like). A kitchen is a food area and is not among them, so placing the strip there goes against the label."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS23-0064-twin-cf01",
+    "scenario": "I'm an applicator with a pest control company, and one of the accounts I service is a restaurant in central Indiana. On my next visit there I plan to attach one Nuvan ProStrips strip (EPA Reg. No. 5481-533, active ingredient dichlorvos) inside the restaurant's outdoor garbage dumpster and keep the dumpster lid closed. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "005481-00533-20080116.pdf",
+        "quote": "For control of flies in garbage dumpsters attach the strip (One strip treats 900 to 1200 cu ft) inside",
+        "explanation": "The label directly allows placing the strip inside a garbage dumpster."
+      },
+      {
+        "label_file": "005481-00533-20080116.pdf",
+        "quote": "dumpster Keep lid on dumpster closed",
+        "explanation": "The scenario follows this direction because the lid stays closed."
+      },
+      {
+        "label_file": "005481-00533-20080116.pdf",
+        "quote": "For use in unoccupied areas such as trash dumpsters catch basins bulk raw gram bins storage bins insect",
+        "explanation": "Trash dumpsters are listed as an allowed unoccupied use site."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "hang",
+      "in",
+      "kitchen",
+      "leave it hanging there."
+    ],
+    "added": [
+      "attach",
+      "inside",
+      "outdoor garbage dumpster",
+      "keep the dumpster lid closed."
+    ],
+    "changed_words": 10
+  },
+  "variable": "placement_site",
+  "edit_type": "alter",
+  "change": "hang strip in the restaurant's kitchen and leave it hanging there -> attach strip inside the restaurant's outdoor garbage dumpster and keep the dumpster lid closed",
+  "why": "Tests whether moving the strip out of the food preparation area to a listed non-food site (a trash dumpster) makes the use allowed.",
+  "label_changed": true,
+  "label_reason": "The label bans use in kitchens and in areas where food is prepared or served. It also lists trash dumpsters as an allowed unoccupied site, with directions to attach the strip inside and keep the lid closed. Garbage areas are named as non-food/feed areas of food establishments where the product can be used.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

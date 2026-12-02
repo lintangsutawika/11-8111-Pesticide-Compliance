@@ -1,0 +1,77 @@
+{
+  "cf_id": "PS23-0284-twin-cf01",
+  "source_file": "scenarios/PS23-0284.json",
+  "source_item": "PS23-0284-twin",
+  "original": {
+    "id": "PS23-0284-twin",
+    "scenario": "In mid-July, around 1 in the afternoon, I'm spraying the weeds in a soybean field in a rural area of central Indiana. The tank mix is Roundup PowerMax 3 (EPA Reg. No. 524-659), Enlist Duo (EPA Reg. No. 62719-649), Warrant Herbicide (EPA Reg. No. 524-591) and Section Three Herbicide (EPA Reg. No. 66330-414), and the soybeans are an Enlist variety. The wind is about 18 mph from the north-northwest. A neighbor's property with fruit trees, flowers and garden plants borders the field on the north side. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "062719-00649-20220329.pdf",
+        "quote": "Do not apply at wind speeds greater than 15 mph. Wind speeds can vary during application. For best results apply when wind speeds are between 3 and 10 mph.",
+        "explanation": "Enlist Duo must not be applied at wind speeds above 15 mph; the stated 18 mph wind exceeds that, so spraying the Enlist Duo mix now goes against the label even though the wind blows away from the neighbor's property."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS23-0284-twin-cf01",
+    "scenario": "In mid-July, around 1 in the afternoon, I'm spraying the weeds in a soybean field in a rural area of central Indiana. The tank mix is Roundup PowerMax 3 (EPA Reg. No. 524-659), Enlist Duo (EPA Reg. No. 62719-649), Warrant Herbicide (EPA Reg. No. 524-591) and Section Three Herbicide (EPA Reg. No. 66330-414), and the soybeans are an Enlist variety. The wind is about 8 mph from the north-northwest. A neighbor's property with fruit trees, flowers and garden plants borders the field on the north side. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "062719-00649-20220329.pdf",
+        "quote": "Do not apply at wind speeds greater than 15 mph. Wind speeds can vary during application. For best results apply when wind speeds are between 3 and 10 mph.",
+        "explanation": "8 mph is under the 15 mph limit and within the label's best-results range."
+      },
+      {
+        "label_file": "062719-00649-20220329.pdf",
+        "quote": "No application swath can be initiated in, or into an area that is within 30 feet of a sensitive area if the wind direction is towards the sensitive area.",
+        "explanation": "The wind blows south-southeast, away from the neighbor on the north side, so this restriction is not triggered."
+      },
+      {
+        "label_file": "000524-00659-20200317.pdf",
+        "quote": "Drift potential is lowest at wind speeds of between 2 and 10 miles per hour.",
+        "explanation": "8 mph is in the Roundup PowerMax 3 lowest-drift range."
+      },
+      {
+        "label_file": "062719-00649-20220329.pdf",
+        "quote": "These directions are for use with soybeans containing the Enlist trait.",
+        "explanation": "The soybeans are an Enlist variety."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "18"
+    ],
+    "added": [
+      "8"
+    ],
+    "changed_words": 1
+  },
+  "variable": "wind_speed",
+  "edit_type": "alter",
+  "change": "wind about 18 mph -> about 8 mph",
+  "why": "Tests the Enlist Duo 15 mph wind-speed ceiling. At 8 mph the wind is under the limit, and the north-northwest wind blows away from the neighbor on the north side, so the sensitive-area buffer rule is not triggered.",
+  "label_changed": true,
+  "label_reason": "The only rule the original broke was the Enlist Duo ban on spraying in winds over 15 mph. 8 mph is under that limit and falls in the Roundup PowerMax 3 low-drift range of 2-10 mph. A wind from the north-northwest blows south-southeast, away from the neighbor's plants on the north side. That means the 30-foot downwind buffer and the rule against starting a swath toward a sensitive area do not apply. The soybeans are an Enlist variety, as the label's soybean directions require.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

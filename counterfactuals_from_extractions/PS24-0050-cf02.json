@@ -1,0 +1,132 @@
+{
+  "cf_id": "PS24-0050-cf02",
+  "source_file": "data/extractions_opus.jsonl",
+  "case_id": "PS24-0050",
+  "original": {
+    "verdict": "possible_violation",
+    "extraction": {
+      "pesticide_type": "rodenticide",
+      "pesticide_type-passage": "Complainant alleges one of her three dogs ingested a rodenticide while in the Knightstown Shelter House on December 15, 2023.",
+      "product_name": [
+        "Contrac RTU Place Pac (bromadiolone)"
+      ],
+      "product_name-passage": [
+        "Contrac Place Pacs, (EPA Reg. #12455- 76, active ingredient bromadiolone)"
+      ],
+      "epa_id": [
+        "12455-76"
+      ],
+      "epa_id-passage": [
+        "Contrac Place Pacs, (EPA Reg. #12455- 76"
+      ],
+      "applicator": "registered technician (commercial pest control company)",
+      "applicator-passage": "Mr. Vaught stated Registered Technician Kevin Cole is the primary applicator for this location.",
+      "target": "rats, mice and meadow voles",
+      "target-passage": "Contrac Ready to Use Place Pacs (Kills Rats, Mice, and Meadow Voles)",
+      "application_site": "inside the Knightstown Shelter House (town-owned rental building): corner of the main room and the utility room",
+      "application_site-passage": "her daughters dog had ingested the contents of a rodent packet that had been placed in the corner of the main room of the building.",
+      "location": "Knightstown, IN",
+      "location-passage": "On December 15, 2023 she had rented the Shelter House building from the Town of Knightstown, IN.",
+      "application_method": "rodenticide bait placement (place packs) in the open",
+      "application_method-passage": "Complainant alleges rodenticide placed in the open where children and pets had access.",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "not_mentioned",
+      "application_date-passage": "",
+      "application_time": "not_mentioned",
+      "application_time-passage": "",
+      "weather": "not_mentioned",
+      "weather-passage": "",
+      "nearby_sites": "rented event building where children and pets had access to the bait",
+      "nearby_sites-passage": "Complainant alleges rodenticide placed in the open where children and pets had access.",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    }
+  },
+  "counterfactual": {
+    "id": "PS24-0050-cf02",
+    "extraction": {
+      "pesticide_type": "rodenticide",
+      "pesticide_type-passage": "Complainant alleges one of her three dogs ingested a rodenticide while in the Knightstown Shelter House on December 15, 2023.",
+      "product_name": [
+        "Contrac RTU Place Pac (bromadiolone)"
+      ],
+      "product_name-passage": [
+        "Contrac Place Pacs, (EPA Reg. #12455- 76, active ingredient bromadiolone)"
+      ],
+      "epa_id": [
+        "12455-76"
+      ],
+      "epa_id-passage": [
+        "Contrac Place Pacs, (EPA Reg. #12455- 76"
+      ],
+      "applicator": "registered technician (commercial pest control company)",
+      "applicator-passage": "Mr. Vaught stated Registered Technician Kevin Cole is the primary applicator for this location.",
+      "target": "rats, mice and meadow voles",
+      "target-passage": "Contrac Ready to Use Place Pacs (Kills Rats, Mice, and Meadow Voles)",
+      "application_site": "inside the Knightstown Shelter House (town-owned rental building): corner of the main room and the utility room",
+      "application_site-passage": "her daughters dog had ingested the contents of a rodent packet that had been placed in the corner of the main room of the building.",
+      "location": "Knightstown, IN",
+      "location-passage": "On December 15, 2023 she had rented the Shelter House building from the Town of Knightstown, IN.",
+      "application_method": "rodenticide bait placement (place packs) in the open",
+      "application_method-passage": "Complainant alleges rodenticide placed in the open where children and pets had access.",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "not_mentioned",
+      "application_date-passage": "",
+      "application_time": "not_mentioned",
+      "application_time-passage": "",
+      "weather": "not_mentioned",
+      "weather-passage": "",
+      "nearby_sites": "rented event building closed to renters and the public during baiting; no children or pets have access to the bait locations",
+      "nearby_sites-passage": "(counterfactual: changed from the extraction)",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    },
+    "scenario": "I'm a registered technician with a commercial pest control company. We've been asked to handle rats, mice and meadow voles in a town-owned rental building in a small town in Indiana. The building is a shelter house normally rented out for events, but it will be closed to renters and the public for the whole baiting period, so no children or pets will get to the spots where the bait goes. I plan to set Contrac RTU Place Pac (bromadiolone), EPA Reg. No. 12455-76, out in the open inside the building, in the corner of the main room and in the utility room. Is this OK under the labels?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "012455-00076-20150928.pdf",
+        "quote": "Tamper-resistant bait stations must be used wherever children, pets, non-target mammals, or birds may have access to the bait placement location.",
+        "explanation": "The building is closed to the public during baiting and no children or pets can reach the placement spots, so this station requirement does not apply."
+      },
+      {
+        "label_file": "012455-00076-20150928.pdf",
+        "quote": "USE RESTRICTIONS: This product may only be used to control the following rodent pests in and around man-made structures: House mouse (Mus musculus), Norway rat (Rattus norvegicus), Roof rat (Rattus rattus), Cotton rat* (Sigmodon hispidus), Eastern harvest mouse* (Reithrodontomys humuli), Golden mouse* (Ochrotomys nuttalli), Polynesian rat* (Rattus exulans), Meadow vole* (Microtus pennsylvanicus), White-throated woodrat* (Neotoma albigula), Southern plains woodrat* (Neotoma micropus), and Mexican woodrat* (Neotoma mexicana).",
+        "explanation": "The targets are rats, mice and meadow voles, all listed, and they are controlled inside a man-made structure."
+      }
+    ],
+    "constructed": []
+  },
+  "diff": {
+    "field": "nearby_sites",
+    "before": "rented event building where children and pets had access to the bait",
+    "after": "rented event building closed to renters and the public during baiting; no children or pets have access to the bait locations"
+  },
+  "why": "Tests whether open placement is allowed when the placement locations are out of reach of children and pets.",
+  "label_changed": true,
+  "label_reason": "In this version, children and pets cannot reach the bait locations. The Contrac label (12455-76) lets you place bait in locations out of reach of children and pets as an alternative to tamper-resistant stations, and it requires stations only where children or pets may reach the bait. The use is indoors in a man-made structure, and the targets are listed pests. No other stated fact breaks the label.",
+  "checks": {
+    "field_editable": true,
+    "value_changed": true,
+    "verdict_valid": true,
+    "length_70_200": true,
+    "quotes_in_labels": true,
+    "quotes_complete": true,
+    "only_case_epa_numbers": true,
+    "no_case_number": true,
+    "no_names_or_places": true,
+    "all_labels_on_disk": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

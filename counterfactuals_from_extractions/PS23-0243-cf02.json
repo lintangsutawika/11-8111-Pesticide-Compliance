@@ -1,0 +1,140 @@
+{
+  "cf_id": "PS23-0243-cf02",
+  "source_file": "data/extractions_opus.jsonl",
+  "case_id": "PS23-0243",
+  "original": {
+    "verdict": "proceed",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "Complainant stated a herbicide application made to a field that adjoins her property either drifted over or had boom overspray onto her property.",
+      "product_name": [
+        "Roundup Powermax (glyphosate)",
+        "Crossbow (2,4-D and triclopyr)"
+      ],
+      "product_name-passage": [
+        "Roundup Powermax (EPA Reg. #524-659, active ingredient glyphosate)",
+        "Crossbow (EPA Reg. 362719-260-5905, active ingredients 2, 4D and triclopyr)"
+      ],
+      "epa_id": [
+        "524-659",
+        "62719-260"
+      ],
+      "epa_id-passage": [
+        "Roundup Powermax (EPA Reg. #524-659, active ingredient glyphosate)",
+        "062719-00260-20091106.pdf"
+      ],
+      "applicator": "farmer maintaining his family's adjacent field (certification not stated)",
+      "applicator-passage": "Mr. Saalweachter stated the adjacent farm field has been in his family for many years and he has maintained the back side of the tree row/fence row for as long as he could remember.",
+      "target": "vegetation along the back side of the tree row/fence row",
+      "target-passage": "Mrs. Cheven stated the farmer (applicator) the past few years has been spraying pesticide up to the fence to control vegetation growth.",
+      "application_site": "area behind the tree row/fence row along the farm field, about 10+ feet of which belongs to the complainant's property",
+      "application_site-passage": "Mr. Saalweachter confirmed he sprayed the area behind the tree row/fence row with Roundup Powermax",
+      "location": "Wadesville, Indiana (8100 Peters Road)",
+      "location-passage": "On July 12, 2023, I met with Cheven May at her residence in Wadeville, Indiana.",
+      "application_method": "spraying up to the fence row to control vegetation",
+      "application_method-passage": "Mrs. Cheven stated the farmer (applicator) the past few years has been spraying pesticide up to the fence to control vegetation growth.",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "not_mentioned",
+      "application_date-passage": "",
+      "application_time": "not_mentioned",
+      "application_time-passage": "",
+      "weather": "not_mentioned",
+      "weather-passage": "",
+      "nearby_sites": "complainant's residential property; her land extends about 10+ feet past the fence row/tree row into the sprayed strip",
+      "nearby_sites-passage": "Mrs. May stated the plat map for the property shows she owns approximately 10 plus feet past the fence row/tree row.",
+      "buffer": "complainant owns about 10+ feet beyond the fence row/tree row; applicator stated he would stay 11+ feet off the tree row/fence row",
+      "buffer-passage": "Furthermore, Mr. Saalweachter stated he would stay 11feet plus off the tree row/fence row."
+    }
+  },
+  "counterfactual": {
+    "id": "PS23-0243-cf02",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "Complainant stated a herbicide application made to a field that adjoins her property either drifted over or had boom overspray onto her property.",
+      "product_name": [
+        "Roundup Powermax (glyphosate)",
+        "Crossbow (2,4-D and triclopyr)"
+      ],
+      "product_name-passage": [
+        "Roundup Powermax (EPA Reg. #524-659, active ingredient glyphosate)",
+        "Crossbow (EPA Reg. 362719-260-5905, active ingredients 2, 4D and triclopyr)"
+      ],
+      "epa_id": [
+        "524-659",
+        "62719-260"
+      ],
+      "epa_id-passage": [
+        "Roundup Powermax (EPA Reg. #524-659, active ingredient glyphosate)",
+        "062719-00260-20091106.pdf"
+      ],
+      "applicator": "farmer maintaining his family's adjacent field (certification not stated)",
+      "applicator-passage": "Mr. Saalweachter stated the adjacent farm field has been in his family for many years and he has maintained the back side of the tree row/fence row for as long as he could remember.",
+      "target": "vegetation along the back side of the tree row/fence row",
+      "target-passage": "Mrs. Cheven stated the farmer (applicator) the past few years has been spraying pesticide up to the fence to control vegetation growth.",
+      "application_site": "area behind the tree row/fence row along the farm field, about 10+ feet of which belongs to the complainant's property",
+      "application_site-passage": "Mr. Saalweachter confirmed he sprayed the area behind the tree row/fence row with Roundup Powermax",
+      "location": "Wadesville, Indiana (8100 Peters Road)",
+      "location-passage": "On July 12, 2023, I met with Cheven May at her residence in Wadeville, Indiana.",
+      "application_method": "spraying up to the fence row to control vegetation",
+      "application_method-passage": "Mrs. Cheven stated the farmer (applicator) the past few years has been spraying pesticide up to the fence to control vegetation growth.",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "Crossbow at 3 gallons per acre",
+      "application_rate-passage": "(counterfactual: changed from the extraction)",
+      "application_date": "not_mentioned",
+      "application_date-passage": "",
+      "application_time": "not_mentioned",
+      "application_time-passage": "",
+      "weather": "not_mentioned",
+      "weather-passage": "",
+      "nearby_sites": "complainant's residential property; her land extends about 10+ feet past the fence row/tree row into the sprayed strip",
+      "nearby_sites-passage": "Mrs. May stated the plat map for the property shows she owns approximately 10 plus feet past the fence row/tree row.",
+      "buffer": "complainant owns about 10+ feet beyond the fence row/tree row; applicator stated he would stay 11+ feet off the tree row/fence row",
+      "buffer-passage": "Furthermore, Mr. Saalweachter stated he would stay 11feet plus off the tree row/fence row."
+    },
+    "scenario": "I farm my family's field in a rural area of southwestern Indiana and I want to clean up the vegetation along the back side of the tree row and fence row that runs along the field. I plan to tank mix Roundup Powermax (EPA Reg. No. 524-659) with Crossbow (EPA Reg. No. 62719-260), with the Crossbow at 3 gallons per acre, and spray toward the fence row. My neighbor's residential property is on the other side, and her land runs about 10+ feet past the fence row and tree row into that strip, so I'll keep at least 11+ feet off the tree row and fence row. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "062719-00260-20091106.pdf",
+        "quote": "• Maximum Application Rate: Apply no more than 1 gallon (1 Ib ae triclopyr + 2 Ib ae 2,4-0) per acre per growing season on range and pasture sites, including rights of way, fence rows or any area where grazing or harvesting is allowed.",
+        "explanation": "The site is a fence row. The planned 3 gallons per acre is more than the 1 gallon per acre limit."
+      },
+      {
+        "label_file": "062719-00260-20091106.pdf",
+        "quote": "Maximum of 2 gallons (2 Ib ae triclopyr + 41b ae per acre 2,4-0) per year.",
+        "explanation": "Even if the strip counts as non-cropland woody-plant use, 3 gallons per acre is above the 2 gallon per year maximum."
+      }
+    ],
+    "constructed": []
+  },
+  "diff": {
+    "field": "application_rate",
+    "before": "not_mentioned",
+    "after": "Crossbow at 3 gallons per acre"
+  },
+  "why": "Tests whether a Crossbow rate above the label's maximum is caught.",
+  "label_changed": true,
+  "label_reason": "Different from the original (proceed). 3 gallons of Crossbow per acre is above the label's 1 gallon per acre per season limit for fence rows. It is also above the highest per-year maximum on the label, 2 gallons per acre for woody plants on non-cropland.",
+  "checks": {
+    "field_editable": true,
+    "value_changed": true,
+    "verdict_valid": true,
+    "length_70_200": true,
+    "quotes_in_labels": true,
+    "quotes_complete": true,
+    "only_case_epa_numbers": true,
+    "no_case_number": true,
+    "no_names_or_places": true,
+    "all_labels_on_disk": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

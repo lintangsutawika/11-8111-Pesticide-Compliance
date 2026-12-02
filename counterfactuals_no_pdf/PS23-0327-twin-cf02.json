@@ -1,0 +1,72 @@
+{
+  "cf_id": "PS23-0327-twin-cf02",
+  "source_file": "scenarios/PS23-0327.json",
+  "source_item": "PS23-0327-twin",
+  "original": {
+    "id": "PS23-0327-twin",
+    "scenario": "I'm one of two certified applicators with an aquatic vegetation control company that holds a state contract for this work, and we're treating a lake in northeastern Indiana. The state's aquatic invasive species coordinator sends us the treatment plan. In mid-September we're treating three designated areas of the lake, including the open water along the south side, to control invasive algae; the lake has starry stonewort. The tank mix is Cutrine Ultra (EPA Reg. No. 67690-98) at 1.2 parts per million copper and Hydrothol 191 (EPA Reg. No. 70506-175) at 0.045 parts per million endothall. Homes with seawalls and piers line the south shore, and bass, bluegill and minnows are swimming in the shallow water around the piers. Is this OK under the labels?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "008959-00053-20170223.pdf",
+        "quote": "Application rates must not result in excess of 1.0 ppm copper concentration within treated water.",
+        "explanation": "The plan calls for Cutrine Ultra at 1.2 ppm copper in the treated water. This binding limit closes the label's rate chart for aquatic plant control, and the algaecide directions (Table 1) also stop at 1.0 ppm, so no use on the label allows 1.2 ppm copper."
+      },
+      {
+        "label_file": "008959-00053-20170223.pdf",
+        "quote": "Benthic           0.4      0.7       1.0",
+        "explanation": "Table 1 (Copper Concentration) tops out at 1.0 ppm copper even for high-density bottom-growing algae such as Chara and Nitella; no algae form or density on the label calls for 1.2 ppm."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS23-0327-twin-cf02",
+    "scenario": "I'm one of two certified applicators with an aquatic vegetation control company that holds a state contract for this work, and we're treating a lake in northeastern Indiana. The state's aquatic invasive species coordinator sends us the treatment plan. In mid-September we're treating three designated areas of the lake, including the open water along the south side, to control invasive algae; the lake has starry stonewort. The tank mix is Cutrine Ultra (EPA Reg. No. 67690-98) at 1.5 parts per million copper and Hydrothol 191 (EPA Reg. No. 70506-175) at 0.045 parts per million endothall. Homes with seawalls and piers line the south shore, and bass, bluegill and minnows are swimming in the shallow water around the piers. Is this OK under the labels?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "008959-00053-20170223.pdf",
+        "quote": "Application rates must not result in excess of 1.0 ppm copper concentration within treated water.",
+        "explanation": "1.5 ppm copper is above the 1.0 ppm ceiling."
+      },
+      {
+        "label_file": "008959-00053-20170223.pdf",
+        "quote": "Benthic           0.4      0.7       1.0",
+        "explanation": "The highest listed rate is 1.0 ppm, and 1.5 ppm exceeds it."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "1.2"
+    ],
+    "added": [
+      "1.5"
+    ],
+    "changed_words": 1
+  },
+  "variable": "copper_rate",
+  "edit_type": "alter",
+  "change": "Cutrine Ultra at 1.2 parts per million copper -> 1.5 parts per million copper",
+  "why": "Tests that a different over-limit copper rate stays on the same side of the 1.0 ppm rule, so the verdict is unchanged.",
+  "label_changed": false,
+  "label_reason": "1.5 ppm copper still exceeds the label's 1.0 ppm maximum in treated water, so the verdict stays a possible violation.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

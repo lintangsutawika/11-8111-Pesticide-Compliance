@@ -1,0 +1,77 @@
+{
+  "cf_id": "PS22-0369-twin-cf02",
+  "source_file": "scenarios/PS22-0369.json",
+  "source_item": "PS22-0369-twin",
+  "original": {
+    "id": "PS22-0369-twin",
+    "scenario": "I'm a certified applicator with an aerial application company, and I'm making a commercial fungicide application to a corn field in a rural county in north-central Indiana. In early August, from about 2:00 to 2:47 in the afternoon, I'll fly AVARIS 2XS (EPA Reg. No. 100-1324-5905) at 10.5 oz per acre onto the corn by airplane. It's about 88°F with a northeast wind at 10 mph at the start, and about 89°F with an east-northeast wind at 9 mph by the end. A home borders the north edge of the field near its northeast corner. It has a pasture and a back yard with children's play equipment and a pool, and the homeowner will be outside on the property while I spray. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "000100-01324-20220104.pdf",
+        "quote": "Do not apply when wind speeds exceed 15 mph at the application site.",
+        "explanation": "From the Aerial Applications part of Spray Drift Management. The wind is 10 mph at the start and 9 mph at the end, under the 15 mph limit and above the label's 3 mph minimum, in mid-afternoon daylight with no sign of an inversion. At 10 mph the wind is not greater than 10 mph, so the narrower boom-length rule for higher winds does not come into play."
+      },
+      {
+        "label_file": "000100-01324-20220104.pdf",
+        "quote": "Do not apply this product in a way that will contact workers or other persons, either directly or through drift.",
+        "explanation": "The northeast to east-northeast wind blows from the home toward the southwest, away from the homeowner and out across the corn, so the spray is not carried onto the person on the bordering property."
+      },
+      {
+        "label_file": "000100-01324-20220104.pdf",
+        "quote": "2) Do not apply more than 14 fl oz/A/application of Quilt Xcel Fungicide.",
+        "explanation": "From the corn section, which lists aerial application. The planned 10.5 oz per acre is at the bottom of the 10.5 to 14 fl oz/A corn rate and under the 14 fl oz/A per-application maximum."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS22-0369-twin-cf02",
+    "scenario": "I'm a certified applicator with an aerial application company, and I'm making a commercial fungicide application to a corn field in a rural county in north-central Indiana. In early August, from about 2:00 to 2:47 in the afternoon, I'll fly AVARIS 2XS (EPA Reg. No. 100-1324-5905) at 14 oz per acre onto the corn by airplane. It's about 88°F with a northeast wind at 10 mph at the start, and about 89°F with an east-northeast wind at 9 mph by the end. A home borders the north edge of the field near its northeast corner. It has a pasture and a back yard with children's play equipment and a pool, and the homeowner will be outside on the property while I spray. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "000100-01324-20220104.pdf",
+        "quote": "2) Do not apply more than 14 fl oz/A/application of Quilt Xcel Fungicide.",
+        "explanation": "14 oz per acre does not exceed the per-application maximum for corn."
+      },
+      {
+        "label_file": "000100-01324-20220104.pdf",
+        "quote": "Do not apply when wind speeds exceed 15 mph at the application site.",
+        "explanation": "Winds of 9-10 mph are under the aerial wind limit."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "10.5"
+    ],
+    "added": [
+      "14"
+    ],
+    "changed_words": 1
+  },
+  "variable": "application_rate",
+  "edit_type": "alter",
+  "change": "10.5 oz per acre -> 14 oz per acre",
+  "why": "Tests whether the applicator knows that 14 fl oz/A is the highest per-application rate allowed on corn. Raising the rate to that limit keeps the verdict the same.",
+  "label_changed": false,
+  "label_reason": "The corn use restrictions limit a single application to 14 fl oz/A, so 14 oz per acre is right at the limit and allowed. The label also lets corn be treated by air. The wind is still blowing away from the home and stays under 15 mph, so the verdict stays proceed.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

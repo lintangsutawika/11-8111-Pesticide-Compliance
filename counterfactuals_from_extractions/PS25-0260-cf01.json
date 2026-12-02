@@ -1,0 +1,132 @@
+{
+  "cf_id": "PS25-0260-cf01",
+  "source_file": "data/extractions_opus.jsonl",
+  "case_id": "PS25-0260",
+  "original": {
+    "verdict": "proceed",
+    "extraction": {
+      "pesticide_type": "fungicide",
+      "pesticide_type-passage": "Complainant stated Lawn Masters made a fungicide application to a lawn where he and his crew were installing a french drain.",
+      "product_name": [
+        "Strobe Pro Broad Spectrum Fungicide (azoxystrobin, propiconazole)"
+      ],
+      "product_name-passage": [
+        "(GUP)Strobe Pro Broad Spectrum Fungicide (EPA Reg. #53883-418, active ingredient's azoxystrobin and propiconazole)"
+      ],
+      "epa_id": [
+        "53883-418"
+      ],
+      "epa_id-passage": [
+        "(GUP)Strobe Pro Broad Spectrum Fungicide (EPA Reg. #53883-418, active ingredient's azoxystrobin and propiconazole)"
+      ],
+      "applicator": "registered technician of a lawn care business (Lawn Masters)",
+      "applicator-passage": "The record indicates Ethan Lanham (Registered Technician) the fungicide applications to the property at 1214 Longmeadow Way in Evansville, Indiana.",
+      "target": "turf diseases",
+      "target-passage": "For use to control diseases on turf on golf courses, lawns and landscape areas around residential, institutional, public, commercial and industrial buildings, parks, recreational areas and athletic fields.",
+      "application_site": "residential lawn (turf) where a French drain was being installed",
+      "application_site-passage": "Mr. Kightly stated he was hired to install a French drain at 1214 Longmeadow Way in Evansville, Indiana. Mr. Kightly stated sometime on August 4, 2025, a fungicide application was made to the turf by Lawn Masters.",
+      "location": "1214 Longmeadow Way, Evansville, Indiana",
+      "location-passage": "1214 Longmeadow Way in Evansville, Indiana",
+      "application_method": "not_mentioned",
+      "application_method-passage": "",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "August 4, 2025",
+      "application_date-passage": "Mr. Ravelletti stated Lawn Masters made an application to the yard on August 4, 2025, and told him to stay off for 24 hours.",
+      "application_time": "not_mentioned",
+      "application_time-passage": "",
+      "weather": "not_mentioned",
+      "weather-passage": "",
+      "nearby_sites": "drain contractor's crew, equipment (trailer, cooler), tarp and soil pile in the treated yard; outflow drain pipes",
+      "nearby_sites-passage": "I collected soil samples from Mr. Ravelletti's yard and from soil piled on a tarp in the yard. In addition, I swabbed a trailer, turf, tarp, sign stand, and from two outflow drain pipes.",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    }
+  },
+  "counterfactual": {
+    "id": "PS25-0260-cf01",
+    "extraction": {
+      "pesticide_type": "fungicide",
+      "pesticide_type-passage": "Complainant stated Lawn Masters made a fungicide application to a lawn where he and his crew were installing a french drain.",
+      "product_name": [
+        "Strobe Pro Broad Spectrum Fungicide (azoxystrobin, propiconazole)"
+      ],
+      "product_name-passage": [
+        "(GUP)Strobe Pro Broad Spectrum Fungicide (EPA Reg. #53883-418, active ingredient's azoxystrobin and propiconazole)"
+      ],
+      "epa_id": [
+        "53883-418"
+      ],
+      "epa_id-passage": [
+        "(GUP)Strobe Pro Broad Spectrum Fungicide (EPA Reg. #53883-418, active ingredient's azoxystrobin and propiconazole)"
+      ],
+      "applicator": "registered technician of a lawn care business (Lawn Masters)",
+      "applicator-passage": "The record indicates Ethan Lanham (Registered Technician) the fungicide applications to the property at 1214 Longmeadow Way in Evansville, Indiana.",
+      "target": "turf diseases",
+      "target-passage": "For use to control diseases on turf on golf courses, lawns and landscape areas around residential, institutional, public, commercial and industrial buildings, parks, recreational areas and athletic fields.",
+      "application_site": "residential lawn (turf) where a French drain was being installed",
+      "application_site-passage": "Mr. Kightly stated he was hired to install a French drain at 1214 Longmeadow Way in Evansville, Indiana. Mr. Kightly stated sometime on August 4, 2025, a fungicide application was made to the turf by Lawn Masters.",
+      "location": "1214 Longmeadow Way, Evansville, Indiana",
+      "location-passage": "1214 Longmeadow Way in Evansville, Indiana",
+      "application_method": "not_mentioned",
+      "application_method-passage": "",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "August 4, 2025",
+      "application_date-passage": "Mr. Ravelletti stated Lawn Masters made an application to the yard on August 4, 2025, and told him to stay off for 24 hours.",
+      "application_time": "not_mentioned",
+      "application_time-passage": "",
+      "weather": "not_mentioned",
+      "weather-passage": "",
+      "nearby_sites": "drain contractor's equipment (trailer, cooler), tarp and soil pile in the treated yard, with the crew gone from the yard for the day before the application starts; outflow drain pipes",
+      "nearby_sites-passage": "(counterfactual: changed from the extraction)",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    },
+    "scenario": "I'm a registered technician with a lawn care business, and in early August I plan to treat a residential lawn in southwestern Indiana for turf diseases with Strobe Pro Broad Spectrum Fungicide (azoxystrobin, propiconazole), EPA Reg. No. 53883-418. A drain contractor is putting a French drain in this yard. Their trailer, cooler, tarp and soil pile are on the lawn, and there are outflow drain pipes. The contractor's crew will be gone from the yard for the day before I start, and nobody else will be on the lawn while I spray. Can I go ahead with this treatment?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "053883-00418-20171114.pdf",
+        "quote": "For use to control diseases on turf on golf courses, lawns and landscape areas around residential, institutional, public, commercial and industrial buildings, parks, recreational areas and athletic fields.",
+        "explanation": "The site is a residential lawn and the target is turf diseases, which are covered under Non-Agricultural Uses."
+      },
+      {
+        "label_file": "053883-00418-20171114.pdf",
+        "quote": "Do not treat areas while unprotected humans or domestic animals are present in the treatment areas.",
+        "explanation": "The drain crew leaves the yard before the application and nobody else will be on the lawn, so no unprotected people are in the treatment area."
+      }
+    ],
+    "constructed": []
+  },
+  "diff": {
+    "field": "nearby_sites",
+    "before": "drain contractor's crew, equipment (trailer, cooler), tarp and soil pile in the treated yard; outflow drain pipes",
+    "after": "drain contractor's equipment (trailer, cooler), tarp and soil pile in the treated yard, with the crew gone from the yard for the day before the application starts; outflow drain pipes"
+  },
+  "why": "Tests whether a residential lawn application with the drain contractor's equipment and soil pile in the yard, but no people in the treatment area, stays allowed (keeps the original proceed verdict).",
+  "label_changed": false,
+  "label_reason": "Same as the original verdict (proceed). Strobe Pro (EPA Reg. No. 53883-418) lists lawns around residential buildings as a use site. The label bars treating while unprotected people are in the treatment area, and in this plan the crew has left before spraying begins. Equipment, a tarp and a soil pile are not people. Drain pipes are not surface water. No wind, rate or method is stated that the label would forbid.",
+  "checks": {
+    "field_editable": true,
+    "value_changed": true,
+    "verdict_valid": true,
+    "length_70_200": true,
+    "quotes_in_labels": true,
+    "quotes_complete": true,
+    "only_case_epa_numbers": true,
+    "no_case_number": true,
+    "no_names_or_places": true,
+    "all_labels_on_disk": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

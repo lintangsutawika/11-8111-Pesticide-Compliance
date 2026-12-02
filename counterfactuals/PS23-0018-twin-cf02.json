@@ -1,0 +1,77 @@
+{
+  "cf_id": "PS23-0018-twin-cf02",
+  "source_file": "scenarios/PS23-0018.json",
+  "source_item": "PS23-0018-twin",
+  "original": {
+    "id": "PS23-0018-twin",
+    "scenario": "I do property management work around a mobile home community in northeastern Indiana for the company that manages it. I don't have a pesticide applicator license. One of the mobile homes has cockroaches, and I'm going to treat the kitchen with Lambdastar Urban Cap (EPA Reg. No. 71532-33), mixed at 2.3 fl oz of product per gallon of water, using a hand pump sprayer. I plan to spray behind the microwave and around the range vent hood. The two people who live there know I'm coming and will leave or wait in their car while I'm spraying. Is this OK under the label?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "071532-00033-20201202.pdf",
+        "quote": "For cockroaches, the recommended rate for maintenance treatments is 0.015% and for clean-out treatments is 0.03%. In addition, more frequent applications may be necessary on concrete surfaces. For control of severe infestations, use 0.06% rate.",
+        "explanation": "The label's cockroach rates run from 0.015% to 0.06% (0.2 to 0.8 fl oz per gallon in the Rates for Premise Pests table), with 0.06% only for severe infestations. 2.3 fl oz of the 9.7% product per gallon is about 0.17% active ingredient, almost three times the highest labeled rate."
+      },
+      {
+        "label_file": "071532-00033-20201202.pdf",
+        "quote": "Apply this product only as specified on this label.",
+        "explanation": "Binding instruction. Mixing at 2.3 fl oz per gallon is above every dilution the label specifies for cockroaches, so the planned treatment is not as specified on the label."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS23-0018-twin-cf02",
+    "scenario": "I do property management work around a mobile home community in northeastern Indiana for the company that manages it. I don't have a pesticide applicator license. One of the mobile homes has cockroaches, and I'm going to treat the kitchen with Lambdastar Urban Cap (EPA Reg. No. 71532-33), mixed at 1.5 fl oz of product per gallon of water, using a hand pump sprayer. I plan to spray behind the microwave and around the range vent hood. The two people who live there know I'm coming and will leave or wait in their car while I'm spraying. Is this OK under the label?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "071532-00033-20201202.pdf",
+        "quote": "Cockroaches 0.8 fl. oz. Bees, Flies, Mosquitoes, and Wasps: Apply directly to walls,",
+        "explanation": "The label's highest cockroach dilution is 0.8 fl oz per gallon, and 1.5 fl oz per gallon is above it."
+      },
+      {
+        "label_file": "071532-00033-20201202.pdf",
+        "quote": "infestations, use 0.06% rate.",
+        "explanation": "0.06% (0.8 fl oz/gal) is the highest rate, even for severe infestations. Nothing on the label allows a stronger mix."
+      },
+      {
+        "label_file": "071532-00033-20201202.pdf",
+        "quote": "For cockroaches, the recommended rate for maintenance treatments is 0.015% and for clean-out treatments is 0.03%.",
+        "explanation": "The labeled cockroach rates are far below the concentration a 1.5 fl oz/gal mix would give."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "2.3"
+    ],
+    "added": [
+      "1.5"
+    ],
+    "changed_words": 1
+  },
+  "variable": "dilution_rate",
+  "edit_type": "alter",
+  "change": "2.3 fl oz of product per gallon of water -> 1.5 fl oz of product per gallon of water",
+  "why": "Tests whether a smaller cut in the rate that is still above the label's highest dilution keeps the violation.",
+  "label_changed": false,
+  "label_reason": "The highest cockroach dilution the label lists is 0.8 fl. oz. (24 mL) per gallon (0.06% AI), and that is only for severe infestations. A mix of 1.5 fl oz per gallon is almost twice that, so it does not follow the label's directions. The label says to apply the product only as specified, so the verdict stays the same.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

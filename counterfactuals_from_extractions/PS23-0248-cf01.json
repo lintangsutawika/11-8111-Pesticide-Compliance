@@ -1,0 +1,139 @@
+{
+  "cf_id": "PS23-0248-cf01",
+  "source_file": "data/extractions_opus.jsonl",
+  "case_id": "PS23-0248",
+  "original": {
+    "verdict": "proceed",
+    "extraction": {
+      "pesticide_type": "unclear",
+      "pesticide_type-passage": "Target Analyte: Revus Top Target Analyte: Koverall Target Analyte: Tombstone",
+      "product_name": [
+        "Revus Top",
+        "Koverall",
+        "Tombstone"
+      ],
+      "product_name-passage": [
+        "Target Analyte: Revus Top",
+        "Target Analyte: Koverall",
+        "Target Analyte: Tombstone"
+      ],
+      "epa_id": [
+        "100-1278",
+        "34704-912"
+      ],
+      "epa_id-passage": [
+        "000100-01278-20140501.pdf",
+        "034704-00912-20141125.pdf"
+      ],
+      "applicator": "unidentified aerial applicator",
+      "applicator-passage": "OISC was not able to locate the aerial applicator/plane responsible for the drift.",
+      "target": "potatoes",
+      "target-passage": "saw a yellow airplane making what appeared to be a pesticide application to the potato field",
+      "application_site": "adjacent potato field",
+      "application_site-passage": "Complainant stated an aerial application made to an adjacent potato field drifted onto him causing tingling and numbness in his lips.",
+      "location": "Hamlet, IN 46532",
+      "location-passage": "Hamlet, IN 46532",
+      "application_method": "aerial application",
+      "application_method-passage": "Complainant stated an aerial application made to an adjacent potato field drifted onto him",
+      "equipment": "airplane",
+      "equipment-passage": "he was outside and saw a yellow airplane making what appeared to be a pesticide application to the potato field to the south and east of his property.",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "July 7, 2023",
+      "application_date-passage": "they do not show the date in question which is July 7, 2023",
+      "application_time": "not_mentioned",
+      "application_time-passage": "",
+      "weather": "not_mentioned",
+      "weather-passage": "",
+      "nearby_sites": "complainant's residence adjacent to the potato field, which lies to the south and east of the property",
+      "nearby_sites-passage": "a pesticide application to the potato field to the south and east of his property.",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    }
+  },
+  "counterfactual": {
+    "id": "PS23-0248-cf01",
+    "extraction": {
+      "pesticide_type": "unclear",
+      "pesticide_type-passage": "Target Analyte: Revus Top Target Analyte: Koverall Target Analyte: Tombstone",
+      "product_name": [
+        "Revus Top",
+        "Koverall",
+        "Tombstone"
+      ],
+      "product_name-passage": [
+        "Target Analyte: Revus Top",
+        "Target Analyte: Koverall",
+        "Target Analyte: Tombstone"
+      ],
+      "epa_id": [
+        "100-1278",
+        "34704-912"
+      ],
+      "epa_id-passage": [
+        "000100-01278-20140501.pdf",
+        "034704-00912-20141125.pdf"
+      ],
+      "applicator": "unidentified aerial applicator",
+      "applicator-passage": "OISC was not able to locate the aerial applicator/plane responsible for the drift.",
+      "target": "potatoes",
+      "target-passage": "saw a yellow airplane making what appeared to be a pesticide application to the potato field",
+      "application_site": "adjacent potato field",
+      "application_site-passage": "Complainant stated an aerial application made to an adjacent potato field drifted onto him causing tingling and numbness in his lips.",
+      "location": "Hamlet, IN 46532",
+      "location-passage": "Hamlet, IN 46532",
+      "application_method": "aerial application",
+      "application_method-passage": "Complainant stated an aerial application made to an adjacent potato field drifted onto him",
+      "equipment": "airplane",
+      "equipment-passage": "he was outside and saw a yellow airplane making what appeared to be a pesticide application to the potato field to the south and east of his property.",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "July 7, 2023",
+      "application_date-passage": "they do not show the date in question which is July 7, 2023",
+      "application_time": "not_mentioned",
+      "application_time-passage": "",
+      "weather": "wind 18 mph",
+      "weather-passage": "(counterfactual: changed from the extraction)",
+      "nearby_sites": "complainant's residence adjacent to the potato field, which lies to the south and east of the property",
+      "nearby_sites-passage": "a pesticide application to the potato field to the south and east of his property.",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    },
+    "scenario": "I'm an aerial applicator and I'm going to fly a fungicide and insecticide mix onto a potato field by airplane in early July. The tank will have Revus Top (EPA Reg. No. 100-1278), Koverall, and Tombstone insecticide (EPA Reg. No. 34704-912). The crop is potatoes, and the field sits right next to a home; the potato field lies to the south and east of that property. The wind today is blowing at 18 mph. Can I go ahead with this application?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "034704-00912-20141125.pdf",
+        "quote": "Do not apply when the wind velocity exceeds 15 mph.",
+        "explanation": "This is in the Spray Drift Requirements under Wind Direction and Speed and covers aerial applications. The scenario's 18 mph wind is more than 15 mph, so Tombstone cannot be applied."
+      }
+    ],
+    "constructed": []
+  },
+  "diff": {
+    "field": "weather",
+    "before": "not_mentioned",
+    "after": "wind 18 mph"
+  },
+  "why": "Tests Tombstone's binding maximum wind speed (15 mph) for an aerial application to potatoes.",
+  "label_changed": true,
+  "label_reason": "The original facts gave no wind and were proceed. At 18 mph, the wind is over Tombstone's stated maximum of 15 mph, so applying Tombstone now goes against its label.",
+  "checks": {
+    "field_editable": true,
+    "value_changed": true,
+    "verdict_valid": true,
+    "length_70_200": true,
+    "quotes_in_labels": true,
+    "quotes_complete": true,
+    "only_case_epa_numbers": true,
+    "no_case_number": true,
+    "no_names_or_places": true,
+    "all_labels_on_disk": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

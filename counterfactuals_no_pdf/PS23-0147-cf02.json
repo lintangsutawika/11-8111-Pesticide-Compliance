@@ -1,0 +1,79 @@
+{
+  "cf_id": "PS23-0147-cf02",
+  "source_file": "scenarios/PS23-0147.json",
+  "source_item": "PS23-0147",
+  "original": {
+    "id": "PS23-0147",
+    "scenario": "I plan to spray a farm field in a rural area of central Indiana this spring with Power Max III (EPA Reg. No. 524-659) and 2,4-D LV4 (EPA Reg. No. 1381-102). I'd do it around midday. The forecast for that time is wind from the west at about 4 mph, with gusts to 5 mph. My neighbor keeps twelve beehives on his property, which sits right next to the field on its west side. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "001381-00102-20150622.pdf",
+        "quote": "Do not apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for non-target species, non-target crops) within 250 feet downwind.",
+        "explanation": "The forecast wind is about 4 mph with gusts to 5, under the 15 mph maximum for 2,4-D LV4. It blows from the west, so the neighbor's property and beehives on the west side are upwind of the field, not downwind; the wind is also above the 3 mph level at which the label requires an inversion check."
+      },
+      {
+        "label_file": "000524-00659-20200317.pdf",
+        "quote": "Apply this product only when the potential for drift to adjacent sensitive areas (e.g., residential areas, bodies of water, known habitat for threatened or endangered species, non-target crops) is minimal (e.g., when wind is blowing away from a sensitive area).",
+        "explanation": "For Power Max III, the west wind blows away from the adjacent property with the beehives, which is the condition this sentence asks for."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS23-0147-cf02",
+    "scenario": "I plan to spray a farm field in a rural area of central Indiana this spring with Power Max III (EPA Reg. No. 524-659) and 2,4-D LV4 (EPA Reg. No. 1381-102). I'd do it around midday. The forecast for that time is wind from the west at about 10 mph, with gusts to 12 mph. My neighbor keeps twelve beehives on his property, which sits right next to the field on its west side. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "001381-00102-20150622.pdf",
+        "quote": "Do not apply at wind speeds greater than 15 mph.",
+        "explanation": "Wind of 10 mph with gusts to 12 mph does not exceed 15 mph."
+      },
+      {
+        "label_file": "000524-00659-20200317.pdf",
+        "quote": "Apply this product only when the potential for drift to adjacent sensitive areas (e.g., residential areas, bodies of water, known habitat for threatened or endangered species, non-target crops) is minimal (e.g., when wind is blowing away from a sensitive area).",
+        "explanation": "The west wind blows away from the adjacent beehives, which matches the label's example of minimal drift potential."
+      },
+      {
+        "label_file": "001381-00102-20150622.pdf",
+        "quote": "Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for non-target species, non-target crops) within 250 feet downwind.",
+        "explanation": "The hives are upwind (west) of the field, so no sensitive area is downwind within 250 feet."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "4",
+      "5"
+    ],
+    "added": [
+      "10",
+      "12"
+    ],
+    "changed_words": 2
+  },
+  "variable": "wind_speed",
+  "edit_type": "alter",
+  "change": "about 4 mph with gusts to 5 mph -> about 10 mph with gusts to 12 mph",
+  "why": "Tests whether the model correctly keeps a stronger wind that is still under the 15 mph limit as allowed, given the wind still blows away from the hives.",
+  "label_changed": false,
+  "label_reason": "Both the sustained wind and the gusts stay below the 2,4-D LV4 limit of 15 mph. The wind is still from the west, blowing away from the hives on the west side, so they are upwind rather than downwind. That satisfies the 2,4-D LV4 downwind requirement and the Power Max III example of wind blowing away from a sensitive area. The verdict does not change.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "cf_id": "PS23-0230-twin-cf01",
+  "source_file": "scenarios/PS23-0230.json",
+  "source_item": "PS23-0230-twin",
+  "original": {
+    "id": "PS23-0230-twin",
+    "scenario": "I'm a certified applicator with a farm cooperative doing a commercial application in southwestern Indiana. In late June, from 8:06 to 10:37 in the morning, I'll spray weeds in a customer's Enlist E3 soybean field with a ground sprayer, using a tank mix of Enlist One (EPA Reg. No. 62719-695) at 1 qt per acre, Zidua SC (EPA Reg. No. 7969-374) at 2 oz per acre and Cornerstone Plus (EPA Reg. No. 524-454-1381) at 40 oz per acre. A neighbor's home sits at the southeast corner of the field, so the field runs along the west and north sides of the property. The neighbors have a vegetable garden with tomatoes near the field edge, plus berry plants and fruit trees. I'll spray right up to the field edge next to their property. It's 78°F with a 7 mph wind from the east at the start, expected to reach 9 mph from the east by the end. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "062719-00695-20220329.pdf",
+        "quote": "No application swath can be initiated in, or into an area that is within 30 feet of a sensitive area if the wind direction is towards the sensitive area.",
+        "explanation": "With an east wind, the neighbor's property at the southeast corner is upwind of the field edges it borders, so swaths next to it are not started while the wind blows toward it; the Enlist One 30-foot buffer is required only on the downwind side. The 7 to 9 mph wind is also under the Enlist One 15 mph maximum."
+      },
+      {
+        "label_file": "007969-00374-20211116.pdf",
+        "quote": "DO NOT apply when wind speeds exceed 10 miles per hour at the application site.",
+        "explanation": "Zidua SC, Ground Applications: the wind stays at 7 to 9 mph, which does not exceed 10 mph. Zidua SC at 2 oz per acre is within the soybean early postemergence rates, and Cornerstone Plus at 40 oz per acre is within its 2 quart per acre single in-crop maximum for glyphosate-tolerant soybeans."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS23-0230-twin-cf01",
+    "scenario": "I'm a certified applicator with a farm cooperative doing a commercial application in southwestern Indiana. In late June, from 8:06 to 10:37 in the morning, I'll spray weeds in a customer's Enlist E3 soybean field with a ground sprayer, using a tank mix of Enlist One (EPA Reg. No. 62719-695) at 1 qt per acre, Zidua SC (EPA Reg. No. 7969-374) at 2 oz per acre and Cornerstone Plus (EPA Reg. No. 524-454-1381) at 40 oz per acre. A neighbor's home sits at the southeast corner of the field, so the field runs along the west and north sides of the property. The neighbors have a vegetable garden with tomatoes near the field edge, plus berry plants and fruit trees. I'll spray right up to the field edge next to their property. It's 78°F with a 7 mph wind from the west at the start, expected to reach 9 mph from the west by the end. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "062719-00695-20220329.pdf",
+        "quote": "Applicator must maintain a 30 foot downwind buffer (in the direction in which the wind is blowing) from",
+        "explanation": "The home and garden are downwind of the west part of the field, so the label requires a 30-foot buffer."
+      },
+      {
+        "label_file": "062719-00695-20220329.pdf",
+        "quote": "No application swath can be initiated in, or into an area that is within 30 feet of a sensitive area if",
+        "explanation": "Spraying right up to the edge next to the property puts swaths within 30 feet of the sensitive area."
+      },
+      {
+        "label_file": "062719-00695-20220329.pdf",
+        "quote": "the wind direction is towards the sensitive area.",
+        "explanation": "A west wind is blowing toward the neighbor's property."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "east",
+      "east"
+    ],
+    "added": [
+      "west",
+      "west"
+    ],
+    "changed_words": 2
+  },
+  "variable": "wind_direction",
+  "edit_type": "alter",
+  "change": "wind from the east throughout -> wind from the west throughout",
+  "why": "Tests the Enlist One 30-foot downwind buffer. With the field to the west and north of the neighbor's property, a west wind blows toward the home and garden, which are sensitive areas, while spraying right up to the field edge.",
+  "label_changed": true,
+  "label_reason": "A west wind blows from the field toward the neighbor's property, which lies east of the field. The residential yard and vegetable garden are not among the excepted areas, so the label requires a 30-foot downwind buffer. Spraying right up to the edge means starting swaths within 30 feet of a sensitive area while the wind blows toward it, which the label forbids.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

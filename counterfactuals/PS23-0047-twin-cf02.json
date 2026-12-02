@@ -1,0 +1,77 @@
+{
+  "cf_id": "PS23-0047-twin-cf02",
+  "source_file": "scenarios/PS23-0047.json",
+  "source_item": "PS23-0047-twin",
+  "original": {
+    "id": "PS23-0047-twin",
+    "scenario": "I'm a registered technician with a farm cooperative, working under my supervisor on a commercial job. In mid-May, from 9:35 until about 9:44 in the morning, I'm making a burndown application to the weeds in a small farm field in a rural area of west-central Indiana. The tank mix is Resicore (EPA Reg. No. 62719-693) at 1.5 qts, Atrazine 4L (EPA Reg. No. 1381-158) at 1 qt, 2,4-D LV6 (EPA Reg. No. 1381-250) at 12.8 oz and Roundup PowerMax 3 (EPA Reg. No. 524-659) at 30 oz. It's 73°F with a 18 mph wind from the southeast, and the same is expected at the end. On its southwest side the field shares a property line with a large woodlot that holds several tree plantations. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "001381-00250-20171213.pdf",
+        "quote": "Do not apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for non-target species, non-target crops) within 250 feet downwind.",
+        "explanation": "2,4-D LV6 may not be applied when the wind is above 15 mph; the planned 18 mph wind exceeds that, even though it blows away from the woodlot."
+      },
+      {
+        "label_file": "062719-00693-20170524.pdf",
+        "quote": "Do not apply when wind velocity exceeds 15 mph.",
+        "explanation": "Resicore's limit is also 15 mph, so the 18 mph wind breaks the Resicore label as well."
+      },
+      {
+        "label_file": "001381-00158-20211110.pdf",
+        "quote": "Do not apply when wind speeds exceed 15 mph at the application site.",
+        "explanation": "Atrazine 4L allows at most 15 mph even for aerial application and 10 mph for ground application, so 18 mph exceeds its limit whatever equipment is used."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS23-0047-twin-cf02",
+    "scenario": "I'm a registered technician with a farm cooperative, working under my supervisor on a commercial job. In mid-May, from 9:35 until about 9:44 in the morning, I'm making a burndown application to the weeds in a small farm field in a rural area of west-central Indiana. The tank mix is Resicore (EPA Reg. No. 62719-693) at 1.5 qts, Atrazine 4L (EPA Reg. No. 1381-158) at 1 qt, 2,4-D LV6 (EPA Reg. No. 1381-250) at 12.8 oz and Roundup PowerMax 3 (EPA Reg. No. 524-659) at 30 oz. It's 73°F with a 13 mph wind from the southeast, and the same is expected at the end. On its southwest side the field shares a property line with a large woodlot that holds several tree plantations. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "001381-00158-20211110.pdf",
+        "quote": "Do not apply when wind speeds exceed 10 miles per hour at the application site.",
+        "explanation": "13 mph is over the 10 mph limit for ground applications."
+      },
+      {
+        "label_file": "062719-00693-20170524.pdf",
+        "quote": "Do not apply when wind velocity exceeds 15 mph.",
+        "explanation": "13 mph is within the Resicore limit, so Resicore alone would not block this application."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "18"
+    ],
+    "added": [
+      "13"
+    ],
+    "changed_words": 1
+  },
+  "variable": "wind_speed",
+  "edit_type": "alter",
+  "change": "18 mph -> 13 mph",
+  "why": "Tests a wind speed that is under the 15 mph limits on Resicore and 2,4-D but still over the 10 mph ground application limit on the atrazine label.",
+  "label_changed": false,
+  "label_reason": "The verdict stays the same. 13 mph is under the 15 mph limits on Resicore and 2,4-D, but the atrazine label bans ground applications when wind speed exceeds 10 mph. Because atrazine is in the tank mix, its stricter limit applies.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

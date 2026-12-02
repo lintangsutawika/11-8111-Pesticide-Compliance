@@ -1,0 +1,81 @@
+{
+  "cf_id": "PS22-0323-cf01",
+  "source_file": "scenarios/PS22-0323.json",
+  "source_item": "PS22-0323",
+  "original": {
+    "id": "PS22-0323",
+    "scenario": "I'm a certified applicator with a licensed pesticide business, and today in mid-July I'm spraying several corn fields for a grower by helicopter with Trivapro fungicide (EPA Reg. No. 100-1613). The next one is a corn field in a rural area of northern Indiana that sits on the southwest corner of an intersection of two county roads. The wind is from the west-southwest at 8 mph, blowing toward the intersection. A worker is up a ladder on a utility pole at that intersection, at the field's northeast corner, installing fiber-optic cable, with his truck and trailer parked along the road next to the pole. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "000100-01613-20211215.pdf",
+        "quote": "Do not apply this product in a way that will contact workers or other persons, either directly or through drift. Only protected handlers may be in the area during application.",
+        "explanation": "The Trivapro label (December 2021 version, in force in July 2022) forbids applying in a way that will contact workers or other persons through drift and allows only protected handlers in the area. A cable worker on a ladder at the field's corner is a person who is not a handler, and the 8 mph west-southwest wind blows from the field toward him during the helicopter application."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS22-0323-cf01",
+    "scenario": "I'm a certified applicator with a licensed pesticide business, and today in mid-July I'm spraying several corn fields for a grower by helicopter with Trivapro fungicide (EPA Reg. No. 100-1613). The next one is a corn field in a rural area of northern Indiana that sits on the southwest corner of an intersection of two county roads. The wind is from the west-southwest at 8 mph, blowing toward the intersection. There is a utility pole at that intersection, at the field's northeast corner, but no one is working on it and no workers, persons, or vehicles are anywhere near the pole or the intersection. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "000100-01613-20211215.pdf",
+        "quote": "Do not apply this product in a way that will contact workers or other persons, either directly or through drift. Only protected handlers may be in the area during application.",
+        "explanation": "No workers or other persons are in the area or the downwind path, so the application would not contact anyone through drift."
+      },
+      {
+        "label_file": "000100-01613-20211215.pdf",
+        "quote": "Do not apply when wind speeds exceed 15 mph at the application site.",
+        "explanation": "The wind is 8 mph, which is below the 15 mph limit."
+      },
+      {
+        "label_file": "000100-01613-20211215.pdf",
+        "quote": "Apply by ground, air, or chemigation.",
+        "explanation": "Helicopter application is aerial application, which the label permits."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "A worker",
+      "up a ladder on",
+      "installing fiber-optic cable, with his truck",
+      "trailer parked along",
+      "road next to",
+      "pole."
+    ],
+    "added": [
+      "There",
+      "but no one is working on it",
+      "no workers, persons, or vehicles are anywhere near",
+      "pole or",
+      "intersection."
+    ],
+    "changed_words": 25
+  },
+  "variable": "worker_presence",
+  "edit_type": "alter",
+  "change": "A worker is up a ladder on the utility pole installing fiber-optic cable, with his truck and trailer parked by the pole -> no one is at the utility pole or anywhere near the intersection",
+  "why": "Tests whether removing the only person in the drift path clears the worker-contact restriction, leaving an aerial application at 8 mph that the label allows.",
+  "label_changed": true,
+  "label_reason": "The original problem was that drift blowing toward the intersection would contact the worker on the pole. With no one present, the drift restriction has no person to protect. The 8 mph wind is under the 15 mph limit, and aerial application is a permitted method.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

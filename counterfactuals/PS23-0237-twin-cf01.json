@@ -1,0 +1,76 @@
+{
+  "cf_id": "PS23-0237-twin-cf01",
+  "source_file": "scenarios/PS23-0237.json",
+  "source_item": "PS23-0237-twin",
+  "original": {
+    "id": "PS23-0237-twin",
+    "scenario": "I'm an applicator with a farm co-op. In early summer I'm spraying a farm field that runs along a county road in east-central Indiana with Total (EPA Reg. No. 70506-310-1381), Zidua SC (EPA Reg. No. 7969-374) and Volunteer (EPA Reg. No. 42750-72-55467), using the sprayer's booms. Between the field and the county road there is a ditch where the landowner, who leases the field to another farmer, has been trying to grow grass to stop erosion. On the pass along that edge I plan to keep the spray boom over the field and not extend it out over the ditch. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "042750-00072-20200520.pdf",
+        "quote": "DO NOT allow CLETHODIM 2E to contact desirable grass crops including corn, rice, sorghum, small grains, or turf, as these and other grass crops will be injured or killed.",
+        "explanation": "With the boom kept over the field and not extended over the ditch, the plan does not put Volunteer on the ditch grass, so it meets this restriction."
+      },
+      {
+        "label_file": "070506-00310-20220323.pdf",
+        "quote": "Do not allow spray to contact foliage or green tissue of desirable vegetation other than containing the glufosinate-resistant trait.",
+        "explanation": "The plan no longer sprays the ditch grass, so Total is not directed onto desirable vegetation; nothing else stated in the item (site, timing, equipment) goes against the Total, Zidua SC or Volunteer labels."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS23-0237-twin-cf01",
+    "scenario": "I'm an applicator with a farm co-op. In early summer I'm spraying a farm field that runs along a county road in east-central Indiana with Total (EPA Reg. No. 70506-310-1381), Zidua SC (EPA Reg. No. 7969-374) and Volunteer (EPA Reg. No. 42750-72-55467), using the sprayer's booms. Between the field and the county road there is a ditch where the landowner, who leases the field to another farmer, has been trying to grow grass to stop erosion. On the pass along that edge I plan to let the end of the spray boom extend out over the ditch so the grass there gets sprayed too. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "070506-00310-20220323.pdf",
+        "quote": "Do not allow spray to contact foliage or green tissue of desirable vegetation other than containing the glufosinate-resistant trait.",
+        "explanation": "The erosion-control grass is desirable vegetation without the glufosinate-resistant trait, and the boom would spray it directly."
+      },
+      {
+        "label_file": "042750-00072-20200520.pdf",
+        "quote": "DO NOT allow CLETHODIM 2E to contact desirable grass crops including corn, rice, sorghum, small grains,",
+        "explanation": "The ditch grass is a desirable grass that clethodim would injure or kill, and spraying it directly lets the product contact it."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "keep",
+      "over the field and not",
+      "it",
+      "ditch."
+    ],
+    "added": [
+      "let the end of",
+      "ditch so the grass there gets sprayed too."
+    ],
+    "changed_words": 18
+  },
+  "variable": "boom_position_over_ditch",
+  "edit_type": "alter",
+  "change": "keep the spray boom over the field and not extend it out over the ditch -> let the end of the spray boom extend out over the ditch so the grass gets sprayed too",
+  "why": "Tests whether spraying straight onto the grass the landowner is growing in the ditch breaks the labels' rules against spray contacting desirable vegetation or grass.",
+  "label_changed": true,
+  "label_reason": "The landowner is growing the ditch grass to stop erosion, so it is desirable vegetation. Spraying it directly with the glufosinate product (Total) and the clethodim product (Volunteer) goes against both labels, which say not to let the spray contact desirable vegetation or desirable grass.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

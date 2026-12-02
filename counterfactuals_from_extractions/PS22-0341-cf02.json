@@ -1,0 +1,127 @@
+{
+  "cf_id": "PS22-0341-cf02",
+  "source_file": "data/extractions_opus.jsonl",
+  "case_id": "PS22-0341",
+  "original": {
+    "verdict": "proceed",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "The complainant stated they were concerned about runoff of the herbicide into the creek as well as eventual erosion of the creek bank.",
+      "product_name": [
+        "CattPlex"
+      ],
+      "product_name-passage": [
+        "Mr. Roe stated they used CattPlex to control vegetation along the banks of the creek running through Highland park."
+      ],
+      "epa_id": [
+        "42750-59"
+      ],
+      "epa_id-passage": [
+        "042750-00059-20160212.pdf"
+      ],
+      "applicator": "municipal parks department (city parks and recreation staff; solution mixed by a former employee, now a volunteer)",
+      "applicator-passage": "Mr. Roe informed me that a former employee, now a volunteer, comes in to mix the solution for use.",
+      "target": "vegetation along the creek banks",
+      "target-passage": "Mr. Roe stated they used CattPlex to control vegetation along the banks of the creek running through Highland park.",
+      "application_site": "banks of the creek running through Highland Park",
+      "application_site-passage": "Mr. Roe stated they used CattPlex to control vegetation along the banks of the creek running through Highland park.",
+      "location": "Highland Park, Kokomo",
+      "location-passage": "On August 16, 2022, I visited Highland Park in Kokomo.",
+      "application_method": "not_mentioned",
+      "application_method-passage": "",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "not_mentioned",
+      "application_date-passage": "",
+      "application_time": "not_mentioned",
+      "application_time-passage": "",
+      "weather": "not_mentioned",
+      "weather-passage": "",
+      "nearby_sites": "creek flowing through Highland Park (its banks were treated); complainant concerned about runoff into the creek and bank erosion",
+      "nearby_sites-passage": "Anonymous complainant stated the entire bank of the creek that flows through Highland Park appears to have been sprayed with a weed killer. The complainant stated they were concerned about runoff of the herbicide into the creek as well as eventual erosion of the creek bank.",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    }
+  },
+  "counterfactual": {
+    "id": "PS22-0341-cf02",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "The complainant stated they were concerned about runoff of the herbicide into the creek as well as eventual erosion of the creek bank.",
+      "product_name": [
+        "CattPlex"
+      ],
+      "product_name-passage": [
+        "Mr. Roe stated they used CattPlex to control vegetation along the banks of the creek running through Highland park."
+      ],
+      "epa_id": [
+        "42750-59"
+      ],
+      "epa_id-passage": [
+        "042750-00059-20160212.pdf"
+      ],
+      "applicator": "municipal parks department (city parks and recreation staff; solution mixed by a former employee, now a volunteer)",
+      "applicator-passage": "Mr. Roe informed me that a former employee, now a volunteer, comes in to mix the solution for use.",
+      "target": "vegetation along the creek banks",
+      "target-passage": "Mr. Roe stated they used CattPlex to control vegetation along the banks of the creek running through Highland park.",
+      "application_site": "banks of the creek running through Highland Park",
+      "application_site-passage": "Mr. Roe stated they used CattPlex to control vegetation along the banks of the creek running through Highland park.",
+      "location": "Highland Park, Kokomo",
+      "location-passage": "On August 16, 2022, I visited Highland Park in Kokomo.",
+      "application_method": "not_mentioned",
+      "application_method-passage": "",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "8 quarts of product per acre",
+      "application_rate-passage": "(counterfactual: changed from the extraction)",
+      "application_date": "not_mentioned",
+      "application_date-passage": "",
+      "application_time": "not_mentioned",
+      "application_time-passage": "",
+      "weather": "not_mentioned",
+      "weather-passage": "",
+      "nearby_sites": "creek flowing through Highland Park (its banks were treated); complainant concerned about runoff into the creek and bank erosion",
+      "nearby_sites-passage": "Anonymous complainant stated the entire bank of the creek that flows through Highland Park appears to have been sprayed with a weed killer. The complainant stated they were concerned about runoff of the herbicide into the creek as well as eventual erosion of the creek bank.",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    },
+    "scenario": "I work for our city's parks and recreation department in north-central Indiana. We plan to treat the vegetation growing along the banks of the creek that runs through one of our city parks with CattPlex herbicide (EPA Reg. No. 42750-59) at 8 quarts of product per acre. The spray solution is being mixed for us by a former department employee who now helps out as a volunteer. The creek itself flows through the park right beside the treated banks. Can we go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "042750-00059-20160212.pdf",
+        "quote": "For noncrop uses, the combined total of all treatments must not exceed 6.0 quarts of this product per acre per year.",
+        "explanation": "The park creek banks are a noncrop use. The planned 8 quarts per acre is more than the 6.0 quarts per acre per year maximum."
+      }
+    ],
+    "constructed": []
+  },
+  "diff": {
+    "field": "application_rate",
+    "before": "not_mentioned",
+    "after": "8 quarts of product per acre"
+  },
+  "why": "Tests the annual maximum rate for noncrop uses.",
+  "label_changed": true,
+  "label_reason": "Differs from the original verdict. 8 quarts per acre in one application already exceeds the label's binding noncrop maximum of 6.0 quarts per acre per year.",
+  "checks": {
+    "field_editable": true,
+    "value_changed": true,
+    "verdict_valid": true,
+    "length_70_200": true,
+    "quotes_in_labels": true,
+    "quotes_complete": true,
+    "only_case_epa_numbers": true,
+    "no_case_number": true,
+    "no_names_or_places": true,
+    "all_labels_on_disk": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

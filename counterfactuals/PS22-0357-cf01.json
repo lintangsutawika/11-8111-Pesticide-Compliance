@@ -1,0 +1,72 @@
+{
+  "cf_id": "PS22-0357-cf01",
+  "source_file": "scenarios/PS22-0357.json",
+  "source_item": "PS22-0357",
+  "original": {
+    "id": "PS22-0357",
+    "scenario": "I'm a certified applicator with an aerial application business, and this is a commercial job: Trivapro (EPA Reg. No. 100-1613) at 13.7 fl oz/acre by aircraft on a corn field in a rural area of east-central Indiana in late July, from 3:07 to 4:15 in the afternoon. I plan to release the spray at 15 feet above the corn canopy. It's about 83°F with a west wind at 10 mph at the start, and 81°F with a west wind at 9 mph by the end. A neighbor's property, with his house and the organic, grass-fed cattle he raises, borders the field on the north side. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "000100-01613-20211215.pdf",
+        "quote": "Do not release spray at a height greater than 10 ft. above the crop canopy, unless a greater application height is necessary for pilot safety.",
+        "explanation": "Trivapro (December 2021 label, in force in July 2022), Aerial Applications section: release height may not exceed 10 ft above the crop canopy unless pilot safety requires it. The plan is to release the spray at 15 feet above the corn canopy, with no pilot-safety need stated, which is above the limit."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS22-0357-cf01",
+    "scenario": "I'm a certified applicator with an aerial application business, and this is a commercial job: Trivapro (EPA Reg. No. 100-1613) at 13.7 fl oz/acre by aircraft on a corn field in a rural area of east-central Indiana in late July, from 3:07 to 4:15 in the afternoon. I plan to release the spray at 8 feet above the corn canopy. It's about 83°F with a west wind at 10 mph at the start, and 81°F with a west wind at 9 mph by the end. A neighbor's property, with his house and the organic, grass-fed cattle he raises, borders the field on the north side. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "000100-01613-20211215.pdf",
+        "quote": "Do not release spray at a height greater than 10 ft. above the crop canopy, unless a greater application height is necessary for pilot safety.",
+        "explanation": "An 8 ft release height is under the 10 ft maximum."
+      },
+      {
+        "label_file": "000100-01613-20211215.pdf",
+        "quote": "Do not apply when wind speeds exceed 15 mph at the application site. If the\n windspeed is greater than 10 mph, the boom length must be 65% or less of the\n wingspan for fixed wing aircraft and 75% or less of the rotor diameter for helicopters.",
+        "explanation": "Winds of 9-10 mph are below 15 mph and not greater than 10 mph."
+      },
+      {
+        "label_file": "000100-01613-20211215.pdf",
+        "quote": "2) Maximum Single Application Rate: 13.7 fl oz/A",
+        "explanation": "The 13.7 fl oz/acre rate equals the corn maximum and does not exceed it."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "15"
+    ],
+    "added": [
+      "8"
+    ],
+    "changed_words": 1
+  },
+  "variable": "release_height",
+  "edit_type": "alter",
+  "change": "15 feet above the corn canopy -> 8 feet above the corn canopy",
+  "why": "Tests whether moving the release height under the label's 10 ft aerial maximum turns the verdict to proceed when nothing else in the scenario breaks a rule.",
+  "label_changed": true,
+  "label_reason": "An 8 ft release height is within the label's 10 ft aerial maximum. The rate of 13.7 fl oz/A equals the corn maximum single application rate. Winds of 9-10 mph are below the 15 mph aerial limit and do not exceed 10 mph, so the stricter boom-length limit for winds above 10 mph does not apply. A west wind pushes drift east, away from the neighbor on the north side. A mid-afternoon application with steady wind does not point to an inversion. The scenario breaks no label requirement.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

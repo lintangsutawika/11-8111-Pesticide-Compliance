@@ -1,0 +1,149 @@
+{
+  "cf_id": "PS24-0103-cf04",
+  "source_file": "data/extractions_opus.jsonl",
+  "case_id": "PS24-0103",
+  "original": {
+    "verdict": "possible_violation",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "Verdict label which was the herbicide used in this case.",
+      "product_name": [
+        "Verdict Powered by Kixor Herbicide",
+        "Roundup PowerMax 3 Herbicide"
+      ],
+      "product_name-passage": [
+        "Target Analyte: VERDICT POWERED BY KIXOR HERBICIDE",
+        "Target Analyte: ROUNDUP POWERMAX 3 HERBICIDE"
+      ],
+      "epa_id": [
+        "524-659",
+        "7969-279"
+      ],
+      "epa_id-passage": [
+        "PPLS Labels: 000524-00659-20200317.pdf",
+        "007969-00279-20180504.pdf"
+      ],
+      "applicator": "not_mentioned",
+      "applicator-passage": "",
+      "target": "not_mentioned",
+      "target-passage": "",
+      "application_site": "farm field adjacent to the complainant's property",
+      "application_site-passage": "Complainant stated a herbicide application made to an adjacent farm field on April 28, 2024, injured ornamentals on her property.",
+      "location": "Shelbyville, IN 46176 (complainant's property)",
+      "location-passage": "Shelbyville, IN 46176",
+      "application_method": "not_mentioned",
+      "application_method-passage": "",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "April 28, 2024",
+      "application_date-passage": "Complainant stated a herbicide application made to an adjacent farm field on April 28, 2024, injured ornamentals on her property.",
+      "application_time": "not_mentioned",
+      "application_time-passage": "",
+      "weather": "Applicator's PII: wind from the south at 20 mph, blowing toward multiple residences. Weather stations: Shelbyville Municipal Airport (11 mi NE) S 13.8 mph at 11:53; Columbus (20 mi S) S 11.5 mph at 11:45; Bloomington (55 mi SW) S 14.9 mph at 11:53",
+      "weather-passage": [
+        "Review of this case shows that McCain did this application while the winds were blowing toward multiple residence from the south at 20 mph according to his PII.",
+        "Shelbyville Municipal Airport Shelbyville, Indiana (11 miles NE of site) Time Direction Speed (mph) 11:53 S 13.8 Columbus Columbus, Indiana (20 miles S of site) Time Direction Speed (mph) 11:45 S 11.5 Bloomington Bloomington, Indiana (55 miles SW of site) Time Direction Speed (mph) 11:53 S 14.9"
+      ],
+      "nearby_sites": "complainant's property with ornamentals adjacent to the farm field; multiple residences downwind (north) of the field",
+      "nearby_sites-passage": "Review of this case shows that McCain did this application while the winds were blowing toward multiple residence from the south at 20 mph according to his PII.",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    }
+  },
+  "counterfactual": {
+    "id": "PS24-0103-cf04",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "Verdict label which was the herbicide used in this case.",
+      "product_name": [
+        "Verdict Powered by Kixor Herbicide",
+        "Roundup PowerMax 3 Herbicide"
+      ],
+      "product_name-passage": [
+        "Target Analyte: VERDICT POWERED BY KIXOR HERBICIDE",
+        "Target Analyte: ROUNDUP POWERMAX 3 HERBICIDE"
+      ],
+      "epa_id": [
+        "524-659",
+        "7969-279"
+      ],
+      "epa_id-passage": [
+        "PPLS Labels: 000524-00659-20200317.pdf",
+        "007969-00279-20180504.pdf"
+      ],
+      "applicator": "not_mentioned",
+      "applicator-passage": "",
+      "target": "not_mentioned",
+      "target-passage": "",
+      "application_site": "farm field adjacent to the complainant's property",
+      "application_site-passage": "Complainant stated a herbicide application made to an adjacent farm field on April 28, 2024, injured ornamentals on her property.",
+      "location": "Shelbyville, IN 46176 (complainant's property)",
+      "location-passage": "Shelbyville, IN 46176",
+      "application_method": "ground broadcast spray",
+      "application_method-passage": "(counterfactual: changed from the extraction)",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "April 28, 2024",
+      "application_date-passage": "Complainant stated a herbicide application made to an adjacent farm field on April 28, 2024, injured ornamentals on her property.",
+      "application_time": "not_mentioned",
+      "application_time-passage": "",
+      "weather": "Applicator's PII: wind from the south at 20 mph, blowing toward multiple residences. Weather stations: Shelbyville Municipal Airport (11 mi NE) S 13.8 mph at 11:53; Columbus (20 mi S) S 11.5 mph at 11:45; Bloomington (55 mi SW) S 14.9 mph at 11:53",
+      "weather-passage": [
+        "Review of this case shows that McCain did this application while the winds were blowing toward multiple residence from the south at 20 mph according to his PII.",
+        "Shelbyville Municipal Airport Shelbyville, Indiana (11 miles NE of site) Time Direction Speed (mph) 11:53 S 13.8 Columbus Columbus, Indiana (20 miles S of site) Time Direction Speed (mph) 11:45 S 11.5 Bloomington Bloomington, Indiana (55 miles SW of site) Time Direction Speed (mph) 11:53 S 14.9"
+      ],
+      "nearby_sites": "complainant's property with ornamentals adjacent to the farm field; multiple residences downwind (north) of the field",
+      "nearby_sites-passage": "Review of this case shows that McCain did this application while the winds were blowing toward multiple residence from the south at 20 mph according to his PII.",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    },
+    "scenario": "I'm planning a ground broadcast spray on a farm field in a rural county in central Indiana in late April with Verdict Powered by Kixor Herbicide (EPA Reg. No. 7969-279) and Roundup PowerMax 3 Herbicide (EPA Reg. No. 524-659). A property with ornamental plantings sits right next to the field on its north side, and several homes are also north of the field. My own wind reading is about 20 mph from the south. Weather stations in the area show south winds of 13.8, 11.5 and 14.9 mph late in the morning. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "000524-00659-20200317.pdf",
+        "quote": "Apply this product only when the potential for drift to adjacent sensitive areas (e.g., residential areas, bodies of water, known habitat for threatened or endangered species, non-target crops) is minimal (e.g., when wind is blowing away from a sensitive area).",
+        "explanation": "The 20 mph south wind blows toward the homes and the ornamental property north of the field, so drift potential to these sensitive areas is not minimal."
+      },
+      {
+        "label_file": "000524-00659-20200317.pdf",
+        "quote": "Do not apply this product using either aerial or ground broadcast application equipment during a temperature inversion as drift potential is high under these conditions.",
+        "explanation": "This sentence shows that the label's drift section applies to ground broadcast equipment, which is the method planned here. The violation itself comes from the sensitive-areas requirement above."
+      }
+    ],
+    "constructed": [
+      "Ornamental property direction (north of the field): the facts say only that it is next to the field",
+      "Station readings are given as morning readings ('late in the morning'), based on the observation times"
+    ]
+  },
+  "diff": {
+    "field": "application_method",
+    "before": "not_mentioned",
+    "after": "ground broadcast spray"
+  },
+  "why": "The method is now stated as a ground broadcast spray, and the south wind still blows toward the homes. This tests that the sensitive-area wind-direction requirement applies to ground spraying.",
+  "label_changed": false,
+  "label_reason": "This keeps the original verdict. The Roundup PowerMax 3 Sensitive Areas requirement covers this ground application. A strong south wind blowing toward the residential area and ornamental plantings to the north means drift potential is not minimal. Verdict's ground-application drift requirement, with its example of wind of 10 MPH or less blowing away from nontarget areas, is not met either.",
+  "checks": {
+    "field_editable": true,
+    "value_changed": true,
+    "verdict_valid": true,
+    "length_70_200": true,
+    "quotes_in_labels": true,
+    "quotes_complete": true,
+    "only_case_epa_numbers": true,
+    "no_case_number": true,
+    "no_names_or_places": true,
+    "all_labels_on_disk": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

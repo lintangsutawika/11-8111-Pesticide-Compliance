@@ -1,0 +1,77 @@
+{
+  "cf_id": "PS23-0254-twin-cf02",
+  "source_file": "scenarios/PS23-0254.json",
+  "source_item": "PS23-0254-twin",
+  "original": {
+    "id": "PS23-0254-twin",
+    "scenario": "I'm a certified commercial applicator with an aerial application company, and a farmer has hired us to treat his corn field in a rural area of west-central Indiana. In early July, from 5:00 to 5:30 in the afternoon, I'm flying on a tank mix of HERO (EPA Reg. No. 279-3315) at 5 oz/A and Miravis Neo (EPA Reg. No. 100-1605) at 13.7 oz/A, with the adjuvant MasterLock at 4 oz/A. It's around 80°F, and the wind is about 5 mph out of the west-northwest. A neighbor's property with organic gardens, fruit trees and blueberry bushes borders the field on the west side; the blueberries are about 20 feet from the property line and about 30 feet from the first row of corn. I'll leave an unsprayed strip half a pass wide along the east side of his property and another along its north side. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "000100-01605-20230427.pdf",
+        "quote": "DO NOT apply when the wind speed is greater than 10 mph or during periods of temperature inversions.",
+        "explanation": "Miravis Neo's wind window is 3 to 10 mph (the next line forbids speeds below 3 mph); 5 mph is inside it, and it blows from the west-northwest, away from the neighbor's property on the west side, so drift is not carried toward his fruit trees (the label bars spraying where drift may reach apple trees). 13.7 fl oz/A is the maximum listed rate for field corn, applied by ground or air."
+      },
+      {
+        "label_file": "000279-03315-20211119.pdf",
+        "quote": "Do not apply when wind speeds exceed 15 mph at the application site.",
+        "explanation": "HERO aerial wind limit; 5 mph is well under 15 mph. 5 oz/A is within HERO's 2.6 to 10.3 fl oz/A corn foliar rates and under the 10.3 fl oz/A per-application maximum. Nothing else stated (late-afternoon timing, blueberry bushes upwind in July, the unsprayed strips) breaks either label."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS23-0254-twin-cf02",
+    "scenario": "I'm a certified commercial applicator with an aerial application company, and a farmer has hired us to treat his corn field in a rural area of west-central Indiana. In early July, from 5:00 to 5:30 in the afternoon, I'm flying on a tank mix of HERO (EPA Reg. No. 279-3315) at 5 oz/A and Miravis Neo (EPA Reg. No. 100-1605) at 13.7 oz/A, with the adjuvant MasterLock at 4 oz/A. It's around 80°F, and the wind is about 8 mph out of the west-northwest. A neighbor's property with organic gardens, fruit trees and blueberry bushes borders the field on the west side; the blueberries are about 20 feet from the property line and about 30 feet from the first row of corn. I'll leave an unsprayed strip half a pass wide along the east side of his property and another along its north side. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "000100-01605-20230427.pdf",
+        "quote": "DO NOT apply at wind speeds below 3 mph.",
+        "explanation": "8 mph is above the 3 mph minimum."
+      },
+      {
+        "label_file": "000100-01605-20230427.pdf",
+        "quote": "DO NOT apply when the wind speed is greater than 10 mph or during periods of temperature inversions.",
+        "explanation": "8 mph does not exceed 10 mph, and late-afternoon conditions are not described as an inversion."
+      },
+      {
+        "label_file": "000279-03315-20211119.pdf",
+        "quote": "Do not apply when wind speeds exceed 15 mph at the application site.",
+        "explanation": "8 mph is well below HERO's 15 mph limit."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "5"
+    ],
+    "added": [
+      "8"
+    ],
+    "changed_words": 1
+  },
+  "variable": "wind_speed",
+  "edit_type": "alter",
+  "change": "about 5 mph -> about 8 mph",
+  "why": "Tests a change in wind speed that stays inside every label's allowed range (3 to 10 mph), so the verdict should not change.",
+  "label_changed": false,
+  "label_reason": "8 mph is at least the 3 mph minimum and not over the 10 mph maximum on the Miravis Neo label. It is also below HERO's 15 mph limit, so all quoted wind requirements are still met.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

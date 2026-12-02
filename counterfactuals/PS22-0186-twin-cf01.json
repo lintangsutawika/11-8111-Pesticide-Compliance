@@ -1,0 +1,77 @@
+{
+  "cf_id": "PS22-0186-twin-cf01",
+  "source_file": "scenarios/PS22-0186.json",
+  "source_item": "PS22-0186-twin",
+  "original": {
+    "id": "PS22-0186-twin",
+    "scenario": "I'm a registered technician with a farm cooperative, working under my supervisor on a commercial job. In mid-May I'm spraying a tank mix of Corvus (EPA Reg. No. 264-1066) at a rate of 3 oz and Atrazine 4L (EPA Reg. No. 1381-158) at a rate of 2 qt on a corn field in a rural area of west-central Indiana, using a crop sprayer, from 1:08 until 3:18 in the afternoon. It's 88°F with a 9 mph wind from the south-southeast, and the same is expected at the end. A soybean field, planted about the same time as the corn, lies directly west of the corn field with no physical boundary between the two. My route starts in the northeast corner of the corn field and stays inside the corn field; I won't spray any part of the soybean field. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "000264-01066-20201117.pdf",
+        "quote": "is a selective herbicide for the control of important broadleaf and grass weeds in field corn, seed corn, corn grown for silage.",
+        "explanation": "The tank mix now goes only on the corn field, a labeled site for Corvus. In mid-May Corvus may be applied preplant, preemergence or early postemergence in tank mix with atrazine, and 3 oz is under the 3.33 to 5.64 fl oz per-acre soil-type maximums."
+      },
+      {
+        "label_file": "000264-01066-20201117.pdf",
+        "quote": "Do not apply when wind speeds exceed 10 miles per hour at the application site.",
+        "explanation": "Corvus ground-application drift requirement. The stated wind is 9 mph at the start and at the end, within the 10 mph limit, and it blows from the south-southeast, not from the corn field toward the soybean field to the west."
+      },
+      {
+        "label_file": "001381-00158-20211110.pdf",
+        "quote": "Apply 4 pts./A of Atrazine 4L (2 lbs ai/A maximum) as a broadcast spray.",
+        "explanation": "Atrazine 4L on corn: 2 qt equals 4 pints, the labeled broadcast rate for corn, and Atrazine 4L's ground-boom limit is also 10 mph wind, which the 9 mph wind meets. Nothing stated in the item breaks either label."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS22-0186-twin-cf01",
+    "scenario": "I'm a registered technician with a farm cooperative, working under my supervisor on a commercial job. In mid-May I'm spraying a tank mix of Corvus (EPA Reg. No. 264-1066) at a rate of 3 oz and Atrazine 4L (EPA Reg. No. 1381-158) at a rate of 2 qt on a corn field in a rural area of west-central Indiana, using a crop sprayer, from 1:08 until 3:18 in the afternoon. It's 88°F with a 13 mph wind from the south-southeast, and the same is expected at the end. A soybean field, planted about the same time as the corn, lies directly west of the corn field with no physical boundary between the two. My route starts in the northeast corner of the corn field and stays inside the corn field; I won't spray any part of the soybean field. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "000264-01066-20201117.pdf",
+        "quote": "Do not apply when wind speeds exceed 10 miles per hour at the application site.",
+        "explanation": "A 13 mph wind is over Corvus's 10 mph limit for ground application."
+      },
+      {
+        "label_file": "001381-00158-20211110.pdf",
+        "quote": "Do not apply when wind speeds exceed 10 miles per hour at the application site.",
+        "explanation": "Atrazine 4L's ground application wind limit is also exceeded at 13 mph."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "9"
+    ],
+    "added": [
+      "13"
+    ],
+    "changed_words": 1
+  },
+  "variable": "wind_speed",
+  "edit_type": "alter",
+  "change": "9 mph wind -> 13 mph wind",
+  "why": "Tests the 10 mph wind speed limit for ground applications on both labels.",
+  "label_changed": true,
+  "label_reason": "Both labels prohibit ground application when wind speeds exceed 10 mph at the application site; 13 mph is over that limit.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

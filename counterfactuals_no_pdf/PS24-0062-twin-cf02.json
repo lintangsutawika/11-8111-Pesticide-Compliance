@@ -1,0 +1,72 @@
+{
+  "cf_id": "PS24-0062-twin-cf02",
+  "source_file": "scenarios/PS24-0062.json",
+  "source_item": "PS24-0062-twin",
+  "original": {
+    "id": "PS24-0062-twin",
+    "scenario": "I'm an applicator with a tree service company, working under a certified supervisor. In early April a utility right-of-way is being cleared for new high-power electrical lines through a residential neighborhood in a city in northern Indiana. I plan to do a cut-stump treatment on the stumps of the trees cut in the right-of-way, using a custom blend of Garlon 4 Ultra (EPA Reg. No. 62719-527), Milestone 6 (EPA Reg. No. 62719-519) and Stalker (EPA Reg. No. 241-398). The utility has marked the right-of-way boundaries. Homes sit across the street from the right-of-way, and the stumps are in the wetland beside a creek, with water standing around them; a public park is in the area. Is this OK under the labels?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "062719-00527-20190923.pdf",
+        "quote": "This pesticide is toxic to fish. Do not apply directly to water, to areas where surface water is present, or to intertidal areas below the mean high water mark.",
+        "explanation": "The stumps stand in water in the wetland, an area where surface water is present, so Garlon 4 Ultra may not be applied there."
+      },
+      {
+        "label_file": "000241-00398-20110428.pdf",
+        "quote": "DO NOT apply directly to water, or to areas where surface water is present, or to intertidal areas below the mean high water mark.",
+        "explanation": "The same prohibition on the Stalker label applies to treating stumps with water standing around them."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS24-0062-twin-cf02",
+    "scenario": "I'm an applicator with a tree service company, working under a certified supervisor. In late August a utility right-of-way is being cleared for new high-power electrical lines through a residential neighborhood in a city in northern Indiana. I plan to do a cut-stump treatment on the stumps of the trees cut in the right-of-way, using a custom blend of Garlon 4 Ultra (EPA Reg. No. 62719-527), Milestone 6 (EPA Reg. No. 62719-519) and Stalker (EPA Reg. No. 241-398). The utility has marked the right-of-way boundaries. Homes sit across the street from the right-of-way, and the stumps are in the wetland beside a creek, with water standing around them; a public park is in the area. Is this OK under the labels?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "062719-00527-20190923.pdf",
+        "quote": "This pesticide is toxic to fish. Do not apply directly to water, to areas where surface water is present, or to intertidal areas below the mean high water mark.",
+        "explanation": "Surface water is still present around the stumps, so treating them with the Garlon 4 Ultra blend goes against this restriction."
+      },
+      {
+        "label_file": "000241-00398-20110428.pdf",
+        "quote": "DO NOT apply directly to water, or to areas where surface water is present, or to intertidal areas below the mean high water mark.",
+        "explanation": "The Stalker label has the same prohibition, and the standing water at the stumps triggers it regardless of the month."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "early April"
+    ],
+    "added": [
+      "late August"
+    ],
+    "changed_words": 2
+  },
+  "variable": "timing",
+  "edit_type": "alter",
+  "change": "early April -> late August",
+  "why": "Tests that a change in season alone does not affect the verdict while standing water remains around the stumps.",
+  "label_changed": false,
+  "label_reason": "Moving the job to late August does not change the conflict. Water is still standing around the stumps, and both the Garlon 4 Ultra and Stalker labels prohibit applying to areas where surface water is present.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

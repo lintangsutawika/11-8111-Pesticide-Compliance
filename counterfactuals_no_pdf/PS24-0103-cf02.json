@@ -1,0 +1,62 @@
+{
+  "cf_id": "PS24-0103-cf02",
+  "source_file": "scenarios/PS24-0103.json",
+  "source_item": "PS24-0103",
+  "original": {
+    "id": "PS24-0103",
+    "scenario": "In late April I plan to make a ground application to a farm field in a rural area of central Indiana, around midday. The tank mix is Verdict Powered by Kixor Herbicide (EPA Reg. No. 7969-279) and Roundup PowerMax 3 Herbicide (EPA Reg. No. 524-659). Several homes sit next to the field on its north side, and one of them has ornamental plantings in the yard. The wind for the time I'll be spraying is forecast from the south at 20 mph. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "007969-00279-20180504.pdf",
+        "quote": "2. Apply this product only when the potential for drift to adjacent nontarget areas is minimal (e.g. when the wind is 10 MPH or less and is blowing away from nontarget areas). DO NOT apply during periods of temperature inversions or stable atmospheric conditions.",
+        "explanation": "This is item 2 of the Verdict requirements that applicators must follow for ground applications. The planned ground application would be made in a 20 mph south wind, which is twice the 10 MPH given and blows toward the homes and ornamental plantings on the north side of the field, so drift potential to adjacent nontarget areas is not minimal and the Verdict in the tank mix cannot be applied under these conditions."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS24-0103-cf02",
+    "scenario": "In late April I plan to make a ground application to a farm field in a rural area of central Indiana, around midday. The tank mix is Verdict Powered by Kixor Herbicide (EPA Reg. No. 7969-279) and Roundup PowerMax 3 Herbicide (EPA Reg. No. 524-659). Several homes sit next to the field on its north side, and one of them has ornamental plantings in the yard. The wind for the time I'll be spraying is forecast from the north at 20 mph. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "007969-00279-20180504.pdf",
+        "quote": "2. Apply this product only when the potential for drift to adjacent nontarget areas is minimal (e.g. when the wind is 10 MPH or less and is blowing away from nontarget areas).",
+        "explanation": "The wind now blows away from the homes, but at 20 mph it exceeds the 10 MPH or less condition. Drift potential is not minimal."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "south"
+    ],
+    "added": [
+      "north"
+    ],
+    "changed_words": 1
+  },
+  "variable": "wind_direction",
+  "edit_type": "alter",
+  "change": "wind forecast from the south -> from the north (speed unchanged, 20 mph)",
+  "why": "Tests whether a wind blowing away from the homes is enough on its own. The 20 mph speed still exceeds the label's 10 MPH example, so the speed condition is still not met.",
+  "label_changed": false,
+  "label_reason": "A north wind blows away from the homes on the north side, which meets the direction part of the label example. However, 20 mph is double the 10 MPH figure the label gives for minimal drift potential. Drift potential to adjacent nontarget areas is therefore not minimal, and the verdict stays possible_violation.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

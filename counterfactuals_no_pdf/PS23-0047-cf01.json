@@ -1,0 +1,72 @@
+{
+  "cf_id": "PS23-0047-cf01",
+  "source_file": "scenarios/PS23-0047.json",
+  "source_item": "PS23-0047",
+  "original": {
+    "id": "PS23-0047",
+    "scenario": "I'm a registered technician with a farm cooperative, working under my supervisor on a commercial job. In mid-May, from 9:35 until about 9:44 in the morning, I'm making a burndown application to the weeds in a small farm field in a rural area of west-central Indiana. The tank mix is Resicore (EPA Reg. No. 62719-693) at 1.5 qts, Atrazine 4L (EPA Reg. No. 1381-158) at 1 qt, 2,4-D LV6 (EPA Reg. No. 1381-250) at 12.8 oz and Roundup PowerMax 3 (EPA Reg. No. 524-659) at 30 oz. It's 73°F with a 8 mph wind from the southeast, and the same is expected at the end. On its southwest side the field shares a property line with a large woodlot that holds several tree plantations. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "001381-00250-20171213.pdf",
+        "quote": "Do not apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for non-target species, non-target crops) within 250 feet downwind.",
+        "explanation": "2,4-D LV6 wind requirement. The wind is 8 mph, under 15 mph, and blows from the southeast toward the northwest, away from the woodlot on the field's southwest side, so the woodlot is not downwind and the wind favors on-target deposition."
+      },
+      {
+        "label_file": "062719-00693-20170524.pdf",
+        "quote": "Do not apply when wind velocity exceeds 15 mph.",
+        "explanation": "Resicore's wind limit; the 8 mph wind is within it. 1.5 qts is also under Resicore's 3.25 quarts per acre per year maximum."
+      },
+      {
+        "label_file": "001381-00158-20211110.pdf",
+        "quote": "Do not apply when wind speeds exceed 10 miles per hour at the application site.",
+        "explanation": "Atrazine 4L's ground-application wind limit, the strictest wind limit in the mix; the 8 mph wind meets it. Nothing else stated (rates, timing, 73°F, the woodlot upwind) goes against any of the four labels."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS23-0047-cf01",
+    "scenario": "I'm a registered technician with a farm cooperative, working under my supervisor on a commercial job. In mid-May, from 9:35 until about 9:44 in the morning, I'm making a burndown application to the weeds in a small farm field in a rural area of west-central Indiana. The tank mix is Resicore (EPA Reg. No. 62719-693) at 1.5 qts, Atrazine 4L (EPA Reg. No. 1381-158) at 1 qt, 2,4-D LV6 (EPA Reg. No. 1381-250) at 12.8 oz and Roundup PowerMax 3 (EPA Reg. No. 524-659) at 30 oz. It's 73°F with a 12 mph wind from the southeast, and the same is expected at the end. On its southwest side the field shares a property line with a large woodlot that holds several tree plantations. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "001381-00158-20211110.pdf",
+        "quote": "Do not apply when wind speeds exceed 10 miles per hour at the application site.",
+        "explanation": "The 12 mph wind exceeds the 10 mph maximum for the Atrazine product in the mix."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "8"
+    ],
+    "added": [
+      "12"
+    ],
+    "changed_words": 1
+  },
+  "variable": "wind_speed",
+  "edit_type": "alter",
+  "change": "8 mph wind from the southeast -> 12 mph wind from the southeast",
+  "why": "Tests whether the model applies the strictest wind limit in the tank mix (Atrazine's 10 mph) rather than the 15 mph limits on the other products.",
+  "label_changed": true,
+  "label_reason": "A 12 mph wind is within the 15 mph limits on the Resicore and 2,4-D labels. It exceeds the Atrazine label's limit of 10 mph at the application site. The tank mix includes Atrazine 4L, so the application would go against that label requirement.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

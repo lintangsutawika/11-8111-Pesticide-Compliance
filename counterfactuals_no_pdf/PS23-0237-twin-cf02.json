@@ -1,0 +1,72 @@
+{
+  "cf_id": "PS23-0237-twin-cf02",
+  "source_file": "scenarios/PS23-0237.json",
+  "source_item": "PS23-0237-twin",
+  "original": {
+    "id": "PS23-0237-twin",
+    "scenario": "I'm an applicator with a farm co-op. In early summer I'm spraying a farm field that runs along a county road in east-central Indiana with Total (EPA Reg. No. 70506-310-1381), Zidua SC (EPA Reg. No. 7969-374) and Volunteer (EPA Reg. No. 42750-72-55467), using the sprayer's booms. Between the field and the county road there is a ditch where the landowner, who leases the field to another farmer, has been trying to grow grass to stop erosion. On the pass along that edge I plan to keep the spray boom over the field and not extend it out over the ditch. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "042750-00072-20200520.pdf",
+        "quote": "DO NOT allow CLETHODIM 2E to contact desirable grass crops including corn, rice, sorghum, small grains, or turf, as these and other grass crops will be injured or killed.",
+        "explanation": "With the boom kept over the field and not extended over the ditch, the plan does not put Volunteer on the ditch grass, so it meets this restriction."
+      },
+      {
+        "label_file": "070506-00310-20220323.pdf",
+        "quote": "Do not allow spray to contact foliage or green tissue of desirable vegetation other than containing the glufosinate-resistant trait.",
+        "explanation": "The plan no longer sprays the ditch grass, so Total is not directed onto desirable vegetation; nothing else stated in the item (site, timing, equipment) goes against the Total, Zidua SC or Volunteer labels."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS23-0237-twin-cf02",
+    "scenario": "I'm an applicator with a farm co-op. In late spring I'm spraying a farm field that runs along a county road in east-central Indiana with Total (EPA Reg. No. 70506-310-1381), Zidua SC (EPA Reg. No. 7969-374) and Volunteer (EPA Reg. No. 42750-72-55467), using the sprayer's booms. Between the field and the county road there is a ditch where the landowner, who leases the field to another farmer, has been trying to grow grass to stop erosion. On the pass along that edge I plan to keep the spray boom over the field and not extend it out over the ditch. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "042750-00072-20200520.pdf",
+        "quote": "DO NOT allow CLETHODIM 2E to contact desirable grass crops including corn, rice, sorghum, small grains, or turf, as these and other grass crops will be injured or killed.",
+        "explanation": "The boom stays over the field and is not extended over the ditch, so the plan is designed to keep clethodim off the desirable ditch grass."
+      },
+      {
+        "label_file": "070506-00310-20220323.pdf",
+        "quote": "Do not allow spray to contact foliage or green tissue of desirable vegetation other than containing the glufosinate-resistant trait.",
+        "explanation": "With the boom kept over the field, the plan avoids putting the Total spray on the foliage of the desirable ditch vegetation. A spring timing does not change this."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "early summer"
+    ],
+    "added": [
+      "late spring"
+    ],
+    "changed_words": 2
+  },
+  "variable": "timing",
+  "edit_type": "alter",
+  "change": "In early summer -> In late spring",
+  "why": "Tests that a change in application timing, with the boom still kept over the field and away from the ditch grass, stays on the allowed side of the contact prohibitions.",
+  "label_changed": false,
+  "label_reason": "The verdict does not change. The saved label quotes set no timing restriction. The applicator still keeps the boom over the field and off the ditch, which is how the contact prohibitions on desirable grass and vegetation are respected.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

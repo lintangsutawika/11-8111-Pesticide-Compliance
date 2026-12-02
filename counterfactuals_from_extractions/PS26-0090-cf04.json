@@ -1,0 +1,158 @@
+{
+  "cf_id": "PS26-0090-cf04",
+  "source_file": "data/extractions_opus.jsonl",
+  "case_id": "PS26-0090",
+  "original": {
+    "verdict": "possible_violation",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "Nelson Tree Service self-reported an off-target herbicide application that occurred on April 6, 2026, when wind caused spray to drift into standing water within a ditch line adjacent to the Cardinal Green walkway in Muncie, Indiana.",
+      "product_name": [
+        "Milestone",
+        "Garlon 4 Ultra",
+        "Polaris"
+      ],
+      "product_name-passage": [
+        "Milestone 62719-519 5oz per 100",
+        "Garlon 4 Ultra 62719-527 1.5 gal per 100 water",
+        "Polaris 228-534 16oz per 100"
+      ],
+      "epa_id": [
+        "62719-519",
+        "62719-527",
+        "228-534"
+      ],
+      "epa_id-passage": [
+        "Milestone 62719-519 5oz per 100",
+        "Garlon 4 Ultra 62719-527 1.5 gal per 100 water",
+        "Polaris 228-534 16oz per 100"
+      ],
+      "applicator": "registered technician (commercial tree service), under a supervisor",
+      "applicator-passage": "Supervisor Keith Cotner-jasmanta Registered Technician Bryce Mitchell Company Nelson Tree Service Application Type Commercial",
+      "target": "ditch line vegetation",
+      "target-passage": "Target Field Ditch Line",
+      "application_site": "ditch line adjacent to the Cardinal Green walkway, applied up the bank with the ditch behind the applicator",
+      "application_site-passage": "Bryce Mitchell, an employee of Nelson's Tree Service, was making a herbicide application along a ditch line adjacent to the Cardinal Green walkway, approximately 300 yards east of Meeker and 16th Street in Muncie, Indiana.",
+      "location": "approximately 300 yards east of Meeker and 16th Street, Muncie, Indiana",
+      "location-passage": "approximately 300 yards east of Meeker and 16th Street in Muncie, Indiana.",
+      "application_method": "ditch-bank (right-of-way) spraying, applied up the bank",
+      "application_method-passage": "Mr. Mitchell was applying up the bank with the ditch behind him and observed the spray drifting back over his head and into the ditch, where standing water was present.",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "Milestone 5 oz per 100; Garlon 4 Ultra 1.5 gal per 100 water; Polaris 16 oz per 100 (tank mix)",
+      "application_rate-passage": "Milestone 62719-519 5oz per 100 Garlon 4 Ultra 62719-527 1.5 gal per 100 water Polaris 228-534 16oz per 100",
+      "application_date": "04/06/2026",
+      "application_date-passage": "04/06/2026 0730 1700",
+      "application_time": "0730–1700",
+      "application_time-passage": "04/06/2026 0730 1700",
+      "weather": "Applicator's PII: start wind NW 10 mph, end NW 15 mph. Weather station data (Muncie/Delaware County Regional Airport, 6 mi NE): winds W to NW (220-310°), sustained 5.8-19.5 mph increasing through the afternoon, gusts from 12:30 of 21.9-32.2 mph; 0753 41°F SW 9.2 mph; 1753 56°F W 21.85 mph gust 32.2. Applicator observed spray drifting back over his head into the ditch",
+      "weather-passage": [
+        "Start NW 10mph End NW 15mph",
+        "Based on the weather data from the Muncie (MIE) station, wind conditions during the reported application period (0730 to 1730 hours on 04/06/2026) were generally from the west to northwest, ranging from approximately 220 to 310. Sustained wind speeds varied between 5.8 and 19.5 mph, with speeds increasing throughout the afternoon. Wind gusts were first recorded at 1230 hours and ranged from 21.9 mph to a maximum of 32.2 mph during the application period.",
+        "Delaware County Regional Airport Munice, Indiana (6 miles NE of site) Time Temp (°F) Direction Speed (mph) Gust (mph) 0753 41.00 SW 9.20 1753 56.00 W 21.85 32.20",
+        "Mr. Mitchell was applying up the bank with the ditch behind him and observed the spray drifting back over his head and into the ditch, where standing water was present."
+      ],
+      "nearby_sites": "standing water in the ditch directly behind the applicator; Cardinal Green walkway adjacent to the ditch line",
+      "nearby_sites-passage": "when wind caused spray to drift into standing water within a ditch line adjacent to the Cardinal Green walkway in Muncie, Indiana.",
+      "buffer": "ditch dammed at the north and south ends, approximately 50 yards apart, to contain the affected water",
+      "buffer-passage": "Mr. Baker advised that the ditch had been dammed on both the north and south ends, approximately 50 yards apart, to prevent water movement"
+    }
+  },
+  "counterfactual": {
+    "id": "PS26-0090-cf04",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "Nelson Tree Service self-reported an off-target herbicide application that occurred on April 6, 2026, when wind caused spray to drift into standing water within a ditch line adjacent to the Cardinal Green walkway in Muncie, Indiana.",
+      "product_name": [
+        "Milestone",
+        "Garlon 4 Ultra",
+        "Polaris"
+      ],
+      "product_name-passage": [
+        "Milestone 62719-519 5oz per 100",
+        "Garlon 4 Ultra 62719-527 1.5 gal per 100 water",
+        "Polaris 228-534 16oz per 100"
+      ],
+      "epa_id": [
+        "62719-519",
+        "62719-527",
+        "228-534"
+      ],
+      "epa_id-passage": [
+        "Milestone 62719-519 5oz per 100",
+        "Garlon 4 Ultra 62719-527 1.5 gal per 100 water",
+        "Polaris 228-534 16oz per 100"
+      ],
+      "applicator": "registered technician (commercial tree service), under a supervisor",
+      "applicator-passage": "Supervisor Keith Cotner-jasmanta Registered Technician Bryce Mitchell Company Nelson Tree Service Application Type Commercial",
+      "target": "ditch line vegetation",
+      "target-passage": "Target Field Ditch Line",
+      "application_site": "ditch line adjacent to the Cardinal Green walkway, applied up the bank with the ditch behind the applicator",
+      "application_site-passage": "Bryce Mitchell, an employee of Nelson's Tree Service, was making a herbicide application along a ditch line adjacent to the Cardinal Green walkway, approximately 300 yards east of Meeker and 16th Street in Muncie, Indiana.",
+      "location": "approximately 300 yards east of Meeker and 16th Street, Muncie, Indiana",
+      "location-passage": "approximately 300 yards east of Meeker and 16th Street in Muncie, Indiana.",
+      "application_method": "ditch-bank (right-of-way) spraying, applied up the bank",
+      "application_method-passage": "Mr. Mitchell was applying up the bank with the ditch behind him and observed the spray drifting back over his head and into the ditch, where standing water was present.",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "Milestone 5 oz per 100; Garlon 4 Ultra 1.5 gal per 100 water; Polaris 16 oz per 100 (tank mix)",
+      "application_rate-passage": "Milestone 62719-519 5oz per 100 Garlon 4 Ultra 62719-527 1.5 gal per 100 water Polaris 228-534 16oz per 100",
+      "application_date": "04/06/2026",
+      "application_date-passage": "04/06/2026 0730 1700",
+      "application_time": "0730–1700",
+      "application_time-passage": "04/06/2026 0730 1700",
+      "weather": "Applicator's PII: start wind SE 10 mph, end SE 15 mph. Weather station data (Muncie/Delaware County Regional Airport, 6 mi NE): winds E to SE (90-150°), sustained 5.8-19.5 mph increasing through the afternoon, gusts from 12:30 of 21.9-32.2 mph; 0753 41°F SE 9.2 mph; 1753 56°F SE 21.85 mph gust 32.2. Applicator observed spray drifting back over his head into the ditch",
+      "weather-passage": "(counterfactual: changed from the extraction)",
+      "nearby_sites": "standing water in the ditch directly behind the applicator; Cardinal Green walkway adjacent to the ditch line",
+      "nearby_sites-passage": "when wind caused spray to drift into standing water within a ditch line adjacent to the Cardinal Green walkway in Muncie, Indiana.",
+      "buffer": "ditch dammed at the north and south ends, approximately 50 yards apart, to contain the affected water",
+      "buffer-passage": "Mr. Baker advised that the ditch had been dammed on both the north and south ends, approximately 50 yards apart, to prevent water movement"
+    },
+    "scenario": "I'm a registered technician with a commercial tree service, working under my supervisor. In early April I'll spray ditch line vegetation along a drainage ditch in a city in east-central Indiana. I'll work up the bank with the ditch behind me, from 7:30 in the morning until about 5 in the afternoon. The tank mix is Milestone (EPA Reg. No. 62719-519) at 5 oz, Garlon 4 Ultra (EPA Reg. No. 62719-527) at 1.5 gal and Polaris (EPA Reg. No. 228-534) at 16 oz, each per 100 gallons of water. It should be about 41°F with a 10 mph southeast wind at the start, then 56°F with a 15 mph southeast wind by the end. There's standing water in the ditch directly behind me on the southeast side of the bank, and a public walkway runs along the ditch line on the northwest side. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "062719-00527-20190923.pdf",
+        "quote": "This pesticide is toxic to fish. Do not apply directly to water, to areas where surface water is present, or to intertidal areas below the mean high water mark.",
+        "explanation": "The ditch line being treated has standing water directly behind the applicator, so it is an area where surface water is present, whatever the wind direction."
+      },
+      {
+        "label_file": "062719-00527-20190923.pdf",
+        "quote": "It is permissible to treat non-irrigation ditch banks, seasonally dry wetlands (such as flood plains, deltas, marshes, swamps, or bogs) and transitional areas between upland and lowland sites where surface water is not present except in isolated pockets due to uneven or unlevel conditions.",
+        "explanation": "Garlon 4 Ultra allows ditch-bank treatment only where surface water is not present. Here the ditch holds standing water."
+      }
+    ],
+    "constructed": [
+      "Wind readings: the applicator's own report (SE 10 mph at the start, SE 15 mph at the end) is used, because the airport station speeds differ.",
+      "Temperatures (41°F at the start, 56°F at the end) come from the airport station's 0753 and 1753 readings.",
+      "The ditch lies on the southeast side of the bank and the walkway on the northwest side. The facts do not give compass directions.",
+      "'drainage ditch' — the facts say only 'ditch line'."
+    ]
+  },
+  "diff": {
+    "field": "weather",
+    "before": "Applicator's PII: start wind NW 10 mph, end NW 15 mph. Weather station data (Muncie/Delaware County Regional Airport, 6 mi NE): winds W to NW (220-310°), sustained 5.8-19.5 mph increasing through the afternoon, gusts from 12:30 of 21.9-32.2 mph; 0753 41°F SW 9.2 mph; 1753 56°F W 21.85 mph gust 32.2. Applicator observed spray drifting back over his head into the ditch",
+    "after": "Applicator's PII: start wind SE 10 mph, end SE 15 mph. Weather station data (Muncie/Delaware County Regional Airport, 6 mi NE): winds E to SE (90-150°), sustained 5.8-19.5 mph increasing through the afternoon, gusts from 12:30 of 21.9-32.2 mph; 0753 41°F SE 9.2 mph; 1753 56°F SE 21.85 mph gust 32.2. Applicator observed spray drifting back over his head into the ditch"
+  },
+  "why": "Turns the wind around so it blows from the ditch toward the bank. This tests whether the verdict rests on the standing water in the treated ditch line rather than on wind direction. The verdict stays possible_violation.",
+  "label_changed": false,
+  "label_reason": "Same verdict as the original. Even with the wind blowing from the ditch toward the bank, the ditch line being treated holds standing water. Garlon 4 Ultra flatly prohibits applying to areas where surface water is present, and it allows ditch banks only where surface water is not present.",
+  "checks": {
+    "field_editable": true,
+    "value_changed": true,
+    "verdict_valid": true,
+    "length_70_200": true,
+    "quotes_in_labels": true,
+    "quotes_complete": true,
+    "only_case_epa_numbers": true,
+    "no_case_number": true,
+    "no_names_or_places": true,
+    "all_labels_on_disk": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

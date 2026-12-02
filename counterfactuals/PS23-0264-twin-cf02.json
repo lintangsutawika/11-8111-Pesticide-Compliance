@@ -1,0 +1,77 @@
+{
+  "cf_id": "PS23-0264-twin-cf02",
+  "source_file": "scenarios/PS23-0264.json",
+  "source_item": "PS23-0264-twin",
+  "original": {
+    "id": "PS23-0264-twin",
+    "scenario": "I'm a certified applicator with my own spraying business, and I'm spraying a soybean field my family farms in central Indiana. In early July I plan to spray from about 2:50 to 3:20 in the afternoon and finish from about 5:40 to 6:13 in the evening. The tank mix is Enlist One (EPA Reg. No. 62719-695) at 1 qt/A, Parallel PCS (EPA Reg. No. 66222-86) at 1 pt/A, Intensity (EPA Reg. No. 34704-864) at 12 oz/A, Satori (EPA Reg. No. 34704-1068) at 4 oz/A, Array at 7.5 lb/100 gal and humic acid at 1 pt/A. It should be about 84°F with a west-northwest wind at 8 mph at the start, and 86°F with a northwest wind at 10 mph by the end. A neighbor's home and property with oaks and other trees borders the field on the east side, across a fencerow. I plan to leave the last 30 feet of the field along that east fencerow unsprayed. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "062719-00695-20220329.pdf",
+        "quote": "Applicator must maintain a 30 foot downwind buffer (in the direction in which the wind is blowing) from any area except:",
+        "explanation": "The east edge, toward the neighbor's property, is the downwind edge in a west-northwest to northwest wind, and the plan leaves 30 feet unsprayed along it, so the required downwind buffer is kept and no swath starts within 30 feet of the property."
+      },
+      {
+        "label_file": "062719-00695-20220329.pdf",
+        "quote": "Do not apply at wind speeds greater than 15 mph.",
+        "explanation": "8 to 10 mph is under the Enlist One limit; it is also within the 10 mph ground limit of Intensity and the 15 mph limits of Parallel PCS and Satori. The neighbor's trees are not among the crops (tomatoes and other fruiting vegetables, cucurbits, grapes, tobacco, cotton) toward which the wind may not blow at all, so the buffer is what the label requires here. No stated fact goes against any of the labels."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS23-0264-twin-cf02",
+    "scenario": "I'm a certified applicator with my own spraying business, and I'm spraying a soybean field my family farms in central Indiana. In early July I plan to spray from about 2:50 to 3:20 in the afternoon and finish from about 5:40 to 6:13 in the evening. The tank mix is Enlist One (EPA Reg. No. 62719-695) at 1 qt/A, Parallel PCS (EPA Reg. No. 66222-86) at 1 pt/A, Intensity (EPA Reg. No. 34704-864) at 12 oz/A, Satori (EPA Reg. No. 34704-1068) at 4 oz/A, Array at 7.5 lb/100 gal and humic acid at 1 pt/A. It should be about 84°F with a west-northwest wind at 8 mph at the start, and 86°F with a northwest wind at 13 mph by the end. A neighbor's home and property with oaks and other trees borders the field on the east side, across a fencerow. I plan to leave the last 30 feet of the field along that east fencerow unsprayed. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "062719-00695-20220329.pdf",
+        "quote": "Do not apply at wind speeds greater than 15 mph. Wind speeds can vary during application. For best",
+        "explanation": "A 13 mph wind is below the 15 mph maximum."
+      },
+      {
+        "label_file": "066222-00086-20230105.pdf",
+        "quote": "Do not apply when wind speeds exceed 15 miles per hour at the application site.",
+        "explanation": "Parallel PCS's limit is also 15 mph, so 13 mph is allowed."
+      },
+      {
+        "label_file": "062719-00695-20220329.pdf",
+        "quote": "Applicator must maintain a 30 foot downwind buffer (in the direction in which the wind is blowing) from",
+        "explanation": "The 30-foot unsprayed strip along the east side meets the downwind buffer."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "10"
+    ],
+    "added": [
+      "13"
+    ],
+    "changed_words": 1
+  },
+  "variable": "wind_speed_end",
+  "edit_type": "alter",
+  "change": "wind at end: northwest at 10 mph -> northwest at 13 mph",
+  "why": "Tests that a higher wind speed that still stays at or below the 15 mph label maximum does not change the verdict.",
+  "label_changed": false,
+  "label_reason": "Enlist One prohibits application only above 15 mph. The 3 to 10 mph range is a recommendation for best results, not a requirement, so 13 mph is allowed. Parallel PCS's ground-application wind limits also start above 15 mph; its 5 mph limit applies only to aerial application, which is not described here. The 30-foot downwind buffer is still kept.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

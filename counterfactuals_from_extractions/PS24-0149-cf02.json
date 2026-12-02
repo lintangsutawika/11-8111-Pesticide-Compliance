@@ -1,0 +1,132 @@
+{
+  "cf_id": "PS24-0149-cf02",
+  "source_file": "data/extractions_opus.jsonl",
+  "case_id": "PS24-0149",
+  "original": {
+    "verdict": "possible_violation",
+    "extraction": {
+      "pesticide_type": "insecticide",
+      "pesticide_type-passage": "Anthony's Pest and Termite Control treated the home for termites using Taurus SC EPA Registration Number: 53883-279.",
+      "product_name": [
+        "Taurus SC"
+      ],
+      "product_name-passage": [
+        "Anthony's Pest and Termite Control treated the home for termites using Taurus SC"
+      ],
+      "epa_id": [
+        "53883-279"
+      ],
+      "epa_id-passage": [
+        "Taurus SC EPA Registration Number: 53883-279"
+      ],
+      "applicator": "pest control company applicator (Anthony's Pest and Termite Control)",
+      "applicator-passage": "Anthony's Pest and Termite Control treated the home for termites using Taurus SC EPA Registration Number: 53883-279. Rick Mathias performed an exterior and interior treatment.",
+      "target": "termites",
+      "target-passage": "Anthony's Pest and Termite Control treated the home for termites",
+      "application_site": "complainant's home, exterior and interior (footer) termite treatment",
+      "application_site-passage": "Rick Mathias performed an exterior and interior treatment.",
+      "location": "Washington, IN 47501",
+      "location-passage": "Washington, IN 47501",
+      "application_method": "exterior and interior soil termite treatment (drill holes and trenching)",
+      "application_method-passage": "Drill holes were noted on the front porches and it appeared like the soil near the home may have been trenched.",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "62.4 gallons for 156 LF exterior and about 25 gallons for inside footer; label rate 4 gallons of 0.06% dilution per 10 LF per foot of depth (72.4 gallons needed for the measured 181 LF)",
+      "application_rate-passage": "The calculations performed by Anthony Mathias had 156 LF. and 62.4 gallons used for exterior and \"somewhere around 25 gallons for inside footer\" according to Anthony Mathias.",
+      "application_date": "not_mentioned",
+      "application_date-passage": "",
+      "application_time": "not_mentioned",
+      "application_time-passage": "",
+      "weather": "not_mentioned",
+      "weather-passage": "",
+      "nearby_sites": "not_mentioned",
+      "nearby_sites-passage": "",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    }
+  },
+  "counterfactual": {
+    "id": "PS24-0149-cf02",
+    "extraction": {
+      "pesticide_type": "insecticide",
+      "pesticide_type-passage": "Anthony's Pest and Termite Control treated the home for termites using Taurus SC EPA Registration Number: 53883-279.",
+      "product_name": [
+        "Taurus SC"
+      ],
+      "product_name-passage": [
+        "Anthony's Pest and Termite Control treated the home for termites using Taurus SC"
+      ],
+      "epa_id": [
+        "53883-279"
+      ],
+      "epa_id-passage": [
+        "Taurus SC EPA Registration Number: 53883-279"
+      ],
+      "applicator": "homeowner, not a licensed applicator",
+      "applicator-passage": "(counterfactual: changed from the extraction)",
+      "target": "termites",
+      "target-passage": "Anthony's Pest and Termite Control treated the home for termites",
+      "application_site": "complainant's home, exterior and interior (footer) termite treatment",
+      "application_site-passage": "Rick Mathias performed an exterior and interior treatment.",
+      "location": "Washington, IN 47501",
+      "location-passage": "Washington, IN 47501",
+      "application_method": "exterior and interior soil termite treatment (drill holes and trenching)",
+      "application_method-passage": "Drill holes were noted on the front porches and it appeared like the soil near the home may have been trenched.",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "62.4 gallons for 156 LF exterior and about 25 gallons for inside footer; label rate 4 gallons of 0.06% dilution per 10 LF per foot of depth (72.4 gallons needed for the measured 181 LF)",
+      "application_rate-passage": "The calculations performed by Anthony Mathias had 156 LF. and 62.4 gallons used for exterior and \"somewhere around 25 gallons for inside footer\" according to Anthony Mathias.",
+      "application_date": "not_mentioned",
+      "application_date-passage": "",
+      "application_time": "not_mentioned",
+      "application_time-passage": "",
+      "weather": "not_mentioned",
+      "weather-passage": "",
+      "nearby_sites": "not_mentioned",
+      "nearby_sites-passage": "",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    },
+    "scenario": "I'm a homeowner, not a licensed applicator, and I'm about to treat my own home in southwestern Indiana for termites. I'll use Taurus SC (EPA Reg. No. 53883-279) mixed to a 0.06% dilution. The foundation perimeter measures 181 linear feet. On the exterior I plan to trench along the foundation and apply 62.4 gallons of finished dilution along 156 linear feet. Inside, I'll drill holes along the footer and inject about 25 gallons. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "053883-00279-20200617.pdf",
+        "quote": "This product may only be applied by licensed technicians familiar with trenching, rodding, short rodding, sub-slab injection, low-pressure banded surface applications and foam delivery techniques.",
+        "explanation": "The person making the application says they are not a licensed applicator."
+      },
+      {
+        "label_file": "053883-00279-20200617.pdf",
+        "quote": "To prevent termite infestation of a structure, exterior perimeter applications of Taurus SC must be made in a manner which will create a continuous treated zone.",
+        "explanation": "Treating only 156 of the 181 measured linear feet leaves 25 feet untreated, so the zone is not continuous."
+      }
+    ],
+    "constructed": []
+  },
+  "diff": {
+    "field": "applicator",
+    "before": "pest control company applicator (Anthony's Pest and Termite Control)",
+    "after": "homeowner, not a licensed applicator"
+  },
+  "why": "Tests the label's restriction to licensed technicians, while keeping the original partial-perimeter treatment.",
+  "label_changed": false,
+  "label_reason": "Same as the original. Taurus SC may only be applied by licensed technicians, and this person is an unlicensed homeowner. The plan also treats only 156 of the 181 perimeter feet, so the treated zone is not continuous.",
+  "checks": {
+    "field_editable": true,
+    "value_changed": true,
+    "verdict_valid": true,
+    "length_70_200": true,
+    "quotes_in_labels": true,
+    "quotes_complete": true,
+    "only_case_epa_numbers": true,
+    "no_case_number": true,
+    "no_names_or_places": true,
+    "all_labels_on_disk": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "cf_id": "PS24-0010-twin-cf02",
+  "source_file": "scenarios/PS24-0010.json",
+  "source_item": "PS24-0010-twin",
+  "original": {
+    "id": "PS24-0010-twin",
+    "scenario": "I'm a farmer and a certified applicator. In mid-October I plan to spray a harvested soybean field in a rural area of west-central Indiana with a boom sprayer, from about 12:20 to 12:45 in the afternoon. The tank mix is 2,4-D LV6 (EPA Reg. No. 1381-250) at 1 pt/acre and Roundup Powermax 3 (EPA Reg. No. 524-659) at 20 oz/acre. The forecast is 56°F with an 8 mph wind from the west at the start and 58°F with a 10 mph wind from the west by the end. Across the road on the east side of the field there are homes; the nearest one has its front yard, with a burning bush, facing the field. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "001381-00250-20171213.pdf",
+        "quote": "Do not apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for non-target species, non-target crops) within 250 feet downwind.",
+        "explanation": "With a west wind, the homes just across the road on the east side are directly downwind of the field, so the wind direction does not favor on-target deposition and a residential area lies downwind; the 2,4-D LV6 may not be applied."
+      },
+      {
+        "label_file": "001381-00250-20171213.pdf",
+        "quote": "Do not apply under circumstances where spray drift may occur to food, forage, or other plantings that might be damaged or crops thereof rendered unfit for sale, use or consumption.",
+        "explanation": "The burning bush in the facing front yard is an ornamental planting directly downwind of the field in a west wind, so 2,4-D spray drift may occur to it."
+      },
+      {
+        "label_file": "000524-00659-20200317.pdf",
+        "quote": "Do not allow the herbicide solution to mist, drip, drift, or splash onto desirable vegetation, as small quantities of this product can cause severe damage or destruction to the crop, plants or other vegetation on which application was not intended.",
+        "explanation": "A west wind carries the Roundup Powermax 3 spray toward the burning bush and yard across the road, desirable vegetation not intended for treatment."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS24-0010-twin-cf02",
+    "scenario": "I'm a farmer and a certified applicator. In mid-October I plan to spray a harvested soybean field in a rural area of west-central Indiana with a boom sprayer, from about 12:20 to 12:45 in the afternoon. The tank mix is 2,4-D LV6 (EPA Reg. No. 1381-250) at 1 pt/acre and Roundup Powermax 3 (EPA Reg. No. 524-659) at 20 oz/acre. The forecast is 56°F with an 8 mph wind from the west at the start and 58°F with a 13 mph wind from the west by the end. Across the road on the east side of the field there are homes; the nearest one has its front yard, with a burning bush, facing the field. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "001381-00250-20171213.pdf",
+        "quote": "Do not apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for non-target species, non-target crops) within 250 feet downwind.",
+        "explanation": "The homes across the road are a residential area within 250 feet downwind of a west wind."
+      },
+      {
+        "label_file": "000524-00659-20200317.pdf",
+        "quote": "Do not allow the herbicide solution to mist, drip, drift, or splash onto desirable vegetation, as small quantities of this product can cause severe damage or destruction to the crop, plants or other vegetation on which application was not intended.",
+        "explanation": "The burning bush in the downwind front yard is at risk of drift."
+      },
+      {
+        "label_file": "001381-00250-20171213.pdf",
+        "quote": "Do not apply under circumstances where spray drift may occur to food, forage, or other plantings that might be damaged or crops thereof rendered unfit for sale, use or consumption.",
+        "explanation": "Downwind ornamental plantings could be damaged by drift."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "10"
+    ],
+    "added": [
+      "13"
+    ],
+    "changed_words": 1
+  },
+  "variable": "wind_speed",
+  "edit_type": "alter",
+  "change": "10 mph west wind by the end -> 13 mph west wind by the end",
+  "why": "Tests that a change in wind speed that stays under the 15 mph cap does not cure the downwind-residential problem. The fact changes but the verdict stays the same.",
+  "label_changed": false,
+  "label_reason": "13 mph is still under the 15 mph limit, so wind speed alone is not the issue. However, the west wind still blows toward the residential area across the road, which sits well within 250 feet downwind. Drift could also reach the burning bush, which is desirable vegetation.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

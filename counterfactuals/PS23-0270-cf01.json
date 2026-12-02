@@ -1,0 +1,79 @@
+{
+  "cf_id": "PS23-0270-cf01",
+  "source_file": "scenarios/PS23-0270.json",
+  "source_item": "PS23-0270",
+  "original": {
+    "id": "PS23-0270",
+    "scenario": "I'm a certified applicator with a commercial vegetation management company, and the county has contracted us to spray weeds on the banks of a county drainage ditch in a rural part of central Indiana. The county right-of-way runs 75 feet from the top of the ditch. The mix is Triclopyr 3 (EPA Reg. No. 81927-13) at 3%, with Liberate drift retardant at 1.5 pt per 50 gallons and Lesco Tracker dye at 23 to 30 oz per 50 gallons. We'll spray in mid-June from mid-morning into the afternoon. The forecast is 74°F with a 5 mph east wind at the start and 77°F with a 5 mph east wind by the end. The ditch runs east to west, and a field of Plenish soybeans lies along its south side. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "081927-00013-20230627.pdf",
+        "quote": "It is permissible to treat non-irrigation ditch banks, seasonally dry wetlands (such as flood plains, deltas, marshes, swamps, or bogs) and transitional areas between upland and lowland sites.",
+        "explanation": "The site is the bank of a county drainage ditch, a non-irrigation ditch bank, which the Triclopyr 3 label allows to be treated."
+      },
+      {
+        "label_file": "081927-00013-20230627.pdf",
+        "quote": "Do not make direct applications or allow spray mists to drift onto cotton; grapes; soybeans; tobacco; vegetable crops; flowers; ornamental shrubs or trees; or other desirable broadleaf plants.",
+        "explanation": "The soybean field is on the south side of an east-west ditch, and the 5 mph east wind blows along the ditch toward the west, not toward the soybeans. With a drift retardant in the mix, the plan does not direct spray or wind-carried mist onto the soybeans, so this restriction is met."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS23-0270-cf01",
+    "scenario": "I'm a certified applicator with a commercial vegetation management company, and the county has contracted us to spray weeds on the banks of a county drainage ditch in a rural part of central Indiana. The county right-of-way runs 75 feet from the top of the ditch. The mix is Triclopyr 3 (EPA Reg. No. 81927-13) at 3%, with Liberate drift retardant at 1.5 pt per 50 gallons and Lesco Tracker dye at 23 to 30 oz per 50 gallons. We'll spray in mid-June from mid-morning into the afternoon. The forecast is 74°F with a 5 mph north wind at the start and 77°F with a 5 mph north wind by the end. The ditch runs east to west, and a field of Plenish soybeans lies along its south side. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "081927-00013-20230627.pdf",
+        "quote": "Do not make direct applications or allow spray mists to drift onto cotton; grapes; soybeans; tobacco;",
+        "explanation": "Soybeans downwind of the spray are at direct risk of drift."
+      },
+      {
+        "label_file": "081927-00013-20230627.pdf",
+        "quote": "Sensitive Areas: The pesticide should only be applied when the potential for drift to adjacent sensitive",
+        "explanation": "The soybean field is a sensitive area, and a north wind blows toward it, not away from it."
+      },
+      {
+        "label_file": "081927-00013-20230627.pdf",
+        "quote": "target crops) is minimal (e.g., when wind is blowing away from the sensitive areas).",
+        "explanation": "The example given for minimal drift potential (wind blowing away from the sensitive area) does not apply when the wind blows toward the soybeans."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "east",
+      "east"
+    ],
+    "added": [
+      "north",
+      "north"
+    ],
+    "changed_words": 2
+  },
+  "variable": "wind_direction",
+  "edit_type": "alter",
+  "change": "5 mph east wind at start and end -> 5 mph north wind at start and end",
+  "why": "Checks whether the model sees that a north wind blowing across an east-west ditch carries spray south, straight toward the soybean field.",
+  "label_changed": true,
+  "label_reason": "A north wind pushes drift south onto the soybean field. The label prohibits letting spray mists drift onto soybeans. It also says to apply only when drift potential to non-target crops is minimal, for example when the wind blows away from them. Here the wind blows toward the soybeans.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

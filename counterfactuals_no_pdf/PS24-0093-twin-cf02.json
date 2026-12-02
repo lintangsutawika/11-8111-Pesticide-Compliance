@@ -1,0 +1,74 @@
+{
+  "cf_id": "PS24-0093-twin-cf02",
+  "source_file": "scenarios/PS24-0093.json",
+  "source_item": "PS24-0093-twin",
+  "original": {
+    "id": "PS24-0093-twin",
+    "scenario": "I'm the applicator for a farm field in a rural area of southern Indiana, and I'm getting ready to make a herbicide application on it in late April. The products going on are Alligare 2,4-D LV 6 (EPA Reg. No. 81927-39), Aquesta FR (EPA Reg. No. 91234-41) and AgSaver Bifenthrin 2EC (EPA Reg. No. 83772-2). The wind for the application is 8 to 10 mph out of the north. A neighbor's home, with ornamental trees and plantings in the yard, borders the field on the north side. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "081927-00039-20210625.pdf",
+        "quote": "Do not apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for nontarget species, nontarget crops) within 250 feet downwind.",
+        "explanation": "The 8-10 mph wind is under the 2,4-D label's 15 mph maximum, and a north wind carries spray south, away from the neighbor's home and ornamentals on the north side, which are now upwind. No sensitive area is stated within 250 feet downwind, so the wind condition is met."
+      },
+      {
+        "label_file": "083772-00002-20100127.pdf",
+        "quote": "Wind: Make aerial or ground applications when the wind velocity favors on target product deposition (approximately 3 to 10 mph). Do not apply when wind velocity exceeds 15 mph.",
+        "explanation": "AgSaver Bifenthrin 2EC label: the stated 8-10 mph wind is inside the 3 to 10 mph range and below the 15 mph limit. The Aquesta FR label gives wind direction only as advice ('should'), so no stated fact goes against a binding requirement of any of the three labels."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS24-0093-twin-cf02",
+    "scenario": "I'm the applicator for a farm field in a rural area of southern Indiana, and I'm getting ready to make a herbicide application on it in late April. The products going on are Alligare 2,4-D LV 6 (EPA Reg. No. 81927-39), Aquesta FR (EPA Reg. No. 91234-41) and AgSaver Bifenthrin 2EC (EPA Reg. No. 83772-2). The wind for the application is 5 to 7 mph out of the north. A neighbor's home, with ornamental trees and plantings in the yard, borders the field on the north side. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "083772-00002-20100127.pdf",
+        "quote": "Wind: Make aerial or ground applications when the wind velocity favors on target product deposition (approximately 3 to 10 mph). Do not apply when wind velocity exceeds 15 mph.",
+        "explanation": "A 5 to 7 mph wind falls within the favorable 3 to 10 mph range."
+      },
+      {
+        "label_file": "081927-00039-20210625.pdf",
+        "quote": "Do not apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for nontarget species, nontarget crops) within 250 feet downwind.",
+        "explanation": "The wind is under 15 mph and blows from the north. The residential area on the north side is upwind, not downwind."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "8",
+      "10"
+    ],
+    "added": [
+      "5",
+      "7"
+    ],
+    "changed_words": 2
+  },
+  "variable": "wind_speed",
+  "edit_type": "alter",
+  "change": "8 to 10 mph -> 5 to 7 mph",
+  "why": "Changes the wind speed but keeps it inside the labels' favorable range and below the 15 mph limit. The direction stays north, so the neighbor stays upwind and the verdict should not change.",
+  "label_changed": false,
+  "label_reason": "5 to 7 mph is within the bifenthrin label's approximately 3 to 10 mph range and below the 15 mph limit on both labels. A north wind still carries drift away from the neighbor's home on the north border, so no sensitive area is downwind.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

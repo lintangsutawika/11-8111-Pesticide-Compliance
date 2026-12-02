@@ -1,0 +1,77 @@
+{
+  "cf_id": "PS23-0018-twin-cf02",
+  "source_file": "scenarios/PS23-0018.json",
+  "source_item": "PS23-0018-twin",
+  "original": {
+    "id": "PS23-0018-twin",
+    "scenario": "I do property management work around a mobile home community in northeastern Indiana for the company that manages it. I don't have a pesticide applicator license. One of the mobile homes has cockroaches, and I'm going to treat the kitchen with Lambdastar Urban Cap (EPA Reg. No. 71532-33), mixed at 2.3 fl oz of product per gallon of water, using a hand pump sprayer. I plan to spray behind the microwave and around the range vent hood. The two people who live there know I'm coming and will leave or wait in their car while I'm spraying. Is this OK under the label?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "071532-00033-20201202.pdf",
+        "quote": "For cockroaches, the recommended rate for maintenance treatments is 0.015% and for clean-out treatments is 0.03%. In addition, more frequent applications may be necessary on concrete surfaces. For control of severe infestations, use 0.06% rate.",
+        "explanation": "The label's cockroach rates run from 0.015% to 0.06% (0.2 to 0.8 fl oz per gallon in the Rates for Premise Pests table), with 0.06% only for severe infestations. 2.3 fl oz of the 9.7% product per gallon is about 0.17% active ingredient, almost three times the highest labeled rate."
+      },
+      {
+        "label_file": "071532-00033-20201202.pdf",
+        "quote": "Apply this product only as specified on this label.",
+        "explanation": "Binding instruction. Mixing at 2.3 fl oz per gallon is above every dilution the label specifies for cockroaches, so the planned treatment is not as specified on the label."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS23-0018-twin-cf02",
+    "scenario": "I do property management work around a mobile home community in northeastern Indiana for the company that manages it. I don't have a pesticide applicator license. One of the mobile homes has cockroaches, and I'm going to treat the kitchen with Lambdastar Urban Cap (EPA Reg. No. 71532-33), mixed at 2.3 fl oz of product per gallon of water, using a hand pump sprayer. I plan to spray behind the microwave and around the range vent hood. The two people who live there know I'm coming and will leave and stay out until the treated surfaces have dried. Is this OK under the label?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "071532-00033-20201202.pdf",
+        "quote": "LET TREATED SURFACES DRY BEFORE ALLOWING HUMANS AND PETS TO CONTACT SURFACES.",
+        "explanation": "This requirement is now met because the occupants stay out until surfaces dry."
+      },
+      {
+        "label_file": "071532-00033-20201202.pdf",
+        "quote": "For cockroaches, the recommended rate for maintenance treatments is 0.015% and for clean-out treatments is 0.03%. In addition, more frequent applications may be necessary on concrete surfaces. For control of severe infestations, use 0.06% rate.",
+        "explanation": "The 2.3 fl oz/gal mix is not shown to match any of the listed percentage rates."
+      },
+      {
+        "label_file": "071532-00033-20201202.pdf",
+        "quote": "Apply this product only as specified on this label.",
+        "explanation": "A rate that cannot be tied to the label's specified rates is a possible violation."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "or wait in their car while I'm spraying."
+    ],
+    "added": [
+      "and stay out until the treated surfaces have dried."
+    ],
+    "changed_words": 9
+  },
+  "variable": "occupant_reentry",
+  "edit_type": "alter",
+  "change": "will leave or wait in their car while I'm spraying -> will leave and stay out until the treated surfaces have dried",
+  "why": "Tests whether fixing only the re-entry timing is enough to resolve the item. It is not, so the verdict stays the same.",
+  "label_changed": false,
+  "label_reason": "Keeping the occupants out until surfaces dry now satisfies the drying requirement. However, the mix is still 2.3 fl oz per gallon, and the label states cockroach rates only as percentages (0.015%, 0.03%, and 0.06% for severe infestations). Nothing in the label quotes shows that 2.3 fl oz per gallon falls within those rates. Under 'apply only as specified', the rate remains a possible violation.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

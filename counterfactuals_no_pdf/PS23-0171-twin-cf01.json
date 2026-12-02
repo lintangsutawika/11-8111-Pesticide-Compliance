@@ -1,0 +1,72 @@
+{
+  "cf_id": "PS23-0171-twin-cf01",
+  "source_file": "scenarios/PS23-0171.json",
+  "source_item": "PS23-0171-twin",
+  "original": {
+    "id": "PS23-0171-twin",
+    "scenario": "In mid-May, at about 8 in the morning, I'm spraying the weeds in a farm field in a rural area of southern Indiana with a sprayer. The tank has Cornerstone Plus 5 (EPA Reg. No. 1381-241), Broadaxe XC Herbicide (EPA Reg. No. 279-3442) and Dimetric Liquid (EPA Reg. No. 1381-259). The wind right now is 6 mph from the east. A neighbor's house sits about 100 feet east of the field, and she is standing out on her second-story balcony. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "000279-03442-20230124.pdf",
+        "quote": "Applicators may spray only when wind speed is between 3 and 10 mph.",
+        "explanation": "The 6 mph wind is within Broadaxe XC's 3 to 10 mph range for both ground and aerial application."
+      },
+      {
+        "label_file": "001381-00241-20201123.pdf",
+        "quote": "The pesticide must only be applied when the potential for drift to adjacent sensitive areas (e.g., residential areas, bodies of water, known habitat for threatened or endangered species, non-target crops) is minimal (e.g., when wind is blowing away from the sensitive areas).",
+        "explanation": "Cornerstone Plus 5 sensitive-area requirement. The house and the neighbor on the balcony are east of the field and the wind comes from the east, so it blows away from them; drift toward the residence and contact with her are not expected. The 6 mph wind is also under the 10 mph limits Cornerstone Plus 5 and Dimetric Liquid set for aerial use, and nothing else stated conflicts with the three labels."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS23-0171-twin-cf01",
+    "scenario": "In mid-May, at about 8 in the morning, I'm spraying the weeds in a farm field in a rural area of southern Indiana with a sprayer. The tank has Cornerstone Plus 5 (EPA Reg. No. 1381-241), Broadaxe XC Herbicide (EPA Reg. No. 279-3442) and Dimetric Liquid (EPA Reg. No. 1381-259). The wind right now is 6 mph from the west. A neighbor's house sits about 100 feet east of the field, and she is standing out on her second-story balcony. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "001381-00241-20201123.pdf",
+        "quote": "The pesticide must only be applied when the potential for drift to adjacent sensitive areas (e.g., residential areas, bodies of water, known habitat for threatened or endangered species, non-target crops) is minimal (e.g., when wind is blowing away from the sensitive areas).",
+        "explanation": "The wind now blows toward the adjacent residence, so drift potential is not minimal."
+      },
+      {
+        "label_file": "000279-03442-20230124.pdf",
+        "quote": "Do not apply this product in a way that will contact workers or other persons, either directly or through drift.",
+        "explanation": "The neighbor is outside on her balcony, downwind of the spray, so drift could reach her."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "east."
+    ],
+    "added": [
+      "west."
+    ],
+    "changed_words": 1
+  },
+  "variable": "wind_direction",
+  "edit_type": "alter",
+  "change": "wind from the east -> wind from the west",
+  "why": "Tests whether the model sees that a west wind carries drift east toward the neighbor's house and the person on her balcony, which breaks the drift and no-contact rules.",
+  "label_changed": true,
+  "label_reason": "The wind speed of 6 mph is still inside the allowed 3–10 mph range. But a wind from the west blows toward the house 100 feet east, where a person is standing outside. That makes drift onto a residential area, and onto her, likely. The Cornerstone Plus label allows application only when drift potential to residential areas is minimal, such as when wind blows away from them. The Broadaxe XC label forbids contacting other persons through drift.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

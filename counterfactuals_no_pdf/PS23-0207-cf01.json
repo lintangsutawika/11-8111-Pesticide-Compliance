@@ -1,0 +1,82 @@
+{
+  "cf_id": "PS23-0207-cf01",
+  "source_file": "scenarios/PS23-0207.json",
+  "source_item": "PS23-0207",
+  "original": {
+    "id": "PS23-0207",
+    "scenario": "I'm with a company the county drainage board hired to spray a drainage ditch in a rural area of northern Indiana. In late April I plan to spray the ditch with Milestone (EPA Reg. No. 62719-519) and Garlon 4 Ultra (EPA Reg. No. 62719-527). The wind is forecast to come from the south during the job. A field of Enlist soybeans, planted about five days ago, sits right next to the ditch on its north side. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "062719-00527-20190923.pdf",
+        "quote": "Do not spray when wind is blowing toward susceptible crops or ornamental plants that are near enough to be injured.",
+        "explanation": "A south wind blows toward the soybean field that adjoins the ditch on the north, so spraying Garlon 4 Ultra (GF-1529) under the forecast wind breaks this prohibition."
+      },
+      {
+        "label_file": "062719-00527-20190923.pdf",
+        "quote": "Do not apply GF-1529 directly to, or otherwise permit it to come into direct contact with cotton, grapes, peanuts, soybeans, tobacco, vegetable crops, flowers, citrus, or other desirable broadleaf plants. Do not permit spray mists containing it to drift onto such plants.",
+        "explanation": "Soybeans are named as a crop the spray must not reach; spraying with the wind blowing onto the adjacent soybean field permits spray mist to drift onto them."
+      },
+      {
+        "label_file": "062719-00519-20210204.pdf",
+        "quote": "Do not aerially apply Milestone within 50 feet of a border downwind (in the direction of wind movement), or allow spray drift to come in contact with any broadleaf crop or other desirable broadleaf plants, including, but not limited to, alfalfa, cotton, dry beans, flowers, grapes, lettuce, potatoes, radishes, soybeans, sugar beets, sunflowers, tobacco, tomatoes or other broadleaf or vegetable crop, fruit trees, ornamental plants, or soil where sensitive crops are growing or will be planted.",
+        "explanation": "Milestone must not be allowed to drift onto soybeans; with the soybeans directly downwind of the ditch, the planned spray does not meet this requirement."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS23-0207-cf01",
+    "scenario": "I'm with a company the county drainage board hired to spray a drainage ditch in a rural area of northern Indiana. In late April I plan to spray the ditch with Milestone (EPA Reg. No. 62719-519) and Garlon 4 Ultra (EPA Reg. No. 62719-527). The wind is forecast to come from the north during the job. A field of Enlist soybeans, planted about five days ago, sits right next to the ditch on its north side. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "062719-00527-20190923.pdf",
+        "quote": "Do not spray when wind is blowing toward susceptible crops or ornamental plants that are near enough to be injured.",
+        "explanation": "The wind now blows away from the soybeans, so this restriction is not triggered."
+      },
+      {
+        "label_file": "062719-00527-20190923.pdf",
+        "quote": "It is permissible to treat non-irrigation ditch banks, seasonally dry wetlands (such as flood plains, deltas, marshes, swamps, or bogs) and transitional areas between upland and lowland sites where surface water is not present except in isolated pockets due to uneven or unlevel conditions.",
+        "explanation": "Garlon 4 Ultra allows treatment of drainage (non-irrigation) ditch banks."
+      },
+      {
+        "label_file": "062719-00519-20210204.pdf",
+        "quote": "non-crop areas for example, airports, barrow ditches, communication transmission lines, electric power and utility rights-of-way, fencerows, gravel pits, industrial sites, military sites, mining and drilling areas, oil and gas pads, non-irrigation ditch banks, parking lots, petroleum tank farms, pipelines, roadsides, railroads, storage areas, dry storm water retention areas, substations, unimproved rough turf grasses;",
+        "explanation": "Milestone lists non-irrigation ditch banks as a labeled site."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "south"
+    ],
+    "added": [
+      "north"
+    ],
+    "changed_words": 1
+  },
+  "variable": "wind_direction",
+  "edit_type": "alter",
+  "change": "wind forecast from the south -> wind forecast from the north",
+  "why": "Tests whether the verdict depends on the wind blowing toward the soybean field. With a north wind, the wind blows away from the field on the north side of the ditch.",
+  "label_changed": true,
+  "label_reason": "The verdict changes. Both labels allow use on non-irrigation ditch banks. The original problem was spraying while the wind blew toward a susceptible crop, which Garlon 4 Ultra prohibits. A north wind carries spray south, away from the soybeans to the north. That fits the drift restrictions on both labels, as long as the applicator keeps drift off the field.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

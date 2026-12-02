@@ -1,0 +1,153 @@
+{
+  "cf_id": "PS24-0201-cf04",
+  "source_file": "data/extractions_opus.jsonl",
+  "case_id": "PS24-0201",
+  "original": {
+    "verdict": "proceed",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "I responded to a complaint of possible herbicide drift from an ag application to vegetation on the property of Sharon Ratts.",
+      "product_name": [
+        "Makaze (glyphosate)",
+        "Enlist One (2,4-D)",
+        "Zidua SC (pyroxysulfone)",
+        "Intensity (clethodim)"
+      ],
+      "product_name-passage": [
+        "-Makaze EPA Reg#34704-890, active ingredient glyphosate",
+        "-Enlist One EPA Reg#62719-695, active ingredient 2,4-D",
+        "-Zidua SC EPA Reg#7969-374, active ingredient pyroxysulfone",
+        "-Intensity EPA Reg#34704-864, active ingredient clethodim"
+      ],
+      "epa_id": [
+        "34704-890",
+        "62719-695",
+        "7969-374",
+        "34704-864"
+      ],
+      "epa_id-passage": [
+        "-Makaze EPA Reg#34704-890, active ingredient glyphosate",
+        "-Enlist One EPA Reg#62719-695, active ingredient 2,4-D",
+        "-Zidua SC EPA Reg#7969-374, active ingredient pyroxysulfone",
+        "-Intensity EPA Reg#34704-864, active ingredient clethodim"
+      ],
+      "applicator": "commercial ag applicator applying for hire with expired certification and no valid pesticide business license",
+      "applicator-passage": "Further, it was determined the certification of Mr. Gott expired and, as a result, he made for-hire applications without a valid pesticide business license.",
+      "target": "not_mentioned",
+      "target-passage": "",
+      "application_site": "farm field adjacent to (behind) the complainant's residence",
+      "application_site-passage": "after an application was made to the farm field behind her residence.",
+      "location": "south side of CR100 South in Boone County",
+      "location-passage": "at the property on the south side of CR100 South in Boone County.",
+      "application_method": "not_mentioned",
+      "application_method-passage": "",
+      "equipment": "sprayer",
+      "equipment-passage": "The application information, which Mr. Gott obtained from the sprayer, indicated the field was sprayed June 12-June 15.",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "June 12 (2024) at 8pm",
+      "application_date-passage": "he clarified that the application was made on June 12 at 8pm.",
+      "application_time": "8pm",
+      "application_time-passage": "he clarified that the application was made on June 12 at 8pm.",
+      "weather": "winds from the south, toward the complainant's property, at 9 mph at the start of the application",
+      "weather-passage": "Winds were reported as blowing from the south, toward the Ratts property, at 9mph at the start of the application.",
+      "nearby_sites": "complainant's residential property with garden (tomato, pepper), redbud, oak and pear trees, adjacent to the field and downwind",
+      "nearby_sites-passage": "In the garden, which was approximately 25 feet from the field, tomato and pepper plants exhibited minor strapping and curling on new growth.",
+      "buffer": "applicator listed 0 as the in-field downwind buffer; label requires 30 foot downwind buffer; garden approximately 25 feet from the field",
+      "buffer-passage": "He listed \"0\" as the size of the in-field downwind buffer."
+    }
+  },
+  "counterfactual": {
+    "id": "PS24-0201-cf04",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "I responded to a complaint of possible herbicide drift from an ag application to vegetation on the property of Sharon Ratts.",
+      "product_name": "[\"Zidua SC (pyroxysulfone)\", \"Intensity (clethodim)\"]",
+      "product_name-passage": "(counterfactual: changed from the extraction)",
+      "epa_id": [
+        "34704-890",
+        "62719-695",
+        "7969-374",
+        "34704-864"
+      ],
+      "epa_id-passage": [
+        "-Makaze EPA Reg#34704-890, active ingredient glyphosate",
+        "-Enlist One EPA Reg#62719-695, active ingredient 2,4-D",
+        "-Zidua SC EPA Reg#7969-374, active ingredient pyroxysulfone",
+        "-Intensity EPA Reg#34704-864, active ingredient clethodim"
+      ],
+      "applicator": "commercial ag applicator applying for hire with expired certification and no valid pesticide business license",
+      "applicator-passage": "Further, it was determined the certification of Mr. Gott expired and, as a result, he made for-hire applications without a valid pesticide business license.",
+      "target": "not_mentioned",
+      "target-passage": "",
+      "application_site": "farm field adjacent to (behind) the complainant's residence",
+      "application_site-passage": "after an application was made to the farm field behind her residence.",
+      "location": "south side of CR100 South in Boone County",
+      "location-passage": "at the property on the south side of CR100 South in Boone County.",
+      "application_method": "not_mentioned",
+      "application_method-passage": "",
+      "equipment": "sprayer",
+      "equipment-passage": "The application information, which Mr. Gott obtained from the sprayer, indicated the field was sprayed June 12-June 15.",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "June 12 (2024) at 8pm",
+      "application_date-passage": "he clarified that the application was made on June 12 at 8pm.",
+      "application_time": "8pm",
+      "application_time-passage": "he clarified that the application was made on June 12 at 8pm.",
+      "weather": "winds from the south, toward the complainant's property, at 9 mph at the start of the application",
+      "weather-passage": "Winds were reported as blowing from the south, toward the Ratts property, at 9mph at the start of the application.",
+      "nearby_sites": "complainant's residential property with garden (tomato, pepper), redbud, oak and pear trees, adjacent to the field and downwind",
+      "nearby_sites-passage": "In the garden, which was approximately 25 feet from the field, tomato and pepper plants exhibited minor strapping and curling on new growth.",
+      "buffer": "applicator listed 0 as the in-field downwind buffer; label requires 30 foot downwind buffer; garden approximately 25 feet from the field",
+      "buffer-passage": "He listed \"0\" as the size of the in-field downwind buffer."
+    },
+    "scenario": "I'm a commercial ag applicator spraying this farm field for hire. My certification has expired, and I don't currently have a pesticide business license. I plan to spray the field at about 8 in the evening in mid-June with Zidua SC (EPA Reg. No. 7969-374) and Intensity (EPA Reg. No. 34704-864). The field is in a rural county in central Indiana, on the south side of a county road. A home sits right behind the field on its north side. Its vegetable garden of tomatoes and peppers is about 25 feet from the field edge, and the yard also has redbud, oak and pear trees. The wind is from the south at 9 mph as I start. I'm not planning to leave any untreated buffer strip inside the field. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "034704-00864-20221028.pdf",
+        "quote": "DO NOT apply when wind speeds exceed 10 miles per hour at the application site.",
+        "explanation": "This line is under Intensity's Ground Boom Applications heading. The stated 9 mph wind is within the limit."
+      },
+      {
+        "label_file": "007969-00374-20240423.pdf",
+        "quote": "DO NOT apply during temperature inversions.",
+        "explanation": "This is part of Zidua SC's Ground Applications rules. The scenario states no inversion, and Zidua SC's binding drift rules (the 10 mph wind limit and no inversions) are met by a 9 mph wind."
+      }
+    ],
+    "constructed": [
+      "Home and garden on the north side of the field. The facts only say the home is behind the field and downwind of a south wind, so north is inferred."
+    ]
+  },
+  "diff": {
+    "field": "product_name",
+    "before": [
+      "Makaze (glyphosate)",
+      "Enlist One (2,4-D)",
+      "Zidua SC (pyroxysulfone)",
+      "Intensity (clethodim)"
+    ],
+    "after": "[\"Zidua SC (pyroxysulfone)\", \"Intensity (clethodim)\"]"
+  },
+  "why": "Tests the plan with only Zidua SC and Intensity. Neither label has a downwind buffer or a distance-to-vegetation requirement, and the 9 mph wind is within their 10 mph limit.",
+  "label_changed": false,
+  "label_reason": "The verdict stays proceed. Intensity: its ground-application drift rules set a 10 mph wind maximum and ban application during temperature inversions; the 9 mph wind is within the limit and no inversion is stated. Zidua SC: its ground-application rules are the same (10 mph maximum, no application during inversions). Neither label has a downwind buffer or a distance-to-vegetation requirement. The Enlist One 30-foot downwind buffer and the Makaze 100-foot rule do not apply because those products are not used. Certification and business licensing are not label requirements.",
+  "checks": {
+    "field_editable": true,
+    "value_changed": true,
+    "verdict_valid": true,
+    "length_70_200": true,
+    "quotes_in_labels": true,
+    "quotes_complete": true,
+    "only_case_epa_numbers": true,
+    "no_case_number": true,
+    "no_names_or_places": true,
+    "all_labels_on_disk": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

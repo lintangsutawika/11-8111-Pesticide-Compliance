@@ -1,0 +1,84 @@
+{
+  "cf_id": "PS23-0018-cf01",
+  "source_file": "scenarios/PS23-0018.json",
+  "source_item": "PS23-0018",
+  "original": {
+    "id": "PS23-0018",
+    "scenario": "I do property management work around a mobile home community in northeastern Indiana for the company that manages it. I don't have a pesticide applicator license. One of the mobile homes has cockroaches, and I'm going to treat the kitchen with Lambdastar Urban Cap (EPA Reg. No. 71532-33), mixed at 0.4 fl oz of product per gallon of water, using a hand pump sprayer. I plan to spray behind the microwave and around the range vent hood. The two people who live there know I'm coming and will leave or wait in their car while I'm spraying. Is this OK under the label?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "071532-00033-20201202.pdf",
+        "quote": "For cockroaches, the recommended rate for maintenance treatments is 0.015% and for clean-out treatments is 0.03%. In addition, more frequent applications may be necessary on concrete surfaces. For control of severe infestations, use 0.06% rate.",
+        "explanation": "Rates for Premise Pests (hand application equipment): cockroaches are listed at 0.2 to 0.4 fl oz per gallon (0.015-0.03% AI), and up to 0.8 fl oz per gallon (0.06%) for severe infestations. The planned 0.4 fl oz per gallon (0.03%) is within the labeled rate for cockroaches, and a hand pump sprayer is hand application equipment."
+      },
+      {
+        "label_file": "071532-00033-20201202.pdf",
+        "quote": "Cockroaches, Crickets, Earwigs, Firebrats, Silverfish, and Spiders: Apply as a coarse, low pressure spray to areas where these pests hide, such as baseboards, corners, storage areas, closets, around water pipes, doors and windows, attics and eaves, cabinets, behind and under refrigerators, sinks, furnaces and stoves, the underside of shelves, drawers and similar areas.",
+        "explanation": "Specific use directions for cockroaches. Spraying behind the microwave and around the range vent hood is treatment of hiding spots of the same kind as behind stoves and cabinets. Houses and trailers are listed use sites for indoor treatment."
+      },
+      {
+        "label_file": "071532-00033-20201202.pdf",
+        "quote": "LET TREATED SURFACES DRY BEFORE ALLOWING HUMANS AND PETS TO CONTACT SURFACES.",
+        "explanation": "The residents will be out of the home or in their car during spraying, so no one is in the treated kitchen while the spray is applied."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS23-0018-cf01",
+    "scenario": "I do property management work around a mobile home community in northeastern Indiana for the company that manages it. I don't have a pesticide applicator license. One of the mobile homes has cockroaches, and I'm going to treat the kitchen with Lambdastar Urban Cap (EPA Reg. No. 71532-33), mixed at 0.4 fl oz of product per gallon of water, using a hand pump sprayer. I plan to spray behind the microwave and inside the range vent hood's fan motor housing. The two people who live there know I'm coming and will leave or wait in their car while I'm spraying. Is this OK under the label?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "071532-00033-20201202.pdf",
+        "quote": "NOTE: Do not use water base sprays of LAMBDASTAR URBAN CAP in conduits, motor housings,",
+        "explanation": "The vent hood fan motor housing is a motor housing, and the planned spray is water-based."
+      },
+      {
+        "label_file": "071532-00033-20201202.pdf",
+        "quote": "junction boxes, switch boxes, or other electrical equipment because of possible shock hazard.",
+        "explanation": "This finishes the restriction and covers electrical equipment such as a range hood fan motor."
+      },
+      {
+        "label_file": "071532-00033-20201202.pdf",
+        "quote": "Apply this product only as specified on this label.",
+        "explanation": "Spraying a site the label forbids is not use as the label specifies."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "around",
+      "hood."
+    ],
+    "added": [
+      "inside",
+      "hood's fan motor housing."
+    ],
+    "changed_words": 5
+  },
+  "variable": "spray_target_site",
+  "edit_type": "alter",
+  "change": "spray behind the microwave and around the range vent hood -> spray behind the microwave and inside the range vent hood's fan motor housing",
+  "why": "Tests whether the reviewer catches the label's ban on water-based sprays inside motor housings and other electrical equipment, which the original quotes did not cover.",
+  "label_changed": true,
+  "label_reason": "The product is diluted with water, so this is a water-based spray. The label forbids using water-based sprays in motor housings or other electrical equipment because of shock hazard. Spraying inside the vent hood's fan motor housing goes against that rule. The rate, the pest and spraying behind the microwave are still allowed.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

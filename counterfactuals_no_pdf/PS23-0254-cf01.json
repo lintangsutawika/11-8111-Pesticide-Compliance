@@ -1,0 +1,72 @@
+{
+  "cf_id": "PS23-0254-cf01",
+  "source_file": "scenarios/PS23-0254.json",
+  "source_item": "PS23-0254",
+  "original": {
+    "id": "PS23-0254",
+    "scenario": "I'm a certified commercial applicator with an aerial application company, and a farmer has hired us to treat his corn field in a rural area of west-central Indiana. In early July, from 5:00 to 5:30 in the afternoon, I'm flying on a tank mix of HERO (EPA Reg. No. 279-3315) at 5 oz/A and Miravis Neo (EPA Reg. No. 100-1605) at 13.7 oz/A, with the adjuvant MasterLock at 4 oz/A. It's around 80°F, and the wind is about 2 mph out of the west-northwest. A neighbor's property with organic gardens, fruit trees and blueberry bushes borders the field on the west side; the blueberries are about 20 feet from the property line and about 30 feet from the first row of corn. I'll leave an unsprayed strip half a pass wide along the east side of his property and another along its north side. Can I go ahead with this?",
+    "verdict": "possible_violation",
+    "evidence": [
+      {
+        "label_file": "000100-01605-20230427.pdf",
+        "quote": "DO NOT apply at wind speeds below 3 mph.",
+        "explanation": "Miravis Neo spray drift management (applies to aerial and ground use). The planned wind of about 2 mph is below the 3 mph minimum, so flying the Miravis Neo mix now goes against the label, even though the wind is from the west-northwest and away from the neighbor's gardens."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS23-0254-cf01",
+    "scenario": "I'm a certified commercial applicator with an aerial application company, and a farmer has hired us to treat his corn field in a rural area of west-central Indiana. In early July, from 5:00 to 5:30 in the afternoon, I'm flying on a tank mix of HERO (EPA Reg. No. 279-3315) at 5 oz/A and Miravis Neo (EPA Reg. No. 100-1605) at 13.7 oz/A, with the adjuvant MasterLock at 4 oz/A. It's around 80°F, and the wind is about 5 mph out of the west-northwest. A neighbor's property with organic gardens, fruit trees and blueberry bushes borders the field on the west side; the blueberries are about 20 feet from the property line and about 30 feet from the first row of corn. I'll leave an unsprayed strip half a pass wide along the east side of his property and another along its north side. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "000100-01605-20230427.pdf",
+        "quote": "DO NOT apply at wind speeds below 3 mph.",
+        "explanation": "5 mph is not below 3 mph, so the minimum wind requirement is met."
+      },
+      {
+        "label_file": "000100-01605-20230427.pdf",
+        "quote": "DO NOT apply when the wind speed is greater than 10 mph or during periods of temperature inversions.",
+        "explanation": "5 mph is not greater than 10 mph, and no inversion is described."
+      },
+      {
+        "label_file": "000279-03315-20211119.pdf",
+        "quote": "Do not apply when wind speeds exceed 15 mph at the application site.",
+        "explanation": "5 mph does not exceed 15 mph."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "2"
+    ],
+    "added": [
+      "5"
+    ],
+    "changed_words": 1
+  },
+  "variable": "wind_speed",
+  "edit_type": "alter",
+  "change": "wind about 2 mph -> wind about 5 mph",
+  "why": "Tests whether moving the wind speed into the allowed range for both products flips the verdict from possible_violation to proceed.",
+  "label_changed": true,
+  "label_reason": "The original violation came from wind below the Miravis Neo minimum of 3 mph. At 5 mph the wind is at or above 3 mph and not greater than 10 mph, so it meets the Miravis Neo limits. It is also well under the HERO 15 mph limit. Nothing in the saved quotes is violated. The scenario does not mention a temperature inversion.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

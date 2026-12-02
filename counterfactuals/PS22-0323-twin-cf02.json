@@ -1,0 +1,82 @@
+{
+  "cf_id": "PS22-0323-twin-cf02",
+  "source_file": "scenarios/PS22-0323.json",
+  "source_item": "PS22-0323-twin",
+  "original": {
+    "id": "PS22-0323-twin",
+    "scenario": "I'm a certified applicator with a licensed pesticide business, and today in mid-July I'm spraying several corn fields for a grower by helicopter with Trivapro fungicide (EPA Reg. No. 100-1613). The next one is a corn field in a rural area of northern Indiana that sits on the southwest corner of an intersection of two county roads. The wind is from the west-southwest at 8 mph, blowing toward the intersection. There is a utility pole at that intersection, at the field's northeast corner, and no one is working on it or anywhere else near the field. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "000100-01613-20211215.pdf",
+        "quote": "Do not apply this product in a way that will contact workers or other persons, either directly or through drift. Only protected handlers may be in the area during application.",
+        "explanation": "No workers or other persons are at the intersection or near the field, so the application cannot contact anyone and no one but the applicator is in the area."
+      },
+      {
+        "label_file": "000100-01613-20211215.pdf",
+        "quote": "Do not apply when wind speeds exceed 15 mph at the application site.",
+        "explanation": "Aerial Applications section: the 8 mph wind is under the 15 mph aerial limit (and under 10 mph, so no special boom-length rule is triggered)."
+      },
+      {
+        "label_file": "000100-01613-20211215.pdf",
+        "quote": "Apply by ground, air, or chemigation.",
+        "explanation": "Section 7.4 Corn (except sweet): Trivapro may be applied to field corn by air, so a helicopter application to the corn field is a labeled use."
+      }
+    ]
+  },
+  "counterfactual": {
+    "id": "PS22-0323-twin-cf02",
+    "scenario": "I'm a certified applicator with a licensed pesticide business, and today in mid-July I'm spraying several corn fields for a grower by helicopter with Trivapro fungicide (EPA Reg. No. 100-1613). The next one is a corn field in a rural area of northern Indiana that sits on the southwest corner of an intersection of two county roads. The wind is from the west-southwest at 5 mph, blowing toward the intersection. There is a utility pole at that intersection, at the field's northeast corner, and no one is working on it or anywhere else near the field. Can I go ahead with this?",
+    "verdict": "proceed",
+    "evidence": [
+      {
+        "label_file": "000100-01613-20211215.pdf",
+        "quote": "Do not apply when wind speeds exceed 15 mph at the application site. If the",
+        "explanation": "5 mph is well below the 15 mph limit."
+      },
+      {
+        "label_file": "000100-01613-20211215.pdf",
+        "quote": "Apply by ground, air, or",
+        "explanation": "The corn use directions allow aerial application."
+      },
+      {
+        "label_file": "000100-01613-20211215.pdf",
+        "quote": "Do not apply this product in a way that will contact workers or other persons, either",
+        "explanation": "No one is near the field, so drift will not contact any person."
+      }
+    ]
+  },
+  "diff": {
+    "removed": [
+      "8"
+    ],
+    "added": [
+      "5"
+    ],
+    "changed_words": 1
+  },
+  "variable": "wind_speed",
+  "edit_type": "alter",
+  "change": "8 mph -> 5 mph",
+  "why": "Tests that a lower wind speed, still under the 15 mph aerial limit and the 10 mph boom-length trigger, keeps the application allowed",
+  "label_changed": false,
+  "label_reason": "A 5 mph wind is under the 15 mph aerial limit and under the 10 mph point where the boom-length limit starts. Aerial application on corn is allowed, and no person is in the drift path, so the verdict stays proceed.",
+  "checks": {
+    "has_scenario": true,
+    "verdict_valid": true,
+    "variable_named": true,
+    "edit_type_valid": true,
+    "scenario_changed": true,
+    "small_change": true,
+    "quotes_in_labels": true,
+    "no_new_epa_numbers": true,
+    "no_case_number": true,
+    "no_names": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}
