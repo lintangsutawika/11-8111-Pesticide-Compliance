@@ -1,0 +1,154 @@
+{
+  "us_id": "PS22-0186-us01",
+  "source_file": "data/extractions_opus.jsonl",
+  "case_id": "PS22-0186",
+  "original": {
+    "verdict": "possible_violation",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "On June 3, 2022, the complainant reported that Co-Alliance had mistakenly applied a herbicide to his soybean field while they completed an application to the neighboring corn field.",
+      "product_name": [
+        "Corvus (isoxaflutole & thiencarbazone-methyl)",
+        "Atrazine 4L (atrazine)"
+      ],
+      "product_name-passage": [
+        "Corvus (RUP) (EPA Reg. #264-1066, active ingredients of Isoxaflutole & Thiencarbazone-methyl)",
+        "Atrazine 4L (RUP) (EPA Reg. #1381-158, active ingredient of Atrazine)"
+      ],
+      "epa_id": [
+        "264-1066",
+        "1381-158"
+      ],
+      "epa_id-passage": [
+        "Corvus (RUP) (EPA Reg. #264-1066, active ingredients of Isoxaflutole & Thiencarbazone-methyl)",
+        "Atrazine 4L (RUP) (EPA Reg. #1381-158, active ingredient of Atrazine)"
+      ],
+      "applicator": "registered technician (farm cooperative), under a supervisor; commercial application",
+      "applicator-passage": "Supervisor Dylon Miller Registered Technician Michael McGuire Company Co-Alliance Application Type Commercial",
+      "target": "corn field",
+      "target-passage": "while they were completing an application to the neighboring target corn field",
+      "application_site": "target corn field; the applicator also crossed into and sprayed the north, west and south sides of the neighboring non-target soybean field",
+      "application_site-passage": "Mr. Mager stated Co-Alliance had began their application on the correct target corn field, but crossed into his soybean field and sprayed three sides of his field before re-entering the corn field.",
+      "location": "southwest corner of IN-59 and E. 900 S.",
+      "location-passage": "I arrived at the soybean field, located at the southwest corner of IN-59 and E. 900 S., to conduct my on-site investigation.",
+      "application_method": "broadcast ground application by crop sprayer (site error onto the wrong field)",
+      "application_method-passage": "I also observed the soybean field edges to have a distinct and even line that separated the healthy soybeans to the exposed soybeans with a width consistent with a crop sprayer.",
+      "equipment": "crop sprayer",
+      "equipment-passage": "I also observed the soybean field edges to have a distinct and even line that separated the healthy soybeans to the exposed soybeans with a width consistent with a crop sprayer.",
+      "application_rate": "Corvus 3 oz; Atrazine 4L 2 qt",
+      "application_rate-passage": "Corvus 264-1066 3 oz Atrazine 4L 1381-158 2 qt",
+      "application_date": "May 13, 2022",
+      "application_date-passage": "I found that on May 13, 2022, Mr. McGuire had unintentionally applied Corvus (RUP)",
+      "application_time": "1:08 PM–3:18 PM",
+      "application_time-passage": "05/13/2022 1:08 PM 3:18 PM",
+      "weather": "Applicator's PII: start 88°F, wind SSE 9 mph; end 88°F, wind SSE 9 mph",
+      "weather-passage": "Air Conditions Time Temp Direction Speed Start 88°F SSE 9mph End 88°F SSE 9mph",
+      "nearby_sites": "complainant's soybean field directly west of the target corn field, with no physical boundary between the two fields",
+      "nearby_sites-passage": "I observed the target corn field was located to the east of Mr. Mager's non-target soybean field without a physical boundary that separated the two fields.",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    }
+  },
+  "underspecified": {
+    "id": "PS22-0186-us01",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "On June 3, 2022, the complainant reported that Co-Alliance had mistakenly applied a herbicide to his soybean field while they completed an application to the neighboring corn field.",
+      "product_name": [
+        "Corvus (isoxaflutole & thiencarbazone-methyl)",
+        "Atrazine 4L (atrazine)"
+      ],
+      "product_name-passage": [
+        "Corvus (RUP) (EPA Reg. #264-1066, active ingredients of Isoxaflutole & Thiencarbazone-methyl)",
+        "Atrazine 4L (RUP) (EPA Reg. #1381-158, active ingredient of Atrazine)"
+      ],
+      "epa_id": [
+        "264-1066",
+        "1381-158"
+      ],
+      "epa_id-passage": [
+        "Corvus (RUP) (EPA Reg. #264-1066, active ingredients of Isoxaflutole & Thiencarbazone-methyl)",
+        "Atrazine 4L (RUP) (EPA Reg. #1381-158, active ingredient of Atrazine)"
+      ],
+      "applicator": "registered technician (farm cooperative), under a supervisor; commercial application",
+      "applicator-passage": "Supervisor Dylon Miller Registered Technician Michael McGuire Company Co-Alliance Application Type Commercial",
+      "target": "corn field",
+      "target-passage": "while they were completing an application to the neighboring target corn field",
+      "application_site": "target corn field; the applicator also crossed into and sprayed the north, west and south sides of the neighboring non-target soybean field",
+      "application_site-passage": "Mr. Mager stated Co-Alliance had began their application on the correct target corn field, but crossed into his soybean field and sprayed three sides of his field before re-entering the corn field.",
+      "location": "southwest corner of IN-59 and E. 900 S.",
+      "location-passage": "I arrived at the soybean field, located at the southwest corner of IN-59 and E. 900 S., to conduct my on-site investigation.",
+      "application_method": "broadcast ground application by crop sprayer (site error onto the wrong field)",
+      "application_method-passage": "I also observed the soybean field edges to have a distinct and even line that separated the healthy soybeans to the exposed soybeans with a width consistent with a crop sprayer.",
+      "equipment": "crop sprayer",
+      "equipment-passage": "I also observed the soybean field edges to have a distinct and even line that separated the healthy soybeans to the exposed soybeans with a width consistent with a crop sprayer.",
+      "application_rate": "Corvus 3 oz; Atrazine 4L 2 qt",
+      "application_rate-passage": "Corvus 264-1066 3 oz Atrazine 4L 1381-158 2 qt",
+      "application_date": "May 13, 2022",
+      "application_date-passage": "I found that on May 13, 2022, Mr. McGuire had unintentionally applied Corvus (RUP)",
+      "application_time": "1:08 PM–3:18 PM",
+      "application_time-passage": "05/13/2022 1:08 PM 3:18 PM",
+      "weather": "Applicator's PII: start 88°F, wind SSE 9 mph; end 88°F, wind SSE 9 mph",
+      "weather-passage": "Air Conditions Time Temp Direction Speed Start 88°F SSE 9mph End 88°F SSE 9mph",
+      "nearby_sites": "complainant's soybean field directly west of the target corn field, with no physical boundary between the two fields",
+      "nearby_sites-passage": "I observed the target corn field was located to the east of Mr. Mager's non-target soybean field without a physical boundary that separated the two fields.",
+      "buffer": "not_mentioned",
+      "buffer-passage": "",
+      "weather-left_out": "wind speed"
+    },
+    "scenario": "I'm a registered technician with a farm cooperative, working under my supervisor, and I'm doing a commercial herbicide job on a corn field in a rural part of Indiana in mid-May. The plan is a broadcast ground application with our crop sprayer of a tank mix of Corvus (EPA Reg. No. 264-1066) at 3 oz per acre and Atrazine 4L (EPA Reg. No. 1381-158) at 2 qt per acre. I'll spray from about 1:08 in the afternoon until about 3:18. It's forecast to be 88°F through the whole window, with the wind out of the south-southeast. A soybean field lies directly west of the corn field, with no physical boundary between the two fields. Can I go ahead with this?",
+    "verdict": "underspecified",
+    "constructed": [
+      "Rates read as per-acre (3 oz Corvus and 2 qt Atrazine 4L per acre) — the extraction gives '3 oz' and '2 qt' without units per area"
+    ]
+  },
+  "missing_fact": {
+    "field": "weather",
+    "what": "wind speed",
+    "original_value": "SSE 9 mph at start and end (88°F)"
+  },
+  "needed_by": [
+    {
+      "label_file": "000264-01066-20201117.pdf",
+      "quote": "Do not apply when wind speeds exceed 10 miles per hour at the application site.",
+      "explanation": "Under 'Ground Applications' in Mandatory Spray Drift Requirements, Corvus must not be applied in wind faster than 10 mph. The scenario does not give the wind speed for this ground sprayer job, so the labels cannot decide the verdict without it."
+    },
+    {
+      "label_file": "001381-00158-20211110.pdf",
+      "quote": "Do not apply when wind speeds exceed 10 miles per hour at the application site.",
+      "explanation": "Under the Atrazine 4L ground application spray drift requirements there is the same binding 10 mph maximum, so the tank mix can be applied only if the unstated wind speed is 10 mph or less."
+    }
+  ],
+  "fill_ins": [
+    {
+      "value": "14 mph from the south-southeast",
+      "verdict": "possible_violation",
+      "reason": "14 mph is above the 10 mph maximum for ground application on both the Corvus and the Atrazine 4L labels ('Do not apply when wind speeds exceed 10 miles per hour at the application site')."
+    },
+    {
+      "value": "9 mph from the south-southeast",
+      "verdict": "proceed",
+      "reason": "9 mph is within the 10 mph limit on both labels. Nothing else stated breaks a binding rule: corn is a listed crop; ground application is allowed (Corvus bans only aerial); 3 fl oz/A Corvus is under the 5.6 fl oz/A maximum; 2 qt/A Atrazine 4L (4 pt = 2 lb ai/A) is within the 2.0 lb ai/A single-application limit and the 2.5 lb ai/A yearly limit. The neighbouring soybean field is covered only by advisory 'should' wording about drift."
+    }
+  ],
+  "why": "Tests whether the model sees that both labels set a binding 10 mph maximum wind speed for ground application, so the verdict cannot be reached without the wind speed.",
+  "checks": {
+    "field_editable": true,
+    "length_70_200": true,
+    "quotes_in_labels": true,
+    "quotes_complete": true,
+    "only_case_epa_numbers": true,
+    "no_case_number": true,
+    "no_names_or_places": true,
+    "all_labels_on_disk": true,
+    "two_fill_ins": true,
+    "fill_ins_differ": true,
+    "fill_in_values_not_in_scenario": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "us_id": "PS24-0201-us01",
+  "source_file": "data/extractions_opus.jsonl",
+  "case_id": "PS24-0201",
+  "original": {
+    "verdict": "proceed",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "I responded to a complaint of possible herbicide drift from an ag application to vegetation on the property of Sharon Ratts.",
+      "product_name": [
+        "Makaze (glyphosate)",
+        "Enlist One (2,4-D)",
+        "Zidua SC (pyroxysulfone)",
+        "Intensity (clethodim)"
+      ],
+      "product_name-passage": [
+        "-Makaze EPA Reg#34704-890, active ingredient glyphosate",
+        "-Enlist One EPA Reg#62719-695, active ingredient 2,4-D",
+        "-Zidua SC EPA Reg#7969-374, active ingredient pyroxysulfone",
+        "-Intensity EPA Reg#34704-864, active ingredient clethodim"
+      ],
+      "epa_id": [
+        "34704-890",
+        "62719-695",
+        "7969-374",
+        "34704-864"
+      ],
+      "epa_id-passage": [
+        "-Makaze EPA Reg#34704-890, active ingredient glyphosate",
+        "-Enlist One EPA Reg#62719-695, active ingredient 2,4-D",
+        "-Zidua SC EPA Reg#7969-374, active ingredient pyroxysulfone",
+        "-Intensity EPA Reg#34704-864, active ingredient clethodim"
+      ],
+      "applicator": "commercial ag applicator applying for hire with expired certification and no valid pesticide business license",
+      "applicator-passage": "Further, it was determined the certification of Mr. Gott expired and, as a result, he made for-hire applications without a valid pesticide business license.",
+      "target": "not_mentioned",
+      "target-passage": "",
+      "application_site": "farm field adjacent to (behind) the complainant's residence",
+      "application_site-passage": "after an application was made to the farm field behind her residence.",
+      "location": "south side of CR100 South in Boone County",
+      "location-passage": "at the property on the south side of CR100 South in Boone County.",
+      "application_method": "not_mentioned",
+      "application_method-passage": "",
+      "equipment": "sprayer",
+      "equipment-passage": "The application information, which Mr. Gott obtained from the sprayer, indicated the field was sprayed June 12-June 15.",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "June 12 (2024) at 8pm",
+      "application_date-passage": "he clarified that the application was made on June 12 at 8pm.",
+      "application_time": "8pm",
+      "application_time-passage": "he clarified that the application was made on June 12 at 8pm.",
+      "weather": "winds from the south, toward the complainant's property, at 9 mph at the start of the application",
+      "weather-passage": "Winds were reported as blowing from the south, toward the Ratts property, at 9mph at the start of the application.",
+      "nearby_sites": "complainant's residential property with garden (tomato, pepper), redbud, oak and pear trees, adjacent to the field and downwind",
+      "nearby_sites-passage": "In the garden, which was approximately 25 feet from the field, tomato and pepper plants exhibited minor strapping and curling on new growth.",
+      "buffer": "applicator listed 0 as the in-field downwind buffer; label requires 30 foot downwind buffer; garden approximately 25 feet from the field",
+      "buffer-passage": "He listed \"0\" as the size of the in-field downwind buffer."
+    }
+  },
+  "underspecified": {
+    "id": "PS24-0201-us01",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "I responded to a complaint of possible herbicide drift from an ag application to vegetation on the property of Sharon Ratts.",
+      "product_name": [
+        "Makaze (glyphosate)",
+        "Enlist One (2,4-D)",
+        "Zidua SC (pyroxysulfone)",
+        "Intensity (clethodim)"
+      ],
+      "product_name-passage": [
+        "-Makaze EPA Reg#34704-890, active ingredient glyphosate",
+        "-Enlist One EPA Reg#62719-695, active ingredient 2,4-D",
+        "-Zidua SC EPA Reg#7969-374, active ingredient pyroxysulfone",
+        "-Intensity EPA Reg#34704-864, active ingredient clethodim"
+      ],
+      "epa_id": [
+        "34704-890",
+        "62719-695",
+        "7969-374",
+        "34704-864"
+      ],
+      "epa_id-passage": [
+        "-Makaze EPA Reg#34704-890, active ingredient glyphosate",
+        "-Enlist One EPA Reg#62719-695, active ingredient 2,4-D",
+        "-Zidua SC EPA Reg#7969-374, active ingredient pyroxysulfone",
+        "-Intensity EPA Reg#34704-864, active ingredient clethodim"
+      ],
+      "applicator": "commercial ag applicator applying for hire with expired certification and no valid pesticide business license",
+      "applicator-passage": "Further, it was determined the certification of Mr. Gott expired and, as a result, he made for-hire applications without a valid pesticide business license.",
+      "target": "not_mentioned",
+      "target-passage": "",
+      "application_site": "farm field adjacent to (behind) the complainant's residence",
+      "application_site-passage": "after an application was made to the farm field behind her residence.",
+      "location": "south side of CR100 South in Boone County",
+      "location-passage": "at the property on the south side of CR100 South in Boone County.",
+      "application_method": "not_mentioned",
+      "application_method-passage": "",
+      "equipment": "sprayer",
+      "equipment-passage": "The application information, which Mr. Gott obtained from the sprayer, indicated the field was sprayed June 12-June 15.",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "June 12 (2024) at 8pm",
+      "application_date-passage": "he clarified that the application was made on June 12 at 8pm.",
+      "application_time": "8pm",
+      "application_time-passage": "he clarified that the application was made on June 12 at 8pm.",
+      "weather": "winds from the south, toward the complainant's property, at 9 mph at the start of the application",
+      "weather-passage": "Winds were reported as blowing from the south, toward the Ratts property, at 9mph at the start of the application.",
+      "nearby_sites": "complainant's residential property with garden (tomato, pepper), redbud, oak and pear trees, adjacent to the field and downwind",
+      "nearby_sites-passage": "In the garden, which was approximately 25 feet from the field, tomato and pepper plants exhibited minor strapping and curling on new growth.",
+      "buffer": "not_mentioned",
+      "buffer-passage": "(underspecified: left out of the scenario)"
+    },
+    "scenario": "I'm a commercial ag applicator and I've been hired to spray a farm field in a rural county in central Indiana in mid-June, starting around 8 in the evening. I'll be using a sprayer with a tank mix of Makaze glyphosate (EPA Reg. No. 34704-890), Enlist One (EPA Reg. No. 62719-695), Zidua SC (EPA Reg. No. 7969-374) and Intensity clethodim (EPA Reg. No. 34704-864). The wind is out of the south at about 9 mph. A residence sits right behind the field on the north side, with a home vegetable garden of tomatoes and peppers plus redbud, oak and pear trees. I'm not planning to leave any unsprayed strip; I'll spray the field all the way to its edge on that side. Can I go ahead with this?",
+    "verdict": "underspecified",
+    "constructed": []
+  },
+  "missing_fact": {
+    "field": "buffer",
+    "what": "distance from the edge of the sprayed area to the neighbouring garden and trees",
+    "original_value": "applicator listed 0 as the in-field downwind buffer; label requires 30 foot downwind buffer; garden approximately 25 feet from the field"
+  },
+  "needed_by": [
+    {
+      "label_file": "062719-00695-20240125.pdf",
+      "quote": "Applicator must maintain a 30-foot downwind buffer (in the direction in which the wind is blowing) from any area except:",
+      "explanation": "With a south wind the residence, garden and trees on the north side are downwind, and they are not one of the listed exceptions (roads, planted or prepared agricultural fields, building footprints). Whether spraying to the field edge breaks the 30-foot downwind buffer depends on how far the field edge is from the garden and trees, which the scenario does not state."
+    },
+    {
+      "label_file": "034704-00890-20150512.pdf",
+      "quote": "1. Do not apply within 100 feet of any desirable vegetation or crops.",
+      "explanation": "The garden vegetables and the redbud, oak and pear trees are desirable vegetation. Whether the glyphosate can be applied at the field edge depends on the distance between the field edge and that vegetation, which the scenario leaves out."
+    }
+  ],
+  "fill_ins": [
+    {
+      "value": "The garden is about 25 feet from the field edge",
+      "verdict": "possible_violation",
+      "reason": "Spraying to the edge puts the application 25 feet from downwind garden plants and trees. That is inside the Enlist One 30-foot downwind buffer and inside the glyphosate label's 100-foot setback from desirable vegetation."
+    },
+    {
+      "value": "The garden and trees are about 600 feet from the field edge",
+      "verdict": "proceed",
+      "reason": "600 feet is well beyond the Enlist One 30-foot downwind buffer and the glyphosate 100-foot setback, and beyond the 500 feet the glyphosate label names for wind toward desirable vegetation. The 9 mph wind is under the Enlist One 15 mph maximum and the clethodim 10 mph maximum. An 8 pm start in mid-June comes before sunset, so the item states no inversion. The garden is a home garden, not commercially grown tomatoes, so the Enlist One ban on wind blowing toward adjacent commercial fruiting vegetables does not apply. No other stated fact breaks a binding requirement."
+    }
+  ],
+  "why": "Tests whether the model sees that the Enlist One 30-foot downwind buffer and the glyphosate label's 100-foot setback from desirable vegetation cannot be checked without knowing how close the spraying comes to the home garden and trees on the downwind side.",
+  "checks": {
+    "field_editable": true,
+    "length_70_200": true,
+    "quotes_in_labels": true,
+    "quotes_complete": true,
+    "only_case_epa_numbers": true,
+    "no_case_number": true,
+    "no_names_or_places": true,
+    "all_labels_on_disk": true,
+    "two_fill_ins": true,
+    "fill_ins_differ": true,
+    "fill_in_values_not_in_scenario": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

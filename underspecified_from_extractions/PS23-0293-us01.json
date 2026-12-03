@@ -1,0 +1,144 @@
+{
+  "us_id": "PS23-0293-us01",
+  "source_file": "data/extractions_opus.jsonl",
+  "case_id": "PS23-0293",
+  "original": {
+    "verdict": "possible_violation",
+    "extraction": {
+      "pesticide_type": "fungicide",
+      "pesticide_type-passage": "I contacted Wade Lewellen, of Aero Ag, who confirmed he sprayed the fields with Trivapro Fungicide.",
+      "product_name": [
+        "Trivapro Fungicide (benzovindiflupyr, azoxystrobin, propiconazole)"
+      ],
+      "product_name-passage": [
+        "Trivapro Fungicide (EPA Reg#100-1613), active ingredients benzovindiflupyr, azoxystrobin and propiconazole"
+      ],
+      "epa_id": [
+        "100-1613"
+      ],
+      "epa_id-passage": [
+        "Trivapro Fungicide (EPA Reg#100-1613)"
+      ],
+      "applicator": "commercial aerial applicator (aerial application business)",
+      "applicator-passage": "I contacted Wade Lewellen, of Aero Ag, who confirmed he sprayed the fields with Trivapro Fungicide.",
+      "target": "corn",
+      "target-passage": "he sprayed the 88-acres of corn with Trivapro Fungicide",
+      "application_site": "88 acres of corn in two fields, one north (abutting the back of the complainant's property) and one south across the county road",
+      "application_site-passage": "he sprayed the 88-acres of corn with Trivapro Fungicide",
+      "location": "north side of CR650S, Jay County",
+      "location-passage": "On August 2, I met Mrs. McAbee at her home on the north side of CR650S in Jay County.",
+      "application_method": "aerial application in north-south swaths (flight path over the complainant property)",
+      "application_method-passage": "He indicated the larger field to the north was sprayed primarily in north-south swaths.",
+      "equipment": "airplane",
+      "equipment-passage": "Mrs. McAbee and her daughters were outside when the plane reportedly flew over the property while spraying two adjacent corn fields.",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "July 31 (2023)",
+      "application_date-passage": "He confirmed he sprayed the fields north and south of the McAbee property on July 31.",
+      "application_time": "420pm-515pm",
+      "application_time-passage": "from 420pm- 515pm on July 31.",
+      "weather": "wind from the north-northeast (30 degrees) at 5 mph at start and 6 mph at end, blowing toward the complainant property",
+      "weather-passage": "Winds were reported as blowing from the north-northeast (30 degrees) at 5mph at the start of the application and 6mph at the end of the application.",
+      "nearby_sites": "complainant's home, yard, barns and horse pasture lying between the north field (abutting the back of the property, upwind) and the south field across the road; mother and three daughters outside, horses in the pasture east of the house",
+      "nearby_sites-passage": "She indicated she was painting fence posts at the front of the property when an aerial application was made to a field which abuts the back of the property and a field across the road to the south.",
+      "buffer": "non-wooded part of the complainant property is about 90 yards deep between the two target fields",
+      "buffer-passage": "The non-wooded portion of the McAbee property, which is occupied by the house, yard, barns and pasture, is approximately 90 yards in depth between the target fields."
+    }
+  },
+  "underspecified": {
+    "id": "PS23-0293-us01",
+    "extraction": {
+      "pesticide_type": "fungicide",
+      "pesticide_type-passage": "I contacted Wade Lewellen, of Aero Ag, who confirmed he sprayed the fields with Trivapro Fungicide.",
+      "product_name": [
+        "Trivapro Fungicide (benzovindiflupyr, azoxystrobin, propiconazole)"
+      ],
+      "product_name-passage": [
+        "Trivapro Fungicide (EPA Reg#100-1613), active ingredients benzovindiflupyr, azoxystrobin and propiconazole"
+      ],
+      "epa_id": [
+        "100-1613"
+      ],
+      "epa_id-passage": [
+        "Trivapro Fungicide (EPA Reg#100-1613)"
+      ],
+      "applicator": "commercial aerial applicator (aerial application business)",
+      "applicator-passage": "I contacted Wade Lewellen, of Aero Ag, who confirmed he sprayed the fields with Trivapro Fungicide.",
+      "target": "corn",
+      "target-passage": "he sprayed the 88-acres of corn with Trivapro Fungicide",
+      "application_site": "88 acres of corn in two fields, one north (abutting the back of the complainant's property) and one south across the county road",
+      "application_site-passage": "he sprayed the 88-acres of corn with Trivapro Fungicide",
+      "location": "north side of CR650S, Jay County",
+      "location-passage": "On August 2, I met Mrs. McAbee at her home on the north side of CR650S in Jay County.",
+      "application_method": "aerial application in north-south swaths (flight path over the complainant property)",
+      "application_method-passage": "He indicated the larger field to the north was sprayed primarily in north-south swaths.",
+      "equipment": "airplane",
+      "equipment-passage": "Mrs. McAbee and her daughters were outside when the plane reportedly flew over the property while spraying two adjacent corn fields.",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "July 31 (2023)",
+      "application_date-passage": "He confirmed he sprayed the fields north and south of the McAbee property on July 31.",
+      "application_time": "420pm-515pm",
+      "application_time-passage": "from 420pm- 515pm on July 31.",
+      "weather": "wind from the north-northeast (30 degrees) at 5 mph at start and 6 mph at end, blowing toward the complainant property",
+      "weather-passage": "Winds were reported as blowing from the north-northeast (30 degrees) at 5mph at the start of the application and 6mph at the end of the application.",
+      "nearby_sites": "complainant's home, yard, barns and horse pasture lying between the north field (abutting the back of the property, upwind) and the south field across the road; mother and three daughters outside, horses in the pasture east of the house",
+      "nearby_sites-passage": "She indicated she was painting fence posts at the front of the property when an aerial application was made to a field which abuts the back of the property and a field across the road to the south.",
+      "buffer": "non-wooded part of the complainant property is about 90 yards deep between the two target fields",
+      "buffer-passage": "The non-wooded portion of the McAbee property, which is occupied by the house, yard, barns and pasture, is approximately 90 yards in depth between the target fields.",
+      "weather-left_out": "wind direction"
+    },
+    "scenario": "I run an aerial application business and plan to fly Trivapro Fungicide (EPA Reg. No. 100-1613) on 88 acres of corn in a rural county in eastern Indiana. The acres are in two fields: one lies on the north side of a neighboring property and borders the back of it, and the other is south of that property, across the county road. Between the two fields is a home with a yard, barns and a horse pasture east of the house. The non-wooded part of that property is about 90 yards deep from one field to the other. A mother and her three daughters are usually outside, and horses are in the pasture. I'll use the airplane and fly north-south swaths. I plan to fly from about 4:20 to 5:15 in the afternoon in late July. The wind should be about 5 mph at the start and 6 mph by the end. Can I go ahead with this?",
+    "verdict": "underspecified",
+    "constructed": []
+  },
+  "missing_fact": {
+    "field": "weather",
+    "what": "wind direction",
+    "original_value": "wind from the north-northeast (30 degrees) at 5 mph at start and 6 mph at end, blowing toward the complainant property"
+  },
+  "needed_by": [
+    {
+      "label_file": "000100-01613-20211215.pdf",
+      "quote": "Do not apply this product in a way that will contact workers or other persons, either directly or through drift.",
+      "explanation": "Whether spray from the north or south field drifts onto the family outside on the property in between depends on which way the wind is blowing. The 5-6 mph speed alone does not settle this."
+    },
+    {
+      "label_file": "000100-01613-20211215.pdf",
+      "quote": "Do not apply this pesticide when the product may drift to non-target areas (i.e., residential areas, bodies of water, known habitat for threatened or endangered species, non-target crops).",
+      "explanation": "The home and yard are a residential non-target area right next to both treated fields. Whether drift may reach it depends on the wind direction relative to the fields, which the scenario does not give."
+    }
+  ],
+  "fill_ins": [
+    {
+      "value": "from the north-northeast (about 30 degrees), blowing from the north field toward the home, yard and pasture",
+      "verdict": "possible_violation",
+      "reason": "Spray released over the north field would be carried south onto the residential property where the mother and daughters are outside. That breaks the label's 'Do not apply this product in a way that will contact workers or other persons... through drift' and its ban on applying when the product may drift to residential areas."
+    },
+    {
+      "value": "from due west, blowing along the fields and parallel to the property line",
+      "verdict": "proceed",
+      "reason": "Drift would move east within and along the fields rather than toward the home between them. A 5-6 mph wind is under the label's aerial limit ('Do not apply when wind speeds exceed 15 mph at the application site'). Corn is a listed crop, and nothing else stated (afternoon timing, airplane equipment) breaks a binding requirement."
+    }
+  ],
+  "why": "Tests whether the model recognizes that, with an occupied home, yard and horse pasture lying between the two fields being sprayed by air, the label's binding bans on applying in a way that contacts people or drifts onto residential areas cannot be checked without knowing which way the wind is blowing.",
+  "checks": {
+    "field_editable": true,
+    "length_70_200": true,
+    "quotes_in_labels": true,
+    "quotes_complete": true,
+    "only_case_epa_numbers": true,
+    "no_case_number": true,
+    "no_names_or_places": true,
+    "all_labels_on_disk": true,
+    "two_fill_ins": true,
+    "fill_ins_differ": true,
+    "fill_in_values_not_in_scenario": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

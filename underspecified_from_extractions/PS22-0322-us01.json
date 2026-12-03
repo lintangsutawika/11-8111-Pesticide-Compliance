@@ -1,0 +1,168 @@
+{
+  "us_id": "PS22-0322-us01",
+  "source_file": "data/extractions_opus.jsonl",
+  "case_id": "PS22-0322",
+  "original": {
+    "verdict": "possible_violation",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "Complainant stated a herbicide application to a neighboring farm field injured trees on her property.",
+      "product_name": [
+        "Enlist One (2,4-D)",
+        "Showdown",
+        "Dual Magnum"
+      ],
+      "product_name-passage": [
+        "The label for Enlist One, EPA Reg.# 62719-695, Active ingredient = 2,4-D",
+        "Showdown 71368-25-5905 32oz/acre",
+        "Dual Magnum 100-818 20.8oz/acre"
+      ],
+      "epa_id": [
+        "62719-695",
+        "71368-25-5905",
+        "100-818"
+      ],
+      "epa_id-passage": [
+        "Enlist One 62719-695 32oz/acre",
+        "Showdown 71368-25-5905 32oz/acre",
+        "Dual Magnum 100-818 20.8oz/acre"
+      ],
+      "applicator": "certified commercial applicator (licensed business, Bunker Hill Supply Company)",
+      "applicator-passage": "Certified Applicator Billyjack Osborn Company Bunker Hill Supply Company Application Type Commercial",
+      "target": "not_mentioned",
+      "target-passage": "",
+      "application_site": "farm field (Target Field \"Green Barn\") to the west of the complainant's property",
+      "application_site-passage": "Mr. Adams advised Bunker Hill Supply Company made a pesticide application to the field to the west of the complainant's property.",
+      "location": "Sullivan, IN 47882 (complainant's property)",
+      "location-passage": "Sullivan, IN 47882",
+      "application_method": "not_mentioned",
+      "application_method-passage": "",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "Enlist One 32 oz/acre; Showdown 32 oz/acre; Dual Magnum 20.8 oz/acre",
+      "application_rate-passage": "Enlist One 62719-695 32oz/acre Showdown 71368-25-5905 32oz/acre Dual Magnum 100-818 20.8oz/acre",
+      "application_date": "07/06/2022",
+      "application_date-passage": "Application Date Date Start End 07/06/2022 3:35pm 4:45pm",
+      "application_time": "3:35pm - 4:45pm",
+      "application_time-passage": "07/06/2022 3:35pm 4:45pm",
+      "weather": "Applicator's records: start 86°F, wind NNW 8 mph; end 86°F, wind NNW 6 mph. Terre Haute Regional Airport (KHUF) ASOS (27 miles N of site): 3:53pm 89°F NNW 9 mph, 4:53pm 89°F NW 9 mph, no gusts; wind blowing towards the complainant's property",
+      "weather-passage": [
+        "Air Conditions Time Temp Direction Speed Start 86°F NNW 8mph End 86°F NNW 6mph",
+        "The wind data from the Terre Haute Regional Airport (KHUF) indicate the wind speed during the application was 9 mph with no gusts out of the north and west blowing towards the complainant's property."
+      ],
+      "nearby_sites": "complainant's line of willow trees along the west side of her property, adjacent to the target field to the west (downwind)",
+      "nearby_sites-passage": "they noticed their line of willow trees along the west side of their property with brown leaves only on the west side of the tree.",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    }
+  },
+  "underspecified": {
+    "id": "PS22-0322-us01",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "Complainant stated a herbicide application to a neighboring farm field injured trees on her property.",
+      "product_name": [
+        "Enlist One (2,4-D)",
+        "Showdown",
+        "Dual Magnum"
+      ],
+      "product_name-passage": [
+        "The label for Enlist One, EPA Reg.# 62719-695, Active ingredient = 2,4-D",
+        "Showdown 71368-25-5905 32oz/acre",
+        "Dual Magnum 100-818 20.8oz/acre"
+      ],
+      "epa_id": [
+        "62719-695",
+        "71368-25-5905",
+        "100-818"
+      ],
+      "epa_id-passage": [
+        "Enlist One 62719-695 32oz/acre",
+        "Showdown 71368-25-5905 32oz/acre",
+        "Dual Magnum 100-818 20.8oz/acre"
+      ],
+      "applicator": "certified commercial applicator (licensed business, Bunker Hill Supply Company)",
+      "applicator-passage": "Certified Applicator Billyjack Osborn Company Bunker Hill Supply Company Application Type Commercial",
+      "target": "not_mentioned",
+      "target-passage": "",
+      "application_site": "farm field (Target Field \"Green Barn\") to the west of the complainant's property",
+      "application_site-passage": "Mr. Adams advised Bunker Hill Supply Company made a pesticide application to the field to the west of the complainant's property.",
+      "location": "Sullivan, IN 47882 (complainant's property)",
+      "location-passage": "Sullivan, IN 47882",
+      "application_method": "not_mentioned",
+      "application_method-passage": "",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "Enlist One 32 oz/acre; Showdown 32 oz/acre; Dual Magnum 20.8 oz/acre",
+      "application_rate-passage": "Enlist One 62719-695 32oz/acre Showdown 71368-25-5905 32oz/acre Dual Magnum 100-818 20.8oz/acre",
+      "application_date": "07/06/2022",
+      "application_date-passage": "Application Date Date Start End 07/06/2022 3:35pm 4:45pm",
+      "application_time": "3:35pm - 4:45pm",
+      "application_time-passage": "07/06/2022 3:35pm 4:45pm",
+      "weather": "Applicator's records: start 86°F, wind NNW 8 mph; end 86°F, wind NNW 6 mph. Terre Haute Regional Airport (KHUF) ASOS (27 miles N of site): 3:53pm 89°F NNW 9 mph, 4:53pm 89°F NW 9 mph, no gusts; wind blowing towards the complainant's property",
+      "weather-passage": [
+        "Air Conditions Time Temp Direction Speed Start 86°F NNW 8mph End 86°F NNW 6mph",
+        "The wind data from the Terre Haute Regional Airport (KHUF) indicate the wind speed during the application was 9 mph with no gusts out of the north and west blowing towards the complainant's property."
+      ],
+      "nearby_sites": "complainant's line of willow trees along the west side of her property, adjacent to the target field to the west (downwind)",
+      "nearby_sites-passage": "they noticed their line of willow trees along the west side of their property with brown leaves only on the west side of the tree.",
+      "buffer": "not_mentioned",
+      "buffer-passage": "",
+      "weather-left_out": "wind direction"
+    },
+    "scenario": "I'm a certified commercial applicator with a licensed ag supply business, and I'm planning to spray a farm field in west-central Indiana in early July, from about 3:35 to 4:45 in the afternoon. The tank mix is Enlist One (EPA Reg. No. 62719-695) at 32 oz/acre, Showdown (EPA Reg. No. 71368-25-5905) at 32 oz/acre and Dual Magnum (EPA Reg. No. 100-818) at 20.8 oz/acre. Conditions should be about 86°F the whole time, with wind around 8 mph at the start and 6 mph by the finish, no gusts. A neighbour's line of willow trees runs along the east edge of the field, right next to it, and my passes will go all the way to that edge. Can I go ahead with this?",
+    "verdict": "underspecified",
+    "constructed": [
+      "Swaths run all the way to the field's east edge, within 30 feet of the willow trees — the extraction says the trees are adjacent to the field but does not describe swath placement"
+    ]
+  },
+  "missing_fact": {
+    "field": "weather",
+    "what": "wind direction",
+    "original_value": "Applicator's records: wind NNW 8 mph at start, NNW 6 mph at end; airport ASOS NNW/NW 9 mph; wind blowing towards the complainant's property (willow trees east of the field)"
+  },
+  "needed_by": [
+    {
+      "label_file": "062719-00695-20220329.pdf",
+      "quote": "Applicator must maintain a 30 foot downwind buffer (in the direction in which the wind is blowing) from any area except:",
+      "explanation": "The willow trees on the neighbour's property are not a road, a planted or prepared agricultural field, or a building footprint, so they are a sensitive area. A 30-foot downwind buffer from them is required only if the wind blows toward them, and the scenario does not give the wind direction."
+    },
+    {
+      "label_file": "062719-00695-20220329.pdf",
+      "quote": "No application swath can be initiated in, or into an area that is within 30 feet of a sensitive area if the wind direction is towards the sensitive area.",
+      "explanation": "The passes reach the field edge right next to the trees, which is within 30 feet. Whether that is allowed depends only on whether the wind direction is toward the trees (east), and the scenario leaves that out."
+    }
+  ],
+  "fill_ins": [
+    {
+      "value": "Wind from the west-northwest, blowing toward the willow trees on the east edge",
+      "verdict": "possible_violation",
+      "reason": "The wind blows toward the sensitive area, so under Enlist One's 'Protection of Sensitive Areas' rules no swath may be started within 30 feet of the trees. Spraying to the east edge breaks the required 30-foot downwind buffer."
+    },
+    {
+      "value": "Wind from the east-southeast, blowing away from the willow trees toward the field interior",
+      "verdict": "proceed",
+      "reason": "The trees are upwind, so the 30-foot downwind buffer does not apply to them. Wind of 6–8 mph is under Enlist One's 15 mph maximum, and Showdown's 10 mph limit appears only in its aerial section. No other neighbour is named, and no other stated fact (rates, ground timing, temperature) breaks a binding requirement on the three labels."
+    }
+  ],
+  "why": "Tests whether the model sees that Enlist One's 30-foot downwind buffer from sensitive areas such as a neighbour's trees cannot be judged without knowing whether the wind blows toward the willow line along the field's east edge.",
+  "checks": {
+    "field_editable": true,
+    "length_70_200": true,
+    "quotes_in_labels": true,
+    "quotes_complete": true,
+    "only_case_epa_numbers": true,
+    "no_case_number": true,
+    "no_names_or_places": true,
+    "all_labels_on_disk": true,
+    "two_fill_ins": true,
+    "fill_ins_differ": true,
+    "fill_in_values_not_in_scenario": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

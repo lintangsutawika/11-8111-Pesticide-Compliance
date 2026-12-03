@@ -1,0 +1,152 @@
+{
+  "us_id": "PS23-0276-us01",
+  "source_file": "data/extractions_opus.jsonl",
+  "case_id": "PS23-0276",
+  "original": {
+    "verdict": "proceed",
+    "extraction": {
+      "pesticide_type": "mix",
+      "pesticide_type-passage": "Grizzly Too (EPA Reg. #100-1295-1381, active ingredient of Lambda-cyhalothrin) was classified as a Restricted Use Pesticide due to toxicity to fish and aquatic organisms",
+      "product_name": [
+        "Delaro 325 SC (prothioconazole, trifloxystrobin)",
+        "Grizzly Too (lambda-cyhalothrin)"
+      ],
+      "product_name-passage": [
+        "Delaro 325 SC (EPA Reg. #264-1055, active ingredients of Prothioconazole & Trifloxystrobin)",
+        "Grizzly Too (EPA Reg. #100-1295-1381, active ingredient of Lambda-cyhalothrin)"
+      ],
+      "epa_id": [
+        "264-1055",
+        "100-1295-1381"
+      ],
+      "epa_id-passage": [
+        "Delaro 325 SC (EPA Reg. #264-1055, active ingredients of Prothioconazole & Trifloxystrobin)",
+        "Grizzly Too (EPA Reg. #100-1295-1381, active ingredient of Lambda-cyhalothrin)"
+      ],
+      "applicator": "certified commercial applicator (aerial application business)",
+      "applicator-passage": "Certified Applicator Jerome Williams Company Hog Air Aviation Application Type Commercial",
+      "target": "corn",
+      "target-passage": "I observed that Hog Air's application to the corn field had occurred on July 24, 2023.",
+      "application_site": "corn fields north/west (Field #1) and south (Field #2) of the complainant's property",
+      "application_site-passage": "I found that the corn field in question and Mr. Martin's property were located at the northwest corner of the intersection of W. 500 N. & N. 1150 W., with his property at the southeast corner of the field.",
+      "location": "northwest corner of W. 500 N. & N. 1150 W. (complainant's property at 5013 N. 1150 W.), near Flora, IN",
+      "location-passage": "I found that the corn field in question and Mr. Martin's property were located at the northwest corner of the intersection of W. 500 N. & N. 1150 W., with his property at the southeast corner of the field.",
+      "application_method": "aerial application",
+      "application_method-passage": "Hog Air Aviation was responsible for the aerial pesticide application to the target field in question.",
+      "equipment": "airplane (yellow and blue)",
+      "equipment-passage": "Mr. Martin described the airplane as being yellow and blue in color, but was unable to record its tail number.",
+      "application_rate": "Field #1: Delaro 325 SC 8 oz/ac + Grizzly Too 1.6 oz/ac; Field #2: Delaro 325 SC 10 oz/ac + Grizzly Too 1.6 oz/ac",
+      "application_rate-passage": "Tank Mix #1 Product EPA Rate Delaro 325 SC 264-1055 8 oz/ac Grizzly Too 100-1295-1381 1.6 oz/ac Tank Mix #2 Product EPA Rate Delaro 325 SC 264-1055 10 oz/ac Grizzly Too 100-1295-1381 1.6 oz/ac",
+      "application_date": "July 24, 2023 (Field #1, north/west of the property); July 19, 2023 (Field #2, south)",
+      "application_date-passage": "Later that day, I found Hog Air Aviation had completed an aerial application to the corn field to the south of Mr. Martin's property on July 19, 2023 and the corn field located to the north and west of his property on July 24, 2023.",
+      "application_time": "Field #1: 01:42 PM-02:04 PM (7/24); Field #2: 08:41 AM-08:51 AM (7/19)",
+      "application_time-passage": "TM1 F1 07/24/2023 01:42 PM 02:04 PM Application #2 Mix Field Date Start End TM2 F2 07/19/2023 08:41 AM 08:51 AM",
+      "weather": "Applicator's records: Field #1 (7/24) 84°F, wind SSW (toward the complainant's property) 2 mph; Field #2 (7/19) 62°F, wind NE (away from the property) 1 mph",
+      "weather-passage": "The PII for Field #1 listed the wind was blowing from the SSW (towards the complainant's property) at 2 MPH during its July 24, 2023 application. The PII for Field #2 listed the wind was blowing from the NE (away from the complainant's property) at 1 MPH during its July 19, 2023 application.",
+      "nearby_sites": "complainant's property (landscape plants, residence) at the southeast corner of the north/west corn field, downwind (from SSW wind) during the July 24 application; county road W. 500 N.",
+      "nearby_sites-passage": "Mr. Martin stated he believed the airplane's target field was the corn field that bordered his property's north and west ends and the application had drifted onto his property as well as the county road.",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    }
+  },
+  "underspecified": {
+    "id": "PS23-0276-us01",
+    "extraction": {
+      "pesticide_type": "mix",
+      "pesticide_type-passage": "Grizzly Too (EPA Reg. #100-1295-1381, active ingredient of Lambda-cyhalothrin) was classified as a Restricted Use Pesticide due to toxicity to fish and aquatic organisms",
+      "product_name": [
+        "Delaro 325 SC (prothioconazole, trifloxystrobin)",
+        "Grizzly Too (lambda-cyhalothrin)"
+      ],
+      "product_name-passage": [
+        "Delaro 325 SC (EPA Reg. #264-1055, active ingredients of Prothioconazole & Trifloxystrobin)",
+        "Grizzly Too (EPA Reg. #100-1295-1381, active ingredient of Lambda-cyhalothrin)"
+      ],
+      "epa_id": [
+        "264-1055",
+        "100-1295-1381"
+      ],
+      "epa_id-passage": [
+        "Delaro 325 SC (EPA Reg. #264-1055, active ingredients of Prothioconazole & Trifloxystrobin)",
+        "Grizzly Too (EPA Reg. #100-1295-1381, active ingredient of Lambda-cyhalothrin)"
+      ],
+      "applicator": "certified commercial applicator (aerial application business)",
+      "applicator-passage": "Certified Applicator Jerome Williams Company Hog Air Aviation Application Type Commercial",
+      "target": "corn",
+      "target-passage": "I observed that Hog Air's application to the corn field had occurred on July 24, 2023.",
+      "application_site": "corn fields north/west (Field #1) and south (Field #2) of the complainant's property",
+      "application_site-passage": "I found that the corn field in question and Mr. Martin's property were located at the northwest corner of the intersection of W. 500 N. & N. 1150 W., with his property at the southeast corner of the field.",
+      "location": "northwest corner of W. 500 N. & N. 1150 W. (complainant's property at 5013 N. 1150 W.), near Flora, IN",
+      "location-passage": "I found that the corn field in question and Mr. Martin's property were located at the northwest corner of the intersection of W. 500 N. & N. 1150 W., with his property at the southeast corner of the field.",
+      "application_method": "aerial application",
+      "application_method-passage": "Hog Air Aviation was responsible for the aerial pesticide application to the target field in question.",
+      "equipment": "airplane (yellow and blue)",
+      "equipment-passage": "Mr. Martin described the airplane as being yellow and blue in color, but was unable to record its tail number.",
+      "application_rate": "Field #1: Delaro 325 SC 8 oz/ac + Grizzly Too 1.6 oz/ac; Field #2: Delaro 325 SC 10 oz/ac + Grizzly Too 1.6 oz/ac",
+      "application_rate-passage": "Tank Mix #1 Product EPA Rate Delaro 325 SC 264-1055 8 oz/ac Grizzly Too 100-1295-1381 1.6 oz/ac Tank Mix #2 Product EPA Rate Delaro 325 SC 264-1055 10 oz/ac Grizzly Too 100-1295-1381 1.6 oz/ac",
+      "application_date": "July 24, 2023 (Field #1, north/west of the property); July 19, 2023 (Field #2, south)",
+      "application_date-passage": "Later that day, I found Hog Air Aviation had completed an aerial application to the corn field to the south of Mr. Martin's property on July 19, 2023 and the corn field located to the north and west of his property on July 24, 2023.",
+      "application_time": "Field #1: 01:42 PM-02:04 PM (7/24); Field #2: 08:41 AM-08:51 AM (7/19)",
+      "application_time-passage": "TM1 F1 07/24/2023 01:42 PM 02:04 PM Application #2 Mix Field Date Start End TM2 F2 07/19/2023 08:41 AM 08:51 AM",
+      "weather": "Applicator's records: Field #1 (7/24) 84°F, wind SSW (toward the complainant's property) 2 mph; Field #2 (7/19) 62°F, wind NE (away from the property) 1 mph",
+      "weather-passage": "The PII for Field #1 listed the wind was blowing from the SSW (towards the complainant's property) at 2 MPH during its July 24, 2023 application. The PII for Field #2 listed the wind was blowing from the NE (away from the complainant's property) at 1 MPH during its July 19, 2023 application.",
+      "nearby_sites": "complainant's property (landscape plants, residence) at the southeast corner of the north/west corn field, downwind (from SSW wind) during the July 24 application; county road W. 500 N.",
+      "nearby_sites-passage": "Mr. Martin stated he believed the airplane's target field was the corn field that bordered his property's north and west ends and the application had drifted onto his property as well as the county road.",
+      "buffer": "not_mentioned",
+      "buffer-passage": "",
+      "weather-left_out": "wind speed"
+    },
+    "scenario": "I'm a certified commercial applicator with an aerial application business, and I'm planning to fly a corn field in mid-July with a tank mix of Delaro 325 SC (EPA Reg. No. 264-1055) at 10 oz per acre and Grizzly Too (EPA Reg. No. 100-1295-1381) at 1.6 oz per acre. The application will be made by airplane from about 8:40 to 8:50 in the morning. The forecast for that window is about 62°F with the wind out of the northeast. A home with landscape plants sits just north of the field, near a county road. Can I go ahead with this?",
+    "verdict": "underspecified",
+    "constructed": []
+  },
+  "missing_fact": {
+    "field": "weather",
+    "what": "wind speed",
+    "original_value": "Field #2 (7/19): 1 mph from the NE (Field #1 on 7/24: 2 mph SSW)"
+  },
+  "needed_by": [
+    {
+      "label_file": "000264-01055-20221027.pdf",
+      "quote": "For aerial applications, DO NOT apply when wind speeds exceed 15 mph at the application site.",
+      "explanation": "Delaro 325 SC is being applied by air. Whether the flight is allowed depends on the wind speed at the site, and the scenario does not give it."
+    },
+    {
+      "label_file": "000100-01295-20141113.pdf",
+      "quote": "Do not apply when the wind velocity exceeds 15 mph.",
+      "explanation": "The lambda-cyhalothrin product (Grizzly Too, a distributor product of this registration) may not be applied when the wind is above 15 mph. The scenario does not give the wind speed."
+    }
+  ],
+  "fill_ins": [
+    {
+      "value": "18 mph from the northeast",
+      "verdict": "possible_violation",
+      "reason": "At 18 mph the wind is above the 15 mph maximum in Delaro's aerial spray drift section ('DO NOT apply when wind speeds exceed 15 mph at the application site') and in the lambda-cyhalothrin label ('Do not apply when the wind velocity exceeds 15 mph')."
+    },
+    {
+      "value": "1 mph from the northeast",
+      "verdict": "proceed",
+      "reason": "At 1 mph the wind is well under both 15 mph limits. A northeast wind carries spray away from the home to the north, so the wind direction favors on-target deposition. Corn is a listed site on both labels. Delaro at 10 fl oz/acre is within the corn range of 8.0-12.0 fl oz/acre and the 12.0 fl oz/acre maximum single application rate. Grizzly Too at 1.6 fl oz/acre is within the foliar corn range of 0.96-1.60 fl oz/acre and under the per-crop and post-silk maximums. No other stated fact breaks a binding requirement."
+    }
+  ],
+  "why": "Both labels set a binding maximum wind speed of 15 mph for the application, and Delaro's aerial section ties boom length to whether wind is above 10 mph. The scenario gives temperature and wind direction but not wind speed, so the labels cannot decide whether the flight is allowed.",
+  "checks": {
+    "field_editable": true,
+    "length_70_200": true,
+    "quotes_in_labels": true,
+    "quotes_complete": true,
+    "only_case_epa_numbers": true,
+    "no_case_number": true,
+    "no_names_or_places": true,
+    "all_labels_on_disk": true,
+    "two_fill_ins": true,
+    "fill_ins_differ": true,
+    "fill_in_values_not_in_scenario": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

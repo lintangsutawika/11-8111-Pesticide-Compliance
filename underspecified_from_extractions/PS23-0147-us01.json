@@ -1,0 +1,155 @@
+{
+  "us_id": "PS23-0147-us01",
+  "source_file": "data/extractions_opus.jsonl",
+  "case_id": "PS23-0147",
+  "original": {
+    "verdict": "proceed",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "Target Analyte: 2,4-D LV4",
+      "product_name": [
+        "Power Max III",
+        "2,4-D LV4"
+      ],
+      "product_name-passage": [
+        "Target Analyte: Power Max III",
+        "Target Analyte: 2,4-D LV4"
+      ],
+      "epa_id": [
+        "1381-102",
+        "524-659"
+      ],
+      "epa_id-passage": [
+        "001381-00102-20150622.pdf",
+        "000524-00659-20200317.pdf"
+      ],
+      "applicator": "not_mentioned",
+      "applicator-passage": "",
+      "target": "not_mentioned",
+      "target-passage": "",
+      "application_site": "farm field adjacent to the complainant's bee hives",
+      "application_site-passage": "Complainant stated a farm field adjacent to his twelve bee hives was sprayed May 11, 2023.",
+      "location": "near Shelbyville, Indiana (Shelbyville Municipal Airport is 2 miles N of the site)",
+      "location-passage": "Shelbyville, Indiana (2 miles N of site)",
+      "application_method": "not_mentioned",
+      "application_method-passage": "",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "Investigation Summary: 05/24/2023. Complainant: May 11, 2023",
+      "application_date-passage": [
+        "came from the adjacent field application on 05/24/2023.",
+        "Complainant stated a farm field adjacent to his twelve bee hives was sprayed May 11, 2023."
+      ],
+      "application_time": "not_mentioned",
+      "application_time-passage": "",
+      "weather": "wind data from three stations: calm or blowing away from the complainant's property; Shelbyville Municipal Airport (2 mi N): 11:53 W 4 mph, gust 5 mph",
+      "weather-passage": "Wind data collected from three stations. All data shows that the wind was calm or blowing away from complainants property.",
+      "nearby_sites": "complainant's twelve bee hives adjacent to the sprayed farm field",
+      "nearby_sites-passage": "Complainant stated a farm field adjacent to his twelve bee hives was sprayed May 11, 2023.",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    }
+  },
+  "underspecified": {
+    "id": "PS23-0147-us01",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "Target Analyte: 2,4-D LV4",
+      "product_name": [
+        "Power Max III",
+        "2,4-D LV4"
+      ],
+      "product_name-passage": [
+        "Target Analyte: Power Max III",
+        "Target Analyte: 2,4-D LV4"
+      ],
+      "epa_id": [
+        "1381-102",
+        "524-659"
+      ],
+      "epa_id-passage": [
+        "001381-00102-20150622.pdf",
+        "000524-00659-20200317.pdf"
+      ],
+      "applicator": "not_mentioned",
+      "applicator-passage": "",
+      "target": "not_mentioned",
+      "target-passage": "",
+      "application_site": "farm field adjacent to the complainant's bee hives",
+      "application_site-passage": "Complainant stated a farm field adjacent to his twelve bee hives was sprayed May 11, 2023.",
+      "location": "near Shelbyville, Indiana (Shelbyville Municipal Airport is 2 miles N of the site)",
+      "location-passage": "Shelbyville, Indiana (2 miles N of site)",
+      "application_method": "not_mentioned",
+      "application_method-passage": "",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "Investigation Summary: 05/24/2023. Complainant: May 11, 2023",
+      "application_date-passage": [
+        "came from the adjacent field application on 05/24/2023.",
+        "Complainant stated a farm field adjacent to his twelve bee hives was sprayed May 11, 2023."
+      ],
+      "application_time": "not_mentioned",
+      "application_time-passage": "",
+      "weather": "wind data from three stations: calm or blowing away from the complainant's property; Shelbyville Municipal Airport (2 mi N): 11:53 W 4 mph, gust 5 mph",
+      "weather-passage": "Wind data collected from three stations. All data shows that the wind was calm or blowing away from complainants property.",
+      "nearby_sites": "complainant's twelve bee hives adjacent to the sprayed farm field",
+      "nearby_sites-passage": "Complainant stated a farm field adjacent to his twelve bee hives was sprayed May 11, 2023.",
+      "buffer": "not_mentioned",
+      "buffer-passage": "",
+      "weather-left_out": "wind direction"
+    },
+    "scenario": "I'm planning to spray a farm field in a rural county in central Indiana in mid-May with a tank mix of Power Max III (EPA Reg. No. 1381-102) and 2,4-D LV4 (EPA Reg. No. 524-659). A neighbor keeps twelve bee hives right next to the field on its east side. The forecast for when I spray is a light breeze around 4 mph, gusting to 5 mph. Can I go ahead with this?",
+    "verdict": "underspecified",
+    "constructed": [
+      "bee hive direction (east side of the field) — the extraction says only that the hives are next to the sprayed field, not which side they are on"
+    ]
+  },
+  "missing_fact": {
+    "field": "weather",
+    "what": "wind direction",
+    "original_value": "Shelbyville Municipal Airport (2 mi N): 11:53 W 4 mph, gust 5 mph; other stations calm or blowing away from the complainant's property"
+  },
+  "needed_by": [
+    {
+      "label_file": "001381-00102-20150622.pdf",
+      "quote": "Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for non-target species, non-target crops) within 250 feet downwind.",
+      "explanation": "The bee hives sit right next to the field on its east side, well inside 250 feet, and an apiary is known habitat for non-target species. Whether this binding 'only apply' condition is met depends entirely on which way the wind blows, and the scenario does not say."
+    }
+  ],
+  "fill_ins": [
+    {
+      "value": "wind from the west at 4 mph, gusting to 5 mph (blowing from the field toward the hives on the east side)",
+      "verdict": "possible_violation",
+      "reason": "A west wind puts the adjacent hives within 250 feet downwind of the field, so the 2,4-D LV4 condition that there be no sensitive areas within 250 feet downwind and that the wind favor on-target deposition is not met."
+    },
+    {
+      "value": "wind from the east at 4 mph, gusting to 5 mph (blowing from the hives across the field and away from them)",
+      "verdict": "proceed",
+      "reason": "With an east wind the hives are upwind and nothing sensitive is stated within 250 feet downwind, so the downwind condition is met. 4 mph is under the label's 15 mph maximum ('Do not apply at wind speeds greater than 15 mph') and at least 3 mph, so the inversion check does not apply. No other stated fact (farm field site, products, mid-May timing) breaks a binding requirement on either label."
+    }
+  ],
+  "why": "Tests whether the model sees that the 2,4-D LV4 label allows application only when the wind direction favors on-target deposition and no sensitive area (here, an apiary next to the field) is within 250 feet downwind, so the wind direction relative to the hives must be known before it can answer.",
+  "checks": {
+    "field_editable": true,
+    "length_70_200": true,
+    "quotes_in_labels": true,
+    "quotes_complete": true,
+    "only_case_epa_numbers": true,
+    "no_case_number": true,
+    "no_names_or_places": true,
+    "all_labels_on_disk": true,
+    "two_fill_ins": true,
+    "fill_ins_differ": true,
+    "fill_in_values_not_in_scenario": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "us_id": "PS25-0141-us01",
+  "source_file": "data/extractions_opus.jsonl",
+  "case_id": "PS25-0141",
+  "original": {
+    "verdict": "proceed",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "I responded to a complaint of possible herbicide drift from an ag application to a melon field farmed by Tim Tiemeyer.",
+      "product_name": [
+        "Roundup Power Max (glyphosate)",
+        "2,4-D LV6 (2,4-D)",
+        "Boundary 6.5EC (metribuzin and metolachlor)"
+      ],
+      "product_name-passage": [
+        "-Roundup Power Max (EPA Reg#524-659) active ingredient glyphosate",
+        "-2,4-D LV6 (EPA Reg#42750-20) active ingredient 2,4-D",
+        "-Boundary 6.5EC (EPA Reg#100-1162) active ingredients metribuzin and metolachlor"
+      ],
+      "epa_id": [
+        "524-659",
+        "42750-20",
+        "100-1162"
+      ],
+      "epa_id-passage": [
+        "-Roundup Power Max (EPA Reg#524-659) active ingredient glyphosate",
+        "-2,4-D LV6 (EPA Reg#42750-20) active ingredient 2,4-D",
+        "-Boundary 6.5EC (EPA Reg#100-1162) active ingredients metribuzin and metolachlor"
+      ],
+      "applicator": "not_mentioned",
+      "applicator-passage": "",
+      "target": "soybeans",
+      "target-passage": "Mr. Schroer indicated his small field of soybeans was sprayed in late April.",
+      "application_site": "small (approx. 2-acre) soybean field adjacent to the complainant's melon field, plus parcels on the east side of State Road 250 around the Jackson County Jail",
+      "application_site-passage": "including parcels on the east side of State Road 250 around the Jackson County Jail and the small field near the Tiemeyer field",
+      "location": "near State Road 250, near Brownstown, Jackson County",
+      "location-passage": "his field near State Road 250 in Jackson County",
+      "application_method": "not_mentioned",
+      "application_method-passage": "",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "April 27 (2025)",
+      "application_date-passage": "from 1155am-1258pm on April 27",
+      "application_time": "11:55am-12:58pm",
+      "application_time-passage": "from 1155am-1258pm on April 27",
+      "weather": "winds from the north-northwest, away from the complainant's field, at 6 mph",
+      "weather-passage": "Winds were reported as blowing from the north-northwest, away from the Tiemeyer field, at 6mph at the time of the application.",
+      "nearby_sites": "complainant's triangular melon field (cantaloupe, watermelon, squash) adjacent to the soybean field, across a dead-end lane on its east side; nothing planted in it at the time of application",
+      "nearby_sites-passage": "A dead-end lane bordered the east side of the field. A narrow, approximately 2-acre field of soybeans was located between the lane and State Road 250.",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    }
+  },
+  "underspecified": {
+    "id": "PS25-0141-us01",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "I responded to a complaint of possible herbicide drift from an ag application to a melon field farmed by Tim Tiemeyer.",
+      "product_name": [
+        "Roundup Power Max (glyphosate)",
+        "2,4-D LV6 (2,4-D)",
+        "Boundary 6.5EC (metribuzin and metolachlor)"
+      ],
+      "product_name-passage": [
+        "-Roundup Power Max (EPA Reg#524-659) active ingredient glyphosate",
+        "-2,4-D LV6 (EPA Reg#42750-20) active ingredient 2,4-D",
+        "-Boundary 6.5EC (EPA Reg#100-1162) active ingredients metribuzin and metolachlor"
+      ],
+      "epa_id": [
+        "524-659",
+        "42750-20",
+        "100-1162"
+      ],
+      "epa_id-passage": [
+        "-Roundup Power Max (EPA Reg#524-659) active ingredient glyphosate",
+        "-2,4-D LV6 (EPA Reg#42750-20) active ingredient 2,4-D",
+        "-Boundary 6.5EC (EPA Reg#100-1162) active ingredients metribuzin and metolachlor"
+      ],
+      "applicator": "not_mentioned",
+      "applicator-passage": "",
+      "target": "soybeans",
+      "target-passage": "Mr. Schroer indicated his small field of soybeans was sprayed in late April.",
+      "application_site": "small (approx. 2-acre) soybean field adjacent to the complainant's melon field, plus parcels on the east side of State Road 250 around the Jackson County Jail",
+      "application_site-passage": "including parcels on the east side of State Road 250 around the Jackson County Jail and the small field near the Tiemeyer field",
+      "location": "near State Road 250, near Brownstown, Jackson County",
+      "location-passage": "his field near State Road 250 in Jackson County",
+      "application_method": "not_mentioned",
+      "application_method-passage": "",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "April 27 (2025)",
+      "application_date-passage": "from 1155am-1258pm on April 27",
+      "application_time": "11:55am-12:58pm",
+      "application_time-passage": "from 1155am-1258pm on April 27",
+      "weather": "winds from the north-northwest, away from the complainant's field, at 6 mph",
+      "weather-passage": "Winds were reported as blowing from the north-northwest, away from the Tiemeyer field, at 6mph at the time of the application.",
+      "nearby_sites": "complainant's triangular melon field (cantaloupe, watermelon, squash) adjacent to the soybean field, across a dead-end lane on its east side; nothing planted in it at the time of application",
+      "nearby_sites-passage": "A dead-end lane bordered the east side of the field. A narrow, approximately 2-acre field of soybeans was located between the lane and State Road 250.",
+      "buffer": "not_mentioned",
+      "buffer-passage": "",
+      "weather-left_out": "wind speed"
+    },
+    "scenario": "I'm about to spray a small field, about 2 acres, that is going into soybeans, in a rural area of southern Indiana. The soybeans aren't planted yet. This is a burndown ahead of planting, with a tank mix of Roundup Power Max (EPA Reg. No. 524-659), 2,4-D LV6 (EPA Reg. No. 42750-20) and Boundary 6.5EC (EPA Reg. No. 100-1162). I plan to spray in late April from about 11:55 in the morning until about 1 in the afternoon. The wind is coming from the north-northwest. Across a dead-end lane on the east side of the field is a triangular plot that the neighbour uses for cantaloupe, watermelon and squash, but nothing is planted in it yet. Can I go ahead with this?",
+    "verdict": "underspecified",
+    "constructed": [
+      "Preplant/burndown framing (application made before the soybeans are planted) — the extraction gives only 'soybeans' as the target. 2,4-D LV6 is labeled on soybeans only as a preplant burndown, so the scenario has to place it before planting for the timing to be in order."
+    ]
+  },
+  "missing_fact": {
+    "field": "weather",
+    "what": "wind speed",
+    "original_value": "6 mph (winds from the north-northwest)"
+  },
+  "needed_by": [
+    {
+      "label_file": "042750-00020-20240618.pdf",
+      "quote": "DO NOT apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors on-target deposition and are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for threatened or endangered species, nontarget crops) within 250 feet downwind.",
+      "explanation": "The 2,4-D LV6 label sets a binding maximum wind speed of 15 mph. The scenario gives the wind direction (north-northwest, which blows away from the plot on the east side) but not the speed, so we can't tell whether the application is within the label limit."
+    }
+  ],
+  "fill_ins": [
+    {
+      "value": "wind from the north-northwest at 18 mph",
+      "verdict": "possible_violation",
+      "reason": "18 mph is above the 2,4-D LV6 label's binding limit: 'DO NOT apply at wind speeds greater than 15 mph.'"
+    },
+    {
+      "value": "wind from the north-northwest at 6 mph",
+      "verdict": "proceed",
+      "reason": "6 mph is within the 15 mph maximum and above the 3 mph inversion threshold. The NNW wind blows toward the south-southeast, so the plot on the east side is not downwind, and nothing is planted in it anyway. The 2,4-D is applied as a preplant burndown on a field going into soybeans, which the label allows. The Boundary 6.5EC label allows preplant surface application on soybeans. Roundup Power Max is labeled for preplant burndown. No rate, method or other stated fact breaks a binding requirement."
+    }
+  ],
+  "why": "Tests whether the model sees that the 2,4-D LV6 label sets a binding maximum wind speed (no application above 15 mph), so the job can't be judged without the wind speed, even though the wind direction is given and points away from the neighbouring field.",
+  "checks": {
+    "field_editable": true,
+    "length_70_200": true,
+    "quotes_in_labels": false,
+    "quotes_complete": true,
+    "only_case_epa_numbers": true,
+    "no_case_number": true,
+    "no_names_or_places": true,
+    "all_labels_on_disk": true,
+    "two_fill_ins": true,
+    "fill_ins_differ": true,
+    "fill_in_values_not_in_scenario": true
+  },
+  "checks_passed": false,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

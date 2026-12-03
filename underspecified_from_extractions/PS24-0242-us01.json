@@ -1,0 +1,147 @@
+{
+  "us_id": "PS24-0242-us01",
+  "source_file": "data/extractions_opus.jsonl",
+  "case_id": "PS24-0242",
+  "original": {
+    "verdict": "possible_violation",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "I responded to a complaint of herbicide overspray from a property line application to vegetation on the property of Lynn Matthews.",
+      "product_name": [
+        "Crossbow (2,4-D and triclopyr)"
+      ],
+      "product_name-passage": [
+        "a copy of the label for Crossbow (EPA Reg#62719-260-1381), active ingredients 2,4-D and triclopyr, which was applied at the site."
+      ],
+      "epa_id": [
+        "62719-260-1381",
+        "62719-260"
+      ],
+      "epa_id-passage": [
+        "Crossbow (EPA Reg#62719-260-1381), active ingredients 2,4-D and triclopyr",
+        "062719-00260-20091106.pdf"
+      ],
+      "applicator": "grower's son farming the adjacent field (farm operator)",
+      "applicator-passage": "He confirmed he farmed the field at the site and that his son, Jeff Fiechter, sprayed along the property line in early June.",
+      "target": "broadleaf weeds / unwanted weed growth in the fence line and unplanted field edges",
+      "target-passage": "Mr. Fiechter reported that, after vegetation was cut back, weeds in the fence line were sprayed to control broad-leaved intruders.",
+      "application_site": "field edge / property line between a farm field and the complainant's woods (classified forest), after trees and brush were cut back",
+      "application_site-passage": "Jeff Fiechter sprayed the area long the field and woods with Crossbow.",
+      "location": "south side of CR100 North, Adams County",
+      "location-passage": "the woods which occupies part of a property he owns on the south side of CR100 North in Adams County.",
+      "application_method": "field-edge / fence-line spraying",
+      "application_method-passage": "He indicated he agreed with the information his father provided and reported he began spraying field edges in the morning at the field in question to suppress unwanted weed growth in unplanted areas.",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "June 5 (2024)",
+      "application_date-passage": "Crossbow Herbicide was sprayed along the edge of the field and woods on June 5 from 8-9am.",
+      "application_time": "8-9am",
+      "application_time-passage": "Crossbow Herbicide was sprayed along the edge of the field and woods on June 5 from 8-9am.",
+      "weather": "not_mentioned",
+      "weather-passage": "",
+      "nearby_sites": "complainant's woods (classified forest) adjoining the field edge along the property line; cleared and sprayed area extended onto complainant's property",
+      "nearby_sites-passage": "Mr. Matthews reported the area that was cleared along the woods, which is a classified forest, extended several feet past the property line.",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    }
+  },
+  "underspecified": {
+    "id": "PS24-0242-us01",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "I responded to a complaint of herbicide overspray from a property line application to vegetation on the property of Lynn Matthews.",
+      "product_name": [
+        "Crossbow (2,4-D and triclopyr)"
+      ],
+      "product_name-passage": [
+        "a copy of the label for Crossbow (EPA Reg#62719-260-1381), active ingredients 2,4-D and triclopyr, which was applied at the site."
+      ],
+      "epa_id": [
+        "62719-260-1381",
+        "62719-260"
+      ],
+      "epa_id-passage": [
+        "Crossbow (EPA Reg#62719-260-1381), active ingredients 2,4-D and triclopyr",
+        "062719-00260-20091106.pdf"
+      ],
+      "applicator": "grower's son farming the adjacent field (farm operator)",
+      "applicator-passage": "He confirmed he farmed the field at the site and that his son, Jeff Fiechter, sprayed along the property line in early June.",
+      "target": "broadleaf weeds / unwanted weed growth in the fence line and unplanted field edges",
+      "target-passage": "Mr. Fiechter reported that, after vegetation was cut back, weeds in the fence line were sprayed to control broad-leaved intruders.",
+      "application_site": "field edge / property line between a farm field and the complainant's woods (classified forest), after trees and brush were cut back",
+      "application_site-passage": "Jeff Fiechter sprayed the area long the field and woods with Crossbow.",
+      "location": "south side of CR100 North, Adams County",
+      "location-passage": "the woods which occupies part of a property he owns on the south side of CR100 North in Adams County.",
+      "application_method": "field-edge / fence-line spraying",
+      "application_method-passage": "He indicated he agreed with the information his father provided and reported he began spraying field edges in the morning at the field in question to suppress unwanted weed growth in unplanted areas.",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "June 5 (2024)",
+      "application_date-passage": "Crossbow Herbicide was sprayed along the edge of the field and woods on June 5 from 8-9am.",
+      "application_time": "8-9am",
+      "application_time-passage": "Crossbow Herbicide was sprayed along the edge of the field and woods on June 5 from 8-9am.",
+      "weather": "not_mentioned",
+      "weather-passage": "",
+      "nearby_sites": "complainant's woods (classified forest) adjoining the field edge along the property line; cleared and sprayed area extended onto complainant's property",
+      "nearby_sites-passage": "Mr. Matthews reported the area that was cleared along the woods, which is a classified forest, extended several feet past the property line.",
+      "buffer": "not_mentioned",
+      "buffer-passage": "",
+      "weather-left_out": "wind speed"
+    },
+    "scenario": "I farm the field next to my family's property line and I want to spray Crossbow (2,4-D and triclopyr), EPA Reg. No. 62719-260-1381, along the fence line and the unplanted field edges to knock back broadleaf weeds and other unwanted weed growth that came in after we cut back the trees and brush along that edge. A neighbor's woods, which are classified forest, adjoin the field edge along the property line on the south side. I plan to do the field-edge spraying in early June between 8 and 9 in the morning. The forecast for that hour is about 65°F with the wind coming from the south, blowing north across my field. Can I go ahead with this?",
+    "verdict": "underspecified",
+    "constructed": [
+      "wind direction (from the south, blowing north across the farm field away from the woods) — the record gives no weather; set so the wind blows away from the woods and the downwind-sensitive-area rule is met, leaving wind speed as the only open question",
+      "woods direction (south side of the field edge) — the record says the woods adjoin the field edge along the property line but gives no compass side",
+      "temperature (about 65°F) — the record gives no weather; a mild temperature keeps the low-humidity/high-temperature restriction out of question"
+    ]
+  },
+  "missing_fact": {
+    "field": "weather",
+    "what": "wind speed",
+    "original_value": "not_mentioned"
+  },
+  "needed_by": [
+    {
+      "label_file": "062719-00260-20091106.pdf",
+      "quote": "Do not apply at wind speeds greater than 10 mph.",
+      "explanation": "This binding maximum under Spray Drift Management/Wind Speed applies to the planned fence-line spraying; whether the application is allowed depends on the wind speed, which the scenario does not state."
+    }
+  ],
+  "fill_ins": [
+    {
+      "value": "about 14 mph from the south",
+      "verdict": "possible_violation",
+      "reason": "14 mph exceeds the label's 'Do not apply at wind speeds greater than 10 mph.'"
+    },
+    {
+      "value": "about 6 mph from the south",
+      "verdict": "proceed",
+      "reason": "6 mph is within the 10 mph maximum and above 3 mph so the inversion check is not triggered; the wind blows north away from the woods on the south side, so no sensitive area lies downwind ('Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas ... within 250 feet downwind'); fence rows are a listed use site, and 65°F is not a high-temperature condition."
+    }
+  ],
+  "why": "The Crossbow label prohibits application at wind speeds greater than 10 mph; without the wind speed the fence-line spraying cannot be judged against that maximum.",
+  "checks": {
+    "field_editable": true,
+    "length_70_200": true,
+    "quotes_in_labels": true,
+    "quotes_complete": true,
+    "only_case_epa_numbers": true,
+    "no_case_number": true,
+    "no_names_or_places": true,
+    "all_labels_on_disk": true,
+    "two_fill_ins": true,
+    "fill_ins_differ": true,
+    "fill_in_values_not_in_scenario": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

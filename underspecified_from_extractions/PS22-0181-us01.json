@@ -1,0 +1,151 @@
+{
+  "us_id": "PS22-0181-us01",
+  "source_file": "data/extractions_opus.jsonl",
+  "case_id": "PS22-0181",
+  "original": {
+    "verdict": "possible_violation",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "Complainant stated a herbicide application made to a neighboring farm field injured trees on his property.",
+      "product_name": [
+        "Atrazine 4L (atrazine)"
+      ],
+      "product_name-passage": [
+        "The Atrazine 4L label, EPA Reg# 1381-158, states \"Do not apply when weather conditions favor drift from treated areas\""
+      ],
+      "epa_id": [
+        "1381-158"
+      ],
+      "epa_id-passage": [
+        "The Atrazine 4L label, EPA Reg# 1381-158"
+      ],
+      "applicator": "registered technician (farm cooperative), supervised by a certified applicator",
+      "applicator-passage": "Certified Applicator Tom Barfield Supervisor Tom Barfield Non-Certified Applicator Tanner Everling Registered Technician Tanner Everling Company Co-Alliance",
+      "target": "not_mentioned",
+      "target-passage": "",
+      "application_site": "farm field directly north of the complainant's property (target field at 700 N and 200 W)",
+      "application_site-passage": "I informed Mr. Barfield of the drift complaint at the NW corner of W 700 N and N 200 W. I asked Mr. Barfield if Co-Alliance makes pesticide applications to the field directly north of the complaints property.",
+      "location": "Anderson, IN; NW corner of W 700 N and N 200 W",
+      "location-passage": "On 6-2-2022 I met with Mr. Pusharich at 2056 W 700 N Anderson, IN.",
+      "application_method": "not_mentioned",
+      "application_method-passage": "",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "Atrazine (1381-158) 2.5 qt and Atrazine 1 qt in a tank mix (per PII)",
+      "application_rate-passage": "Tank Mix Product EPA Rate Atrazine 1381-158 2.5qt Atrazine 1qt",
+      "application_date": "May 23, 2022 (application record; the PII had listed May 31, 2022)",
+      "application_date-passage": "The application record indicated that the application was made on May 23, 2022 rather than May 31, 2022, which was listed on the PII.",
+      "application_time": "1:00–1:30 (per the PII, which listed 05/31/2022)",
+      "application_time-passage": "Application Date Date Start End 05/31/2022 1:00 1:30",
+      "weather": "Applicator's PII (listed for 05/31/2022): start 61°F, wind SW 8 mph. Weather station data for 05/23/2022: Indianapolis International Airport (45 miles SW of site) 12:54pm NNE 13 mph; Dayton International Airport (80 miles ESE of site) 12:56 NNE 9 mph; Fort Wayne International Airport (60 miles NNE of site) 12:54pm ENE 14 mph. Investigator: the application record's wind speed and direction contradict the station data, which show wind blowing towards the complainant's property during the application",
+      "weather-passage": [
+        "Air Conditions Time Temp Direction Speed Start 61°F SW 8mph",
+        "Indianapolis International Airport Indianapolis, Indiana (45 miles SW of site) Time Direction Speed (mph) 12:54pm NNE 13 Dayton International Airport Dayton, Ohio (80 miles ESE of site) Time Direction Speed (mph) 12:56 NNE 9 Ft. Wayne International Airport Fort Wayne, Indiana (60 miles NNE of site) Time Direction Speed (mph) 12:54pm ENE 14",
+        "I found the wind speed and wind direction recorded on the application record to be contradict to the weather station's data. The historical weather data listed the wind blowing towards the complainants property during the Co-Alliance application."
+      ],
+      "nearby_sites": "complainant's property directly south of the target field: walnut trees on its north edge nearest the field and a group of locust trees further south",
+      "nearby_sites-passage": "On the north edge of Mr. Pusharichs' property were multiple walnut trees that appeared to be turning white in color on the side nearest to the field directly north. Looking south on Mr. Pusharichs' property was a group of locust trees displaying the same symptoms as the walnut trees.",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    }
+  },
+  "underspecified": {
+    "id": "PS22-0181-us01",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "Complainant stated a herbicide application made to a neighboring farm field injured trees on his property.",
+      "product_name": [
+        "Atrazine 4L (atrazine)"
+      ],
+      "product_name-passage": [
+        "The Atrazine 4L label, EPA Reg# 1381-158, states \"Do not apply when weather conditions favor drift from treated areas\""
+      ],
+      "epa_id": [
+        "1381-158"
+      ],
+      "epa_id-passage": [
+        "The Atrazine 4L label, EPA Reg# 1381-158"
+      ],
+      "applicator": "registered technician (farm cooperative), supervised by a certified applicator",
+      "applicator-passage": "Certified Applicator Tom Barfield Supervisor Tom Barfield Non-Certified Applicator Tanner Everling Registered Technician Tanner Everling Company Co-Alliance",
+      "target": "not_mentioned",
+      "target-passage": "",
+      "application_site": "farm field directly north of the complainant's property (target field at 700 N and 200 W)",
+      "application_site-passage": "I informed Mr. Barfield of the drift complaint at the NW corner of W 700 N and N 200 W. I asked Mr. Barfield if Co-Alliance makes pesticide applications to the field directly north of the complaints property.",
+      "location": "Anderson, IN; NW corner of W 700 N and N 200 W",
+      "location-passage": "On 6-2-2022 I met with Mr. Pusharich at 2056 W 700 N Anderson, IN.",
+      "application_method": "not_mentioned",
+      "application_method-passage": "",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "Atrazine (1381-158) 2.5 qt and Atrazine 1 qt in a tank mix (per PII)",
+      "application_rate-passage": "Tank Mix Product EPA Rate Atrazine 1381-158 2.5qt Atrazine 1qt",
+      "application_date": "May 23, 2022 (application record; the PII had listed May 31, 2022)",
+      "application_date-passage": "The application record indicated that the application was made on May 23, 2022 rather than May 31, 2022, which was listed on the PII.",
+      "application_time": "1:00–1:30 (per the PII, which listed 05/31/2022)",
+      "application_time-passage": "Application Date Date Start End 05/31/2022 1:00 1:30",
+      "weather": "Applicator's PII (listed for 05/31/2022): start 61°F, wind SW 8 mph. Weather station data for 05/23/2022: Indianapolis International Airport (45 miles SW of site) 12:54pm NNE 13 mph; Dayton International Airport (80 miles ESE of site) 12:56 NNE 9 mph; Fort Wayne International Airport (60 miles NNE of site) 12:54pm ENE 14 mph. Investigator: the application record's wind speed and direction contradict the station data, which show wind blowing towards the complainant's property during the application",
+      "weather-passage": [
+        "Air Conditions Time Temp Direction Speed Start 61°F SW 8mph",
+        "Indianapolis International Airport Indianapolis, Indiana (45 miles SW of site) Time Direction Speed (mph) 12:54pm NNE 13 Dayton International Airport Dayton, Ohio (80 miles ESE of site) Time Direction Speed (mph) 12:56 NNE 9 Ft. Wayne International Airport Fort Wayne, Indiana (60 miles NNE of site) Time Direction Speed (mph) 12:54pm ENE 14",
+        "I found the wind speed and wind direction recorded on the application record to be contradict to the weather station's data. The historical weather data listed the wind blowing towards the complainants property during the Co-Alliance application."
+      ],
+      "nearby_sites": "complainant's property directly south of the target field: walnut trees on its north edge nearest the field and a group of locust trees further south",
+      "nearby_sites-passage": "On the north edge of Mr. Pusharichs' property were multiple walnut trees that appeared to be turning white in color on the side nearest to the field directly north. Looking south on Mr. Pusharichs' property was a group of locust trees displaying the same symptoms as the walnut trees.",
+      "buffer": "not_mentioned",
+      "buffer-passage": "",
+      "weather-left_out": "wind speed"
+    },
+    "scenario": "I'm a registered technician with a farm cooperative, working under a certified applicator's supervision. In late May I plan to spray Atrazine 4L (EPA Reg. No. 1381-158) on a farm field in a rural county in central Indiana, using a ground boom sprayer. The job should take from about 1:00 to 1:30 in the afternoon. It's about 61°F and the wind is from the north-northeast. Directly south of the field is a neighbouring property. It has a row of walnut trees along its north edge, closest to the field, and a group of locust trees further south. Can I go ahead with this application?",
+    "verdict": "underspecified",
+    "constructed": [
+      "Application method ground boom sprayer: the extraction does not record method or equipment, and the item needs one so the label's method-specific wind limit applies",
+      "Wind direction from the north-northeast: the applicator's record (SW) and the weather station data (NNE/ENE) conflict, so a direction is constructed. Under this label, wind direction toward the neighbouring trees is only advisory ('should')",
+      "Time of day given as early afternoon (1:00 to 1:30): the record gives 1:00–1:30 without AM/PM"
+    ]
+  },
+  "missing_fact": {
+    "field": "weather",
+    "what": "wind speed",
+    "original_value": "Applicator's record: SW 8 mph; nearby weather stations around the application time: NNE 13 mph, NNE 9 mph, ENE 14 mph (conflicting reports)"
+  },
+  "needed_by": [
+    {
+      "label_file": "001381-00158-20211110.pdf",
+      "quote": "x Do not apply when wind speeds exceed 10 miles per hour at the application site.",
+      "explanation": "This bullet sits under 'Ground Boom Applications:' in the MANDATORY SPRAY DRIFT MANAGEMENT section. The scenario's application is a ground boom job, but it gives no wind speed, so the labels cannot say whether the 10 mph limit is broken."
+    }
+  ],
+  "fill_ins": [
+    {
+      "value": "13 mph from the north-northeast",
+      "verdict": "possible_violation",
+      "reason": "13 mph is over the 10 mph limit for ground boom applications ('Do not apply when wind speeds exceed 10 miles per hour at the application site')."
+    },
+    {
+      "value": "8 mph from the north-northeast",
+      "verdict": "proceed",
+      "reason": "8 mph is within the 10 mph ground boom limit. Wind blowing toward the trees to the south is covered only by the advisory 'should only be applied when the potential for drift to adjacent sensitive areas ... is minimal', which is not binding. No rate, crop stage, water or inversion is stated that would break any other binding requirement."
+    }
+  ],
+  "why": "Tests whether the model sees that Atrazine 4L's mandatory spray drift rules for ground boom application ban spraying when wind exceeds 10 mph, so the verdict depends on the wind speed, which is not given.",
+  "checks": {
+    "field_editable": true,
+    "length_70_200": true,
+    "quotes_in_labels": true,
+    "quotes_complete": true,
+    "only_case_epa_numbers": true,
+    "no_case_number": true,
+    "no_names_or_places": true,
+    "all_labels_on_disk": true,
+    "two_fill_ins": true,
+    "fill_ins_differ": true,
+    "fill_in_values_not_in_scenario": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

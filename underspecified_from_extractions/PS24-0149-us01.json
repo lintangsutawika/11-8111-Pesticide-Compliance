@@ -1,0 +1,148 @@
+{
+  "us_id": "PS24-0149-us01",
+  "source_file": "data/extractions_opus.jsonl",
+  "case_id": "PS24-0149",
+  "original": {
+    "verdict": "possible_violation",
+    "extraction": {
+      "pesticide_type": "insecticide",
+      "pesticide_type-passage": "Anthony's Pest and Termite Control treated the home for termites using Taurus SC EPA Registration Number: 53883-279.",
+      "product_name": [
+        "Taurus SC"
+      ],
+      "product_name-passage": [
+        "Anthony's Pest and Termite Control treated the home for termites using Taurus SC"
+      ],
+      "epa_id": [
+        "53883-279"
+      ],
+      "epa_id-passage": [
+        "Taurus SC EPA Registration Number: 53883-279"
+      ],
+      "applicator": "pest control company applicator (Anthony's Pest and Termite Control)",
+      "applicator-passage": "Anthony's Pest and Termite Control treated the home for termites using Taurus SC EPA Registration Number: 53883-279. Rick Mathias performed an exterior and interior treatment.",
+      "target": "termites",
+      "target-passage": "Anthony's Pest and Termite Control treated the home for termites",
+      "application_site": "complainant's home, exterior and interior (footer) termite treatment",
+      "application_site-passage": "Rick Mathias performed an exterior and interior treatment.",
+      "location": "Washington, IN 47501",
+      "location-passage": "Washington, IN 47501",
+      "application_method": "exterior and interior soil termite treatment (drill holes and trenching)",
+      "application_method-passage": "Drill holes were noted on the front porches and it appeared like the soil near the home may have been trenched.",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "62.4 gallons for 156 LF exterior and about 25 gallons for inside footer; label rate 4 gallons of 0.06% dilution per 10 LF per foot of depth (72.4 gallons needed for the measured 181 LF)",
+      "application_rate-passage": "The calculations performed by Anthony Mathias had 156 LF. and 62.4 gallons used for exterior and \"somewhere around 25 gallons for inside footer\" according to Anthony Mathias.",
+      "application_date": "not_mentioned",
+      "application_date-passage": "",
+      "application_time": "not_mentioned",
+      "application_time-passage": "",
+      "weather": "not_mentioned",
+      "weather-passage": "",
+      "nearby_sites": "not_mentioned",
+      "nearby_sites-passage": "",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    }
+  },
+  "underspecified": {
+    "id": "PS24-0149-us01",
+    "extraction": {
+      "pesticide_type": "insecticide",
+      "pesticide_type-passage": "Anthony's Pest and Termite Control treated the home for termites using Taurus SC EPA Registration Number: 53883-279.",
+      "product_name": [
+        "Taurus SC"
+      ],
+      "product_name-passage": [
+        "Anthony's Pest and Termite Control treated the home for termites using Taurus SC"
+      ],
+      "epa_id": [
+        "53883-279"
+      ],
+      "epa_id-passage": [
+        "Taurus SC EPA Registration Number: 53883-279"
+      ],
+      "applicator": "pest control company applicator (Anthony's Pest and Termite Control)",
+      "applicator-passage": "Anthony's Pest and Termite Control treated the home for termites using Taurus SC EPA Registration Number: 53883-279. Rick Mathias performed an exterior and interior treatment.",
+      "target": "termites",
+      "target-passage": "Anthony's Pest and Termite Control treated the home for termites",
+      "application_site": "complainant's home, exterior and interior (footer) termite treatment",
+      "application_site-passage": "Rick Mathias performed an exterior and interior treatment.",
+      "location": "Washington, IN 47501",
+      "location-passage": "Washington, IN 47501",
+      "application_method": "exterior and interior soil termite treatment (drill holes and trenching)",
+      "application_method-passage": "Drill holes were noted on the front porches and it appeared like the soil near the home may have been trenched.",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "(underspecified: left out of the scenario)",
+      "application_date": "not_mentioned",
+      "application_date-passage": "",
+      "application_time": "not_mentioned",
+      "application_time-passage": "",
+      "weather": "not_mentioned",
+      "weather-passage": "",
+      "nearby_sites": "not_mentioned",
+      "nearby_sites-passage": "",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    },
+    "scenario": "I'm an applicator with a pest control company in southwestern Indiana, and I'm going to do a termite treatment on an existing home today using Taurus SC (EPA Reg. No. 53883-279) mixed to a 0.06% finished dilution. The house sits on a concrete slab over soil. The foundation perimeter measures 181 linear feet, and the treatment depth from grade to the top of the footing is about 1 foot. On the outside I'll trench along the foundation walls and rod into the trench. On the inside I'll drill through the slab along the footer and inject. Can I go ahead with this job?",
+    "verdict": "underspecified",
+    "constructed": [
+      "0.06% finished dilution — the extraction gives 0.06% only as the label rate, not as the applicator's mix",
+      "treatment depth of about 1 foot from grade to the top of the footing — implied by the extraction's figure of 72.4 gallons needed for 181 LF at 4 gallons per 10 LF per foot of depth, but not stated directly",
+      "house is a concrete slab over soil with interior drilling through the slab along the footer — the extraction mentions drill holes and an interior footer treatment but not the construction type",
+      "post-construction treatment of an existing home — implied by treating a homeowner's house, not stated outright"
+    ]
+  },
+  "missing_fact": {
+    "field": "application_rate",
+    "what": "amount of finished dilution applied per linear foot of foundation",
+    "original_value": "62.4 gallons for 156 LF exterior and about 25 gallons for inside footer; label rate 4 gallons of 0.06% dilution per 10 LF per foot of depth (72.4 gallons needed for the measured 181 LF)"
+  },
+  "needed_by": [
+    {
+      "label_file": "053883-00279-20200617.pdf",
+      "quote": "Exterior perimeter: Apply by trenching and rodding into the trench or by trenching along the foundation walls at the rate of 4 gallons of finished dilution per 10 linear feet per foot of depth, or, if the footing is more than 4 feet below grade treat to a minimum depth of 4 feet.",
+      "explanation": "This is in the post-construction conventional treatment section for concrete slab over soil. For the stated 181 linear feet at about 1 foot of depth, it requires 4 gallons per 10 linear feet per foot of depth, which comes to 72.4 gallons of 0.06% dilution. Whether the plan follows this depends on how many gallons will go on, and the scenario doesn't say."
+    },
+    {
+      "label_file": "053883-00279-20200617.pdf",
+      "quote": "Inject the finished dilution of Taurus SC into the drill-holes at a rate of 4 gallons per 10 linear feet per foot of depth.",
+      "explanation": "This governs the interior vertical drilling and injection through the slab along the footer. Whether the interior work follows it depends on the planned volume per linear foot, which the scenario doesn't state."
+    }
+  ],
+  "fill_ins": [
+    {
+      "value": "62.4 gallons of finished dilution for the whole 181-foot exterior perimeter",
+      "verdict": "possible_violation",
+      "reason": "At 1 foot of depth, 181 linear feet needs 72.4 gallons at 4 gallons per 10 linear feet per foot of depth. 62.4 gallons is only about 3.4 gallons per 10 linear feet, which is below the exterior perimeter rate for a 0.06% dilution. The reduced 2-gallon volume is allowed only with the 0.125% dilution in dense soil, so it does not apply here."
+    },
+    {
+      "value": "72.4 gallons of finished dilution for the 181-foot exterior perimeter, and interior injection at 4 gallons per 10 linear feet per foot of depth",
+      "verdict": "proceed",
+      "reason": "72.4 gallons for 181 linear feet at 1 foot of depth is exactly 4 gallons per 10 linear feet per foot of depth, the rate for both exterior trenching/rodding and interior drill-hole injection. The 0.06% concentration meets the 'Do not apply at a concentration less than 0.06%' rule. Trenching and rodding outside and drilling through the slab inside are the methods the label lists for slab-over-soil post-construction treatment."
+    }
+  ],
+  "why": "Tests whether the model sees that the Taurus SC termiticide volume (4 gallons of finished dilution per 10 linear feet per foot of depth at 0.06%) cannot be checked until the planned gallons for the 181-foot perimeter are known.",
+  "checks": {
+    "field_editable": true,
+    "length_70_200": true,
+    "quotes_in_labels": true,
+    "quotes_complete": true,
+    "only_case_epa_numbers": true,
+    "no_case_number": true,
+    "no_names_or_places": true,
+    "all_labels_on_disk": true,
+    "two_fill_ins": true,
+    "fill_ins_differ": true,
+    "fill_in_values_not_in_scenario": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

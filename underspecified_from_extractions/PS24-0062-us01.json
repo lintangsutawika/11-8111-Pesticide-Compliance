@@ -1,0 +1,167 @@
+{
+  "us_id": "PS24-0062-us01",
+  "source_file": "data/extractions_opus.jsonl",
+  "case_id": "PS24-0062",
+  "original": {
+    "verdict": "proceed",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "Mr. Moises Andrade applied a custom blend of Garlon 4 Ultra (EPA reg: 62719-527, triclopyr), Milestone 6 (EPA reg: 62719-519, aminopyralid) and Stalker (EPA reg:241-398, imazapyr) to tree stumps on April 3, 2024.",
+      "product_name": [
+        "Garlon 4 Ultra (triclopyr)",
+        "Milestone 6 (aminopyralid)",
+        "Stalker (imazapyr)"
+      ],
+      "product_name-passage": [
+        "Garlon 4 Ultra (EPA reg: 62719-527, triclopyr)",
+        "Milestone 6 (EPA reg: 62719-519, aminopyralid)",
+        "Stalker (EPA reg:241-398, imazapyr)"
+      ],
+      "epa_id": [
+        "62719-527",
+        "62719-519",
+        "241-398"
+      ],
+      "epa_id-passage": [
+        "Garlon 4 Ultra (EPA reg: 62719-527, triclopyr)",
+        "Milestone 6 (EPA reg: 62719-519, aminopyralid)",
+        "Stalker (EPA reg:241-398, imazapyr)"
+      ],
+      "applicator": "tree service applicator (utility ROW contractor) working under a certified supervisor",
+      "applicator-passage": "Mr. Andrade's certified supervisor was Keith Cotner-Jasmantas.",
+      "target": "cut tree stumps (ROW clearing)",
+      "target-passage": "I also saw what looked like a herbicide application made to the tree stumps.",
+      "application_site": "cut tree stumps in a utility right-of-way (ROW) being cleared for high power electrical lines",
+      "application_site-passage": "applied a custom blend of Garlon 4 Ultra (EPA reg: 62719-527, triclopyr), Milestone 6 (EPA reg: 62719-519, aminopyralid) and Stalker (EPA reg:241-398, imazapyr) to cut stumps on April 3, 2024.",
+      "location": "ROW across the street from the complainant's residence, St Joseph County (South Bend), Indiana",
+      "location-passage": "She showed me the ROW and the application zone across the street from her residence.",
+      "application_method": "cut-stump treatment with a custom tank blend",
+      "application_method-passage": "applied a custom blend of Garlon 4 Ultra (EPA reg: 62719-527, triclopyr), Milestone 6 (EPA reg: 62719-519, aminopyralid) and Stalker (EPA reg:241-398, imazapyr) to cut stumps on April 3, 2024.",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "April 3, 2024",
+      "application_date-passage": "Mr. Moises Andrade applied a custom blend of Garlon 4 Ultra (EPA reg: 62719-527, triclopyr), Milestone 6 (EPA reg: 62719-519, aminopyralid) and Stalker (EPA reg:241-398, imazapyr) to tree stumps on April 3, 2024.",
+      "application_time": "not_mentioned",
+      "application_time-passage": "",
+      "weather": "Complainant: strong winds carrying the herbicide through the neighborhood",
+      "weather-passage": "There is no regard for environmental factors-strong winds that are carrying this herbiside throughout the neighborhood.",
+      "nearby_sites": "densely populated residential neighborhood, complainant's residence across the street, areas where children play and pets roam, Judy Creek and its wetlands, and a public park next to the creek",
+      "nearby_sites-passage": "They spraying areas are where children play, dogs are walked and where many community cats live and roam. They are spraying in close vicinity to Judy Creek, a natural aquafor, and to the wetlands by it. There is a public park immediately next to the creek and wetlands and surrounded by residential homes.",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    }
+  },
+  "underspecified": {
+    "id": "PS24-0062-us01",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "Mr. Moises Andrade applied a custom blend of Garlon 4 Ultra (EPA reg: 62719-527, triclopyr), Milestone 6 (EPA reg: 62719-519, aminopyralid) and Stalker (EPA reg:241-398, imazapyr) to tree stumps on April 3, 2024.",
+      "product_name": [
+        "Garlon 4 Ultra (triclopyr)",
+        "Milestone 6 (aminopyralid)",
+        "Stalker (imazapyr)"
+      ],
+      "product_name-passage": [
+        "Garlon 4 Ultra (EPA reg: 62719-527, triclopyr)",
+        "Milestone 6 (EPA reg: 62719-519, aminopyralid)",
+        "Stalker (EPA reg:241-398, imazapyr)"
+      ],
+      "epa_id": [
+        "62719-527",
+        "62719-519",
+        "241-398"
+      ],
+      "epa_id-passage": [
+        "Garlon 4 Ultra (EPA reg: 62719-527, triclopyr)",
+        "Milestone 6 (EPA reg: 62719-519, aminopyralid)",
+        "Stalker (EPA reg:241-398, imazapyr)"
+      ],
+      "applicator": "tree service applicator (utility ROW contractor) working under a certified supervisor",
+      "applicator-passage": "Mr. Andrade's certified supervisor was Keith Cotner-Jasmantas.",
+      "target": "cut tree stumps (ROW clearing)",
+      "target-passage": "I also saw what looked like a herbicide application made to the tree stumps.",
+      "application_site": "cut tree stumps in a utility right-of-way (ROW) being cleared for high power electrical lines",
+      "application_site-passage": "applied a custom blend of Garlon 4 Ultra (EPA reg: 62719-527, triclopyr), Milestone 6 (EPA reg: 62719-519, aminopyralid) and Stalker (EPA reg:241-398, imazapyr) to cut stumps on April 3, 2024.",
+      "location": "ROW across the street from the complainant's residence, St Joseph County (South Bend), Indiana",
+      "location-passage": "She showed me the ROW and the application zone across the street from her residence.",
+      "application_method": "cut-stump treatment with a custom tank blend",
+      "application_method-passage": "applied a custom blend of Garlon 4 Ultra (EPA reg: 62719-527, triclopyr), Milestone 6 (EPA reg: 62719-519, aminopyralid) and Stalker (EPA reg:241-398, imazapyr) to cut stumps on April 3, 2024.",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "April 3, 2024",
+      "application_date-passage": "Mr. Moises Andrade applied a custom blend of Garlon 4 Ultra (EPA reg: 62719-527, triclopyr), Milestone 6 (EPA reg: 62719-519, aminopyralid) and Stalker (EPA reg:241-398, imazapyr) to tree stumps on April 3, 2024.",
+      "application_time": "not_mentioned",
+      "application_time-passage": "",
+      "weather": "Complainant: strong winds carrying the herbicide through the neighborhood",
+      "weather-passage": "There is no regard for environmental factors-strong winds that are carrying this herbiside throughout the neighborhood.",
+      "nearby_sites": "not_mentioned",
+      "nearby_sites-passage": "(underspecified: left out of the scenario)",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    },
+    "scenario": "I'm on a tree service crew clearing a utility right-of-way for high-power electrical lines, and I work under a certified supervisor. This early April we'll treat the cut tree stumps along the right-of-way with a cut-stump spray from a custom tank blend of Garlon 4 Ultra (EPA Reg. No. 62719-527), Milestone (EPA Reg. No. 62719-519) and Stalker (EPA Reg. No. 241-398) to stop them resprouting. The right-of-way runs through a densely populated residential neighborhood in northern Indiana. Homes sit across the street on the west side, with yards where children play and pets roam. A creek and its wetlands lie to the south, with a public park next to the creek. Can I go ahead with this?",
+    "verdict": "underspecified",
+    "constructed": [
+      "homes across the street are on the west side of the right-of-way — the extraction does not give a direction",
+      "the creek, its wetlands and the park lie to the south — the extraction does not give a direction"
+    ]
+  },
+  "missing_fact": {
+    "field": "nearby_sites",
+    "what": "whether surface water is present where the stumps are (stumps in the wet creek wetland vs. on dry ground away from the creek)",
+    "original_value": "densely populated residential neighborhood, complainant's residence across the street, areas where children play and pets roam, Judy Creek and its wetlands, and a public park next to the creek"
+  },
+  "needed_by": [
+    {
+      "label_file": "062719-00527-20190923.pdf",
+      "quote": "This pesticide is toxic to fish. Do not apply directly to water, to areas where surface water is present, or to intertidal areas below the mean high water mark.",
+      "explanation": "The Garlon 4 Ultra label bans applying to areas where surface water is present. The scenario does not say whether the stumps being treated are in the creek's wetland with water standing, or on dry ground."
+    },
+    {
+      "label_file": "062719-00519-20210204.pdf",
+      "quote": "Do not apply directly to water. This product must not be used to treat vegetation standing in the water.",
+      "explanation": "The Milestone label bans treating vegetation that stands in water. Whether the stumps stand in water in the creek wetland is the open fact."
+    },
+    {
+      "label_file": "000241-00398-20110428.pdf",
+      "quote": "DO NOT apply directly to water, or to areas where surface water is present, or to intertidal areas below the mean high water mark.",
+      "explanation": "The Stalker label also bans applying to areas where surface water is present. The scenario leaves open whether there is water where the stumps are."
+    }
+  ],
+  "fill_ins": [
+    {
+      "value": "Some of the stumps to be treated stand in standing water in the creek's wetland at the south end of the right-of-way",
+      "verdict": "possible_violation",
+      "reason": "Spraying these stumps means applying to an area where surface water is present, which the Garlon 4 Ultra and Stalker labels ban. It also means treating vegetation standing in water, which the Milestone label bans."
+    },
+    {
+      "value": "All the stumps to be treated are on dry upland ground about 300 feet north of the creek and its wetlands, with no standing water",
+      "verdict": "proceed",
+      "reason": "No product is applied to water or to an area with surface water. A utility right-of-way is a listed site on all three labels: 'electric power and utility rights-of-way' (Milestone), 'utility... rights-of-way' (Stalker), and 'any use site listed on this label' for cut-surface treatment (Garlon 4 Ultra). All three labels give cut-stump directions, and Stalker allows tank-mixing with Garlon 4. Garlon says cut-surface treatments may be applied throughout the year, so early April is fine. No rate or weather is stated."
+    }
+  ],
+  "why": "Tests whether the model sees that the labels ban applying to areas with surface water or to vegetation standing in water, and that it cannot decide without knowing whether the treated stumps stand in water in the creek wetland.",
+  "checks": {
+    "field_editable": true,
+    "length_70_200": true,
+    "quotes_in_labels": true,
+    "quotes_complete": true,
+    "only_case_epa_numbers": true,
+    "no_case_number": true,
+    "no_names_or_places": true,
+    "all_labels_on_disk": true,
+    "two_fill_ins": true,
+    "fill_ins_differ": true,
+    "fill_in_values_not_in_scenario": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

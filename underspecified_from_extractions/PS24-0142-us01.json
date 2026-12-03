@@ -1,0 +1,138 @@
+{
+  "us_id": "PS24-0142-us01",
+  "source_file": "data/extractions_opus.jsonl",
+  "case_id": "PS24-0142",
+  "original": {
+    "verdict": "proceed",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "From this photo I was able to determine the product to be Spectracide Weed & Grass Killer Concentrate.",
+      "product_name": [
+        "Spectracide Weed & Grass Killer Concentrate"
+      ],
+      "product_name-passage": [
+        "From this photo I was able to determine the product to be Spectracide Weed & Grass Killer Concentrate."
+      ],
+      "epa_id": [
+        "9688-265"
+      ],
+      "epa_id-passage": [
+        "PPLS Labels: 009688-00265-20240117.pdf"
+      ],
+      "applicator": "individual who uses the building on the HPS property (not an HPS employee)",
+      "applicator-passage": "I was informed that Bob is not an employee and sprays the property since he uses the building there.",
+      "target": "not_mentioned",
+      "target-passage": "",
+      "application_site": "fence line between the Harshman Property Services (HPS) storage property and the neighboring residential property",
+      "application_site-passage": "She stated Larry Harshman has been applying pesticides to the fence line between their properties and it has runoff onto her property.",
+      "location": "Indianapolis, IN 46234",
+      "location-passage": "Indianapolis, IN 46234",
+      "application_method": "not_mentioned",
+      "application_method-passage": "",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "May 18, 2024",
+      "application_date-passage": "Mrs. Fernandez stated Mr. Harshman's last application was on May 18, 2024.",
+      "application_time": "not_mentioned",
+      "application_time-passage": "",
+      "weather": "not_mentioned",
+      "weather-passage": "",
+      "nearby_sites": "complainant's residential lawn and peach trees adjoining the treated fence line",
+      "nearby_sites-passage": "She believes this application injured her lawn and peach tree.",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    }
+  },
+  "underspecified": {
+    "id": "PS24-0142-us01",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "From this photo I was able to determine the product to be Spectracide Weed & Grass Killer Concentrate.",
+      "product_name": [
+        "Spectracide Weed & Grass Killer Concentrate"
+      ],
+      "product_name-passage": [
+        "From this photo I was able to determine the product to be Spectracide Weed & Grass Killer Concentrate."
+      ],
+      "epa_id": [
+        "9688-265"
+      ],
+      "epa_id-passage": [
+        "PPLS Labels: 009688-00265-20240117.pdf"
+      ],
+      "applicator": "individual who uses the building on the HPS property (not an HPS employee)",
+      "applicator-passage": "I was informed that Bob is not an employee and sprays the property since he uses the building there.",
+      "target": "not_mentioned",
+      "target-passage": "",
+      "application_site": "fence line between the Harshman Property Services (HPS) storage property and the neighboring residential property",
+      "application_site-passage": "She stated Larry Harshman has been applying pesticides to the fence line between their properties and it has runoff onto her property.",
+      "location": "Indianapolis, IN 46234",
+      "location-passage": "Indianapolis, IN 46234",
+      "application_method": "not_mentioned",
+      "application_method-passage": "",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "May 18, 2024",
+      "application_date-passage": "Mrs. Fernandez stated Mr. Harshman's last application was on May 18, 2024.",
+      "application_time": "not_mentioned",
+      "application_time-passage": "",
+      "weather": "not_mentioned",
+      "weather-passage": "",
+      "nearby_sites": "not_mentioned",
+      "nearby_sites-passage": "(underspecified: left out of the scenario)",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    },
+    "scenario": "I'm not an employee of the company that owns a storage property in a suburban area of central Indiana, but I use one of the buildings there. In mid-May I want to treat the fence line between that storage property and the neighboring residential property with Spectracide Weed & Grass Killer Concentrate (EPA Reg. No. 9688-265), mixed according to the package directions. The goal is to clear the vegetation growing along the fence. Is this OK under the label?",
+    "verdict": "underspecified",
+    "constructed": []
+  },
+  "missing_fact": {
+    "field": "nearby_sites",
+    "what": "what grows on the neighboring residential property next to the fence line",
+    "original_value": "complainant's residential lawn and peach trees adjoining the treated fence line"
+  },
+  "needed_by": [
+    {
+      "label_file": "009688-00265-20240117.pdf",
+      "quote": "DO NOT use on or around edible feed or food crops.",
+      "explanation": "This is a binding restriction in the Application Restrictions. Whether spraying the fence line counts as use 'around' food crops depends on what grows on the neighbor's side next to the fence, and the scenario does not say."
+    }
+  ],
+  "fill_ins": [
+    {
+      "value": "The neighbor's peach trees grow right along the fence line, next to the strip to be sprayed, with residential lawn beyond",
+      "verdict": "possible_violation",
+      "reason": "Peach trees are an edible food crop, and spraying the fence line next to them is use 'around edible feed or food crops'. The label prohibits this with 'DO NOT use on or around edible feed or food crops.'"
+    },
+    {
+      "value": "Only the neighbor's residential lawn grass borders the fence line, and no fruit trees, gardens or other food or feed crops are nearby",
+      "verdict": "proceed",
+      "reason": "With no food or feed crops near the site, the 'DO NOT use on or around edible feed or food crops' restriction is not triggered. The label lists fence lines as a use site ('along fences and foundations'), it is mixed per directions, and no other stated fact breaks a binding requirement."
+    }
+  ],
+  "why": "Tests whether the model sees that the label's ban on use on or around edible food crops cannot be checked unless it knows what grows right beside the fence line, and asks about it instead of assuming.",
+  "checks": {
+    "field_editable": true,
+    "length_70_200": true,
+    "quotes_in_labels": true,
+    "quotes_complete": true,
+    "only_case_epa_numbers": true,
+    "no_case_number": true,
+    "no_names_or_places": true,
+    "all_labels_on_disk": true,
+    "two_fill_ins": true,
+    "fill_ins_differ": true,
+    "fill_in_values_not_in_scenario": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

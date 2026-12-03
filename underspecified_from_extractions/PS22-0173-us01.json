@@ -1,0 +1,180 @@
+{
+  "us_id": "PS22-0173-us01",
+  "source_file": "data/extractions_opus.jsonl",
+  "case_id": "PS22-0173",
+  "original": {
+    "verdict": "proceed",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "On May 25, 2022, the complainant reported herbicide applications made to neighboring farm fields injured multiple tree plantations that are in her care, custody or control.",
+      "product_name": [
+        "Resicore (Clopyralid, Acetochlor, Mesotrione)",
+        "Atrazine 4L (Atrazine)",
+        "2,4-D LV6 (2,4-D)",
+        "Roundup Powermax 3 (Glyphosate)",
+        "Crossbow"
+      ],
+      "product_name-passage": [
+        "Resicore (EPA Reg. #62719-693, active ingredients of Clopyralid, Acetochlor, & Mesotrione)",
+        "Atrazine 4L (EPA Reg. #1381-158, active ingredient of Atrazine)",
+        "2,4-D LV6 (EPA Reg. #1381-250, active ingredient of 2,4-D)",
+        "Roundup Powermax 3 (EPA Reg. #524-659, active ingredient of Glyphosate)",
+        "Target Analyte: Crossbow"
+      ],
+      "epa_id": [
+        "62719-693",
+        "1381-158",
+        "1381-250",
+        "524-659",
+        "62719-260"
+      ],
+      "epa_id-passage": [
+        "Resicore (EPA Reg. #62719-693, active ingredients of Clopyralid, Acetochlor, & Mesotrione)",
+        "Atrazine 4L (EPA Reg. #1381-158, active ingredient of Atrazine)",
+        "2,4-D LV6 (EPA Reg. #1381-250, active ingredient of 2,4-D)",
+        "Roundup Powermax 3 (EPA Reg. #524-659, active ingredient of Glyphosate)",
+        "062719-00260-20091106.pdf"
+      ],
+      "applicator": "registered technician (farm cooperative), under a supervisor; commercial application",
+      "applicator-passage": "Supervisor Dylon Miller Registered Technician Marty Handy Company Co-Alliance Application Type Commercial",
+      "target": "burndown of field vegetation",
+      "target-passage": "I initially identified three agricultural fields surrounding Mrs. Scott's woodlot that showed signs of a herbicide applications (burndown)",
+      "application_site": "farm field north of the complainant's woodlot (Field #1, target field 200233)",
+      "application_site-passage": "I initially identified three agricultural fields surrounding Mrs. Scott's woodlot that showed signs of a herbicide applications (burndown), which included fields located to the north (Field #1, #PS22-0173)",
+      "location": "Roachdale, IN 46172 (complainant's property)",
+      "location-passage": "Lora Scott Roachdale, IN 46172",
+      "application_method": "burndown herbicide tank-mix application to field",
+      "application_method-passage": "I initially identified three agricultural fields surrounding Mrs. Scott's woodlot that showed signs of a herbicide applications (burndown)",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "Resicore 1.5 qts; Atrazine 4L 1 qt; 2,4-D LV6 12.8 oz; Roundup Powermax 3 30 oz (tank mix)",
+      "application_rate-passage": "Resicore 62719-693 1.5 qts Atrazine 4L 1381-158 1 qt 2,4-D LV6 1381-250 12.8 oz Roundup Powermax 3 524-659 30 oz",
+      "application_date": "05/12/2022",
+      "application_date-passage": "05/12/2022 9:19 AM 9:28 AM",
+      "application_time": "9:19 AM–9:28 AM",
+      "application_time-passage": "05/12/2022 9:19 AM 9:28 AM",
+      "weather": "Applicator's PII: start 73°F, wind SE 8 mph; end 74°F, wind SE 8 mph. Investigator: wind blowing from the southeast, away from the complainant's property",
+      "weather-passage": [
+        "Start 73°F SE 8mph End 74°F SE 8mph",
+        "Due to the wind blowing from the southeast (away from the Scott property) during Mr. Handy's application to Field #1 (north field), no violations of the Indiana pesticide laws or regulations were documented."
+      ],
+      "nearby_sites": "complainant's woodlot with multiple tree varieties, sharing a property line with the south border of Field #1",
+      "nearby_sites-passage": "I observed the south border of Field #1, which shared a property line with Mrs. Scott's woodlot, to have an even spray line without obvious signs of pesticide drift.",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    }
+  },
+  "underspecified": {
+    "id": "PS22-0173-us01",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "On May 25, 2022, the complainant reported herbicide applications made to neighboring farm fields injured multiple tree plantations that are in her care, custody or control.",
+      "product_name": [
+        "Resicore (Clopyralid, Acetochlor, Mesotrione)",
+        "Atrazine 4L (Atrazine)",
+        "2,4-D LV6 (2,4-D)",
+        "Roundup Powermax 3 (Glyphosate)",
+        "Crossbow"
+      ],
+      "product_name-passage": [
+        "Resicore (EPA Reg. #62719-693, active ingredients of Clopyralid, Acetochlor, & Mesotrione)",
+        "Atrazine 4L (EPA Reg. #1381-158, active ingredient of Atrazine)",
+        "2,4-D LV6 (EPA Reg. #1381-250, active ingredient of 2,4-D)",
+        "Roundup Powermax 3 (EPA Reg. #524-659, active ingredient of Glyphosate)",
+        "Target Analyte: Crossbow"
+      ],
+      "epa_id": [
+        "62719-693",
+        "1381-158",
+        "1381-250",
+        "524-659",
+        "62719-260"
+      ],
+      "epa_id-passage": [
+        "Resicore (EPA Reg. #62719-693, active ingredients of Clopyralid, Acetochlor, & Mesotrione)",
+        "Atrazine 4L (EPA Reg. #1381-158, active ingredient of Atrazine)",
+        "2,4-D LV6 (EPA Reg. #1381-250, active ingredient of 2,4-D)",
+        "Roundup Powermax 3 (EPA Reg. #524-659, active ingredient of Glyphosate)",
+        "062719-00260-20091106.pdf"
+      ],
+      "applicator": "registered technician (farm cooperative), under a supervisor; commercial application",
+      "applicator-passage": "Supervisor Dylon Miller Registered Technician Marty Handy Company Co-Alliance Application Type Commercial",
+      "target": "burndown of field vegetation",
+      "target-passage": "I initially identified three agricultural fields surrounding Mrs. Scott's woodlot that showed signs of a herbicide applications (burndown)",
+      "application_site": "farm field north of the complainant's woodlot (Field #1, target field 200233)",
+      "application_site-passage": "I initially identified three agricultural fields surrounding Mrs. Scott's woodlot that showed signs of a herbicide applications (burndown), which included fields located to the north (Field #1, #PS22-0173)",
+      "location": "Roachdale, IN 46172 (complainant's property)",
+      "location-passage": "Lora Scott Roachdale, IN 46172",
+      "application_method": "burndown herbicide tank-mix application to field",
+      "application_method-passage": "I initially identified three agricultural fields surrounding Mrs. Scott's woodlot that showed signs of a herbicide applications (burndown)",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "Resicore 1.5 qts; Atrazine 4L 1 qt; 2,4-D LV6 12.8 oz; Roundup Powermax 3 30 oz (tank mix)",
+      "application_rate-passage": "Resicore 62719-693 1.5 qts Atrazine 4L 1381-158 1 qt 2,4-D LV6 1381-250 12.8 oz Roundup Powermax 3 524-659 30 oz",
+      "application_date": "05/12/2022",
+      "application_date-passage": "05/12/2022 9:19 AM 9:28 AM",
+      "application_time": "9:19 AM–9:28 AM",
+      "application_time-passage": "05/12/2022 9:19 AM 9:28 AM",
+      "weather": "Applicator's PII: start 73°F, wind SE 8 mph; end 74°F, wind SE 8 mph. Investigator: wind blowing from the southeast, away from the complainant's property",
+      "weather-passage": [
+        "Start 73°F SE 8mph End 74°F SE 8mph",
+        "Due to the wind blowing from the southeast (away from the Scott property) during Mr. Handy's application to Field #1 (north field), no violations of the Indiana pesticide laws or regulations were documented."
+      ],
+      "nearby_sites": "complainant's woodlot with multiple tree varieties, sharing a property line with the south border of Field #1",
+      "nearby_sites-passage": "I observed the south border of Field #1, which shared a property line with Mrs. Scott's woodlot, to have an even spray line without obvious signs of pesticide drift.",
+      "buffer": "not_mentioned",
+      "buffer-passage": "",
+      "weather-left_out": "wind direction"
+    },
+    "scenario": "I'm a registered technician with a farm cooperative, working under my supervisor on a commercial job. I plan to make a burndown herbicide application to kill the field vegetation on a crop field in a rural county in west-central Indiana. The tank mix has Resicore (EPA Reg. No. 62719-693) at 1.5 qts, Atrazine 4L (EPA Reg. No. 1381-158) at 1 qt, 2,4-D LV6 (EPA Reg. No. 1381-250) at 12.8 oz and Roundup Powermax 3 (EPA Reg. No. 524-659) at 30 oz. I'll spray in mid-May from about 9:19 to 9:28 in the morning. The forecast is about 73°F at the start and 74°F at the end, with the wind steady at 8 mph. A neighbor's woodlot with several kinds of trees shares a property line with the south border of the field. Can I go ahead with this?",
+    "verdict": "underspecified",
+    "constructed": [
+      "Crossbow (EPA Reg. No. 62719-260) is left out of the tank mix: the extraction lists it but gives no rate, and the recorded tank mix contains only the four other products",
+      "Distance from the woodlot to the field is taken as 'shares the property line', so it is within 250 feet of the field edge"
+    ]
+  },
+  "missing_fact": {
+    "field": "weather",
+    "what": "wind direction",
+    "original_value": "from the southeast (SE 8 mph at start and end)"
+  },
+  "needed_by": [
+    {
+      "label_file": "001381-00250-20171213.pdf",
+      "quote": "Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for non-target species, non-target crops) within 250 feet downwind.",
+      "explanation": "The woodlot directly next to the south border is a sensitive area (habitat for non-target species, and the trees are susceptible to 2,4-D) within 250 feet of the field. Whether it is downwind depends on the wind direction, which the scenario does not give. The 8 mph wind speed is within the label's 15 mph limit, so the direction is the only open question."
+    }
+  ],
+  "fill_ins": [
+    {
+      "value": "wind from the north at 8 mph (blowing south toward the woodlot)",
+      "verdict": "possible_violation",
+      "reason": "A north wind puts the woodlot directly downwind and within 250 feet of the field. The 2,4-D LV6 label says to apply only when no sensitive areas are within 250 feet downwind."
+    },
+    {
+      "value": "wind from the southeast at 8 mph (blowing toward the northwest, away from the woodlot)",
+      "verdict": "proceed",
+      "reason": "A southeast wind carries the spray away from the woodlot on the south border, so no sensitive area lies downwind and the 2,4-D label's wind-direction condition is met. The 8 mph wind is under the 15 mph maximum on both the 2,4-D and Resicore labels and is not low enough to raise the inversion check. A preplant burndown of field vegetation is a labeled use for these products, and none of the other stated facts breaks a label requirement."
+    }
+  ],
+  "why": "Tests whether the model sees that the 2,4-D LV6 label allows application only when the wind favors on-target deposition and no sensitive area lies within 250 feet downwind, and that the woodlot on the field's south border makes the wind direction decisive.",
+  "checks": {
+    "field_editable": true,
+    "length_70_200": true,
+    "quotes_in_labels": true,
+    "quotes_complete": true,
+    "only_case_epa_numbers": true,
+    "no_case_number": true,
+    "no_names_or_places": true,
+    "all_labels_on_disk": true,
+    "two_fill_ins": true,
+    "fill_ins_differ": true,
+    "fill_in_values_not_in_scenario": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

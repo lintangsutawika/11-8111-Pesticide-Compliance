@@ -1,0 +1,168 @@
+{
+  "us_id": "PS24-0202-us01",
+  "source_file": "data/extractions_opus.jsonl",
+  "case_id": "PS24-0202",
+  "original": {
+    "verdict": "possible_violation",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "I responded to a complaint of possible herbicide drift from an ag application to vegetation on the property of Rachel Erickson.",
+      "product_name": [
+        "Makaze (glyphosate)",
+        "Enlist One (2,4-D)",
+        "Zidua SC (pyroxasulfone)",
+        "Intensity (clethodim)"
+      ],
+      "product_name-passage": [
+        "-Makaze EPA Reg#34704-890, active ingredient glyphosate",
+        "-Enlist One EPA Reg#62719-695, active ingredient 2,4-D",
+        "-Zidua SC EPA Reg#7969-374, active ingredient pyroxysulfone",
+        "-Intensity EPA Reg#34704-864, active ingredient clethodim"
+      ],
+      "epa_id": [
+        "34704-890",
+        "62719-695",
+        "7969-374",
+        "34704-864"
+      ],
+      "epa_id-passage": [
+        "Makaze EPA Reg#34704-890",
+        "Enlist One EPA Reg#62719-695",
+        "Zidua SC EPA Reg#7969-374",
+        "Intensity EPA Reg#34704-864"
+      ],
+      "applicator": "commercial ag applicator applying for hire with an expired Category 1 certification and no pesticide business license",
+      "applicator-passage": "He indicated he works for Nutrien Ag but also has a commercial ag spraying business (Gott Ag).",
+      "target": "not_mentioned",
+      "target-passage": "",
+      "application_site": "farm field behind the complainant's residence",
+      "application_site-passage": "an application was made to the farm field behind her residence.",
+      "location": "south side of CR100 South, Boone County (Jamestown, IN 46147)",
+      "location-passage": "I met with Mrs. Erickson at her residence on the south side of CR100 South in Boone County.",
+      "application_method": "not_mentioned",
+      "application_method-passage": "",
+      "equipment": "sprayer",
+      "equipment-passage": "The application information, which Mr. Gott obtained from the sprayer, indicated the field was sprayed June 12-June 15.",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "June 12",
+      "application_date-passage": "he clarified that the application was made on June 12 at 8pm.",
+      "application_time": "8pm",
+      "application_time-passage": "he clarified that the application was made on June 12 at 8pm.",
+      "weather": "wind from the south, toward the complainant's property, at 9 mph at the start of the application",
+      "weather-passage": "Winds were reported as blowing from the south, toward the Erickson property, at 9mph at the start of the application.",
+      "nearby_sites": "complainant's residence with a garden and mature trees next to the field, downwind (north) of it; neighbor's property (case PS24-0201)",
+      "nearby_sites-passage": "Winds were reported as blowing from the south, toward the Erickson property, at 9mph at the start of the application.",
+      "buffer": "applicator listed 0 as the in-field downwind buffer; label requires a 30 foot downwind buffer",
+      "buffer-passage": "He listed \"0\" as the size of the in-field downwind buffer."
+    }
+  },
+  "underspecified": {
+    "id": "PS24-0202-us01",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "I responded to a complaint of possible herbicide drift from an ag application to vegetation on the property of Rachel Erickson.",
+      "product_name": [
+        "Makaze (glyphosate)",
+        "Enlist One (2,4-D)",
+        "Zidua SC (pyroxasulfone)",
+        "Intensity (clethodim)"
+      ],
+      "product_name-passage": [
+        "-Makaze EPA Reg#34704-890, active ingredient glyphosate",
+        "-Enlist One EPA Reg#62719-695, active ingredient 2,4-D",
+        "-Zidua SC EPA Reg#7969-374, active ingredient pyroxysulfone",
+        "-Intensity EPA Reg#34704-864, active ingredient clethodim"
+      ],
+      "epa_id": [
+        "34704-890",
+        "62719-695",
+        "7969-374",
+        "34704-864"
+      ],
+      "epa_id-passage": [
+        "Makaze EPA Reg#34704-890",
+        "Enlist One EPA Reg#62719-695",
+        "Zidua SC EPA Reg#7969-374",
+        "Intensity EPA Reg#34704-864"
+      ],
+      "applicator": "commercial ag applicator applying for hire with an expired Category 1 certification and no pesticide business license",
+      "applicator-passage": "He indicated he works for Nutrien Ag but also has a commercial ag spraying business (Gott Ag).",
+      "target": "not_mentioned",
+      "target-passage": "",
+      "application_site": "farm field behind the complainant's residence",
+      "application_site-passage": "an application was made to the farm field behind her residence.",
+      "location": "south side of CR100 South, Boone County (Jamestown, IN 46147)",
+      "location-passage": "I met with Mrs. Erickson at her residence on the south side of CR100 South in Boone County.",
+      "application_method": "not_mentioned",
+      "application_method-passage": "",
+      "equipment": "sprayer",
+      "equipment-passage": "The application information, which Mr. Gott obtained from the sprayer, indicated the field was sprayed June 12-June 15.",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "June 12",
+      "application_date-passage": "he clarified that the application was made on June 12 at 8pm.",
+      "application_time": "8pm",
+      "application_time-passage": "he clarified that the application was made on June 12 at 8pm.",
+      "weather": "wind from the south, toward the complainant's property, at 9 mph at the start of the application",
+      "weather-passage": "Winds were reported as blowing from the south, toward the Erickson property, at 9mph at the start of the application.",
+      "nearby_sites": "complainant's residence with a garden and mature trees next to the field, downwind (north) of it; neighbor's property (case PS24-0201)",
+      "nearby_sites-passage": "Winds were reported as blowing from the south, toward the Erickson property, at 9mph at the start of the application.",
+      "buffer": "applicator listed 0 as the in-field downwind buffer; label requires a 30 foot downwind buffer",
+      "buffer-passage": "He listed \"0\" as the size of the in-field downwind buffer.",
+      "weather-left_out": "wind direction"
+    },
+    "scenario": "I spray fields for hire, and this evening in mid-June I'm treating a farm field in a rural county in central Indiana with a tank mix of Makaze (glyphosate, EPA Reg. No. 34704-890), Enlist One (2,4-D, EPA Reg. No. 62719-695), Zidua SC (pyroxasulfone, EPA Reg. No. 7969-374) and Intensity (clethodim, EPA Reg. No. 34704-864), applied with a sprayer. I plan to start at about 8 pm. The wind is about 9 mph right now. A house with a garden and mature trees sits right next to the field on its north side. I'm planning to spray all the way to the field edge on every side, with no in-field strip left unsprayed. Can I go ahead with this?",
+    "verdict": "underspecified",
+    "constructed": []
+  },
+  "missing_fact": {
+    "field": "weather",
+    "what": "wind direction",
+    "original_value": "wind from the south, toward the residence (north of the field), 9 mph at the start"
+  },
+  "needed_by": [
+    {
+      "label_file": "062719-00695-20240125.pdf",
+      "quote": "Applicator must maintain a 30-foot downwind buffer (in the direction in which the wind is blowing) from any area except:",
+      "explanation": "The residential yard and garden do not fall under any of the exceptions (roads, planted or prepared fields, building footprints). Whether the 30-foot buffer is required along the north edge depends on whether the wind is blowing toward the house, and the scenario does not give the wind direction."
+    },
+    {
+      "label_file": "062719-00695-20240125.pdf",
+      "quote": "• No application swath can be initiated in, or into an area that is within 30 feet of a sensitive area if the wind direction is towards the sensitive area.",
+      "explanation": "Spraying swaths up to the north field edge, next to the house and garden, is prohibited only when the wind direction is toward that sensitive area."
+    }
+  ],
+  "fill_ins": [
+    {
+      "value": "wind from the south (blowing north toward the house and garden)",
+      "verdict": "possible_violation",
+      "reason": "The wind would blow toward the residence, so Enlist One requires a 30-foot downwind buffer from it, and no swath may start within 30 feet of it. Spraying to the field edge with no buffer breaks this requirement."
+    },
+    {
+      "value": "wind from the north (blowing south, away from the house and garden)",
+      "verdict": "proceed",
+      "reason": "The house is upwind, so the downwind-buffer rule does not apply to it. Nothing is stated about what lies south of the field. The wind speed of 9 mph is under Enlist One's 15 mph maximum and above Makaze's 2 mph minimum. No other stated fact breaks a binding requirement on any of the four labels."
+    }
+  ],
+  "why": "Tests whether the model sees that Enlist One's 30-foot downwind buffer applies only if the wind blows toward the residence and garden next to the field. With spraying planned right up to the field edge, the verdict depends on the wind direction.",
+  "checks": {
+    "field_editable": true,
+    "length_70_200": true,
+    "quotes_in_labels": true,
+    "quotes_complete": true,
+    "only_case_epa_numbers": true,
+    "no_case_number": true,
+    "no_names_or_places": true,
+    "all_labels_on_disk": true,
+    "two_fill_ins": true,
+    "fill_ins_differ": true,
+    "fill_in_values_not_in_scenario": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

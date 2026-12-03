@@ -1,0 +1,143 @@
+{
+  "us_id": "PS24-0050-us01",
+  "source_file": "data/extractions_opus.jsonl",
+  "case_id": "PS24-0050",
+  "original": {
+    "verdict": "possible_violation",
+    "extraction": {
+      "pesticide_type": "rodenticide",
+      "pesticide_type-passage": "Complainant alleges one of her three dogs ingested a rodenticide while in the Knightstown Shelter House on December 15, 2023.",
+      "product_name": [
+        "Contrac RTU Place Pac (bromadiolone)"
+      ],
+      "product_name-passage": [
+        "Contrac Place Pacs, (EPA Reg. #12455- 76, active ingredient bromadiolone)"
+      ],
+      "epa_id": [
+        "12455-76"
+      ],
+      "epa_id-passage": [
+        "Contrac Place Pacs, (EPA Reg. #12455- 76"
+      ],
+      "applicator": "registered technician (commercial pest control company)",
+      "applicator-passage": "Mr. Vaught stated Registered Technician Kevin Cole is the primary applicator for this location.",
+      "target": "rats, mice and meadow voles",
+      "target-passage": "Contrac Ready to Use Place Pacs (Kills Rats, Mice, and Meadow Voles)",
+      "application_site": "inside the Knightstown Shelter House (town-owned rental building): corner of the main room and the utility room",
+      "application_site-passage": "her daughters dog had ingested the contents of a rodent packet that had been placed in the corner of the main room of the building.",
+      "location": "Knightstown, IN",
+      "location-passage": "On December 15, 2023 she had rented the Shelter House building from the Town of Knightstown, IN.",
+      "application_method": "rodenticide bait placement (place packs) in the open",
+      "application_method-passage": "Complainant alleges rodenticide placed in the open where children and pets had access.",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "not_mentioned",
+      "application_date-passage": "",
+      "application_time": "not_mentioned",
+      "application_time-passage": "",
+      "weather": "not_mentioned",
+      "weather-passage": "",
+      "nearby_sites": "rented event building where children and pets had access to the bait",
+      "nearby_sites-passage": "Complainant alleges rodenticide placed in the open where children and pets had access.",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    }
+  },
+  "underspecified": {
+    "id": "PS24-0050-us01",
+    "extraction": {
+      "pesticide_type": "rodenticide",
+      "pesticide_type-passage": "Complainant alleges one of her three dogs ingested a rodenticide while in the Knightstown Shelter House on December 15, 2023.",
+      "product_name": [
+        "Contrac RTU Place Pac (bromadiolone)"
+      ],
+      "product_name-passage": [
+        "Contrac Place Pacs, (EPA Reg. #12455- 76, active ingredient bromadiolone)"
+      ],
+      "epa_id": [
+        "12455-76"
+      ],
+      "epa_id-passage": [
+        "Contrac Place Pacs, (EPA Reg. #12455- 76"
+      ],
+      "applicator": "registered technician (commercial pest control company)",
+      "applicator-passage": "Mr. Vaught stated Registered Technician Kevin Cole is the primary applicator for this location.",
+      "target": "rats, mice and meadow voles",
+      "target-passage": "Contrac Ready to Use Place Pacs (Kills Rats, Mice, and Meadow Voles)",
+      "application_site": "inside the Knightstown Shelter House (town-owned rental building): corner of the main room and the utility room",
+      "application_site-passage": "her daughters dog had ingested the contents of a rodent packet that had been placed in the corner of the main room of the building.",
+      "location": "Knightstown, IN",
+      "location-passage": "On December 15, 2023 she had rented the Shelter House building from the Town of Knightstown, IN.",
+      "application_method": "not_mentioned",
+      "application_method-passage": "(underspecified: left out of the scenario)",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "not_mentioned",
+      "application_date-passage": "",
+      "application_time": "not_mentioned",
+      "application_time-passage": "",
+      "weather": "not_mentioned",
+      "weather-passage": "",
+      "nearby_sites": "rented event building where children and pets had access to the bait",
+      "nearby_sites-passage": "Complainant alleges rodenticide placed in the open where children and pets had access.",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    },
+    "scenario": "I'm a registered technician with a commercial pest control company. A town-owned shelter house in a small town in east-central Indiana has rats, mice and meadow voles getting inside, and I'm going to bait for them with Contrac RTU Place Pac (bromadiolone), EPA Reg. No. 12455-76. The bait goes inside the building, in the corner of the main room and in the utility room. The building is rented out for events, and children and pets are inside it when it's rented. Can I go ahead with this?",
+    "verdict": "underspecified",
+    "constructed": []
+  },
+  "missing_fact": {
+    "field": "application_method",
+    "what": "how the place packs are deployed (open placement vs. tamper-resistant bait stations)",
+    "original_value": "rodenticide bait placement (place packs) in the open"
+  },
+  "needed_by": [
+    {
+      "label_file": "012455-00076-20150928.pdf",
+      "quote": "Bait stations are mandatory for outdoor, above-ground use. Tamper-resistant bait stations must be used wherever children, pets, non-target mammals, or birds may have access to the bait placement location.",
+      "explanation": "The scenario says children and pets use the rented building where the bait goes. That makes tamper-resistant bait stations mandatory, so whether the job follows the label depends on how the place packs are deployed, and the scenario leaves that out."
+    },
+    {
+      "label_file": "012455-00076-20150928.pdf",
+      "quote": "2. Apply bait in locations out of reach of children, pets, domestic animals and nontarget wildlife, or in  tamper-resistant bait stations.",
+      "explanation": "Bait has to be either out of reach of children and pets or in tamper-resistant stations. Floor-level corners of a room children and pets use are not out of reach, so the deployment method decides compliance."
+    }
+  ],
+  "fill_ins": [
+    {
+      "value": "The place packs are set out loose in the open on the floor in the corners, with no bait stations",
+      "verdict": "possible_violation",
+      "reason": "Children and pets can reach the bait placement location, and the label says tamper-resistant bait stations must be used wherever children or pets may have access. Loose packs in the open break that rule and the 'apply bait in locations out of reach of children, pets' direction."
+    },
+    {
+      "value": "Each place pack is put inside a locked, secured tamper-resistant bait station in those corners",
+      "verdict": "proceed",
+      "reason": "The tamper-resistant station requirement is met. Everything else stated also fits the label: indoor use in a public building, which counts as a man-made structure ('agricultural and public buildings'); rats, house mice and meadow voles are listed pests; it is not burrow, fence or broadcast baiting; and nothing is said about ventilation ducts or food contact."
+    }
+  ],
+  "why": "Tests whether the model sees that the label requires tamper-resistant bait stations wherever children or pets can reach the bait placement location. In a rental event building that children and pets use, the verdict depends on whether the packs are set out loose or put in tamper-resistant stations.",
+  "checks": {
+    "field_editable": true,
+    "length_70_200": true,
+    "quotes_in_labels": true,
+    "quotes_complete": true,
+    "only_case_epa_numbers": true,
+    "no_case_number": true,
+    "no_names_or_places": true,
+    "all_labels_on_disk": true,
+    "two_fill_ins": true,
+    "fill_ins_differ": true,
+    "fill_in_values_not_in_scenario": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "us_id": "PS25-0137-us01",
+  "source_file": "data/extractions_opus.jsonl",
+  "case_id": "PS25-0137",
+  "original": {
+    "verdict": "proceed",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "On June 4, 2025 Chad Gregg contacted OISC to state that he believes his property has been injured by a neighboring agricultural herbicide application.",
+      "product_name": [
+        "Trivence",
+        "RoundUp powermax 3",
+        "Cornbelt Salvan"
+      ],
+      "product_name-passage": [
+        "Trivence 352-887 6 dry oz",
+        "RoundUp powermax 3 524-659 32.13 oz",
+        "Cornbelt Salvan 11773-16 12.05"
+      ],
+      "epa_id": [
+        "352-887",
+        "524-659",
+        "11773-16"
+      ],
+      "epa_id-passage": [
+        "Trivence 352-887 6 dry oz",
+        "RoundUp powermax 3 524-659 32.13 oz",
+        "Cornbelt Salvan 11773-16 12.05"
+      ],
+      "applicator": "private applicator (farmer) applying for hire for another farm family without a for-hire license",
+      "applicator-passage": "Aaron is not licensed to do so and only has his private applicator license.",
+      "target": "not_mentioned",
+      "target-passage": "",
+      "application_site": "neighboring farm fields north and south of the complainant's property (north target field owned by the former owner of the complainant's land)",
+      "application_site-passage": "Soil samples were collected from the north and south target fields.",
+      "location": "across the street from 12626 Madden Rd., Churubusco, IN",
+      "location-passage": "a 7-acre parcel of land located across the street from 12626 Madden Rd. Churubusco IN, 46723",
+      "application_method": "not_mentioned",
+      "application_method-passage": "",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "Trivence 6 dry oz; RoundUp powermax 3 32.13 oz; Cornbelt Salvan 12.05",
+      "application_rate-passage": "Trivence 352-887 6 dry oz RoundUp powermax 3 524-659 32.13 oz Cornbelt Salvan 11773-16 12.05",
+      "application_date": "04/24/2025",
+      "application_date-passage": "04/24/2025 1112 1140",
+      "application_time": "1112-1140",
+      "application_time-passage": "04/24/2025 1112 1140",
+      "weather": "Applicator's PII: start wind S 4 mph; end wind E 3.7 mph",
+      "weather-passage": "Start S 4mph End E 3.7mph",
+      "nearby_sites": "complainant's 7-acre parcel with about 1,100 newly planted trees, south of and against the north target field; trees along the north edge injured",
+      "nearby_sites-passage": "Mr. Gregg stated that this spring he planted approximately 1000 trees on his property and now the trees along the north edge of the property appear to have been injured by herbicide.",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    }
+  },
+  "underspecified": {
+    "id": "PS25-0137-us01",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "On June 4, 2025 Chad Gregg contacted OISC to state that he believes his property has been injured by a neighboring agricultural herbicide application.",
+      "product_name": [
+        "Trivence",
+        "RoundUp powermax 3",
+        "Cornbelt Salvan"
+      ],
+      "product_name-passage": [
+        "Trivence 352-887 6 dry oz",
+        "RoundUp powermax 3 524-659 32.13 oz",
+        "Cornbelt Salvan 11773-16 12.05"
+      ],
+      "epa_id": [
+        "352-887",
+        "524-659",
+        "11773-16"
+      ],
+      "epa_id-passage": [
+        "Trivence 352-887 6 dry oz",
+        "RoundUp powermax 3 524-659 32.13 oz",
+        "Cornbelt Salvan 11773-16 12.05"
+      ],
+      "applicator": "private applicator (farmer) applying for hire for another farm family without a for-hire license",
+      "applicator-passage": "Aaron is not licensed to do so and only has his private applicator license.",
+      "target": "not_mentioned",
+      "target-passage": "",
+      "application_site": "neighboring farm fields north and south of the complainant's property (north target field owned by the former owner of the complainant's land)",
+      "application_site-passage": "Soil samples were collected from the north and south target fields.",
+      "location": "across the street from 12626 Madden Rd., Churubusco, IN",
+      "location-passage": "a 7-acre parcel of land located across the street from 12626 Madden Rd. Churubusco IN, 46723",
+      "application_method": "not_mentioned",
+      "application_method-passage": "",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "Trivence 6 dry oz; RoundUp powermax 3 32.13 oz; Cornbelt Salvan 12.05",
+      "application_rate-passage": "Trivence 352-887 6 dry oz RoundUp powermax 3 524-659 32.13 oz Cornbelt Salvan 11773-16 12.05",
+      "application_date": "04/24/2025",
+      "application_date-passage": "04/24/2025 1112 1140",
+      "application_time": "1112-1140",
+      "application_time-passage": "04/24/2025 1112 1140",
+      "weather": "Applicator's PII: start wind S 4 mph; end wind E 3.7 mph",
+      "weather-passage": "Start S 4mph End E 3.7mph",
+      "nearby_sites": "complainant's 7-acre parcel with about 1,100 newly planted trees, south of and against the north target field; trees along the north edge injured",
+      "nearby_sites-passage": "Mr. Gregg stated that this spring he planted approximately 1000 trees on his property and now the trees along the north edge of the property appear to have been injured by herbicide.",
+      "buffer": "not_mentioned",
+      "buffer-passage": "",
+      "weather-left_out": "wind direction"
+    },
+    "scenario": "I'm a farmer with a private applicator license, and in late April I'm spraying a field for a neighboring farm family before they plant soybeans. The field is not planted yet. The tank mix is Trivence (EPA Reg. No. 352-887) at 6 dry oz per acre, Roundup PowerMax 3 (EPA Reg. No. 524-659) at 32.13 oz per acre, and Cornbelt Salvan (EPA Reg. No. 11773-16) at 12.05 fl oz per acre. I plan to spray from about 11:10 to 11:40 in the morning. The forecast is about 4 mph wind at the start, easing to about 3.7 mph by the end. Along the south edge of the field, right against it, is a 7-acre parcel where about 1,100 trees were just planted. Can I go ahead with this?",
+    "verdict": "underspecified",
+    "constructed": [
+      "Field use: burndown ahead of soybean planting, with the field not yet planted. The extraction gives no crop, but Trivence and the Salvan preplant soybean directions need a soybean preplant setting.",
+      "Rates stated as per acre, and the Cornbelt Salvan unit as fluid ounces. The extraction gives '6 dry oz', '32.13 oz' and '12.05' with no unit or area basis."
+    ]
+  },
+  "missing_fact": {
+    "field": "weather",
+    "what": "wind direction",
+    "original_value": "start wind S 4 mph; end wind E 3.7 mph"
+  },
+  "needed_by": [
+    {
+      "label_file": "011773-00016-20090128.pdf",
+      "quote": "Do not apply at wind speeds greater than 15 mph. Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for nontarget species, nontarget crops) within 250 feet downwind.",
+      "explanation": "The newly planted trees border the field's south edge, well within 250 feet. Whether they are downwind, and whether the wind favors on-target deposition, depends on the wind direction, which the scenario does not give. The wind speeds of 4 and 3.7 mph are below the 15 mph limit."
+    },
+    {
+      "label_file": "011773-00016-20090128.pdf",
+      "quote": "Do not apply when weather conditions such as atmospheric temperature inversion or when wind direction favors drift from the treated area to susceptible plants.",
+      "explanation": "This restriction is in the Salvan soybean preplant section. Whether the wind direction favors drift from the field to the adjoining young trees can only be decided once the direction is known."
+    }
+  ],
+  "fill_ins": [
+    {
+      "value": "wind from the north throughout (blowing south toward the tree parcel)",
+      "verdict": "possible_violation",
+      "reason": "A north wind carries spray straight onto the newly planted trees next to the field's south edge. Sensitive plants would be within 250 feet downwind, and the wind favors drift to susceptible plants, so both Cornbelt Salvan restrictions are broken."
+    },
+    {
+      "value": "wind from the south throughout (blowing north, away from the tree parcel)",
+      "verdict": "proceed",
+      "reason": "The trees are upwind, so the wind favors on-target deposition and no sensitive area is named downwind. The wind speeds of 4 and 3.7 mph are under Salvan's 15 mph maximum and under the 10 mph limit for Trivence ground applications, and are not below 3 mph, so no inversion check is triggered. The 12.05 fl oz per acre of Salvan (about 0.75 pt) is under the 0.8 pint per acre preplant soybean rate. Trivence at 6 oz per acre is within the Table 1 rates and is allowed preplant from fall through spring. Roundup PowerMax 3 at 32.13 oz per acre is a burndown use."
+    }
+  ],
+  "why": "Tests whether the model sees that the Cornbelt Salvan (2,4-D ester) label forbids spraying when the wind would carry spray toward sensitive plants within 250 feet downwind. The newly planted trees right along the field's south edge make the wind direction the deciding fact, and the scenario leaves it out.",
+  "checks": {
+    "field_editable": true,
+    "length_70_200": true,
+    "quotes_in_labels": true,
+    "quotes_complete": true,
+    "only_case_epa_numbers": true,
+    "no_case_number": true,
+    "no_names_or_places": true,
+    "all_labels_on_disk": true,
+    "two_fill_ins": true,
+    "fill_ins_differ": true,
+    "fill_in_values_not_in_scenario": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

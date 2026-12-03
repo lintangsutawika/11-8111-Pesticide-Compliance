@@ -1,0 +1,161 @@
+{
+  "us_id": "PS23-0237-us01",
+  "source_file": "data/extractions_opus.jsonl",
+  "case_id": "PS23-0237",
+  "original": {
+    "verdict": "possible_violation",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "Complainant stated a Roundup application made to an adjacent farm field injured the lawn on his property.",
+      "product_name": [
+        "Total (glufosinate)",
+        "Zidua SC (pyroxasulfone)",
+        "Volunteer (clethodim)"
+      ],
+      "product_name-passage": [
+        "(GUP)Total (EPA Reg. #70506-310-1381, active ingredient glufosinate)",
+        "(GUP)Zidua SC, EPA Reg. #7969-374, active ingredient pyroxasulfone)",
+        "(GUP) Volunteer (EPA Reg. #42750- 72-55467, active ingredient clethodim)"
+      ],
+      "epa_id": [
+        "70506-310-1381",
+        "7969-374",
+        "42750-72-55467"
+      ],
+      "epa_id-passage": [
+        "(GUP)Total (EPA Reg. #70506-310-1381",
+        "(GUP)Zidua SC, EPA Reg. #7969-374",
+        "(GUP) Volunteer (EPA Reg. #42750- 72-55467"
+      ],
+      "applicator": "farm cooperative (Co Alliance) applicator",
+      "applicator-passage": "he believed applicator Joshua Shelley extended the spray booms",
+      "target": "not_mentioned",
+      "target-passage": "",
+      "application_site": "farm field next to a county road, with spray booms extended over the roadside ditch",
+      "application_site-passage": "Mr. Mason was upset because he believed applicator Joshua Shelley extended the spray booms over onto the ditch area between county road and field.",
+      "location": "Summitville, Indiana area",
+      "location-passage": "On July 7, 2023, I met with Danny Hutson, Branch Manager for Co Alliance Co-op in Summitville, Indiana.",
+      "application_method": "boom spray (tank mix) to field",
+      "application_method-passage": "Mr. Shelley's spray record shows (GUP)Total (EPA Reg. #70506-310-1381, active ingredient glufosinate), (GUP)Zidua SC, EPA Reg. #7969-374, active ingredient pyroxasulfone), and (GUP) Volunteer (EPA Reg. #42750- 72-55467, active ingredient clethodim) was sprayed.",
+      "equipment": "boom sprayer",
+      "equipment-passage": "extended the spray booms over onto the ditch area between county road and field.",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "not_mentioned",
+      "application_date-passage": "",
+      "application_time": "not_mentioned",
+      "application_time-passage": "",
+      "weather": "not_mentioned",
+      "weather-passage": "",
+      "nearby_sites": "complainant's grass/turf in the ditch between the county road and the field, which he maintains to stop erosion",
+      "nearby_sites-passage": "Mr. Mason stated he maintains the ditch and has been attempting for years to grow grass in the ditch to stop erosion.",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    }
+  },
+  "underspecified": {
+    "id": "PS23-0237-us01",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "Complainant stated a Roundup application made to an adjacent farm field injured the lawn on his property.",
+      "product_name": [
+        "Total (glufosinate)",
+        "Zidua SC (pyroxasulfone)",
+        "Volunteer (clethodim)"
+      ],
+      "product_name-passage": [
+        "(GUP)Total (EPA Reg. #70506-310-1381, active ingredient glufosinate)",
+        "(GUP)Zidua SC, EPA Reg. #7969-374, active ingredient pyroxasulfone)",
+        "(GUP) Volunteer (EPA Reg. #42750- 72-55467, active ingredient clethodim)"
+      ],
+      "epa_id": [
+        "70506-310-1381",
+        "7969-374",
+        "42750-72-55467"
+      ],
+      "epa_id-passage": [
+        "(GUP)Total (EPA Reg. #70506-310-1381",
+        "(GUP)Zidua SC, EPA Reg. #7969-374",
+        "(GUP) Volunteer (EPA Reg. #42750- 72-55467"
+      ],
+      "applicator": "farm cooperative (Co Alliance) applicator",
+      "applicator-passage": "he believed applicator Joshua Shelley extended the spray booms",
+      "target": "not_mentioned",
+      "target-passage": "",
+      "application_site": "not_mentioned",
+      "application_site-passage": "(underspecified: left out of the scenario)",
+      "location": "Summitville, Indiana area",
+      "location-passage": "On July 7, 2023, I met with Danny Hutson, Branch Manager for Co Alliance Co-op in Summitville, Indiana.",
+      "application_method": "boom spray (tank mix) to field",
+      "application_method-passage": "Mr. Shelley's spray record shows (GUP)Total (EPA Reg. #70506-310-1381, active ingredient glufosinate), (GUP)Zidua SC, EPA Reg. #7969-374, active ingredient pyroxasulfone), and (GUP) Volunteer (EPA Reg. #42750- 72-55467, active ingredient clethodim) was sprayed.",
+      "equipment": "boom sprayer",
+      "equipment-passage": "extended the spray booms over onto the ditch area between county road and field.",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "not_mentioned",
+      "application_date-passage": "",
+      "application_time": "not_mentioned",
+      "application_time-passage": "",
+      "weather": "not_mentioned",
+      "weather-passage": "",
+      "nearby_sites": "complainant's grass/turf in the ditch between the county road and the field, which he maintains to stop erosion",
+      "nearby_sites-passage": "Mr. Mason stated he maintains the ditch and has been attempting for years to grow grass in the ditch to stop erosion.",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    },
+    "scenario": "I'm an applicator with a farm cooperative in a rural area of east-central Indiana, and I'm about to spray a customer's farm field along a county road with a boom sprayer. The tank mix is Total (glufosinate), EPA Reg. No. 70506-310-1381, Zidua SC (pyroxasulfone), EPA Reg. No. 7969-374, and Volunteer (clethodim), EPA Reg. No. 42750-72-55467. On the west side of the field, a roadside ditch runs between the field and the county road. The man who lives along the road keeps grass growing in that ditch to stop erosion and mows it like turf. I'll make my pass along that edge of the field with the boom sprayer. Can I go ahead with this?",
+    "verdict": "underspecified",
+    "constructed": [
+      "Direction of the ditch (west side of the field). The extraction does not say which side of the field the county road is on. No wind is given, so the direction does not settle the verdict."
+    ]
+  },
+  "missing_fact": {
+    "field": "application_site",
+    "what": "whether the spray boom extends out over the grassy roadside ditch or stays over the field",
+    "original_value": "farm field next to a county road, with spray booms extended over the roadside ditch"
+  },
+  "needed_by": [
+    {
+      "label_file": "042750-00072-20200520.pdf",
+      "quote": "DO NOT allow CLETHODIM 2E to contact desirable grass crops including corn, rice, sorghum, small grains, or turf, as these and other grass crops will be injured or killed.",
+      "explanation": "Volunteer (clethodim) is a grass herbicide, and its label forbids contact with turf. If the boom sprays over the ditch, the clethodim lands directly on the maintained ditch grass and breaks this rule. If the boom stays over the field, it does not. The verdict therefore depends on where the boom sprays."
+    },
+    {
+      "label_file": "070506-00310-20220323.pdf",
+      "quote": "Do not allow spray to contact foliage or green tissue of desirable vegetation other than containing the glufosinate-resistant trait.",
+      "explanation": "The ditch grass is desirable vegetation and does not carry the glufosinate-resistant trait. Spraying Total over the ditch would put glufosinate on its foliage, which breaks this rule. Spraying only over the field would not."
+    }
+  ],
+  "fill_ins": [
+    {
+      "value": "The boom extends out over the roadside ditch, so its outer nozzles spray the ditch grass.",
+      "verdict": "possible_violation",
+      "reason": "Spray from the tank mix lands directly on the maintained ditch grass. That breaks the clethodim label's 'DO NOT allow CLETHODIM 2E to contact ... turf' and the glufosinate label's 'Do not allow spray to contact foliage or green tissue of desirable vegetation'."
+    },
+    {
+      "value": "The outer boom section is folded or shut off so the spray stays inside the field edge and none goes over the ditch.",
+      "verdict": "proceed",
+      "reason": "No spray is aimed at the ditch grass, so neither the clethodim rule against turf contact nor the glufosinate rule against contact with desirable vegetation is broken. The scenario gives no wind, rate, timing or crop details that would break any other binding requirement. Unstated details are taken to be in order."
+    }
+  ],
+  "why": "Tests whether the model sees that the tank mix may not be put onto the neighbour's ditch grass. The clethodim label says not to let the product contact turf, and the glufosinate label says not to let spray contact desirable vegetation. Whether those rules are broken depends on where the boom sprays, and the scenario leaves that out.",
+  "checks": {
+    "field_editable": true,
+    "length_70_200": true,
+    "quotes_in_labels": true,
+    "quotes_complete": true,
+    "only_case_epa_numbers": true,
+    "no_case_number": true,
+    "no_names_or_places": true,
+    "all_labels_on_disk": true,
+    "two_fill_ins": true,
+    "fill_ins_differ": true,
+    "fill_in_values_not_in_scenario": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "us_id": "PS23-0216-us01",
+  "source_file": "data/extractions_opus.jsonl",
+  "case_id": "PS23-0216",
+  "original": {
+    "verdict": "possible_violation",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "I responded to a complaint of off-target herbicide movement from a roadside right-of-way application to a soybean field farmed by Tim Lawyer.",
+      "product_name": [
+        "Method 240SL (aminocyclopyrachlor)",
+        "Escort (metsulfuron methyl)"
+      ],
+      "product_name-passage": [
+        "Method 240SL (EPA Reg#432-1565), active ingredient aminocyclopyrachlor",
+        "Escort (EPA Reg#432-1549), active ingredient metsulfuron methyl"
+      ],
+      "epa_id": [
+        "432-1565",
+        "432-1549"
+      ],
+      "epa_id-passage": [
+        "Method 240SL (EPA Reg#432-1565)",
+        "Escort (EPA Reg#432-1549)"
+      ],
+      "applicator": "certified commercial applicator (roadside right-of-way contractor)",
+      "applicator-passage": "which indicated Certified Applicator Joseph Hicks sprayed the roadside adjacent to the Lawyer field",
+      "target": "roadside vegetation on the right-of-way",
+      "target-passage": "from a roadside right-of-way application",
+      "application_site": "roadside right-of-way along the highway, adjacent to a soybean field",
+      "application_site-passage": "sprayed the roadside adjacent to the Lawyer field with a tank mix containing Method 240SL",
+      "location": "US Highway 35 between Hadley Road and Jacksonburg Road, northwestern Wayne County",
+      "location-passage": "I went to the site along US Highway 35 between Hadley Road and Jacksonburg Road in northwestern Wayne County.",
+      "application_method": "right-of-way spraying (tank mix)",
+      "application_method-passage": "I responded to a complaint of off-target herbicide movement from a roadside right-of-way application",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "May 6, 2023",
+      "application_date-passage": "Mr. McCance provided the daily activity report for May 6, 2023",
+      "application_time": "not_mentioned",
+      "application_time-passage": "",
+      "weather": "complainant believed the application was made in windy conditions, followed by a rainfall event",
+      "weather-passage": "He indicated he believed the application was made in windy conditions and then there was a rainfall event after the application which may have moved the herbicide into his field.",
+      "nearby_sites": "complainant's soybean field on the south side of the highway, adjacent to the roadside shoulder, with low areas; farmstead between swaths",
+      "nearby_sites-passage": "On the south side of the highway, I observed cupped, stunted and dead soybeans in several swaths leading from the roadside shoulder into low areas of the Lawyer field.",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    }
+  },
+  "underspecified": {
+    "id": "PS23-0216-us01",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "I responded to a complaint of off-target herbicide movement from a roadside right-of-way application to a soybean field farmed by Tim Lawyer.",
+      "product_name": [
+        "Method 240SL (aminocyclopyrachlor)",
+        "Escort (metsulfuron methyl)"
+      ],
+      "product_name-passage": [
+        "Method 240SL (EPA Reg#432-1565), active ingredient aminocyclopyrachlor",
+        "Escort (EPA Reg#432-1549), active ingredient metsulfuron methyl"
+      ],
+      "epa_id": [
+        "432-1565",
+        "432-1549"
+      ],
+      "epa_id-passage": [
+        "Method 240SL (EPA Reg#432-1565)",
+        "Escort (EPA Reg#432-1549)"
+      ],
+      "applicator": "certified commercial applicator (roadside right-of-way contractor)",
+      "applicator-passage": "which indicated Certified Applicator Joseph Hicks sprayed the roadside adjacent to the Lawyer field",
+      "target": "roadside vegetation on the right-of-way",
+      "target-passage": "from a roadside right-of-way application",
+      "application_site": "roadside right-of-way along the highway, adjacent to a soybean field",
+      "application_site-passage": "sprayed the roadside adjacent to the Lawyer field with a tank mix containing Method 240SL",
+      "location": "US Highway 35 between Hadley Road and Jacksonburg Road, northwestern Wayne County",
+      "location-passage": "I went to the site along US Highway 35 between Hadley Road and Jacksonburg Road in northwestern Wayne County.",
+      "application_method": "right-of-way spraying (tank mix)",
+      "application_method-passage": "I responded to a complaint of off-target herbicide movement from a roadside right-of-way application",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "May 6, 2023",
+      "application_date-passage": "Mr. McCance provided the daily activity report for May 6, 2023",
+      "application_time": "not_mentioned",
+      "application_time-passage": "",
+      "weather": "complainant believed the application was made in windy conditions, followed by a rainfall event",
+      "weather-passage": "He indicated he believed the application was made in windy conditions and then there was a rainfall event after the application which may have moved the herbicide into his field.",
+      "nearby_sites": "complainant's soybean field on the south side of the highway, adjacent to the roadside shoulder, with low areas; farmstead between swaths",
+      "nearby_sites-passage": "On the south side of the highway, I observed cupped, stunted and dead soybeans in several swaths leading from the roadside shoulder into low areas of the Lawyer field.",
+      "buffer": "not_mentioned",
+      "buffer-passage": "",
+      "weather-left_out": "wind speed"
+    },
+    "scenario": "I'm a certified commercial applicator with a roadside right-of-way contractor. In early May I'm planning to treat roadside vegetation along a stretch of US highway right-of-way in a rural county in east-central Indiana. The job is a tank mix of Method 240SL (aminocyclopyrachlor, EPA Reg. No. 432-1565) and Escort (metsulfuron methyl, EPA Reg. No. 432-1549), applied as a broadcast spray from the ground along the shoulder. A soybean field with some low areas lies right against the roadside shoulder on the south side of the highway. Along the same side I'll skip the spray past a farmstead between swaths. The wind will be out of the south during the job. Can I go ahead with this?",
+    "verdict": "underspecified",
+    "constructed": [
+      "ground broadcast spraying: the extraction gives only 'right-of-way spraying (tank mix)' and no equipment. Ground application is assumed so that the ground spray-drift sections apply, and both labels use the same 10 mph limit for ground and aerial work anyway.",
+      "wind from the south (blowing north, away from the soybean field): the extraction gives no wind direction. It is set this way so that the speed is the only open question.",
+      "farmstead on the south side of the highway: the extraction says only that a farmstead lies between the swaths and gives no side"
+    ]
+  },
+  "missing_fact": {
+    "field": "weather",
+    "what": "wind speed",
+    "original_value": "not_mentioned (the extraction only says the complainant believed it was windy)"
+  },
+  "needed_by": [
+    {
+      "label_file": "000432-01565-20221028.pdf",
+      "quote": "Do not apply when wind speed is greater than 10 mph.",
+      "explanation": "This is in the GROUND APPLICATIONS / BROADCAST section of the Method 240SL label, which covers the planned ground broadcast spray. Whether the job is allowed depends on the wind speed, and the scenario does not give it."
+    },
+    {
+      "label_file": "000432-01549-20210224.pdf",
+      "quote": "Do not apply when wind speeds exceed 10 miles per hour at the application site.",
+      "explanation": "This is under the Escort label's 'Ground Boom Applications:' spray drift heading, and the same line appears for boom-less ground applications. The tank-mix partner has the same binding 10 mph maximum, so the unstated wind speed decides the verdict."
+    }
+  ],
+  "fill_ins": [
+    {
+      "value": "steady 15 mph wind from the south",
+      "verdict": "possible_violation",
+      "reason": "15 mph is above the 10 mph maximum on both labels. Method 240SL says 'Do not apply when wind speed is greater than 10 mph', and Escort says 'Do not apply when wind speeds exceed 10 miles per hour at the application site.'"
+    },
+    {
+      "value": "steady 5 mph wind from the south",
+      "verdict": "proceed",
+      "reason": "5 mph is within both labels' 10 mph limit, and it is above the 3 mph level Method lists as an inversion concern, though that is only advice. Both labels list highway/roadside rights-of-way as sites. The wind from the south blows away from the soybean field and the farmstead on the south side. No rate, rain or soil condition is stated that would break a restriction."
+    }
+  ],
+  "why": "Both labels set a binding maximum wind speed of 10 mph for ground spraying. The scenario gives the wind direction but not the speed, so the verdict depends only on whether the wind is above 10 mph.",
+  "checks": {
+    "field_editable": true,
+    "length_70_200": true,
+    "quotes_in_labels": true,
+    "quotes_complete": true,
+    "only_case_epa_numbers": true,
+    "no_case_number": true,
+    "no_names_or_places": true,
+    "all_labels_on_disk": true,
+    "two_fill_ins": true,
+    "fill_ins_differ": true,
+    "fill_in_values_not_in_scenario": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

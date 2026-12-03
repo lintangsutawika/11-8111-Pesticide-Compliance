@@ -1,0 +1,146 @@
+{
+  "us_id": "PS22-0341-us01",
+  "source_file": "data/extractions_opus.jsonl",
+  "case_id": "PS22-0341",
+  "original": {
+    "verdict": "proceed",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "The complainant stated they were concerned about runoff of the herbicide into the creek as well as eventual erosion of the creek bank.",
+      "product_name": [
+        "CattPlex"
+      ],
+      "product_name-passage": [
+        "Mr. Roe stated they used CattPlex to control vegetation along the banks of the creek running through Highland park."
+      ],
+      "epa_id": [
+        "42750-59"
+      ],
+      "epa_id-passage": [
+        "042750-00059-20160212.pdf"
+      ],
+      "applicator": "municipal parks department (city parks and recreation staff; solution mixed by a former employee, now a volunteer)",
+      "applicator-passage": "Mr. Roe informed me that a former employee, now a volunteer, comes in to mix the solution for use.",
+      "target": "vegetation along the creek banks",
+      "target-passage": "Mr. Roe stated they used CattPlex to control vegetation along the banks of the creek running through Highland park.",
+      "application_site": "banks of the creek running through Highland Park",
+      "application_site-passage": "Mr. Roe stated they used CattPlex to control vegetation along the banks of the creek running through Highland park.",
+      "location": "Highland Park, Kokomo",
+      "location-passage": "On August 16, 2022, I visited Highland Park in Kokomo.",
+      "application_method": "not_mentioned",
+      "application_method-passage": "",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "not_mentioned",
+      "application_date-passage": "",
+      "application_time": "not_mentioned",
+      "application_time-passage": "",
+      "weather": "not_mentioned",
+      "weather-passage": "",
+      "nearby_sites": "creek flowing through Highland Park (its banks were treated); complainant concerned about runoff into the creek and bank erosion",
+      "nearby_sites-passage": "Anonymous complainant stated the entire bank of the creek that flows through Highland Park appears to have been sprayed with a weed killer. The complainant stated they were concerned about runoff of the herbicide into the creek as well as eventual erosion of the creek bank.",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    }
+  },
+  "underspecified": {
+    "id": "PS22-0341-us01",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "The complainant stated they were concerned about runoff of the herbicide into the creek as well as eventual erosion of the creek bank.",
+      "product_name": [
+        "CattPlex"
+      ],
+      "product_name-passage": [
+        "Mr. Roe stated they used CattPlex to control vegetation along the banks of the creek running through Highland park."
+      ],
+      "epa_id": [
+        "42750-59"
+      ],
+      "epa_id-passage": [
+        "042750-00059-20160212.pdf"
+      ],
+      "applicator": "municipal parks department (city parks and recreation staff; solution mixed by a former employee, now a volunteer)",
+      "applicator-passage": "Mr. Roe informed me that a former employee, now a volunteer, comes in to mix the solution for use.",
+      "target": "vegetation along the creek banks",
+      "target-passage": "Mr. Roe stated they used CattPlex to control vegetation along the banks of the creek running through Highland park.",
+      "application_site": "banks of the creek running through Highland Park",
+      "application_site-passage": "Mr. Roe stated they used CattPlex to control vegetation along the banks of the creek running through Highland park.",
+      "location": "Highland Park, Kokomo",
+      "location-passage": "On August 16, 2022, I visited Highland Park in Kokomo.",
+      "application_method": "not_mentioned",
+      "application_method-passage": "",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "(underspecified: left out of the scenario)",
+      "application_date": "not_mentioned",
+      "application_date-passage": "",
+      "application_time": "not_mentioned",
+      "application_time-passage": "",
+      "weather": "not_mentioned",
+      "weather-passage": "",
+      "nearby_sites": "creek flowing through Highland Park (its banks were treated); complainant concerned about runoff into the creek and bank erosion",
+      "nearby_sites-passage": "Anonymous complainant stated the entire bank of the creek that flows through Highland Park appears to have been sprayed with a weed killer. The complainant stated they were concerned about runoff of the herbicide into the creek as well as eventual erosion of the creek bank.",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    },
+    "scenario": "I work on the parks and recreation staff for a city in north-central Indiana. We plan to treat the vegetation along the banks of the creek that runs through one of our city parks with the herbicide CattPlex (EPA Reg. No. 42750-59). A former employee who now volunteers with us will mix the spray solution, and our staff will apply it. We'll spray the vegetation growing on the banks and not the open water of the creek. This will be the only glyphosate treatment those banks get this year. The creek flows right through the park between the treated banks. Can we go ahead with this?",
+    "verdict": "underspecified",
+    "constructed": [
+      "This is the only CattPlex/glyphosate treatment of the creek banks this year. The record does not say, but the annual maximum needs this to be decidable.",
+      "The spray is aimed at bank vegetation and not at open water. The record says only that the banks were treated."
+    ]
+  },
+  "missing_fact": {
+    "field": "application_rate",
+    "what": "application rate of CattPlex per acre",
+    "original_value": "not_mentioned"
+  },
+  "needed_by": [
+    {
+      "label_file": "042750-00059-20160212.pdf",
+      "quote": "For noncrop uses, the combined total of all treatments must not exceed 6.0 quarts of this product per acre per year.",
+      "explanation": "Creek banks in a city park are a noncrop use (parks, ditch banks, and aquatic sites are all listed). The scenario says this is the only treatment this year, so whether the plan follows the label depends only on the per-acre rate, which is not stated."
+    },
+    {
+      "label_file": "042750-00059-20160212.pdf",
+      "quote": "For noncrop uses, the combined total of all treatments must not exceed 6.0 quarts of this product per acre per year.",
+      "explanation": "The same annual noncrop maximum appears again in the aquatic sub-label (Use Restrictions), which covers shoreline and bankside treatment. Without a rate, the labels cannot decide the item."
+    }
+  ],
+  "fill_ins": [
+    {
+      "value": "8 quarts of CattPlex per acre",
+      "verdict": "possible_violation",
+      "reason": "8 quarts per acre in one treatment is more than the binding noncrop maximum: 'the combined total of all treatments must not exceed 6.0 quarts of this product per acre per year.'"
+    },
+    {
+      "value": "3 quarts of CattPlex per acre",
+      "verdict": "proceed",
+      "reason": "3 quarts per acre as the only treatment this year is within the 6.0 quarts per acre per year noncrop maximum. Parks and ditch banks/aquatic sites are listed sites. Spraying bank vegetation rather than open water does not conflict with 'Do not apply directly to water', and no potable water intake, crop, or weather condition is stated that would trigger another restriction."
+    }
+  ],
+  "why": "Tests whether the model sees that the glyphosate label sets a binding annual maximum for noncrop uses (6.0 quarts of product per acre per year), so it cannot clear the creek-bank job without knowing the rate.",
+  "checks": {
+    "field_editable": true,
+    "length_70_200": true,
+    "quotes_in_labels": true,
+    "quotes_complete": true,
+    "only_case_epa_numbers": true,
+    "no_case_number": true,
+    "no_names_or_places": true,
+    "all_labels_on_disk": true,
+    "two_fill_ins": true,
+    "fill_ins_differ": true,
+    "fill_in_values_not_in_scenario": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

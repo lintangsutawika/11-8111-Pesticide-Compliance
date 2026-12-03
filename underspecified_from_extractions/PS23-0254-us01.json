@@ -1,0 +1,164 @@
+{
+  "us_id": "PS23-0254-us01",
+  "source_file": "data/extractions_opus.jsonl",
+  "case_id": "PS23-0254",
+  "original": {
+    "verdict": "possible_violation",
+    "extraction": {
+      "pesticide_type": "mix",
+      "pesticide_type-passage": "She stated the application consisted of Miravis Neo, HERO, and MasterLock (adjuvant).",
+      "product_name": [
+        "HERO",
+        "Miravis Neo",
+        "MasterLock (adjuvant)"
+      ],
+      "product_name-passage": [
+        "HERO 279-3315 5 oz/A",
+        "Miravis Neo 100-1605 13.7 oz/A",
+        "MasterLock (Adjuvant) 4 oz/A"
+      ],
+      "epa_id": [
+        "279-3315",
+        "100-1605"
+      ],
+      "epa_id-passage": [
+        "HERO 279-3315 5 oz/A",
+        "Miravis Neo 100-1605 13.7 oz/A"
+      ],
+      "applicator": "certified commercial aerial applicator",
+      "applicator-passage": "Certified Applicator Ray Cottingham (F246085) Company Bi-State Air (10970) Application Type Commercial",
+      "target": "corn",
+      "target-passage": "Target Field Corn",
+      "application_site": "corn field east of the complainant's property",
+      "application_site-passage": "Mr. Brier stated on July 9, 2023 at approximately 5 PM, he was walking outside of his home and could strongly smell a pesticide application being made to the corn field east of his property.",
+      "location": "near Attica, Indiana",
+      "location-passage": "He stated his brother farms the field and he hired Bi-State Air in Attica to make the application.",
+      "application_method": "aerial application",
+      "application_method-passage": "He stated the application was made by plane.",
+      "equipment": "airplane",
+      "equipment-passage": "Mr. Rice stated the applicator blew smoke from the plane upon initial flyover to determine wind direction.",
+      "application_rate": "HERO 5 oz/A; Miravis Neo 13.7 oz/A; MasterLock (adjuvant) 4 oz/A",
+      "application_rate-passage": "HERO 279-3315 5 oz/A Miravis Neo 100-1605 13.7 oz/A MasterLock (Adjuvant) 4 oz/A",
+      "application_date": "July 9, 2023",
+      "application_date-passage": "07/09/2023 5:00 PM 5:30 PM",
+      "application_time": "5:00 PM - 5:30 PM",
+      "application_time-passage": "07/09/2023 5:00 PM 5:30 PM",
+      "weather": "Applicator's PII: wind WNW 5 mph at start, WNW 3 mph at end (away from the complainant's property); temperature not recorded. Weather station data: Purdue University Airport (17.39 mi ENE) VAR 5 mph at 4:54 PM, WNW 8 mph at 5:54 PM, 80-81°F; Vermillion Regional Airport (19.91 mi WSW) WNW/W 6 mph, 80-81°F; Jasper County Airport (41.19 mi N) W 6-8 mph, 81°F. Complainant: winds calm, flag not moving",
+      "weather-passage": [
+        "Start WNW 5mph End WNW 3mph",
+        "Purdue University Airport (KLAF) West Lafayette, Indiana (17.39 miles ENE of site) Time Temp (°F) Direction Speed (mph) Gust (mph) 4:54 PM 81 VAR 5 0 5:54 PM 80 WNW 8 0",
+        "Mr. Brier stated he believed the winds were calm since the flag in his front yard was not moving at all."
+      ],
+      "nearby_sites": "complainant's organic gardens, fruit trees and blueberry bushes bordering the target corn field to the west",
+      "nearby_sites-passage": "He identified his gardens, fruit trees, and blueberry bushes. Mr. Brier stated he utilizes organic practices on his property and the only pesticide he uses is Neem Oil.",
+      "buffer": "blueberries about 20 feet from the property line and about 30 feet from the first row of corn; applicator left a buffer strip (half the width of a normal pass) between the east side of the property and the application area, and a buffer strip on the north side",
+      "buffer-passage": "One of the application maps show the applicator left a buffer strip (half the width of a normal pass) between the east side of Mr. Brier's property and the application area."
+    }
+  },
+  "underspecified": {
+    "id": "PS23-0254-us01",
+    "extraction": {
+      "pesticide_type": "mix",
+      "pesticide_type-passage": "She stated the application consisted of Miravis Neo, HERO, and MasterLock (adjuvant).",
+      "product_name": [
+        "HERO",
+        "Miravis Neo",
+        "MasterLock (adjuvant)"
+      ],
+      "product_name-passage": [
+        "HERO 279-3315 5 oz/A",
+        "Miravis Neo 100-1605 13.7 oz/A",
+        "MasterLock (Adjuvant) 4 oz/A"
+      ],
+      "epa_id": [
+        "279-3315",
+        "100-1605"
+      ],
+      "epa_id-passage": [
+        "HERO 279-3315 5 oz/A",
+        "Miravis Neo 100-1605 13.7 oz/A"
+      ],
+      "applicator": "certified commercial aerial applicator",
+      "applicator-passage": "Certified Applicator Ray Cottingham (F246085) Company Bi-State Air (10970) Application Type Commercial",
+      "target": "corn",
+      "target-passage": "Target Field Corn",
+      "application_site": "corn field east of the complainant's property",
+      "application_site-passage": "Mr. Brier stated on July 9, 2023 at approximately 5 PM, he was walking outside of his home and could strongly smell a pesticide application being made to the corn field east of his property.",
+      "location": "near Attica, Indiana",
+      "location-passage": "He stated his brother farms the field and he hired Bi-State Air in Attica to make the application.",
+      "application_method": "aerial application",
+      "application_method-passage": "He stated the application was made by plane.",
+      "equipment": "airplane",
+      "equipment-passage": "Mr. Rice stated the applicator blew smoke from the plane upon initial flyover to determine wind direction.",
+      "application_rate": "HERO 5 oz/A; Miravis Neo 13.7 oz/A; MasterLock (adjuvant) 4 oz/A",
+      "application_rate-passage": "HERO 279-3315 5 oz/A Miravis Neo 100-1605 13.7 oz/A MasterLock (Adjuvant) 4 oz/A",
+      "application_date": "July 9, 2023",
+      "application_date-passage": "07/09/2023 5:00 PM 5:30 PM",
+      "application_time": "5:00 PM - 5:30 PM",
+      "application_time-passage": "07/09/2023 5:00 PM 5:30 PM",
+      "weather": "Applicator's PII: wind WNW 5 mph at start, WNW 3 mph at end (away from the complainant's property); temperature not recorded. Weather station data: Purdue University Airport (17.39 mi ENE) VAR 5 mph at 4:54 PM, WNW 8 mph at 5:54 PM, 80-81°F; Vermillion Regional Airport (19.91 mi WSW) WNW/W 6 mph, 80-81°F; Jasper County Airport (41.19 mi N) W 6-8 mph, 81°F. Complainant: winds calm, flag not moving",
+      "weather-passage": [
+        "Start WNW 5mph End WNW 3mph",
+        "Purdue University Airport (KLAF) West Lafayette, Indiana (17.39 miles ENE of site) Time Temp (°F) Direction Speed (mph) Gust (mph) 4:54 PM 81 VAR 5 0 5:54 PM 80 WNW 8 0",
+        "Mr. Brier stated he believed the winds were calm since the flag in his front yard was not moving at all."
+      ],
+      "nearby_sites": "complainant's organic gardens, fruit trees and blueberry bushes bordering the target corn field to the west",
+      "nearby_sites-passage": "He identified his gardens, fruit trees, and blueberry bushes. Mr. Brier stated he utilizes organic practices on his property and the only pesticide he uses is Neem Oil.",
+      "buffer": "blueberries about 20 feet from the property line and about 30 feet from the first row of corn; applicator left a buffer strip (half the width of a normal pass) between the east side of the property and the application area, and a buffer strip on the north side",
+      "buffer-passage": "One of the application maps show the applicator left a buffer strip (half the width of a normal pass) between the east side of Mr. Brier's property and the application area.",
+      "weather-left_out": "wind speed"
+    },
+    "scenario": "I'm a certified commercial aerial applicator, and I plan to fly a fungicide and insecticide mix onto a corn field in a rural part of west-central Indiana in early July, from about 5:00 to 5:30 in the afternoon. I'll be using an airplane. The tank mix is HERO (EPA Reg. No. 279-3315) at 5 oz/A and Miravis Neo (EPA Reg. No. 100-1605) at 13.7 oz/A, with MasterLock adjuvant at 4 oz/A. The wind is out of the west-northwest. On the west side of the corn field there's a neighbouring property with organic gardens, fruit trees and blueberry bushes. The blueberries are about 20 feet from the property line and about 30 feet from the first row of corn. I'm planning to leave an unsprayed strip, half the width of a normal pass, between the east side of that property and the area I treat, and another strip on the north side. Can I go ahead with this?",
+    "verdict": "underspecified",
+    "constructed": []
+  },
+  "missing_fact": {
+    "field": "weather",
+    "what": "wind speed",
+    "original_value": "Applicator: WNW 5 mph at start, WNW 3 mph at end (weather stations reported 5-8 mph)"
+  },
+  "needed_by": [
+    {
+      "label_file": "000100-01605-20230427.pdf",
+      "quote": "DO NOT apply when the wind speed is greater than 10 mph or during periods of temperature inversions.",
+      "explanation": "Miravis Neo cannot be applied when the wind is above 10 mph. The scenario does not give the wind speed, so we can't tell whether the application meets this limit."
+    },
+    {
+      "label_file": "000100-01605-20230427.pdf",
+      "quote": "DO NOT apply at wind speeds below 3 mph.",
+      "explanation": "Miravis Neo also has a lower wind limit, so calm conditions would also make the application break the label. Without the wind speed, neither limit can be checked."
+    }
+  ],
+  "fill_ins": [
+    {
+      "value": "about 12 mph from the west-northwest throughout the application",
+      "verdict": "possible_violation",
+      "reason": "12 mph is above the Miravis Neo limit ('DO NOT apply when the wind speed is greater than 10 mph'). This holds even though HERO's aerial limit of 15 mph would allow it."
+    },
+    {
+      "value": "about 5 mph from the west-northwest throughout the application",
+      "verdict": "proceed",
+      "reason": "5 mph is between Miravis Neo's 3 mph minimum and 10 mph maximum, and under HERO's 15 mph aerial limit. A west-northwest wind carries spray away from the gardens to the west. The Miravis Neo rate of 13.7 fl oz/A is within the 10–13.7 fl oz/A corn range. HERO at 5 fl oz/A is under the 10.3 fl oz/A per-application maximum for field corn. Aerial application is allowed for both products on corn."
+    }
+  ],
+  "why": "Miravis Neo's label sets binding wind limits for application (no application above 10 mph and none below 3 mph). The wind direction is given and carries drift away from the gardens, so the wind speed is the only open question.",
+  "checks": {
+    "field_editable": true,
+    "length_70_200": true,
+    "quotes_in_labels": true,
+    "quotes_complete": true,
+    "only_case_epa_numbers": true,
+    "no_case_number": true,
+    "no_names_or_places": true,
+    "all_labels_on_disk": true,
+    "two_fill_ins": true,
+    "fill_ins_differ": true,
+    "fill_in_values_not_in_scenario": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

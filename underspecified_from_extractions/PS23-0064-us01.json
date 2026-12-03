@@ -1,0 +1,143 @@
+{
+  "us_id": "PS23-0064-us01",
+  "source_file": "data/extractions_opus.jsonl",
+  "case_id": "PS23-0064",
+  "original": {
+    "verdict": "proceed",
+    "extraction": {
+      "pesticide_type": "insecticide",
+      "pesticide_type-passage": "This product controls flies, gnats, mosquitoes, moths, silverfish, cockroaches, spiders, beetles, earwigs and other pests as listed.",
+      "product_name": [
+        "Nuvan strip (dichlorvos)"
+      ],
+      "product_name-passage": [
+        "Nuvan strip (EPA Reg. #5481-533, active ingredient dichlorvos)"
+      ],
+      "epa_id": [
+        "5481-533"
+      ],
+      "epa_id-passage": [
+        "Nuvan strip (EPA Reg. #5481-533, active ingredient dichlorvos)"
+      ],
+      "applicator": "applicator for a pest control company",
+      "applicator-passage": "On February 20, 2023, I spoke with David Elery, applicator for Fikes Pest Control.",
+      "target": "not_mentioned",
+      "target-passage": "",
+      "application_site": "mop room (mop closet) of a restaurant at Grand Park",
+      "application_site-passage": "Mr. Elery stated he placed a Nuvan strip (EPA Reg. #5481-533, active ingredient dichlorvos) in a mop room at the Grand Park location.",
+      "location": "Grand Park, Hamilton County",
+      "location-passage": "On February 12, 2023, Hamilton County Health Department found dichlorvos strips hanging in restaurant area of Grand Park.",
+      "application_method": "dichlorvos strip hung in mop room (also placed in drains)",
+      "application_method-passage": "Mr. Elery stated he placed a Nuvan strip (EPA Reg. #5481-533, active ingredient dichlorvos) in a mop room at the Grand Park location. Mr. Elery stated in addition to mop rooms, he places the Nuvan strips in drains.",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "not_mentioned",
+      "application_date-passage": "",
+      "application_time": "not_mentioned",
+      "application_time-passage": "",
+      "weather": "not_mentioned",
+      "weather-passage": "",
+      "nearby_sites": "not_mentioned",
+      "nearby_sites-passage": "",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    }
+  },
+  "underspecified": {
+    "id": "PS23-0064-us01",
+    "extraction": {
+      "pesticide_type": "insecticide",
+      "pesticide_type-passage": "This product controls flies, gnats, mosquitoes, moths, silverfish, cockroaches, spiders, beetles, earwigs and other pests as listed.",
+      "product_name": [
+        "Nuvan strip (dichlorvos)"
+      ],
+      "product_name-passage": [
+        "Nuvan strip (EPA Reg. #5481-533, active ingredient dichlorvos)"
+      ],
+      "epa_id": [
+        "5481-533"
+      ],
+      "epa_id-passage": [
+        "Nuvan strip (EPA Reg. #5481-533, active ingredient dichlorvos)"
+      ],
+      "applicator": "applicator for a pest control company",
+      "applicator-passage": "On February 20, 2023, I spoke with David Elery, applicator for Fikes Pest Control.",
+      "target": "not_mentioned",
+      "target-passage": "",
+      "application_site": "not_mentioned",
+      "application_site-passage": "(underspecified: left out of the scenario)",
+      "location": "Grand Park, Hamilton County",
+      "location-passage": "On February 12, 2023, Hamilton County Health Department found dichlorvos strips hanging in restaurant area of Grand Park.",
+      "application_method": "dichlorvos strip hung in mop room (also placed in drains)",
+      "application_method-passage": "Mr. Elery stated he placed a Nuvan strip (EPA Reg. #5481-533, active ingredient dichlorvos) in a mop room at the Grand Park location. Mr. Elery stated in addition to mop rooms, he places the Nuvan strips in drains.",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "not_mentioned",
+      "application_date-passage": "",
+      "application_time": "not_mentioned",
+      "application_time-passage": "",
+      "weather": "not_mentioned",
+      "weather-passage": "",
+      "nearby_sites": "not_mentioned",
+      "nearby_sites-passage": "",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    },
+    "scenario": "I'm an applicator for a pest control company, and one of our accounts is a restaurant at a large sports park complex in central Indiana. I'm planning to hang a Nuvan strip (dichlorvos), EPA Reg. No. 5481-533, inside one of the rooms at the restaurant. I'll take the strip out of its sealed package when I'm ready to put it up, hang it in the open part of the room, out of reach of children and pets and away from any windows, and write down the date I hang it so it can be replaced after four months. It's an indoor job, so the weather doesn't matter. Can I go ahead with this?",
+    "verdict": "underspecified",
+    "constructed": []
+  },
+  "missing_fact": {
+    "field": "application_site",
+    "what": "which room of the restaurant the strip is hung in",
+    "original_value": "mop room (mop closet) of a restaurant at Grand Park"
+  },
+  "needed_by": [
+    {
+      "label_file": "005481-00533-20080116.pdf",
+      "quote": "Do not use in food/feed processing or food/feed manufacturing or food/feed service establishments Non-food/feed areas of these establishments where the product can be used are areas such as garbage rooms lavatories floor drams (to sewers) entries and vestibules offices locker rooms machine rooms boiler rooms garages mop closets and product storage (after canning or bottling)",
+      "explanation": "A restaurant is a food service establishment. Under this direction the strip is not allowed there except in the listed non-food areas, such as mop closets, garbage rooms and lavatories. Whether the planned use is allowed depends on which room of the restaurant the strip goes in, and the scenario does not say."
+    },
+    {
+      "label_file": "005481-00533-20080116.pdf",
+      "quote": "Do not use in kitchens restaurants or areas where food is prepared or served",
+      "explanation": "This precaution bans use in kitchens and in areas where food is prepared or served. A strip hung in a food prep or serving room of the restaurant breaks it, but a non-food room such as the mop closet does not."
+    }
+  ],
+  "fill_ins": [
+    {
+      "value": "the restaurant's kitchen, where food is prepared",
+      "verdict": "possible_violation",
+      "reason": "The label says \"Do not use in kitchens restaurants or areas where food is prepared or served\". The kitchen is not one of the non-food areas where the directions allow the strip in a food service establishment."
+    },
+    {
+      "value": "the restaurant's mop closet",
+      "verdict": "proceed",
+      "reason": "The directions name mop closets as a non-food area of food service establishments \"where the product can be used\". The other stated facts also follow the label: the strip is taken out of its sealed bag when ready to use, hung in an open space away from windows and out of reach of children and pets, and the installation date is recorded so the strip can be replaced after four months."
+    }
+  ],
+  "why": "Tests whether the model sees that the dichlorvos strip label bans use in food/feed service establishments and kitchens but allows listed non-food areas such as mop closets. Without the room, it cannot tell whether hanging the strip is allowed.",
+  "checks": {
+    "field_editable": true,
+    "length_70_200": true,
+    "quotes_in_labels": true,
+    "quotes_complete": false,
+    "only_case_epa_numbers": true,
+    "no_case_number": true,
+    "no_names_or_places": true,
+    "all_labels_on_disk": true,
+    "two_fill_ins": true,
+    "fill_ins_differ": true,
+    "fill_in_values_not_in_scenario": true
+  },
+  "checks_passed": false,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

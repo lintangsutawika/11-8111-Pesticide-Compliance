@@ -1,0 +1,139 @@
+{
+  "us_id": "PS22-0323-us01",
+  "source_file": "data/extractions_opus.jsonl",
+  "case_id": "PS22-0323",
+  "original": {
+    "verdict": "possible_violation",
+    "extraction": {
+      "pesticide_type": "fungicide",
+      "pesticide_type-passage": "sprayed the adjacent field with Trivapro Fungicide while winds were blowing toward Mr. Morgan.",
+      "product_name": [
+        "Trivapro (benzovindiflupyr, azoxystrobin, propiconazole)"
+      ],
+      "product_name-passage": [
+        "Trivapro (EPA Reg#100-1613), active ingredients benzovindiflupyr, azoxystrobin and propiconazole."
+      ],
+      "epa_id": [
+        "100-1613"
+      ],
+      "epa_id-passage": [
+        "Trivapro (EPA Reg#100-1613)"
+      ],
+      "applicator": "certified commercial applicator (licensed Indiana pesticide business)",
+      "applicator-passage": "I determined Vertical Vegetation Management, a licensed Indiana pesticide business, made the application. I contacted the company and obtained application information which indicated certified applicator Jess Sadler sprayed the adjacent field with Trivapro Fungicide while winds were blowing toward Mr. Morgan.",
+      "target": "corn",
+      "target-passage": "an aerial application was made to a corn field near the intersection",
+      "application_site": "corn field at the southwest corner of the intersection of CR200 North and CR500 East",
+      "application_site-passage": "he was surprised the field, which was at the southwest corner of the intersection, was sprayed while he was on-site.",
+      "location": "CR200 North and CR500 East in Wabash County",
+      "location-passage": "on a pole at CR200 North and CR500 East in Wabash County",
+      "application_method": "aerial application",
+      "application_method-passage": "an aerial application was made to a corn field near the intersection",
+      "equipment": "helicopter",
+      "equipment-passage": "Complainant stated he was drifted on by a helicopter making an application to an adjacent corn field.",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "July 20, 2022",
+      "application_date-passage": "On July 20, I spoke with Cory Morgan who reported he was on a ladder installing fiber-optic cable on a pole at CR200 North and CR500 East in Wabash County earlier in the day when a helicopter began spraying the adjacent corn field.",
+      "application_time": "not_mentioned",
+      "application_time-passage": "",
+      "weather": "wind from the west-southwest at 8 mph, toward the intersection where the complainant was working (applicator's records)",
+      "weather-passage": "Winds during the application were reported as blowing from the west-southwest, toward the intersection where Mr. Morgan was working, at 8mph.",
+      "nearby_sites": "worker on a ladder installing fiber-optic cable on a utility pole at the intersection next to the field, with his truck and trailer parked along the road; downwind of the application",
+      "nearby_sites-passage": "His truck and trailer were parked near the pole along the side of the road, as it was the day prior at the time of the application.",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    }
+  },
+  "underspecified": {
+    "id": "PS22-0323-us01",
+    "extraction": {
+      "pesticide_type": "fungicide",
+      "pesticide_type-passage": "sprayed the adjacent field with Trivapro Fungicide while winds were blowing toward Mr. Morgan.",
+      "product_name": [
+        "Trivapro (benzovindiflupyr, azoxystrobin, propiconazole)"
+      ],
+      "product_name-passage": [
+        "Trivapro (EPA Reg#100-1613), active ingredients benzovindiflupyr, azoxystrobin and propiconazole."
+      ],
+      "epa_id": [
+        "100-1613"
+      ],
+      "epa_id-passage": [
+        "Trivapro (EPA Reg#100-1613)"
+      ],
+      "applicator": "certified commercial applicator (licensed Indiana pesticide business)",
+      "applicator-passage": "I determined Vertical Vegetation Management, a licensed Indiana pesticide business, made the application. I contacted the company and obtained application information which indicated certified applicator Jess Sadler sprayed the adjacent field with Trivapro Fungicide while winds were blowing toward Mr. Morgan.",
+      "target": "corn",
+      "target-passage": "an aerial application was made to a corn field near the intersection",
+      "application_site": "corn field at the southwest corner of the intersection of CR200 North and CR500 East",
+      "application_site-passage": "he was surprised the field, which was at the southwest corner of the intersection, was sprayed while he was on-site.",
+      "location": "CR200 North and CR500 East in Wabash County",
+      "location-passage": "on a pole at CR200 North and CR500 East in Wabash County",
+      "application_method": "aerial application",
+      "application_method-passage": "an aerial application was made to a corn field near the intersection",
+      "equipment": "helicopter",
+      "equipment-passage": "Complainant stated he was drifted on by a helicopter making an application to an adjacent corn field.",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "July 20, 2022",
+      "application_date-passage": "On July 20, I spoke with Cory Morgan who reported he was on a ladder installing fiber-optic cable on a pole at CR200 North and CR500 East in Wabash County earlier in the day when a helicopter began spraying the adjacent corn field.",
+      "application_time": "not_mentioned",
+      "application_time-passage": "",
+      "weather": "wind from the west-southwest at 8 mph, toward the intersection where the complainant was working (applicator's records)",
+      "weather-passage": "Winds during the application were reported as blowing from the west-southwest, toward the intersection where Mr. Morgan was working, at 8mph.",
+      "nearby_sites": "worker on a ladder installing fiber-optic cable on a utility pole at the intersection next to the field, with his truck and trailer parked along the road; downwind of the application",
+      "nearby_sites-passage": "His truck and trailer were parked near the pole along the side of the road, as it was the day prior at the time of the application.",
+      "buffer": "not_mentioned",
+      "buffer-passage": "",
+      "weather-left_out": "wind direction"
+    },
+    "scenario": "I'm a certified commercial applicator with a licensed pesticide business, and in mid-July I'm planning to apply Trivapro fungicide (EPA Reg. No. 100-1613) by helicopter to a corn field in a rural county in northern Indiana. The field sits at the southwest corner of a crossroads of two county roads, so the intersection is at the field's northeast corner. Right now a utility worker is up on a ladder installing fiber-optic cable on a utility pole at that intersection, next to the field, and his truck and trailer are parked along the road. The wind is at about 8 mph. Can I go ahead with this application?",
+    "verdict": "underspecified",
+    "constructed": []
+  },
+  "missing_fact": {
+    "field": "weather",
+    "what": "wind direction",
+    "original_value": "wind from the west-southwest at 8 mph, toward the intersection where the worker was"
+  },
+  "needed_by": [
+    {
+      "label_file": "000100-01613-20211215.pdf",
+      "quote": "Do not apply this product in a way that will contact workers or other persons, either directly or through drift. Only protected handlers may be in the area during application.",
+      "explanation": "The utility worker at the intersection on the field's northeast corner is not a protected handler. Whether a helicopter application would contact him through drift depends on whether the wind blows from the field toward the intersection, and the scenario does not give the wind direction."
+    }
+  ],
+  "fill_ins": [
+    {
+      "value": "wind from the west-southwest at 8 mph",
+      "verdict": "possible_violation",
+      "reason": "A west-southwest wind carries spray from the field toward the intersection on its northeast corner, where the worker is on the ladder. Spraying would contact a person through drift, which breaks the label's rule 'Do not apply this product in a way that will contact workers or other persons, either directly or through drift.'"
+    },
+    {
+      "value": "wind from the northeast at 8 mph",
+      "verdict": "proceed",
+      "reason": "A northeast wind carries spray away from the intersection and across the field, so it would not reach the worker. The 8 mph wind is under the label's aerial limit ('Do not apply when wind speeds exceed 15 mph at the application site'), and corn is a crop listed on the label, so no stated fact breaks a binding requirement."
+    }
+  ],
+  "why": "Tests whether the model sees that the label's ban on applying in a way that will contact other persons through drift cannot be judged without knowing whether the wind blows from the field toward the worker at the intersection on the field's northeast corner.",
+  "checks": {
+    "field_editable": true,
+    "length_70_200": true,
+    "quotes_in_labels": true,
+    "quotes_complete": true,
+    "only_case_epa_numbers": true,
+    "no_case_number": true,
+    "no_names_or_places": true,
+    "all_labels_on_disk": true,
+    "two_fill_ins": true,
+    "fill_ins_differ": true,
+    "fill_in_values_not_in_scenario": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

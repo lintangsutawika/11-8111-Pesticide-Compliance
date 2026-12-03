@@ -1,0 +1,157 @@
+{
+  "us_id": "PS24-0294-us01",
+  "source_file": "data/extractions_opus.jsonl",
+  "case_id": "PS24-0294",
+  "original": {
+    "verdict": "possible_violation",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "I responded to a complaint of herbicide overspray to the property of Gary Anderson after a herbicide application was made to a fence line by the neighboring grower.",
+      "product_name": [
+        "Buccaneer 5 Extra (glyphosate)",
+        "Interline (glufosinate)",
+        "Crossbow (2,4-D and triclopyr)"
+      ],
+      "product_name-passage": [
+        "-Buccaneer 5 Extra EPA Reg#55467-15, active ingredient glyphosate",
+        "-Interline EPA Reg#70506-310, active ingredient glufosinate",
+        "-Crossbow EPA Reg#62719-260-1381, active ingredients 2,4-D and triclopyr"
+      ],
+      "epa_id": [
+        "55467-15",
+        "70506-310",
+        "62719-260-1381"
+      ],
+      "epa_id-passage": [
+        "-Buccaneer 5 Extra EPA Reg#55467-15, active ingredient glyphosate",
+        "-Interline EPA Reg#70506-310, active ingredient glufosinate",
+        "-Crossbow EPA Reg#62719-260-1381, active ingredients 2,4-D and triclopyr"
+      ],
+      "applicator": "neighboring grower (farmer)",
+      "applicator-passage": "after a herbicide application was made to a fence line by the neighboring grower.",
+      "target": "vegetation and trees along the fence line",
+      "target-passage": "I contacted Eric Fogle who confirmed he sprayed the fence line to control vegetation.",
+      "application_site": "west fence line between the grower's field and the complainant's wooded property",
+      "application_site-passage": "Mr. Fogle indicated he sprayed the west fence line with Crossbow and Roundup on August 12",
+      "location": "north side of County Road 200S, Randolph County (Winchester, IN 47394)",
+      "location-passage": "I met Mr. Anderson at his property on the north side of County Road 200S in Randolph County.",
+      "application_method": "spraying over the fence row",
+      "application_method-passage": "Complainant stated he has video of Eric Fogle on a 4 wheeler spraying over a fence row onto the complainant's property.",
+      "equipment": "4 wheeler sprayer",
+      "equipment-passage": "Complainant stated he has video of Eric Fogle on a 4 wheeler spraying over a fence row onto the complainant's property.",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "August 12",
+      "application_date-passage": "Mr. Fogle reportedly sprayed the fence line on August 12 at 5pm while winds were from the north-northwest at 3mph.",
+      "application_time": "5pm",
+      "application_time-passage": "Mr. Fogle reportedly sprayed the fence line on August 12 at 5pm",
+      "weather": "wind from the north-northwest at 3 mph",
+      "weather-passage": "Mr. Fogle reportedly sprayed the fence line on August 12 at 5pm while winds were from the north-northwest at 3mph.",
+      "nearby_sites": "complainant's wooded property directly across the fence, bordered by the grower's field on the west, north and east sides",
+      "nearby_sites-passage": "The wooded property was bordered on the west, north and east sides by the Fogle field.",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    }
+  },
+  "underspecified": {
+    "id": "PS24-0294-us01",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "I responded to a complaint of herbicide overspray to the property of Gary Anderson after a herbicide application was made to a fence line by the neighboring grower.",
+      "product_name": [
+        "Buccaneer 5 Extra (glyphosate)",
+        "Interline (glufosinate)",
+        "Crossbow (2,4-D and triclopyr)"
+      ],
+      "product_name-passage": [
+        "-Buccaneer 5 Extra EPA Reg#55467-15, active ingredient glyphosate",
+        "-Interline EPA Reg#70506-310, active ingredient glufosinate",
+        "-Crossbow EPA Reg#62719-260-1381, active ingredients 2,4-D and triclopyr"
+      ],
+      "epa_id": [
+        "55467-15",
+        "70506-310",
+        "62719-260-1381"
+      ],
+      "epa_id-passage": [
+        "-Buccaneer 5 Extra EPA Reg#55467-15, active ingredient glyphosate",
+        "-Interline EPA Reg#70506-310, active ingredient glufosinate",
+        "-Crossbow EPA Reg#62719-260-1381, active ingredients 2,4-D and triclopyr"
+      ],
+      "applicator": "neighboring grower (farmer)",
+      "applicator-passage": "after a herbicide application was made to a fence line by the neighboring grower.",
+      "target": "vegetation and trees along the fence line",
+      "target-passage": "I contacted Eric Fogle who confirmed he sprayed the fence line to control vegetation.",
+      "application_site": "west fence line between the grower's field and the complainant's wooded property",
+      "application_site-passage": "Mr. Fogle indicated he sprayed the west fence line with Crossbow and Roundup on August 12",
+      "location": "north side of County Road 200S, Randolph County (Winchester, IN 47394)",
+      "location-passage": "I met Mr. Anderson at his property on the north side of County Road 200S in Randolph County.",
+      "application_method": "spraying over the fence row",
+      "application_method-passage": "Complainant stated he has video of Eric Fogle on a 4 wheeler spraying over a fence row onto the complainant's property.",
+      "equipment": "4 wheeler sprayer",
+      "equipment-passage": "Complainant stated he has video of Eric Fogle on a 4 wheeler spraying over a fence row onto the complainant's property.",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "August 12",
+      "application_date-passage": "Mr. Fogle reportedly sprayed the fence line on August 12 at 5pm while winds were from the north-northwest at 3mph.",
+      "application_time": "5pm",
+      "application_time-passage": "Mr. Fogle reportedly sprayed the fence line on August 12 at 5pm",
+      "weather": "wind from the north-northwest at 3 mph",
+      "weather-passage": "Mr. Fogle reportedly sprayed the fence line on August 12 at 5pm while winds were from the north-northwest at 3mph.",
+      "nearby_sites": "complainant's wooded property directly across the fence, bordered by the grower's field on the west, north and east sides",
+      "nearby_sites-passage": "The wooded property was bordered on the west, north and east sides by the Fogle field.",
+      "buffer": "not_mentioned",
+      "buffer-passage": "",
+      "weather-left_out": "wind direction"
+    },
+    "scenario": "I farm the field next to a neighbor's wooded property, and I want to spray the vegetation and trees along the west fence line between my field and the woods. I'll be on a 4 wheeler sprayer, spraying over the fence row, with a mix of Buccaneer 5 Extra (EPA Reg. No. 55467-15), Interline (EPA Reg. No. 70506-310) and Crossbow (EPA Reg. No. 62719-260-1381). I plan to do it around 5 in the evening in mid-August, in a rural county in east-central Indiana. The forecast is a 3 mph wind. The wooded property is directly across the fence on the east side, and my own field wraps around the woods on its west, north and east sides. Can I go ahead with this?",
+    "verdict": "underspecified",
+    "constructed": [
+      "Wooded property lies directly east of the fence line being sprayed. The extraction says the fence line is the woods' west boundary and the grower's field borders the woods on the west, north and east sides, so the woods are on the east side of this fence."
+    ]
+  },
+  "missing_fact": {
+    "field": "weather",
+    "what": "wind direction",
+    "original_value": "wind from the north-northwest at 3 mph"
+  },
+  "needed_by": [
+    {
+      "label_file": "062719-00260-20091106.pdf",
+      "quote": "Do not apply at wind speeds greater than 10 mph. Only apply this product if the wind direction favors on-target deposition and there are not sensitive areas (including, but not limited to, residential areas, bodies of water, known habitat for nontarget species, nontarget crops) within 250 feet downwind.",
+      "explanation": "The 3 mph wind is within the speed limit, but Crossbow may be applied only if the wind direction favors on-target deposition and no sensitive area lies within 250 feet downwind. The neighbor's woods are right across the fence on the east side. Without the wind direction, there is no way to tell whether the woods would be downwind."
+    }
+  ],
+  "fill_ins": [
+    {
+      "value": "wind from the west at 3 mph",
+      "verdict": "possible_violation",
+      "reason": "A west wind blows across the fence row straight into the neighbor's woods directly east of it. That puts nontarget vegetation and habitat within 250 feet downwind, and the wind does not favor on-target deposition, so the Crossbow Wind Speed restriction is broken."
+    },
+    {
+      "value": "wind from the east at 3 mph",
+      "verdict": "proceed",
+      "reason": "An east wind carries any spray away from the woods and back over the grower's own field, so no neighboring sensitive area is downwind. At 3 mph the wind is within Crossbow's 10 mph maximum and not below the 3 mph inversion-check threshold, and it is within Buccaneer's 2-10 mph range. Fencerows are a listed site on the Crossbow, Buccaneer 5 Extra and Interline labels."
+    }
+  ],
+  "why": "Tests whether the model sees that the Crossbow wind rule (on-target deposition, no sensitive areas within 250 feet downwind) cannot be judged without the wind direction when wooded property is right across the fence.",
+  "checks": {
+    "field_editable": true,
+    "length_70_200": true,
+    "quotes_in_labels": false,
+    "quotes_complete": true,
+    "only_case_epa_numbers": true,
+    "no_case_number": true,
+    "no_names_or_places": true,
+    "all_labels_on_disk": true,
+    "two_fill_ins": true,
+    "fill_ins_differ": true,
+    "fill_in_values_not_in_scenario": true
+  },
+  "checks_passed": false,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

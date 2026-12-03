@@ -1,0 +1,159 @@
+{
+  "us_id": "PS23-0184-us01",
+  "source_file": "data/extractions_opus.jsonl",
+  "case_id": "PS23-0184",
+  "original": {
+    "verdict": "possible_violation",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "I responded to a complaint of off-target herbicide movement from a roadside right-of-way application to soybean fields farmed by Brad Logue.",
+      "product_name": [
+        "Method 240SL (aminocyclopyrachlor)",
+        "Escort (metsulfuron methyl)"
+      ],
+      "product_name-passage": [
+        "Method 240SL (EPA Reg#432-1565), active ingredient aminocyclopyrachlor",
+        "Escort (EPA Reg#432-1549), active ingredient metsulfuron methyl"
+      ],
+      "epa_id": [
+        "432-1565",
+        "432-1549",
+        "62719-519"
+      ],
+      "epa_id-passage": [
+        "Method 240SL (EPA Reg#432-1565)",
+        "Escort (EPA Reg#432-1549)",
+        "062719-00519-20210204.pdf"
+      ],
+      "applicator": "certified commercial applicator (roadside contractor for INDOT)",
+      "applicator-passage": "I received the application records which indicated Certified Applicator Joseph Hicks sprayed the roadsides adjacent to the Logue fields",
+      "target": "roadside vegetation on the right-of-way",
+      "target-passage": "Mr. Kraushar who confirmed Deangelo Contracting Services (DCS) was contracted for roadside herbicide applications for INDOT.",
+      "application_site": "roadside right-of-way shoulders along US Highway 27 adjacent to soybean fields",
+      "application_site-passage": "sprayed the roadsides adjacent to the Logue fields in the afternoon of May 3",
+      "location": "US Highway 27 between Salem Road and Sanford Road, Union County",
+      "location-passage": "we met at the fields along US Highway 27 between Salem Road and Sanford Road in Union County.",
+      "application_method": "right-of-way spraying (tank mix)",
+      "application_method-passage": "I responded to a complaint of off-target herbicide movement from a roadside right-of-way application",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "May 3 (2023)",
+      "application_date-passage": "He indicated the roadsides at the site were sprayed May 3",
+      "application_time": "afternoon",
+      "application_time-passage": "in the afternoon of May 3",
+      "weather": "not_mentioned",
+      "weather-passage": "",
+      "nearby_sites": "complainant's soybean fields on both sides of the highway, adjacent to the roadside shoulders, with low areas that receive runoff from the road",
+      "nearby_sites-passage": "We looked at the two fields, one on each side of the road, in which he reported having runoff issues previously.",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    }
+  },
+  "underspecified": {
+    "id": "PS23-0184-us01",
+    "extraction": {
+      "pesticide_type": "herbicide",
+      "pesticide_type-passage": "I responded to a complaint of off-target herbicide movement from a roadside right-of-way application to soybean fields farmed by Brad Logue.",
+      "product_name": [
+        "Method 240SL (aminocyclopyrachlor)",
+        "Escort (metsulfuron methyl)"
+      ],
+      "product_name-passage": [
+        "Method 240SL (EPA Reg#432-1565), active ingredient aminocyclopyrachlor",
+        "Escort (EPA Reg#432-1549), active ingredient metsulfuron methyl"
+      ],
+      "epa_id": [
+        "432-1565",
+        "432-1549",
+        "62719-519"
+      ],
+      "epa_id-passage": [
+        "Method 240SL (EPA Reg#432-1565)",
+        "Escort (EPA Reg#432-1549)",
+        "062719-00519-20210204.pdf"
+      ],
+      "applicator": "certified commercial applicator (roadside contractor for INDOT)",
+      "applicator-passage": "I received the application records which indicated Certified Applicator Joseph Hicks sprayed the roadsides adjacent to the Logue fields",
+      "target": "roadside vegetation on the right-of-way",
+      "target-passage": "Mr. Kraushar who confirmed Deangelo Contracting Services (DCS) was contracted for roadside herbicide applications for INDOT.",
+      "application_site": "roadside right-of-way shoulders along US Highway 27 adjacent to soybean fields",
+      "application_site-passage": "sprayed the roadsides adjacent to the Logue fields in the afternoon of May 3",
+      "location": "US Highway 27 between Salem Road and Sanford Road, Union County",
+      "location-passage": "we met at the fields along US Highway 27 between Salem Road and Sanford Road in Union County.",
+      "application_method": "right-of-way spraying (tank mix)",
+      "application_method-passage": "I responded to a complaint of off-target herbicide movement from a roadside right-of-way application",
+      "equipment": "not_mentioned",
+      "equipment-passage": "",
+      "application_rate": "not_mentioned",
+      "application_rate-passage": "",
+      "application_date": "May 3 (2023)",
+      "application_date-passage": "He indicated the roadsides at the site were sprayed May 3",
+      "application_time": "afternoon",
+      "application_time-passage": "in the afternoon of May 3",
+      "weather": "not_mentioned",
+      "weather-passage": "",
+      "nearby_sites": "complainant's soybean fields on both sides of the highway, adjacent to the roadside shoulders, with low areas that receive runoff from the road",
+      "nearby_sites-passage": "We looked at the two fields, one on each side of the road, in which he reported having runoff issues previously.",
+      "buffer": "not_mentioned",
+      "buffer-passage": "",
+      "weather-left_out": "wind speed"
+    },
+    "scenario": "I'm a certified commercial applicator working as a roadside contractor for the state highway department. In early May I plan to spray the right-of-way shoulders along a U.S. highway in a rural county in eastern Indiana, treating roadside vegetation with a tank mix of Method 240SL (EPA Reg. No. 432-1565) and Escort XP (EPA Reg. No. 432-1549). I'll be spraying from the ground along the shoulders in the afternoon. The wind is from the west. Soybean fields run right up to the shoulders on both the north and south sides of the highway. Can I go ahead with this?",
+    "verdict": "underspecified",
+    "constructed": [
+      "ground application along the shoulders — the extraction says only 'right-of-way spraying' and gives no equipment; roadside contractor spraying is ground work, and this rules out the aerial reading",
+      "wind direction (from the west) — the extraction gives no weather; soybean fields are on both sides of the road, so the direction does not change the verdict"
+    ]
+  },
+  "missing_fact": {
+    "field": "weather",
+    "what": "wind speed",
+    "original_value": "not_mentioned"
+  },
+  "needed_by": [
+    {
+      "label_file": "000432-01565-20221028.pdf",
+      "quote": "not apply when wind speed is greater than 10 mph.",
+      "explanation": "This sentence is in the GROUND APPLICATIONS / BROADCAST section of the Method 240SL label. It starts with 'Do' at the end of line 520 and continues after a page break, so only the continuous span can be quoted. The scenario is a ground application of Method 240SL, so whether it is allowed depends on the wind speed the item leaves out."
+    },
+    {
+      "label_file": "000432-01549-20210224.pdf",
+      "quote": "Do not apply when wind speeds exceed 10 miles per hour at the application site.",
+      "explanation": "This bullet appears under both 'Ground Boom Applications:' and 'Boom-less Ground Applications:' in the Escort XP label, so it applies to ground spraying of the shoulder whatever ground equipment is used. Whether Escort XP may be applied depends on the wind speed at the site."
+    }
+  ],
+  "fill_ins": [
+    {
+      "value": "steady 14 mph wind from the west",
+      "verdict": "possible_violation",
+      "reason": "14 mph is over the 10 mph ground-application limit on Method 240SL ('Do not apply when wind speed is greater than 10 mph') and over the Escort XP limit ('Do not apply when wind speeds exceed 10 miles per hour at the application site')."
+    },
+    {
+      "value": "steady 6 mph wind from the west",
+      "verdict": "proceed",
+      "reason": "6 mph is within both labels' 10 mph ground limits and above the 3 mph low end the Method label warns about (for inversion risk). Rights-of-way are a listed site on Escort XP, and the item describes roadside right-of-way vegetation work that Method 240SL also covers. No rate, buffer or other stated fact breaks a binding requirement on either label."
+    }
+  ],
+  "why": "Both the Method 240SL and Escort XP labels ban ground spraying when the wind is over 10 mph. Without the wind speed, the labels cannot say whether this roadside tank-mix job next to soybean fields is allowed.",
+  "checks": {
+    "field_editable": true,
+    "length_70_200": true,
+    "quotes_in_labels": true,
+    "quotes_complete": false,
+    "only_case_epa_numbers": true,
+    "no_case_number": true,
+    "no_names_or_places": true,
+    "all_labels_on_disk": true,
+    "two_fill_ins": true,
+    "fill_ins_differ": true,
+    "fill_in_values_not_in_scenario": true
+  },
+  "checks_passed": false,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}

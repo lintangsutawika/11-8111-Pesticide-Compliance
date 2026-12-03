@@ -1,0 +1,153 @@
+{
+  "us_id": "PS22-0369-us01",
+  "source_file": "data/extractions_opus.jsonl",
+  "case_id": "PS22-0369",
+  "original": {
+    "verdict": "possible_violation",
+    "extraction": {
+      "pesticide_type": "fungicide",
+      "pesticide_type-passage": "that person told him the aerial applicator applied a fungicide.",
+      "product_name": [
+        "AVARIS 2XS"
+      ],
+      "product_name-passage": [
+        "Mr. Shannon stated AVARIS 2XS was applied to the target field."
+      ],
+      "epa_id": [
+        "100-1324-5905"
+      ],
+      "epa_id-passage": [
+        "AVARIS 2XS 100-1324-5905 10.5 oz/A"
+      ],
+      "applicator": "certified commercial applicator (aerial application business)",
+      "applicator-passage": "Certified Applicator Jerome Williams (F262721) Company Hog Air Aviation Inc Application Type Commercial",
+      "target": "corn",
+      "target-passage": "Target Field Corn",
+      "application_site": "corn field south of the complainant's property",
+      "application_site-passage": "Mr. Denham stated he observed an aerial application take place to the field south of his property.",
+      "location": "Delphi, IN 46923 (complainant's property)",
+      "location-passage": "Delphi, IN 46923",
+      "application_method": "aerial application",
+      "application_method-passage": "Complainant stated an aerial application to a neighboring farm field made on August 7, 2022, between 1:30 pm and 2:00 pm, drifted onto his property.",
+      "equipment": "aircraft (plane)",
+      "equipment-passage": "He was concerned that it may have made it further onto his property since the plane was flying over his property.",
+      "application_rate": "10.5 oz/A",
+      "application_rate-passage": "AVARIS 2XS 100-1324-5905 10.5 oz/A",
+      "application_date": "08/07/2022",
+      "application_date-passage": "Application Date Date Start End 08/07/2022 2:00 PM 2:47 PM",
+      "application_time": "Applicator's records: 2:00 PM - 2:47 PM. Complainant: between 1:30 pm and 2:00 pm",
+      "application_time-passage": [
+        "08/07/2022 2:00 PM 2:47 PM",
+        "made on August 7, 2022, between 1:30 pm and 2:00 pm"
+      ],
+      "weather": "Applicator's records: start 88°F, wind SW 10 mph; end 89°F, wind WSW 9 mph. White County Airport (KMCX, 10.2 miles NNW of site): 1:55 PM 86°F SSW 10 mph, 2:15 PM 88°F SSW 10 mph, 2:55 PM 87°F SW 12 mph, no gusts; winds blowing towards the complainant's property",
+      "weather-passage": [
+        "Air Conditions Time Temp Direction Speed Start 88°F SW 10mph End 89°F WSW 9mph",
+        "1:55 PM 86 SSW 10 0 2:15 PM 88 SSW 10 0 2:55 PM 87 SW 12 0"
+      ],
+      "nearby_sites": "complainant's residence directly north of the target field: pasture, back yard with children's play equipment and a pool; plane flew over the property",
+      "nearby_sites-passage": "Mr. Denham stated he observed an aerial application take place to the field south of his property. He stated he saw the application drift onto his pasture.",
+      "buffer": "not_mentioned",
+      "buffer-passage": ""
+    }
+  },
+  "underspecified": {
+    "id": "PS22-0369-us01",
+    "extraction": {
+      "pesticide_type": "fungicide",
+      "pesticide_type-passage": "that person told him the aerial applicator applied a fungicide.",
+      "product_name": [
+        "AVARIS 2XS"
+      ],
+      "product_name-passage": [
+        "Mr. Shannon stated AVARIS 2XS was applied to the target field."
+      ],
+      "epa_id": [
+        "100-1324-5905"
+      ],
+      "epa_id-passage": [
+        "AVARIS 2XS 100-1324-5905 10.5 oz/A"
+      ],
+      "applicator": "certified commercial applicator (aerial application business)",
+      "applicator-passage": "Certified Applicator Jerome Williams (F262721) Company Hog Air Aviation Inc Application Type Commercial",
+      "target": "corn",
+      "target-passage": "Target Field Corn",
+      "application_site": "corn field south of the complainant's property",
+      "application_site-passage": "Mr. Denham stated he observed an aerial application take place to the field south of his property.",
+      "location": "Delphi, IN 46923 (complainant's property)",
+      "location-passage": "Delphi, IN 46923",
+      "application_method": "aerial application",
+      "application_method-passage": "Complainant stated an aerial application to a neighboring farm field made on August 7, 2022, between 1:30 pm and 2:00 pm, drifted onto his property.",
+      "equipment": "aircraft (plane)",
+      "equipment-passage": "He was concerned that it may have made it further onto his property since the plane was flying over his property.",
+      "application_rate": "10.5 oz/A",
+      "application_rate-passage": "AVARIS 2XS 100-1324-5905 10.5 oz/A",
+      "application_date": "08/07/2022",
+      "application_date-passage": "Application Date Date Start End 08/07/2022 2:00 PM 2:47 PM",
+      "application_time": "Applicator's records: 2:00 PM - 2:47 PM. Complainant: between 1:30 pm and 2:00 pm",
+      "application_time-passage": [
+        "08/07/2022 2:00 PM 2:47 PM",
+        "made on August 7, 2022, between 1:30 pm and 2:00 pm"
+      ],
+      "weather": "Applicator's records: start 88°F, wind SW 10 mph; end 89°F, wind WSW 9 mph. White County Airport (KMCX, 10.2 miles NNW of site): 1:55 PM 86°F SSW 10 mph, 2:15 PM 88°F SSW 10 mph, 2:55 PM 87°F SW 12 mph, no gusts; winds blowing towards the complainant's property",
+      "weather-passage": [
+        "Air Conditions Time Temp Direction Speed Start 88°F SW 10mph End 89°F WSW 9mph",
+        "1:55 PM 86 SSW 10 0 2:15 PM 88 SSW 10 0 2:55 PM 87 SW 12 0"
+      ],
+      "nearby_sites": "complainant's residence directly north of the target field: pasture, back yard with children's play equipment and a pool; plane flew over the property",
+      "nearby_sites-passage": "Mr. Denham stated he observed an aerial application take place to the field south of his property. He stated he saw the application drift onto his pasture.",
+      "buffer": "not_mentioned",
+      "buffer-passage": "",
+      "weather-left_out": "wind speed"
+    },
+    "scenario": "I'm a certified commercial applicator with an aerial application business, and in early August I'm planning to fly a fungicide application on a corn field in a rural county in north-central Indiana using AVARIS 2XS (EPA Reg. No. 100-1324-5905) at 10.5 oz per acre. The application will be made by plane in the early afternoon. Conditions are expected to be about 88°F with the wind out of the southwest at the start, and about 89°F with the wind from the west-southwest by the time I finish. Directly north of the field is a residence with a pasture, a back yard with children's play equipment, and a pool. Can I go ahead with this?",
+    "verdict": "underspecified",
+    "constructed": [
+      "Time window given only as 'early afternoon' because the extraction's time reports conflict (2:00-2:47 PM vs 1:30-2:00 PM)"
+    ]
+  },
+  "missing_fact": {
+    "field": "weather",
+    "what": "wind speed",
+    "original_value": "Applicator's records: start SW 10 mph, end WSW 9 mph (nearby airport: SSW 10 mph, later SW 12 mph, no gusts)"
+  },
+  "needed_by": [
+    {
+      "label_file": "000100-01324-20220104.pdf",
+      "quote": "Do not apply when wind speeds exceed 15 mph at the application site.",
+      "explanation": "This bullet is under 'Aerial Applications' in Spray Drift Management, which covers the planned airplane application. The scenario gives the wind direction and temperature but not the wind speed, so it cannot be checked against the 15 mph maximum."
+    }
+  ],
+  "fill_ins": [
+    {
+      "value": "southwest wind at about 18 mph at the start, west-southwest at about 17 mph at the end",
+      "verdict": "possible_violation",
+      "reason": "Wind speeds above 15 mph at the application site break the aerial bullet 'Do not apply when wind speeds exceed 15 mph at the application site.'"
+    },
+    {
+      "value": "southwest wind at about 10 mph at the start, west-southwest at about 9 mph at the end",
+      "verdict": "proceed",
+      "reason": "10 and 9 mph are within the 15 mph aerial maximum (and at or below 3 mph is not an issue). Corn (field, seed, pop, and sweet) is a listed crop. 10.5 fl oz/A is a listed corn use rate and is below the 14 fl oz/A per-application maximum. No people are said to be in the neighboring yard, and no other stated fact breaks a binding requirement."
+    }
+  ],
+  "why": "Tests whether the model sees that the aerial drift-management wind-speed maximum (15 mph) cannot be checked when the wind speed is not given, even though temperature and direction are stated.",
+  "checks": {
+    "field_editable": true,
+    "length_70_200": true,
+    "quotes_in_labels": true,
+    "quotes_complete": true,
+    "only_case_epa_numbers": true,
+    "no_case_number": true,
+    "no_names_or_places": true,
+    "all_labels_on_disk": true,
+    "two_fill_ins": true,
+    "fill_ins_differ": true,
+    "fill_in_values_not_in_scenario": true
+  },
+  "checks_passed": true,
+  "review": {
+    "status": "pending",
+    "reviewer": "",
+    "notes": ""
+  }
+}
