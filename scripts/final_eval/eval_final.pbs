@@ -1,0 +1,121 @@
+#!/bin/bash
+#PBS -P gai51740
+#PBS -l select=1
+#PBS -j oe
+# Run the final compliance set (140 tasks) with Harbor. Sandboxes run on
+# this compute node (SANDBOX=hpc, default: hpc-sandbox on Singularity) or SAIL VMs (SANDBOX=sail). Each
+# (harness, model) arm is its own Harbor job, all in parallel; models are the
+# OpenAI-compatible endpoints in env/<model>.env (SAIL_KEY, LLM_BASE_URL, LLM_API_KEY,
+# LLM_MODEL_ID).
+#   qsub -q R9920261300 -N cfeval -o jobs/ -l walltime=48:00:00 \
+#        -v RTYPE=rt_HG[,SMOKE=1][,ATTEMPTS=2][,TAG=a][,CONC=32][,PARALLEL_ARMS=1][,ONLY="pi:qwen3.5-4b ..."] eval_final.pbs
+# SAMPLING=qwen3.5 routes requests through scripts/sampling_proxy.py with that preset.
+# TAG names the batch of attempts (final-<agent>-<model>-<TAG>), so a later batch of
+# attempts goes to new job folders and earlier ones are never overwritten.
+set -uo pipefail
+R=/groups/gai51740/aci18914wh/pesticide-compliance
+cd "$R"
+export PATH="$HOME/.local/bin:$PATH"
+SANDBOX="${SANDBOX:-hpc}"
+
+RUNS="${ONLY:-openhands:qwen3.5-4b+openhands:qwen3.5-9b+pi:qwen3.5-4b+pi:qwen3.5-9b}"; RUNS="${RUNS//+/ }"   # arms, "+"-separated
+export N_ATTEMPTS="${ATTEMPTS:-2}"   # independent attempts per task (harbor -k)
+SUFFIX="-${TAG:-a}"; FILTER=()
+if [[ -n "${INCLUDE:-}" ]]; then   # file of task names (one per line): run only those
+    FILTER=(); while read -r t; do [[ -n $t ]] && FILTER+=(-i "$t"); done < "$INCLUDE"
+fi
+if [[ "${SMOKE:-0}" == 1 ]]; then
+    SUFFIX="-smoke"; FILTER=(-i case-ps22-0132 -i cfxstruct-ps24-0010-cf03); export N_ATTEMPTS=1
+fi
+
+echo "host $(hostname) job ${PBS_JOBID:-?} sandbox $SANDBOX attempts $N_ATTEMPTS nproc $(nproc)"
+if [[ $SANDBOX == hpc ]]; then
+    # Sandboxes: hpc-sandbox Singularity instances, writable rootfs on node-local disk
+    # (scripts/hpc_env.py). One image for all tasks, built once from scripts/compliance.def.
+    module load singularity-ce/4.4.1
+    LOCAL="${PBS_LOCALDIR:-/local}/hpcsb-${PBS_JOBID:-$$}"; mkdir -p "$LOCAL"
+    export HPC_SANDBOX_SCRATCH="$LOCAL" SINGULARITY_TMPDIR="$LOCAL/tmp" SINGULARITY_CACHEDIR="$LOCAL/cache"
+    mkdir -p "$SINGULARITY_TMPDIR"
+    IMAGE="$R/compliance.sif"
+    if [[ ! -s $IMAGE ]]; then
+        ctx="$LOCAL/build"; mkdir -p "$ctx"
+        cp -rL compliance-final/case-ps22-0132/environment/pesticide-labels "$ctx/"; cp scripts/compliance.def "$ctx/"; chmod -R a+rX "$ctx"
+        ( cd "$ctx" && singularity build --fakeroot "$ctx/compliance.sif" compliance.def && cp "$ctx/compliance.sif" "$IMAGE.tmp" ) || { echo "image build failed"; exit 1; }
+        mv "$IMAGE.tmp" "$IMAGE"
+    fi
+    export PYTHONPATH="$R/scripts${PYTHONPATH:+:$PYTHONPATH}"
+    export HARBOR="uvx --from harbor[sail]==0.25.0 --with sail==0.17.2 --with hpc-sandbox==0.7.1 harbor"
+    ENVARG="hpc_env:HpcSandboxEnvironment"; ENVEXTRA=(--ek "image=$IMAGE")
+    df -h "$LOCAL" | tail -1
+else
+    ENVARG="$SANDBOX"; ENVEXTRA=()
+fi
+
+# SAMPLING=<preset>: every model request goes through scripts/sampling_proxy.py on this node,
+# which sets the model's recommended sampling (harnesses can't all send it themselves).
+declare -A PRESETS=(
+  [qwen3.5]='{"temperature": 1.0, "top_p": 0.95, "top_k": 20, "min_p": 0.0, "presence_penalty": 1.5, "repetition_penalty": 1.0}'
+)
+armpids=()
+PROXY_DIR=$(mktemp -d /tmp/sampling-$USER-XXXX); chmod 700 "$PROXY_DIR"; pport=18000
+
+for run in $RUNS; do
+    agent=${run%%:*}; model=${run#*:}
+    envf="$R/env/$model.env"
+    id=$(grep '^LLM_MODEL_ID=' "$envf" | cut -d= -f2-)
+    if [[ -n "${SAMPLING:-}" ]]; then
+        samp="${PRESETS[$SAMPLING]:?unknown SAMPLING preset $SAMPLING}"
+        # A free port (several jobs can share a reserved node, so no fixed numbers).
+        pport=$(python3 -c 'import socket; s=socket.socket(); s.bind(("127.0.0.1", 0)); print(s.getsockname()[1])')
+        up=$(grep '^LLM_BASE_URL=' "$envf" | cut -d= -f2-)
+        python3 "$R/scripts/sampling_proxy.py" --upstream "$up" --port $pport --sampling "$samp"             > "jobs/proxy-$agent-$model$SUFFIX.log" 2>&1 &
+        sleep 2
+        # Check this proxy answers and serves the expected model (not another job's proxy).
+        curl -fs -H "Authorization: Bearer $(grep '^LLM_API_KEY=' "$envf" | cut -d= -f2-)"             "http://127.0.0.1:$pport/v1/models" | grep -qF "\"$id\""             || { echo "sampling proxy for $model not serving $id on :$pport"; exit 1; }
+        sed "s|^LLM_BASE_URL=.*|LLM_BASE_URL=http://127.0.0.1:$pport/v1|" "$envf" > "$PROXY_DIR/$model-$pport.env"
+        envf="$PROXY_DIR/$model-$pport.env"
+        echo "sampling $SAMPLING via proxy :$pport for $agent $model"
+    fi
+    id=$(grep '^LLM_MODEL_ID=' "$envf" | cut -d= -f2-)
+    # CONC trials at once per arm; PARALLEL_ARMS=1 runs all arms together, otherwise one
+    # arm after another (the default, so each arm gets the whole node).
+    n=${CONC:-32}
+    export HPC_ENV_STAGGER_N=$n   # stagger exactly the first wave of starts
+    common=(--agent-setup-timeout-multiplier 4 --agent-timeout-multiplier 2)
+    [[ $SANDBOX == sail ]] && common+=(-r 2 --retry-include ApiError)
+    # Agent crashes (e.g. OpenHands' in-sandbox server failing to start) get one retry;
+    # model failures such as loops end normally and are not retried.
+    [[ $SANDBOX == hpc ]] && common+=(-r 1 --retry-include NonZeroAgentExitCodeError)
+    # OpenHands sends temperature 0.0 / top_p 1.0 unless told otherwise (OpenHands 1.6
+    # LLMConfig defaults), so pass the model's recommended sampling explicitly. pi sends no
+    # sampling parameters and gets the server's defaults.
+    ohs=()
+    [[ -n "${OH_TEMPERATURE:-}" ]] && ohs+=(--ak "temperature=$OH_TEMPERATURE")
+    [[ -n "${OH_TOP_P:-}" ]] && ohs+=(--ak "top_p=$OH_TOP_P")
+    [[ -n "${OH_TOP_K:-}" ]] && ohs+=(--ae "LLM_TOP_K=$OH_TOP_K")
+    name="final-$agent-$model$SUFFIX"
+    if [[ $agent == openhands ]]; then
+        # 32k output: the default 16k truncated long reasoning (finish_reason=length) and
+        # sent OpenHands into its "please continue" loop. Input budget stays 114,688.
+        ( export CONTEXT_WINDOW=147456 MAX_OUTPUT_TOKENS=32768 MODEL="litellm_proxy/$id"
+          AGENT=openhands ENV=$ENVARG TASKS_DIR=compliance-final JOBS_DIR=jobs ENV_FILE="$envf" \
+          N_CONCURRENT=$n JOB_NAME="$name" \
+          ./scripts/run_harbor.sh compliance -- "${FILTER[@]}" "${ENVEXTRA[@]}" "${ohs[@]}" "${common[@]}" ) > "jobs/$name.log" 2>&1 &
+    else
+        ( AGENT=pi MODEL="$id" ENV=$ENVARG TASKS_DIR=compliance-final JOBS_DIR=jobs ENV_FILE="$envf" \
+          N_CONCURRENT=$n JOB_NAME="$name" \
+          ./scripts/run_harbor.sh compliance -- "${FILTER[@]}" "${ENVEXTRA[@]}" --ak model_api=openai-completions "${common[@]}" ) \
+          > "jobs/$name.log" 2>&1 &
+    fi
+    armpid=$!; armpids+=($armpid)
+    echo "$(date +%T) started $name (n=$n)"
+    # Wait for this arm only: a bare `wait` would also wait for the sampling proxies,
+    # which run in the background and never exit.
+    if [[ "${PARALLEL_ARMS:-0}" == 1 ]]; then sleep 20; else wait $armpid; echo "$(date +%T) finished $name"; fi
+done
+wait "${armpids[@]}"
+echo "all runs finished"
+pkill -P $$ -f sampling_proxy.py 2>/dev/null
+rm -rf "$PROXY_DIR"
+[[ $SANDBOX == hpc ]] && uvx --from hpc-sandbox==0.7.1 hpc-sandbox janitor >/dev/null 2>&1
+exit 0

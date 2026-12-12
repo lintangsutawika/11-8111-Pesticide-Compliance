@@ -1,0 +1,14 @@
+#!/bin/bash
+#PBS -P gai51740
+#PBS -l select=1
+#PBS -j oe
+# Build DR-Tulu2's own service+eval image (their services.def) as drtulu2.sif.
+set -euo pipefail
+module load singularity-ce/4.4.1
+R=/groups/gai51740/aci18914wh/pesticide-compliance/drtulu2
+L=${PBS_LOCALDIR:-/local}/drtulu2-build; mkdir -p $L/tmp $L/cache
+export SINGULARITY_TMPDIR=$L/tmp SINGULARITY_CACHEDIR=$L/cache
+cp -r $R/client $L/ctx && chmod -R a+rX $L/ctx && cd $L/ctx
+time singularity build --fakeroot $L/drtulu2.sif services.def
+cp $L/drtulu2.sif $R/drtulu2.sif.tmp && mv $R/drtulu2.sif.tmp $R/drtulu2.sif
+singularity exec $R/drtulu2.sif sh -c 'java -version 2>&1 | head -1; rg --version | head -1; pandoc --version | head -1; xsv --version; /opt/eval/bin/python -c "import drtulu2.eval.generate; print(\"eval ok\")"; python -c "import pyserini; print(\"pyserini ok\")"'

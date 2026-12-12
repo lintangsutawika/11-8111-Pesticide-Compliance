@@ -94,7 +94,8 @@ def load_env(path: Path) -> None:
 def chat(model: str, messages: list, tools: list | None, retries: int = 4) -> dict:
     base = (os.environ.get("LLM_BASE_URL") or "").rstrip("/")
     base = base if base.endswith("/v1") else base + "/v1"
-    body = {"model": model, "messages": messages, "max_tokens": 16000}
+    body = {"model": model, "messages": messages,
+            "max_tokens": int(os.environ.get("LLM_MAX_TOKENS", "16000"))}
     if tools:
         body["tools"] = tools
     data = json.dumps(body).encode()
