@@ -1,0 +1,49 @@
+#!/bin/bash
+#PBS -P gai51740
+#PBS -l select=1
+#PBS -j oe
+# DR-Tulu2 on the compliance tasks with its own harness (their image drtulu2.sif):
+# their BM25 search + webterminal service over our label corpus, their `generate` client
+# against the DR-Tulu2 endpoint, then our verify.py via scripts/drtulu2_eval.py score.
+#   qsub -q R9920261300 -N drtulu -o drtulu2/run.out -l walltime=12:00:00 \
+#        -v RTYPE=rt_HG[,ATTEMPTS=2][,TAG=a][,CONC=32][,LIMIT=4] drtulu2_run.pbs
+set -uo pipefail
+R=/groups/gai51740/aci18914wh/pesticide-compliance; D=$R/drtulu2
+module load singularity-ce/4.4.1
+IMG=$D/drtulu2.sif; DATA=$D/data; IDX=$D/bm25
+set -a; source $R/env/drtulu4b.env; set +a
+export HF_HOME=$D/hf; mkdir -p $HF_HOME $D/runs
+L=${PBS_LOCALDIR:-/local}/drtulu-$$; mkdir -p $L
+SX=(singularity exec --containall --cleanenv --bind $DATA:/data:ro --bind $D:$D --bind $L:/scratch)
+
+if [[ ! -f $IDX/.complete ]]; then
+    rm -rf $IDX.tmp
+    "${SX[@]}" --pwd /app $IMG python -m drtulu2.services.build_index /data/corpus.jsonl $IDX.tmp --threads 16 || exit 1
+    touch $IDX.tmp/.complete && rm -rf $IDX && mv $IDX.tmp $IDX
+fi
+
+PORT=1214
+"${SX[@]}" --pwd /app --env DRTULU2_CORPUS=/data/corpus.jsonl --env DRTULU2_INDEX=$IDX \
+    --env TERMINAL_MAX_INPUT_CHARS=33554432 --env DRTULU2_SERVICE_PORT=$PORT \
+    --env DRTULU2_TERMINAL_REGISTRY=sqlite:////scratch/terminal-registry.sqlite3 \
+    $IMG python -m uvicorn drtulu2.services.bm25_server:create_app --factory --host 127.0.0.1 --port $PORT \
+    > $L/services.log 2>&1 &
+svc=$!
+for i in $(seq 1 180); do curl -fs --max-time 3 http://127.0.0.1:$PORT/health >/dev/null && break; sleep 5; done
+curl -fs http://127.0.0.1:$PORT/health || { echo "services failed"; tail -30 $L/services.log; exit 1; }
+echo
+
+for a in $(seq 1 ${ATTEMPTS:-2}); do
+    out=$D/runs/final-drtulu2-4b-${TAG:-a}$a${LIMIT:+-smoke}
+    [[ -e $out ]] && { echo "exists: $out"; continue; }
+    echo "$(date +%T) generate -> $out"
+    "${SX[@]}" --pwd /app --env VLLM_API_KEY=$VLLM_API_KEY --env HF_HOME=$HF_HOME \
+        $IMG /opt/eval/bin/python -m drtulu2.eval.generate --benchmark browsecomp-plus \
+        --questions /data/questions.jsonl --output $out --model $DRTULU_MODEL \
+        --model-url $DRTULU_ROOT_URL --search-url http://127.0.0.1:$PORT \
+        --concurrency ${CONC:-32} ${LIMIT:+--limit $LIMIT} 2>&1 | tail -40
+    echo "$(date +%T) done $out"
+    python3 $R/scripts/drtulu2_eval.py score --tasks $R/compliance-final --run $out
+done
+cp $L/services.log $D/runs/services-${PBS_JOBID:-x}.log 2>/dev/null
+kill $svc 2>/dev/null

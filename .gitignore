@@ -4,3 +4,4 @@ __pycache__/
 jobs/
 .env
 .DS_Store
+build/

@@ -1,0 +1,25 @@
+Bootstrap: docker
+From: python:3.12-slim
+
+# Singularity image for the compliance tasks on HPC nodes (scripts/hpc_env.py).
+# Same contents as tasks/compliance/environment/Dockerfile, plus the system tools that
+# Harbor's agents would otherwise apt-get as root at install time (curl, git, build
+# tools, tmux), because sandboxes on the cluster run without root.
+# Build on a compute node, from the repo root:
+#   singularity build --fakeroot compliance.sif scripts/compliance.def
+# (needs the labels at ./pesticide-labels, i.e. any built task's environment/pesticide-labels)
+
+%files
+    pesticide-labels /app/pesticide-labels
+
+%post
+    apt-get update
+    apt-get install -y --no-install-recommends poppler-utils ca-certificates \
+        curl git build-essential tmux procps
+    rm -rf /var/lib/apt/lists/*
+    pip install --no-cache-dir pypdf
+    mkdir -p /app/output /logs
+    chmod -R a+rX /app
+
+%environment
+    export LC_ALL=C.UTF-8
